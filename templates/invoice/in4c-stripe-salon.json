@@ -1,0 +1,1497 @@
+{
+ "id": "in4c-stripe-salon",
+ "title": {
+  "en": "Beauty salon invoice"
+ },
+ "category": "invoice",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "invoice",
+  "billing",
+  "a4",
+  "business-document",
+  "payment",
+  "topic:beauty",
+  "salon",
+  "beauty",
+  "bridal",
+  "services-invoice",
+  "pink",
+  "soft",
+  "elegant",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "in4c-stripe-salon",
+  "name": "Beauty salon invoice",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "in4c-stripe-salon-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "in4c-stripe-salon-0",
+      "type": "shape",
+      "name": "Header band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 545.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "in4c-stripe-salon-1",
+      "type": "shape",
+      "name": "Header cut",
+      "shape": "path",
+      "x": 0,
+      "y": 471.2,
+      "w": 2480,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M0 74.4L2480 0L2480 74.4Z"
+     },
+     {
+      "id": "in4c-stripe-salon-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 456.32,
+      "y": 111.26399999999998,
+      "w": 982.08,
+      "h": 108.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Studio Bella"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 103.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-3",
+      "type": "text",
+      "name": "Tagline",
+      "x": 456.32,
+      "y": 235.49599999999998,
+      "w": 982.08,
+      "h": 149.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hair, colour and bridal styling"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 53.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffd9"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-4",
+      "type": "shape",
+      "name": "Logo shape",
+      "shape": "ellipse",
+      "x": 198.4,
+      "y": 148.8,
+      "w": 198.4,
+      "h": 198.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "in4c-stripe-salon-5",
+      "type": "text",
+      "name": "Logo initials",
+      "x": 222.21,
+      "y": 208.42,
+      "w": 150.78,
+      "h": 79.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SB"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 75.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-6",
+      "type": "text",
+      "name": "Document title",
+      "x": 1240,
+      "y": 136.4,
+      "w": 1041.6,
+      "h": 143.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Invoice"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 136.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-7",
+      "type": "text",
+      "name": "Meta label",
+      "x": 198.4,
+      "y": 644.8,
+      "w": 644.8,
+      "h": 54.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Invoice no."
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 38.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-8",
+      "type": "text",
+      "name": "Meta value",
+      "x": 198.4,
+      "y": 709.28,
+      "w": 644.8,
+      "h": 46.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SB-2027-207"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 44.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-9",
+      "type": "text",
+      "name": "Meta label",
+      "x": 892.8,
+      "y": 644.8,
+      "w": 644.8,
+      "h": 54.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 38.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-a",
+      "type": "text",
+      "name": "Meta value",
+      "x": 892.8,
+      "y": 709.28,
+      "w": 644.8,
+      "h": 46.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "22 August 2027"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 44.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-b",
+      "type": "text",
+      "name": "Meta label",
+      "x": 1587.2,
+      "y": 644.8,
+      "w": 644.8,
+      "h": 54.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Due date"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 38.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-c",
+      "type": "text",
+      "name": "Meta value",
+      "x": 1587.2,
+      "y": 709.28,
+      "w": 644.8,
+      "h": 46.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 September 2027"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 44.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-d",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 818.4,
+      "w": 2083.2,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a26"
+      }
+     },
+     {
+      "id": "in4c-stripe-salon-e",
+      "type": "text",
+      "name": "Block label",
+      "x": 198.4,
+      "y": 868,
+      "w": 1041.6,
+      "h": 54.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Billed to"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 38.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-f",
+      "type": "text",
+      "name": "Block text",
+      "x": 198.4,
+      "y": 942.3,
+      "w": 1041.6,
+      "h": 128.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ms Clara Bennett\n(Wedding party, 21 August)"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 44.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-g",
+      "type": "text",
+      "name": "Block label",
+      "x": 1289.6,
+      "y": 868,
+      "w": 992,
+      "h": 54.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 38.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-h",
+      "type": "text",
+      "name": "Block text",
+      "x": 1289.6,
+      "y": 942.3,
+      "w": 992,
+      "h": 193.14,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Studio Bella\n7 Arcade Row, Riverton\nhello@studiobella.example"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 44.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-i",
+      "type": "shape",
+      "name": "Table header",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1314.4,
+      "w": 2083.2,
+      "h": 128.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c1f"
+      },
+      "radius": 7.4399999999999995
+     },
+     {
+      "id": "in4c-stripe-salon-j",
+      "type": "text",
+      "name": "Column head",
+      "x": 233.12,
+      "y": 1349.34,
+      "w": 1013.82,
+      "h": 59.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Description"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 42.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-k",
+      "type": "text",
+      "name": "Column head",
+      "x": 1316.38,
+      "y": 1349.34,
+      "w": 180.54,
+      "h": 59.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Qty"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 42.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-l",
+      "type": "text",
+      "name": "Column head",
+      "x": 1566.37,
+      "y": 1349.34,
+      "w": 284.7,
+      "h": 59.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rate"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 42.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-m",
+      "type": "text",
+      "name": "Column head",
+      "x": 1920.51,
+      "y": 1349.34,
+      "w": 326.37,
+      "h": 59.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Amount"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 42.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-n",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1570.34,
+      "w": 2083.2,
+      "h": 1.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a1a"
+      }
+     },
+     {
+      "id": "in4c-stripe-salon-o",
+      "type": "text",
+      "name": "Item",
+      "x": 233.12,
+      "y": 1486.37,
+      "w": 1013.82,
+      "h": 42.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bridal hair and trial"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 40.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-p",
+      "type": "text",
+      "name": "Cell",
+      "x": 1306.46,
+      "y": 1475.78,
+      "w": 190.46,
+      "h": 64.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 45.8,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-q",
+      "type": "text",
+      "name": "Cell",
+      "x": 1556.45,
+      "y": 1475.78,
+      "w": 294.62,
+      "h": 64.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$320.00"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 45.8,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-r",
+      "type": "text",
+      "name": "Cell",
+      "x": 1910.59,
+      "y": 1475.78,
+      "w": 336.29,
+      "h": 64.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$320.00"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 45.8,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-s",
+      "type": "shape",
+      "name": "Table stripe",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1572.32,
+      "w": 2083.2,
+      "h": 128.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c0d"
+      }
+     },
+     {
+      "id": "in4c-stripe-salon-t",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1699.3,
+      "w": 2083.2,
+      "h": 1.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a1a"
+      }
+     },
+     {
+      "id": "in4c-stripe-salon-u",
+      "type": "text",
+      "name": "Item",
+      "x": 233.12,
+      "y": 1615.33,
+      "w": 1013.82,
+      "h": 42.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bridesmaid styling"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 40.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-v",
+      "type": "text",
+      "name": "Cell",
+      "x": 1306.46,
+      "y": 1604.74,
+      "w": 190.46,
+      "h": 64.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 45.8,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-w",
+      "type": "text",
+      "name": "Cell",
+      "x": 1556.45,
+      "y": 1604.74,
+      "w": 294.62,
+      "h": 64.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$85.00"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 45.8,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-x",
+      "type": "text",
+      "name": "Cell",
+      "x": 1910.59,
+      "y": 1604.74,
+      "w": 336.29,
+      "h": 64.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$340.00"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 45.8,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-y",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1828.26,
+      "w": 2083.2,
+      "h": 1.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a1a"
+      }
+     },
+     {
+      "id": "in4c-stripe-salon-z",
+      "type": "text",
+      "name": "Item",
+      "x": 233.12,
+      "y": 1744.29,
+      "w": 1013.82,
+      "h": 42.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Make-up artist"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 40.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-10",
+      "type": "text",
+      "name": "Cell",
+      "x": 1306.46,
+      "y": 1733.7,
+      "w": 190.46,
+      "h": 64.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 45.8,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-11",
+      "type": "text",
+      "name": "Cell",
+      "x": 1556.45,
+      "y": 1733.7,
+      "w": 294.62,
+      "h": 64.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$260.00"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 45.8,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-12",
+      "type": "text",
+      "name": "Cell",
+      "x": 1910.59,
+      "y": 1733.7,
+      "w": 336.29,
+      "h": 64.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$260.00"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 45.8,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-13",
+      "type": "shape",
+      "name": "Table stripe",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1830.24,
+      "w": 2083.2,
+      "h": 128.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c0d"
+      }
+     },
+     {
+      "id": "in4c-stripe-salon-14",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1957.22,
+      "w": 2083.2,
+      "h": 1.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a1a"
+      }
+     },
+     {
+      "id": "in4c-stripe-salon-15",
+      "type": "text",
+      "name": "Item",
+      "x": 233.12,
+      "y": 1873.25,
+      "w": 1013.82,
+      "h": 42.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Travel to venue"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 40.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-16",
+      "type": "text",
+      "name": "Cell",
+      "x": 1306.46,
+      "y": 1862.66,
+      "w": 190.46,
+      "h": 64.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 45.8,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-17",
+      "type": "text",
+      "name": "Cell",
+      "x": 1556.45,
+      "y": 1862.66,
+      "w": 294.62,
+      "h": 64.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$40.00"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 45.8,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-18",
+      "type": "text",
+      "name": "Cell",
+      "x": 1910.59,
+      "y": 1862.66,
+      "w": 336.29,
+      "h": 64.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$40.00"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 45.8,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-19",
+      "type": "text",
+      "name": "Total label",
+      "x": 1438.4,
+      "y": 2058.4,
+      "w": 463.76,
+      "h": 64.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Subtotal"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 45.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-1a",
+      "type": "text",
+      "name": "Total value",
+      "x": 1817.84,
+      "y": 2058.4,
+      "w": 429.04,
+      "h": 64.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$960.00"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 45.8,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-1b",
+      "type": "text",
+      "name": "Total label",
+      "x": 1438.4,
+      "y": 2147.32,
+      "w": 463.76,
+      "h": 64.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tax (5%)"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 45.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-1c",
+      "type": "text",
+      "name": "Total value",
+      "x": 1817.84,
+      "y": 2147.32,
+      "w": 429.04,
+      "h": 64.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$48.00"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 45.8,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-1d",
+      "type": "shape",
+      "name": "Total band",
+      "shape": "rect",
+      "x": 1403.68,
+      "y": 2246.16,
+      "w": 877.92,
+      "h": 158.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "radius": 9.920000000000002
+     },
+     {
+      "id": "in4c-stripe-salon-1e",
+      "type": "text",
+      "name": "Total due label",
+      "x": 1438.4,
+      "y": 2292.83,
+      "w": 421.6,
+      "h": 65.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Total due"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 46.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-1f",
+      "type": "text",
+      "name": "Total due",
+      "x": 1775.68,
+      "y": 2295.44,
+      "w": 471.2,
+      "h": 60.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1,008.00"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 57.3,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-1g",
+      "type": "text",
+      "name": "Block label",
+      "x": 198.4,
+      "y": 2058.4,
+      "w": 1041.6,
+      "h": 54.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Payment"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 38.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-1h",
+      "type": "text",
+      "name": "Block text",
+      "x": 198.4,
+      "y": 2132.7,
+      "w": 1041.6,
+      "h": 128.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Deposit paid: $150\nBalance by bank transfer"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 44.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-1i",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 3111.2,
+      "w": 2083.2,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a26"
+      }
+     },
+     {
+      "id": "in4c-stripe-salon-1j",
+      "type": "text",
+      "name": "Terms",
+      "x": 198.4,
+      "y": 3160.8,
+      "w": 2083.2,
+      "h": 58.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "It was a joy to be part of your wedding day."
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 41.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-salon-1k",
+      "type": "text",
+      "name": "Footer",
+      "x": 198.4,
+      "y": 3359.2,
+      "w": 2083.2,
+      "h": 54.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0127  ·  studiobella.example"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 38.9,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "in4c-stripe-salon",
+   "locale": "en",
+   "tags": [
+    "invoice",
+    "billing",
+    "a4",
+    "business-document",
+    "payment",
+    "topic:beauty",
+    "salon",
+    "beauty",
+    "bridal",
+    "services-invoice",
+    "pink",
+    "soft",
+    "elegant",
+    "english"
+   ]
+  }
+ }
+}

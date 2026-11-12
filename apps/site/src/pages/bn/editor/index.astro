@@ -1,8 +1,22 @@
 ---
-// Thin mount file, owned by WP2 (UI). Bangla editor UI. Editor route is noindex.
-import Base from '../../../layouts/Base.astro';
-import { EditorApp } from '@art/ui';
+// WP14: the editor UI is English-only. /bn/editor/ forwards to /editor/ keeping the query and the hash
+// (share links put the design in the hash). JS does it at once; the meta refresh is the no-JS fallback.
 ---
-<Base title="এডিটর — ShobFree Art" description="ফ্রি অনলাইন ডিজাইন এডিটর। সাইন-আপ লাগে না, ব্রাউজারেই কাজ করে, বাংলা সাপোর্টসহ।" lang="bn" noindex>
-  <EditorApp client:only="preact" locale="bn" />
-</Base>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Editor — ShobFree Art</title>
+    <meta name="description" content="Free in-browser design editor. No sign-up, works in your browser, Bangla ready." />
+    <link rel="canonical" href="https://art.shobfree.com/editor/" />
+    <meta http-equiv="refresh" content="1; url=/editor/" />
+  </head>
+  <body>
+    <p style="font: 15px system-ui, sans-serif; padding: 24px">Opening the editor… <a href="/editor/">Continue</a></p>
+    <script>
+      location.replace('/editor/' + location.search + location.hash);
+    </script>
+  </body>
+</html>

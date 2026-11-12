@@ -1,0 +1,342 @@
+{
+ "id": "xp4a-story-city",
+ "title": {
+  "en": "Feature story X post",
+  "bn": "ফিচার স্টোরি এক্স পোস্ট"
+ },
+ "category": "x-post",
+ "size": {
+  "w": 1600,
+  "h": 900,
+  "presetId": "x-post"
+ },
+ "tags": [
+  "topic:news",
+  "news",
+  "english",
+  "feature",
+  "city",
+  "urban"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "xp4a-story-city",
+  "name": "Feature story X post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1600,
+   "h": 900,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post"
+  },
+  "pages": [
+   {
+    "id": "xp4a-story-city-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f1f5f9"
+    },
+    "objects": [
+     {
+      "id": "xp4a-story-city-0",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-14",
+      "x": 0,
+      "y": 0,
+      "w": 1600,
+      "h": 900,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 0,
+       "w": 1600,
+       "h": 900
+      }
+     },
+     {
+      "id": "xp4a-story-city-1",
+      "type": "shape",
+      "name": "Story card",
+      "shape": "rect",
+      "x": 58.5,
+      "y": 447.3,
+      "w": 800,
+      "h": 394.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f5f9"
+      },
+      "radius": 10.799999999999999,
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 9,
+       "blur": 36
+      }
+     },
+     {
+      "id": "xp4a-story-city-2",
+      "type": "shape",
+      "name": "Card accent",
+      "shape": "rect",
+      "x": 58.5,
+      "y": 447.3,
+      "w": 10.8,
+      "h": 394.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "xp4a-story-city-4",
+      "type": "shape",
+      "name": "Kicker shape",
+      "shape": "rect",
+      "x": 112.5,
+      "y": 492.3,
+      "w": 125.88,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "radius": 27
+     },
+     {
+      "id": "xp4a-story-city-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 131.94,
+      "y": 503.1,
+      "w": 87,
+      "h": 32.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cities"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 21.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-story-city-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 112.5,
+      "y": 564.3,
+      "w": 692,
+      "h": 132.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The rooftops that cooled a district by two degrees"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 63,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-story-city-6",
+      "type": "text",
+      "name": "Subheading",
+      "x": 112.5,
+      "y": 720,
+      "w": 692,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "White paint, plants and a lot of volunteers."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-story-city-7",
+      "type": "text",
+      "name": "Byline",
+      "x": 112.5,
+      "y": 778.5,
+      "w": 602,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "By Ravi Moss · 7 min read"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 23.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-story-city-8",
+      "type": "shape",
+      "name": "Arrow disc",
+      "shape": "ellipse",
+      "x": 745.1,
+      "y": 758.7,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "xp4a-story-city-9",
+      "type": "icon",
+      "name": "Arrow",
+      "icon": "lucide:arrow-right",
+      "x": 755.9,
+      "y": 769.5,
+      "w": 43.2,
+      "h": 43.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "xp4a-story-city-b",
+      "type": "shape",
+      "name": "Brand shape",
+      "shape": "rect",
+      "x": 1303.38,
+      "y": 58.5,
+      "w": 238.12,
+      "h": 58.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f5f9"
+      },
+      "radius": 29.25
+     },
+     {
+      "id": "xp4a-story-city-a",
+      "type": "text",
+      "name": "Brand",
+      "x": 1324.44,
+      "y": 70.2,
+      "w": 196,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Metro Pulse"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 23.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-14": {
+    "id": "city-14",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 900,
+    "url": "/templates/assets/city-14.webp",
+    "name": "city-14"
+   }
+  },
+  "meta": {
+   "templateId": "xp4a-story-city",
+   "locale": "en",
+   "tags": [
+    "topic:news",
+    "news",
+    "english",
+    "feature",
+    "city",
+    "urban"
+   ]
+  }
+ }
+}

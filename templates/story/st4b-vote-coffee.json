@@ -1,0 +1,535 @@
+{
+ "id": "st4b-vote-coffee",
+ "title": {
+  "en": "Coffee this or that story",
+  "bn": "কফি ভোট স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:food",
+  "story",
+  "coffee",
+  "poll"
+ ],
+ "locale": "en",
+ "fonts": [
+  "nunito",
+  "fredoka"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-vote-coffee",
+  "name": "Coffee this or that story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-vote-coffee-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#a34a22"
+    },
+    "objects": [
+     {
+      "id": "st4b-vote-coffee-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 142.71,
+      "w": 950.4,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Coffee poll"
+       }
+      ],
+      "font": "nunito",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-coffee-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 200.97,
+      "w": 950.4,
+      "h": 90.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hot or iced?"
+       }
+      ],
+      "font": "fredoka",
+      "size": 86.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-coffee-2",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 334.89,
+      "w": 950.4,
+      "h": 711.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6d2bb"
+      },
+      "radius": 43.2
+     },
+     {
+      "id": "st4b-vote-coffee-3",
+      "type": "image",
+      "name": "Photo: coffee",
+      "asset": "coffee-06",
+      "x": 64.8,
+      "y": 334.89,
+      "w": 950.4,
+      "h": 711.56,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 87,
+       "y": 0,
+       "w": 1425,
+       "h": 1067
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st4b-vote-coffee-4",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 108,
+      "y": 873.65,
+      "w": 864,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6eff2"
+      },
+      "radius": 27
+     },
+     {
+      "id": "st4b-vote-coffee-5",
+      "type": "shape",
+      "name": "Option disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 900.65,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "st4b-vote-coffee-6",
+      "type": "text",
+      "name": "Option letter",
+      "x": 129.6,
+      "y": 921.17,
+      "w": 86.4,
+      "h": 45.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "fredoka",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-coffee-7",
+      "type": "text",
+      "name": "Option",
+      "x": 237.6,
+      "y": 900.19,
+      "w": 712.8,
+      "h": 40.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hot latte"
+       }
+      ],
+      "font": "fredoka",
+      "size": 38.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-coffee-8",
+      "type": "text",
+      "name": "Option detail",
+      "x": 237.6,
+      "y": 945.35,
+      "w": 712.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cosy and classic"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-coffee-9",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1078.85,
+      "w": 950.4,
+      "h": 711.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6d2bb"
+      },
+      "radius": 43.2
+     },
+     {
+      "id": "st4b-vote-coffee-a",
+      "type": "image",
+      "name": "Photo: coffee",
+      "asset": "coffee-14",
+      "x": 64.8,
+      "y": 1078.85,
+      "w": 950.4,
+      "h": 711.56,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 87,
+       "y": 0,
+       "w": 1425,
+       "h": 1067
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st4b-vote-coffee-b",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 108,
+      "y": 1617.6,
+      "w": 864,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6eff2"
+      },
+      "radius": 27
+     },
+     {
+      "id": "st4b-vote-coffee-c",
+      "type": "shape",
+      "name": "Option disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 1644.6,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      }
+     },
+     {
+      "id": "st4b-vote-coffee-d",
+      "type": "text",
+      "name": "Option letter",
+      "x": 129.6,
+      "y": 1665.12,
+      "w": 86.4,
+      "h": 45.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "fredoka",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-coffee-e",
+      "type": "text",
+      "name": "Option",
+      "x": 237.6,
+      "y": 1644.14,
+      "w": 712.8,
+      "h": 40.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Iced latte"
+       }
+      ],
+      "font": "fredoka",
+      "size": 38.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-coffee-f",
+      "type": "text",
+      "name": "Option detail",
+      "x": 237.6,
+      "y": 1689.31,
+      "w": 712.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cold and bold"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-coffee-g",
+      "type": "shape",
+      "name": "Or badge",
+      "shape": "ellipse",
+      "x": 469.8,
+      "y": 992.45,
+      "w": 140.4,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "stroke": {
+       "c": "#a34a22",
+       "w": 10.8
+      }
+     },
+     {
+      "id": "st4b-vote-coffee-h",
+      "type": "text",
+      "name": "Or",
+      "x": 486,
+      "y": 1039.96,
+      "w": 108,
+      "h": 45.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "or"
+       }
+      ],
+      "font": "fredoka",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-coffee-i",
+      "type": "text",
+      "name": "Brand",
+      "x": 386.92,
+      "y": 1828.2,
+      "w": 350,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Crumb Club Café"
+       }
+      ],
+      "font": "nunito",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-coffee-j",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 343.08,
+      "y": 1837.24,
+      "w": 27.22,
+      "h": 27.22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "coffee-06": {
+    "id": "coffee-06",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/coffee-06.webp",
+    "name": "coffee-06"
+   },
+   "coffee-14": {
+    "id": "coffee-14",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/coffee-14.webp",
+    "name": "coffee-14"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-vote-coffee",
+   "locale": "en",
+   "tags": [
+    "topic:food",
+    "story",
+    "coffee",
+    "poll"
+   ]
+  }
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "id": "bn4k-hours-hotel",
+ "title": {
+  "en": "Hotel web banner"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "web banner",
+  "banner",
+  "website banner",
+  "local business",
+  "small business",
+  "topic:travel",
+  "topic:elegant",
+  "hotel",
+  "book direct",
+  "accommodation",
+  "ivory",
+  "navy",
+  "gold",
+  "elegant",
+  "elegant serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn4k-hours-hotel",
+  "name": "Hotel web banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bn4k-hours-hotel-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fffdf7"
+    },
+    "objects": [
+     {
+      "id": "bn4k-hours-hotel-0",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-02",
+      "x": 696,
+      "y": 0,
+      "w": 504,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 318,
+       "y": 0,
+       "w": 963,
+       "h": 1200
+      }
+     },
+     {
+      "id": "bn4k-hours-hotel-1",
+      "type": "shape",
+      "name": "Slant edge",
+      "shape": "path",
+      "x": 645.76,
+      "y": 0,
+      "w": 100.48,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffdf7"
+      },
+      "d": "M50.2 0L100.5 0L50.2 628L0 628Z"
+     },
+     {
+      "id": "bn4k-hours-hotel-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 50.24,
+      "y": 95.94,
+      "w": 620.64,
+      "h": 32.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Harbour House"
+       }
+      ],
+      "font": "lato",
+      "size": 21.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4k-hours-hotel-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 50.24,
+      "y": 138.09,
+      "w": 620.64,
+      "h": 230.69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book Direct, Save 10%"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 106.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4k-hours-hotel-4",
+      "type": "icon",
+      "name": "Clock icon",
+      "icon": "lucide:clock",
+      "x": 50.24,
+      "y": 455.93,
+      "w": 35.17,
+      "h": 35.17,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      }
+     },
+     {
+      "id": "bn4k-hours-hotel-6",
+      "type": "shape",
+      "name": "Hours chip shape",
+      "shape": "rect",
+      "x": 100.48,
+      "y": 452.16,
+      "w": 306.93,
+      "h": 59.65,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8f1e2"
+      },
+      "radius": 11.869200000000001
+     },
+     {
+      "id": "bn4k-hours-hotel-5",
+      "type": "text",
+      "name": "Hours chip",
+      "x": 118.9432,
+      "y": 462.18287999999995,
+      "w": 270,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free breakfast"
+       }
+      ],
+      "font": "lato",
+      "size": 26.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "interior-02": {
+    "id": "interior-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/interior-02.webp",
+    "name": "interior-02"
+   }
+  },
+  "meta": {
+   "templateId": "bn4k-hours-hotel",
+   "locale": "en",
+   "tags": [
+    "web banner",
+    "banner",
+    "website banner",
+    "local business",
+    "small business",
+    "topic:travel",
+    "topic:elegant",
+    "hotel",
+    "book direct",
+    "accommodation",
+    "ivory",
+    "navy",
+    "gold",
+    "elegant",
+    "elegant serif",
+    "english"
+   ]
+  }
+ }
+}

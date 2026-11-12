@@ -1,0 +1,87 @@
+---
+/**
+ * Static preview page of one template: /templates/t/<id>/ (noindex,follow — deep links + no-JS fallback).
+ * The `[data-tpv]` block is also what /site-js/tpl.js fetches and shows inside the preview modal.
+ */
+import SiteLayout from '../layouts/SiteLayout.astro';
+import TemplateCard from '../components/TemplateCard.astro';
+import { categoryById, presetById } from '@art/schema';
+import { pageThumbs, relatedTo, templateById } from '../lib/gallery';
+import { topicsOf, topicById } from '../lib/topics';
+
+interface Props { id: string }
+const m = templateById(Astro.props.id);
+if (!m) throw new Error(`template page: unknown id ${Astro.props.id}`);
+const cat = categoryById(m.category);
+const catName = cat?.name.en ?? m.category;
+const preset = m.size.presetId ? presetById(m.size.presetId) : undefined;
+const dims = preset?.display ?? `${m.size.w} × ${m.size.h} px`;
+const topics = topicsOf(m).map((id) => topicById(id)!).filter(Boolean);
+const thumbs = pageThumbs(m);
+const related = relatedTo(m, 20);
+const edit = `/editor/?template=${encodeURIComponent(m.id)}`;
+const ar = m.size.w / m.size.h;
+const iw = ar >= 1 ? 400 : Math.round(400 * ar);
+const ih = ar >= 1 ? Math.round(400 / ar) : 400;
+const title = `${m.title.en} — free ${catName.toLowerCase()} template | ShobFree Art`;
+const description = `Edit the "${m.title.en}" ${catName.toLowerCase()} template for free in your browser: ${dims}${m.pages > 1 ? `, ${m.pages} pages` : ''}. No sign-up, no watermark.`;
+const crumbs = [
+  { name: 'Templates', path: '/templates/' },
+  { name: catName, path: `/templates/${m.category}/` },
+  { name: m.title.en, path: `/templates/t/${m.id}/` },
+];
+---
+<SiteLayout lang="en" title={title} description={description} noindex robots="noindex,follow" crumbs={crumbs} ogImage={false}>
+  <script slot="head" is:inline src="/site-js/tpl.js" defer></script>
+  <article class="tpv wrap" data-tpv={m.id} data-edit={edit} aria-labelledby="tpv-h">
+    <div class="tpv__top">
+      <div class="tpv__stage" style={`--ar:${m.size.w}/${m.size.h}`}>
+        <div class="tpv__view">
+          {thumbs.map((src, i) => (
+            <img class="tpv__img" src={src} alt={`${m.title.en}${thumbs.length > 1 ? `, page ${i + 1}` : ''}`} width={iw} height={ih} data-page={i} hidden={i > 0} decoding="async" />
+          ))}
+        </div>
+        {thumbs.length > 1 && (
+          <div class="tpv__pages" aria-label="Pages">
+            <button class="tpv__arrow" type="button" data-step="-1" aria-label="Previous page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg></button>
+            <ol class="tpv__strip">
+              {thumbs.map((src, i) => (
+                <li><button type="button" class="tpv__thumb" data-go={i} aria-label={`Page ${i + 1}`} aria-current={i === 0 ? 'true' : undefined}><img src={src} alt="" width={Math.round(iw / 5)} height={Math.round(ih / 5)} loading="lazy" decoding="async" /><span>{i + 1}</span></button></li>
+              ))}
+            </ol>
+            <button class="tpv__arrow" type="button" data-step="1" aria-label="Next page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg></button>
+          </div>
+        )}
+      </div>
+      <div class="tpv__info">
+        <p class="tpv__kind"><a href={`/templates/${m.category}/`}>{catName}</a></p>
+        <h1 id="tpv-h">{m.title.en}</h1>
+        {m.title.bn && m.locale !== 'en' && <p class="tpv__alt" lang="bn">{m.title.bn}</p>}
+        <dl class="tpv__facts">
+          <div><dt>Size</dt><dd>{preset ? `${preset.name.en} · ${dims}` : dims}</dd></div>
+          <div><dt>Pages</dt><dd>{m.pages}</dd></div>
+          <div><dt>Language</dt><dd>{m.locale === 'bn' ? 'Bangla' : m.locale === 'both' ? 'Bangla + English' : 'English'}</dd></div>
+        </dl>
+        {topics.length > 0 && (
+          <ul class="tpv__topics" aria-label="Themes">
+            {topics.map((x) => <li><a href={`/templates/topic/${x.id}/`}>{x.name}</a></li>)}
+          </ul>
+        )}
+        <a class="btn btn-primary btn-xl tpv__edit" href={edit} data-edit-btn>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20l7-7-3-3-7 7-1 4z" /><path d="M15 6l3 3" /></svg>
+          Edit this template
+        </a>
+        <p class="tpv__note">Opens in the free editor — change every word, colour and photo. No sign-up, no watermark, nothing uploaded.</p>
+        <a class="tpv__blank" href={`/editor/?size=${encodeURIComponent(m.size.presetId ?? cat?.presets[0] ?? 'fb-post')}&cat=${encodeURIComponent(m.category)}`}>Or start a blank {catName.toLowerCase()} →</a>
+      </div>
+    </div>
+    {related.length > 0 && (
+      <section class="tpv__rel" aria-labelledby="tpv-rel">
+        <h2 id="tpv-rel">Related templates</h2>
+        <div class="tgrid tgrid--rel">
+          {related.map((r) => <TemplateCard lang="en" t={r} plain />)}
+        </div>
+      </section>
+    )}
+  </article>
+</SiteLayout>

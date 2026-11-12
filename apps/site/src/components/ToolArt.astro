@@ -1,0 +1,144 @@
+---
+/** Small original illustrations for the home "Tools" cards (inline SVG, drawn for this site, no external art). */
+type ToolKind = 'bg' | 'anim' | 'text' | 'chart' | 'qr' | 'bulk' | 'share' | 'export' | 'table' | 'draw' | 'mockup' | 'photo';
+interface Props { kind: ToolKind }
+const { kind } = Astro.props;
+// QR-like pattern (decorative, not a real code)
+const Q = ['1111111010111', '1000001001001', '1011101011101', '1011101000101', '1011101010101', '1000001001101', '1111111010111', '0000000011000', '1101011100110', '0110100101011', '1011011010010', '0100110111001', '1110101001011'];
+---
+<svg class="tart" viewBox="0 0 280 168" aria-hidden="true" role="presentation">
+  {kind === 'bg' && (
+    <>
+      <defs>
+        <pattern id="ck" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#fff" /><rect width="7" height="7" fill="#e7e9f2" /><rect x="7" y="7" width="7" height="7" fill="#e7e9f2" /></pattern>
+        <linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb347" /><stop offset="1" stop-color="#ff5fa2" /></linearGradient>
+        <clipPath id="bgl"><rect x="44" y="18" width="96" height="132" rx="14" /></clipPath>
+        <clipPath id="bgr"><rect x="140" y="18" width="96" height="132" rx="14" /></clipPath>
+      </defs>
+      <rect x="44" y="18" width="192" height="132" rx="14" fill="url(#ck)" />
+      <g clip-path="url(#bgl)"><rect x="44" y="18" width="192" height="132" fill="url(#bgg)" /><circle cx="70" cy="44" r="16" fill="#fff" opacity=".35" /></g>
+      <circle cx="140" cy="70" r="24" fill="#2b2d42" />
+      <path d="M96 150c4-34 22-50 44-50s40 16 44 50z" fill="#0a57d6" />
+      <path d="M140 18v132" stroke="#fff" stroke-width="3" stroke-dasharray="6 5" />
+      <g transform="translate(196 22) rotate(30)"><rect x="-4" y="0" width="8" height="58" rx="4" fill="#2b2d42" /><rect x="-5" y="-2" width="10" height="14" rx="3" fill="#ffd23f" /></g>
+      <path d="M222 30l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#ffd23f" />
+      <path d="M244 56l2 4 4 2-4 2-2 4-2-4-4-2 4-2z" fill="#08cabf" />
+    </>
+  )}
+  {kind === 'anim' && (
+    <>
+      <rect x="28" y="20" width="224" height="104" rx="14" fill="#fff" />
+      <circle cx="74" cy="92" r="9" fill="#8b5cf6" opacity=".18" /><circle cx="98" cy="74" r="11" fill="#8b5cf6" opacity=".3" /><circle cx="126" cy="60" r="13" fill="#8b5cf6" opacity=".45" />
+      <circle cx="160" cy="54" r="17" fill="#8b5cf6" />
+      <path d="M58 104c40-60 90-70 150-40" fill="none" stroke="#c4b5fd" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round" />
+      <rect x="196" y="72" width="36" height="36" rx="8" fill="#ffb347" transform="rotate(14 214 90)" />
+      <rect x="28" y="132" width="224" height="22" rx="11" fill="#fff" />
+      <circle cx="46" cy="143" r="7" fill="#0a57d6" /><path d="M44 139.5v7l5.5-3.5z" fill="#fff" />
+      <rect x="62" y="139" width="64" height="8" rx="4" fill="#8b5cf6" /><rect x="130" y="139" width="40" height="8" rx="4" fill="#ffb347" /><rect x="174" y="139" width="66" height="8" rx="4" fill="#e7e9f2" />
+    </>
+  )}
+  {kind === 'text' && (
+    <>
+      <text x="140" y="112" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="96" fill="#ffd23f" transform="translate(9 9)">Aa</text>
+      <text x="140" y="112" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="96" fill="none" stroke="#ff5fa2" stroke-width="3" transform="translate(4.5 4.5)">Aa</text>
+      <text x="140" y="112" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="96" fill="#0a57d6">Aa</text>
+      <path d="M40 140c30-14 60-14 100 0s70 14 100 0" fill="none" stroke="#08cabf" stroke-width="4" stroke-linecap="round" />
+      <path d="M232 26l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#ff5fa2" />
+      <circle cx="46" cy="40" r="6" fill="#a7da55" />
+    </>
+  )}
+  {kind === 'chart' && (
+    <>
+      <rect x="24" y="18" width="150" height="132" rx="14" fill="#fff" />
+      <path d="M44 128h114" stroke="#e7e9f2" stroke-width="2" />
+      <rect x="50" y="88" width="18" height="40" rx="5" fill="#08cabf" /><rect x="76" y="64" width="18" height="64" rx="5" fill="#0a57d6" /><rect x="102" y="76" width="18" height="52" rx="5" fill="#a7da55" /><rect x="128" y="42" width="18" height="86" rx="5" fill="#ff7a45" />
+      <path d="M58 80l26-26 26 14 28-34" fill="none" stroke="#2b2d42" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="222" cy="84" r="40" fill="none" stroke="#e7e9f2" stroke-width="18" />
+      <circle cx="222" cy="84" r="40" fill="none" stroke="#ff5fa2" stroke-width="18" stroke-dasharray="110 251" transform="rotate(-90 222 84)" />
+      <circle cx="222" cy="84" r="40" fill="none" stroke="#ffd23f" stroke-width="18" stroke-dasharray="70 251" stroke-dashoffset="-110" transform="rotate(-90 222 84)" />
+      <circle cx="222" cy="84" r="40" fill="none" stroke="#8b5cf6" stroke-width="18" stroke-dasharray="50 251" stroke-dashoffset="-180" transform="rotate(-90 222 84)" />
+    </>
+  )}
+  {kind === 'qr' && (
+    <>
+      <rect x="70" y="14" width="140" height="140" rx="18" fill="#fff" />
+      <g transform="translate(88 32)">
+        {Q.flatMap((row, y) => [...row].map((b, x) => (b === '1' ? <rect x={x * 8} y={y * 8} width="8" height="8" rx="1.5" fill={(x < 7 && y < 7) || (x > 7 && y < 7) ? '#0a57d6' : '#2b2d42'} /> : null)))}
+      </g>
+      <rect x="196" y="96" width="50" height="62" rx="10" fill="#2b2d42" /><rect x="201" y="104" width="40" height="44" rx="4" fill="#a7da55" />
+      <path d="M210 126l7 7 13-14" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="44" cy="56" r="10" fill="#08cabf" /><circle cx="36" cy="120" r="6" fill="#ffd23f" />
+    </>
+  )}
+  {kind === 'bulk' && (
+    <>
+      <rect x="22" y="32" width="96" height="104" rx="12" fill="#fff" />
+      {[0, 1, 2, 3, 4].map((i) => <><rect x="32" y={46 + i * 17} width="30" height="9" rx="3" fill={i === 0 ? '#0a57d6' : '#e7e9f2'} /><rect x="68" y={46 + i * 17} width="40" height="9" rx="3" fill={i === 0 ? '#0a57d6' : '#e7e9f2'} /></>)}
+      <path d="M128 84h24m-8-8l8 8-8 8" fill="none" stroke="#2b2d42" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="184" y="22" width="72" height="92" rx="10" fill="#ffd23f" transform="rotate(10 220 68)" />
+      <rect x="174" y="34" width="72" height="92" rx="10" fill="#08cabf" transform="rotate(4 210 80)" />
+      <rect x="164" y="46" width="72" height="92" rx="10" fill="#ff5fa2" />
+      <circle cx="200" cy="78" r="14" fill="#fff" opacity=".9" /><rect x="178" y="102" width="44" height="7" rx="3.5" fill="#fff" /><rect x="186" y="114" width="28" height="6" rx="3" fill="#fff" opacity=".7" />
+    </>
+  )}
+  {kind === 'share' && (
+    <>
+      <rect x="20" y="30" width="112" height="86" rx="12" fill="#fff" /><rect x="20" y="30" width="112" height="16" rx="8" fill="#e7e9f2" /><circle cx="30" cy="38" r="3" fill="#ff5fa2" /><circle cx="40" cy="38" r="3" fill="#ffd23f" /><circle cx="50" cy="38" r="3" fill="#a7da55" />
+      <rect x="34" y="56" width="84" height="48" rx="6" fill="#0a57d6" /><circle cx="58" cy="76" r="9" fill="#ffd23f" /><rect x="74" y="72" width="34" height="7" rx="3.5" fill="#fff" />
+      <rect x="148" y="52" width="112" height="86" rx="12" fill="#fff" /><rect x="148" y="52" width="112" height="16" rx="8" fill="#e7e9f2" /><circle cx="158" cy="60" r="3" fill="#ff5fa2" /><circle cx="168" cy="60" r="3" fill="#ffd23f" /><circle cx="178" cy="60" r="3" fill="#a7da55" />
+      <rect x="162" y="78" width="84" height="48" rx="6" fill="#0a57d6" /><circle cx="186" cy="98" r="9" fill="#ffd23f" /><rect x="202" y="94" width="34" height="7" rx="3.5" fill="#fff" />
+      <g transform="translate(140 30)" fill="none" stroke="#08cabf" stroke-width="5" stroke-linecap="round"><path d="M-6 4a9 9 0 0 1 0-12.7l6-6a9 9 0 0 1 12.7 12.7l-3 3" /><path d="M6 -4a9 9 0 0 1 0 12.7l-6 6a9 9 0 0 1-12.7-12.7l3-3" /></g>
+    </>
+  )}
+  {kind === 'export' && (
+    <>
+      {[['PNG', '#0a57d6', 26, 38, -8], ['JPG', '#08a89a', 84, 26, -3], ['PDF', '#ff5f5f', 142, 26, 3], ['SVG', '#8b5cf6', 200, 38, 8]].map(([t, c, x, y, r]) => (
+        <g transform={`rotate(${r} ${Number(x) + 27} ${Number(y) + 36})`}>
+          <path d={`M${x} ${Number(y) + 8}a8 8 0 0 1 8-8h28l18 18v48a8 8 0 0 1-8 8H${Number(x) + 8}a8 8 0 0 1-8-8z`} fill="#fff" />
+          <path d={`M${Number(x) + 36} ${y}v12a6 6 0 0 0 6 6h12`} fill="#e7e9f2" />
+          <rect x={Number(x) + 6} y={Number(y) + 44} width="42" height="18" rx="5" fill={c} />
+          <text x={Number(x) + 27} y={Number(y) + 57} text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="11" fill="#fff">{t}</text>
+        </g>
+      ))}
+      <circle cx="140" cy="138" r="18" fill="#2b2d42" /><path d="M140 128v16m-6-6l6 6 6-6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    </>
+  )}
+  {kind === 'table' && (
+    <>
+      <rect x="40" y="22" width="200" height="124" rx="14" fill="#fff" />
+      <path d="M40 36a14 14 0 0 1 14-14h172a14 14 0 0 1 14 14v18H40z" fill="#0a57d6" />
+      {[0, 1, 2].map((c) => <rect x={58 + c * 64} y="34" width="40" height="8" rx="4" fill="#fff" opacity=".9" />)}
+      {[0, 1, 2].flatMap((r) => [0, 1, 2].map((c) => <rect x={58 + c * 64} y={66 + r * 26} width={c === 0 ? 44 : 30} height="8" rx="4" fill={r === 1 && c === 2 ? '#ff7a45' : '#d5d9e6'} />))}
+      <path d="M40 84h200M40 110h200M104 54v92M168 54v92" stroke="#e7e9f2" stroke-width="2" />
+      <circle cx="236" cy="26" r="13" fill="#a7da55" /><path d="M230 26h12M236 20v12" stroke="#fff" stroke-width="3" stroke-linecap="round" />
+    </>
+  )}
+  {kind === 'draw' && (
+    <>
+      <rect x="30" y="20" width="220" height="128" rx="14" fill="#fff" />
+      <path d="M60 64c30-10 50-8 76 2" fill="none" stroke="#ffd23f" stroke-width="16" stroke-linecap="round" opacity=".6" />
+      <path d="M56 116c18-46 34-62 48-44s10 40 30 24 26-54 50-40 18 34 38 20" fill="none" stroke="#e64b8c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M150 132c8-10 16-14 22-6s12 6 18-4 12-6 16 2" fill="none" stroke="#2b2d42" stroke-width="2.5" stroke-linecap="round" />
+      <g transform="translate(222 36) rotate(35)"><rect x="-6" y="0" width="12" height="56" rx="3" fill="#0a57d6" /><path d="M-6 56l6 14 6-14z" fill="#ffd8a8" /><rect x="-6" y="-6" width="12" height="10" rx="3" fill="#ff7a45" /></g>
+    </>
+  )}
+  {kind === 'mockup' && (
+    <>
+      <defs><linearGradient id="mkg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08cabf" /><stop offset="1" stop-color="#0a57d6" /></linearGradient></defs>
+      <rect x="28" y="28" width="164" height="104" rx="10" fill="#2b2d42" /><rect x="36" y="36" width="148" height="88" rx="4" fill="url(#mkg)" />
+      <rect x="56" y="62" width="70" height="10" rx="5" fill="#fff" /><rect x="56" y="80" width="46" height="7" rx="3.5" fill="#fff" opacity=".7" />
+      <path d="M14 132h192l-10 12H24z" fill="#9aa3b5" />
+      <rect x="198" y="52" width="58" height="104" rx="12" fill="#2b2d42" /><rect x="203" y="60" width="48" height="88" rx="6" fill="#ff7a45" />
+      <circle cx="227" cy="92" r="12" fill="#ffd23f" /><rect x="211" y="116" width="32" height="6" rx="3" fill="#fff" />
+    </>
+  )}
+  {kind === 'photo' && (
+    <>
+      <defs><linearGradient id="phg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ec5ff" /><stop offset="1" stop-color="#ffd8a8" /></linearGradient><clipPath id="phc"><rect x="34" y="22" width="150" height="124" rx="14" /></clipPath></defs>
+      <g clip-path="url(#phc)"><rect x="34" y="22" width="150" height="124" fill="url(#phg)" /><circle cx="140" cy="58" r="14" fill="#fff6c2" /><path d="M34 146l46-58 34 36 22-20 48 42z" fill="#2f9e74" /><rect x="34" y="22" width="75" height="124" fill="#fff" opacity=".3" /></g>
+      <path d="M109 22v124" stroke="#fff" stroke-width="3" stroke-dasharray="5 5" />
+      <rect x="198" y="30" width="56" height="108" rx="12" fill="#fff" />
+      {[0, 1, 2, 3].map((i) => <><rect x="208" y={46 + i * 24} width="36" height="5" rx="2.5" fill="#e7e9f2" /><circle cx={214 + ((i * 11) % 26)} cy={48.5 + i * 24} r="5" fill={['#0a57d6', '#ff7a45', '#08cabf', '#8b5cf6'][i]} /></>)}
+    </>
+  )}
+</svg>

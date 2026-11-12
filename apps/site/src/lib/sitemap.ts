@@ -1,19 +1,15 @@
 import { ROUTES, type Section } from '../data/routes';
-import { localePath, LANGS } from './i18n';
 import { abs } from './seo';
 
 const today = new Date().toISOString().slice(0, 10);
 const xml = (body: string) => new Response(`<?xml version="1.0" encoding="UTF-8"?>\n${body}\n`, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
 
-/** Section sitemap with both languages and reciprocal xhtml:link hreflang entries. */
+/** Section sitemap (English only since WP15: no hreflang alternates). */
 export function sectionSitemap(section: Section): Response {
-  const urls = ROUTES.filter((r) => r.section === section).flatMap((r) =>
-    LANGS.map((lang) => {
-      const alts = LANGS.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${abs(localePath(l, r.path))}"/>`).join('\n');
-      return `  <url>\n    <loc>${abs(localePath(lang, r.path))}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${r.changefreq}</changefreq>\n    <priority>${r.priority.toFixed(1)}</priority>\n${alts}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${abs(r.path)}"/>\n  </url>`;
-    }),
+  const urls = ROUTES.filter((r) => r.section === section).map((r) =>
+    `  <url>\n    <loc>${abs(r.path)}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${r.changefreq}</changefreq>\n    <priority>${r.priority.toFixed(1)}</priority>\n  </url>`,
   );
-  return xml(`<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>`);
+  return xml(`<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>`);
 }
 
 export function sitemapIndex(sections: Section[]): Response {

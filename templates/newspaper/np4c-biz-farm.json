@@ -1,0 +1,1790 @@
+{
+ "id": "np4c-biz-farm",
+ "title": {
+  "en": "Farming and agriculture newspaper"
+ },
+ "category": "newspaper",
+ "size": {
+  "w": 3300,
+  "h": 5100,
+  "presetId": "newspaper"
+ },
+ "tags": [
+  "newspaper",
+  "front-page",
+  "print",
+  "fictional-news",
+  "editorial",
+  "topic:news",
+  "topic:nature",
+  "topic:food",
+  "farming-news",
+  "agriculture",
+  "rural",
+  "markets",
+  "green",
+  "gold",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-serif-display",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#064e3b",
+  "#fffbeb",
+  "#f5c451",
+  "#34d399",
+  "#bfe9d6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "np4c-biz-farm",
+  "name": "Farming and agriculture newspaper",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3300,
+   "h": 5100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "newspaper"
+  },
+  "pages": [
+   {
+    "id": "np4c-biz-farm-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fbeee4"
+    },
+    "objects": [
+     {
+      "id": "np4c-biz-farm-0",
+      "type": "text",
+      "name": "Nameplate",
+      "x": 165,
+      "y": 132,
+      "w": 2079,
+      "h": 275.94,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Farm Gazette"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 262.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1",
+      "type": "text",
+      "name": "Date",
+      "x": 2244,
+      "y": 217.8,
+      "w": 891,
+      "h": 69.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thursday 9 September 2027"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 46.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-2",
+      "type": "text",
+      "name": "Price",
+      "x": 2244,
+      "y": 306.9,
+      "w": 891,
+      "h": 69.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$2.50"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 46.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-3",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 165,
+      "y": 511.5,
+      "w": 2970,
+      "h": 9.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-4",
+      "type": "text",
+      "name": "Market",
+      "x": 184.8,
+      "y": 547.8,
+      "w": 554.4,
+      "h": 54.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wheat /t"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-5",
+      "type": "text",
+      "name": "Market value",
+      "x": 184.8,
+      "y": 607.2,
+      "w": 326.7,
+      "h": 55.44,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "212"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 52.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-6",
+      "type": "text",
+      "name": "Market change",
+      "x": 462,
+      "y": 613.8,
+      "w": 270.6,
+      "h": 61.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "▲ +0.8%"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 41.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0a6b36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-7",
+      "type": "text",
+      "name": "Market",
+      "x": 778.8,
+      "y": 547.8,
+      "w": 554.4,
+      "h": 54.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Barley /t"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-8",
+      "type": "text",
+      "name": "Market value",
+      "x": 778.8,
+      "y": 607.2,
+      "w": 326.7,
+      "h": 55.44,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "188"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 52.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-9",
+      "type": "text",
+      "name": "Market change",
+      "x": 1056,
+      "y": 613.8,
+      "w": 270.6,
+      "h": 61.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "▼ −0.4%"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 41.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a61b1b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-a",
+      "type": "shape",
+      "name": "Market rule",
+      "shape": "rect",
+      "x": 759,
+      "y": 547.8,
+      "w": 1.98,
+      "h": 125.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14104d"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-b",
+      "type": "text",
+      "name": "Market",
+      "x": 1372.8,
+      "y": 547.8,
+      "w": 554.4,
+      "h": 54.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Milk /l"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-c",
+      "type": "text",
+      "name": "Market value",
+      "x": 1372.8,
+      "y": 607.2,
+      "w": 326.7,
+      "h": 55.44,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "0.41"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 52.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-d",
+      "type": "text",
+      "name": "Market change",
+      "x": 1650,
+      "y": 613.8,
+      "w": 270.6,
+      "h": 61.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "▲ +1.0%"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 41.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0a6b36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-e",
+      "type": "shape",
+      "name": "Market rule",
+      "shape": "rect",
+      "x": 1353,
+      "y": 547.8,
+      "w": 1.98,
+      "h": 125.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14104d"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-f",
+      "type": "text",
+      "name": "Market",
+      "x": 1966.8,
+      "y": 547.8,
+      "w": 554.4,
+      "h": 54.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Apples /kg"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-g",
+      "type": "text",
+      "name": "Market value",
+      "x": 1966.8,
+      "y": 607.2,
+      "w": 326.7,
+      "h": 55.44,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1.10"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 52.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-h",
+      "type": "text",
+      "name": "Market change",
+      "x": 2244,
+      "y": 613.8,
+      "w": 270.6,
+      "h": 61.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "▲ +2.2%"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 41.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0a6b36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-i",
+      "type": "shape",
+      "name": "Market rule",
+      "shape": "rect",
+      "x": 1947,
+      "y": 547.8,
+      "w": 1.98,
+      "h": 125.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14104d"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-j",
+      "type": "text",
+      "name": "Market",
+      "x": 2560.8,
+      "y": 547.8,
+      "w": 554.4,
+      "h": 54.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wool /kg"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-k",
+      "type": "text",
+      "name": "Market value",
+      "x": 2560.8,
+      "y": 607.2,
+      "w": 326.7,
+      "h": 55.44,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3.20"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 52.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-l",
+      "type": "text",
+      "name": "Market change",
+      "x": 2838,
+      "y": 613.8,
+      "w": 270.6,
+      "h": 61.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "▼ −1.5%"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 41.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a61b1b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-m",
+      "type": "shape",
+      "name": "Market rule",
+      "shape": "rect",
+      "x": 2541,
+      "y": 547.8,
+      "w": 1.98,
+      "h": 125.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14104d"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-n",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 165,
+      "y": 709.5,
+      "w": 2970,
+      "h": 3.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-o",
+      "type": "text",
+      "name": "Lead headline",
+      "x": 165,
+      "y": 792,
+      "w": 1960.2,
+      "h": 582.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dry summer brings an early, smaller but better harvest"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 184.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-p",
+      "type": "text",
+      "name": "Standfirst",
+      "x": 165,
+      "y": 1407.12,
+      "w": 1960.2,
+      "h": 198,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Grain quality is high across the county, though yields are down about a tenth"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 66,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-q",
+      "type": "image",
+      "name": "Photo: tea",
+      "asset": "tea-05",
+      "x": 165,
+      "y": 1657.92,
+      "w": 1960.2,
+      "h": 1386,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 27,
+       "w": 1280,
+       "h": 905
+      },
+      "filters": {
+       "saturation": -0.3
+      }
+     },
+     {
+      "id": "np4c-biz-farm-r",
+      "type": "text",
+      "name": "Caption",
+      "x": 165,
+      "y": 3063.72,
+      "w": 1960.2,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Harvest under way in the valley fields. (Sample photo)"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.7,
+      "weight": 400,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-s",
+      "type": "text",
+      "name": "Article text",
+      "x": 165,
+      "y": 3161.97,
+      "w": 618.2,
+      "h": 365.51,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Combines were working in the valley fields a fortnight earlier than usual this year after a long, dry summer. Farmers say yields are about ten per cent lower"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-t",
+      "type": "text",
+      "name": "Article text",
+      "x": 836,
+      "y": 3161.97,
+      "w": 618.2,
+      "h": 365.51,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "than last year, but the grain is of very high quality.\nFruit growers had a better season, with apples and plums both above average. Many farm shops"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-u",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 809.6,
+      "y": 3161.97,
+      "w": 2.15,
+      "h": 816.03,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14104d"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-v",
+      "type": "text",
+      "name": "Article text",
+      "x": 1507,
+      "y": 3161.97,
+      "w": 618.2,
+      "h": 426.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "report record sales of local produce.\nThe farmers’ union urged members to plan for drier summers by storing winter rain and choosing hardier crop varieties."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-w",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 1480.6,
+      "y": 3161.97,
+      "w": 2.15,
+      "h": 816.03,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14104d"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-x",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 2164.8,
+      "y": 792,
+      "w": 2.64,
+      "h": 4143,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a141066"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-y",
+      "type": "text",
+      "name": "Chart title",
+      "x": 2204.4,
+      "y": 792,
+      "w": 930.6,
+      "h": 55.44,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Harvest by crop (thousand t)"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 52.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a6228"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-z",
+      "type": "text",
+      "name": "Chart label",
+      "x": 2204.4,
+      "y": 891,
+      "w": 558.36,
+      "h": 54.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wheat"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-10",
+      "type": "text",
+      "name": "Chart value",
+      "x": 2762.76,
+      "y": 891,
+      "w": 372.24,
+      "h": 38.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "84"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 36.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-11",
+      "type": "shape",
+      "name": "Bar track",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 953.7,
+      "w": 930.6,
+      "h": 29.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14101a"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-12",
+      "type": "shape",
+      "name": "Bar",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 953.7,
+      "w": 930.6,
+      "h": 29.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-13",
+      "type": "text",
+      "name": "Chart label",
+      "x": 2204.4,
+      "y": 1036.2,
+      "w": 558.36,
+      "h": 54.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Barley"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-14",
+      "type": "text",
+      "name": "Chart value",
+      "x": 2762.76,
+      "y": 1036.2,
+      "w": 372.24,
+      "h": 38.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "52"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 36.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-15",
+      "type": "shape",
+      "name": "Bar track",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 1098.9,
+      "w": 930.6,
+      "h": 29.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14101a"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-16",
+      "type": "shape",
+      "name": "Bar",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 1098.9,
+      "w": 576.09,
+      "h": 29.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-17",
+      "type": "text",
+      "name": "Chart label",
+      "x": 2204.4,
+      "y": 1181.4,
+      "w": 558.36,
+      "h": 54.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Oats"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-18",
+      "type": "text",
+      "name": "Chart value",
+      "x": 2762.76,
+      "y": 1181.4,
+      "w": 372.24,
+      "h": 38.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "31"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 36.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-19",
+      "type": "shape",
+      "name": "Bar track",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 1244.1,
+      "w": 930.6,
+      "h": 29.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14101a"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-1a",
+      "type": "shape",
+      "name": "Bar",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 1244.1,
+      "w": 343.44,
+      "h": 29.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-1b",
+      "type": "text",
+      "name": "Chart label",
+      "x": 2204.4,
+      "y": 1326.6,
+      "w": 558.36,
+      "h": 54.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Apples"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1c",
+      "type": "text",
+      "name": "Chart value",
+      "x": 2762.76,
+      "y": 1326.6,
+      "w": 372.24,
+      "h": 38.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "18"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 36.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1d",
+      "type": "shape",
+      "name": "Bar track",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 1389.3,
+      "w": 930.6,
+      "h": 29.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14101a"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-1e",
+      "type": "shape",
+      "name": "Bar",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 1389.3,
+      "w": 199.41,
+      "h": 29.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-1f",
+      "type": "text",
+      "name": "Chart note",
+      "x": 2204.4,
+      "y": 1471.8,
+      "w": 930.6,
+      "h": 49.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sample data"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33,
+      "weight": 400,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1g",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 1584,
+      "w": 930.6,
+      "h": 3.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-1h",
+      "type": "text",
+      "name": "Section",
+      "x": 2204.4,
+      "y": 1636.8,
+      "w": 930.6,
+      "h": 54.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "LIVESTOCK"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a6228"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1i",
+      "type": "text",
+      "name": "Headline",
+      "x": 2204.4,
+      "y": 1708.71,
+      "w": 930.6,
+      "h": 76.23,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Autumn sheep sales begin"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 72.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1j",
+      "type": "text",
+      "name": "Article text",
+      "x": 2204.4,
+      "y": 1810.68,
+      "w": 930.6,
+      "h": 60.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Prices steady at the first market of the season."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1k",
+      "type": "shape",
+      "name": "Story rule",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 1924.4,
+      "w": 930.6,
+      "h": 3.3,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a141066"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-1l",
+      "type": "text",
+      "name": "Section",
+      "x": 2204.4,
+      "y": 1977.2,
+      "w": 930.6,
+      "h": 54.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "WATER"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a6228"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1m",
+      "type": "text",
+      "name": "Headline",
+      "x": 2204.4,
+      "y": 2049.11,
+      "w": 930.6,
+      "h": 76.23,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Farmers build winter ponds"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 72.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1n",
+      "type": "text",
+      "name": "Article text",
+      "x": 2204.4,
+      "y": 2151.08,
+      "w": 930.6,
+      "h": 60.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Storing rain for dry summers ahead."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1o",
+      "type": "shape",
+      "name": "Story rule",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 2264.8,
+      "w": 930.6,
+      "h": 3.3,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a141066"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-1p",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 165,
+      "y": 3997.8,
+      "w": 1960.2,
+      "h": 9.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      }
+     },
+     {
+      "id": "np4c-biz-farm-1q",
+      "type": "text",
+      "name": "Section",
+      "x": 165,
+      "y": 4044,
+      "w": 953.7,
+      "h": 54.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "MACHINERY"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a6228"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1r",
+      "type": "text",
+      "name": "Headline",
+      "x": 165,
+      "y": 4115.91,
+      "w": 953.7,
+      "h": 76.23,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Electric tractor on show"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 72.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1s",
+      "type": "text",
+      "name": "Article text",
+      "x": 165,
+      "y": 4217.88,
+      "w": 446.82,
+      "h": 60.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Visitors try it at"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1t",
+      "type": "text",
+      "name": "Article text",
+      "x": 671.88,
+      "y": 4217.88,
+      "w": 446.82,
+      "h": 60.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "the county fair."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1u",
+      "type": "text",
+      "name": "Section",
+      "x": 1171.5,
+      "y": 4044,
+      "w": 953.7,
+      "h": 54.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SHOPS"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a6228"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1v",
+      "type": "text",
+      "name": "Headline",
+      "x": 1171.5,
+      "y": 4115.91,
+      "w": 953.7,
+      "h": 152.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Farm shops have record summer"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 72.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1w",
+      "type": "text",
+      "name": "Article text",
+      "x": 1171.5,
+      "y": 4294.11,
+      "w": 446.82,
+      "h": 60.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Customers buy local"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1x",
+      "type": "text",
+      "name": "Article text",
+      "x": 1678.38,
+      "y": 4294.11,
+      "w": 446.82,
+      "h": 60.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "and seasonal."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-farm-1y",
+      "type": "text",
+      "name": "Pull quote",
+      "x": 2204.4,
+      "y": 4024.2,
+      "w": 930.6,
+      "h": 176.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "“We do not control the weather, but we can prepare for it.”\n— Farmers’ union chair (fictional)"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 56.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a6228"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "tea-05": {
+    "id": "tea-05",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/tea-05.webp",
+    "name": "tea-05"
+   }
+  },
+  "meta": {
+   "templateId": "np4c-biz-farm",
+   "locale": "en",
+   "tags": [
+    "newspaper",
+    "front-page",
+    "print",
+    "fictional-news",
+    "editorial",
+    "topic:news",
+    "topic:nature",
+    "topic:food",
+    "farming-news",
+    "agriculture",
+    "rural",
+    "markets",
+    "green",
+    "gold",
+    "english"
+   ]
+  }
+ }
+}

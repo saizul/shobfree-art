@@ -1,0 +1,911 @@
+{
+ "id": "fl4b-packages-trek",
+ "title": {
+  "en": "Trekking packages flyer",
+  "bn": "ট্রেকিং প্যাকেজ ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 1748,
+  "h": 2480,
+  "presetId": "a5"
+ },
+ "tags": [
+  "topic:travel",
+  "flyer",
+  "trekking",
+  "mountain",
+  "topic:nature"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl4b-packages-trek",
+  "name": "Trekking packages flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1748,
+   "h": 2480,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a5"
+  },
+  "pages": [
+   {
+    "id": "fl4b-packages-trek-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b3b2e"
+    },
+    "objects": [
+     {
+      "id": "fl4b-packages-trek-0",
+      "type": "image",
+      "name": "Photo: mountain",
+      "asset": "mountain-01",
+      "x": 0,
+      "y": 0,
+      "w": 1748,
+      "h": 992,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 77,
+       "w": 1600,
+       "h": 908
+      }
+     },
+     {
+      "id": "fl4b-packages-trek-1",
+      "type": "shape",
+      "name": "Header tint",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1748,
+      "h": 992,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b12204d"
+      }
+     },
+     {
+      "id": "fl4b-packages-trek-2",
+      "type": "shape",
+      "name": "Header scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 297.6,
+      "w": 1748,
+      "h": 694.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#0b122033"
+        },
+        {
+         "o": 0.55,
+         "c": "#0b1220d1"
+        },
+        {
+         "o": 1,
+         "c": "#0b1220f5"
+        }
+       ]
+      }
+     },
+     {
+      "id": "fl4b-packages-trek-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 198.4,
+      "y": 122.36,
+      "w": 394,
+      "h": 65.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Peak & Path"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 52.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-4",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 122.36,
+      "y": 131.51,
+      "w": 47.2,
+      "h": 47.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2a9d8f"
+      }
+     },
+     {
+      "id": "fl4b-packages-trek-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 122.36,
+      "y": 458.04,
+      "w": 1503.28,
+      "h": 65.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Guided treks"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 52.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 122.36,
+      "y": 548.01,
+      "w": 1503.28,
+      "h": 356.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Walk the high trails"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 174.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-7",
+      "type": "shape",
+      "name": "Package card",
+      "shape": "rect",
+      "x": 122.36,
+      "y": 957.04,
+      "w": 466.13,
+      "h": 524.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "radius": 43.7,
+      "shadow": {
+       "c": "#00000024",
+       "x": 0,
+       "y": 13.984000000000002,
+       "blur": 52.44
+      }
+     },
+     {
+      "id": "fl4b-packages-trek-8",
+      "type": "text",
+      "name": "Package",
+      "x": 166.06,
+      "y": 1077.54,
+      "w": 378.73,
+      "h": 60.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lakes loop"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 59.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-9",
+      "type": "text",
+      "name": "Nights",
+      "x": 166.06,
+      "y": 1155.61,
+      "w": 378.73,
+      "h": 63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3 days"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-a",
+      "type": "text",
+      "name": "Package price",
+      "x": 166.06,
+      "y": 1236.09,
+      "w": 378.73,
+      "h": 124.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$540"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 122.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-b",
+      "type": "shape",
+      "name": "Package card",
+      "shape": "rect",
+      "x": 640.93,
+      "y": 957.04,
+      "w": 466.13,
+      "h": 524.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "radius": 43.7,
+      "shadow": {
+       "c": "#00000024",
+       "x": 0,
+       "y": 13.984000000000002,
+       "blur": 52.44
+      }
+     },
+     {
+      "id": "fl4b-packages-trek-c",
+      "type": "text",
+      "name": "Package",
+      "x": 684.63,
+      "y": 1077.54,
+      "w": 378.73,
+      "h": 60.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ridge route"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 59.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-d",
+      "type": "text",
+      "name": "Nights",
+      "x": 684.63,
+      "y": 1155.61,
+      "w": 378.73,
+      "h": 63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5 days"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-e",
+      "type": "text",
+      "name": "Package price",
+      "x": 684.63,
+      "y": 1236.09,
+      "w": 378.73,
+      "h": 124.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$980"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 122.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-f",
+      "type": "shape",
+      "name": "Package card",
+      "shape": "rect",
+      "x": 1159.51,
+      "y": 957.04,
+      "w": 466.13,
+      "h": 524.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "radius": 43.7,
+      "shadow": {
+       "c": "#00000024",
+       "x": 0,
+       "y": 13.984000000000002,
+       "blur": 52.44
+      }
+     },
+     {
+      "id": "fl4b-packages-trek-g",
+      "type": "text",
+      "name": "Package",
+      "x": 1203.21,
+      "y": 1049.74,
+      "w": 378.73,
+      "h": 121.18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Grand traverse"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 59.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-h",
+      "type": "text",
+      "name": "Nights",
+      "x": 1203.21,
+      "y": 1188.41,
+      "w": 378.73,
+      "h": 63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9 days"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-i",
+      "type": "text",
+      "name": "Package price",
+      "x": 1203.21,
+      "y": 1268.89,
+      "w": 378.73,
+      "h": 119.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1,640"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 117.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-j",
+      "type": "text",
+      "name": "List title",
+      "x": 122.36,
+      "y": 1586.32,
+      "w": 1503.28,
+      "h": 61.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Every package includes"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 48.9,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-k",
+      "type": "icon",
+      "name": "Check",
+      "icon": "lucide:circle-check",
+      "x": 122.36,
+      "y": 1694.7,
+      "w": 59.43,
+      "h": 59.43,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "fl4b-packages-trek-l",
+      "type": "text",
+      "name": "Included",
+      "x": 209.76,
+      "y": 1691.2,
+      "w": 629.28,
+      "h": 76.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Certified guide"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 50.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-m",
+      "type": "icon",
+      "name": "Check",
+      "icon": "lucide:circle-check",
+      "x": 122.36,
+      "y": 1806.57,
+      "w": 59.43,
+      "h": 59.43,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "fl4b-packages-trek-n",
+      "type": "text",
+      "name": "Included",
+      "x": 209.76,
+      "y": 1803.07,
+      "w": 629.28,
+      "h": 76.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mountain huts"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 50.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-o",
+      "type": "icon",
+      "name": "Check",
+      "icon": "lucide:circle-check",
+      "x": 122.36,
+      "y": 1918.44,
+      "w": 59.43,
+      "h": 59.43,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "fl4b-packages-trek-p",
+      "type": "text",
+      "name": "Included",
+      "x": 209.76,
+      "y": 1914.94,
+      "w": 629.28,
+      "h": 76.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "All meals on trail"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 50.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-q",
+      "type": "icon",
+      "name": "Check",
+      "icon": "lucide:circle-check",
+      "x": 908.96,
+      "y": 1694.7,
+      "w": 59.43,
+      "h": 59.43,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "fl4b-packages-trek-r",
+      "type": "text",
+      "name": "Included",
+      "x": 996.36,
+      "y": 1691.2,
+      "w": 629.28,
+      "h": 76.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Luggage transfer"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 50.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-s",
+      "type": "icon",
+      "name": "Check",
+      "icon": "lucide:circle-check",
+      "x": 908.96,
+      "y": 1806.57,
+      "w": 59.43,
+      "h": 59.43,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "fl4b-packages-trek-t",
+      "type": "text",
+      "name": "Included",
+      "x": 996.36,
+      "y": 1803.07,
+      "w": 629.28,
+      "h": 76.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Permits"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 50.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-u",
+      "type": "icon",
+      "name": "Check",
+      "icon": "lucide:circle-check",
+      "x": 908.96,
+      "y": 1918.44,
+      "w": 59.43,
+      "h": 59.43,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "fl4b-packages-trek-v",
+      "type": "text",
+      "name": "Included",
+      "x": 996.36,
+      "y": 1914.94,
+      "w": 629.28,
+      "h": 76.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rescue insurance"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 50.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-w",
+      "type": "shape",
+      "name": "Footer band",
+      "shape": "rect",
+      "x": 0,
+      "y": 2252.76,
+      "w": 1748,
+      "h": 227.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      }
+     },
+     {
+      "id": "fl4b-packages-trek-x",
+      "type": "text",
+      "name": "Note",
+      "x": 122.36,
+      "y": 2298.28,
+      "w": 874,
+      "h": 136.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Moderate fitness needed. Groups of 4 to 10."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 45.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-packages-trek-y",
+      "type": "text",
+      "name": "Contact",
+      "x": 961.4,
+      "y": 2316.5,
+      "w": 664.24,
+      "h": 99.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0157\npeakandpath.example"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 48.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "mountain-01": {
+    "id": "mountain-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1063,
+    "url": "/templates/assets/mountain-01.webp",
+    "name": "mountain-01"
+   }
+  },
+  "meta": {
+   "templateId": "fl4b-packages-trek",
+   "locale": "en",
+   "tags": [
+    "topic:travel",
+    "flyer",
+    "trekking",
+    "mountain",
+    "topic:nature"
+   ]
+  }
+ }
+}

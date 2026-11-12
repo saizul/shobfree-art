@@ -1,0 +1,471 @@
+{
+ "id": "vid-list-menu-bn",
+ "title": {
+  "en": "Restaurant menu video",
+  "bn": "রেস্টুরেন্ট মেনু ভিডিও"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "menu",
+  "restaurant",
+  "food",
+  "list",
+  "animated",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri",
+  "baloo-da-2"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-list-menu-bn",
+  "name": "Restaurant menu video",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vid-list-menu-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fff1ec"
+      },
+      {
+       "o": 1,
+       "c": "#ffe2d6"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vid-list-menu-bn-0",
+      "type": "shape",
+      "name": "Top bar",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 129.6,
+      "h": 12.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "radius": 6.48,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vid-list-menu-bn-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 226.96,
+      "w": 1768.8,
+      "h": 53.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আজকের মেনু"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 35.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "vid-list-menu-bn-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 307.36,
+      "w": 1768.8,
+      "h": 93.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "দুপুরের খাবার"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 81,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "vid-list-menu-bn-3",
+      "type": "shape",
+      "name": "Item 1 dot",
+      "shape": "ellipse",
+      "x": 75.6,
+      "y": 469.64,
+      "w": 34.56,
+      "h": 34.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vid-list-menu-bn-4",
+      "type": "text",
+      "name": "Item 1",
+      "x": 135,
+      "y": 454.52,
+      "w": 1709.4,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "কাচ্চি বিরিয়ানি — ৳৩২০"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 43.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vid-list-menu-bn-5",
+      "type": "shape",
+      "name": "Item 2 dot",
+      "shape": "ellipse",
+      "x": 75.6,
+      "y": 562.52,
+      "w": 34.56,
+      "h": 34.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "vid-list-menu-bn-6",
+      "type": "text",
+      "name": "Item 2",
+      "x": 135,
+      "y": 547.4,
+      "w": 1709.4,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মোরগ পোলাও — ৳২৮০"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 43.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "vid-list-menu-bn-7",
+      "type": "shape",
+      "name": "Item 3 dot",
+      "shape": "ellipse",
+      "x": 75.6,
+      "y": 655.4,
+      "w": 34.56,
+      "h": 34.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1220
+       }
+      }
+     },
+     {
+      "id": "vid-list-menu-bn-8",
+      "type": "text",
+      "name": "Item 3",
+      "x": 135,
+      "y": 640.28,
+      "w": 1709.4,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বোরহানি — ৳৮০"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 43.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1220
+       }
+      }
+     },
+     {
+      "id": "vid-list-menu-bn-9",
+      "type": "shape",
+      "name": "Item 4 dot",
+      "shape": "ellipse",
+      "x": 75.6,
+      "y": 748.28,
+      "w": 34.56,
+      "h": 34.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1480
+       }
+      }
+     },
+     {
+      "id": "vid-list-menu-bn-a",
+      "type": "text",
+      "name": "Item 4",
+      "x": 135,
+      "y": 733.16,
+      "w": 1709.4,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ফিরনি — ৳৬০"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 43.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1480
+       }
+      }
+     },
+     {
+      "id": "vid-list-menu-bn-b",
+      "type": "text",
+      "name": "Note",
+      "x": 75.6,
+      "y": 826.04,
+      "w": 1768.8,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "হোম ডেলিভারি: 01700-000731"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1940
+       }
+      }
+     },
+     {
+      "id": "vid-list-menu-bn-c",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 972,
+      "w": 1768.8,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নবাবী রান্নাঘর"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 30.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "durationMs": 6100
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-list-menu-bn",
+   "locale": "bn",
+   "tags": [
+    "menu",
+    "restaurant",
+    "food",
+    "list",
+    "animated",
+    "bangla"
+   ]
+  }
+ }
+}

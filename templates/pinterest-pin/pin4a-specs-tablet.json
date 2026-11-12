@@ -1,0 +1,694 @@
+{
+ "id": "pin4a-specs-tablet",
+ "title": {
+  "en": "Tablet for students pin",
+  "bn": "শিক্ষার্থীদের ট্যাবলেট পিন"
+ },
+ "category": "pinterest-pin",
+ "size": {
+  "w": 1000,
+  "h": 1500,
+  "presetId": "pinterest"
+ },
+ "tags": [
+  "topic:technology",
+  "tech",
+  "english",
+  "tablet",
+  "students",
+  "topic:education"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pin4a-specs-tablet",
+  "name": "Tablet for students pin",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1000,
+   "h": 1500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "pinterest"
+  },
+  "pages": [
+   {
+    "id": "pin4a-specs-tablet-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f7f3ec"
+      },
+      {
+       "o": 1,
+       "c": "#efe7da"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "pin4a-specs-tablet-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 65,
+      "y": 65,
+      "w": 870,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Back to school"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4a-specs-tablet-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 65,
+      "y": 121,
+      "w": 870,
+      "h": 82.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The note-taking tablet"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 78.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4a-specs-tablet-2",
+      "type": "text",
+      "name": "Subheading",
+      "x": 65,
+      "y": 229.32,
+      "w": 870,
+      "h": 50.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Light, tough and ready for every class."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4a-specs-tablet-3",
+      "type": "shape",
+      "name": "Glow",
+      "shape": "ellipse",
+      "x": -58.11,
+      "y": 500.23,
+      "w": 694.26,
+      "h": 694.26,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c24"
+      }
+     },
+     {
+      "id": "pin4a-specs-tablet-4",
+      "type": "shape",
+      "name": "Phone body",
+      "shape": "path",
+      "x": 82.4,
+      "y": 434.11,
+      "w": 413.25,
+      "h": 826.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181f"
+      },
+      "d": "M355.4 0L370.4 2L384.3 7.8L396.3 16.9L405.5 28.9L411.3 42.9L413.3 57.9L413.3 768.6L411.3 783.6L405.5 797.6L396.3 809.6L384.3 818.7L370.4 824.5L355.4 826.5L57.9 826.5L42.9 824.5L28.9 818.7L16.9 809.6L7.8 797.6L2 783.6L0 768.6L0 57.9L2 42.9L7.8 28.9L16.9 16.9L28.9 7.8L42.9 2L57.9 0Z",
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 10,
+       "blur": 40
+      }
+     },
+     {
+      "id": "pin4a-specs-tablet-5",
+      "type": "shape",
+      "name": "Phone screen",
+      "shape": "rect",
+      "x": 103.06,
+      "y": 456.84,
+      "w": 371.93,
+      "h": 781.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 165,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#652407"
+        },
+        {
+         "o": 1,
+         "c": "#6d5723"
+        }
+       ]
+      },
+      "radius": 41.325
+     },
+     {
+      "id": "pin4a-specs-tablet-6",
+      "type": "shape",
+      "name": "Phone notch",
+      "shape": "path",
+      "x": 82.4,
+      "y": 434.11,
+      "w": 413.25,
+      "h": 826.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181f"
+      },
+      "d": "M255.2 33.1L257.6 33.4L259.8 34.3L261.8 35.8L263.2 37.7L264.2 40L264.5 42.4L264.5 42.4L264.2 44.8L263.2 47L261.8 48.9L259.8 50.4L257.6 51.3L255.2 51.7L158.1 51.7L155.7 51.3L153.4 50.4L151.5 48.9L150 47L149.1 44.8L148.8 42.4L148.8 42.4L149.1 40L150 37.7L151.5 35.8L153.4 34.3L155.7 33.4L158.1 33.1Z"
+     },
+     {
+      "id": "pin4a-specs-tablet-7",
+      "type": "text",
+      "name": "Lock clock",
+      "x": 103.06,
+      "y": 597.43,
+      "w": 371.93,
+      "h": 86.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9:41"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 82.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4a-specs-tablet-8",
+      "type": "shape",
+      "name": "Spec icon tile",
+      "shape": "rect",
+      "x": 555.65,
+      "y": 492.42,
+      "w": 90,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 25.200000000000003
+     },
+     {
+      "id": "pin4a-specs-tablet-9",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:battery-full",
+      "x": 573.65,
+      "y": 510.42,
+      "w": 54,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "pin4a-specs-tablet-a",
+      "type": "text",
+      "name": "Spec value",
+      "x": 675.65,
+      "y": 484.1975,
+      "w": 259.35,
+      "h": 58.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12 h"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 56,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4a-specs-tablet-b",
+      "type": "text",
+      "name": "Spec label",
+      "x": 675.65,
+      "y": 546.9975,
+      "w": 259.35,
+      "h": 43.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Battery"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 29.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4a-specs-tablet-c",
+      "type": "shape",
+      "name": "Spec icon tile",
+      "shape": "rect",
+      "x": 555.65,
+      "y": 699.05,
+      "w": 90,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 25.200000000000003
+     },
+     {
+      "id": "pin4a-specs-tablet-d",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:feather",
+      "x": 573.65,
+      "y": 717.05,
+      "w": 54,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "pin4a-specs-tablet-e",
+      "type": "text",
+      "name": "Spec value",
+      "x": 675.65,
+      "y": 690.8225,
+      "w": 259.35,
+      "h": 58.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "480 g"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 56,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4a-specs-tablet-f",
+      "type": "text",
+      "name": "Spec label",
+      "x": 675.65,
+      "y": 753.6225,
+      "w": 259.35,
+      "h": 43.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weight"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 29.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4a-specs-tablet-g",
+      "type": "shape",
+      "name": "Spec icon tile",
+      "shape": "rect",
+      "x": 555.65,
+      "y": 905.67,
+      "w": 90,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 25.200000000000003
+     },
+     {
+      "id": "pin4a-specs-tablet-h",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:pen-tool",
+      "x": 573.65,
+      "y": 923.67,
+      "w": 54,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "pin4a-specs-tablet-i",
+      "type": "text",
+      "name": "Spec value",
+      "x": 675.65,
+      "y": 897.4475,
+      "w": 259.35,
+      "h": 58.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stylus"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 56,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4a-specs-tablet-j",
+      "type": "text",
+      "name": "Spec label",
+      "x": 675.65,
+      "y": 960.2475,
+      "w": 259.35,
+      "h": 43.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Included in the box"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 29.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4a-specs-tablet-k",
+      "type": "shape",
+      "name": "Spec icon tile",
+      "shape": "rect",
+      "x": 555.65,
+      "y": 1112.3,
+      "w": 90,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 25.200000000000003
+     },
+     {
+      "id": "pin4a-specs-tablet-l",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:database",
+      "x": 573.65,
+      "y": 1130.3,
+      "w": 54,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "pin4a-specs-tablet-m",
+      "type": "text",
+      "name": "Spec value",
+      "x": 675.65,
+      "y": 1104.0725000000002,
+      "w": 259.35,
+      "h": 58.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "64 GB"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 56,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4a-specs-tablet-n",
+      "type": "text",
+      "name": "Spec label",
+      "x": 675.65,
+      "y": 1166.8725000000002,
+      "w": 259.35,
+      "h": 43.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Storage"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 29.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4a-specs-tablet-o",
+      "type": "text",
+      "name": "Brand",
+      "x": 112.5,
+      "y": 1428,
+      "w": 143,
+      "h": 37.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Leaf Tab"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4a-specs-tablet-p",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 65,
+      "y": 1430.5,
+      "w": 32.5,
+      "h": 32.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "d": "M16.3 0L21.1 11.4L32.5 16.3L21.1 21.1L16.3 32.5L11.4 21.1L0 16.3L11.4 11.4Z"
+     },
+     {
+      "id": "pin4a-specs-tablet-q",
+      "type": "text",
+      "name": "Handle",
+      "x": 517.4,
+      "y": 1428,
+      "w": 417.6,
+      "h": 37.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "leaftab.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "pin4a-specs-tablet",
+   "locale": "en",
+   "tags": [
+    "topic:technology",
+    "tech",
+    "english",
+    "tablet",
+    "students",
+    "topic:education"
+   ]
+  }
+ }
+}

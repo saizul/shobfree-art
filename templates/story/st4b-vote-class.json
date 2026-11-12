@@ -1,0 +1,535 @@
+{
+ "id": "st4b-vote-class",
+ "title": {
+  "en": "Workout poll story",
+  "bn": "ওয়ার্কআউট ভোট স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:fitness",
+  "story",
+  "poll",
+  "gym"
+ ],
+ "locale": "en",
+ "fonts": [
+  "source-sans-3",
+  "oswald"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-vote-class",
+  "name": "Workout poll story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-vote-class-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#a3e635"
+    },
+    "objects": [
+     {
+      "id": "st4b-vote-class-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 139.62,
+      "w": 950.4,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturday class"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-class-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 197.88,
+      "w": 950.4,
+      "h": 96.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weights or yoga?"
+       }
+      ],
+      "font": "oswald",
+      "size": 95,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-class-2",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 337.98,
+      "w": 950.4,
+      "h": 710.01,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3f3f46"
+      },
+      "radius": 43.2
+     },
+     {
+      "id": "st4b-vote-class-3",
+      "type": "image",
+      "name": "Photo: fitness",
+      "asset": "fitness-02",
+      "x": 64.8,
+      "y": 337.98,
+      "w": 950.4,
+      "h": 710.01,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 2,
+       "w": 1600,
+       "h": 1195
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st4b-vote-class-4",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 108,
+      "y": 875.19,
+      "w": 864,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272af2"
+      },
+      "radius": 27
+     },
+     {
+      "id": "st4b-vote-class-5",
+      "type": "shape",
+      "name": "Option disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 902.19,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "st4b-vote-class-6",
+      "type": "text",
+      "name": "Option letter",
+      "x": 129.6,
+      "y": 921.17,
+      "w": 86.4,
+      "h": 48.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "oswald",
+      "size": 47.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-class-7",
+      "type": "text",
+      "name": "Option",
+      "x": 237.6,
+      "y": 900.33,
+      "w": 712.8,
+      "h": 43.66,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Strength hour"
+       }
+      ],
+      "font": "oswald",
+      "size": 42.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-class-8",
+      "type": "text",
+      "name": "Option detail",
+      "x": 237.6,
+      "y": 948.31,
+      "w": 712.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Barbells and kettlebells"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-class-9",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1080.39,
+      "w": 950.4,
+      "h": 710.01,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3f3f46"
+      },
+      "radius": 43.2
+     },
+     {
+      "id": "st4b-vote-class-a",
+      "type": "image",
+      "name": "Photo: fitness",
+      "asset": "fitness-05",
+      "x": 64.8,
+      "y": 1080.39,
+      "w": 950.4,
+      "h": 710.01,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 265,
+       "y": 0,
+       "w": 1071,
+       "h": 800
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st4b-vote-class-b",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 108,
+      "y": 1617.6,
+      "w": 864,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272af2"
+      },
+      "radius": 27
+     },
+     {
+      "id": "st4b-vote-class-c",
+      "type": "shape",
+      "name": "Option disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 1644.6,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      }
+     },
+     {
+      "id": "st4b-vote-class-d",
+      "type": "text",
+      "name": "Option letter",
+      "x": 129.6,
+      "y": 1663.57,
+      "w": 86.4,
+      "h": 48.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "oswald",
+      "size": 47.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-class-e",
+      "type": "text",
+      "name": "Option",
+      "x": 237.6,
+      "y": 1642.73,
+      "w": 712.8,
+      "h": 43.66,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Slow flow yoga"
+       }
+      ],
+      "font": "oswald",
+      "size": 42.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-class-f",
+      "type": "text",
+      "name": "Option detail",
+      "x": 237.6,
+      "y": 1690.71,
+      "w": 712.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mobility and breath"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-class-g",
+      "type": "shape",
+      "name": "Or badge",
+      "shape": "ellipse",
+      "x": 469.8,
+      "y": 993.99,
+      "w": 140.4,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "stroke": {
+       "c": "#a3e635",
+       "w": 10.8
+      }
+     },
+     {
+      "id": "st4b-vote-class-h",
+      "type": "text",
+      "name": "Or",
+      "x": 486,
+      "y": 1039.97,
+      "w": 108,
+      "h": 48.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "or"
+       }
+      ],
+      "font": "oswald",
+      "size": 47.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-class-i",
+      "type": "text",
+      "name": "Brand",
+      "x": 402.92,
+      "y": 1828.2,
+      "w": 318,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Iron Harbor Gym"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-class-j",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 359.08,
+      "y": 1837.24,
+      "w": 27.22,
+      "h": 27.22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fitness-02": {
+    "id": "fitness-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/fitness-02.webp",
+    "name": "fitness-02"
+   },
+   "fitness-05": {
+    "id": "fitness-05",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 800,
+    "url": "/templates/assets/fitness-05.webp",
+    "name": "fitness-05"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-vote-class",
+   "locale": "en",
+   "tags": [
+    "topic:fitness",
+    "story",
+    "poll",
+    "gym"
+   ]
+  }
+ }
+}

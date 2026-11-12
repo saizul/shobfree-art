@@ -1,0 +1,413 @@
+{
+ "id": "ep4i-player-tech",
+ "title": {
+  "en": "Tech podcast player card"
+ },
+ "category": "instagram-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "instagram post",
+  "instagram",
+  "social media post",
+  "podcast episode",
+  "episode card",
+  "new episode",
+  "podcast promo",
+  "topic:technology",
+  "topic:business",
+  "now playing",
+  "audio player",
+  "tech podcast",
+  "navy",
+  "dark blue",
+  "techy",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ep4i-player-tech",
+  "name": "Tech podcast player card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ep4i-player-tech-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#38bdf8"
+      },
+      {
+       "o": 1,
+       "c": "#7bd2f9"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ep4i-player-tech-0",
+      "type": "shape",
+      "name": "Player card",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 928.8,
+      "h": 928.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 43.2,
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 15.12,
+       "blur": 54
+      }
+     },
+     {
+      "id": "ep4i-player-tech-1",
+      "type": "shape",
+      "name": "Cover tile",
+      "shape": "rect",
+      "x": 129.6,
+      "y": 129.6,
+      "w": 352.94,
+      "h": 352.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "radius": 25.92
+     },
+     {
+      "id": "ep4i-player-tech-2",
+      "type": "shape",
+      "name": "Cover waveform",
+      "shape": "path",
+      "x": 182.54,
+      "y": 235.48,
+      "w": 247.06,
+      "h": 141.18,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      },
+      "d": "M5.2 44H5.2Q10.4 44 10.4 49.2V91.9Q10.4 97.1 5.2 97.1H5.2Q0 97.1 0 91.9V49.2Q0 44 5.2 44ZM22.8 40.7H22.8Q28 40.7 28 45.9V95.3Q28 100.5 22.8 100.5H22.8Q17.6 100.5 17.6 95.3V45.9Q17.6 40.7 22.8 40.7ZM40.5 37H40.5Q45.7 37 45.7 42.2V99Q45.7 104.2 40.5 104.2H40.5Q35.3 104.2 35.3 99V42.2Q35.3 37 40.5 37ZM58.1 37.8H58.1Q63.3 37.8 63.3 43V98.2Q63.3 103.4 58.1 103.4H58.1Q52.9 103.4 52.9 98.2V43Q52.9 37.8 58.1 37.8ZM75.8 38.7H75.8Q81 38.7 81 43.9V97.3Q81 102.5 75.8 102.5H75.8Q70.6 102.5 70.6 97.3V43.9Q70.6 38.7 75.8 38.7ZM93.4 25.9H93.4Q98.6 25.9 98.6 31V110.1Q98.6 115.3 93.4 115.3H93.4Q88.2 115.3 88.2 110.1V31Q88.2 25.9 93.4 25.9ZM111.1 37.5H111.1Q116.3 37.5 116.3 42.7V98.5Q116.3 103.7 111.1 103.7H111.1Q105.9 103.7 105.9 98.5V42.7Q105.9 37.5 111.1 37.5ZM128.7 11.1H128.7Q133.9 11.1 133.9 16.3V124.9Q133.9 130.1 128.7 130.1H128.7Q123.5 130.1 123.5 124.9V16.3Q123.5 11.1 128.7 11.1ZM146.4 16.6H146.4Q151.6 16.6 151.6 21.8V119.3Q151.6 124.5 146.4 124.5H146.4Q141.2 124.5 141.2 119.3V21.8Q141.2 16.6 146.4 16.6ZM164 44.4H164Q169.2 44.4 169.2 49.6V91.5Q169.2 96.7 164 96.7H164Q158.8 96.7 158.8 91.5V49.6Q158.8 44.4 164 44.4ZM181.7 14.5H181.7Q186.9 14.5 186.9 19.7V121.5Q186.9 126.7 181.7 126.7H181.7Q176.5 126.7 176.5 121.5V19.7Q176.5 14.5 181.7 14.5ZM199.3 28.7H199.3Q204.5 28.7 204.5 33.9V107.3Q204.5 112.5 199.3 112.5H199.3Q194.1 112.5 194.1 107.3V33.9Q194.1 28.7 199.3 28.7ZM217 51.3H217Q222.1 51.3 222.1 56.4V84.7Q222.1 89.9 217 89.9H217Q211.8 89.9 211.8 84.7V56.4Q211.8 51.3 217 51.3ZM234.6 60.3H234.6Q239.8 60.3 239.8 65.5V75.7Q239.8 80.9 234.6 80.9H234.6Q229.4 80.9 229.4 75.7V65.5Q229.4 60.3 234.6 60.3Z"
+     },
+     {
+      "id": "ep4i-player-tech-3",
+      "type": "text",
+      "name": "Show name",
+      "x": 525.74,
+      "y": 195.83,
+      "w": 424.66,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Patch Notes Radio"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-tech-4",
+      "type": "text",
+      "name": "Episode",
+      "x": 525.74,
+      "y": 243.92,
+      "w": 424.66,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Episode 120"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 32.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-tech-5",
+      "type": "text",
+      "name": "Episode title",
+      "x": 525.74,
+      "y": 297.38,
+      "w": 424.66,
+      "h": 118.93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Is your laptop listening?"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 58.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-tech-6",
+      "type": "shape",
+      "name": "Scrubber track",
+      "shape": "rect",
+      "x": 129.6,
+      "y": 558.14,
+      "w": 820.8,
+      "h": 12.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc26"
+      },
+      "radius": 6.48
+     },
+     {
+      "id": "ep4i-player-tech-7",
+      "type": "shape",
+      "name": "Scrubber progress",
+      "shape": "rect",
+      "x": 129.6,
+      "y": 558.14,
+      "w": 262.66,
+      "h": 12.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 6.48
+     },
+     {
+      "id": "ep4i-player-tech-8",
+      "type": "shape",
+      "name": "Scrubber knob",
+      "shape": "ellipse",
+      "x": 372.82,
+      "y": 545.18,
+      "w": 38.88,
+      "h": 38.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "ep4i-player-tech-9",
+      "type": "text",
+      "name": "Elapsed",
+      "x": 129.6,
+      "y": 590.54,
+      "w": 246.24,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14:02"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-tech-a",
+      "type": "text",
+      "name": "Remaining",
+      "x": 704.16,
+      "y": 590.54,
+      "w": 246.24,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "-38:15"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-tech-b",
+      "type": "shape",
+      "name": "Play button",
+      "shape": "ellipse",
+      "x": 464.4,
+      "y": 655.34,
+      "w": 151.2,
+      "h": 151.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      }
+     },
+     {
+      "id": "ep4i-player-tech-c",
+      "type": "shape",
+      "name": "Play icon",
+      "shape": "path",
+      "x": 515.81,
+      "y": 696.92,
+      "w": 68.04,
+      "h": 68.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "d": "M12.2 0L68 34L12.2 68Z"
+     },
+     {
+      "id": "ep4i-player-tech-d",
+      "type": "icon",
+      "name": "Back",
+      "icon": "ph:skip-back-fill",
+      "x": 298.08,
+      "y": 702.86,
+      "w": 56.16,
+      "h": 56.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      }
+     },
+     {
+      "id": "ep4i-player-tech-e",
+      "type": "icon",
+      "name": "Forward",
+      "icon": "ph:skip-forward-fill",
+      "x": 725.76,
+      "y": 702.86,
+      "w": 56.16,
+      "h": 56.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ep4i-player-tech",
+   "locale": "en",
+   "tags": [
+    "instagram post",
+    "instagram",
+    "social media post",
+    "podcast episode",
+    "episode card",
+    "new episode",
+    "podcast promo",
+    "topic:technology",
+    "topic:business",
+    "now playing",
+    "audio player",
+    "tech podcast",
+    "navy",
+    "dark blue",
+    "techy",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

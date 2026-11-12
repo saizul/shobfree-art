@@ -1,0 +1,8 @@
+---
+import View from '../../../../../views/GalleryPage.astro';
+import { liveTopics, pagedParams } from '../../../../../lib/gallery';
+export function getStaticPaths() {
+  return liveTopics().flatMap((t) => pagedParams(`topic:${t.id}`).map((p) => ({ params: { topic: t.id, n: p.params.n } })));
+}
+---
+<View lang="en" cat={`topic:${Astro.params.topic}`} page={Number(Astro.params.n)} />

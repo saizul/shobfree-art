@@ -15,7 +15,9 @@ export interface DesignSummary extends Omit<DesignRecord, 'doc'> {
 
 export interface AssetRow {
   key: string; // 'sha256-<hex>'
-  blob: Blob;
+  /** Older rows: the Blob itself. New rows store `buf` (WebKit private/ephemeral sessions cannot put Blobs in IndexedDB). */
+  blob?: Blob;
+  buf?: ArrayBuffer;
   type: string;
   size: number;
   createdAt: number;

@@ -1,0 +1,638 @@
+{
+ "id": "xp4a-live-election",
+ "title": {
+  "en": "Election night live X post",
+  "bn": "নির্বাচনী রাতের লাইভ"
+ },
+ "category": "x-post",
+ "size": {
+  "w": 1600,
+  "h": 900,
+  "presetId": "x-post"
+ },
+ "tags": [
+  "topic:news",
+  "news",
+  "english",
+  "live",
+  "topic:politics",
+  "election"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "xp4a-live-election",
+  "name": "Election night live X post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1600,
+   "h": 900,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post"
+  },
+  "pages": [
+   {
+    "id": "xp4a-live-election-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1e1b4b"
+    },
+    "objects": [
+     {
+      "id": "xp4a-live-election-0",
+      "type": "shape",
+      "name": "Header panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 640,
+      "h": 900,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "xp4a-live-election-2",
+      "type": "shape",
+      "name": "Live pill shape",
+      "shape": "rect",
+      "x": 60.3,
+      "y": 58.5,
+      "w": 276.6,
+      "h": 58.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "radius": 29.25
+     },
+     {
+      "id": "xp4a-live-election-1",
+      "type": "text",
+      "name": "Live pill",
+      "x": 105.3,
+      "y": 70.2,
+      "w": 201,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "LIVE UPDATES"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 23.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-live-election-3",
+      "type": "shape",
+      "name": "Live dot",
+      "shape": "ellipse",
+      "x": 71.1,
+      "y": 80.55,
+      "w": 14.4,
+      "h": 14.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d1332e"
+      }
+     },
+     {
+      "id": "xp4a-live-election-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 58.5,
+      "y": 354.6,
+      "w": 523,
+      "h": 132.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Election night: live results"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 63,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-live-election-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 58.5,
+      "y": 504.9,
+      "w": 523,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lakeview County, unofficial count"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-live-election-6",
+      "type": "shape",
+      "name": "Timeline line",
+      "shape": "rect",
+      "x": 706.6,
+      "y": 76.5,
+      "w": 3.6,
+      "h": 596.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3730a3"
+      }
+     },
+     {
+      "id": "xp4a-live-election-7",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 694,
+      "y": 63.9,
+      "w": 28.8,
+      "h": 28.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d1332e"
+      }
+     },
+     {
+      "id": "xp4a-live-election-8",
+      "type": "shape",
+      "name": "Timeline dot core",
+      "shape": "ellipse",
+      "x": 703,
+      "y": 72.9,
+      "w": 10.8,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      }
+     },
+     {
+      "id": "xp4a-live-election-9",
+      "type": "text",
+      "name": "Update time",
+      "x": 748,
+      "y": 63.9,
+      "w": 793.5,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "20:00"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 23.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-live-election-a",
+      "type": "text",
+      "name": "Update",
+      "x": 748,
+      "y": 106.2,
+      "w": 793.5,
+      "h": 44.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Polls close across 48 precincts"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 29.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-live-election-b",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 694,
+      "y": 259.65,
+      "w": 28.8,
+      "h": 28.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "xp4a-live-election-c",
+      "type": "shape",
+      "name": "Timeline dot core",
+      "shape": "ellipse",
+      "x": 703,
+      "y": 268.65,
+      "w": 10.8,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      }
+     },
+     {
+      "id": "xp4a-live-election-d",
+      "type": "text",
+      "name": "Update time",
+      "x": 748,
+      "y": 259.65,
+      "w": 793.5,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "20:35"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 23.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-live-election-e",
+      "type": "text",
+      "name": "Update",
+      "x": 748,
+      "y": 301.95,
+      "w": 793.5,
+      "h": 44.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Turnout estimated at 64%"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 29.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-live-election-f",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 694,
+      "y": 455.4,
+      "w": 28.8,
+      "h": 28.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "xp4a-live-election-g",
+      "type": "shape",
+      "name": "Timeline dot core",
+      "shape": "ellipse",
+      "x": 703,
+      "y": 464.4,
+      "w": 10.8,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      }
+     },
+     {
+      "id": "xp4a-live-election-h",
+      "type": "text",
+      "name": "Update time",
+      "x": 748,
+      "y": 455.4,
+      "w": 793.5,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "21:10"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 23.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-live-election-i",
+      "type": "text",
+      "name": "Update",
+      "x": 748,
+      "y": 497.7,
+      "w": 793.5,
+      "h": 44.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "First 12 precincts reported"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 29.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-live-election-j",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 694,
+      "y": 651.15,
+      "w": 28.8,
+      "h": 28.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "xp4a-live-election-k",
+      "type": "shape",
+      "name": "Timeline dot core",
+      "shape": "ellipse",
+      "x": 703,
+      "y": 660.15,
+      "w": 10.8,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      }
+     },
+     {
+      "id": "xp4a-live-election-l",
+      "type": "text",
+      "name": "Update time",
+      "x": 748,
+      "y": 651.15,
+      "w": 793.5,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "22:00"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 23.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-live-election-m",
+      "type": "text",
+      "name": "Update",
+      "x": 748,
+      "y": 693.45,
+      "w": 793.5,
+      "h": 44.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Measure 3 leads with 57% of counted votes"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 29.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-live-election-n",
+      "type": "text",
+      "name": "Brand",
+      "x": 101.25,
+      "y": 823.5,
+      "w": 159,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Civic Wire"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 22.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-live-election-o",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 58.5,
+      "y": 825.75,
+      "w": 29.25,
+      "h": 29.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "d": "M14.6 0L19 10.3L29.3 14.6L19 19L14.6 29.3L10.3 19L0 14.6L10.3 10.3Z"
+     },
+     {
+      "id": "xp4a-live-election-p",
+      "type": "text",
+      "name": "Handle",
+      "x": 330.46,
+      "y": 823.5,
+      "w": 251.04,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@civicwire.example"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 22.5,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "xp4a-live-election",
+   "locale": "en",
+   "tags": [
+    "topic:news",
+    "news",
+    "english",
+    "live",
+    "topic:politics",
+    "election"
+   ]
+  }
+ }
+}

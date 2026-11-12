@@ -1,0 +1,356 @@
+{
+ "id": "fb4b-countdown-race",
+ "title": {
+  "en": "Race countdown post",
+  "bn": "রেস কাউন্টডাউন পোস্ট"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "topic:fitness",
+  "running",
+  "race",
+  "event"
+ ],
+ "locale": "en",
+ "fonts": [
+  "oswald",
+  "source-sans-3"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb4b-countdown-race",
+  "name": "Race countdown post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "fb4b-countdown-race-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#7f1d1d"
+    },
+    "objects": [
+     {
+      "id": "fb4b-countdown-race-0",
+      "type": "image",
+      "name": "Photo: fitness",
+      "asset": "fitness-07",
+      "x": 540,
+      "y": 0,
+      "w": 540,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 533,
+       "y": 0,
+       "w": 534,
+       "h": 1067
+      }
+     },
+     {
+      "id": "fb4b-countdown-race-1",
+      "type": "shape",
+      "name": "Count ring",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 287.46,
+      "w": 205.2,
+      "h": 205.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#fbbf24",
+       "w": 10.26
+      }
+     },
+     {
+      "id": "fb4b-countdown-race-2",
+      "type": "shape",
+      "name": "Count arc",
+      "shape": "path",
+      "x": 64.8,
+      "y": 287.46,
+      "w": 205.2,
+      "h": 205.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "d": "M102.6 0A102.6 102.6 0 1 1 5 134.3L14.8 131.1A92.3 92.3 0 1 0 102.6 10.3Z"
+     },
+     {
+      "id": "fb4b-countdown-race-3",
+      "type": "text",
+      "name": "Days",
+      "x": 64.8,
+      "y": 323.6,
+      "w": 205.2,
+      "h": 108.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10"
+       }
+      ],
+      "font": "oswald",
+      "size": 108.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-race-4",
+      "type": "text",
+      "name": "Days label",
+      "x": 302.4,
+      "y": 369.45,
+      "w": 172.8,
+      "h": 41.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "days to go"
+       }
+      ],
+      "font": "oswald",
+      "size": 40.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-race-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 225.36,
+      "w": 410.4,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Harbour 10K"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-race-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 525.06,
+      "w": 410.4,
+      "h": 155.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Race day is almost here"
+       }
+      ],
+      "font": "oswald",
+      "size": 76,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-race-7",
+      "type": "text",
+      "name": "Date",
+      "x": 64.8,
+      "y": 699.54,
+      "w": 410.4,
+      "h": 87.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sunday 6 April · start 8:00 AM, Pier 4"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 29.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-race-9",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 819.54,
+      "w": 336.6,
+      "h": 67.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "radius": 33.75
+     },
+     {
+      "id": "fb4b-countdown-race-8",
+      "type": "text",
+      "name": "Call to action",
+      "x": 89.10000000000001,
+      "y": 833.04,
+      "w": 288,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Collect your bib"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 27,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-race-a",
+      "type": "text",
+      "name": "Brand",
+      "x": 102.38,
+      "y": 1004.4,
+      "w": 296,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Harbour Run Club"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-race-b",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 1012.16,
+      "w": 23.33,
+      "h": 23.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fitness-07": {
+    "id": "fitness-07",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/fitness-07.webp",
+    "name": "fitness-07"
+   }
+  },
+  "meta": {
+   "templateId": "fb4b-countdown-race",
+   "locale": "en",
+   "tags": [
+    "topic:fitness",
+    "running",
+    "race",
+    "event"
+   ]
+  }
+ }
+}

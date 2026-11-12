@@ -1,0 +1,691 @@
+{
+ "id": "st4a-specs-phone",
+ "title": {
+  "en": "Phone comparison story",
+  "bn": "ফোন স্পেস স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:technology",
+  "tech",
+  "english",
+  "phone",
+  "specs"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4a-specs-phone",
+  "name": "Phone comparison story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4a-specs-phone-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#eff6ff"
+      },
+      {
+       "o": 1,
+       "c": "#dbeafe"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "st4a-specs-phone-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 70.2,
+      "y": 70.2,
+      "w": 939.6,
+      "h": 41.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Spec sheet"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 27.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-specs-phone-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 70.2,
+      "y": 133.35,
+      "w": 939.6,
+      "h": 96.81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Aero 7 at a glance"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 92.2,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-specs-phone-2",
+      "type": "text",
+      "name": "Subheading",
+      "x": 70.2,
+      "y": 258.24,
+      "w": 939.6,
+      "h": 59.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The numbers that matter."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 39.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-specs-phone-3",
+      "type": "shape",
+      "name": "Glow",
+      "shape": "ellipse",
+      "x": -62.75,
+      "y": 697.94,
+      "w": 749.8,
+      "h": 749.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed824"
+      }
+     },
+     {
+      "id": "st4a-specs-phone-4",
+      "type": "shape",
+      "name": "Phone body",
+      "shape": "path",
+      "x": 88.99,
+      "y": 626.54,
+      "w": 446.31,
+      "h": 892.62,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181f"
+      },
+      "d": "M383.8 0L400 2.1L415.1 8.4L428 18.3L437.9 31.2L444.2 46.3L446.3 62.5L446.3 830.1L444.2 846.3L437.9 861.4L428 874.3L415.1 884.2L400 890.5L383.8 892.6L62.5 892.6L46.3 890.5L31.2 884.2L18.3 874.3L8.4 861.4L2.1 846.3L0 830.1L0 62.5L2.1 46.3L8.4 31.2L18.3 18.3L31.2 8.4L46.3 2.1L62.5 0Z",
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 10.8,
+       "blur": 43.2
+      }
+     },
+     {
+      "id": "st4a-specs-phone-5",
+      "type": "shape",
+      "name": "Phone screen",
+      "shape": "rect",
+      "x": 111.31,
+      "y": 651.08,
+      "w": 401.68,
+      "h": 843.53,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 165,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#102b77"
+        },
+        {
+         "o": 1,
+         "c": "#425972"
+        }
+       ]
+      },
+      "radius": 44.631
+     },
+     {
+      "id": "st4a-specs-phone-6",
+      "type": "shape",
+      "name": "Phone notch",
+      "shape": "path",
+      "x": 88.99,
+      "y": 626.54,
+      "w": 446.31,
+      "h": 892.62,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181f"
+      },
+      "d": "M275.6 35.7L278.2 36L280.6 37.1L282.7 38.6L284.3 40.7L285.3 43.1L285.6 45.7L285.6 45.7L285.3 48.3L284.3 50.8L282.7 52.8L280.6 54.4L278.2 55.4L275.6 55.8L170.7 55.8L168.1 55.4L165.7 54.4L163.6 52.8L162 50.8L161 48.3L160.7 45.7L160.7 45.7L161 43.1L162 40.7L163.6 38.6L165.7 37.1L168.1 36L170.7 35.7Z"
+     },
+     {
+      "id": "st4a-specs-phone-7",
+      "type": "text",
+      "name": "Lock clock",
+      "x": 111.31,
+      "y": 802.92,
+      "w": 401.68,
+      "h": 93.77,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9:41"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 89.3,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-specs-phone-8",
+      "type": "shape",
+      "name": "Spec icon tile",
+      "shape": "rect",
+      "x": 600.1,
+      "y": 689.51,
+      "w": 97.2,
+      "h": 97.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 27.216000000000005
+     },
+     {
+      "id": "st4a-specs-phone-9",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:battery-full",
+      "x": 619.54,
+      "y": 708.95,
+      "w": 58.32,
+      "h": 58.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "st4a-specs-phone-a",
+      "type": "text",
+      "name": "Spec value",
+      "x": 729.7,
+      "y": 683.0825,
+      "w": 280.1,
+      "h": 54.29,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5,000 mAh"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 51.7,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-specs-phone-b",
+      "type": "text",
+      "name": "Spec label",
+      "x": 729.7,
+      "y": 741.6925,
+      "w": 280.1,
+      "h": 51.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Battery"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-specs-phone-c",
+      "type": "shape",
+      "name": "Spec icon tile",
+      "shape": "rect",
+      "x": 600.1,
+      "y": 912.67,
+      "w": 97.2,
+      "h": 97.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 27.216000000000005
+     },
+     {
+      "id": "st4a-specs-phone-d",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:zap",
+      "x": 619.54,
+      "y": 932.11,
+      "w": 58.32,
+      "h": 58.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "st4a-specs-phone-e",
+      "type": "text",
+      "name": "Spec value",
+      "x": 729.7,
+      "y": 898.7824999999999,
+      "w": 280.1,
+      "h": 69.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "33 W"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 65.9,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-specs-phone-f",
+      "type": "text",
+      "name": "Spec label",
+      "x": 729.7,
+      "y": 972.3025,
+      "w": 280.1,
+      "h": 51.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fast charging"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-specs-phone-g",
+      "type": "shape",
+      "name": "Spec icon tile",
+      "shape": "rect",
+      "x": 600.1,
+      "y": 1135.82,
+      "w": 97.2,
+      "h": 97.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 27.216000000000005
+     },
+     {
+      "id": "st4a-specs-phone-h",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:database",
+      "x": 619.54,
+      "y": 1155.26,
+      "w": 58.32,
+      "h": 58.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "st4a-specs-phone-i",
+      "type": "text",
+      "name": "Spec value",
+      "x": 729.7,
+      "y": 1096.2125,
+      "w": 280.1,
+      "h": 69.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "128 GB"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 65.9,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-specs-phone-j",
+      "type": "text",
+      "name": "Spec label",
+      "x": 729.7,
+      "y": 1169.7325,
+      "w": 280.1,
+      "h": 102.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Storage, expandable"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-specs-phone-k",
+      "type": "shape",
+      "name": "Spec icon tile",
+      "shape": "rect",
+      "x": 600.1,
+      "y": 1358.98,
+      "w": 97.2,
+      "h": 97.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 27.216000000000005
+     },
+     {
+      "id": "st4a-specs-phone-l",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:smartphone",
+      "x": 619.54,
+      "y": 1378.42,
+      "w": 58.32,
+      "h": 58.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "st4a-specs-phone-m",
+      "type": "text",
+      "name": "Spec value",
+      "x": 729.7,
+      "y": 1319.3675,
+      "w": 280.1,
+      "h": 69.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6.5\""
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 65.9,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-specs-phone-n",
+      "type": "text",
+      "name": "Spec label",
+      "x": 729.7,
+      "y": 1392.8875,
+      "w": 280.1,
+      "h": 102.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Smooth 120 Hz screen"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-specs-phone-o",
+      "type": "text",
+      "name": "Brand",
+      "x": 121.50000000000001,
+      "y": 1842.24,
+      "w": 230,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Aero Mobile"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-specs-phone-p",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 70.2,
+      "y": 1844.94,
+      "w": 35.1,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "d": "M17.6 0L22.8 12.3L35.1 17.6L22.8 22.8L17.6 35.1L12.3 22.8L0 17.6L12.3 12.3Z"
+     },
+     {
+      "id": "st4a-specs-phone-q",
+      "type": "text",
+      "name": "Handle",
+      "x": 558.79,
+      "y": 1842.24,
+      "w": 451.01,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "aeromobile.example"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "st4a-specs-phone",
+   "locale": "en",
+   "tags": [
+    "topic:technology",
+    "tech",
+    "english",
+    "phone",
+    "specs"
+   ]
+  }
+ }
+}

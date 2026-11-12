@@ -1,0 +1,354 @@
+{
+ "id": "xp4a-statement-union",
+ "title": {
+  "en": "Quote of the day X post",
+  "bn": "আজকের উদ্ধৃতি এক্স পোস্ট"
+ },
+ "category": "x-post",
+ "size": {
+  "w": 1600,
+  "h": 900,
+  "presetId": "x-post"
+ },
+ "tags": [
+  "topic:news",
+  "news",
+  "english",
+  "quote",
+  "community"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "xp4a-statement-union",
+  "name": "Quote of the day X post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1600,
+   "h": 900,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post"
+  },
+  "pages": [
+   {
+    "id": "xp4a-statement-union-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 170,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f7f3ec"
+      },
+      {
+       "o": 1,
+       "c": "#efe7da"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "xp4a-statement-union-0",
+      "type": "shape",
+      "name": "Top rule",
+      "shape": "rect",
+      "x": 64.35,
+      "y": 64.35,
+      "w": 1471.3,
+      "h": 4.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      }
+     },
+     {
+      "id": "xp4a-statement-union-1",
+      "type": "shape",
+      "name": "Top rule thin",
+      "shape": "rect",
+      "x": 64.35,
+      "y": 75.15,
+      "w": 1471.3,
+      "h": 1.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      }
+     },
+     {
+      "id": "xp4a-statement-union-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.35,
+      "y": 91.35,
+      "w": 800,
+      "h": 37.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Quote of the day"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-statement-union-3",
+      "type": "text",
+      "name": "Date",
+      "x": 800,
+      "y": 91.35,
+      "w": 735.65,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tuesday"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 23.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-statement-union-4",
+      "type": "shape",
+      "name": "Quote marks",
+      "shape": "path",
+      "x": 64.35,
+      "y": 165.15,
+      "w": 144,
+      "h": 115.2,
+      "rot": 0,
+      "opacity": 0.9,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "d": "M0 87.4a27.8 27.8 0 1 0 55.6 0a27.8 27.8 0 1 0 -55.6 0ZM0 87.4C0 40.3 19.9 6.9 59.6 0L60.9 13.8C33.1 23 23.2 46.1 27.8 81.8ZM77.8 87.4a27.8 27.8 0 1 0 55.6 0a27.8 27.8 0 1 0 -55.6 0ZM77.8 87.4C77.8 40.3 97.6 6.9 137.4 0L138.7 13.8C110.9 23 100.9 46.1 105.6 81.8Z"
+     },
+     {
+      "id": "xp4a-statement-union-5",
+      "type": "text",
+      "name": "Quote",
+      "x": 64.35,
+      "y": 429.3,
+      "w": 1471.3,
+      "h": 113.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "“Small libraries are the only place in town where you can stay all day and nobody asks you to buy anything.”"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 54,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-statement-union-6",
+      "type": "shape",
+      "name": "Attribution rule",
+      "shape": "rect",
+      "x": 64.35,
+      "y": 696.15,
+      "w": 90,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "xp4a-statement-union-7",
+      "type": "shape",
+      "name": "Avatar",
+      "shape": "ellipse",
+      "x": 67.95,
+      "y": 717.75,
+      "w": 82.8,
+      "h": 82.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "xp4a-statement-union-8",
+      "type": "text",
+      "name": "Initials",
+      "x": 67.95,
+      "y": 741.77,
+      "w": 82.8,
+      "h": 34.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "OC"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 33.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-statement-union-9",
+      "type": "text",
+      "name": "Name",
+      "x": 181.35,
+      "y": 720.45,
+      "w": 800,
+      "h": 43.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Owen Castell"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-statement-union-a",
+      "type": "text",
+      "name": "Role",
+      "x": 181.35,
+      "y": 769.05,
+      "w": 1354.3,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Librarian, Northgate Branch"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 23.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-statement-union-b",
+      "type": "text",
+      "name": "Brand",
+      "x": 800,
+      "y": 736.65,
+      "w": 735.65,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Civic Wire"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 23.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "xp4a-statement-union",
+   "locale": "en",
+   "tags": [
+    "topic:news",
+    "news",
+    "english",
+    "quote",
+    "community"
+   ]
+  }
+ }
+}

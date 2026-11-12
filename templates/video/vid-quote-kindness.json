@@ -1,0 +1,220 @@
+{
+ "id": "vid-quote-kindness",
+ "title": {
+  "en": "Kindness quote",
+  "bn": "দয়া নিয়ে উক্তি"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "quote",
+  "love",
+  "kindness",
+  "animated",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-quote-kindness",
+  "name": "Kindness quote",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vid-quote-kindness-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fbf5f3"
+    },
+    "objects": [
+     {
+      "id": "vid-quote-kindness-0",
+      "type": "shape",
+      "name": "Side bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 17.28,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vid-quote-kindness-1",
+      "type": "shape",
+      "name": "Quote marks",
+      "shape": "path",
+      "x": 75.6,
+      "y": 151.2,
+      "w": 172.8,
+      "h": 138.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "d": "M0 104.9a33.4 33.4 0 1 0 66.8 0a33.4 33.4 0 1 0 -66.8 0ZM0 104.9C0 48.4 23.8 8.3 71.5 0L73.1 16.6C39.7 27.6 27.8 55.3 33.4 98.2ZM93.3 104.9a33.4 33.4 0 1 0 66.8 0a33.4 33.4 0 1 0 -66.8 0ZM93.3 104.9C93.3 48.4 117.2 8.3 164.9 0L166.4 16.6C133.1 27.6 121.1 55.3 126.7 98.2Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vid-quote-kindness-2",
+      "type": "text",
+      "name": "Quote",
+      "x": 75.6,
+      "y": 345.6,
+      "w": 1267.2,
+      "h": 192.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Be the reason someone smiles today."
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 91.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "typewriter",
+        "ms": 1700,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vid-quote-kindness-3",
+      "type": "text",
+      "name": "Author",
+      "x": 75.6,
+      "y": 592.38,
+      "w": 1768.8,
+      "h": 60.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "— Kind Words Club"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 43.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 2100
+       }
+      }
+     },
+     {
+      "id": "vid-quote-kindness-4",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 972,
+      "w": 1768.8,
+      "h": 37.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@kindwords"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 2300
+       }
+      }
+     }
+    ],
+    "durationMs": 6000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-quote-kindness",
+   "locale": "en",
+   "tags": [
+    "quote",
+    "love",
+    "kindness",
+    "animated",
+    "english"
+   ]
+  }
+ }
+}

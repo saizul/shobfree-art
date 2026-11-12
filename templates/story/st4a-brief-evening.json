@@ -1,0 +1,909 @@
+{
+ "id": "st4a-brief-evening",
+ "title": {
+  "en": "Evening news briefing story",
+  "bn": "সন্ধ্যার সংবাদ সংক্ষেপ স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:news",
+  "news",
+  "english",
+  "briefing",
+  "evening"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4a-brief-evening",
+  "name": "Evening news briefing story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4a-brief-evening-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fffdf7"
+    },
+    "objects": [
+     {
+      "id": "st4a-brief-evening-0",
+      "type": "shape",
+      "name": "Date tile",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 70.2,
+      "w": 216,
+      "h": 241.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 17.28,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 8.64,
+       "blur": 27
+      }
+     },
+     {
+      "id": "st4a-brief-evening-1",
+      "type": "shape",
+      "name": "Date band",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 70.2,
+      "w": 216,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "radius": 17.28
+     },
+     {
+      "id": "st4a-brief-evening-2",
+      "type": "shape",
+      "name": "Date band base",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 109.08,
+      "w": 216,
+      "h": 25.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      }
+     },
+     {
+      "id": "st4a-brief-evening-3",
+      "type": "text",
+      "name": "Month",
+      "x": 87.48,
+      "y": 82.2,
+      "w": 181.44,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SEP"
+       }
+      ],
+      "font": "lato",
+      "size": 27.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-4",
+      "type": "text",
+      "name": "Day",
+      "x": 83.16,
+      "y": 149.4,
+      "w": 190.08,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "03"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 108,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-5",
+      "type": "text",
+      "name": "Weekday",
+      "x": 87.48,
+      "y": 261.71999999999997,
+      "w": 181.44,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Monday"
+       }
+      ],
+      "font": "lato",
+      "size": 24,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-a",
+      "type": "text",
+      "name": "Headline",
+      "x": 340.2,
+      "y": 71.63,
+      "w": 669.6,
+      "h": 171.07,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The evening edition"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 79.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-b",
+      "type": "text",
+      "name": "Subheading",
+      "x": 340.2,
+      "y": 261.79,
+      "w": 669.6,
+      "h": 48.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "What happened today, in five lines"
+       }
+      ],
+      "font": "lato",
+      "size": 32.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-c",
+      "type": "shape",
+      "name": "Header rule",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 339.12,
+      "w": 939.6,
+      "h": 4.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      }
+     },
+     {
+      "id": "st4a-brief-evening-d",
+      "type": "text",
+      "name": "Number",
+      "x": 70.2,
+      "y": 382.32,
+      "w": 108,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "01"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-f",
+      "type": "shape",
+      "name": "Category shape",
+      "shape": "rect",
+      "x": 199.8,
+      "y": 383.4,
+      "w": 175.77,
+      "h": 59.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8f1e2"
+      },
+      "radius": 29.880000000000003
+     },
+     {
+      "id": "st4a-brief-evening-e",
+      "type": "text",
+      "name": "Category",
+      "x": 221.18400000000003,
+      "y": 395.28,
+      "w": 133,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Council"
+       }
+      ],
+      "font": "lato",
+      "size": 24,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-g",
+      "type": "text",
+      "name": "Headline item",
+      "x": 199.8,
+      "y": 456.12,
+      "w": 810,
+      "h": 99.58,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Council approves the riverside cycle path"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 46.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-h",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 199.8,
+      "y": 648.82,
+      "w": 810,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe4cc"
+      }
+     },
+     {
+      "id": "st4a-brief-evening-i",
+      "type": "text",
+      "name": "Number",
+      "x": 70.2,
+      "y": 666.1,
+      "w": 108,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "02"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-k",
+      "type": "shape",
+      "name": "Category shape",
+      "shape": "rect",
+      "x": 199.8,
+      "y": 667.18,
+      "w": 128.77,
+      "h": 59.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8f1e2"
+      },
+      "radius": 29.880000000000003
+     },
+     {
+      "id": "st4a-brief-evening-j",
+      "type": "text",
+      "name": "Category",
+      "x": 221.18400000000003,
+      "y": 679.0559999999999,
+      "w": 86,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Food"
+       }
+      ],
+      "font": "lato",
+      "size": 24,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-l",
+      "type": "text",
+      "name": "Headline item",
+      "x": 199.8,
+      "y": 739.9,
+      "w": 810,
+      "h": 49.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Farmers’ market moves to Saturdays"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 46.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-m",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 199.8,
+      "y": 932.59,
+      "w": 810,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe4cc"
+      }
+     },
+     {
+      "id": "st4a-brief-evening-n",
+      "type": "text",
+      "name": "Number",
+      "x": 70.2,
+      "y": 949.87,
+      "w": 108,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "03"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-p",
+      "type": "shape",
+      "name": "Category shape",
+      "shape": "rect",
+      "x": 199.8,
+      "y": 950.95,
+      "w": 156.77,
+      "h": 59.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8f1e2"
+      },
+      "radius": 29.880000000000003
+     },
+     {
+      "id": "st4a-brief-evening-o",
+      "type": "text",
+      "name": "Category",
+      "x": 221.18400000000003,
+      "y": 962.832,
+      "w": 114,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Health"
+       }
+      ],
+      "font": "lato",
+      "size": 24,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-q",
+      "type": "text",
+      "name": "Headline item",
+      "x": 199.8,
+      "y": 1023.67,
+      "w": 810,
+      "h": 99.58,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New children’s ward opens at St. Anne’s"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 46.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-r",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 199.8,
+      "y": 1216.37,
+      "w": 810,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe4cc"
+      }
+     },
+     {
+      "id": "st4a-brief-evening-s",
+      "type": "text",
+      "name": "Number",
+      "x": 70.2,
+      "y": 1233.65,
+      "w": 108,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "04"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-u",
+      "type": "shape",
+      "name": "Category shape",
+      "shape": "rect",
+      "x": 199.8,
+      "y": 1234.73,
+      "w": 173.77,
+      "h": 59.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8f1e2"
+      },
+      "radius": 29.880000000000003
+     },
+     {
+      "id": "st4a-brief-evening-t",
+      "type": "text",
+      "name": "Category",
+      "x": 221.18400000000003,
+      "y": 1246.608,
+      "w": 131,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Culture"
+       }
+      ],
+      "font": "lato",
+      "size": 24,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-v",
+      "type": "text",
+      "name": "Headline item",
+      "x": 199.8,
+      "y": 1307.45,
+      "w": 810,
+      "h": 99.58,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Museum entry free on the first Sunday"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 46.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-w",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 199.8,
+      "y": 1500.14,
+      "w": 810,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe4cc"
+      }
+     },
+     {
+      "id": "st4a-brief-evening-x",
+      "type": "text",
+      "name": "Number",
+      "x": 70.2,
+      "y": 1517.42,
+      "w": 108,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "05"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-z",
+      "type": "shape",
+      "name": "Category shape",
+      "shape": "rect",
+      "x": 199.8,
+      "y": 1518.5,
+      "w": 184.77,
+      "h": 59.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8f1e2"
+      },
+      "radius": 29.880000000000003
+     },
+     {
+      "id": "st4a-brief-evening-y",
+      "type": "text",
+      "name": "Category",
+      "x": 221.18400000000003,
+      "y": 1530.3840000000002,
+      "w": 142,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weather"
+       }
+      ],
+      "font": "lato",
+      "size": 24,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-10",
+      "type": "text",
+      "name": "Headline item",
+      "x": 199.8,
+      "y": 1591.22,
+      "w": 810,
+      "h": 49.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tomorrow: clear skies, 21°C"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 46.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-11",
+      "type": "text",
+      "name": "Brand",
+      "x": 121.50000000000001,
+      "y": 1828.2,
+      "w": 278,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Harbor Herald"
+       }
+      ],
+      "font": "lato",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-brief-evening-12",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 70.2,
+      "y": 1830.9,
+      "w": 35.1,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "d": "M17.6 0L22.8 12.3L35.1 17.6L22.8 22.8L17.6 35.1L12.3 22.8L0 17.6L12.3 12.3Z"
+     },
+     {
+      "id": "st4a-brief-evening-13",
+      "type": "text",
+      "name": "Handle",
+      "x": 558.79,
+      "y": 1828.2,
+      "w": 451.01,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "harborherald.example"
+       }
+      ],
+      "font": "lato",
+      "size": 27,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "st4a-brief-evening",
+   "locale": "en",
+   "tags": [
+    "topic:news",
+    "news",
+    "english",
+    "briefing",
+    "evening"
+   ]
+  }
+ }
+}

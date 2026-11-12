@@ -165,29 +165,56 @@ function loadFace(fam: FontFamily, key: string, weight: number, style: 'normal' 
 export async function loadFont(familyId: string, weight = 400, italic = false, sampleText = ''): Promise<void> {
   await loadFontsManifest();
   const ranges = await loadFontRanges();
-  const fam = byId.get(familyId);
+  let fam = byId.get(familyId);
   if (!fam) {
     const fb = /[ঀ-৿]/.test(sampleText) ? FALLBACK_BN : FALLBACK_LATIN;
-    if (fb !== familyId && byId.has(fb)) return loadFont(fb, weight, italic, sampleText);
-    throw new Error(`Unknown font family "${familyId}"`);
+    if (fb === familyId || !byId.has(fb)) throw new Error(`Unknown font family "${familyId}"`);
+    fam = byId.get(fb)!;
   }
-  const w = nearestWeight(fam.weights, weight);
-  const useItalic = italic && fam.italic && w === 400 && !!fam.files['400i'];
-  const key = useItalic ? '400i' : String(w);
-  const { subsets, uncovered } = subsetsFor(fam, key, sampleText, ranges);
-  const jobs = subsets.map((s) => loadFace(fam, key, w, useItalic ? 'italic' : 'normal', s, ranges));
-  if (uncovered) {
-    const fb = fam.fallback && fam.fallback !== familyId ? fam.fallback : undefined;
-    for (const f of [fb, FALLBACK_BN, FALLBACK_LATIN]) {
-      if (f && f !== familyId && byId.has(f)) {
-        const ff = byId.get(f)!;
-        const extra = subsetsFor(ff, String(nearestWeight(ff.weights, weight)), sampleText, ranges);
-        if (extra.subsets.length) jobs.push(loadFont(f, weight, false, sampleText));
-        if (!extra.uncovered) break;
-      }
-    }
+  // WP19: the fallback chain is walked here ONCE, without recursion. (Before, a glyph no family has,
+  // e.g. ✦ ♥ ★ or emoji, made inter -> noto-sans-bengali -> inter ... recurse forever and crashed the tab.)
+  // Characters no shipped family covers are drawn by the system fonts at the end of the CSS stack.
+  const chain = [fam.id, fam.fallback, FALLBACK_BN, FALLBACK_LATIN].filter((x, i, a): x is string => !!x && a.indexOf(x) === i && byId.has(x));
+  const jobs: Promise<void>[] = [];
+  let rest = sampleText;
+  for (const id of chain) {
+    const f = byId.get(id)!;
+    const w = nearestWeight(f.weights, weight);
+    const key = String(w);
+    const selected = id === fam.id;
+    const left = uncoveredText(f, key, rest, ranges);
+    // fallbacks: only when they cover some of the remaining characters
+    if (!selected && [...left].length === [...rest].filter(significant).length) continue;
+    // Italic exists only at 400 ('400i'). For the selected family always load it when italic is asked,
+    // so the browser matches the same (true italic) face whatever else happens to be loaded.
+    const useItalic = selected && italic && !!f.italic && !!f.files['400i'];
+    if (useItalic) for (const s of subsetsFor(f, '400i', rest, ranges).subsets) jobs.push(loadFace(f, '400i', 400, 'italic', s, ranges));
+    if (!(useItalic && w === 400)) for (const s of subsetsFor(f, key, rest, ranges).subsets) jobs.push(loadFace(f, key, w, 'normal', s, ranges));
+    if (!left) break;
+    rest = left;
   }
   await Promise.all(jobs);
+}
+
+/** Characters that need a glyph (whitespace, controls, ZWJ/ZWNJ do not). */
+function significant(ch: string): boolean {
+  const cp = ch.codePointAt(0)!;
+  return !(cp <= 0x20 || (cp >= 0x7f && cp <= 0xa0) || cp === 0x200c || cp === 0x200d || cp === 0xfe0f || cp === 0xfe0e);
+}
+
+/** The characters of `text` that `fam` (weight key) has no subset for. */
+function uncoveredText(fam: FontFamily, key: string, text: string, ranges: FontRanges): string {
+  const avail = Object.keys(fam.files[key] ?? {});
+  let out = '';
+  for (const ch of text) {
+    if (!significant(ch)) continue;
+    const cp = ch.codePointAt(0)!;
+    if (!avail.some((s) => {
+      const r = rangeOf(ranges, fam.id, s);
+      return r ? covers(parse(r), cp) : false;
+    })) out += ch;
+  }
+  return out;
 }
 
 export interface FontCssSpec {

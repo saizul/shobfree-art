@@ -1,0 +1,778 @@
+{
+ "id": "fl4b-property-rent",
+ "title": {
+  "en": "Apartment for rent flyer",
+  "bn": "অ্যাপার্টমেন্ট ভাড়ার ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 1748,
+  "h": 2480,
+  "presetId": "a5"
+ },
+ "tags": [
+  "topic:real-estate",
+  "flyer",
+  "listing",
+  "for rent"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl4b-property-rent",
+  "name": "Apartment for rent flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1748,
+   "h": 2480,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a5"
+  },
+  "pages": [
+   {
+    "id": "fl4b-property-rent-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b3b2e"
+    },
+    "objects": [
+     {
+      "id": "fl4b-property-rent-0",
+      "type": "image",
+      "name": "Photo: rooms",
+      "asset": "realestate-10",
+      "x": 0,
+      "y": 0,
+      "w": 1748,
+      "h": 793.6,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 168,
+       "w": 1600,
+       "h": 726
+      }
+     },
+     {
+      "id": "fl4b-property-rent-2",
+      "type": "shape",
+      "name": "Status shape",
+      "shape": "rect",
+      "x": 104.88,
+      "y": 104.88,
+      "w": 404.39,
+      "h": 131.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "radius": 65.52
+     },
+     {
+      "id": "fl4b-property-rent-1",
+      "type": "text",
+      "name": "Status",
+      "x": 152.076,
+      "y": 131.1,
+      "w": 310,
+      "h": 78.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "For rent"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 52.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-rent-3",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-07",
+      "x": 104.88,
+      "y": 828.56,
+      "w": 751.64,
+      "h": 248,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 270,
+       "w": 1600,
+       "h": 528
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "fl4b-property-rent-4",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-02",
+      "x": 891.48,
+      "y": 828.56,
+      "w": 751.64,
+      "h": 248,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 336,
+       "w": 1600,
+       "h": 528
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "fl4b-property-rent-5",
+      "type": "text",
+      "name": "Price",
+      "x": 104.88,
+      "y": 1163.96,
+      "w": 908.96,
+      "h": 140.28,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$2,400 / month"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 133.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-rent-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 104.88,
+      "y": 1325.22,
+      "w": 908.96,
+      "h": 80.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Corner flat with city views"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 76.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-rent-7",
+      "type": "text",
+      "name": "Address",
+      "x": 104.88,
+      "y": 1426.94,
+      "w": 908.96,
+      "h": 73.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Unit 9B, 300 Harbour Road"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 48.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-rent-8",
+      "type": "shape",
+      "name": "Feature panel",
+      "shape": "rect",
+      "x": 1066.28,
+      "y": 1163.96,
+      "w": 576.84,
+      "h": 566.35,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "radius": 34.96
+     },
+     {
+      "id": "fl4b-property-rent-9",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:bed-double",
+      "x": 1118.72,
+      "y": 1219.9,
+      "w": 76.91,
+      "h": 76.91,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "fl4b-property-rent-a",
+      "type": "text",
+      "name": "Feature value",
+      "x": 1241.08,
+      "y": 1202.42,
+      "w": 367.08,
+      "h": 58.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 55.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-rent-b",
+      "type": "text",
+      "name": "Feature label",
+      "x": 1241.08,
+      "y": 1272.34,
+      "w": 367.08,
+      "h": 57.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bedrooms"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 38.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-rent-c",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:bath",
+      "x": 1118.72,
+      "y": 1352.74,
+      "w": 76.91,
+      "h": 76.91,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "fl4b-property-rent-d",
+      "type": "text",
+      "name": "Feature value",
+      "x": 1241.08,
+      "y": 1335.26,
+      "w": 367.08,
+      "h": 58.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 55.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-rent-e",
+      "type": "text",
+      "name": "Feature label",
+      "x": 1241.08,
+      "y": 1405.18,
+      "w": 367.08,
+      "h": 57.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bathroom"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 38.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-rent-f",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:ruler",
+      "x": 1118.72,
+      "y": 1485.59,
+      "w": 76.91,
+      "h": 76.91,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "fl4b-property-rent-g",
+      "type": "text",
+      "name": "Feature value",
+      "x": 1241.08,
+      "y": 1468.11,
+      "w": 367.08,
+      "h": 58.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "940"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 55.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-rent-h",
+      "type": "text",
+      "name": "Feature label",
+      "x": 1241.08,
+      "y": 1538.03,
+      "w": 367.08,
+      "h": 57.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Square feet"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 38.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-rent-i",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:car",
+      "x": 1118.72,
+      "y": 1618.44,
+      "w": 76.91,
+      "h": 76.91,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "fl4b-property-rent-j",
+      "type": "text",
+      "name": "Feature value",
+      "x": 1241.08,
+      "y": 1600.96,
+      "w": 367.08,
+      "h": 58.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Yes"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 55.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-rent-k",
+      "type": "text",
+      "name": "Feature label",
+      "x": 1241.08,
+      "y": 1670.88,
+      "w": 367.08,
+      "h": 57.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Parking"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 38.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-rent-l",
+      "type": "text",
+      "name": "Description",
+      "x": 104.88,
+      "y": 1802.85,
+      "w": 1538.24,
+      "h": 220.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ninth-floor apartment with floor-to-ceiling windows, a new kitchen and a gym in the building. Pets considered. Available from 1 June on a 12-month lease."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 48.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-rent-m",
+      "type": "shape",
+      "name": "Agent card",
+      "shape": "rect",
+      "x": 104.88,
+      "y": 2095.44,
+      "w": 1538.24,
+      "h": 297.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "radius": 34.96
+     },
+     {
+      "id": "fl4b-property-rent-n",
+      "type": "shape",
+      "name": "Avatar",
+      "shape": "ellipse",
+      "x": 174.8,
+      "y": 2156.62,
+      "w": 174.8,
+      "h": 174.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "fl4b-property-rent-o",
+      "type": "text",
+      "name": "Initials",
+      "x": 174.8,
+      "y": 2207.32,
+      "w": 174.8,
+      "h": 73.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "LH"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 69.9,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-rent-p",
+      "type": "text",
+      "name": "Agent",
+      "x": 402.04,
+      "y": 2139.35,
+      "w": 874,
+      "h": 62.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Leo Haddad"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 59.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-rent-q",
+      "type": "text",
+      "name": "Agent role",
+      "x": 402.04,
+      "y": 2212.21,
+      "w": 874,
+      "h": 63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lettings, Keystone Realty"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#46695c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-rent-r",
+      "type": "text",
+      "name": "Contact",
+      "x": 402.04,
+      "y": 2285.69,
+      "w": 874,
+      "h": 63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0118  ·  leo@keystone.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-rent-s",
+      "type": "shape",
+      "name": "QR area",
+      "shape": "rect",
+      "x": 1380.92,
+      "y": 2130.4,
+      "w": 227.24,
+      "h": 227.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 17.48
+     },
+     {
+      "id": "fl4b-property-rent-t",
+      "type": "shape",
+      "name": "QR pattern",
+      "shape": "path",
+      "x": 1401.9,
+      "y": 2151.38,
+      "w": 185.29,
+      "h": 185.29,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "d": "M16.8 16.8L16.8 33.7L0 33.7ZM33.7 0L33.7 16.8L16.8 16.8ZM33.7 33.7L33.7 50.5L16.8 50.5ZM33.7 67.4L33.7 84.2L16.8 84.2ZM33.7 84.2L50.5 84.2L33.7 101.1ZM50.5 101.1L50.5 117.9L33.7 117.9ZM50.5 151.6L50.5 168.4L33.7 168.4ZM50.5 33.7L67.4 33.7L50.5 50.5ZM67.4 50.5L67.4 67.4L50.5 67.4ZM50.5 151.6L67.4 151.6L50.5 168.4ZM67.4 16.8L84.2 16.8L67.4 33.7ZM84.2 33.7L101.1 33.7L84.2 50.5ZM84.2 67.4L101.1 67.4L84.2 84.2ZM84.2 117.9L101.1 117.9L84.2 134.8ZM117.9 16.8L117.9 33.7L101.1 33.7ZM101.1 50.5L117.9 50.5L101.1 67.4ZM117.9 101.1L117.9 117.9L101.1 117.9ZM101.1 134.8L117.9 134.8L101.1 151.6ZM117.9 151.6L117.9 168.4L101.1 168.4ZM134.8 33.7L134.8 50.5L117.9 50.5ZM134.8 151.6L134.8 168.4L117.9 168.4ZM151.6 16.8L151.6 33.7L134.8 33.7ZM134.8 50.5L151.6 50.5L134.8 67.4ZM151.6 84.2L151.6 101.1L134.8 101.1ZM134.8 101.1L151.6 101.1L134.8 117.9ZM151.6 134.8L151.6 151.6L134.8 151.6ZM134.8 151.6L151.6 151.6L134.8 168.4ZM151.6 16.8L168.4 16.8L151.6 33.7ZM168.4 50.5L168.4 67.4L151.6 67.4ZM151.6 84.2L168.4 84.2L151.6 101.1ZM151.6 101.1L168.4 101.1L151.6 117.9ZM151.6 134.8L168.4 134.8L151.6 151.6ZM168.4 151.6L168.4 168.4L151.6 168.4ZM151.6 168.4L168.4 168.4L151.6 185.3ZM168.4 0L185.3 0L168.4 16.8ZM185.3 33.7L185.3 50.5L168.4 50.5ZM185.3 50.5L185.3 67.4L168.4 67.4ZM185.3 67.4L185.3 84.2L168.4 84.2ZM185.3 84.2L185.3 101.1L168.4 101.1ZM185.3 117.9L185.3 134.8L168.4 134.8ZM168.4 134.8L185.3 134.8L168.4 151.6ZM185.3 168.4L185.3 185.3L168.4 185.3Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "realestate-10": {
+    "id": "realestate-10",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1063,
+    "url": "/templates/assets/realestate-10.webp",
+    "name": "realestate-10"
+   },
+   "interior-07": {
+    "id": "interior-07",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/interior-07.webp",
+    "name": "interior-07"
+   },
+   "interior-02": {
+    "id": "interior-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/interior-02.webp",
+    "name": "interior-02"
+   }
+  },
+  "meta": {
+   "templateId": "fl4b-property-rent",
+   "locale": "en",
+   "tags": [
+    "topic:real-estate",
+    "flyer",
+    "listing",
+    "for rent"
+   ]
+  }
+ }
+}

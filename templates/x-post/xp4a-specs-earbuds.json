@@ -1,0 +1,581 @@
+{
+ "id": "xp4a-specs-earbuds",
+ "title": {
+  "en": "Earbuds launch X post",
+  "bn": "ইয়ারবাড লঞ্চ"
+ },
+ "category": "x-post",
+ "size": {
+  "w": 1600,
+  "h": 900,
+  "presetId": "x-post"
+ },
+ "tags": [
+  "topic:technology",
+  "tech",
+  "english",
+  "audio",
+  "product",
+  "launch"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "xp4a-specs-earbuds",
+  "name": "Earbuds launch X post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1600,
+   "h": 900,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post"
+  },
+  "pages": [
+   {
+    "id": "xp4a-specs-earbuds-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#18181b"
+      },
+      {
+       "o": 1,
+       "c": "#27272a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "xp4a-specs-earbuds-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 58.5,
+      "y": 336.24,
+      "w": 517.5,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New: Hush Buds"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 21.6,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-specs-earbuds-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 58.5,
+      "y": 381.24,
+      "w": 517.5,
+      "h": 128.52,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Quiet when you want it"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 63,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-specs-earbuds-2",
+      "type": "shape",
+      "name": "Glow",
+      "shape": "ellipse",
+      "x": 512.23,
+      "y": 121.14,
+      "w": 657.72,
+      "h": 657.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e63524"
+      }
+     },
+     {
+      "id": "xp4a-specs-earbuds-3",
+      "type": "shape",
+      "name": "Phone body",
+      "shape": "path",
+      "x": 645.34,
+      "y": 58.5,
+      "w": 391.5,
+      "h": 783,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181f"
+      },
+      "d": "M336.7 0L350.9 1.9L364.1 7.3L375.4 16.1L384.2 27.4L389.6 40.6L391.5 54.8L391.5 728.2L389.6 742.4L384.2 755.6L375.4 766.9L364.1 775.7L350.9 781.1L336.7 783L54.8 783L40.6 781.1L27.4 775.7L16.1 766.9L7.3 755.6L1.9 742.4L0 728.2L0 54.8L1.9 40.6L7.3 27.4L16.1 16.1L27.4 7.3L40.6 1.9L54.8 0Z",
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 9,
+       "blur": 36
+      }
+     },
+     {
+      "id": "xp4a-specs-earbuds-4",
+      "type": "shape",
+      "name": "Phone screen",
+      "shape": "rect",
+      "x": 664.92,
+      "y": 80.03,
+      "w": 352.35,
+      "h": 739.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 165,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#5a7f1d"
+        },
+        {
+         "o": 1,
+         "c": "#0f5f6b"
+        }
+       ]
+      },
+      "radius": 39.150000000000006
+     },
+     {
+      "id": "xp4a-specs-earbuds-5",
+      "type": "shape",
+      "name": "Phone notch",
+      "shape": "path",
+      "x": 645.34,
+      "y": 58.5,
+      "w": 391.5,
+      "h": 783,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181f"
+      },
+      "d": "M241.8 31.3L244 31.6L246.2 32.5L248 33.9L249.4 35.7L250.3 37.8L250.6 40.1L250.6 40.1L250.3 42.4L249.4 44.5L248 46.4L246.2 47.8L244 48.6L241.8 48.9L149.7 48.9L147.5 48.6L145.3 47.8L143.5 46.4L142.1 44.5L141.2 42.4L140.9 40.1L140.9 40.1L141.2 37.8L142.1 35.7L143.5 33.9L145.3 32.5L147.5 31.6L149.7 31.3Z"
+     },
+     {
+      "id": "xp4a-specs-earbuds-6",
+      "type": "text",
+      "name": "Lock clock",
+      "x": 664.92,
+      "y": 213.22,
+      "w": 352.35,
+      "h": 79.87,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "♪"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 78.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-specs-earbuds-7",
+      "type": "shape",
+      "name": "Spec icon tile",
+      "shape": "rect",
+      "x": 1090.84,
+      "y": 148.5,
+      "w": 81,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 22.680000000000003
+     },
+     {
+      "id": "xp4a-specs-earbuds-8",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:battery-full",
+      "x": 1107.04,
+      "y": 164.7,
+      "w": 48.6,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "xp4a-specs-earbuds-9",
+      "type": "text",
+      "name": "Spec value",
+      "x": 1198.84,
+      "y": 146.7,
+      "w": 342.66,
+      "h": 45.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "36 h"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 45,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-specs-earbuds-a",
+      "type": "text",
+      "name": "Spec label",
+      "x": 1198.84,
+      "y": 196.2,
+      "w": 342.66,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "With the case"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 23.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-specs-earbuds-b",
+      "type": "shape",
+      "name": "Spec icon tile",
+      "shape": "rect",
+      "x": 1090.84,
+      "y": 409.5,
+      "w": 81,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 22.680000000000003
+     },
+     {
+      "id": "xp4a-specs-earbuds-c",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:ear",
+      "x": 1107.04,
+      "y": 425.7,
+      "w": 48.6,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "xp4a-specs-earbuds-d",
+      "type": "text",
+      "name": "Spec value",
+      "x": 1198.84,
+      "y": 407.7,
+      "w": 342.66,
+      "h": 45.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "-40 dB"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 45,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-specs-earbuds-e",
+      "type": "text",
+      "name": "Spec label",
+      "x": 1198.84,
+      "y": 457.2,
+      "w": 342.66,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Noise cancelling"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 23.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-specs-earbuds-f",
+      "type": "shape",
+      "name": "Spec icon tile",
+      "shape": "rect",
+      "x": 1090.84,
+      "y": 670.5,
+      "w": 81,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 22.680000000000003
+     },
+     {
+      "id": "xp4a-specs-earbuds-g",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:droplets",
+      "x": 1107.04,
+      "y": 686.7,
+      "w": 48.6,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "xp4a-specs-earbuds-h",
+      "type": "text",
+      "name": "Spec value",
+      "x": 1198.84,
+      "y": 668.7,
+      "w": 342.66,
+      "h": 45.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "IPX5"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 45,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-specs-earbuds-i",
+      "type": "text",
+      "name": "Spec label",
+      "x": 1198.84,
+      "y": 718.2,
+      "w": 342.66,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sweat resistant"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 23.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-specs-earbuds-j",
+      "type": "text",
+      "name": "Brand",
+      "x": 101.25,
+      "y": 835.2,
+      "w": 155,
+      "h": 28.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hush Audio"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 22.5,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-specs-earbuds-k",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 58.5,
+      "y": 834.64,
+      "w": 29.25,
+      "h": 29.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "d": "M14.6 0L19 10.3L29.3 14.6L19 19L14.6 29.3L10.3 19L0 14.6L10.3 10.3Z"
+     },
+     {
+      "id": "xp4a-specs-earbuds-l",
+      "type": "text",
+      "name": "Handle",
+      "x": 327.6,
+      "y": 835.2,
+      "w": 248.4,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "hushaudio.example"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 22.5,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "xp4a-specs-earbuds",
+   "locale": "en",
+   "tags": [
+    "topic:technology",
+    "tech",
+    "english",
+    "audio",
+    "product",
+    "launch"
+   ]
+  }
+ }
+}

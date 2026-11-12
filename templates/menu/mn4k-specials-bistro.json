@@ -1,0 +1,700 @@
+{
+ "id": "mn4k-specials-bistro",
+ "title": {
+  "en": "Today’s specials menu"
+ },
+ "category": "menu",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "menu",
+  "food menu",
+  "restaurant menu",
+  "printable menu",
+  "local business",
+  "small business",
+  "topic:food",
+  "daily specials",
+  "specials board",
+  "restaurant",
+  "chef special",
+  "lunch",
+  "cream",
+  "orange",
+  "warm",
+  "elegant serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "mn4k-specials-bistro",
+  "name": "Today’s specials menu",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "mn4k-specials-bistro-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f7f3ec"
+    },
+    "objects": [
+     {
+      "id": "mn4k-specials-bistro-0",
+      "type": "shape",
+      "name": "Header tint",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 771.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe7da"
+      }
+     },
+     {
+      "id": "mn4k-specials-bistro-1",
+      "type": "shape",
+      "name": "Calendar page",
+      "shape": "path",
+      "x": 148.8,
+      "y": 148.8,
+      "w": 496,
+      "h": 545.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M29.8 43.6H466.2Q496 43.6 496 73.4V515.8Q496 545.6 466.2 545.6H29.8Q0 545.6 0 515.8V73.4Q0 43.6 29.8 43.6Z",
+      "shadow": {
+       "c": "#00000024",
+       "x": 0,
+       "y": 14.879999999999999,
+       "blur": 39.68000000000001
+      }
+     },
+     {
+      "id": "mn4k-specials-bistro-2",
+      "type": "shape",
+      "name": "Calendar band",
+      "shape": "path",
+      "x": 148.8,
+      "y": 148.8,
+      "w": 496,
+      "h": 545.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "d": "M0 73.4Q0 43.6 29.8 43.6H466.2Q496 43.6 496 73.4V185.5H0Z"
+     },
+     {
+      "id": "mn4k-specials-bistro-3",
+      "type": "shape",
+      "name": "Calendar rings",
+      "shape": "path",
+      "x": 148.8,
+      "y": 148.8,
+      "w": 496,
+      "h": 545.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "d": "M124 0H124Q138.9 0 138.9 14.9V81.1Q138.9 96 124 96H124Q109.1 96 109.1 81.1V14.9Q109.1 0 124 0ZM372 0H372Q386.9 0 386.9 14.9V81.1Q386.9 96 372 96H372Q357.1 96 357.1 81.1V14.9Q357.1 0 372 0Z"
+     },
+     {
+      "id": "mn4k-specials-bistro-4",
+      "type": "text",
+      "name": "Weekday",
+      "x": 148.8,
+      "y": 237.31,
+      "w": 496,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thursday"
+       }
+      ],
+      "font": "lato",
+      "size": 54.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn4k-specials-bistro-5",
+      "type": "text",
+      "name": "Day number",
+      "x": 148.8,
+      "y": 404.75,
+      "w": 496,
+      "h": 208.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "13"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 208.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn4k-specials-bistro-6",
+      "type": "text",
+      "name": "Kicker",
+      "x": 768.8,
+      "y": 202.88,
+      "w": 1562.4,
+      "h": 78.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From the kitchen"
+       }
+      ],
+      "font": "lato",
+      "size": 52.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn4k-specials-bistro-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 768.8,
+      "y": 310.79,
+      "w": 1562.4,
+      "h": 214.27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Today’s Specials"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 198.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn4k-specials-bistro-8",
+      "type": "text",
+      "name": "Subheading",
+      "x": 768.8,
+      "y": 554.82,
+      "w": 1562.4,
+      "h": 85.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Available while they last — usually until 2 pm."
+       }
+      ],
+      "font": "lato",
+      "size": 57,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn4k-specials-bistro-9",
+      "type": "shape",
+      "name": "Price disc",
+      "shape": "ellipse",
+      "x": 148.8,
+      "y": 1025.27,
+      "w": 446.4,
+      "h": 446.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "mn4k-specials-bistro-a",
+      "type": "text",
+      "name": "Price",
+      "x": 184.51,
+      "y": 1176.16,
+      "w": 374.98,
+      "h": 144.61,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$18"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 133.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn4k-specials-bistro-b",
+      "type": "text",
+      "name": "Dish",
+      "x": 694.4,
+      "y": 1146.51,
+      "w": 1636.8,
+      "h": 107.14,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lamb & apricot tagine"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 99.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn4k-specials-bistro-c",
+      "type": "text",
+      "name": "Dish description",
+      "x": 694.4,
+      "y": 1268.53,
+      "w": 1636.8,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Slow-cooked with couscous and mint yogurt"
+       }
+      ],
+      "font": "lato",
+      "size": 54.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn4k-specials-bistro-d",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "path",
+      "x": 694.4,
+      "y": 1598.69,
+      "w": 1636.8,
+      "h": 7.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e7dccb"
+      },
+      "d": "M0 0L29.8 0L29.8 7.4L0 7.4ZM54.6 0L84.3 0L84.3 7.4L54.6 7.4ZM109.1 0L138.9 0L138.9 7.4L109.1 7.4ZM163.7 0L193.4 0L193.4 7.4L163.7 7.4ZM218.2 0L248 0L248 7.4L218.2 7.4ZM272.8 0L302.6 0L302.6 7.4L272.8 7.4ZM327.4 0L357.1 0L357.1 7.4L327.4 7.4ZM381.9 0L411.7 0L411.7 7.4L381.9 7.4ZM436.5 0L466.2 0L466.2 7.4L436.5 7.4ZM491 0L520.8 0L520.8 7.4L491 7.4ZM545.6 0L575.4 0L575.4 7.4L545.6 7.4ZM600.2 0L629.9 0L629.9 7.4L600.2 7.4ZM654.7 0L684.5 0L684.5 7.4L654.7 7.4ZM709.3 0L739 0L739 7.4L709.3 7.4ZM763.8 0L793.6 0L793.6 7.4L763.8 7.4ZM818.4 0L848.2 0L848.2 7.4L818.4 7.4ZM873 0L902.7 0L902.7 7.4L873 7.4ZM927.5 0L957.3 0L957.3 7.4L927.5 7.4ZM982.1 0L1011.8 0L1011.8 7.4L982.1 7.4ZM1036.6 0L1066.4 0L1066.4 7.4L1036.6 7.4ZM1091.2 0L1121 0L1121 7.4L1091.2 7.4ZM1145.8 0L1175.5 0L1175.5 7.4L1145.8 7.4ZM1200.3 0L1230.1 0L1230.1 7.4L1200.3 7.4ZM1254.9 0L1284.6 0L1284.6 7.4L1254.9 7.4ZM1309.4 0L1339.2 0L1339.2 7.4L1309.4 7.4ZM1364 0L1393.8 0L1393.8 7.4L1364 7.4ZM1418.6 0L1448.3 0L1448.3 7.4L1418.6 7.4ZM1473.1 0L1502.9 0L1502.9 7.4L1473.1 7.4ZM1527.7 0L1557.4 0L1557.4 7.4L1527.7 7.4ZM1582.2 0L1612 0L1612 7.4L1582.2 7.4ZM1636.8 0L1636.8 0L1636.8 7.4L1636.8 7.4Z"
+     },
+     {
+      "id": "mn4k-specials-bistro-e",
+      "type": "shape",
+      "name": "Price disc",
+      "shape": "ellipse",
+      "x": 148.8,
+      "y": 1730.68,
+      "w": 446.4,
+      "h": 446.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f2c14e"
+      }
+     },
+     {
+      "id": "mn4k-specials-bistro-f",
+      "type": "text",
+      "name": "Price",
+      "x": 184.51,
+      "y": 1881.57,
+      "w": 374.98,
+      "h": 144.61,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$17"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 133.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn4k-specials-bistro-g",
+      "type": "text",
+      "name": "Dish",
+      "x": 694.4,
+      "y": 1851.92,
+      "w": 1636.8,
+      "h": 107.14,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pan-fried trout"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 99.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn4k-specials-bistro-h",
+      "type": "text",
+      "name": "Dish description",
+      "x": 694.4,
+      "y": 1973.94,
+      "w": 1636.8,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brown butter, capers, new potatoes"
+       }
+      ],
+      "font": "lato",
+      "size": 54.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn4k-specials-bistro-i",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "path",
+      "x": 694.4,
+      "y": 2304.11,
+      "w": 1636.8,
+      "h": 7.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e7dccb"
+      },
+      "d": "M0 0L29.8 0L29.8 7.4L0 7.4ZM54.6 0L84.3 0L84.3 7.4L54.6 7.4ZM109.1 0L138.9 0L138.9 7.4L109.1 7.4ZM163.7 0L193.4 0L193.4 7.4L163.7 7.4ZM218.2 0L248 0L248 7.4L218.2 7.4ZM272.8 0L302.6 0L302.6 7.4L272.8 7.4ZM327.4 0L357.1 0L357.1 7.4L327.4 7.4ZM381.9 0L411.7 0L411.7 7.4L381.9 7.4ZM436.5 0L466.2 0L466.2 7.4L436.5 7.4ZM491 0L520.8 0L520.8 7.4L491 7.4ZM545.6 0L575.4 0L575.4 7.4L545.6 7.4ZM600.2 0L629.9 0L629.9 7.4L600.2 7.4ZM654.7 0L684.5 0L684.5 7.4L654.7 7.4ZM709.3 0L739 0L739 7.4L709.3 7.4ZM763.8 0L793.6 0L793.6 7.4L763.8 7.4ZM818.4 0L848.2 0L848.2 7.4L818.4 7.4ZM873 0L902.7 0L902.7 7.4L873 7.4ZM927.5 0L957.3 0L957.3 7.4L927.5 7.4ZM982.1 0L1011.8 0L1011.8 7.4L982.1 7.4ZM1036.6 0L1066.4 0L1066.4 7.4L1036.6 7.4ZM1091.2 0L1121 0L1121 7.4L1091.2 7.4ZM1145.8 0L1175.5 0L1175.5 7.4L1145.8 7.4ZM1200.3 0L1230.1 0L1230.1 7.4L1200.3 7.4ZM1254.9 0L1284.6 0L1284.6 7.4L1254.9 7.4ZM1309.4 0L1339.2 0L1339.2 7.4L1309.4 7.4ZM1364 0L1393.8 0L1393.8 7.4L1364 7.4ZM1418.6 0L1448.3 0L1448.3 7.4L1418.6 7.4ZM1473.1 0L1502.9 0L1502.9 7.4L1473.1 7.4ZM1527.7 0L1557.4 0L1557.4 7.4L1527.7 7.4ZM1582.2 0L1612 0L1612 7.4L1582.2 7.4ZM1636.8 0L1636.8 0L1636.8 7.4L1636.8 7.4Z"
+     },
+     {
+      "id": "mn4k-specials-bistro-j",
+      "type": "shape",
+      "name": "Price disc",
+      "shape": "ellipse",
+      "x": 148.8,
+      "y": 2436.09,
+      "w": 446.4,
+      "h": 446.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "mn4k-specials-bistro-k",
+      "type": "text",
+      "name": "Price",
+      "x": 184.51,
+      "y": 2586.99,
+      "w": 374.98,
+      "h": 144.61,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$15"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 133.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn4k-specials-bistro-l",
+      "type": "text",
+      "name": "Dish",
+      "x": 694.4,
+      "y": 2557.33,
+      "w": 1636.8,
+      "h": 107.14,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Spring pea risotto"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 99.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn4k-specials-bistro-m",
+      "type": "text",
+      "name": "Dish description",
+      "x": 694.4,
+      "y": 2679.35,
+      "w": 1636.8,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Parmesan, lemon, pea shoots"
+       }
+      ],
+      "font": "lato",
+      "size": 54.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn4k-specials-bistro-n",
+      "type": "shape",
+      "name": "Note card",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 3061.6,
+      "w": 2182.4,
+      "h": 297.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe7da"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "mn4k-specials-bistro-o",
+      "type": "text",
+      "name": "Chef note",
+      "x": 223.2,
+      "y": 3116.27,
+      "w": 2033.6,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The peas came in this morning from a farm ten minutes away. Enjoy!"
+       }
+      ],
+      "font": "lato",
+      "size": 54.6,
+      "weight": 400,
+      "italic": true,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn4k-specials-bistro-p",
+      "type": "text",
+      "name": "Signature",
+      "x": 223.2,
+      "y": 3208.09,
+      "w": 2033.6,
+      "h": 96.44,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Chef Marta"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 89.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "mn4k-specials-bistro",
+   "locale": "en",
+   "tags": [
+    "menu",
+    "food menu",
+    "restaurant menu",
+    "printable menu",
+    "local business",
+    "small business",
+    "topic:food",
+    "daily specials",
+    "specials board",
+    "restaurant",
+    "chef special",
+    "lunch",
+    "cream",
+    "orange",
+    "warm",
+    "elegant serif",
+    "english"
+   ]
+  }
+ }
+}

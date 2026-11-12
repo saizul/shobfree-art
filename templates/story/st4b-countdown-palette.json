@@ -1,0 +1,356 @@
+{
+ "id": "st4b-countdown-palette",
+ "title": {
+  "en": "Palette launch countdown story",
+  "bn": "প্যালেট লঞ্চ কাউন্টডাউন স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:beauty",
+  "story",
+  "launch",
+  "makeup"
+ ],
+ "locale": "en",
+ "fonts": [
+  "poppins",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#2b1055",
+  "#ffffff",
+  "#ff8a65",
+  "#feb47b",
+  "#e9d5ff"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-countdown-palette",
+  "name": "Palette launch countdown story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-countdown-palette-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#2b1055"
+    },
+    "objects": [
+     {
+      "id": "st4b-countdown-palette-0",
+      "type": "image",
+      "name": "Photo: cosmetics",
+      "asset": "beauty-08",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 864,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 103,
+       "w": 1600,
+       "h": 1280
+      }
+     },
+     {
+      "id": "st4b-countdown-palette-1",
+      "type": "shape",
+      "name": "Count ring",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 980.1,
+      "w": 384,
+      "h": 384,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#ff8a65",
+       "w": 19.200000000000003
+      }
+     },
+     {
+      "id": "st4b-countdown-palette-2",
+      "type": "shape",
+      "name": "Count arc",
+      "shape": "path",
+      "x": 64.8,
+      "y": 980.1,
+      "w": 384,
+      "h": 384,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M192 0A192 192 0 1 1 9.4 251.3L27.7 245.4A172.8 172.8 0 1 0 192 19.2Z"
+     },
+     {
+      "id": "st4b-countdown-palette-3",
+      "type": "text",
+      "name": "Days",
+      "x": 64.8,
+      "y": 1056.91,
+      "w": 384,
+      "h": 184.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "poppins",
+      "size": 184.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-palette-4",
+      "type": "text",
+      "name": "Days label",
+      "x": 481.2,
+      "y": 1152.28,
+      "w": 534,
+      "h": 39.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "days to go"
+       }
+      ],
+      "font": "poppins",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-palette-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 918,
+      "w": 950.4,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Coming soon"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-palette-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 1396.5,
+      "w": 950.4,
+      "h": 74.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Sunset palette"
+       }
+      ],
+      "font": "poppins",
+      "size": 69.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-palette-7",
+      "type": "text",
+      "name": "Date",
+      "x": 64.8,
+      "y": 1490.57,
+      "w": 950.4,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Launching Friday at noon"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 29.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-palette-9",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1566.77,
+      "w": 233.6,
+      "h": 67.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 33.75
+     },
+     {
+      "id": "st4b-countdown-palette-8",
+      "type": "text",
+      "name": "Call to action",
+      "x": 89.10000000000001,
+      "y": 1580.27,
+      "w": 185,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Remind me"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-palette-a",
+      "type": "text",
+      "name": "Brand",
+      "x": 102.38,
+      "y": 1844.4,
+      "w": 195,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Velour Lab"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-palette-b",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 1852.16,
+      "w": 23.33,
+      "h": 23.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "beauty-08": {
+    "id": "beauty-08",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1485,
+    "url": "/templates/assets/beauty-08.webp",
+    "name": "beauty-08"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-countdown-palette",
+   "locale": "en",
+   "tags": [
+    "topic:beauty",
+    "story",
+    "launch",
+    "makeup"
+   ]
+  }
+ }
+}

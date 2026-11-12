@@ -1,0 +1,401 @@
+{
+ "id": "li4a-factcheck-ai",
+ "title": {
+  "en": "Tech claim fact check",
+  "bn": "টেক দাবির ফ্যাক্ট চেক"
+ },
+ "category": "linkedin-post",
+ "size": {
+  "w": 1200,
+  "h": 1200,
+  "presetId": "li-post"
+ },
+ "tags": [
+  "topic:news",
+  "news",
+  "english",
+  "fact-check",
+  "topic:technology",
+  "ai"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "li4a-factcheck-ai",
+  "name": "Tech claim fact check",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 1200,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "li-post"
+  },
+  "pages": [
+   {
+    "id": "li4a-factcheck-ai-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.5,
+     "cy": 0,
+     "r": 1.1,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#1e293b"
+      },
+      {
+       "o": 1,
+       "c": "#0f172a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "li4a-factcheck-ai-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 78,
+      "y": 78,
+      "w": 600,
+      "h": 45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tech claim check"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-factcheck-ai-1",
+      "type": "shape",
+      "name": "Claim card",
+      "shape": "rect",
+      "x": 78,
+      "y": 162,
+      "w": 1044,
+      "h": 287.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 24,
+      "shadow": {
+       "c": "#00000029",
+       "x": 0,
+       "y": 9.600000000000001,
+       "blur": 36
+      }
+     },
+     {
+      "id": "li4a-factcheck-ai-2",
+      "type": "text",
+      "name": "Claim label",
+      "x": 138,
+      "y": 222,
+      "w": 600,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "THE CLAIM"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-factcheck-ai-7",
+      "type": "text",
+      "name": "Claim",
+      "x": 138,
+      "y": 282,
+      "w": 924,
+      "h": 107.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "“Turning your phone off every night makes the battery last twice as long.”"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 52.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-factcheck-ai-8",
+      "type": "shape",
+      "name": "Gauge sector",
+      "shape": "path",
+      "x": 384,
+      "y": 509.1,
+      "w": 432,
+      "h": 432,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f9d55"
+      },
+      "d": "M0 216A216 216 0 0 1 101.5 32.8L129 76.8A164.2 164.2 0 0 0 51.8 216Z"
+     },
+     {
+      "id": "li4a-factcheck-ai-9",
+      "type": "shape",
+      "name": "Gauge sector",
+      "shape": "path",
+      "x": 384,
+      "y": 509.1,
+      "w": 432,
+      "h": 432,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d98a0b"
+      },
+      "d": "M114.6 25.3A216 216 0 0 1 317.4 25.3L293.1 71.1A164.2 164.2 0 0 0 138.9 71.1Z"
+     },
+     {
+      "id": "li4a-factcheck-ai-a",
+      "type": "shape",
+      "name": "Gauge sector",
+      "shape": "path",
+      "x": 384,
+      "y": 509.1,
+      "w": 432,
+      "h": 432,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d1332e"
+      },
+      "d": "M330.5 32.8A216 216 0 0 1 432 216L380.2 216A164.2 164.2 0 0 0 303 76.8Z"
+     },
+     {
+      "id": "li4a-factcheck-ai-b",
+      "type": "shape",
+      "name": "Gauge needle",
+      "shape": "path",
+      "x": 384,
+      "y": 509.1,
+      "w": 432,
+      "h": 432,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "d": "M206.2 202.6L336.2 128.7L225.8 229.4ZM244.2 216L243.5 222.3L241.4 228.2L238 233.6L233.6 238L228.2 241.4L222.3 243.5L216 244.2L209.7 243.5L203.8 241.4L198.4 238L194 233.6L190.6 228.2L188.5 222.3L187.8 216L188.5 209.7L190.6 203.8L194 198.4L198.4 194L203.8 190.6L209.7 188.5L216 187.8L222.3 188.5L228.2 190.6L233.6 194L238 198.4L241.4 203.8L243.5 209.7Z"
+     },
+     {
+      "id": "li4a-factcheck-ai-c",
+      "type": "text",
+      "name": "Verdict",
+      "x": 78,
+      "y": 773.1,
+      "w": 1044,
+      "h": 97.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "MOSTLY FALSE"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 96,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-factcheck-ai-d",
+      "type": "shape",
+      "name": "Verdict rule",
+      "shape": "rect",
+      "x": 504,
+      "y": 883.02,
+      "w": 192,
+      "h": 9.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d1332e"
+      }
+     },
+     {
+      "id": "li4a-factcheck-ai-e",
+      "type": "text",
+      "name": "Explanation",
+      "x": 78,
+      "y": 919.02,
+      "w": 1044,
+      "h": 118.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Modern phones manage charging on their own. A weekly restart is fine; nightly shutdowns make little difference."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 39.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-factcheck-ai-f",
+      "type": "text",
+      "name": "Brand",
+      "x": 135,
+      "y": 1098,
+      "w": 206,
+      "h": 37.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Byte Brief"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 30,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-factcheck-ai-g",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 78,
+      "y": 1097.25,
+      "w": 39,
+      "h": 39,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "d": "M19.5 0L25.3 13.7L39 19.5L25.3 25.3L19.5 39L13.7 25.3L0 19.5L13.7 13.7Z"
+     },
+     {
+      "id": "li4a-factcheck-ai-h",
+      "type": "text",
+      "name": "Handle",
+      "x": 620.88,
+      "y": 1098,
+      "w": 501.12,
+      "h": 45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "bytebrief.example"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 30,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "li4a-factcheck-ai",
+   "locale": "en",
+   "tags": [
+    "topic:news",
+    "news",
+    "english",
+    "fact-check",
+    "topic:technology",
+    "ai"
+   ]
+  }
+ }
+}

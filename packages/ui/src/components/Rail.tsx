@@ -10,11 +10,17 @@ export const RAIL: { id: PanelId; icon: string; label: Key }[] = [
   { id: 'elements', icon: 'elements', label: 'rail.elements' },
   { id: 'text', icon: 'text', label: 'rail.text' },
   { id: 'uploads', icon: 'uploads', label: 'rail.uploads' },
+  { id: 'draw', icon: 'draw', label: 'rail.draw' },
+  { id: 'tools', icon: 'tools', label: 'rail.tools' },
+  { id: 'projects', icon: 'projects', label: 'rail.projects' },
+  { id: 'apps', icon: 'apps', label: 'rail.apps' },
   { id: 'background', icon: 'background', label: 'rail.background' },
   { id: 'layers', icon: 'layers', label: 'rail.layers' },
   { id: 'resize', icon: 'resize', label: 'rail.resize' },
   { id: 'more', icon: 'advanced', label: 'rail.more' },
 ];
+/** Shown in the desktop rail (Resize lives in the header). */
+const RAIL_DESKTOP: PanelId[] = ['templates', 'elements', 'text', 'uploads', 'draw', 'tools', 'projects', 'apps', 'background', 'layers'];
 
 /** Lazy panel modules (each its own chunk). */
 const LOADERS: Record<PanelId, () => Promise<{ default: ComponentType }>> = {
@@ -22,6 +28,10 @@ const LOADERS: Record<PanelId, () => Promise<{ default: ComponentType }>> = {
   elements: () => import('../panels/ElementsPanel'),
   text: () => import('../panels/TextPanel'),
   uploads: () => import('../panels/UploadsPanel'),
+  draw: () => import('../panels/DrawPanel'),
+  tools: () => import('../panels/ToolsPanel'),
+  projects: () => import('../panels/ProjectsPanel'),
+  apps: () => import('../panels/AppsPanel'),
   background: () => import('../panels/BackgroundPanel'),
   layers: () => import('../panels/LayersPanel'),
   resize: () => import('../panels/ResizePanel'),
@@ -40,7 +50,7 @@ function open(id: PanelId) {
 export function Rail() {
   return (
     <nav class="sf-rail" aria-label="Tools">
-      {RAIL.map((r) => (
+      {[...RAIL.filter((r) => RAIL_DESKTOP.includes(r.id)), null, RAIL.find((r) => r.id === 'more')!].map((r) => !r ? <span class="sf-rail__spacer" /> : (
         <button
           type="button"
           class={`sf-rail__btn${panel.value === r.id ? ' is-active' : ''}`}
@@ -59,7 +69,7 @@ export function Rail() {
 }
 
 const TABS: PanelId[] = ['templates', 'elements', 'text', 'uploads'];
-const MORE: PanelId[] = ['background', 'layers', 'resize', 'more'];
+const MORE: PanelId[] = ['draw', 'tools', 'projects', 'apps', 'background', 'layers', 'resize', 'more'];
 
 export function TabBar() {
   const p = panel.value;

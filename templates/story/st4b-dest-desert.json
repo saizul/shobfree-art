@@ -1,0 +1,427 @@
+{
+ "id": "st4b-dest-desert",
+ "title": {
+  "en": "Destination story",
+  "bn": "গন্তব্য স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:travel",
+  "story",
+  "destination",
+  "adventure"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "bebas-neue"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-dest-desert",
+  "name": "Destination story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-dest-desert-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f4e9dc"
+    },
+    "objects": [
+     {
+      "id": "st4b-dest-desert-0",
+      "type": "image",
+      "name": "Photo: mountain",
+      "asset": "mountain-09",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 400,
+       "y": 0,
+       "w": 480,
+       "h": 853
+      }
+     },
+     {
+      "id": "st4b-dest-desert-1",
+      "type": "shape",
+      "name": "Bottom scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 729.6,
+      "w": 1080,
+      "h": 1190.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#06121f00"
+        },
+        {
+         "o": 0.55,
+         "c": "#06121fd1"
+        },
+        {
+         "o": 1,
+         "c": "#06121ff5"
+        }
+       ]
+      }
+     },
+     {
+      "id": "st4b-dest-desert-2",
+      "type": "shape",
+      "name": "Top scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#06121fbf"
+        },
+        {
+         "o": 1,
+         "c": "#06121f00"
+        }
+       ]
+      }
+     },
+     {
+      "id": "st4b-dest-desert-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 103.95,
+      "y": 64.8,
+      "w": 220,
+      "h": 39.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Peak & Path"
+       }
+      ],
+      "font": "inter",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-dest-desert-4",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 72.23,
+      "w": 24.3,
+      "h": 24.3,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "st4b-dest-desert-5",
+      "type": "shape",
+      "name": "Fare stub",
+      "shape": "path",
+      "x": 756,
+      "y": 54,
+      "w": 259.2,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "d": "M0 0H259.2V103.2A17.3 17.3 0 0 0 259.2 137.8V194.4H0V137.8A17.3 17.3 0 0 0 0 103.2Z",
+      "shadow": {
+       "c": "#00000040",
+       "x": 0,
+       "y": 6.48,
+       "blur": 21.6
+      }
+     },
+     {
+      "id": "st4b-dest-desert-6",
+      "type": "text",
+      "name": "Fare label",
+      "x": 772.2,
+      "y": 71.28,
+      "w": 226.8,
+      "h": 34.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "from"
+       }
+      ],
+      "font": "inter",
+      "size": 24,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-dest-desert-7",
+      "type": "text",
+      "name": "Fare",
+      "x": 772.2,
+      "y": 116.8,
+      "w": 226.8,
+      "h": 57.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1,890"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 62.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-dest-desert-8",
+      "type": "text",
+      "name": "Fare note",
+      "x": 772.2,
+      "y": 194.06,
+      "w": 226.8,
+      "h": 34.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "all inclusive"
+       }
+      ],
+      "font": "inter",
+      "size": 24,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-dest-desert-9",
+      "type": "text",
+      "name": "Destination",
+      "x": 54,
+      "y": 1466.4,
+      "w": 972,
+      "h": 291.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "CANYONS"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 324,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.9,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-dest-desert-a",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 1338.61,
+      "w": 950.4,
+      "h": 40.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Small group · 8 days"
+       }
+      ],
+      "font": "inter",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-dest-desert-b",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 1390.15,
+      "w": 950.4,
+      "h": 54.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Canyons, stars and slow mornings"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 59.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-dest-desert-d",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1783.92,
+      "w": 397.54,
+      "h": 68.82,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5e6e42"
+      },
+      "radius": 34.410000000000004
+     },
+     {
+      "id": "st4b-dest-desert-c",
+      "type": "text",
+      "name": "Call to action",
+      "x": 90.07200000000002,
+      "y": 1797.96,
+      "w": 347,
+      "h": 40.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Swipe for details"
+       }
+      ],
+      "font": "inter",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "mountain-09": {
+    "id": "mountain-09",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 853,
+    "url": "/templates/assets/mountain-09.webp",
+    "name": "mountain-09"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-dest-desert",
+   "locale": "en",
+   "tags": [
+    "topic:travel",
+    "story",
+    "destination",
+    "adventure"
+   ]
+  }
+ }
+}

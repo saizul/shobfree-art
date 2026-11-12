@@ -1,0 +1,701 @@
+{
+ "id": "pin4m-board-gap",
+ "title": {
+  "en": "Gap year boarding pass pin"
+ },
+ "category": "pinterest-pin",
+ "size": {
+  "w": 1000,
+  "h": 1500,
+  "presetId": "pinterest"
+ },
+ "tags": [
+  "pinterest pin",
+  "pinterest",
+  "pin",
+  "personal",
+  "everyday",
+  "topic:travel",
+  "topic:education",
+  "boarding pass",
+  "gap year",
+  "backpacking",
+  "vertical 2:3",
+  "navy",
+  "dark blue",
+  "techy",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pin4m-board-gap",
+  "name": "Gap year boarding pass pin",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1000,
+   "h": 1500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "pinterest"
+  },
+  "pages": [
+   {
+    "id": "pin4m-board-gap-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0f172a"
+      },
+      {
+       "o": 1,
+       "c": "#1e293b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "pin4m-board-gap-0",
+      "type": "shape",
+      "name": "Ticket",
+      "shape": "rect",
+      "x": 60,
+      "y": 150,
+      "w": 880,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 30,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 10,
+       "blur": 30
+      }
+     },
+     {
+      "id": "pin4m-board-gap-1",
+      "type": "shape",
+      "name": "Ticket header",
+      "shape": "rect",
+      "x": 60,
+      "y": 150,
+      "w": 880,
+      "h": 110,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 30
+     },
+     {
+      "id": "pin4m-board-gap-2",
+      "type": "shape",
+      "name": "Ticket header base",
+      "shape": "rect",
+      "x": 60,
+      "y": 230,
+      "w": 880,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "pin4m-board-gap-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 110,
+      "y": 186.25,
+      "w": 528,
+      "h": 37.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Boarding pass"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 30,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4m-board-gap-4",
+      "type": "icon",
+      "name": "Plane icon",
+      "icon": "lucide:plane",
+      "x": 840,
+      "y": 179,
+      "w": 52,
+      "h": 52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "pin4m-board-gap-5",
+      "type": "text",
+      "name": "From code",
+      "x": 110,
+      "y": 310,
+      "w": 316.8,
+      "h": 112.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "HOM"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 110,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4m-board-gap-6",
+      "type": "text",
+      "name": "To code",
+      "x": 573.2,
+      "y": 310,
+      "w": 316.8,
+      "h": 112.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "WLD"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 110,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4m-board-gap-7",
+      "type": "shape",
+      "name": "Route",
+      "shape": "path",
+      "x": 426.8,
+      "y": 370.5,
+      "w": 146.4,
+      "h": 5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#227195"
+      },
+      "d": "M0 0L12 0L12 3L0 3ZM22 0L34 0L34 3L22 3ZM44 0L56 0L56 3L44 3ZM66 0L78 0L78 3L66 3ZM88 0L100 0L100 3L88 3ZM110 0L122 0L122 3L110 3ZM132 0L144 0L144 3L132 3Z"
+     },
+     {
+      "id": "pin4m-board-gap-8",
+      "type": "text",
+      "name": "From name",
+      "x": 110,
+      "y": 436.5,
+      "w": 316.8,
+      "h": 39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hometown"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 26,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5d5d66"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4m-board-gap-9",
+      "type": "text",
+      "name": "To name",
+      "x": 573.2,
+      "y": 436.5,
+      "w": 316.8,
+      "h": 39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The world"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 26,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5d5d66"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4m-board-gap-a",
+      "type": "text",
+      "name": "Field label",
+      "x": 110,
+      "y": 515.5,
+      "w": 370,
+      "h": 27.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Traveller"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 22,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5d5d66"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4m-board-gap-b",
+      "type": "text",
+      "name": "Field value",
+      "x": 110,
+      "y": 549.5,
+      "w": 370,
+      "h": 34.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sam Reyes"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4m-board-gap-c",
+      "type": "text",
+      "name": "Field label",
+      "x": 500,
+      "y": 515.5,
+      "w": 370,
+      "h": 27.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Departs"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 22,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5d5d66"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4m-board-gap-d",
+      "type": "text",
+      "name": "Field value",
+      "x": 500,
+      "y": 549.5,
+      "w": 370,
+      "h": 34.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 October"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4m-board-gap-e",
+      "type": "text",
+      "name": "Field label",
+      "x": 110,
+      "y": 615.5,
+      "w": 370,
+      "h": 27.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Duration"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 22,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5d5d66"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4m-board-gap-f",
+      "type": "text",
+      "name": "Field value",
+      "x": 110,
+      "y": 649.5,
+      "w": 370,
+      "h": 34.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9 months"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4m-board-gap-g",
+      "type": "text",
+      "name": "Field label",
+      "x": 500,
+      "y": 615.5,
+      "w": 370,
+      "h": 27.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Budget"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 22,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5d5d66"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4m-board-gap-h",
+      "type": "text",
+      "name": "Field value",
+      "x": 500,
+      "y": 649.5,
+      "w": 370,
+      "h": 34.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tight"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4m-board-gap-i",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "path",
+      "x": 90,
+      "y": 725.5,
+      "w": 820,
+      "h": 4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c8c8d0"
+      },
+      "d": "M0 0L10 0L10 3L0 3ZM19 0L29 0L29 3L19 3ZM38 0L48 0L48 3L38 3ZM57 0L67 0L67 3L57 3ZM76 0L86 0L86 3L76 3ZM95 0L105 0L105 3L95 3ZM114 0L124 0L124 3L114 3ZM133 0L143 0L143 3L133 3ZM152 0L162 0L162 3L152 3ZM171 0L181 0L181 3L171 3ZM190 0L200 0L200 3L190 3ZM209 0L219 0L219 3L209 3ZM228 0L238 0L238 3L228 3ZM247 0L257 0L257 3L247 3ZM266 0L276 0L276 3L266 3ZM285 0L295 0L295 3L285 3ZM304 0L314 0L314 3L304 3ZM323 0L333 0L333 3L323 3ZM342 0L352 0L352 3L342 3ZM361 0L371 0L371 3L361 3ZM380 0L390 0L390 3L380 3ZM399 0L409 0L409 3L399 3ZM418 0L428 0L428 3L418 3ZM437 0L447 0L447 3L437 3ZM456 0L466 0L466 3L456 3ZM475 0L485 0L485 3L475 3ZM494 0L504 0L504 3L494 3ZM513 0L523 0L523 3L513 3ZM532 0L542 0L542 3L532 3ZM551 0L561 0L561 3L551 3ZM570 0L580 0L580 3L570 3ZM589 0L599 0L599 3L589 3ZM608 0L618 0L618 3L608 3ZM627 0L637 0L637 3L627 3ZM646 0L656 0L656 3L646 3ZM665 0L675 0L675 3L665 3ZM684 0L694 0L694 3L684 3ZM703 0L713 0L713 3L703 3ZM722 0L732 0L732 3L722 3ZM741 0L751 0L751 3L741 3ZM760 0L770 0L770 3L760 3ZM779 0L789 0L789 3L779 3ZM798 0L808 0L808 3L798 3ZM817 0L820 0L820 3L817 3Z"
+     },
+     {
+      "id": "pin4m-board-gap-j",
+      "type": "shape",
+      "name": "Notch",
+      "shape": "ellipse",
+      "x": 36,
+      "y": 701.5,
+      "w": 48,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "pin4m-board-gap-k",
+      "type": "shape",
+      "name": "Notch",
+      "shape": "ellipse",
+      "x": 916,
+      "y": 701.5,
+      "w": 48,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      }
+     },
+     {
+      "id": "pin4m-board-gap-l",
+      "type": "image",
+      "name": "Photo: beach",
+      "asset": "beach-12",
+      "x": 110,
+      "y": 765.5,
+      "w": 440,
+      "h": 544.5,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 295,
+       "y": 0,
+       "w": 689,
+       "h": 853
+      },
+      "mask": {
+       "frame": "rounded"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "pin4m-board-gap-m",
+      "type": "text",
+      "name": "Headline",
+      "x": 580,
+      "y": 765.5,
+      "w": 310,
+      "h": 89.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gap Year Starts Now"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 44,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4m-board-gap-n",
+      "type": "text",
+      "name": "Caption",
+      "x": 580,
+      "y": 865.26,
+      "w": 310,
+      "h": 75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12 countries, one backpack."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 25,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5d5d66"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4m-board-gap-o",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 580,
+      "y": 1146.65,
+      "w": 310,
+      "h": 163.35,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f24"
+      },
+      "d": "M0 0L5.8 0L5.8 163.4L0 163.4ZM8.6 0L12 0L12 163.4L8.6 163.4ZM15.2 0L20.5 0L20.5 163.4L15.2 163.4ZM25.6 0L28.4 0L28.4 163.4L25.6 163.4ZM33.8 0L40.2 0L40.2 163.4L33.8 163.4ZM42.5 0L46.6 0L46.6 163.4L42.5 163.4ZM50.9 0L52.6 0L52.6 163.4L50.9 163.4ZM57 0L60.9 0L60.9 163.4L57 163.4ZM66.2 0L68.4 0L68.4 163.4L66.2 163.4ZM72.6 0L75.9 0L75.9 163.4L72.6 163.4ZM79 0L81.3 0L81.3 163.4L79 163.4ZM84.8 0L86.5 0L86.5 163.4L84.8 163.4ZM89.4 0L92.2 0L92.2 163.4L89.4 163.4ZM97.5 0L102.5 0L102.5 163.4L97.5 163.4ZM106.9 0L109.7 0L109.7 163.4L106.9 163.4ZM114.4 0L115.9 0L115.9 163.4L114.4 163.4ZM119.2 0L125.6 0L125.6 163.4L119.2 163.4ZM127.4 0L130.5 0L130.5 163.4L127.4 163.4ZM132.8 0L137.5 0L137.5 163.4L132.8 163.4ZM140.7 0L144.2 0L144.2 163.4L140.7 163.4ZM145.9 0L152.6 0L152.6 163.4L145.9 163.4ZM156.4 0L163 0L163 163.4L156.4 163.4ZM167.3 0L171.1 0L171.1 163.4L167.3 163.4ZM174.3 0L180 0L180 163.4L174.3 163.4ZM183.6 0L190 0L190 163.4L183.6 163.4ZM194.3 0L196.7 0L196.7 163.4L194.3 163.4ZM201.2 0L205.7 0L205.7 163.4L201.2 163.4ZM210.4 0L217.1 0L217.1 163.4L210.4 163.4ZM221 0L227.5 0L227.5 163.4L221 163.4ZM233 0L237.5 0L237.5 163.4L233 163.4ZM242.7 0L248.9 0L248.9 163.4L242.7 163.4ZM253.5 0L256.3 0L256.3 163.4L253.5 163.4ZM260.1 0L263.6 0L263.6 163.4L260.1 163.4ZM268.4 0L274.6 0L274.6 163.4L268.4 163.4ZM276.7 0L280 0L280 163.4L276.7 163.4ZM282.8 0L288.5 0L288.5 163.4L282.8 163.4ZM291.4 0L294.4 0L294.4 163.4L291.4 163.4ZM300 0L304.2 0L304.2 163.4L300 163.4ZM306.8 0L309.9 0L309.9 163.4L306.8 163.4Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "beach-12": {
+    "id": "beach-12",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 853,
+    "url": "/templates/assets/beach-12.webp",
+    "name": "beach-12"
+   }
+  },
+  "meta": {
+   "templateId": "pin4m-board-gap",
+   "locale": "en",
+   "tags": [
+    "pinterest pin",
+    "pinterest",
+    "pin",
+    "personal",
+    "everyday",
+    "topic:travel",
+    "topic:education",
+    "boarding pass",
+    "gap year",
+    "backpacking",
+    "vertical 2:3",
+    "navy",
+    "dark blue",
+    "techy",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

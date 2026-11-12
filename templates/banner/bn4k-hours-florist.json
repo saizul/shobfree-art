@@ -1,0 +1,248 @@
+{
+ "id": "bn4k-hours-florist",
+ "title": {
+  "en": "Florist web banner"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "web banner",
+  "banner",
+  "website banner",
+  "local business",
+  "small business",
+  "topic:nature",
+  "topic:love",
+  "florist",
+  "flower delivery",
+  "flowers",
+  "pink",
+  "rose",
+  "soft",
+  "script",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn4k-hours-florist",
+  "name": "Florist web banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bn4k-hours-florist-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fbf5f3"
+    },
+    "objects": [
+     {
+      "id": "bn4k-hours-florist-0",
+      "type": "image",
+      "name": "Photo: flowers",
+      "asset": "flowers-03",
+      "x": 696,
+      "y": 0,
+      "w": 504,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 52,
+       "w": 1200,
+       "h": 1495
+      }
+     },
+     {
+      "id": "bn4k-hours-florist-1",
+      "type": "shape",
+      "name": "Slant edge",
+      "shape": "path",
+      "x": 645.76,
+      "y": 0,
+      "w": 100.48,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf5f3"
+      },
+      "d": "M50.2 0L100.5 0L50.2 628L0 628Z"
+     },
+     {
+      "id": "bn4k-hours-florist-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 50.24,
+      "y": 101.82,
+      "w": 620.64,
+      "h": 26.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Petal & Stem"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 21.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4k-hours-florist-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 50.24,
+      "y": 138.62,
+      "w": 620.64,
+      "h": 224.28,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Same-Day Flowers"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 106.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4k-hours-florist-4",
+      "type": "icon",
+      "name": "Clock icon",
+      "icon": "lucide:clock",
+      "x": 50.24,
+      "y": 455.93,
+      "w": 35.17,
+      "h": 35.17,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "bn4k-hours-florist-6",
+      "type": "shape",
+      "name": "Hours chip shape",
+      "shape": "rect",
+      "x": 100.48,
+      "y": 452.16,
+      "w": 303.93,
+      "h": 53.05,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6e7e2"
+      },
+      "radius": 11.869200000000001
+     },
+     {
+      "id": "bn4k-hours-florist-5",
+      "type": "text",
+      "name": "Hours chip",
+      "x": 118.9432,
+      "y": 462.18287999999995,
+      "w": 267,
+      "h": 33,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Order by 2 pm"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 26.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "flowers-03": {
+    "id": "flowers-03",
+    "mime": "image/webp",
+    "w": 1200,
+    "h": 1600,
+    "url": "/templates/assets/flowers-03.webp",
+    "name": "flowers-03"
+   }
+  },
+  "meta": {
+   "templateId": "bn4k-hours-florist",
+   "locale": "en",
+   "tags": [
+    "web banner",
+    "banner",
+    "website banner",
+    "local business",
+    "small business",
+    "topic:nature",
+    "topic:love",
+    "florist",
+    "flower delivery",
+    "flowers",
+    "pink",
+    "rose",
+    "soft",
+    "script",
+    "english"
+   ]
+  }
+ }
+}

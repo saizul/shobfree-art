@@ -1,0 +1,742 @@
+{
+ "id": "fl4b-opening-market",
+ "title": {
+  "en": "Farmers market flyer",
+  "bn": "কৃষক বাজার ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "topic:food",
+  "flyer",
+  "market",
+  "local"
+ ],
+ "locale": "en",
+ "fonts": [
+  "alfa-slab-one",
+  "work-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl4b-opening-market",
+  "name": "Farmers market flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "fl4b-opening-market-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ecfdf5"
+    },
+    "objects": [
+     {
+      "id": "fl4b-opening-market-0",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "path",
+      "x": 173.6,
+      "y": 173.6,
+      "w": 2132.8,
+      "h": 1403.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c6f3df"
+      },
+      "d": "M0 1403.2V1066.4A1066.4 1066.4 0 0 1 2132.8 1066.4V1403.2Z"
+     },
+     {
+      "id": "fl4b-opening-market-1",
+      "type": "image",
+      "name": "Photo: produce",
+      "asset": "food-17",
+      "x": 173.6,
+      "y": 173.6,
+      "w": 2132.8,
+      "h": 1403.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 405,
+       "w": 1200,
+       "h": 789
+      },
+      "mask": {
+       "d": "M0 1V0.5C0 0.225 .22 0 .5 0C.78 0 1 0.225 1 0.5V1Z"
+      }
+     },
+     {
+      "id": "fl4b-opening-market-2",
+      "type": "shape",
+      "name": "Ribbon",
+      "shape": "path",
+      "x": 99.2,
+      "y": 1428,
+      "w": 2281.6,
+      "h": 297.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "d": "M0 0L2281.6 0L2207.2 148.8L2281.6 297.6L0 297.6L74.4 148.8Z",
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 14.879999999999999,
+       "blur": 49.6
+      }
+     },
+     {
+      "id": "fl4b-opening-market-3",
+      "type": "text",
+      "name": "Ribbon text",
+      "x": 322.4,
+      "y": 1498.68,
+      "w": 1835.2,
+      "h": 156.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Every Sunday"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 148.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-market-4",
+      "type": "shape",
+      "name": "Date tile",
+      "shape": "rect",
+      "x": 1760.8,
+      "y": 1849.6,
+      "w": 545.6,
+      "h": 611.07,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 43.648,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 19.840000000000003,
+       "blur": 62
+      }
+     },
+     {
+      "id": "fl4b-opening-market-5",
+      "type": "shape",
+      "name": "Date band",
+      "shape": "rect",
+      "x": 1760.8,
+      "y": 1849.6,
+      "w": 545.6,
+      "h": 163.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "radius": 43.648
+     },
+     {
+      "id": "fl4b-opening-market-6",
+      "type": "shape",
+      "name": "Date band base",
+      "shape": "rect",
+      "x": 1760.8,
+      "y": 1947.81,
+      "w": 545.6,
+      "h": 65.47,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      }
+     },
+     {
+      "id": "fl4b-opening-market-7",
+      "type": "text",
+      "name": "Month",
+      "x": 1804.45,
+      "y": 1879.915,
+      "w": 458.3,
+      "h": 103.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "April"
+       }
+      ],
+      "font": "work-sans",
+      "size": 68.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ecfdf5"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-market-8",
+      "type": "text",
+      "name": "Day",
+      "x": 1793.54,
+      "y": 2050.12,
+      "w": 480.13,
+      "h": 272.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "06"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 272.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-market-9",
+      "type": "text",
+      "name": "Weekday",
+      "x": 1804.45,
+      "y": 2333.832,
+      "w": 458.3,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sunday"
+       }
+      ],
+      "font": "work-sans",
+      "size": 60,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-market-e",
+      "type": "text",
+      "name": "Headline",
+      "x": 173.6,
+      "y": 1849.6,
+      "w": 1463.2,
+      "h": 483.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverside Farmers Market returns"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 153.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-market-f",
+      "type": "text",
+      "name": "Subheading",
+      "x": 173.6,
+      "y": 2367.87,
+      "w": 1463.2,
+      "h": 197.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thirty local growers, bakers and makers by the river."
+       }
+      ],
+      "font": "work-sans",
+      "size": 65.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-market-g",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2688.97,
+      "w": 1016.8,
+      "h": 111.91,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-opening-market-h",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:apple",
+      "x": 248,
+      "y": 2670.53,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      }
+     },
+     {
+      "id": "fl4b-opening-market-i",
+      "type": "text",
+      "name": "Perk",
+      "x": 446.4,
+      "y": 2661.56,
+      "w": 669.6,
+      "h": 166.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Seasonal fruit and veg"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 79.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-market-j",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 1289.6,
+      "y": 2688.97,
+      "w": 1016.8,
+      "h": 111.91,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-opening-market-k",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:wheat",
+      "x": 1364,
+      "y": 2670.53,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      }
+     },
+     {
+      "id": "fl4b-opening-market-l",
+      "type": "text",
+      "name": "Perk",
+      "x": 1562.4,
+      "y": 2661.56,
+      "w": 669.6,
+      "h": 166.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fresh bread and cheese"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 79.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-market-m",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2850.49,
+      "w": 1016.8,
+      "h": 111.91,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-opening-market-n",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:guitar",
+      "x": 248,
+      "y": 2832.04,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      }
+     },
+     {
+      "id": "fl4b-opening-market-o",
+      "type": "text",
+      "name": "Perk",
+      "x": 446.4,
+      "y": 2864.76,
+      "w": 669.6,
+      "h": 83.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Live folk music"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 79.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-market-p",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 1289.6,
+      "y": 2850.49,
+      "w": 1016.8,
+      "h": 111.91,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-opening-market-q",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:shopping-bag",
+      "x": 1364,
+      "y": 2832.04,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      }
+     },
+     {
+      "id": "fl4b-opening-market-r",
+      "type": "text",
+      "name": "Perk",
+      "x": 1562.4,
+      "y": 2823.07,
+      "w": 669.6,
+      "h": 166.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bring your own bag"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 79.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-market-s",
+      "type": "shape",
+      "name": "Footer band",
+      "shape": "rect",
+      "x": 0,
+      "y": 3210.4,
+      "w": 2480,
+      "h": 297.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      }
+     },
+     {
+      "id": "fl4b-opening-market-t",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:calendar",
+      "x": 173.6,
+      "y": 3319.52,
+      "w": 84.32,
+      "h": 84.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      }
+     },
+     {
+      "id": "fl4b-opening-market-u",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 287.68,
+      "y": 3315.18,
+      "w": 572.05,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From 6 April"
+       }
+      ],
+      "font": "work-sans",
+      "size": 62,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ecfdf5"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-market-v",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:clock",
+      "x": 884.53,
+      "y": 3319.52,
+      "w": 84.32,
+      "h": 84.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      }
+     },
+     {
+      "id": "fl4b-opening-market-w",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 998.61,
+      "y": 3315.18,
+      "w": 572.05,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8 AM – 1 PM"
+       }
+      ],
+      "font": "work-sans",
+      "size": 62,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ecfdf5"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-market-x",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:map-pin",
+      "x": 1595.47,
+      "y": 3319.52,
+      "w": 84.32,
+      "h": 84.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      }
+     },
+     {
+      "id": "fl4b-opening-market-y",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 1709.55,
+      "y": 3315.18,
+      "w": 572.05,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverside Park"
+       }
+      ],
+      "font": "work-sans",
+      "size": 62,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ecfdf5"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-17": {
+    "id": "food-17",
+    "mime": "image/webp",
+    "w": 1200,
+    "h": 1600,
+    "url": "/templates/assets/food-17.webp",
+    "name": "food-17"
+   }
+  },
+  "meta": {
+   "templateId": "fl4b-opening-market",
+   "locale": "en",
+   "tags": [
+    "topic:food",
+    "flyer",
+    "market",
+    "local"
+   ]
+  }
+ }
+}

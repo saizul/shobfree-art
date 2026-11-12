@@ -1,0 +1,535 @@
+{
+ "id": "st4b-vote-heels",
+ "title": {
+  "en": "Shoes this or that story",
+  "bn": "জুতা ভোট স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:fashion",
+  "story",
+  "shoes",
+  "poll"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-vote-heels",
+  "name": "Shoes this or that story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-vote-heels-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#9e4f5c"
+    },
+    "objects": [
+     {
+      "id": "st4b-vote-heels-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 142.71,
+      "w": 950.4,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wedding season"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-heels-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 200.97,
+      "w": 950.4,
+      "h": 90.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Velvet or satin?"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 86.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-heels-2",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 334.89,
+      "w": 950.4,
+      "h": 711.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0dcd5"
+      },
+      "radius": 43.2
+     },
+     {
+      "id": "st4b-vote-heels-3",
+      "type": "image",
+      "name": "Photo: footwear",
+      "asset": "shoes-02",
+      "x": 64.8,
+      "y": 334.89,
+      "w": 950.4,
+      "h": 711.56,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 138,
+       "y": 0,
+       "w": 1324,
+       "h": 991
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st4b-vote-heels-4",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 108,
+      "y": 873.65,
+      "w": 864,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffffff2"
+      },
+      "radius": 27
+     },
+     {
+      "id": "st4b-vote-heels-5",
+      "type": "shape",
+      "name": "Option disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 900.65,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "st4b-vote-heels-6",
+      "type": "text",
+      "name": "Option letter",
+      "x": 129.6,
+      "y": 921.17,
+      "w": 86.4,
+      "h": 45.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 43.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-heels-7",
+      "type": "text",
+      "name": "Option",
+      "x": 237.6,
+      "y": 900.19,
+      "w": 712.8,
+      "h": 40.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Midnight velvet"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 38.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-heels-8",
+      "type": "text",
+      "name": "Option detail",
+      "x": 237.6,
+      "y": 945.35,
+      "w": 712.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Block heel, 6 cm"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-heels-9",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1078.85,
+      "w": 950.4,
+      "h": 711.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0dcd5"
+      },
+      "radius": 43.2
+     },
+     {
+      "id": "st4b-vote-heels-a",
+      "type": "image",
+      "name": "Photo: footwear",
+      "asset": "shoes-04",
+      "x": 64.8,
+      "y": 1078.85,
+      "w": 950.4,
+      "h": 711.56,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 1,
+       "w": 1600,
+       "h": 1198
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st4b-vote-heels-b",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 108,
+      "y": 1617.6,
+      "w": 864,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffffff2"
+      },
+      "radius": 27
+     },
+     {
+      "id": "st4b-vote-heels-c",
+      "type": "shape",
+      "name": "Option disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 1644.6,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      }
+     },
+     {
+      "id": "st4b-vote-heels-d",
+      "type": "text",
+      "name": "Option letter",
+      "x": 129.6,
+      "y": 1665.12,
+      "w": 86.4,
+      "h": 45.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 43.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-heels-e",
+      "type": "text",
+      "name": "Option",
+      "x": 237.6,
+      "y": 1644.14,
+      "w": 712.8,
+      "h": 40.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ivory satin"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 38.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-heels-f",
+      "type": "text",
+      "name": "Option detail",
+      "x": 237.6,
+      "y": 1689.31,
+      "w": 712.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kitten heel, 4 cm"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-heels-g",
+      "type": "shape",
+      "name": "Or badge",
+      "shape": "ellipse",
+      "x": 469.8,
+      "y": 992.45,
+      "w": 140.4,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "stroke": {
+       "c": "#9e4f5c",
+       "w": 10.8
+      }
+     },
+     {
+      "id": "st4b-vote-heels-h",
+      "type": "text",
+      "name": "Or",
+      "x": 486,
+      "y": 1039.96,
+      "w": 108,
+      "h": 45.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "or"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 43.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf5f3"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-heels-i",
+      "type": "text",
+      "name": "Brand",
+      "x": 431.92,
+      "y": 1828.2,
+      "w": 260,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Atelier Juno"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-heels-j",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 388.08,
+      "y": 1837.24,
+      "w": 27.22,
+      "h": 27.22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "shoes-02": {
+    "id": "shoes-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 991,
+    "url": "/templates/assets/shoes-02.webp",
+    "name": "shoes-02"
+   },
+   "shoes-04": {
+    "id": "shoes-04",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/shoes-04.webp",
+    "name": "shoes-04"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-vote-heels",
+   "locale": "en",
+   "tags": [
+    "topic:fashion",
+    "story",
+    "shoes",
+    "poll"
+   ]
+  }
+ }
+}

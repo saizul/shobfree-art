@@ -1,4 +1,6 @@
 import type { ComponentChildren } from 'preact';
+import { signal } from '@preact/signals';
+import { scalePathD } from '@art/engine/core';
 import type { BlendMode, Fill, Filters, ImageObj, Obj, QrObj, ShapeObj, Stroke, TextObj } from '@art/schema';
 import { textOf } from '@art/schema';
 import { doc, engine, isMobile, page, pageId, panel, popover, selected, update, updateSelected, exec } from '../state/store';
@@ -12,6 +14,15 @@ import { familyById } from '../lib/fonts';
 import { firstColorOf } from './colorUtil';
 import { align, distribute, duplicate, group, removeSelected, reorder, toggleLock, ungroup } from '../lib/actions';
 import { MOD } from './TopBar';
+import { ChartTools, LineTools, TableTools } from './SmartTools';
+import { ImageTools } from './ImageTools';
+import { media } from '../lib/media-hooks';
+import { paintStyle } from '../state/store';
+import { copyStyle } from '../lib/style';
+import { tidyPatches } from '../lib/tidy';
+import { TEXT_FX, textFxPatch } from '../lib/looks';
+import { appKind } from '../lib/app';
+import { MediaToolbar } from '../media'; // WP17 hook
 
 const Sep = () => <span class="sf-ctx__sep" aria-hidden="true" />;
 
@@ -44,7 +55,7 @@ function TextTools({ o }: { o: TextObj }) {
     <>
       <Pop
         id="font"
-        width={300}
+        width={320}
         trigger={(open, toggle) => (
           <button type="button" class={`sf-btn sf-btn--outline has-text sf-fontbtn${open ? ' is-active' : ''}`} onClick={toggle} aria-expanded={open} aria-label={`${t('tb.font')}: ${fam?.name ?? o.font}`} data-tip={t('tb.font')} data-tip-pos="below" data-testid="font-btn">
             <span class="sf-fontbtn__name">{fam?.name ?? o.font}</span>
@@ -52,7 +63,7 @@ function TextTools({ o }: { o: TextObj }) {
           </button>
         )}
       >
-        {() => <FontPicker value={o.font} sample={textOf(o)} onPick={(f) => { remember('font', f.id); updateSelected({ font: f.id, weight: f.weights.reduce((a, b) => (Math.abs(b - o.weight) < Math.abs(a - o.weight) ? b : a), f.weights[0]!) } as Partial<Obj>); }} />}
+        {() => <FontPicker value={o.font} weight={o.weight} sample={textOf(o)} onPick={(f, w, it) => { remember('font', f.id); updateSelected({ font: f.id, weight: w ?? f.weights.reduce((a, b) => (Math.abs(b - o.weight) < Math.abs(a - o.weight) ? b : a), f.weights[0]!), ...(w !== undefined ? { italic: !!it } : {}) } as Partial<Obj>); }} />}
       </Pop>
       <div class="sf-sizer" role="group" aria-label={t('tb.size')}>
         <button type="button" class="sf-btn sf-btn--ghost" aria-label={t('tb.smaller')} data-tip={t('tb.smaller')} data-tip-pos="below" onClick={() => setSize(o.size - Math.max(1, Math.round(o.size * 0.08)))}><Icon name="minus" size={16} /></button>
@@ -89,6 +100,13 @@ function TextEffects({ o }: { o: TextObj }) {
   const c0 = firstColorOf(o.fill);
   return (
     <div class="sf-effects">
+      <div class="sf-fxgrid sf-fxgrid--sm" role="group" aria-label={t('apps.textfx')}>
+        {TEXT_FX.map((fx) => (
+          <button type="button" class="sf-fxcell" onClick={() => updateSelected((x) => (x.type === 'text' ? (textFxPatch(x, fx) as Partial<Obj>) : null))} data-fx={fx}>
+            <span class={`sf-fxdemo sf-fxdemo--${fx}`}>Ag</span><span>{t(`fx.${fx}` as Key)}</span>
+          </button>
+        ))}
+      </div>
       <Toggle label={t('tb.shadow')} checked={!!o.shadow} onChange={(v) => updateSelected({ shadow: v ? { c: 'rgba(0,0,0,0.35)', x: 0, y: Math.round(o.size * 0.06), blur: Math.round(o.size * 0.15) } : undefined } as Partial<Obj>)} />
       {o.shadow && (
         <div class="sf-effects__sub">
@@ -137,7 +155,7 @@ function InlineColor({ id, label, value, onChange }: { id: string; label: string
 
 /* ---------------- shape ---------------- */
 function ShapeTools({ o }: { o: ShapeObj }) {
-  const open = o.shape === 'line' || o.shape === 'arrow';
+  const open = o.shape === 'line' || o.shape === 'arrow' || !!appKind(o, 'connector');
   const st = o.stroke;
   const style = !st || !st.w ? 'none' : st.dash ? (st.dash[0]! <= st.w ? 'dot' : 'dash') : 'solid';
   const setStyle = (s: string) => {
@@ -172,109 +190,6 @@ function InlineStrokeColor({ o }: { o: ShapeObj }) {
 }
 
 /* ---------------- image ---------------- */
-const PRESETS = ['original', 'vintage', 'mono', 'warm', 'cool', 'vivid', 'fade'] as const;
-const FRAMES = ['none', 'circle', 'rounded', 'heart', 'star', 'hexagon', 'triangle', 'arch'] as const;
-
-function ImageTools({ o }: { o: ImageObj }) {
-  const a = doc.value?.assets[o.asset];
-  const f = o.filters ?? {};
-  const setF = (p: Partial<Filters>) => update(o.id, { filters: { ...f, ...p } } as Partial<Obj>);
-  // crop expressed as zoom + centre offset over the source image
-  const sw = a?.w ?? o.w, sh = a?.h ?? o.h;
-  const c = o.crop ?? { x: 0, y: 0, w: sw, h: sh };
-  const zoom = sw / c.w;
-  const setCrop = (z: number, cx: number, cy: number) => {
-    // keep the box aspect, fit the crop inside the source
-    const boxA = o.w / o.h;
-    let w = sw / z, h = w / boxA;
-    if (h > sh / 1) { h = sh / z; w = h * boxA; }
-    w = Math.min(w, sw); h = Math.min(h, sh);
-    const x = Math.min(sw - w, Math.max(0, cx * sw - w / 2));
-    const y = Math.min(sh - h, Math.max(0, cy * sh - h / 2));
-    update(o.id, { crop: { x: Math.round(x), y: Math.round(y), w: Math.round(w), h: Math.round(h) } } as Partial<Obj>);
-  };
-  const ccx = (c.x + c.w / 2) / sw, ccy = (c.y + c.h / 2) / sh;
-  // WP11 crop mode on the canvas (real engine only; Enter / click outside commits, Esc cancels)
-  const cropEngine = engine.value as { beginCrop?: (id?: string) => boolean } | null;
-  return (
-    <>
-      {cropEngine?.beginCrop && (
-        <button type="button" class="sf-btn sf-btn--ghost has-text" data-tip={t('tb.cropHint')} aria-label={t('tb.crop')} onClick={() => cropEngine.beginCrop!(o.id)} data-testid="crop-mode">
-          <Icon name="crop" />{!isMobile.value && <span>{t('tb.crop')}</span>}
-        </button>
-      )}
-      <PopBtn id="crop" icon="adjust" label={t('tb.cropMore')} text={isMobile.value || cropEngine?.beginCrop ? undefined : t('tb.crop')}>
-        {() => (
-          <>
-            <Slider label={t('tb.cropZoom')} value={Math.round(zoom * 100)} min={100} max={400} unit="%" onInput={(v) => setCrop(v / 100, ccx, ccy)} />
-            <Slider label={t('tb.cropX')} value={Math.round(ccx * 100)} min={0} max={100} unit="%" onInput={(v) => setCrop(zoom, v / 100, ccy)} />
-            <Slider label={t('tb.cropY')} value={Math.round(ccy * 100)} min={0} max={100} unit="%" onInput={(v) => setCrop(zoom, ccx, v / 100)} />
-            <button type="button" class="sf-btn sf-btn--outline has-text sf-wide" onClick={() => update(o.id, { crop: undefined } as Partial<Obj>)}>{t('tb.cropReset')}</button>
-          </>
-        )}
-      </PopBtn>
-      <PopBtn id="filters" icon="filters" label={t('tb.filters')} text={isMobile.value ? undefined : t('tb.filters')} width={300}>
-        {() => (
-          <>
-            <div class="sf-filtergrid">
-              {PRESETS.map((p) => {
-                const on = (f.preset ?? 'original') === p;
-                return (
-                  <button type="button" class={`sf-filtercell${on ? ' is-on' : ''}`} aria-pressed={on} onClick={() => setF({ preset: p === 'original' ? undefined : p, presetAmount: f.presetAmount ?? 1 })}>
-                    <span class={`sf-filtercell__img sf-flt-${p}`} />
-                    <span>{t(`flt.${p}` as Key)}</span>
-                  </button>
-                );
-              })}
-            </div>
-            {f.preset && <Slider label={t('tb.intensity')} value={Math.round((f.presetAmount ?? 1) * 100)} min={0} max={100} unit="%" onInput={(v) => setF({ presetAmount: v / 100 })} />}
-          </>
-        )}
-      </PopBtn>
-      <PopBtn id="adjust" icon="adjust" label={t('tb.adjust')} width={300}>
-        {() => (
-          <>
-            {(['brightness', 'contrast', 'saturation', 'vignette'] as const).map((k) => (
-              <Slider label={t(`tb.${k}` as Key)} value={Math.round((f[k] ?? 0) * 100)} min={k === 'vignette' ? 0 : -100} max={100} onInput={(v) => setF({ [k]: v / 100 })} />
-            ))}
-            <Slider label={t('tb.hue')} value={f.hue ?? 0} min={-180} max={180} unit="°" onInput={(v) => setF({ hue: v })} />
-            <Slider label={t('tb.blur')} value={Math.round((f.blur ?? 0) * 100)} min={0} max={100} onInput={(v) => setF({ blur: v / 100 })} />
-            <Toggle label={t('tb.grayscale')} checked={!!f.grayscale} onChange={(v) => setF({ grayscale: v })} />
-            <Toggle label={t('tb.sepia')} checked={!!f.sepia} onChange={(v) => setF({ sepia: v })} />
-            <Toggle label={t('tb.invert')} checked={!!f.invert} onChange={(v) => setF({ invert: v })} />
-            <button type="button" class="sf-btn sf-btn--outline has-text sf-wide" onClick={() => update(o.id, { filters: undefined } as Partial<Obj>)}>{t('tb.reset')}</button>
-          </>
-        )}
-      </PopBtn>
-      <PopBtn id="flip" icon="flip-h" label={t('tb.flip')}>
-        {() => (
-          <div class="sf-btnrow">
-            <button type="button" class="sf-btn sf-btn--outline has-text" aria-pressed={!!o.flipX} onClick={() => update(o.id, { flipX: !o.flipX })}><Icon name="flip-h" />{t('tb.flipH')}</button>
-            <button type="button" class="sf-btn sf-btn--outline has-text" aria-pressed={!!o.flipY} onClick={() => update(o.id, { flipY: !o.flipY })}><Icon name="flip-v" />{t('tb.flipV')}</button>
-          </div>
-        )}
-      </PopBtn>
-      <PopBtn id="frame" icon="frame" label={t('tb.frame')} width={300}>
-        {() => (
-          <>
-            <div class="sf-framegrid">
-              {FRAMES.map((fr) => {
-                const on = (o.mask?.frame ?? 'none') === fr;
-                return (
-                  <button type="button" class={`sf-framecell${on ? ' is-on' : ''}`} aria-pressed={on} aria-label={t(`frame.${fr}` as Key)} data-tip={t(`frame.${fr}` as Key)} onClick={() => update(o.id, { mask: fr === 'none' ? undefined : { frame: fr } })}>
-                    <FrameGlyph f={fr} />
-                  </button>
-                );
-              })}
-            </div>
-            <Slider label={t('tb.radius')} value={o.radius ?? 0} min={0} max={Math.round(Math.min(o.w, o.h) / 2)} onInput={(v) => update(o.id, { radius: v } as Partial<Obj>)} />
-          </>
-        )}
-      </PopBtn>
-    </>
-  );
-}
-
 export function FrameGlyph({ f }: { f: string }) {
   const d: Record<string, string> = {
     none: 'M5 5h14v14H5z',
@@ -337,6 +252,8 @@ function CommonTools({ objs }: { objs: Obj[] }) {
       <PopBtn id="position" icon="position" label={t('tb.position')} text={isMobile.value ? undefined : t('tb.position')} width={300}>
         {() => <PositionBody objs={objs} />}
       </PopBtn>
+      <Btn icon="paint" label={paintStyle.value ? t('tb.paintCancel') : t('tb.paint')} active={!!paintStyle.value} onClick={() => (paintStyle.value = paintStyle.value ? null : { src: o.id, style: copyStyle(o) })} data-testid="copy-style" />
+      {media.value.animate && <Btn icon="animate" label={t('tb.animate')} text={isMobile.value ? undefined : t('tb.animate')} onClick={() => void media.value.animate!(o)} data-testid="animate-btn" />}
       {multi && <Btn icon="group" label={t('tb.group')} kbd={`${MOD}G`} onClick={group} />}
       {!multi && o.type === 'group' && <Btn icon="ungroup" label={t('tb.ungroup')} kbd={`${MOD}⇧G`} onClick={ungroup} />}
       <Btn icon="unlock" label={t('tb.lock')} onClick={toggleLock} />
@@ -344,6 +261,15 @@ function CommonTools({ objs }: { objs: Obj[] }) {
       <Btn icon="trash" label={t('tb.delete')} kbd="Del" onClick={removeSelected} data-testid="delete-btn" />
     </>
   );
+}
+
+const lockAR = signal(true);
+/** Size patch that keeps box-space path data in step (drawings, custom shapes). */
+function sizePatch(o: Obj, w: number, h: number): Partial<Obj> {
+  const p: Record<string, unknown> = { w: Math.round(w * 100) / 100, h: Math.round(h * 100) / 100 };
+  const d = o.type === 'path' || (o.type === 'shape' && o.shape === 'path') ? (o as { d?: string }).d : undefined;
+  if (d) p.d = scalePathD(d, w / o.w, h / o.h);
+  return p as Partial<Obj>;
 }
 
 function PositionBody({ objs }: { objs: Obj[] }) {
@@ -359,6 +285,15 @@ function PositionBody({ objs }: { objs: Obj[] }) {
         <div class="sf-aligngrid">
           {al.map((a) => <button type="button" class="sf-btn sf-btn--outline has-text" onClick={() => align(a.k)}><Icon name={a.i} />{t(a.l)}</button>)}
         </div>
+        {multi && <p class="sf-seglabel">{t('tb.alignPage')}</p>}
+        {multi && (
+          <div class="sf-aligngrid" data-testid="align-page">
+            {al.map((a) => <button type="button" class="sf-btn sf-btn--outline" aria-label={`${t('tb.alignPage')}: ${t(a.l)}`} data-tip={t(a.l)} onClick={() => align(a.k, true)}><Icon name={a.i} /></button>)}
+          </div>
+        )}
+        {multi && (
+          <button type="button" class="sf-btn sf-btn--outline has-text sf-wide" onClick={() => { const p = tidyPatches(objs); if (p.length) exec({ type: 'obj.updateMany', pageId: pageId.value, patches: p }); }} data-testid="tidy"><Icon name="tidy" />{t('tb.tidy')}</button>
+        )}
         {objs.length >= 3 && (
           <div class="sf-btnrow">
             <button type="button" class="sf-btn sf-btn--outline has-text" onClick={() => distribute('h')}><Icon name="distribute-h" />{t('tb.distH')}</button>
@@ -379,8 +314,9 @@ function PositionBody({ objs }: { objs: Obj[] }) {
           <div class="sf-xywh">
             <NumberField label={t('tb.x')} value={o.x} onChange={(v) => update(o.id, { x: v })} />
             <NumberField label={t('tb.y')} value={o.y} onChange={(v) => update(o.id, { y: v })} />
-            <NumberField label={t('tb.w')} value={o.w} min={1} onChange={(v) => update(o.id, { w: Math.max(1, v) })} />
-            <NumberField label={t('tb.h')} value={o.h} min={1} onChange={(v) => update(o.id, { h: Math.max(1, v) })} />
+            <NumberField label={t('tb.w')} value={o.w} min={1} onChange={(v) => { const w = Math.max(1, v); update(o.id, sizePatch(o, w, lockAR.value ? (w * o.h) / o.w : o.h)); }} />
+            <NumberField label={t('tb.h')} value={o.h} min={1} onChange={(v) => { const h = Math.max(1, v); update(o.id, sizePatch(o, lockAR.value ? (h * o.w) / o.h : o.w, h)); }} />
+            <label class="sf-lockar"><input type="checkbox" checked={lockAR.value} onChange={(e) => (lockAR.value = (e.currentTarget as HTMLInputElement).checked)} /><Icon name="lock" size={14} />{t('tb.lockAspect')}</label>
             <NumberField label={t('tb.rotation')} value={o.rot} suffix="°" onChange={(v) => update(o.id, { rot: ((v % 360) + 360) % 360 })} />
           </div>
         </Section>
@@ -420,9 +356,13 @@ export function ContextToolbar() {
         )}
         {o && !o.locked && same && objs.length > 1 && o.type === 'text' && <TextTools o={o as TextObj} />}
         {o && !o.locked && same && o.type === 'shape' && <ShapeTools o={o} />}
+        {o && !o.locked && objs.length === 1 && o.type === 'shape' && (o.shape === 'line' || o.shape === 'arrow' || appKind(o, 'connector')) && <LineTools o={o} app={appKind(o, 'connector')} />}
+        {o && !o.locked && objs.length === 1 && o.type === 'group' && appKind(o, 'table') && <TableTools g={o} app={appKind(o, 'table')!} />}
+        {o && !o.locked && objs.length === 1 && o.type === 'group' && appKind(o, 'chart') && <ChartTools g={o} app={appKind(o, 'chart')!} />}
         {o && !o.locked && objs.length === 1 && o.type === 'image' && <ImageTools o={o} />}
         {o && !o.locked && same && o.type === 'icon' && <ColorPop id="iconcolor" label={t('tb.colour')} fill={o.fill} onChange={(fill) => updateSelected({ fill } as Partial<Obj>)} />}
         {o && !o.locked && objs.length === 1 && o.type === 'qr' && <QrTools o={o} />}
+        <MediaToolbar objs={objs} />
         {o && objs.length > 1 && <span class="sf-ctx__hint">{t('tb.selected', { n: objs.length })}</span>}
         {o && <><span class="sf-ctx__grow" /><CommonTools objs={objs} /></>}
       </div>

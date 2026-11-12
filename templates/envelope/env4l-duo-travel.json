@@ -1,0 +1,387 @@
+{
+ "id": "env4l-duo-travel",
+ "title": {
+  "en": "Travel brochure envelope (duotone beach)"
+ },
+ "category": "envelope",
+ "size": {
+  "w": 2598,
+  "h": 1299,
+  "presetId": "envelope-dl"
+ },
+ "tags": [
+  "travel brochure",
+  "holiday",
+  "direct mail",
+  "resort",
+  "topic:travel",
+  "topic:bold",
+  "travel",
+  "trip",
+  "vacation",
+  "adventure",
+  "bold",
+  "vibrant",
+  "colorful",
+  "envelope",
+  "dl envelope",
+  "mailing",
+  "stationery",
+  "letter envelope",
+  "duotone",
+  "photo",
+  "two tone",
+  "color overlay",
+  "coral",
+  "peach",
+  "warm",
+  "serif",
+  "modern",
+  "dl 220 x 110 mm",
+  "english",
+  "template"
+ ],
+ "locale": "en",
+ "fonts": [
+  "archivo",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "env4l-duo-travel",
+  "name": "Travel brochure envelope (duotone beach)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2598,
+   "h": 1299,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "envelope-dl"
+  },
+  "pages": [
+   {
+    "id": "env4l-duo-travel-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fff1ec"
+    },
+    "objects": [
+     {
+      "id": "env4l-duo-travel-0",
+      "type": "image",
+      "name": "Photo: beach",
+      "asset": "beach-03",
+      "x": 0,
+      "y": 0,
+      "w": 883.32,
+      "h": 1299,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 312,
+       "y": 0,
+       "w": 656,
+       "h": 964
+      },
+      "filters": {
+       "grayscale": true,
+       "contrast": 0.18
+      }
+     },
+     {
+      "id": "env4l-duo-travel-1",
+      "type": "shape",
+      "name": "Duotone shadows",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 883.32,
+      "h": 1299,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a1410"
+      },
+      "blend": "screen"
+     },
+     {
+      "id": "env4l-duo-travel-2",
+      "type": "shape",
+      "name": "Duotone highlights",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 883.32,
+      "h": 1299,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd9c9"
+      },
+      "blend": "multiply"
+     },
+     {
+      "id": "env4l-duo-travel-3",
+      "type": "shape",
+      "name": "Sender plate",
+      "shape": "rect",
+      "x": 63.65,
+      "y": 923.59,
+      "w": 756.02,
+      "h": 311.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a1410"
+      }
+     },
+     {
+      "id": "env4l-duo-travel-4",
+      "type": "text",
+      "name": "Sender",
+      "x": 94.83,
+      "y": 1007.19,
+      "w": 693.67,
+      "h": 44.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saltwater Retreats"
+       }
+      ],
+      "font": "archivo",
+      "size": 46.8,
+      "weight": 900,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "env4l-duo-travel-5",
+      "type": "text",
+      "name": "Return address",
+      "x": 94.83,
+      "y": 1058.15,
+      "w": 693.67,
+      "h": 93.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Quay, Port Ellis\nsaltwater.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffeb"
+      },
+      "autoH": true
+     },
+     {
+      "id": "env4l-duo-travel-6",
+      "type": "shape",
+      "name": "Stamp area",
+      "shape": "rect",
+      "x": 2338.2,
+      "y": 90.93,
+      "w": 168.87,
+      "h": 194.85,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#3b0d0c66",
+       "w": 1.8186000000000002,
+       "dash": [
+        10.392000000000001,
+        7.794
+       ]
+      }
+     },
+     {
+      "id": "env4l-duo-travel-7",
+      "type": "text",
+      "name": "Stamp note",
+      "x": 2351.19,
+      "y": 142.89,
+      "w": 142.89,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Place stamp here"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "env4l-duo-travel-8",
+      "type": "text",
+      "name": "Tagline",
+      "x": 1000.23,
+      "y": 691.81,
+      "w": 1506.84,
+      "h": 48.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Your summer brochure 2027"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "env4l-duo-travel-9",
+      "type": "text",
+      "name": "Recipient name",
+      "x": 1000.23,
+      "y": 753.55,
+      "w": 1506.84,
+      "h": 66.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ms Lena Fischer"
+       }
+      ],
+      "font": "archivo",
+      "size": 70.1,
+      "weight": 900,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "env4l-duo-travel-a",
+      "type": "text",
+      "name": "Recipient address",
+      "x": 1000.23,
+      "y": 827.93,
+      "w": 1506.84,
+      "h": 117,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3 Garden Terrace\nAshford AF3 2GT"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 39,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "beach-03": {
+    "id": "beach-03",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 964,
+    "url": "/templates/assets/beach-03.webp",
+    "name": "beach-03"
+   }
+  },
+  "meta": {
+   "templateId": "env4l-duo-travel",
+   "locale": "en",
+   "tags": [
+    "travel brochure",
+    "holiday",
+    "direct mail",
+    "resort",
+    "topic:travel",
+    "topic:bold",
+    "travel",
+    "trip",
+    "vacation",
+    "adventure",
+    "bold",
+    "vibrant",
+    "colorful",
+    "envelope",
+    "dl envelope",
+    "mailing",
+    "stationery",
+    "letter envelope",
+    "duotone",
+    "photo",
+    "two tone",
+    "color overlay",
+    "coral",
+    "peach",
+    "warm",
+    "serif",
+    "modern",
+    "dl 220 x 110 mm",
+    "english",
+    "template"
+   ]
+  }
+ }
+}

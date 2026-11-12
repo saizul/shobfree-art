@@ -1,0 +1,341 @@
+{
+ "id": "pin4a-story-books",
+ "title": {
+  "en": "Book feature pin",
+  "bn": "বই ফিচার পিন"
+ },
+ "category": "pinterest-pin",
+ "size": {
+  "w": 1000,
+  "h": 1500,
+  "presetId": "pinterest"
+ },
+ "tags": [
+  "topic:news",
+  "news",
+  "english",
+  "feature",
+  "books",
+  "reading"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pin4a-story-books",
+  "name": "Book feature pin",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1000,
+   "h": 1500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "pinterest"
+  },
+  "pages": [
+   {
+    "id": "pin4a-story-books-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f6e7e2"
+    },
+    "objects": [
+     {
+      "id": "pin4a-story-books-0",
+      "type": "image",
+      "name": "Photo: books",
+      "asset": "books-11",
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 1500,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 400,
+       "y": 0,
+       "w": 800,
+       "h": 1200
+      }
+     },
+     {
+      "id": "pin4a-story-books-1",
+      "type": "shape",
+      "name": "Story card",
+      "shape": "rect",
+      "x": 65,
+      "y": 895.4,
+      "w": 870,
+      "h": 539.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 12,
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 10,
+       "blur": 40
+      }
+     },
+     {
+      "id": "pin4a-story-books-2",
+      "type": "shape",
+      "name": "Card accent",
+      "shape": "rect",
+      "x": 65,
+      "y": 895.4,
+      "w": 12,
+      "h": 539.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "pin4a-story-books-4",
+      "type": "shape",
+      "name": "Kicker shape",
+      "shape": "rect",
+      "x": 125,
+      "y": 945.4,
+      "w": 151.2,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "radius": 27
+     },
+     {
+      "id": "pin4a-story-books-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 146.6,
+      "y": 957.4,
+      "w": 108,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Books"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 24,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4a-story-books-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 125,
+      "y": 1019.4,
+      "w": 750,
+      "h": 246.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Inside the tiny bookshop with a 3,000-name waiting list"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 78.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4a-story-books-6",
+      "type": "text",
+      "name": "Subheading",
+      "x": 125,
+      "y": 1292.36,
+      "w": 750,
+      "h": 52.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hand-picked parcels, one handwritten note each."
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 37.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4a-story-books-7",
+      "type": "text",
+      "name": "Byline",
+      "x": 125,
+      "y": 1365,
+      "w": 650,
+      "h": 32.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "By Iris Bell · 5 min read"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 26,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin4a-story-books-8",
+      "type": "shape",
+      "name": "Arrow disc",
+      "shape": "ellipse",
+      "x": 809,
+      "y": 1343,
+      "w": 72,
+      "h": 72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "pin4a-story-books-9",
+      "type": "icon",
+      "name": "Arrow",
+      "icon": "lucide:arrow-right",
+      "x": 821,
+      "y": 1355,
+      "w": 48,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "pin4a-story-books-b",
+      "type": "shape",
+      "name": "Brand shape",
+      "shape": "rect",
+      "x": 576.2,
+      "y": 65,
+      "w": 358.8,
+      "h": 58.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 29.25
+     },
+     {
+      "id": "pin4a-story-books-a",
+      "type": "text",
+      "name": "Brand",
+      "x": 599.6,
+      "y": 78,
+      "w": 312,
+      "h": 32.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Weekly Lens"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 26,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "books-11": {
+    "id": "books-11",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/books-11.webp",
+    "name": "books-11"
+   }
+  },
+  "meta": {
+   "templateId": "pin4a-story-books",
+   "locale": "en",
+   "tags": [
+    "topic:news",
+    "news",
+    "english",
+    "feature",
+    "books",
+    "reading"
+   ]
+  }
+ }
+}

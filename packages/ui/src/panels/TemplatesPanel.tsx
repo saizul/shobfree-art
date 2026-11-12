@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { TemplateCategory, TemplateMeta } from '@art/schema';
-import { templateCategories, templatesIn } from '../lib/content';
+import { findTemplates, templateCategories, templatesIn } from '../lib/content';
 import { applyTemplate } from '../lib/actions';
 import { locale, t } from '../i18n';
 import { SearchBox, VGrid } from '../components/ui';
@@ -22,13 +22,23 @@ export default function TemplatesPanel() {
     });
   }, []);
   useEffect(() => { setItems(null); templatesIn(recent ? null : cat).then(setItems); }, [cat, recent]);
+  // never-empty search (exact → fuzzy → synonyms → related → popular), run in a worker
+  const [found, setFound] = useState<{ q: string; items: TemplateMeta[]; note: string } | null>(null);
+  useEffect(() => {
+    const qq = q.trim();
+    if (!qq || recent) { setFound(null); return; }
+    let alive = true;
+    const tm = setTimeout(() => findTemplates(qq, { category: cat?.id, limit: 400 }).then((r) => alive && setFound({ q: qq, items: r.items, note: r.note })), 150);
+    return () => { alive = false; clearTimeout(tm); };
+  }, [q, cat, recent]);
   const l = locale.value;
   const list = useMemo(() => {
     const ql = q.trim().toLowerCase();
     if (!items) return [];
     if (recent) { const r = recentTemplates.value; return items.filter((m) => r.includes(m.id)).sort((a, b) => r.indexOf(a.id) - r.indexOf(b.id)); }
+    if (ql && found && found.q === q.trim()) return found.items;
     return items.filter((m) => !ql || m.title.en.toLowerCase().includes(ql) || (m.title.bn ?? '').includes(ql) || m.tags.some((x) => x.includes(ql)));
-  }, [items, q, recent, recentTemplates.value]);
+  }, [items, q, recent, recentTemplates.value, found]);
   const fixture = items?.some((m) => m.src.startsWith('fixture:'));
   return (
     <div class="sf-pn">
@@ -42,6 +52,7 @@ export default function TemplatesPanel() {
       </div>
       {fixture && <p class="sf-hint">{t('tpl.fixture')}</p>}
       {!items && <p class="sf-hint" role="status">{t('panel.loading')}</p>}
+      {found?.note && q.trim() === found.q && <p class="sf-hint sf-tplnote" role="status" data-testid="tpl-note">{found.note}</p>}
       {items && !list.length && <p class="sf-empty">{t('panel.empty')}</p>}
       <VGrid
         class="sf-tplgrid"

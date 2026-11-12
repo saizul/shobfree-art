@@ -1,0 +1,417 @@
+{
+ "id": "pc4d-scene-sea",
+ "title": {
+  "en": "Seaside postcard (illustrated)"
+ },
+ "category": "postcard",
+ "size": {
+  "w": 1800,
+  "h": 1200,
+  "presetId": "postcard"
+ },
+ "tags": [
+  "topic:travel",
+  "seaside",
+  "beach holiday",
+  "illustrated landscape",
+  "wish you were here",
+  "summer",
+  "postcard",
+  "card",
+  "printable",
+  "teal",
+  "aqua",
+  "elegant",
+  "script",
+  "calligraphy",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond",
+  "great-vibes",
+  "caveat"
+ ],
+ "pages": 2,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pc4d-scene-sea",
+  "name": "Seaside postcard (illustrated)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1800,
+   "h": 1200,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "postcard"
+  },
+  "pages": [
+   {
+    "id": "pc4d-scene-sea-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#a9d8ee"
+      },
+      {
+       "o": 1,
+       "c": "#e9f6fb"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "pc4d-scene-sea-0",
+      "type": "shape",
+      "name": "Sun",
+      "shape": "ellipse",
+      "x": 1284,
+      "y": 192,
+      "w": 240,
+      "h": 240,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd76a"
+      }
+     },
+     {
+      "id": "pc4d-scene-sea-1",
+      "type": "shape",
+      "name": "Far waves",
+      "shape": "path",
+      "x": 0,
+      "y": 600,
+      "w": 1800,
+      "h": 600,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d8fb8"
+      },
+      "d": "M0 600L0 479.8L45 492.8L90 494.2L135 485.7L180 469.5L225 448.8L270 426.6L315 405.8L360 388.3L405 375L450 365.8L495 359.5L540 354.1L585 347.1L630 336.4L675 320L720 297.1L765 268L810 234L855 197.8L900 162.6L945 132L990 109.3L1035 97.4L1080 98.1L1125 111.6L1170 137L1215 172.2L1260 213.8L1305 258L1350 301.1L1395 339.6L1440 371L1485 394L1530 408.5L1575 415.5L1620 416.9L1665 415.4L1710 413.4L1755 413.1L1800 416L1800 600Z"
+     },
+     {
+      "id": "pc4d-scene-sea-2",
+      "type": "shape",
+      "name": "Near waves",
+      "shape": "path",
+      "x": 0,
+      "y": 768,
+      "w": 1800,
+      "h": 432,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2c6f93"
+      },
+      "d": "M0 432L0 239.5L45 229.1L90 221.7L135 216.5L180 212.2L225 207.2L270 200.2L315 190.1L360 176.4L405 159.2L450 139.6L495 119.3L540 100.1L585 84.5L630 74.3L675 71.3L720 76.2L765 89.2L810 109.3L855 135L900 163.9L945 193.8L990 221.9L1035 246.3L1080 265.4L1125 278.4L1170 285.4L1215 287.4L1260 285.5L1305 281.6L1350 277.3L1395 274.1L1440 272.9L1485 273.8L1530 276.3L1575 279.5L1620 281.6L1665 281.1L1710 276.3L1755 266.1L1800 250.1L1800 432Z"
+     },
+     {
+      "id": "pc4d-scene-sea-3",
+      "type": "shape",
+      "name": "Sailboat",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1800,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M396 720L468 504L486 720ZM360 720L522 720L522 750L360 750Z"
+     },
+     {
+      "id": "pc4d-scene-sea-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 84,
+      "y": 155.64,
+      "w": 1116,
+      "h": 57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wish you were here"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 45.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2a37"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc4d-scene-sea-5",
+      "type": "text",
+      "name": "Greeting",
+      "x": 84,
+      "y": 236.64,
+      "w": 1116,
+      "h": 291.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sea air"
+       }
+      ],
+      "font": "great-vibes",
+      "size": 265.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2a37"
+      },
+      "autoH": true
+     }
+    ]
+   },
+   {
+    "id": "pc4d-scene-sea-p2",
+    "name": "Back",
+    "bg": {
+     "t": "solid",
+     "c": "#fffdf8"
+    },
+    "objects": [
+     {
+      "id": "pc4d-scene-sea-6",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 1044,
+      "y": 96,
+      "w": 3,
+      "h": 1008,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d6cfc2"
+      }
+     },
+     {
+      "id": "pc4d-scene-sea-7",
+      "type": "shape",
+      "name": "Stamp box",
+      "shape": "rect",
+      "x": 1536,
+      "y": 84,
+      "w": 180,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#b9b2a5",
+       "w": 3,
+       "dash": [
+        12,
+        8.399999999999999
+       ]
+      }
+     },
+     {
+      "id": "pc4d-scene-sea-8",
+      "type": "text",
+      "name": "Stamp label",
+      "x": 1536,
+      "y": 168,
+      "w": 180,
+      "h": 39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stamp"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 31.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6b6457"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc4d-scene-sea-9",
+      "type": "shape",
+      "name": "Address line",
+      "shape": "rect",
+      "x": 1134,
+      "y": 528,
+      "w": 558,
+      "h": 2.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfc7b8"
+      }
+     },
+     {
+      "id": "pc4d-scene-sea-a",
+      "type": "shape",
+      "name": "Address line",
+      "shape": "rect",
+      "x": 1134,
+      "y": 648,
+      "w": 558,
+      "h": 2.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfc7b8"
+      }
+     },
+     {
+      "id": "pc4d-scene-sea-b",
+      "type": "shape",
+      "name": "Address line",
+      "shape": "rect",
+      "x": 1134,
+      "y": 768,
+      "w": 558,
+      "h": 2.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfc7b8"
+      }
+     },
+     {
+      "id": "pc4d-scene-sea-c",
+      "type": "shape",
+      "name": "Address line",
+      "shape": "rect",
+      "x": 1134,
+      "y": 888,
+      "w": 558,
+      "h": 2.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfc7b8"
+      }
+     },
+     {
+      "id": "pc4d-scene-sea-d",
+      "type": "text",
+      "name": "Message",
+      "x": 84,
+      "y": 406.05,
+      "w": 864,
+      "h": 258.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sun, salt and fish and chips on the harbour wall. Back on Sunday, very sandy."
+       }
+      ],
+      "font": "caveat",
+      "size": 75,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2b2b2b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc4d-scene-sea-e",
+      "type": "text",
+      "name": "Sign-off",
+      "x": 84,
+      "y": 700.8,
+      "w": 864,
+      "h": 93.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "— Jo & Kit"
+       }
+      ],
+      "font": "caveat",
+      "size": 81,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "pc4d-scene-sea",
+   "locale": "en",
+   "tags": [
+    "topic:travel",
+    "seaside",
+    "beach holiday",
+    "illustrated landscape",
+    "wish you were here",
+    "summer",
+    "postcard",
+    "card",
+    "printable",
+    "teal",
+    "aqua",
+    "elegant",
+    "script",
+    "calligraphy",
+    "english"
+   ]
+  }
+ }
+}

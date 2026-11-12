@@ -17,6 +17,21 @@ export interface TaxGroup {
   categories: TaxCategory[];
 }
 
+/**
+ * Topics (themes) cut across formats: every template should carry at least one topic id in its tags
+ * (`topic:<id>`). The site builds /templates/topic/<id>/ pages and a Themes column in the mega menu from this.
+ */
+export interface TaxTopic { id: string; name: string }
+export const TOPICS: TaxTopic[] = [
+  ['business', 'Business'], ['marketing', 'Marketing'], ['ecommerce', 'E-commerce & product'], ['technology', 'Technology'], ['science', 'Science'],
+  ['news', 'News & media'], ['politics', 'Politics & campaigns'], ['education', 'Education'], ['health', 'Health & medical'], ['fitness', 'Fitness & sports'],
+  ['beauty', 'Beauty & cosmetics'], ['fashion', 'Fashion'], ['lifestyle', 'Lifestyle'], ['food', 'Food & drink'], ['travel', 'Travel'],
+  ['real-estate', 'Real estate'], ['finance', 'Finance'], ['music', 'Music & events'], ['gaming', 'Gaming'], ['kids', 'Kids & family'],
+  ['nature', 'Nature & environment'], ['love', 'Love & romance'], ['celebration', 'Celebration & party'], ['memorial', 'Memorial & tribute'],
+  ['motivation', 'Motivation & quotes'], ['humor', 'Humor & memes'], ['religion', 'Faith & religion'], ['nonprofit', 'Nonprofit & charity'],
+  ['minimal', 'Minimal'], ['bold', 'Bold & vibrant'], ['elegant', 'Elegant & luxury'], ['retro', 'Retro & vintage'],
+].map(([id, name]) => ({ id: id!, name: name! }));
+
 const c = (id: string, en: string, bn: string, presets: string[], target: number): TaxCategory => ({ id, name: { en, bn }, presets, target });
 
 export const TAXONOMY: TaxGroup[] = [
@@ -36,6 +51,8 @@ export const TAXONOMY: TaxGroup[] = [
       c('pinterest-pin', 'Pinterest pin', 'পিন্টারেস্ট পিন', ['pinterest'], 12),
       c('podcast-cover', 'Podcast cover', 'পডকাস্ট কভার', ['podcast-cover'], 10),
       c('quote', 'Quote card', 'উক্তি কার্ড', ['ig-post', 'story'], 30),
+      c('meme', 'Meme', 'মিম', ['ig-post', 'x-post'], 40),
+      c('video', 'Video', 'ভিডিও', ['video-landscape', 'video-vertical'], 40),
     ],
   },
   {
@@ -43,11 +60,11 @@ export const TAXONOMY: TaxGroup[] = [
     categories: [
       c('sale', 'Sale & discount', 'সেল ও ছাড়', ['fb-post', 'fb-portrait', 'story'], 40),
       c('announcement', 'Announcement', 'ঘোষণা', ['fb-post', 'fb-portrait'], 25),
-      c('flyer', 'Flyer', 'ফ্লায়ার', ['a5', 'a4'], 40),
+      c('flyer', 'Flyer', 'ফ্লায়ার', ['a5', 'a4', 'dl'], 40),
       c('poster', 'Poster', 'পোস্টার', ['a3', 'a4'], 40),
       c('banner', 'Web banner', 'ওয়েব ব্যানার', ['web-banner', 'fb-cover'], 20),
       c('rollup-banner', 'Roll-up banner', 'রোল-আপ ব্যানার', ['rollup-banner'], 10),
-      c('brochure', 'Brochure', 'ব্রোশিওর', ['brochure-trifold', 'a4'], 15),
+      c('brochure', 'Brochure', 'ব্রোশিওর', ['brochure-trifold', 'a4', 'dl'], 15),
       c('menu', 'Menu', 'মেনু', ['a4', 'dl'], 20),
       c('price-list', 'Price list', 'প্রাইস লিস্ট', ['a4', 'fb-post'], 12),
       c('coupon', 'Coupon & gift voucher', 'কুপন ও গিফট ভাউচার', ['envelope-dl', 'postcard'], 12),
@@ -73,6 +90,7 @@ export const TAXONOMY: TaxGroup[] = [
       c('bookmark', 'Bookmark', 'বুকমার্ক', ['bookmark'], 8),
       c('envelope', 'Envelope', 'খাম', ['envelope-dl'], 8),
       c('tshirt', 'T-shirt design', 'টি-শার্ট ডিজাইন', ['tshirt'], 12),
+      c('gift-card', 'Gift card & tag', 'গিফট কার্ড ও ট্যাগ', ['gift-tag', 'postcard'], 25),
     ],
   },
   {
@@ -87,6 +105,7 @@ export const TAXONOMY: TaxGroup[] = [
       c('calendar', 'Calendar', 'ক্যালেন্ডার', ['calendar-a4', 'a4'], 10),
       c('planner', 'Planner', 'প্ল্যানার', ['a4'], 10),
       c('book-cover', 'Book cover', 'বইয়ের প্রচ্ছদ', ['book-cover'], 12),
+      c('newspaper', 'Newspaper & magazine', 'নিউজপেপার ও ম্যাগাজিন', ['newspaper', 'a4'], 25),
     ],
   },
   {
@@ -100,8 +119,11 @@ export const TAXONOMY: TaxGroup[] = [
       c('independence-day', 'Independence Day', 'স্বাধীনতা দিবস', ['fb-post'], 12),
       c('durga-puja', 'Durga Puja', 'দুর্গাপূজা', ['fb-post'], 12),
       c('new-year', 'New Year', 'নতুন বছর', ['fb-post', 'story'], 10),
-      c('christmas', 'Christmas', 'বড়দিন', ['fb-post', 'story'], 8),
-      c('birthday', 'Birthday', 'জন্মদিন', ['fb-post', 'story', 'invitation-5x7'], 30),
+      c('christmas', 'Christmas', 'বড়দিন', ['fb-post', 'story'], 25),
+      c('valentine', "Valentine's Day", 'ভালোবাসা দিবস', ['fb-post', 'story', 'invitation-5x7'], 30),
+      c('halloween', 'Halloween', 'হ্যালোইন', ['fb-post', 'story'], 15),
+      c('thanksgiving', 'Thanksgiving', 'থ্যাংকসগিভিং', ['fb-post', 'story'], 12),
+      c('birthday', 'Birthday', 'জন্মদিন', ['fb-post', 'story', 'invitation-5x7', 'whatsapp-status'], 30),
       c('anniversary', 'Anniversary', 'বিবাহবার্ষিকী', ['fb-post', 'invitation-5x7'], 10),
       c('mothers-day', "Mother's & Father's Day", 'মা ও বাবা দিবস', ['fb-post', 'story'], 10),
       c('condolence', 'Condolence', 'শোকবার্তা', ['fb-post'], 12),

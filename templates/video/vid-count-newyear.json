@@ -1,0 +1,525 @@
+{
+ "id": "vid-count-newyear",
+ "title": {
+  "en": "New Year countdown",
+  "bn": "নববর্ষ কাউন্টডাউন"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "countdown",
+  "new year",
+  "celebration",
+  "animated",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cinzel",
+  "eb-garamond"
+ ],
+ "pages": 4,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-count-newyear",
+  "name": "New Year countdown",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vid-count-newyear-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1e1b4b"
+    },
+    "objects": [
+     {
+      "id": "vid-count-newyear-0",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 625.2,
+      "y": 205.2,
+      "w": 669.6,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M0 334.8a334.8 334.8 0 1 0 669.6 0a334.8 334.8 0 1 0 -669.6 0ZM17.3 334.8a317.5 317.5 0 1 1 635 0a317.5 317.5 0 1 1 -635 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "spin",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-newyear-1",
+      "type": "text",
+      "name": "Number",
+      "x": 75.6,
+      "y": 367.2,
+      "w": 1768.8,
+      "h": 356.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3"
+       }
+      ],
+      "font": "cinzel",
+      "size": 324,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 350,
+        "delayMs": 50
+       }
+      }
+     },
+     {
+      "id": "vid-count-newyear-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 907.2,
+      "w": 1768.8,
+      "h": 45.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Almost there"
+       }
+      ],
+      "font": "cinzel",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 100
+       }
+      }
+     }
+    ],
+    "name": "Count 3",
+    "durationMs": 1000
+   },
+   {
+    "id": "vid-count-newyear-p2",
+    "name": "Count 2",
+    "bg": {
+     "t": "solid",
+     "c": "#312e81"
+    },
+    "objects": [
+     {
+      "id": "vid-count-newyear-3",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 625.2,
+      "y": 205.2,
+      "w": 669.6,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M0 334.8a334.8 334.8 0 1 0 669.6 0a334.8 334.8 0 1 0 -669.6 0ZM17.3 334.8a317.5 317.5 0 1 1 635 0a317.5 317.5 0 1 1 -635 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "spin",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-newyear-4",
+      "type": "text",
+      "name": "Number",
+      "x": 75.6,
+      "y": 367.2,
+      "w": 1768.8,
+      "h": 356.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "cinzel",
+      "size": 324,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 350,
+        "delayMs": 50
+       }
+      }
+     },
+     {
+      "id": "vid-count-newyear-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 907.2,
+      "w": 1768.8,
+      "h": 45.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Almost there"
+       }
+      ],
+      "font": "cinzel",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 100
+       }
+      }
+     }
+    ],
+    "durationMs": 1000,
+    "transition": {
+     "type": "zoom",
+     "ms": 250
+    }
+   },
+   {
+    "id": "vid-count-newyear-p3",
+    "name": "Count 1",
+    "bg": {
+     "t": "solid",
+     "c": "#1e1b4b"
+    },
+    "objects": [
+     {
+      "id": "vid-count-newyear-6",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 625.2,
+      "y": 205.2,
+      "w": 669.6,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M0 334.8a334.8 334.8 0 1 0 669.6 0a334.8 334.8 0 1 0 -669.6 0ZM17.3 334.8a317.5 317.5 0 1 1 635 0a317.5 317.5 0 1 1 -635 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "spin",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-newyear-7",
+      "type": "text",
+      "name": "Number",
+      "x": 75.6,
+      "y": 367.2,
+      "w": 1768.8,
+      "h": 356.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "cinzel",
+      "size": 324,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 350,
+        "delayMs": 50
+       }
+      }
+     },
+     {
+      "id": "vid-count-newyear-8",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 907.2,
+      "w": 1768.8,
+      "h": 45.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Almost there"
+       }
+      ],
+      "font": "cinzel",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 100
+       }
+      }
+     }
+    ],
+    "durationMs": 1000,
+    "transition": {
+     "type": "zoom",
+     "ms": 250
+    }
+   },
+   {
+    "id": "vid-count-newyear-p4",
+    "name": "Reveal",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fbbf24"
+      },
+      {
+       "o": 1,
+       "c": "#818cf8"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vid-count-newyear-9",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 377.53,
+      "w": 1768.8,
+      "h": 142.56,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Happy New Year 2027"
+       }
+      ],
+      "font": "cinzel",
+      "size": 129.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 100
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1500,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-newyear-a",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 563.29,
+      "w": 1768.8,
+      "h": 74.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thank you for a wonderful year"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 51.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vid-count-newyear-b",
+      "type": "text",
+      "name": "Date",
+      "x": 75.6,
+      "y": 670.07,
+      "w": 1768.8,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 January"
+       }
+      ],
+      "font": "cinzel",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "durationMs": 4000,
+    "transition": {
+     "type": "dissolve",
+     "ms": 400
+    }
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-count-newyear",
+   "locale": "en",
+   "tags": [
+    "countdown",
+    "new year",
+    "celebration",
+    "animated",
+    "english"
+   ]
+  }
+ }
+}

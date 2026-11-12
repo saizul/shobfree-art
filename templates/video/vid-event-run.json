@@ -1,0 +1,376 @@
+{
+ "id": "vid-event-run",
+ "title": {
+  "en": "Fun run event reel",
+  "bn": "ফান রান ইভেন্ট রিল"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "event",
+  "fitness",
+  "sports",
+  "animated",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "oswald",
+  "source-sans-3"
+ ],
+ "pages": 2,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-event-run",
+  "name": "Fun run event reel",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vid-event-run-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#a3e635"
+    },
+    "objects": [
+     {
+      "id": "vid-event-run-0",
+      "type": "text",
+      "name": "Teaser",
+      "x": 75.6,
+      "y": 432,
+      "w": 1768.8,
+      "h": 96.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Run for the river"
+       }
+      ],
+      "font": "oswald",
+      "size": 95,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "typewriter",
+        "ms": 1100,
+        "delayMs": 200
+       }
+      }
+     }
+    ],
+    "name": "Teaser",
+    "durationMs": 3000
+   },
+   {
+    "id": "vid-event-run-p2",
+    "name": "Details",
+    "bg": {
+     "t": "solid",
+     "c": "#18181b"
+    },
+    "objects": [
+     {
+      "id": "vid-event-run-1",
+      "type": "shape",
+      "name": "Date block",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 399.6,
+      "w": 280.8,
+      "h": 280.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 32.400000000000006,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vid-event-run-2",
+      "type": "text",
+      "name": "Day",
+      "x": 75.6,
+      "y": 433.3,
+      "w": 280.8,
+      "h": 139.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12"
+       }
+      ],
+      "font": "oswald",
+      "size": 136.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 350
+       }
+      }
+     },
+     {
+      "id": "vid-event-run-3",
+      "type": "text",
+      "name": "Month",
+      "x": 75.6,
+      "y": 584.93,
+      "w": 280.8,
+      "h": 58.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "JAN"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 38.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 450
+       }
+      }
+     },
+     {
+      "id": "vid-event-run-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 421.2,
+      "y": 359.04,
+      "w": 1423.2,
+      "h": 90.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5K Charity Fun Run"
+       }
+      ],
+      "font": "oswald",
+      "size": 89.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vid-event-run-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 421.2,
+      "y": 482.32,
+      "w": 1423.2,
+      "h": 61.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Every ticket plants a tree"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 41,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "vid-event-run-6",
+      "type": "text",
+      "name": "Time and place",
+      "x": 421.2,
+      "y": 576.22,
+      "w": 1423.2,
+      "h": 58.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6:30 AM  ·  Hatirjheel Loop"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 38.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "vid-event-run-8",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 421.2,
+      "y": 842.4,
+      "w": 237.1,
+      "h": 91.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "radius": 45.885,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1400
+       }
+      }
+     },
+     {
+      "id": "vid-event-run-7",
+      "type": "text",
+      "name": "Call to action",
+      "x": 454.24800000000005,
+      "y": 860.76,
+      "w": 171,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sign up"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1400
+       }
+      }
+     }
+    ],
+    "durationMs": 5500,
+    "transition": {
+     "type": "push",
+     "ms": 500
+    }
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-event-run",
+   "locale": "en",
+   "tags": [
+    "event",
+    "fitness",
+    "sports",
+    "animated",
+    "english"
+   ]
+  }
+ }
+}

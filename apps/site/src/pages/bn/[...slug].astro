@@ -1,0 +1,32 @@
+---
+/**
+ * The site is English-only (WP15). Every former /bn/... URL gets a tiny static redirect page
+ * (meta refresh + canonical to the English URL + noindex). nginx should answer these with a real 301
+ * first (docs/art/nginx-bn-redirect.conf); this page is the fallback. /bn/editor/ is WP14's own route.
+ */
+import { ROUTES } from '../../data/routes';
+import { SITE } from '../../lib/i18n';
+
+export function getStaticPaths() {
+  return ROUTES.map((r) => r.path)
+    .filter((p) => !p.startsWith('/editor/') && !p.startsWith('/templates/t/') && !p.startsWith('/templates/topic/'))
+    .map((p) => ({ params: { slug: p === '/' ? undefined : p.replace(/^\/|\/$/g, '') }, props: { to: p } }));
+}
+const { to } = Astro.props as { to: string };
+const abs = `${SITE}${to}`;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Moved to {to} | ShobFree Art</title>
+    <meta name="description" content="ShobFree Art is now one English site. Bangla text in designs is fully supported. This page moved." />
+    <meta name="robots" content="noindex,follow" />
+    <link rel="canonical" href={abs} />
+    <meta http-equiv="refresh" content={`0; url=${to}`} />
+  </head>
+  <body style="font-family:system-ui,sans-serif;padding:40px">
+    <p>This page has moved to <a href={to}>{abs}</a>.</p>
+  </body>
+</html>

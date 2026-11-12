@@ -1,8 +1,8 @@
-/** Every indexable English path, grouped by sitemap section. Bangla mirrors are `/bn` + path. */
+/** Every indexable path, grouped by sitemap section (English-only site since WP15). */
 import { MAKERS } from './makers';
 import { galleryPaths } from '../lib/gallery';
 
-export type Section = 'pages' | 'makers' | 'library' | 'templates';
+export type Section = 'pages' | 'makers' | 'library' | 'templates' | 'topics';
 export interface RouteEntry { path: string; section: Section; priority: number; changefreq: 'weekly' | 'monthly' | 'yearly' }
 
 export const ROUTES: RouteEntry[] = [
@@ -18,10 +18,10 @@ export const ROUTES: RouteEntry[] = [
   // Templates gallery: /templates/, /templates/page/N/, /templates/<cat>/ (+ /page/N/), built from the templates index.
   ...galleryPaths().map((path) => ({
     path,
-    section: 'templates' as const,
+    section: path.startsWith('/templates/topic/') ? ('topics' as const) : ('templates' as const),
     priority: path === '/templates/' ? 0.8 : path.includes('/page/') ? 0.4 : 0.7,
     changefreq: 'weekly' as const,
   })),
 ];
 
-export const SECTIONS: Section[] = ['pages', 'makers', 'library', 'templates'];
+export const SECTIONS: Section[] = ['pages', 'makers', 'library', 'templates', 'topics'];

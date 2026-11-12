@@ -1,0 +1,778 @@
+{
+ "id": "fl4b-property-cottage",
+ "title": {
+  "en": "Cottage for sale flyer",
+  "bn": "কটেজ বিক্রির ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "topic:real-estate",
+  "flyer",
+  "listing",
+  "cottage"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl4b-property-cottage",
+  "name": "Cottage for sale flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "fl4b-property-cottage-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f4e9dc"
+    },
+    "objects": [
+     {
+      "id": "fl4b-property-cottage-0",
+      "type": "image",
+      "name": "Photo: homes",
+      "asset": "realestate-04",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 1122.56,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 190,
+       "w": 1280,
+       "h": 579
+      }
+     },
+     {
+      "id": "fl4b-property-cottage-2",
+      "type": "shape",
+      "name": "Status shape",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 148.8,
+      "w": 566.92,
+      "h": 186,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 93
+     },
+     {
+      "id": "fl4b-property-cottage-1",
+      "type": "text",
+      "name": "Status",
+      "x": 215.76000000000002,
+      "y": 186,
+      "w": 433,
+      "h": 111.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "For sale"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 74.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-cottage-3",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-04",
+      "x": 148.8,
+      "y": 1172.16,
+      "w": 1066.4,
+      "h": 350.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 270,
+       "w": 1600,
+       "h": 526
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "fl4b-property-cottage-4",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-06",
+      "x": 1264.8,
+      "y": 1172.16,
+      "w": 1066.4,
+      "h": 350.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 339,
+       "w": 1600,
+       "h": 526
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "fl4b-property-cottage-5",
+      "type": "text",
+      "name": "Price",
+      "x": 148.8,
+      "y": 1646.96,
+      "w": 1289.6,
+      "h": 234.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$455,000"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 223.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-cottage-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 148.8,
+      "y": 1911.08,
+      "w": 1289.6,
+      "h": 229.11,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Character cottage near the green"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 109.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-cottage-7",
+      "type": "text",
+      "name": "Address",
+      "x": 148.8,
+      "y": 2169.95,
+      "w": 1289.6,
+      "h": 104.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6 Church Row, Old Town"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 69.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-cottage-8",
+      "type": "shape",
+      "name": "Feature panel",
+      "shape": "rect",
+      "x": 1512.8,
+      "y": 1646.96,
+      "w": 818.4,
+      "h": 803.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-property-cottage-9",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:bed-double",
+      "x": 1587.2,
+      "y": 1726.32,
+      "w": 109.12,
+      "h": 109.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fl4b-property-cottage-a",
+      "type": "text",
+      "name": "Feature value",
+      "x": 1760.8,
+      "y": 1701.52,
+      "w": 520.8,
+      "h": 83.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-cottage-b",
+      "type": "text",
+      "name": "Feature label",
+      "x": 1760.8,
+      "y": 1800.72,
+      "w": 520.8,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bedrooms"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 54.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-cottage-c",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:bath",
+      "x": 1587.2,
+      "y": 1914.8,
+      "w": 109.12,
+      "h": 109.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fl4b-property-cottage-d",
+      "type": "text",
+      "name": "Feature value",
+      "x": 1760.8,
+      "y": 1890,
+      "w": 520.8,
+      "h": 83.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-cottage-e",
+      "type": "text",
+      "name": "Feature label",
+      "x": 1760.8,
+      "y": 1989.2,
+      "w": 520.8,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bathrooms"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 54.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-cottage-f",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:ruler",
+      "x": 1587.2,
+      "y": 2103.28,
+      "w": 109.12,
+      "h": 109.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fl4b-property-cottage-g",
+      "type": "text",
+      "name": "Feature value",
+      "x": 1760.8,
+      "y": 2078.48,
+      "w": 520.8,
+      "h": 83.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1,320"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-cottage-h",
+      "type": "text",
+      "name": "Feature label",
+      "x": 1760.8,
+      "y": 2177.68,
+      "w": 520.8,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Square feet"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 54.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-cottage-i",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:car",
+      "x": 1587.2,
+      "y": 2291.76,
+      "w": 109.12,
+      "h": 109.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fl4b-property-cottage-j",
+      "type": "text",
+      "name": "Feature value",
+      "x": 1760.8,
+      "y": 2266.96,
+      "w": 520.8,
+      "h": 83.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-cottage-k",
+      "type": "text",
+      "name": "Feature label",
+      "x": 1760.8,
+      "y": 2366.16,
+      "w": 520.8,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Parking space"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 54.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-cottage-l",
+      "type": "text",
+      "name": "Description",
+      "x": 148.8,
+      "y": 2550.29,
+      "w": 2182.4,
+      "h": 312.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A charming 1920s cottage with original fireplaces, a modern kitchen and a cosy walled garden. Steps from the village green, cafés and the station."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 69.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-cottage-m",
+      "type": "shape",
+      "name": "Agent card",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2962.4,
+      "w": 2182.4,
+      "h": 421.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-property-cottage-n",
+      "type": "shape",
+      "name": "Avatar",
+      "shape": "ellipse",
+      "x": 248,
+      "y": 3049.2,
+      "w": 248,
+      "h": 248,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fl4b-property-cottage-o",
+      "type": "text",
+      "name": "Initials",
+      "x": 248,
+      "y": 3121.1200000000003,
+      "w": 248,
+      "h": 104.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "LH"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 99.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-cottage-p",
+      "type": "text",
+      "name": "Agent",
+      "x": 570.4,
+      "y": 3024.81,
+      "w": 1240,
+      "h": 88.52,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Leo Haddad"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 84.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-cottage-q",
+      "type": "text",
+      "name": "Agent role",
+      "x": 570.4,
+      "y": 3128.21,
+      "w": 1240,
+      "h": 89.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Agent, Keystone Realty"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 59.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6b8aa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-cottage-r",
+      "type": "text",
+      "name": "Contact",
+      "x": 570.4,
+      "y": 3232.34,
+      "w": 1240,
+      "h": 89.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0118  ·  leo@keystone.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 59.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-cottage-s",
+      "type": "shape",
+      "name": "QR area",
+      "shape": "rect",
+      "x": 1959.2,
+      "y": 3012,
+      "w": 322.4,
+      "h": 322.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 24.8
+     },
+     {
+      "id": "fl4b-property-cottage-t",
+      "type": "shape",
+      "name": "QR pattern",
+      "shape": "path",
+      "x": 1988.96,
+      "y": 3041.76,
+      "w": 262.88,
+      "h": 262.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "d": "M23.9 95.6L23.9 119.5L0 119.5ZM0 167.3L23.9 167.3L0 191.2ZM23.9 0L47.8 0L23.9 23.9ZM47.8 167.3L71.7 167.3L47.8 191.2ZM71.7 23.9L95.6 23.9L71.7 47.8ZM95.6 191.2L95.6 215.1L71.7 215.1ZM119.5 119.5L119.5 143.4L95.6 143.4ZM119.5 143.4L119.5 167.3L95.6 167.3ZM95.6 167.3L119.5 167.3L95.6 191.2ZM119.5 215.1L119.5 239L95.6 239ZM95.6 239L119.5 239L95.6 262.9ZM143.4 23.9L143.4 47.8L119.5 47.8ZM143.4 71.7L143.4 95.6L119.5 95.6ZM119.5 95.6L143.4 95.6L119.5 119.5ZM119.5 119.5L143.4 119.5L119.5 143.4ZM143.4 143.4L143.4 167.3L119.5 167.3ZM143.4 191.2L143.4 215.1L119.5 215.1ZM119.5 215.1L143.4 215.1L119.5 239ZM119.5 239L143.4 239L119.5 262.9ZM167.3 0L167.3 23.9L143.4 23.9ZM143.4 119.5L167.3 119.5L143.4 143.4ZM143.4 167.3L167.3 167.3L143.4 191.2ZM167.3 191.2L167.3 215.1L143.4 215.1ZM143.4 215.1L167.3 215.1L143.4 239ZM167.3 47.8L191.2 47.8L167.3 71.7ZM191.2 239L191.2 262.9L167.3 262.9ZM215.1 0L215.1 23.9L191.2 23.9ZM215.1 23.9L215.1 47.8L191.2 47.8ZM215.1 71.7L215.1 95.6L191.2 95.6ZM215.1 119.5L215.1 143.4L191.2 143.4ZM191.2 167.3L215.1 167.3L191.2 191.2ZM191.2 191.2L215.1 191.2L191.2 215.1ZM191.2 215.1L215.1 215.1L191.2 239ZM239 23.9L239 47.8L215.1 47.8ZM239 47.8L239 71.7L215.1 71.7ZM239 95.6L239 119.5L215.1 119.5ZM239 119.5L239 143.4L215.1 143.4ZM239 191.2L239 215.1L215.1 215.1ZM239 215.1L239 239L215.1 239ZM215.1 239L239 239L215.1 262.9ZM262.9 0L262.9 23.9L239 23.9ZM262.9 23.9L262.9 47.8L239 47.8ZM239 47.8L262.9 47.8L239 71.7ZM262.9 95.6L262.9 119.5L239 119.5ZM239 191.2L262.9 191.2L239 215.1ZM239 239L262.9 239L239 262.9Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "realestate-04": {
+    "id": "realestate-04",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/realestate-04.webp",
+    "name": "realestate-04"
+   },
+   "interior-04": {
+    "id": "interior-04",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/interior-04.webp",
+    "name": "interior-04"
+   },
+   "interior-06": {
+    "id": "interior-06",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1205,
+    "url": "/templates/assets/interior-06.webp",
+    "name": "interior-06"
+   }
+  },
+  "meta": {
+   "templateId": "fl4b-property-cottage",
+   "locale": "en",
+   "tags": [
+    "topic:real-estate",
+    "flyer",
+    "listing",
+    "cottage"
+   ]
+  }
+ }
+}

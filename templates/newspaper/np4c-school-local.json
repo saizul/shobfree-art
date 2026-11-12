@@ -1,0 +1,1007 @@
+{
+ "id": "np4c-school-local",
+ "title": {
+  "en": "Community weekly newspaper"
+ },
+ "category": "newspaper",
+ "size": {
+  "w": 3300,
+  "h": 5100,
+  "presetId": "newspaper"
+ },
+ "tags": [
+  "newspaper",
+  "front-page",
+  "print",
+  "fictional-news",
+  "editorial",
+  "topic:news",
+  "topic:nonprofit",
+  "community-paper",
+  "weekly-news",
+  "local-paper",
+  "mint",
+  "fresh",
+  "clean",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "poppins",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "np4c-school-local",
+  "name": "Community weekly newspaper",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3300,
+   "h": 5100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "newspaper"
+  },
+  "pages": [
+   {
+    "id": "np4c-school-local-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "np4c-school-local-0",
+      "type": "shape",
+      "name": "Nameplate band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 3300,
+      "h": 561,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      }
+     },
+     {
+      "id": "np4c-school-local-1",
+      "type": "shape",
+      "name": "Band hatch",
+      "shape": "path",
+      "x": 2310,
+      "y": 0,
+      "w": 990,
+      "h": 561,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff1f"
+      },
+      "d": "M0 0L13.2 0L-547.8 561L-561 561ZM52.8 0L66 0L-495 561L-508.2 561ZM105.6 0L118.8 0L-442.2 561L-455.4 561ZM158.4 0L171.6 0L-389.4 561L-402.6 561ZM211.2 0L224.4 0L-336.6 561L-349.8 561ZM264 0L277.2 0L-283.8 561L-297 561ZM316.8 0L330 0L-231 561L-244.2 561ZM369.6 0L382.8 0L-178.2 561L-191.4 561ZM422.4 0L435.6 0L-125.4 561L-138.6 561ZM475.2 0L488.4 0L-72.6 561L-85.8 561ZM528 0L541.2 0L-19.8 561L-33 561ZM580.8 0L594 0L33 561L19.8 561ZM633.6 0L646.8 0L85.8 561L72.6 561ZM686.4 0L699.6 0L138.6 561L125.4 561ZM739.2 0L752.4 0L191.4 561L178.2 561ZM792 0L805.2 0L244.2 561L231 561ZM844.8 0L858 0L297 561L283.8 561ZM897.6 0L910.8 0L349.8 561L336.6 561ZM950.4 0L963.6 0L402.6 561L389.4 561ZM1003.2 0L1016.4 0L455.4 561L442.2 561ZM1056 0L1069.2 0L508.2 561L495 561ZM1108.8 0L1122 0L561 561L547.8 561ZM1161.6 0L1174.8 0L613.8 561L600.6 561ZM1214.4 0L1227.6 0L666.6 561L653.4 561ZM1267.2 0L1280.4 0L719.4 561L706.2 561ZM1320 0L1333.2 0L772.2 561L759 561ZM1372.8 0L1386 0L825 561L811.8 561ZM1425.6 0L1438.8 0L877.8 561L864.6 561ZM1478.4 0L1491.6 0L930.6 561L917.4 561ZM1531.2 0L1544.4 0L983.4 561L970.2 561Z"
+     },
+     {
+      "id": "np4c-school-local-2",
+      "type": "icon",
+      "name": "Nameplate icon",
+      "icon": "lucide:house",
+      "x": 2805,
+      "y": 99,
+      "w": 363,
+      "h": 363,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "np4c-school-local-3",
+      "type": "text",
+      "name": "Nameplate",
+      "x": 132,
+      "y": 82.5,
+      "w": 2640,
+      "h": 283.82,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Willow Lane Weekly"
+       }
+      ],
+      "font": "poppins",
+      "size": 262.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-4",
+      "type": "text",
+      "name": "Edition",
+      "x": 132,
+      "y": 429,
+      "w": 2640,
+      "h": 69.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Your neighbourhood paper  ·  12 June 2027  ·  Free"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 46.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-5",
+      "type": "text",
+      "name": "Lead headline",
+      "x": 132,
+      "y": 660,
+      "w": 1882.32,
+      "h": 534.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Repair café fixes 120 broken things in one day"
+       }
+      ],
+      "font": "poppins",
+      "size": 165,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-6",
+      "type": "image",
+      "name": "Photo: workspace",
+      "asset": "workspace-06",
+      "x": 132,
+      "y": 1240.8,
+      "w": 1882.32,
+      "h": 1320,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 32,
+       "y": 0,
+       "w": 1216,
+       "h": 853
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "np4c-school-local-7",
+      "type": "text",
+      "name": "Caption",
+      "x": 132,
+      "y": 2580.6,
+      "w": 1882.32,
+      "h": 54.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Volunteers repair a lamp at the church hall repair café."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.3,
+      "weight": 400,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a4f57"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-8",
+      "type": "text",
+      "name": "Article text",
+      "x": 132,
+      "y": 2674.65,
+      "w": 596.64,
+      "h": 379.99,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Toasters, bikes, lamps and one very old radio were among the 120 items brought back to life at Saturday’s repair café in the church hall. Volunteer fixers"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-9",
+      "type": "text",
+      "name": "Article text",
+      "x": 774.84,
+      "y": 2674.65,
+      "w": 596.64,
+      "h": 443.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "worked from ten until four, teaching owners how to make simple repairs themselves. Organisers estimate that more than 300 kilograms of electrical goods were kept out of"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-a",
+      "type": "text",
+      "name": "Article text",
+      "x": 1417.68,
+      "y": 2674.65,
+      "w": 596.64,
+      "h": 316.66,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "the bin. The next repair café takes place on the second Saturday of July, and anyone with a broken item is welcome to come along."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-b",
+      "type": "shape",
+      "name": "Brief box",
+      "shape": "rect",
+      "x": 2080.32,
+      "y": 660,
+      "w": 1087.68,
+      "h": 1975.05,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#04785714"
+      },
+      "radius": 39.6
+     },
+     {
+      "id": "np4c-school-local-c",
+      "type": "text",
+      "name": "Box title",
+      "x": 2133.12,
+      "y": 712.8,
+      "w": 982.08,
+      "h": 92.66,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "In brief"
+       }
+      ],
+      "font": "poppins",
+      "size": 85.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-d",
+      "type": "text",
+      "name": "Section",
+      "x": 2133.12,
+      "y": 858,
+      "w": 982.08,
+      "h": 54.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "GARDENS"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-e",
+      "type": "text",
+      "name": "Headline",
+      "x": 2133.12,
+      "y": 929.91,
+      "w": 982.08,
+      "h": 67.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Allotments open day"
+       }
+      ],
+      "font": "poppins",
+      "size": 62.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-f",
+      "type": "text",
+      "name": "Article text",
+      "x": 2133.12,
+      "y": 1023.37,
+      "w": 982.08,
+      "h": 60.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Taste fresh strawberries on Sunday."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-g",
+      "type": "text",
+      "name": "Section",
+      "x": 2133.12,
+      "y": 1150.29,
+      "w": 982.08,
+      "h": 54.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SAFETY"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-h",
+      "type": "text",
+      "name": "Headline",
+      "x": 2133.12,
+      "y": 1222.2,
+      "w": 982.08,
+      "h": 67.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New crossing on Elm Road"
+       }
+      ],
+      "font": "poppins",
+      "size": 62.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-i",
+      "type": "text",
+      "name": "Article text",
+      "x": 2133.12,
+      "y": 1315.66,
+      "w": 982.08,
+      "h": 60.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lights to be installed by September."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-j",
+      "type": "text",
+      "name": "Section",
+      "x": 2133.12,
+      "y": 1442.58,
+      "w": 982.08,
+      "h": 54.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "CLUBS"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-k",
+      "type": "text",
+      "name": "Headline",
+      "x": 2133.12,
+      "y": 1514.49,
+      "w": 982.08,
+      "h": 67.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Walking group turns one"
+       }
+      ],
+      "font": "poppins",
+      "size": 62.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-l",
+      "type": "text",
+      "name": "Article text",
+      "x": 2133.12,
+      "y": 1607.95,
+      "w": 982.08,
+      "h": 60.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Join every Wednesday at 9 AM."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-m",
+      "type": "shape",
+      "name": "Story box",
+      "shape": "rect",
+      "x": 132,
+      "y": 4146,
+      "w": 976.8,
+      "h": 365.41,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 39.6,
+      "stroke": {
+       "c": "#04785780",
+       "w": 4.95
+      }
+     },
+     {
+      "id": "np4c-school-local-n",
+      "type": "shape",
+      "name": "Story tab",
+      "shape": "rect",
+      "x": 132,
+      "y": 4146,
+      "w": 976.8,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "radius": 13.200000000000001
+     },
+     {
+      "id": "np4c-school-local-o",
+      "type": "text",
+      "name": "Section",
+      "x": 178.2,
+      "y": 4212,
+      "w": 884.4,
+      "h": 54.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "EVENTS"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-p",
+      "type": "text",
+      "name": "Headline",
+      "x": 178.2,
+      "y": 4283.91,
+      "w": 884.4,
+      "h": 74.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Street party on 14 June"
+       }
+      ],
+      "font": "poppins",
+      "size": 69.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-q",
+      "type": "text",
+      "name": "Article text",
+      "x": 178.2,
+      "y": 4384.49,
+      "w": 884.4,
+      "h": 60.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bring a dish to share."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-r",
+      "type": "shape",
+      "name": "Story box",
+      "shape": "rect",
+      "x": 1161.6,
+      "y": 4146,
+      "w": 976.8,
+      "h": 365.41,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 39.6,
+      "stroke": {
+       "c": "#04785780",
+       "w": 4.95
+      }
+     },
+     {
+      "id": "np4c-school-local-s",
+      "type": "shape",
+      "name": "Story tab",
+      "shape": "rect",
+      "x": 1161.6,
+      "y": 4146,
+      "w": 976.8,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      },
+      "radius": 13.200000000000001
+     },
+     {
+      "id": "np4c-school-local-t",
+      "type": "text",
+      "name": "Section",
+      "x": 1207.8,
+      "y": 4212,
+      "w": 884.4,
+      "h": 54.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "LOST & FOUND"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-u",
+      "type": "text",
+      "name": "Headline",
+      "x": 1207.8,
+      "y": 4283.91,
+      "w": 884.4,
+      "h": 74.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Blue scooter by the park"
+       }
+      ],
+      "font": "poppins",
+      "size": 69.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-v",
+      "type": "text",
+      "name": "Article text",
+      "x": 1207.8,
+      "y": 4384.49,
+      "w": 884.4,
+      "h": 60.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ask at the corner shop."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-w",
+      "type": "shape",
+      "name": "Story box",
+      "shape": "rect",
+      "x": 2191.2,
+      "y": 4146,
+      "w": 976.8,
+      "h": 365.41,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 39.6,
+      "stroke": {
+       "c": "#04785780",
+       "w": 4.95
+      }
+     },
+     {
+      "id": "np4c-school-local-x",
+      "type": "shape",
+      "name": "Story tab",
+      "shape": "rect",
+      "x": 2191.2,
+      "y": 4146,
+      "w": 976.8,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#035a41"
+      },
+      "radius": 13.200000000000001
+     },
+     {
+      "id": "np4c-school-local-y",
+      "type": "text",
+      "name": "Section",
+      "x": 2237.4,
+      "y": 4212,
+      "w": 884.4,
+      "h": 54.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "HELP"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-z",
+      "type": "text",
+      "name": "Headline",
+      "x": 2237.4,
+      "y": 4283.91,
+      "w": 884.4,
+      "h": 74.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Volunteers wanted"
+       }
+      ],
+      "font": "poppins",
+      "size": 69.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-school-local-10",
+      "type": "text",
+      "name": "Article text",
+      "x": 2237.4,
+      "y": 4384.49,
+      "w": 884.4,
+      "h": 60.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The food bank needs drivers on Fridays."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "workspace-06": {
+    "id": "workspace-06",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 853,
+    "url": "/templates/assets/workspace-06.webp",
+    "name": "workspace-06"
+   }
+  },
+  "meta": {
+   "templateId": "np4c-school-local",
+   "locale": "en",
+   "tags": [
+    "newspaper",
+    "front-page",
+    "print",
+    "fictional-news",
+    "editorial",
+    "topic:news",
+    "topic:nonprofit",
+    "community-paper",
+    "weekly-news",
+    "local-paper",
+    "mint",
+    "fresh",
+    "clean",
+    "english"
+   ]
+  }
+ }
+}

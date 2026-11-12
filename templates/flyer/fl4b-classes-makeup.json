@@ -1,0 +1,963 @@
+{
+ "id": "fl4b-classes-makeup",
+ "title": {
+  "en": "Makeup class flyer",
+  "bn": "মেকআপ ক্লাস ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "topic:beauty",
+  "flyer",
+  "makeup",
+  "workshop",
+  "topic:education"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f3f0ff",
+  "#2e1065",
+  "#6d28d9",
+  "#f0abfc",
+  "#5b21b6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl4b-classes-makeup",
+  "name": "Makeup class flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "fl4b-classes-makeup-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f3f0ff"
+    },
+    "objects": [
+     {
+      "id": "fl4b-classes-makeup-0",
+      "type": "image",
+      "name": "Photo: beauty",
+      "asset": "beauty-01",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 1192.72,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 149,
+       "w": 1600,
+       "h": 769
+      },
+      "mask": {
+       "d": "M0 0H1V0.8L0 1Z"
+      }
+     },
+     {
+      "id": "fl4b-classes-makeup-1",
+      "type": "shape",
+      "name": "Header edge",
+      "shape": "path",
+      "x": 0,
+      "y": 930.32,
+      "w": 2480,
+      "h": 263.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f3f0ff"
+      },
+      "d": "M0 262.4L2480 0L2480 263.4L0 263.4Z"
+     },
+     {
+      "id": "fl4b-classes-makeup-4",
+      "type": "shape",
+      "name": "Brand plate",
+      "shape": "rect",
+      "x": 124,
+      "y": 138.88,
+      "w": 1028.08,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111d9"
+      },
+      "radius": 86.8
+     },
+     {
+      "id": "fl4b-classes-makeup-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 281.48,
+      "y": 173.6,
+      "w": 821,
+      "h": 111.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Velour Academy"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-3",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 173.6,
+      "y": 195.92,
+      "w": 66.96,
+      "h": 66.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      }
+     },
+     {
+      "id": "fl4b-classes-makeup-h",
+      "type": "text",
+      "name": "Kicker",
+      "x": 173.6,
+      "y": 1217.52,
+      "w": 2132.8,
+      "h": 104.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Small groups of six"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 69.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-i",
+      "type": "text",
+      "name": "Headline",
+      "x": 173.6,
+      "y": 1348.73,
+      "w": 2132.8,
+      "h": 188.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Makeup masterclasses"
+       }
+      ],
+      "font": "poppins",
+      "size": 174.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-j",
+      "type": "text",
+      "name": "Subheading",
+      "x": 173.6,
+      "y": 1564.08,
+      "w": 2132.8,
+      "h": 87.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Learn the techniques pros use, with kits included."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 58.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-k",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "line",
+      "x": 173.6,
+      "y": 1940.89,
+      "w": 2132.8,
+      "h": 5.95,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ddd3fe"
+      },
+      "stroke": {
+       "c": "#ddd3fe",
+       "w": 2.976,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "fl4b-classes-makeup-l",
+      "type": "text",
+      "name": "Day",
+      "x": 173.6,
+      "y": 1797.58,
+      "w": 396.8,
+      "h": 104.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mon"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 69.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-m",
+      "type": "text",
+      "name": "Time",
+      "x": 595.2,
+      "y": 1809.45,
+      "w": 545.6,
+      "h": 80.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6:30 PM"
+       }
+      ],
+      "font": "poppins",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-n",
+      "type": "text",
+      "name": "Class",
+      "x": 1165.6,
+      "y": 1806.75,
+      "w": 1140.8,
+      "h": 85.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Everyday natural look"
+       }
+      ],
+      "font": "poppins",
+      "size": 79.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-o",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "line",
+      "x": 173.6,
+      "y": 2139.29,
+      "w": 2132.8,
+      "h": 5.95,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ddd3fe"
+      },
+      "stroke": {
+       "c": "#ddd3fe",
+       "w": 2.976,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "fl4b-classes-makeup-p",
+      "type": "text",
+      "name": "Day",
+      "x": 173.6,
+      "y": 1995.98,
+      "w": 396.8,
+      "h": 104.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wed"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 69.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-q",
+      "type": "text",
+      "name": "Time",
+      "x": 595.2,
+      "y": 2007.85,
+      "w": 545.6,
+      "h": 80.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6:30 PM"
+       }
+      ],
+      "font": "poppins",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-r",
+      "type": "text",
+      "name": "Class",
+      "x": 1165.6,
+      "y": 2005.15,
+      "w": 1140.8,
+      "h": 85.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Evening and smoky eyes"
+       }
+      ],
+      "font": "poppins",
+      "size": 79.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-s",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "line",
+      "x": 173.6,
+      "y": 2337.69,
+      "w": 2132.8,
+      "h": 5.95,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ddd3fe"
+      },
+      "stroke": {
+       "c": "#ddd3fe",
+       "w": 2.976,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "fl4b-classes-makeup-t",
+      "type": "text",
+      "name": "Day",
+      "x": 173.6,
+      "y": 2194.38,
+      "w": 396.8,
+      "h": 104.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sat"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 69.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-u",
+      "type": "text",
+      "name": "Time",
+      "x": 595.2,
+      "y": 2206.25,
+      "w": 545.6,
+      "h": 80.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11:00 AM"
+       }
+      ],
+      "font": "poppins",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-v",
+      "type": "text",
+      "name": "Class",
+      "x": 1165.6,
+      "y": 2203.55,
+      "w": 1140.8,
+      "h": 85.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bridal basics"
+       }
+      ],
+      "font": "poppins",
+      "size": 79.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-w",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "line",
+      "x": 173.6,
+      "y": 2536.09,
+      "w": 2132.8,
+      "h": 5.95,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ddd3fe"
+      },
+      "stroke": {
+       "c": "#ddd3fe",
+       "w": 2.976,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "fl4b-classes-makeup-x",
+      "type": "text",
+      "name": "Day",
+      "x": 173.6,
+      "y": 2392.78,
+      "w": 396.8,
+      "h": 104.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sun"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 69.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-y",
+      "type": "text",
+      "name": "Time",
+      "x": 595.2,
+      "y": 2404.65,
+      "w": 545.6,
+      "h": 80.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2:00 PM"
+       }
+      ],
+      "font": "poppins",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-z",
+      "type": "text",
+      "name": "Class",
+      "x": 1165.6,
+      "y": 2401.95,
+      "w": 1140.8,
+      "h": 85.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Skin prep and base"
+       }
+      ],
+      "font": "poppins",
+      "size": 79.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-10",
+      "type": "shape",
+      "name": "Price tile",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2714.4,
+      "w": 1029.2,
+      "h": 421.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 49.6,
+      "stroke": {
+       "c": "#ddd3fe",
+       "w": 4.960000000000001
+      }
+     },
+     {
+      "id": "fl4b-classes-makeup-11",
+      "type": "text",
+      "name": "Tile price",
+      "x": 223.2,
+      "y": 2790.91,
+      "w": 930,
+      "h": 160.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$45"
+       }
+      ],
+      "font": "poppins",
+      "size": 148.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-12",
+      "type": "text",
+      "name": "Tile label",
+      "x": 223.2,
+      "y": 2966.49,
+      "w": 930,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Single class"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 62,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-13",
+      "type": "shape",
+      "name": "Price tile",
+      "shape": "rect",
+      "x": 1277.2,
+      "y": 2714.4,
+      "w": 1029.2,
+      "h": 421.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-classes-makeup-14",
+      "type": "text",
+      "name": "Tile price",
+      "x": 1326.8,
+      "y": 2790.91,
+      "w": 930,
+      "h": 160.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$160"
+       }
+      ],
+      "font": "poppins",
+      "size": 148.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-15",
+      "type": "text",
+      "name": "Tile label",
+      "x": 1326.8,
+      "y": 2966.49,
+      "w": 930,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Four-class pass"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 62,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-16",
+      "type": "shape",
+      "name": "Footer band",
+      "shape": "rect",
+      "x": 0,
+      "y": 3284.8,
+      "w": 2480,
+      "h": 223.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      }
+     },
+     {
+      "id": "fl4b-classes-makeup-17",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:map-pin",
+      "x": 173.6,
+      "y": 3354.24,
+      "w": 79.36,
+      "h": 79.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0abfc"
+      }
+     },
+     {
+      "id": "fl4b-classes-makeup-18",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 282.72,
+      "y": 3352.82,
+      "w": 586.93,
+      "h": 82.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "18 Willow Row, Studio 2"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 54.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f3f0ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-19",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:phone",
+      "x": 884.53,
+      "y": 3354.24,
+      "w": 79.36,
+      "h": 79.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0abfc"
+      }
+     },
+     {
+      "id": "fl4b-classes-makeup-1a",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 993.65,
+      "y": 3349.3,
+      "w": 586.93,
+      "h": 89.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0167"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 59.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f3f0ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-classes-makeup-1b",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:globe",
+      "x": 1595.47,
+      "y": 3354.24,
+      "w": 79.36,
+      "h": 79.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0abfc"
+      }
+     },
+     {
+      "id": "fl4b-classes-makeup-1c",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 1704.59,
+      "y": 3354.47,
+      "w": 586.93,
+      "h": 78.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "velouracademy.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 52.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f3f0ff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "beauty-01": {
+    "id": "beauty-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/beauty-01.webp",
+    "name": "beauty-01"
+   }
+  },
+  "meta": {
+   "templateId": "fl4b-classes-makeup",
+   "locale": "en",
+   "tags": [
+    "topic:beauty",
+    "flyer",
+    "makeup",
+    "workshop",
+    "topic:education"
+   ]
+  }
+ }
+}

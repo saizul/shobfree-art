@@ -1,0 +1,1871 @@
+{
+ "id": "pl4h-daily-mono",
+ "title": {
+  "en": "Minimal daily planner (black and white)"
+ },
+ "category": "planner",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "topic:minimal",
+  "daily planner",
+  "minimal planner",
+  "black and white",
+  "printable",
+  "to do list",
+  "planner",
+  "printable planner",
+  "organizer",
+  "template",
+  "monochrome",
+  "modern",
+  "tech",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-mono",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pl4h-daily-mono",
+  "name": "Minimal daily planner (black and white)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "pl4h-daily-mono-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "pl4h-daily-mono-0",
+      "type": "shape",
+      "name": "Date block",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 173.6,
+      "w": 545.6,
+      "h": 545.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "radius": 59.519999999999996
+     },
+     {
+      "id": "pl4h-daily-mono-1",
+      "type": "text",
+      "name": "Day number",
+      "x": 173.6,
+      "y": 253.46,
+      "w": 545.6,
+      "h": 252.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "__"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 248,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-2",
+      "type": "text",
+      "name": "Month",
+      "x": 173.6,
+      "y": 568.9,
+      "w": 545.6,
+      "h": 49.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 39.7,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 818.4,
+      "y": 223.2,
+      "w": 1240,
+      "h": 49.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Daily"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 39.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-4",
+      "type": "text",
+      "name": "Weekday",
+      "x": 818.4,
+      "y": 297.6,
+      "w": 1488,
+      "h": 177.07,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "__________"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 173.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-5",
+      "type": "text",
+      "name": "Title",
+      "x": 818.4,
+      "y": 533.2,
+      "w": 1488,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Focus on what matters."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-6",
+      "type": "shape",
+      "name": "Section marker",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 855.6,
+      "w": 14.88,
+      "h": 47.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-7",
+      "type": "text",
+      "name": "Section title",
+      "x": 213.28,
+      "y": 843.2,
+      "w": 1069.38,
+      "h": 58.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Schedule"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 47.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-8",
+      "type": "shape",
+      "name": "Hour band",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 936.8,
+      "w": 1109.06,
+      "h": 133.74,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ececec"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-9",
+      "type": "text",
+      "name": "Hour",
+      "x": 198.4,
+      "y": 980.42,
+      "w": 198.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6 am"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 37.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-a",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 421.6,
+      "y": 1069.05,
+      "w": 861.06,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-b",
+      "type": "text",
+      "name": "Hour",
+      "x": 198.4,
+      "y": 1114.16,
+      "w": 198.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7 am"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 37.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-c",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 421.6,
+      "y": 1202.79,
+      "w": 861.06,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-d",
+      "type": "shape",
+      "name": "Hour band",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1204.28,
+      "w": 1109.06,
+      "h": 133.74,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ececec"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-e",
+      "type": "text",
+      "name": "Hour",
+      "x": 198.4,
+      "y": 1247.9,
+      "w": 198.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8 am"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 37.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-f",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 421.6,
+      "y": 1336.54,
+      "w": 861.06,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-g",
+      "type": "text",
+      "name": "Hour",
+      "x": 198.4,
+      "y": 1381.64,
+      "w": 198.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9 am"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 37.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-h",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 421.6,
+      "y": 1470.28,
+      "w": 861.06,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-i",
+      "type": "shape",
+      "name": "Hour band",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1471.76,
+      "w": 1109.06,
+      "h": 133.74,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ececec"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-j",
+      "type": "text",
+      "name": "Hour",
+      "x": 198.4,
+      "y": 1515.39,
+      "w": 198.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10 am"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 37.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-k",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 421.6,
+      "y": 1604.02,
+      "w": 861.06,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-l",
+      "type": "text",
+      "name": "Hour",
+      "x": 198.4,
+      "y": 1649.13,
+      "w": 198.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11 am"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 37.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-m",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 421.6,
+      "y": 1737.76,
+      "w": 861.06,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-n",
+      "type": "shape",
+      "name": "Hour band",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1739.25,
+      "w": 1109.06,
+      "h": 133.74,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ececec"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-o",
+      "type": "text",
+      "name": "Hour",
+      "x": 198.4,
+      "y": 1782.87,
+      "w": 198.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12 pm"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 37.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-p",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 421.6,
+      "y": 1871.5,
+      "w": 861.06,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-q",
+      "type": "text",
+      "name": "Hour",
+      "x": 198.4,
+      "y": 1916.61,
+      "w": 198.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 pm"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 37.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-r",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 421.6,
+      "y": 2005.24,
+      "w": 861.06,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-s",
+      "type": "shape",
+      "name": "Hour band",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2006.73,
+      "w": 1109.06,
+      "h": 133.74,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ececec"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-t",
+      "type": "text",
+      "name": "Hour",
+      "x": 198.4,
+      "y": 2050.35,
+      "w": 198.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2 pm"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 37.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-u",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 421.6,
+      "y": 2138.98,
+      "w": 861.06,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-v",
+      "type": "text",
+      "name": "Hour",
+      "x": 198.4,
+      "y": 2184.09,
+      "w": 198.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3 pm"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 37.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-w",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 421.6,
+      "y": 2272.72,
+      "w": 861.06,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-x",
+      "type": "shape",
+      "name": "Hour band",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2274.21,
+      "w": 1109.06,
+      "h": 133.74,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ececec"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-y",
+      "type": "text",
+      "name": "Hour",
+      "x": 198.4,
+      "y": 2317.83,
+      "w": 198.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4 pm"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 37.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-z",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 421.6,
+      "y": 2406.46,
+      "w": 861.06,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-10",
+      "type": "text",
+      "name": "Hour",
+      "x": 198.4,
+      "y": 2451.57,
+      "w": 198.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5 pm"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 37.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-11",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 421.6,
+      "y": 2540.21,
+      "w": 861.06,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-12",
+      "type": "shape",
+      "name": "Hour band",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2541.69,
+      "w": 1109.06,
+      "h": 133.74,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ececec"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-13",
+      "type": "text",
+      "name": "Hour",
+      "x": 198.4,
+      "y": 2585.31,
+      "w": 198.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6 pm"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 37.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-14",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 421.6,
+      "y": 2673.95,
+      "w": 861.06,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-15",
+      "type": "text",
+      "name": "Hour",
+      "x": 198.4,
+      "y": 2719.06,
+      "w": 198.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7 pm"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 37.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-16",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 421.6,
+      "y": 2807.69,
+      "w": 861.06,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-17",
+      "type": "shape",
+      "name": "Hour band",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2809.18,
+      "w": 1109.06,
+      "h": 133.74,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ececec"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-18",
+      "type": "text",
+      "name": "Hour",
+      "x": 198.4,
+      "y": 2852.8,
+      "w": 198.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8 pm"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 37.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-19",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 421.6,
+      "y": 2941.43,
+      "w": 861.06,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1a",
+      "type": "text",
+      "name": "Hour",
+      "x": 198.4,
+      "y": 2986.54,
+      "w": 198.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9 pm"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 37.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-1b",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 421.6,
+      "y": 3075.17,
+      "w": 861.06,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1c",
+      "type": "shape",
+      "name": "Hour band",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 3076.66,
+      "w": 1109.06,
+      "h": 133.74,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ececec"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1d",
+      "type": "text",
+      "name": "Hour",
+      "x": 198.4,
+      "y": 3120.28,
+      "w": 198.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10 pm"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 37.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-1e",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 421.6,
+      "y": 3208.91,
+      "w": 861.06,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1f",
+      "type": "shape",
+      "name": "Section marker",
+      "shape": "rect",
+      "x": 1406.66,
+      "y": 855.6,
+      "w": 14.88,
+      "h": 47.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1g",
+      "type": "text",
+      "name": "Section title",
+      "x": 1446.34,
+      "y": 843.2,
+      "w": 860.06,
+      "h": 58.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Top three"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 47.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-1h",
+      "type": "shape",
+      "name": "Priority box",
+      "shape": "rect",
+      "x": 1406.66,
+      "y": 936.8,
+      "w": 899.74,
+      "h": 158.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 29.759999999999998,
+      "stroke": {
+       "c": "#cfcfcf",
+       "w": 3.4720000000000004
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1i",
+      "type": "shape",
+      "name": "Priority dot",
+      "shape": "ellipse",
+      "x": 1436.42,
+      "y": 966.56,
+      "w": 99.2,
+      "h": 99.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e4e4e7"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1j",
+      "type": "text",
+      "name": "Priority number",
+      "x": 1436.42,
+      "y": 993.42,
+      "w": 99.2,
+      "h": 45.49,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 44.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#161616"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-1k",
+      "type": "shape",
+      "name": "Priority box",
+      "shape": "rect",
+      "x": 1406.66,
+      "y": 1125.28,
+      "w": 899.74,
+      "h": 158.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 29.759999999999998,
+      "stroke": {
+       "c": "#cfcfcf",
+       "w": 3.4720000000000004
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1l",
+      "type": "shape",
+      "name": "Priority dot",
+      "shape": "ellipse",
+      "x": 1436.42,
+      "y": 1155.04,
+      "w": 99.2,
+      "h": 99.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e4e4e7"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1m",
+      "type": "text",
+      "name": "Priority number",
+      "x": 1436.42,
+      "y": 1181.9,
+      "w": 99.2,
+      "h": 45.49,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 44.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#161616"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-1n",
+      "type": "shape",
+      "name": "Priority box",
+      "shape": "rect",
+      "x": 1406.66,
+      "y": 1313.76,
+      "w": 899.74,
+      "h": 158.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 29.759999999999998,
+      "stroke": {
+       "c": "#cfcfcf",
+       "w": 3.4720000000000004
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1o",
+      "type": "shape",
+      "name": "Priority dot",
+      "shape": "ellipse",
+      "x": 1436.42,
+      "y": 1343.52,
+      "w": 99.2,
+      "h": 99.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e4e4e7"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1p",
+      "type": "text",
+      "name": "Priority number",
+      "x": 1436.42,
+      "y": 1370.38,
+      "w": 99.2,
+      "h": 45.49,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 44.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#161616"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-1q",
+      "type": "shape",
+      "name": "Section marker",
+      "shape": "rect",
+      "x": 1406.66,
+      "y": 1551.84,
+      "w": 14.88,
+      "h": 47.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1r",
+      "type": "text",
+      "name": "Section title",
+      "x": 1446.34,
+      "y": 1539.44,
+      "w": 860.06,
+      "h": 58.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "To do"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 47.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-1s",
+      "type": "shape",
+      "name": "Tick box",
+      "shape": "rect",
+      "x": 1406.66,
+      "y": 1642.96,
+      "w": 49.6,
+      "h": 49.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 9.920000000000002,
+      "stroke": {
+       "c": "#111111",
+       "w": 3.9680000000000004
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1t",
+      "type": "shape",
+      "name": "To-do line",
+      "shape": "rect",
+      "x": 1490.98,
+      "y": 1712.4,
+      "w": 815.42,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1u",
+      "type": "shape",
+      "name": "Tick box",
+      "shape": "rect",
+      "x": 1406.66,
+      "y": 1752.08,
+      "w": 49.6,
+      "h": 49.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 9.920000000000002,
+      "stroke": {
+       "c": "#111111",
+       "w": 3.9680000000000004
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1v",
+      "type": "shape",
+      "name": "To-do line",
+      "shape": "rect",
+      "x": 1490.98,
+      "y": 1821.52,
+      "w": 815.42,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1w",
+      "type": "shape",
+      "name": "Tick box",
+      "shape": "rect",
+      "x": 1406.66,
+      "y": 1861.2,
+      "w": 49.6,
+      "h": 49.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 9.920000000000002,
+      "stroke": {
+       "c": "#111111",
+       "w": 3.9680000000000004
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1x",
+      "type": "shape",
+      "name": "To-do line",
+      "shape": "rect",
+      "x": 1490.98,
+      "y": 1930.64,
+      "w": 815.42,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1y",
+      "type": "shape",
+      "name": "Tick box",
+      "shape": "rect",
+      "x": 1406.66,
+      "y": 1970.32,
+      "w": 49.6,
+      "h": 49.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 9.920000000000002,
+      "stroke": {
+       "c": "#111111",
+       "w": 3.9680000000000004
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-1z",
+      "type": "shape",
+      "name": "To-do line",
+      "shape": "rect",
+      "x": 1490.98,
+      "y": 2039.76,
+      "w": 815.42,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-20",
+      "type": "shape",
+      "name": "Tick box",
+      "shape": "rect",
+      "x": 1406.66,
+      "y": 2079.44,
+      "w": 49.6,
+      "h": 49.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 9.920000000000002,
+      "stroke": {
+       "c": "#111111",
+       "w": 3.9680000000000004
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-21",
+      "type": "shape",
+      "name": "To-do line",
+      "shape": "rect",
+      "x": 1490.98,
+      "y": 2148.88,
+      "w": 815.42,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-22",
+      "type": "shape",
+      "name": "Tick box",
+      "shape": "rect",
+      "x": 1406.66,
+      "y": 2188.56,
+      "w": 49.6,
+      "h": 49.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 9.920000000000002,
+      "stroke": {
+       "c": "#111111",
+       "w": 3.9680000000000004
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-23",
+      "type": "shape",
+      "name": "To-do line",
+      "shape": "rect",
+      "x": 1490.98,
+      "y": 2258,
+      "w": 815.42,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-24",
+      "type": "shape",
+      "name": "Tick box",
+      "shape": "rect",
+      "x": 1406.66,
+      "y": 2297.68,
+      "w": 49.6,
+      "h": 49.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 9.920000000000002,
+      "stroke": {
+       "c": "#111111",
+       "w": 3.9680000000000004
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-25",
+      "type": "shape",
+      "name": "To-do line",
+      "shape": "rect",
+      "x": 1490.98,
+      "y": 2367.12,
+      "w": 815.42,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-26",
+      "type": "shape",
+      "name": "Tick box",
+      "shape": "rect",
+      "x": 1406.66,
+      "y": 2406.8,
+      "w": 49.6,
+      "h": 49.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 9.920000000000002,
+      "stroke": {
+       "c": "#111111",
+       "w": 3.9680000000000004
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-27",
+      "type": "shape",
+      "name": "To-do line",
+      "shape": "rect",
+      "x": 1490.98,
+      "y": 2476.24,
+      "w": 815.42,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-28",
+      "type": "shape",
+      "name": "Section marker",
+      "shape": "rect",
+      "x": 1406.66,
+      "y": 2555.6,
+      "w": 14.88,
+      "h": 47.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-29",
+      "type": "text",
+      "name": "Section title",
+      "x": 1446.34,
+      "y": 2543.2,
+      "w": 860.06,
+      "h": 58.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Water"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 47.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-2a",
+      "type": "shape",
+      "name": "Water drops",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 3508,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M1451.3 2636.8L1486 2686.4L1487.3 2696.3L1486.6 2703.3L1484.5 2710.1L1481.2 2716.3L1476.7 2721.7L1471.3 2726.2L1465.1 2729.5L1458.3 2731.6L1451.3 2732.3L1444.3 2731.6L1437.5 2729.5L1431.3 2726.2L1425.9 2721.7L1421.4 2716.3L1418.1 2710.1L1416 2703.3L1415.3 2696.3L1416.6 2686.4ZM1563.8 2636.8L1598.5 2686.4L1599.7 2696.3L1599 2703.3L1597 2710.1L1593.7 2716.3L1589.2 2721.7L1583.7 2726.2L1577.5 2729.5L1570.8 2731.6L1563.8 2732.3L1556.7 2731.6L1550 2729.5L1543.8 2726.2L1538.3 2721.7L1533.9 2716.3L1530.5 2710.1L1528.5 2703.3L1527.8 2696.3L1529 2686.4ZM1676.2 2636.8L1711 2686.4L1712.2 2696.3L1711.5 2703.3L1709.5 2710.1L1706.1 2716.3L1701.7 2721.7L1696.2 2726.2L1690 2729.5L1683.2 2731.6L1676.2 2732.3L1669.2 2731.6L1662.5 2729.5L1656.3 2726.2L1650.8 2721.7L1646.3 2716.3L1643 2710.1L1641 2703.3L1640.3 2696.3L1641.5 2686.4ZM1788.7 2636.8L1823.4 2686.4L1824.7 2696.3L1824 2703.3L1821.9 2710.1L1818.6 2716.3L1814.1 2721.7L1808.7 2726.2L1802.5 2729.5L1795.7 2731.6L1788.7 2732.3L1781.7 2731.6L1774.9 2729.5L1768.7 2726.2L1763.3 2721.7L1758.8 2716.3L1755.5 2710.1L1753.4 2703.3L1752.7 2696.3L1754 2686.4ZM1901.2 2636.8L1935.9 2686.4L1937.1 2696.3L1936.4 2703.3L1934.4 2710.1L1931.1 2716.3L1926.6 2721.7L1921.1 2726.2L1914.9 2729.5L1908.2 2731.6L1901.2 2732.3L1894.2 2731.6L1887.4 2729.5L1881.2 2726.2L1875.7 2721.7L1871.3 2716.3L1867.9 2710.1L1865.9 2703.3L1865.2 2696.3L1866.4 2686.4ZM2013.6 2636.8L2048.4 2686.4L2049.6 2696.3L2048.9 2703.3L2046.9 2710.1L2043.5 2716.3L2039.1 2721.7L2033.6 2726.2L2027.4 2729.5L2020.7 2731.6L2013.6 2732.3L2006.6 2731.6L1999.9 2729.5L1993.7 2726.2L1988.2 2721.7L1983.7 2716.3L1980.4 2710.1L1978.4 2703.3L1977.7 2696.3L1978.9 2686.4ZM2126.1 2636.8L2160.8 2686.4L2162.1 2696.3L2161.4 2703.3L2159.3 2710.1L2156 2716.3L2151.5 2721.7L2146.1 2726.2L2139.9 2729.5L2133.1 2731.6L2126.1 2732.3L2119.1 2731.6L2112.3 2729.5L2106.1 2726.2L2100.7 2721.7L2096.2 2716.3L2092.9 2710.1L2090.8 2703.3L2090.1 2696.3L2091.4 2686.4ZM2238.6 2636.8L2273.3 2686.4L2274.5 2696.3L2273.8 2703.3L2271.8 2710.1L2268.5 2716.3L2264 2721.7L2258.6 2726.2L2252.3 2729.5L2245.6 2731.6L2238.6 2732.3L2231.6 2731.6L2224.8 2729.5L2218.6 2726.2L2213.1 2721.7L2208.7 2716.3L2205.3 2710.1L2203.3 2703.3L2202.6 2696.3L2203.9 2686.4Z",
+      "stroke": {
+       "c": "#111111",
+       "w": 4.960000000000001,
+       "join": "round"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-2b",
+      "type": "shape",
+      "name": "Section marker",
+      "shape": "rect",
+      "x": 1406.66,
+      "y": 2810.4,
+      "w": 14.88,
+      "h": 47.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "pl4h-daily-mono-2c",
+      "type": "text",
+      "name": "Section title",
+      "x": 1446.34,
+      "y": 2798,
+      "w": 860.06,
+      "h": 58.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Notes"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 47.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4h-daily-mono-2d",
+      "type": "shape",
+      "name": "Writing line",
+      "shape": "path",
+      "x": 1406.66,
+      "y": 2966,
+      "w": 899.74,
+      "h": 181.54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      },
+      "d": "M0 0L899.7 0L899.7 3L0 3ZM0 89.3L899.7 89.3L899.7 92.3L0 92.3ZM0 178.6L899.7 178.6L899.7 181.5L0 181.5Z"
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "pl4h-daily-mono",
+   "locale": "en",
+   "tags": [
+    "topic:minimal",
+    "daily planner",
+    "minimal planner",
+    "black and white",
+    "printable",
+    "to do list",
+    "planner",
+    "printable planner",
+    "organizer",
+    "template",
+    "monochrome",
+    "modern",
+    "tech",
+    "english"
+   ]
+  }
+ }
+}

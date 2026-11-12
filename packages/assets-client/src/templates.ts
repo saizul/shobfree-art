@@ -6,6 +6,7 @@
  *   /templates/thumbs/<id>.webp      thumbnail (400 px long side, <= 20 KB)
  */
 import type { TemplateCategory, TemplateFile, TemplateMeta, TemplatesIndex } from '@art/schema';
+import { buildTemplateIndex, searchTemplateIndex, type MatchOptions, type TemplateMatch, type TemplateSearchIndex } from './search-templates';
 
 let base = '';
 /** Prefix for all template URLs (tests / previews). */
@@ -114,4 +115,48 @@ export function _resetTemplates(): void {
   catP.clear();
   fileP.clear();
   metas.clear();
+}
+
+/* ---------- never-empty template search (WP14), in a worker ---------- */
+let tWorker: Worker | null | undefined;
+let tSeq = 0;
+const tPending = new Map<number, { ok: (v: TemplateMatch<TemplateMeta>) => void; bad: (e: Error) => void }>();
+let inlineIx: Promise<TemplateSearchIndex<TemplateMeta>> | null = null;
+
+function templatesWorker(): Worker | null {
+  if (tWorker !== undefined) return tWorker;
+  try {
+    tWorker = new Worker(new URL('./templates-search.worker.ts', import.meta.url), { type: 'module' });
+    tWorker.onmessage = (ev: MessageEvent) => {
+      const d = ev.data as { id: number; error?: string } & TemplateMatch<TemplateMeta>;
+      const p = tPending.get(d.id);
+      if (!p) return;
+      tPending.delete(d.id);
+      if (d.error) p.bad(new Error(d.error));
+      else p.ok({ items: d.items, tier: d.tier, terms: d.terms, note: d.note, total: d.total });
+    };
+    tWorker.onerror = () => { tWorker?.terminate(); tWorker = null; for (const p of tPending.values()) p.bad(new Error('worker failed')); tPending.clear(); };
+  } catch {
+    tWorker = null;
+  }
+  return tWorker;
+}
+
+/**
+ * Smart template search: never empty (see search-templates.ts). Runs in a Web Worker that loads the template
+ * index lazily on first use; falls back to the same matcher inline (tests, no-Worker environments).
+ */
+export async function findTemplates(q: string, o: MatchOptions = {}): Promise<TemplateMatch<TemplateMeta>> {
+  const w = typeof Worker !== 'undefined' ? templatesWorker() : null;
+  if (w) {
+    try {
+      return await new Promise<TemplateMatch<TemplateMeta>>((ok, bad) => {
+        const id = ++tSeq;
+        tPending.set(id, { ok, bad });
+        w.postMessage({ id, base: base || location.origin, q, ...o });
+      });
+    } catch { /* fall back inline */ }
+  }
+  inlineIx ??= loadAllTemplates().then((l) => buildTemplateIndex(l));
+  return searchTemplateIndex(await inlineIx, q, o);
 }

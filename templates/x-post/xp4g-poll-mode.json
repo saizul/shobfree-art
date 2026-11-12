@@ -1,0 +1,536 @@
+{
+ "id": "xp4g-poll-mode",
+ "title": {
+  "en": "Dark or light mode poll (16:9)"
+ },
+ "category": "x-post",
+ "size": {
+  "w": 1600,
+  "h": 900,
+  "presetId": "x-post"
+ },
+ "tags": [
+  "topic:technology",
+  "poll",
+  "dark mode",
+  "ui",
+  "developers",
+  "topic:bold",
+  "tech",
+  "digital",
+  "software",
+  "innovation",
+  "bold",
+  "vibrant",
+  "colorful",
+  "x post",
+  "twitter post",
+  "tweet image",
+  "navy",
+  "dark",
+  "modern",
+  "landscape 16:9",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "xp4g-poll-mode",
+  "name": "Dark or light mode poll (16:9)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1600,
+   "h": 900,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post"
+  },
+  "pages": [
+   {
+    "id": "xp4g-poll-mode-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "xp4g-poll-mode-1",
+      "type": "shape",
+      "name": "Kicker shape",
+      "shape": "rect",
+      "x": 708.51,
+      "y": 63,
+      "w": 182.97,
+      "h": 51.26,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 25.63176
+     },
+     {
+      "id": "xp4g-poll-mode-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 729,
+      "y": 74.38,
+      "w": 142,
+      "h": 28.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Settle it"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 22.8,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#161616"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4g-poll-mode-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 63,
+      "y": 128.66,
+      "w": 1474,
+      "h": 85.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dark mode or light mode?"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 87.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 0.98,
+      "letterSp": -0.02,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4g-poll-mode-3",
+      "type": "shape",
+      "name": "Option",
+      "shape": "rect",
+      "x": 63,
+      "y": 259.51,
+      "w": 723.5,
+      "h": 451.49,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 27
+     },
+     {
+      "id": "xp4g-poll-mode-4",
+      "type": "icon",
+      "name": "Option icon",
+      "icon": "lucide:moon",
+      "x": 352.51,
+      "y": 313.69,
+      "w": 144.48,
+      "h": 144.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#161616"
+      }
+     },
+     {
+      "id": "xp4g-poll-mode-5",
+      "type": "text",
+      "name": "Option label",
+      "x": 81,
+      "y": 532.25,
+      "w": 687.5,
+      "h": 58.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dark"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 57.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#161616"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4g-poll-mode-6",
+      "type": "shape",
+      "name": "Vote track",
+      "shape": "rect",
+      "x": 108,
+      "y": 605.4,
+      "w": 633.5,
+      "h": 14.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16161640"
+      },
+      "radius": 7.2
+     },
+     {
+      "id": "xp4g-poll-mode-7",
+      "type": "shape",
+      "name": "Vote fill",
+      "shape": "rect",
+      "x": 108,
+      "y": 605.4,
+      "w": 449.79,
+      "h": 14.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#161616"
+      },
+      "radius": 7.2
+     },
+     {
+      "id": "xp4g-poll-mode-8",
+      "type": "text",
+      "name": "Vote share",
+      "x": 81,
+      "y": 628.8,
+      "w": 687.5,
+      "h": 35.29,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "71%"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#161616"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4g-poll-mode-9",
+      "type": "shape",
+      "name": "Option",
+      "shape": "rect",
+      "x": 813.5,
+      "y": 259.51,
+      "w": 723.5,
+      "h": 451.49,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      },
+      "radius": 27
+     },
+     {
+      "id": "xp4g-poll-mode-a",
+      "type": "icon",
+      "name": "Option icon",
+      "icon": "lucide:sun",
+      "x": 1103.01,
+      "y": 313.69,
+      "w": 144.48,
+      "h": 144.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#161616"
+      }
+     },
+     {
+      "id": "xp4g-poll-mode-b",
+      "type": "text",
+      "name": "Option label",
+      "x": 831.5,
+      "y": 532.25,
+      "w": 687.5,
+      "h": 58.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Light"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 57.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#161616"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4g-poll-mode-c",
+      "type": "shape",
+      "name": "Vote track",
+      "shape": "rect",
+      "x": 858.5,
+      "y": 605.4,
+      "w": 633.5,
+      "h": 14.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16161640"
+      },
+      "radius": 7.2
+     },
+     {
+      "id": "xp4g-poll-mode-d",
+      "type": "shape",
+      "name": "Vote fill",
+      "shape": "rect",
+      "x": 858.5,
+      "y": 605.4,
+      "w": 183.72,
+      "h": 14.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#161616"
+      },
+      "radius": 7.2
+     },
+     {
+      "id": "xp4g-poll-mode-e",
+      "type": "text",
+      "name": "Vote share",
+      "x": 831.5,
+      "y": 628.8,
+      "w": 687.5,
+      "h": 35.29,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "29%"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#161616"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4g-poll-mode-f",
+      "type": "shape",
+      "name": "VS disc",
+      "shape": "ellipse",
+      "x": 755,
+      "y": 440.26,
+      "w": 90,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "stroke": {
+       "c": "#0f172a",
+       "w": 7.2
+      }
+     },
+     {
+      "id": "xp4g-poll-mode-g",
+      "type": "text",
+      "name": "VS",
+      "x": 764,
+      "y": 469.65,
+      "w": 72,
+      "h": 31.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "VS"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 30.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#161616"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4g-poll-mode-h",
+      "type": "text",
+      "name": "Brand",
+      "x": 101.25,
+      "y": 833.4,
+      "w": 171,
+      "h": 28.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tally Notes"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 22.5,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4g-poll-mode-i",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 58.5,
+      "y": 832.84,
+      "w": 29.25,
+      "h": 29.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "d": "M14.6 0L19 10.3L29.3 14.6L19 19L14.6 29.3L10.3 19L0 14.6L10.3 10.3Z"
+     },
+     {
+      "id": "xp4g-poll-mode-j",
+      "type": "text",
+      "name": "Handle",
+      "x": 829.66,
+      "y": 833.4,
+      "w": 711.84,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@tallynotes.example"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 22.5,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "xp4g-poll-mode",
+   "locale": "en",
+   "tags": [
+    "topic:technology",
+    "poll",
+    "dark mode",
+    "ui",
+    "developers",
+    "topic:bold",
+    "tech",
+    "digital",
+    "software",
+    "innovation",
+    "bold",
+    "vibrant",
+    "colorful",
+    "x post",
+    "twitter post",
+    "tweet image",
+    "navy",
+    "dark",
+    "modern",
+    "landscape 16:9",
+    "english"
+   ]
+  }
+ }
+}

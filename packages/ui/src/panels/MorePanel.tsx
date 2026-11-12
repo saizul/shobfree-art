@@ -1,11 +1,11 @@
-import { engine, guides } from '../state/store';
+import { engine, guides, userGuides } from '../state/store';
 import { t, type Key } from '../i18n';
 import { Section, Toggle } from '../components/ui';
 import { Icon } from '../components/Icon';
 import { StorageInfo } from '../components/TopBar';
 import { savePrefs } from '../lib/session';
 
-const SOON: [string, Key][] = [['pen', 'adv.pen'], ['boolean', 'adv.boolean'], ['curves', 'adv.curves'], ['brand', 'adv.brand'], ['table', 'adv.tables'], ['csv', 'adv.bulk']];
+const SOON: [string, Key][] = [['boolean', 'adv.boolean'], ['curves', 'adv.curves'], ['brand', 'adv.brand']];
 
 function setG(p: Partial<typeof guides.value>) {
   guides.value = { ...guides.value, ...p };
@@ -19,6 +19,8 @@ export default function MorePanel() {
     <div class="sf-pn sf-pn--scroll">
       <Section title={t('adv.view')}>
         <Toggle label={t('adv.rulers')} checked={g.rulers} onChange={(v) => setG({ rulers: v })} />
+        {g.rulers && <p class="sf-hint">{t('guide.hint')}</p>}
+        {(userGuides.value.x.length + userGuides.value.y.length > 0) && <button type="button" class="sf-btn sf-btn--outline has-text" onClick={() => { userGuides.value = { x: [], y: [] }; (engine.value as { setUserGuides?: (g: { x: number[]; y: number[] }) => void } | null)?.setUserGuides?.({ x: [], y: [] }); }}>{t('guide.clear')}</button>}
         <Toggle label={t('adv.snap')} checked={g.snap} onChange={(v) => setG({ snap: v })} />
         <Toggle label={t('adv.grid')} checked={!!g.grid} onChange={(v) => setG({ grid: v ? 40 : 0 })} />
       </Section>

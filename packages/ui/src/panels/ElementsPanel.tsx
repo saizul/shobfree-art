@@ -1,29 +1,28 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { IconData } from '@art/schema';
 import { iconCategories, loadIcon, searchIcons, type IconCategory } from '../lib/content';
-import { addIcon, addQr, addShape } from '../lib/actions';
-import { locale, t, type Key } from '../i18n';
+import { add, addChart, addFrame, addGrid, addIcon, addQr, addTable, centeredBox } from '../lib/actions';
+import { t, type Key } from '../i18n';
 import { Section, SearchBox, VGrid } from '../components/ui';
 import { FrameGlyph } from '../components/ContextToolbar';
-import { single, toast, update } from '../state/store';
+import { ElCells } from '../components/ElCells';
+import { elCat, single, update } from '../state/store';
 import { recentIcons } from '../lib/recents';
+import { LINES, SHAPES, type ElItem } from '../lib/elements';
+import { FRAME_IDS, GRIDS, imageInto } from '../lib/frames';
+import { stickerObj, stickers, type Sticker } from '../lib/stickers';
+import { loadPhotos, photoAsset, photoThumb, searchPhotos, type Photo } from '../lib/photos';
+import { dragEnd, dragStart, dropAsset } from '../lib/dnd';
+import { appKind, type ChartType } from '../lib/app';
+import { addImage } from '../lib/actions';
+import { doc, exec, pageId } from '../state/store';
 
-const SHAPES: { k: Parameters<typeof addShape>[0]; l: Key; svg: string }[] = [
-  { k: 'rect', l: 'shape.rect', svg: '<rect x="4" y="8" width="40" height="32" fill="currentColor"/>' },
-  { k: 'rounded', l: 'shape.rounded', svg: '<rect x="4" y="8" width="40" height="32" rx="8" fill="currentColor"/>' },
-  { k: 'ellipse', l: 'shape.ellipse', svg: '<circle cx="24" cy="24" r="18" fill="currentColor"/>' },
-  { k: 'tri', l: 'shape.tri', svg: '<path d="M24 6l20 36H4z" fill="currentColor"/>' },
-  { k: 'star', l: 'shape.star', svg: '<path d="M24 4l5.9 12.2 13.4 1.9-9.7 9.4 2.3 13.3L24 34.5l-11.9 6.3 2.3-13.3-9.7-9.4 13.4-1.9z" fill="currentColor"/>' },
-  { k: 'poly', l: 'shape.poly', svg: '<path d="M24 4l17.3 10v20L24 44 6.7 34V14z" fill="currentColor"/>' },
-  { k: 'heart', l: 'shape.heart', svg: '<path d="M24 42S6 31 4 21C2.6 13.8 7 8 13.5 8c4.5 0 7.6 2.6 10.5 6 2.9-3.4 6-6 10.5-6C41 8 45.4 13.8 44 21c-2 10-20 21-20 21z" fill="currentColor"/>' },
-  { k: 'speech', l: 'shape.speech', svg: '<path d="M8 6h32a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H20l-9 8v-8H8a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4z" fill="currentColor"/>' },
+export type ElCat = 'all' | 'shapes' | 'lines' | 'frames' | 'grids' | 'stickers' | 'icons' | 'emoji' | 'photos' | 'charts' | 'tables';
+const CATS: { id: ElCat; l: Key }[] = [
+  { id: 'all', l: 'el.allCategories' }, { id: 'shapes', l: 'el.shapes' }, { id: 'lines', l: 'el.lines' }, { id: 'frames', l: 'el.frames' },
+  { id: 'grids', l: 'el.grids' }, { id: 'stickers', l: 'el.stickers' }, { id: 'photos', l: 'el.photos' }, { id: 'icons', l: 'el.icons' },
+  { id: 'emoji', l: 'el.emoji' }, { id: 'charts', l: 'el.charts' }, { id: 'tables', l: 'el.tables' },
 ];
-const LINES: { k: Parameters<typeof addShape>[0]; l: Key; svg: string }[] = [
-  { k: 'line', l: 'shape.line', svg: '<path d="M4 24h40" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>' },
-  { k: 'dashed', l: 'shape.dashed', svg: '<path d="M4 24h40" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>' },
-  { k: 'arrow', l: 'shape.arrow', svg: '<path d="M4 24h38M32 14l10 10-10 10" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' },
-];
-const FRAMES = ['circle', 'rounded', 'heart', 'star', 'hexagon', 'triangle', 'arch'];
 
 const iconCache = new Map<string, IconData | null>();
 
@@ -37,7 +36,8 @@ function IconCell({ r }: { r: string }) {
   }, [r]);
   const name = r.split(':')[1]?.replace(/-/g, ' ') ?? r;
   return (
-    <button type="button" class="sf-iconcell" aria-label={name} data-tip={name} onClick={() => addIcon(r)} data-testid="icon-item">
+    <button type="button" class="sf-iconcell" aria-label={name} data-tip={name} onClick={() => addIcon(r)} data-testid="icon-item"
+      draggable onDragStart={(e) => dragStart(e as DragEvent, { kind: 'el', run: () => addIcon(r) })} onDragEnd={dragEnd}>
       {d ? (
         <svg viewBox={`0 0 ${d.w} ${d.h}`} width="28" height="28" aria-hidden="true" {...(d.mode === 'stroke' ? { fill: 'none', stroke: 'currentColor', 'stroke-width': 2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' } : { fill: 'currentColor' })} dangerouslySetInnerHTML={{ __html: d.body }} />
       ) : <span class="sf-iconcell__ph" />}
@@ -45,74 +45,154 @@ function IconCell({ r }: { r: string }) {
   );
 }
 
+function StickerCell({ s }: { s: Sticker }) {
+  const run = () => add(stickerObj(s, centeredBox(s.w / s.h, 0.4)));
+  return (
+    <button type="button" class="sf-stickercell" aria-label={s.name} data-tip={s.name} onClick={run} data-sticker={s.id}
+      draggable onDragStart={(e) => dragStart(e as DragEvent, { kind: 'el', run })} onDragEnd={dragEnd}>
+      <svg viewBox={`0 0 ${s.w} ${s.h}`} aria-hidden="true">{s.parts.map((p) => <path d={p.d} fill={p.c} opacity={p.o} />)}</svg>
+    </button>
+  );
+}
+
+/** Click a photo: fills the selected frame / replaces a selected photo-in-frame, else adds it. Drag: drop into frames. */
+export function usePhoto(ph: Photo) {
+  const a = photoAsset(ph);
+  const s = single.value;
+  const d = doc.value;
+  if (s && d && appKind(s, 'frame')) {
+    const img = imageInto(s, a);
+    exec({ type: 'batch', label: 'fill frame', cmds: [...(d.assets[a.id] ? [] : [{ type: 'asset.add' as const, asset: a }]), { type: 'obj.remove', pageId: pageId.value, ids: [s.id] }, { type: 'obj.add', pageId: pageId.value, obj: img, index: d.pages.find((p) => p.id === pageId.value)!.objects.findIndex((o) => o.id === s.id) }] });
+    return;
+  }
+  addImage(a);
+}
+
+function PhotoGrid({ q, limit }: { q: string; limit?: number }) {
+  const [list, setList] = useState<Photo[] | null>(null);
+  useEffect(() => { loadPhotos().then(setList, () => setList([])); }, []);
+  const items = useMemo(() => (list ? searchPhotos(list, q) : []), [list, q]);
+  if (!list) return <p class="sf-hint">{t('panel.loading')}</p>;
+  if (!items.length) return <p class="sf-empty">{t('panel.empty')}</p>;
+  const cell = (ph: Photo) => (
+    <button type="button" class="sf-upcell sf-photocell" aria-label={ph.title} onClick={() => usePhoto(ph)} data-photo={ph.id}
+      draggable onDragStart={(e) => dragStart(e as DragEvent, { kind: 'asset', asset: photoAsset(ph) })} onDragEnd={dragEnd}>
+      <img src={photoThumb(ph)} alt="" loading="lazy" decoding="async" />
+    </button>
+  );
+  if (limit) return <div class="sf-photorow">{items.slice(0, limit).map(cell)}</div>;
+  return <VGrid class="sf-upgrid sf-photogrid" label={t('el.photos')} items={items} minCell={92} gap={6} keyOf={(p) => p.id} render={cell} />;
+}
+
+const GRID_IDS = Object.keys(GRIDS);
+function GridGlyph({ id }: { id: string }) {
+  return (
+    <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true">
+      {GRIDS[id]!.map(([x, y, w, h]) => <rect x={4 + x * 40 + 1} y={4 + y * 40 + 1} width={w * 40 - 2} height={h * 40 - 2} rx="1.5" fill="currentColor" opacity=".55" />)}
+    </svg>
+  );
+}
+
+const CHARTS: { v: ChartType; l: Key; svg: string }[] = [
+  { v: 'bar', l: 'chart.bar', svg: '<path d="M8 40V24h7v16zM20 40V12h7v28zM32 40V20h7v20z" fill="currentColor"/><path d="M5 42h38" stroke="currentColor" stroke-width="2"/>' },
+  { v: 'hbar', l: 'chart.hbar', svg: '<path d="M8 8h22v7H8zM8 20h32v7H8zM8 32h14v7H8z" fill="currentColor"/>' },
+  { v: 'line', l: 'chart.line', svg: '<path d="M6 36l10-12 9 6 15-18" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' },
+  { v: 'area', l: 'chart.area', svg: '<path d="M6 36l10-12 9 6 15-18v30H6z" fill="currentColor" opacity=".5"/>' },
+  { v: 'pie', l: 'chart.pie', svg: '<path d="M24 6v18h18A18 18 0 1 1 24 6z" fill="currentColor"/><path d="M28 4a18 18 0 0 1 16 16H28z" fill="currentColor" opacity=".5"/>' },
+  { v: 'donut', l: 'chart.donut', svg: '<circle cx="24" cy="24" r="14" stroke="currentColor" stroke-width="8" fill="none" stroke-dasharray="60 30"/>' },
+];
+export const CHART_ITEMS: ElItem[] = CHARTS.map((c) => ({ id: 'chart-' + c.v, l: c.l, svg: c.svg, run: () => addChart(c.v), tags: 'chart graph data ' + c.v }));
+const TABLE_ITEMS: ElItem[] = [[2, 2], [3, 3], [4, 3], [5, 4]].map(([r, c]) => ({
+  id: `table-${r}x${c}`, l: 'tools.table' as Key, run: () => addTable(r!, c!), tags: 'table grid rows columns',
+  svg: `<rect x="5" y="9" width="38" height="30" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="5" y="9" width="38" height="${30 / r!}" fill="currentColor" opacity=".5"/>` +
+    Array.from({ length: r! - 1 }, (_, i) => `<path d="M5 ${9 + (30 / r!) * (i + 1)}h38" stroke="currentColor" stroke-width="1.5"/>`).join('') +
+    Array.from({ length: c! - 1 }, (_, i) => `<path d="M${5 + (38 / c!) * (i + 1)} 9v30" stroke="currentColor" stroke-width="1.5"/>`).join(''),
+}));
+
 export default function ElementsPanel() {
   const [q, setQ] = useState('');
   const [cats, setCats] = useState<IconCategory[]>([]);
-  const [cat, setCat] = useState<string>('');
+  const [iconCat, setIconCat] = useState<string>('');
   const [icons, setIcons] = useState<string[] | null>(null);
   const [qr, setQr] = useState('https://');
+  const cat = elCat.value;
+  const setCat = (c: ElCat) => { elCat.value = c; if (c === 'emoji') setIconCat('emoji'); else if (c === 'icons' && iconCat === 'emoji') setIconCat(''); };
   useEffect(() => { iconCategories().then(setCats); }, []);
+  const effIconCat = cat === 'emoji' ? 'emoji' : iconCat;
+  const wantIcons = cat === 'all' || cat === 'icons' || cat === 'emoji';
   useEffect(() => {
+    if (!wantIcons) return;
     let alive = true;
-    const tm = setTimeout(() => searchIcons(q, { category: cat || undefined, limit: 600 }).then((r) => alive && setIcons(r)), q ? 180 : 0);
+    const tm = setTimeout(() => searchIcons(q, { category: effIconCat || undefined, limit: 600 }).then((r) => alive && setIcons(r)), q ? 180 : 0);
     return () => { alive = false; clearTimeout(tm); };
-  }, [q, cat]);
-  const l = locale.value;
+  }, [q, effIconCat, wantIcons]);
   const ql = q.trim().toLowerCase();
-  const shapes = SHAPES.filter((s) => !ql || t(s.l).toLowerCase().includes(ql) || s.k.includes(ql));
-  const lines = LINES.filter((s) => !ql || t(s.l).toLowerCase().includes(ql) || s.k.includes(ql));
+  const match = (it: ElItem) => !ql || t(it.l).toLowerCase().includes(ql) || it.id.includes(ql) || (it.tags ?? '').includes(ql);
+  const shapes = SHAPES.filter(match), lines = LINES.filter(match), charts = CHART_ITEMS.filter(match), tables = TABLE_ITEMS.filter(match);
+  const sts = stickers().filter((s) => !ql || s.name.toLowerCase().includes(ql) || s.tags.includes(ql));
+  const frames = FRAME_IDS.filter((f) => !ql || f.includes(ql) || 'frame photo placeholder'.includes(ql));
+  const grids = !ql || 'grid collage photo layout'.includes(ql) ? GRID_IDS : [];
+  const all = cat === 'all';
+  const more = (c: ElCat) => <button type="button" class="sf-link" onClick={() => setCat(c)}>{t('el.seeAll')}</button>;
   const img = single.value?.type === 'image' ? single.value : null;
+  const show = (c: ElCat) => all || cat === c;
   return (
-    <div class="sf-pn sf-pn--scroll">
+    <div class="sf-pn sf-pn--scroll" data-testid="elements-panel">
       <SearchBox value={q} onInput={setQ} placeholder={t('el.search')} />
-      {shapes.length > 0 && (
-        <Section title={t('el.shapes')}>
-          <div class="sf-shapegrid">
-            {shapes.map((s) => (
-              <button type="button" class="sf-shapecell" aria-label={t(s.l)} data-tip={t(s.l)} onClick={() => addShape(s.k)} data-shape={s.k}>
-                <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true" dangerouslySetInnerHTML={{ __html: s.svg }} />
+      <div class="sf-chips" role="tablist">
+        {CATS.map((c) => <button type="button" role="tab" aria-selected={cat === c.id} class={`sf-chip${cat === c.id ? ' is-on' : ''}`} onClick={() => setCat(c.id)} data-elcat={c.id}>{t(c.l)}</button>)}
+      </div>
+      {show('shapes') && shapes.length > 0 && <Section title={t('el.shapes')} action={all ? more('shapes') : undefined}><ElCells items={all ? shapes.slice(0, 8) : shapes} /></Section>}
+      {show('lines') && lines.length > 0 && <Section title={t('el.lines')} action={all ? more('lines') : undefined}><ElCells items={all ? lines.slice(0, 4) : lines} /></Section>}
+      {show('frames') && frames.length > 0 && (
+        <Section title={t('el.frames')} action={all ? more('frames') : undefined}>
+          <div class="sf-shapegrid" data-testid="el-frames">
+            {(all ? frames.slice(0, 8) : frames).map((f) => (
+              <button type="button" class="sf-shapecell" aria-label={t('el.frameOf', { f })} data-tip={t('el.frameOf', { f })} data-frame={f}
+                onClick={() => (img && !appKind(img, 'frame') ? update(img.id, { mask: f === 'rect' ? undefined : { frame: f } }) : addFrame(f))}
+                draggable onDragStart={(e) => dragStart(e as DragEvent, { kind: 'el', run: () => addFrame(f) })} onDragEnd={dragEnd}>
+                <FrameGlyph f={f === 'rect' ? 'none' : f} />
               </button>
+            ))}
+          </div>
+          <p class="sf-hint">{img && !appKind(img, 'frame') ? t('el.frameHint') : t('el.frameDrop')}</p>
+        </Section>
+      )}
+      {show('grids') && grids.length > 0 && (
+        <Section title={t('el.grids')} action={all ? more('grids') : undefined}>
+          <div class="sf-shapegrid" data-testid="el-grids">
+            {(all ? grids.slice(0, 4) : grids).map((g) => (
+              <button type="button" class="sf-shapecell" aria-label={t('el.gridOf', { g })} data-tip={t('el.gridOf', { g })} onClick={() => addGrid(g)} data-grid={g}><GridGlyph id={g} /></button>
             ))}
           </div>
         </Section>
       )}
-      {lines.length > 0 && (
-        <Section title={t('el.lines')}>
-          <div class="sf-shapegrid">
-            {lines.map((s) => (
-              <button type="button" class="sf-shapecell" aria-label={t(s.l)} data-tip={t(s.l)} onClick={() => addShape(s.k)}>
-                <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true" dangerouslySetInnerHTML={{ __html: s.svg }} />
-              </button>
-            ))}
-          </div>
+      {show('stickers') && sts.length > 0 && (
+        <Section title={t('el.stickers')} action={all ? more('stickers') : undefined}>
+          <div class="sf-stickergrid">{(all ? sts.slice(0, 6) : sts).map((s) => <StickerCell s={s} />)}</div>
         </Section>
       )}
-      {!ql && (
-        <Section title={t('el.frames')}>
-          <div class="sf-shapegrid">
-            {FRAMES.map((f) => (
-              <button type="button" class="sf-shapecell" aria-label={t(`frame.${f}` as Key)} data-tip={t(`frame.${f}` as Key)} onClick={() => (img ? update(img.id, { mask: { frame: f } }) : toast(t('el.frameHint')))}>
-                <FrameGlyph f={f} />
-              </button>
-            ))}
-          </div>
-          {!img && <p class="sf-hint">{t('el.frameHint')}</p>}
-        </Section>
-      )}
-      {!ql && !cat && recentIcons.value.length > 0 && (
+      {show('photos') && <Section title={t('el.photos')} action={all ? more('photos') : undefined}>{all ? <PhotoGrid q={q} limit={6} /> : <PhotoGrid q={q} />}<p class="sf-hint">{t('el.photosNote')}</p></Section>}
+      {show('charts') && charts.length > 0 && <Section title={t('el.charts')}><ElCells items={charts} /></Section>}
+      {show('tables') && tables.length > 0 && <Section title={t('el.tables')}><ElCells items={tables} /></Section>}
+      {wantIcons && !ql && !effIconCat && recentIcons.value.length > 0 && cat !== 'emoji' && (
         <Section title={t('el.recentIcons')}>
           <div class="sf-recenticons" data-testid="recent-icons">{recentIcons.value.slice(0, 12).map((r) => <IconCell r={r} />)}</div>
         </Section>
       )}
-      <Section title={t('el.icons')}>
-        <div class="sf-chips">
-          <button type="button" class={`sf-chip${!cat ? ' is-on' : ''}`} onClick={() => setCat('')}>{t('el.allCategories')}</button>
-          {cats.map((c) => <button type="button" class={`sf-chip${cat === c.id ? ' is-on' : ''}`} onClick={() => setCat(c.id)}>{c.name[l] ?? c.name.en}</button>)}
-        </div>
-        {icons && !icons.length && <p class="sf-empty">{t('panel.empty')}</p>}
-        <VGrid class="sf-icongrid" label={t('el.icons')} items={icons ?? []} minCell={52} gap={6} keyOf={(r) => r} render={(r) => <IconCell r={r} />} />
-      </Section>
-      {!ql && (
+      {wantIcons && (
+        <Section title={cat === 'emoji' ? t('el.emoji') : t('el.icons')}>
+          {cat === 'icons' && (
+            <div class="sf-chips">
+              <button type="button" class={`sf-chip${!iconCat ? ' is-on' : ''}`} onClick={() => setIconCat('')}>{t('el.allCategories')}</button>
+              {cats.map((c) => <button type="button" class={`sf-chip${iconCat === c.id ? ' is-on' : ''}`} onClick={() => setIconCat(c.id)}>{c.name.en}</button>)}
+            </div>
+          )}
+          {icons && !icons.length && <p class="sf-empty">{t('panel.empty')}</p>}
+          <VGrid class="sf-icongrid" label={t('el.icons')} items={all ? (icons ?? []).slice(0, 48) : icons ?? []} minCell={52} gap={6} keyOf={(r) => r} render={(r) => <IconCell r={r} />} />
+        </Section>
+      )}
+      {all && !ql && (
         <Section title={t('el.qr')}>
           <form class="sf-qrform" onSubmit={(e) => { e.preventDefault(); if (qr.trim()) addQr(qr.trim()); }}>
             <input value={qr} aria-label={t('el.qrPlaceholder')} placeholder={t('el.qrPlaceholder')} onInput={(e) => setQr((e.currentTarget as HTMLInputElement).value)} />
@@ -123,3 +203,5 @@ export default function ElementsPanel() {
     </div>
   );
 }
+
+export { dropAsset };

@@ -1,5 +1,5 @@
 import type { Obj, TextObj } from '@art/schema';
-import { dialog, engine, view, panel, popover, selection, single, textEdit, updateSelected } from '../state/store';
+import { dialog, engine, paintStyle, readOnly, tool, view, panel, popover, selection, single, textEdit, updateSelected } from '../state/store';
 import { addFiles } from './assets';
 import { addImage, addShape, addText, copy, duplicate, group, nudge, paste, removeSelected, selectAll, ungroup, zoomBy } from './actions';
 import { isTyping } from './dom';
@@ -25,8 +25,12 @@ function run(a: NonNullable<ShortcutAction>): boolean {
     case 'text': addText('heading'); return true;
     case 'rect': addShape('rect'); return true;
     case 'help': dialog.value = 'shortcuts'; return true;
+    case 'find': dialog.value = 'find'; return true;
+    case 'draw': panel.value = 'draw'; tool.value = 'pen'; return true;
     case 'escape':
-      if (popover.value) popover.value = null;
+      if (paintStyle.value) paintStyle.value = null;
+      else if (tool.value !== 'select') tool.value = 'select';
+      else if (popover.value) popover.value = null;
       else if (dialog.value) dialog.value = null;
       else if (selection.value.length) e.select([]);
       else if (panel.value) panel.value = null;
@@ -47,10 +51,11 @@ export function installShortcuts(): () => void {
     if (dialog.value && ev.key !== 'Escape') return;
     const a = keyToAction(ev);
     if (!a) return;
+    if (readOnly.value && !(typeof a === 'string' && ['zoomIn', 'zoomOut', 'fit', 'help', 'escape'].includes(a))) return;
     if (run(a)) ev.preventDefault();
   };
   const onPaste = async (ev: ClipboardEvent) => {
-    if (view.value === 'home' || textEdit.value || isTyping(ev)) return;
+    if (view.value === 'home' || readOnly.value || textEdit.value || isTyping(ev)) return;
     const files = [...(ev.clipboardData?.files ?? [])];
     if (files.length) {
       ev.preventDefault();

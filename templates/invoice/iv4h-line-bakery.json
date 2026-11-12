@@ -1,0 +1,1312 @@
+{
+ "id": "iv4h-line-bakery",
+ "title": {
+  "en": "Bakery catering invoice"
+ },
+ "category": "invoice",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "topic:food",
+  "invoice",
+  "catering invoice",
+  "bakery",
+  "event order",
+  "small business",
+  "bill",
+  "receipt",
+  "billing template",
+  "terracotta",
+  "earthy",
+  "brown",
+  "serif",
+  "modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-serif-display",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "iv4h-line-bakery",
+  "name": "Bakery catering invoice",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "iv4h-line-bakery-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "iv4h-line-bakery-0",
+      "type": "text",
+      "name": "Company",
+      "x": 248,
+      "y": 248,
+      "w": 1240,
+      "h": 57.33,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rosewood Bakery"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 54.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-1",
+      "type": "text",
+      "name": "Company details",
+      "x": 248,
+      "y": 332.32,
+      "w": 1116,
+      "h": 140.07,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "62 Rosewood Lane\n+1 555 0161\norders@rosewoodbakery.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-2",
+      "type": "text",
+      "name": "Document title",
+      "x": 1240,
+      "y": 248,
+      "w": 992,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Invoice"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 39.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-3",
+      "type": "text",
+      "name": "Meta",
+      "x": 1240,
+      "y": 322.4,
+      "w": 992,
+      "h": 150.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Invoice no.  RB-0815\nDate  18 August 2027\nDue date  25 August 2027"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.5,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-4",
+      "type": "shape",
+      "name": "Top rule",
+      "shape": "rect",
+      "x": 248,
+      "y": 595.2,
+      "w": 1984,
+      "h": 4.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      }
+     },
+     {
+      "id": "iv4h-line-bakery-5",
+      "type": "text",
+      "name": "Bill to label",
+      "x": 248,
+      "y": 694.4,
+      "w": 1116,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bill to"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-6",
+      "type": "text",
+      "name": "Client",
+      "x": 248,
+      "y": 763.84,
+      "w": 1116,
+      "h": 39.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverside Academy PTA"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-7",
+      "type": "text",
+      "name": "Client detail",
+      "x": 248,
+      "y": 823.36,
+      "w": 1116,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Summer fair order"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-8",
+      "type": "text",
+      "name": "Amount label",
+      "x": 1240,
+      "y": 694.4,
+      "w": 992,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Amount due"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.5,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-9",
+      "type": "text",
+      "name": "Amount due",
+      "x": 992,
+      "y": 758.88,
+      "w": 1240,
+      "h": 182.28,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$424.20"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 173.6,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-a",
+      "type": "text",
+      "name": "Due",
+      "x": 1240,
+      "y": 977.12,
+      "w": 992,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Due 25 August 2027"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-b",
+      "type": "text",
+      "name": "Table heading",
+      "x": 277.76,
+      "y": 1190.38,
+      "w": 972.16,
+      "h": 49.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Description"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-c",
+      "type": "text",
+      "name": "Table heading",
+      "x": 1309.44,
+      "y": 1190.38,
+      "w": 178.56,
+      "h": 49.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Qty"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-d",
+      "type": "text",
+      "name": "Table heading",
+      "x": 1547.52,
+      "y": 1190.38,
+      "w": 297.6,
+      "h": 49.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Unit price"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-e",
+      "type": "text",
+      "name": "Table heading",
+      "x": 1904.64,
+      "y": 1190.38,
+      "w": 297.6,
+      "h": 49.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Amount"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-f",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 277.76,
+      "y": 1302.28,
+      "w": 972.16,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cupcakes (dozen)"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-g",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1309.44,
+      "y": 1302.28,
+      "w": 178.56,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-h",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1547.52,
+      "y": 1302.28,
+      "w": 297.6,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$28.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-i",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1904.64,
+      "y": 1302.28,
+      "w": 297.6,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$224.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-j",
+      "type": "shape",
+      "name": "Table rule",
+      "shape": "rect",
+      "x": 248,
+      "y": 1392.27,
+      "w": 1984,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d8d3d0"
+      }
+     },
+     {
+      "id": "iv4h-line-bakery-k",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 277.76,
+      "y": 1431.24,
+      "w": 972.16,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Celebration cake (12-inch)"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-l",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1309.44,
+      "y": 1431.24,
+      "w": 178.56,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-m",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1547.52,
+      "y": 1431.24,
+      "w": 297.6,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$85.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-n",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1904.64,
+      "y": 1431.24,
+      "w": 297.6,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$85.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-o",
+      "type": "shape",
+      "name": "Table rule",
+      "shape": "rect",
+      "x": 248,
+      "y": 1521.23,
+      "w": 1984,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d8d3d0"
+      }
+     },
+     {
+      "id": "iv4h-line-bakery-p",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 277.76,
+      "y": 1560.2,
+      "w": 972.16,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sourdough loaves"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-q",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1309.44,
+      "y": 1560.2,
+      "w": 178.56,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-r",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1547.52,
+      "y": 1560.2,
+      "w": 297.6,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$7.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-s",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1904.64,
+      "y": 1560.2,
+      "w": 297.6,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$70.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-t",
+      "type": "shape",
+      "name": "Table rule",
+      "shape": "rect",
+      "x": 248,
+      "y": 1650.19,
+      "w": 1984,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d8d3d0"
+      }
+     },
+     {
+      "id": "iv4h-line-bakery-u",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 277.76,
+      "y": 1689.16,
+      "w": 972.16,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Delivery and set-up"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-v",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1309.44,
+      "y": 1689.16,
+      "w": 178.56,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-w",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1547.52,
+      "y": 1689.16,
+      "w": 297.6,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$25.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-x",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1904.64,
+      "y": 1689.16,
+      "w": 297.6,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$25.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-y",
+      "type": "shape",
+      "name": "Table column rule",
+      "shape": "rect",
+      "x": 1278.19,
+      "y": 1165.6,
+      "w": 2.98,
+      "h": 615.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d8d3d0"
+      }
+     },
+     {
+      "id": "iv4h-line-bakery-z",
+      "type": "shape",
+      "name": "Table column rule",
+      "shape": "rect",
+      "x": 1516.27,
+      "y": 1165.6,
+      "w": 2.98,
+      "h": 615.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d8d3d0"
+      }
+     },
+     {
+      "id": "iv4h-line-bakery-10",
+      "type": "shape",
+      "name": "Table column rule",
+      "shape": "rect",
+      "x": 1873.39,
+      "y": 1165.6,
+      "w": 2.98,
+      "h": 615.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d8d3d0"
+      }
+     },
+     {
+      "id": "iv4h-line-bakery-11",
+      "type": "shape",
+      "name": "Table rule",
+      "shape": "rect",
+      "x": 248,
+      "y": 1830.24,
+      "w": 1984,
+      "h": 4.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      }
+     },
+     {
+      "id": "iv4h-line-bakery-12",
+      "type": "text",
+      "name": "Total label",
+      "x": 1041.6,
+      "y": 1904.64,
+      "w": 654.72,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Subtotal"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-13",
+      "type": "text",
+      "name": "Total value",
+      "x": 1577.28,
+      "y": 1904.64,
+      "w": 654.72,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$404.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-14",
+      "type": "text",
+      "name": "Total label",
+      "x": 1041.6,
+      "y": 1988.96,
+      "w": 654.72,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tax (5%)"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-15",
+      "type": "text",
+      "name": "Total value",
+      "x": 1577.28,
+      "y": 1988.96,
+      "w": 654.72,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$20.20"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-16",
+      "type": "shape",
+      "name": "Amount due band",
+      "shape": "rect",
+      "x": 1041.6,
+      "y": 2098.08,
+      "w": 1190.4,
+      "h": 133.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 24.8
+     },
+     {
+      "id": "iv4h-line-bakery-17",
+      "type": "text",
+      "name": "Total due label",
+      "x": 1081.28,
+      "y": 2135.27,
+      "w": 595.2,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Total due"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-18",
+      "type": "text",
+      "name": "Total due",
+      "x": 1517.76,
+      "y": 2136.38,
+      "w": 674.56,
+      "h": 57.33,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$424.20"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 54.6,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-19",
+      "type": "text",
+      "name": "Notes title",
+      "x": 248,
+      "y": 2912.8,
+      "w": 1116,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Notes"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-1a",
+      "type": "text",
+      "name": "Notes",
+      "x": 248,
+      "y": 2977.28,
+      "w": 1190.4,
+      "h": 100.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thank you for supporting a local bakery!\nCash, card or transfer to account 1212 3434"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-line-bakery-1b",
+      "type": "shape",
+      "name": "Signature line",
+      "shape": "rect",
+      "x": 1240,
+      "y": 3160.8,
+      "w": 992,
+      "h": 3.47,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      }
+     },
+     {
+      "id": "iv4h-line-bakery-1c",
+      "type": "text",
+      "name": "Signatory",
+      "x": 1240,
+      "y": 3190.56,
+      "w": 992,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ana Rossi"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "iv4h-line-bakery",
+   "locale": "en",
+   "tags": [
+    "topic:food",
+    "invoice",
+    "catering invoice",
+    "bakery",
+    "event order",
+    "small business",
+    "bill",
+    "receipt",
+    "billing template",
+    "terracotta",
+    "earthy",
+    "brown",
+    "serif",
+    "modern",
+    "english"
+   ]
+  }
+ }
+}

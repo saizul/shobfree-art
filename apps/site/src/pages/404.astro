@@ -1,19 +1,17 @@
 ---
-// One bilingual 404 (nginx serves /404.html for every missing path, English or Bangla).
+// One 404 (nginx serves /404.html for every missing path).
 import SiteLayout from '../layouts/SiteLayout.astro';
 import MakerCards from '../components/MakerCards.astro';
 import { MAKERS } from '../data/makers';
 ---
-<SiteLayout lang="en" title="Page not found — পেজ পাওয়া যায়নি | ShobFree Art" description="This page does not exist. Open the free design editor or pick what you want to make." noindex alternates={false} ogImage={false}>
+<SiteLayout lang="en" title="Page not found | ShobFree Art" description="This page does not exist. Open the free design editor or pick what you want to make." noindex alternates={false} ogImage={false}>
   <section class="hero">
     <div class="wrap">
       <h1>Page not found</h1>
       <p class="lead">The link may be old or mistyped. You can still start a design right away.</p>
-      <p class="lead sample-bn" lang="bn">পেজটি পাওয়া যায়নি। লিংকটি পুরোনো বা ভুল হতে পারে — তবু এখনই ডিজাইন শুরু করতে পারেন।</p>
       <div class="ctas">
         <a class="btn btn-primary btn-lg" href="/editor/">Open the editor</a>
         <a class="btn btn-ghost btn-lg" href="/">Home</a>
-        <a class="btn btn-ghost btn-lg" href="/bn/" lang="bn">বাংলা হোম</a>
       </div>
     </div>
   </section>

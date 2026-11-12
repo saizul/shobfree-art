@@ -25,6 +25,7 @@ export class Resources {
   epoch = 0;
   private fontsDone = new Set<string>();
   private fontsPending = new Map<string, Promise<void>>();
+  private fontChars = new Map<string, Set<string>>();
   private icons = new Map<string, ParsedIcon | null>();
   private iconPending = new Map<string, Promise<void>>();
   /** Complex (gradient/mask) colour icons as decoded SVG images, keyed by iconImageKey(). */
@@ -160,15 +161,23 @@ export class Resources {
         const spans = spansOf(o);
         const lm = o.list ? [{ font: o.font, weight: o.weight, italic: !!o.italic }] : [];
         for (const s of [...spans.map((x) => x.st), ...lm]) {
-          const k = this.fontKey(s.font, s.weight, !!s.italic);
-          if (this.fontsDone.has(k)) continue;
-          let p = this.fontsPending.get(k);
+          const base = this.fontKey(s.font, s.weight, !!s.italic);
+          // WP19: a face set is keyed by the characters too — text typed later may need other subsets
+          // (latin-ext, Bangla fallback …); only characters not requested before trigger a new load.
+          let seen = this.fontChars.get(base);
+          if (!seen) this.fontChars.set(base, (seen = new Set()));
+          let fresh = '';
+          for (const ch of sample) if (!seen.has(ch)) fresh += ch;
+          if (!fresh && this.fontsDone.has(base)) continue;
+          for (const ch of fresh) seen.add(ch);
+          const k = fresh ? `${base}|${fresh}` : base;
+          let p = this.fontsPending.get(k) ?? this.fontsPending.get(base);
           if (!p) {
             p = this.deps
-              .loadFont(s.font, s.weight, !!s.italic, sample)
+              .loadFont(s.font, s.weight, !!s.italic, fresh || sample)
               .catch((e) => console.warn('[engine] font failed', s.font, e))
               .then(() => {
-                this.fontsDone.add(k);
+                this.fontsDone.add(base);
                 this.fontsPending.delete(k);
               });
             this.fontsPending.set(k, p);

@@ -142,7 +142,10 @@ export class TextEngine {
           face = f;
           break;
         }
-      face ??= faces.find((f) => cps.some((cp) => f.has(cp))) ?? faces[0];
+      face ??= faces.find((f) => cps.some((cp) => f.has(cp)));
+      // WP19: no shipped face has this cluster (✦ ♥ ★, emoji …): with a DOM it is drawn natively by the
+      // system fonts (scene 'text' node, colour emoji included); without one the first face's .notdef is used.
+      if (!face && !this.canvasMeasure && cps.length) face = faces[0];
       const last = out[out.length - 1];
       if (last && last.face === face) last.text += g;
       else out.push({ text: g, face });
@@ -163,17 +166,24 @@ export class TextEngine {
    * Shape `text` in style `st` with the pen at (x, baseline y), box px.
    * Letter spacing is added after every grapheme cluster (like canvas letterSpacing).
    */
-  shape(text: string, st: TStyle, x = 0, y = 0, wantPaths = true): { segs: Seg[]; advance: number; synthBold: boolean; tofu: boolean } {
+  shape(text: string, st: TStyle, x = 0, y = 0, wantPaths = true): { segs: Seg[]; advance: number; synthBold: boolean; tofu: boolean; sys: { text: string; x: number }[] } {
     const hb = this.hb;
     const fs = this.faceSet(st);
     const segs: Seg[] = [];
+    const sys: { text: string; x: number }[] = [];
     let pen = x;
     let tofu = false;
-    if (!hb || !fs.faces.length) return { segs, advance: 0, synthBold: false, tofu: true };
+    if (!hb || !fs.faces.length) return { segs, advance: 0, synthBold: false, tofu: true, sys };
     const ls = st.letterSp * st.size;
     const skew = fs.synthItalic ? 0.25 : 0;
     for (const it of this.itemize(text, fs.faces)) {
-      const face = it.face!;
+      const face = it.face;
+      if (!face) {
+        // system-font cluster(s): advance as canvas measures it (the layout was measured the same way)
+        if (it.text.trim()) sys.push({ text: it.text, x: pen });
+        pen += this.measurer.width(it.text, { ...st, letterSp: 0 }) + (ls ? graphemes(it.text).length * ls : 0);
+        continue;
+      }
       const k = st.size / face.upem;
       const buf = new hb.Buffer();
       buf.addText(it.text);
@@ -207,7 +217,7 @@ export class TextEngine {
       }
       if (ls) pen += ls; // after the item's last cluster
     }
-    return { segs, advance: pen - x, synthBold: fs.synthBold, tofu };
+    return { segs, advance: pen - x, synthBold: fs.synthBold, tofu, sys };
   }
 
   /** Ascent/descent (px) of the primary face of a style. */

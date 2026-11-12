@@ -1,10 +1,10 @@
 ---
 /**
- * Document shell: <head> meta, canonical, hreflang, OpenGraph/Twitter, JSON-LD, favicons.
+ * Document shell: <head> meta, canonical, OpenGraph/Twitter, JSON-LD, favicons. English-only site (WP15): no hreflang.
  * Used by SiteLayout (landing pages) and by the editor mount (WP2), which passes only
  * title/description/noindex — keep those props backwards compatible.
  */
-import { BRAND, basePath, langOf, localePath, type Lang } from '../lib/i18n';
+import { BRAND, langOf, type Lang } from '../lib/i18n';
 import { abs, ogSlug } from '../lib/seo';
 
 interface Props {
@@ -12,8 +12,10 @@ interface Props {
   description: string;
   lang?: Lang;
   noindex?: boolean;
-  /** emit hreflang en/bn/x-default (default: true unless noindex) */
+  /** @deprecated English-only site: ignored (kept so older callers still type-check) */
   alternates?: boolean;
+  /** robots value for noindex pages (default 'noindex') */
+  robots?: string;
   /** OG image path; default /og/<slug>.png for indexable pages; false = none */
   ogImage?: string | false;
   ogType?: 'website' | 'article';
@@ -22,8 +24,7 @@ interface Props {
 const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
 const { title, description, noindex = false, jsonld = [], ogType = 'website' } = Astro.props;
 const lang: Lang = Astro.props.lang ?? langOf(path);
-const alternates = Astro.props.alternates ?? !noindex;
-const en = basePath(path);
+const robots = Astro.props.robots ?? 'noindex';
 const canonical = abs(path);
 const ogImage = Astro.props.ogImage === false || (noindex && Astro.props.ogImage === undefined)
   ? null
@@ -37,11 +38,8 @@ const safeJson = (o: object) => JSON.stringify(o).replace(/</g, '\\u003c');
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    {noindex && <meta name="robots" content="noindex" />}
+    {noindex && <meta name="robots" content={robots} />}
     {!noindex && <link rel="canonical" href={canonical} />}
-    {alternates && <link rel="alternate" hreflang="en" href={abs(localePath('en', en))} />}
-    {alternates && <link rel="alternate" hreflang="bn" href={abs(localePath('bn', en))} />}
-    {alternates && <link rel="alternate" hreflang="x-default" href={abs(localePath('en', en))} />}
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
@@ -52,8 +50,7 @@ const safeJson = (o: object) => JSON.stringify(o).replace(/</g, '\\u003c');
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:locale" content={lang === 'bn' ? 'bn_BD' : 'en_US'} />
-    {alternates && <meta property="og:locale:alternate" content={lang === 'bn' ? 'en_US' : 'bn_BD'} />}
+    <meta property="og:locale" content="en_US" />
     {ogImage && <meta property="og:image" content={ogImage} />}
     {ogImage && <meta property="og:image:width" content="1200" />}
     {ogImage && <meta property="og:image:height" content="630" />}

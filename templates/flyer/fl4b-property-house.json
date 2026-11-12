@@ -1,0 +1,777 @@
+{
+ "id": "fl4b-property-house",
+ "title": {
+  "en": "Property for sale flyer",
+  "bn": "বাড়ি বিক্রির ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "topic:real-estate",
+  "flyer",
+  "listing",
+  "for sale"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl4b-property-house",
+  "name": "Property for sale flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "fl4b-property-house-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "fl4b-property-house-0",
+      "type": "image",
+      "name": "Photo: homes",
+      "asset": "realestate-06",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 1122.56,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 278,
+       "w": 1600,
+       "h": 724
+      }
+     },
+     {
+      "id": "fl4b-property-house-2",
+      "type": "shape",
+      "name": "Status shape",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 148.8,
+      "w": 575.92,
+      "h": 186,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "radius": 93
+     },
+     {
+      "id": "fl4b-property-house-1",
+      "type": "text",
+      "name": "Status",
+      "x": 215.76000000000002,
+      "y": 186,
+      "w": 442,
+      "h": 111.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "For sale"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 74.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-house-3",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-01",
+      "x": 148.8,
+      "y": 1172.16,
+      "w": 1066.4,
+      "h": 350.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 589,
+       "w": 1280,
+       "h": 421
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "fl4b-property-house-4",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-05",
+      "x": 1264.8,
+      "y": 1172.16,
+      "w": 1066.4,
+      "h": 350.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 270,
+       "w": 1600,
+       "h": 526
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "fl4b-property-house-5",
+      "type": "text",
+      "name": "Price",
+      "x": 148.8,
+      "y": 1646.96,
+      "w": 1289.6,
+      "h": 234.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$685,000"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 223.2,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-house-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 148.8,
+      "y": 1911.08,
+      "w": 1289.6,
+      "h": 229.11,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bright family home with a big garden"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 109.1,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-house-7",
+      "type": "text",
+      "name": "Address",
+      "x": 148.8,
+      "y": 2169.95,
+      "w": 1289.6,
+      "h": 104.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14 Maple Grove, Riverside"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 69.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-house-8",
+      "type": "shape",
+      "name": "Feature panel",
+      "shape": "rect",
+      "x": 1512.8,
+      "y": 1646.96,
+      "w": 818.4,
+      "h": 803.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f5f9"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-property-house-9",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:bed-double",
+      "x": 1587.2,
+      "y": 1726.32,
+      "w": 109.12,
+      "h": 109.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "fl4b-property-house-a",
+      "type": "text",
+      "name": "Feature value",
+      "x": 1760.8,
+      "y": 1701.52,
+      "w": 520.8,
+      "h": 83.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 79.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-house-b",
+      "type": "text",
+      "name": "Feature label",
+      "x": 1760.8,
+      "y": 1800.72,
+      "w": 520.8,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bedrooms"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-house-c",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:bath",
+      "x": 1587.2,
+      "y": 1914.8,
+      "w": 109.12,
+      "h": 109.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "fl4b-property-house-d",
+      "type": "text",
+      "name": "Feature value",
+      "x": 1760.8,
+      "y": 1890,
+      "w": 520.8,
+      "h": 83.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 79.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-house-e",
+      "type": "text",
+      "name": "Feature label",
+      "x": 1760.8,
+      "y": 1989.2,
+      "w": 520.8,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bathrooms"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-house-f",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:ruler",
+      "x": 1587.2,
+      "y": 2103.28,
+      "w": 109.12,
+      "h": 109.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "fl4b-property-house-g",
+      "type": "text",
+      "name": "Feature value",
+      "x": 1760.8,
+      "y": 2078.48,
+      "w": 520.8,
+      "h": 83.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2,150"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 79.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-house-h",
+      "type": "text",
+      "name": "Feature label",
+      "x": 1760.8,
+      "y": 2177.68,
+      "w": 520.8,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Square feet"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-house-i",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:car",
+      "x": 1587.2,
+      "y": 2291.76,
+      "w": 109.12,
+      "h": 109.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "fl4b-property-house-j",
+      "type": "text",
+      "name": "Feature value",
+      "x": 1760.8,
+      "y": 2266.96,
+      "w": 520.8,
+      "h": 83.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 79.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-house-k",
+      "type": "text",
+      "name": "Feature label",
+      "x": 1760.8,
+      "y": 2366.16,
+      "w": 520.8,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Garage spaces"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-house-m",
+      "type": "text",
+      "name": "Description",
+      "x": 148.8,
+      "y": 2559.52,
+      "w": 2182.4,
+      "h": 293.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A warm, well-kept home on a quiet street, five minutes from the river path and two good schools. Open-plan kitchen, a sunny reading nook and a south-facing garden with space to grow your own."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 65.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-house-n",
+      "type": "shape",
+      "name": "Agent card",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2962.4,
+      "w": 2182.4,
+      "h": 421.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-property-house-o",
+      "type": "shape",
+      "name": "Avatar",
+      "shape": "ellipse",
+      "x": 248,
+      "y": 3049.2,
+      "w": 248,
+      "h": 248,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "fl4b-property-house-p",
+      "type": "text",
+      "name": "Initials",
+      "x": 248,
+      "y": 3121.1200000000003,
+      "w": 248,
+      "h": 104.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "NL"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 99.2,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-house-q",
+      "type": "text",
+      "name": "Agent",
+      "x": 570.4,
+      "y": 3024.81,
+      "w": 1240,
+      "h": 88.52,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nora Lindqvist"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 84.3,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-house-r",
+      "type": "text",
+      "name": "Agent role",
+      "x": 570.4,
+      "y": 3128.21,
+      "w": 1240,
+      "h": 89.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Senior agent, Keystone Realty"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 59.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7cacd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-house-s",
+      "type": "text",
+      "name": "Contact",
+      "x": 570.4,
+      "y": 3232.34,
+      "w": 1240,
+      "h": 89.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0110  ·  nora@keystone.example"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 59.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-property-house-t",
+      "type": "shape",
+      "name": "QR area",
+      "shape": "rect",
+      "x": 1959.2,
+      "y": 3012,
+      "w": 322.4,
+      "h": 322.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 24.8
+     },
+     {
+      "id": "fl4b-property-house-u",
+      "type": "shape",
+      "name": "QR pattern",
+      "shape": "path",
+      "x": 1988.96,
+      "y": 3041.76,
+      "w": 262.88,
+      "h": 262.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "d": "M23.9 143.4L47.8 143.4L23.9 167.3ZM47.8 167.3L47.8 191.2L23.9 191.2ZM47.8 71.7L71.7 71.7L47.8 95.6ZM47.8 95.6L71.7 95.6L47.8 119.5ZM71.7 95.6L95.6 95.6L71.7 119.5ZM71.7 119.5L95.6 119.5L71.7 143.4ZM71.7 167.3L95.6 167.3L71.7 191.2ZM95.6 71.7L119.5 71.7L95.6 95.6ZM95.6 95.6L119.5 95.6L95.6 119.5ZM95.6 143.4L119.5 143.4L95.6 167.3ZM119.5 23.9L143.4 23.9L119.5 47.8ZM119.5 215.1L143.4 215.1L119.5 239ZM143.4 0L167.3 0L143.4 23.9ZM167.3 47.8L167.3 71.7L143.4 71.7ZM167.3 71.7L167.3 95.6L143.4 95.6ZM167.3 95.6L167.3 119.5L143.4 119.5ZM143.4 167.3L167.3 167.3L143.4 191.2ZM191.2 47.8L191.2 71.7L167.3 71.7ZM191.2 71.7L191.2 95.6L167.3 95.6ZM191.2 95.6L191.2 119.5L167.3 119.5ZM191.2 143.4L191.2 167.3L167.3 167.3ZM167.3 167.3L191.2 167.3L167.3 191.2ZM191.2 191.2L191.2 215.1L167.3 215.1ZM167.3 215.1L191.2 215.1L167.3 239ZM215.1 47.8L215.1 71.7L191.2 71.7ZM215.1 119.5L215.1 143.4L191.2 143.4ZM215.1 167.3L215.1 191.2L191.2 191.2ZM215.1 191.2L215.1 215.1L191.2 215.1ZM191.2 215.1L215.1 215.1L191.2 239ZM215.1 239L215.1 262.9L191.2 262.9ZM239 0L239 23.9L215.1 23.9ZM215.1 71.7L239 71.7L215.1 95.6ZM215.1 95.6L239 95.6L215.1 119.5ZM215.1 119.5L239 119.5L215.1 143.4ZM215.1 167.3L239 167.3L215.1 191.2ZM239 239L239 262.9L215.1 262.9ZM262.9 23.9L262.9 47.8L239 47.8ZM239 71.7L262.9 71.7L239 95.6ZM239 143.4L262.9 143.4L239 167.3ZM262.9 191.2L262.9 215.1L239 215.1ZM262.9 239L262.9 262.9L239 262.9Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "realestate-06": {
+    "id": "realestate-06",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1280,
+    "url": "/templates/assets/realestate-06.webp",
+    "name": "realestate-06"
+   },
+   "interior-01": {
+    "id": "interior-01",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1600,
+    "url": "/templates/assets/interior-01.webp",
+    "name": "interior-01"
+   },
+   "interior-05": {
+    "id": "interior-05",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/interior-05.webp",
+    "name": "interior-05"
+   }
+  },
+  "meta": {
+   "templateId": "fl4b-property-house",
+   "locale": "en",
+   "tags": [
+    "topic:real-estate",
+    "flyer",
+    "listing",
+    "for sale"
+   ]
+  }
+ }
+}

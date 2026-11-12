@@ -8,7 +8,7 @@
 import type { DesignDoc, FontsManifest, TemplateFile, TextObj } from '@art/schema';
 import { hasBangla, textOf, walk } from '@art/schema';
 import { loadFont, loadFontsManifest, loadIcon } from '@art/assets-client';
-import { createEngine, layoutText, autoHeight, defaultFamilyCss } from '@art/engine';
+import { createEngine, layoutText, autoHeight, defaultFamilyCss, spansOf } from '@art/engine';
 import { CanvasMeasurer } from '../../../packages/engine/src/view/measure.ts';
 import { setFontWeights, setMeasure } from '../src/kit.ts';
 import { PAIRS, facesOf } from '../src/fonts.ts';
@@ -19,7 +19,7 @@ import { runChecks, type Issue } from '../src/qa-checks.ts';
 declare global {
   interface Window {
     __ready: Promise<void>;
-    __gen: (ids?: string[]) => Built[];
+    __gen: (ids?: string[]) => Promise<Built[]>;
     __render: (f: TemplateFile, o?: { long?: number; maxBytes?: number; page?: number }) => Promise<{ webp: string; bytes: number; q: number }>;
     __qa: (f: TemplateFile, allow: string[]) => Promise<Issue[]>;
     __sheet: (items: { title: string; img: string; w: number; h: number; flag?: boolean }[], o: { title: string; cols: number; cell: number }) => Promise<string>;
@@ -40,26 +40,79 @@ setMeasure({
   },
 });
 
+/* ---------------- fonts ----------------
+ * Every family + weight + style a template uses is loaded BEFORE it is measured or rendered:
+ *  - preload(): the pair faces and every labels.hf/sf/af override in the catalogue (fast path);
+ *  - ensureDocFonts(doc): the exact faces of a doc (fontsUsed incl. weights, italics, per-run styles)
+ *    with its own characters, so latin-ext / Bangla fallbacks are there too. Called by __gen (two-pass:
+ *    build, load what was missing, rebuild), __render and __qa. The measurer is cleared whenever a face
+ *    was added, so no width/metric measured against a fallback face survives. (WP19, replaces the
+ *    per-builder __ready shims of W4-D/W4-G.)
+ */
+const requested = new Map<string, Set<string>>();
+async function want(font: string, weight: number, italic: boolean, text: string): Promise<boolean> {
+  const k = `${font}:${weight}:${italic ? 1 : 0}`;
+  let seen = requested.get(k);
+  if (!seen) requested.set(k, (seen = new Set()));
+  let fresh = '';
+  for (const ch of text) if (!seen.has(ch)) fresh += ch;
+  if (!fresh && seen.size) return false;
+  for (const ch of fresh || 'A') seen.add(ch);
+  await loadFont(font, weight, italic, fresh || 'A').catch((e) => console.warn('font', k, String(e)));
+  return true;
+}
+
+async function settle(changed: boolean) {
+  if (!changed) return;
+  await document.fonts.ready;
+  measurer.clear();
+}
+
+/** Load every face `doc` needs. Resolves true when something new was requested (measurements may change). */
+async function ensureDocFonts(doc: DesignDoc): Promise<boolean> {
+  const jobs: Promise<boolean>[] = [];
+  for (const p of doc.pages)
+    for (const o of walk(p.objects)) {
+      if (o.type !== 'text') continue;
+      const text = textOf(o);
+      for (const sp of spansOf(o)) jobs.push(want(sp.st.font, sp.st.weight, !!sp.st.italic, text.slice(sp.start, sp.end) || 'A'));
+      if (o.list) jobs.push(want(o.font, o.weight, !!o.italic, '•0123456789.'));
+    }
+  const before = document.fonts.size;
+  await Promise.all(jobs);
+  // only a face that was really added can change measurements
+  const changed = document.fonts.size !== before;
+  await settle(changed);
+  return changed;
+}
+
 async function preload() {
   manifest = await loadFontsManifest();
   setFontWeights(new Map(manifest.families.map((f) => [f.id, f.weights])));
-  const jobs: Promise<void>[] = [];
-  const seen = new Set<string>();
-  const want = (font: string, w: number, it = false) => {
-    const k = `${font}:${w}:${it}`;
-    if (seen.has(k)) return;
-    seen.add(k);
-    jobs.push(loadFont(font, w, it, 'Aa অআক্ষ ০১২').catch((e) => console.warn('font', k, e)));
-  };
-  for (const p of PAIRS) for (const f of facesOf(p)) for (const w of [f.weight, 400, 500, 700]) want(f.font, w, !!f.italic);
+  const sample = 'Aa অআক্ষ ০১২';
+  const jobs: Promise<boolean>[] = [];
+  for (const p of PAIRS) for (const f of facesOf(p)) for (const w of [f.weight, 400, 500, 700]) jobs.push(want(f.font, w, !!f.italic, sample));
+  const known = new Set(manifest.families.map((f) => f.id));
+  const extra = new Set<string>();
+  for (const e of CATALOG) for (const v of Object.values(e.copy.labels ?? {})) if (typeof v === 'string' && known.has(v)) extra.add(v);
+  for (const f of extra) for (const w of [400, 700]) jobs.push(want(f, w, false, sample));
   await Promise.all(jobs);
-  await document.fonts.ready;
-  (measurer as any).clear?.();
+  await settle(true);
 }
 
 window.__ready = preload();
 window.__catalogIds = () => CATALOG.map((e) => e.id);
-window.__gen = (ids) => CATALOG.filter((e) => !ids || ids.includes(e.id)).map(buildTemplate);
+window.__gen = async (ids) => {
+  const out: Built[] = [];
+  for (const e of CATALOG) {
+    if (ids && !ids.includes(e.id)) continue;
+    let b = buildTemplate(e);
+    // faces chosen by the layout that were not loaded yet: load them and build again with real metrics
+    for (let pass = 0; pass < 3 && (await ensureDocFonts(b.file.doc)); pass++) b = buildTemplate(e);
+    out.push(b);
+  }
+  return out;
+};
 
 /* ---------------- engine ---------------- */
 const stage = document.getElementById('stage')!;
@@ -84,6 +137,7 @@ const blobToDataUrl = (b: Blob) =>
   });
 
 window.__render = async (f, o = {}) => {
+  await ensureDocFonts(f.doc);
   const long = o.long ?? 400, maxBytes = o.maxBytes ?? 20000;
   const scale = long / Math.max(f.doc.size.w, f.doc.size.h);
   const big = await renderDoc(f.doc, o.page ?? 0, scale * 2);
@@ -103,6 +157,7 @@ window.__render = async (f, o = {}) => {
 };
 
 window.__qa = async (f, allow) => {
+  await ensureDocFonts(f.doc);
   const scale = 600 / Math.max(f.doc.size.w, f.doc.size.h);
   const renders: { full: ImageData; bg: ImageData; scale: number }[] = [];
   for (let i = 0; i < f.doc.pages.length; i++) {
@@ -179,4 +234,3 @@ window.__sheet = async (items, o) => {
 };
 
 void hasBangla;
-void textOf;

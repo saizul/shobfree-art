@@ -1,0 +1,383 @@
+{
+ "id": "env4l-duo-realty",
+ "title": {
+  "en": "Real estate envelope (duotone photo band)"
+ },
+ "category": "envelope",
+ "size": {
+  "w": 2598,
+  "h": 1299,
+  "presetId": "envelope-dl"
+ },
+ "tags": [
+  "realtor mail",
+  "just listed",
+  "property",
+  "direct mail",
+  "topic:real-estate",
+  "topic:bold",
+  "real estate",
+  "realtor",
+  "home",
+  "bold",
+  "vibrant",
+  "colorful",
+  "envelope",
+  "dl envelope",
+  "mailing",
+  "stationery",
+  "letter envelope",
+  "duotone",
+  "photo",
+  "two tone",
+  "color overlay",
+  "teal",
+  "aqua",
+  "modern",
+  "sans serif",
+  "dl 220 x 110 mm",
+  "english",
+  "template"
+ ],
+ "locale": "en",
+ "fonts": [
+  "archivo",
+  "open-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "env4l-duo-realty",
+  "name": "Real estate envelope (duotone photo band)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2598,
+   "h": 1299,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "envelope-dl"
+  },
+  "pages": [
+   {
+    "id": "env4l-duo-realty-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#e6f4f1"
+    },
+    "objects": [
+     {
+      "id": "env4l-duo-realty-0",
+      "type": "image",
+      "name": "Photo: homes",
+      "asset": "realestate-05",
+      "x": 0,
+      "y": 0,
+      "w": 883.32,
+      "h": 1299,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 45,
+       "y": 0,
+       "w": 870,
+       "h": 1280
+      },
+      "filters": {
+       "grayscale": true,
+       "contrast": 0.18
+      }
+     },
+     {
+      "id": "env4l-duo-realty-1",
+      "type": "shape",
+      "name": "Duotone shadows",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 883.32,
+      "h": 1299,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b3a"
+      },
+      "blend": "screen"
+     },
+     {
+      "id": "env4l-duo-realty-2",
+      "type": "shape",
+      "name": "Duotone highlights",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 883.32,
+      "h": 1299,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d7efe9"
+      },
+      "blend": "multiply"
+     },
+     {
+      "id": "env4l-duo-realty-3",
+      "type": "shape",
+      "name": "Sender plate",
+      "shape": "rect",
+      "x": 63.65,
+      "y": 923.59,
+      "w": 756.02,
+      "h": 311.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b3a"
+      }
+     },
+     {
+      "id": "env4l-duo-realty-4",
+      "type": "text",
+      "name": "Sender",
+      "x": 94.83,
+      "y": 983.79,
+      "w": 693.67,
+      "h": 44.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Keystone Realty"
+       }
+      ],
+      "font": "archivo",
+      "size": 46.8,
+      "weight": 900,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "env4l-duo-realty-5",
+      "type": "text",
+      "name": "Return address",
+      "x": 94.83,
+      "y": 1034.75,
+      "w": 693.67,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "88 High Street\nLakeview LV2 3KR\nkeystone.example"
+       }
+      ],
+      "font": "open-sans",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffeb"
+      },
+      "autoH": true
+     },
+     {
+      "id": "env4l-duo-realty-6",
+      "type": "shape",
+      "name": "Stamp area",
+      "shape": "rect",
+      "x": 2338.2,
+      "y": 90.93,
+      "w": 168.87,
+      "h": 194.85,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#06373a66",
+       "w": 1.8186000000000002,
+       "dash": [
+        10.392000000000001,
+        7.794
+       ]
+      }
+     },
+     {
+      "id": "env4l-duo-realty-7",
+      "type": "text",
+      "name": "Stamp note",
+      "x": 2351.19,
+      "y": 142.89,
+      "w": 142.89,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Place stamp here"
+       }
+      ],
+      "font": "open-sans",
+      "size": 31.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "env4l-duo-realty-8",
+      "type": "text",
+      "name": "Tagline",
+      "x": 1000.23,
+      "y": 691.81,
+      "w": 1506.84,
+      "h": 48.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Your home value report is inside"
+       }
+      ],
+      "font": "open-sans",
+      "size": 32.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "env4l-duo-realty-9",
+      "type": "text",
+      "name": "Recipient name",
+      "x": 1000.23,
+      "y": 753.55,
+      "w": 1506.84,
+      "h": 66.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The homeowner"
+       }
+      ],
+      "font": "archivo",
+      "size": 70.1,
+      "weight": 900,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "env4l-duo-realty-a",
+      "type": "text",
+      "name": "Recipient address",
+      "x": 1000.23,
+      "y": 827.93,
+      "w": 1506.84,
+      "h": 117,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14 Juniper Close\nLakeview LV5 7JC"
+       }
+      ],
+      "font": "open-sans",
+      "size": 39,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "realestate-05": {
+    "id": "realestate-05",
+    "mime": "image/webp",
+    "w": 960,
+    "h": 1280,
+    "url": "/templates/assets/realestate-05.webp",
+    "name": "realestate-05"
+   }
+  },
+  "meta": {
+   "templateId": "env4l-duo-realty",
+   "locale": "en",
+   "tags": [
+    "realtor mail",
+    "just listed",
+    "property",
+    "direct mail",
+    "topic:real-estate",
+    "topic:bold",
+    "real estate",
+    "realtor",
+    "home",
+    "bold",
+    "vibrant",
+    "colorful",
+    "envelope",
+    "dl envelope",
+    "mailing",
+    "stationery",
+    "letter envelope",
+    "duotone",
+    "photo",
+    "two tone",
+    "color overlay",
+    "teal",
+    "aqua",
+    "modern",
+    "sans serif",
+    "dl 220 x 110 mm",
+    "english",
+    "template"
+   ]
+  }
+ }
+}

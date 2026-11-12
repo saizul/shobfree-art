@@ -1,0 +1,376 @@
+{
+ "id": "vid-event-concert",
+ "title": {
+  "en": "Concert promo video",
+  "bn": "কনসার্ট প্রোমো ভিডিও"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "event",
+  "music",
+  "concert",
+  "animated",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "bebas-neue",
+  "inter"
+ ],
+ "pages": 2,
+ "palette": [
+  "#2b1055",
+  "#ffffff",
+  "#ff8a65",
+  "#feb47b",
+  "#e9d5ff"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-event-concert",
+  "name": "Concert promo video",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vid-event-concert-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ff8a65"
+    },
+    "objects": [
+     {
+      "id": "vid-event-concert-0",
+      "type": "text",
+      "name": "Teaser",
+      "x": 75.6,
+      "y": 432,
+      "w": 1768.8,
+      "h": 99.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "One night only"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 108,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "typewriter",
+        "ms": 1100,
+        "delayMs": 200
+       }
+      }
+     }
+    ],
+    "name": "Teaser",
+    "durationMs": 3000
+   },
+   {
+    "id": "vid-event-concert-p2",
+    "name": "Details",
+    "bg": {
+     "t": "solid",
+     "c": "#2b1055"
+    },
+    "objects": [
+     {
+      "id": "vid-event-concert-1",
+      "type": "shape",
+      "name": "Date block",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 399.6,
+      "w": 280.8,
+      "h": 280.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "radius": 32.400000000000006,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vid-event-concert-2",
+      "type": "text",
+      "name": "Day",
+      "x": 75.6,
+      "y": 433.3,
+      "w": 280.8,
+      "h": 137.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "28"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 149.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 350
+       }
+      }
+     },
+     {
+      "id": "vid-event-concert-3",
+      "type": "text",
+      "name": "Month",
+      "x": 75.6,
+      "y": 584.93,
+      "w": 280.8,
+      "h": 56.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "NOV"
+       }
+      ],
+      "font": "inter",
+      "size": 38.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 450
+       }
+      }
+     },
+     {
+      "id": "vid-event-concert-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 421.2,
+      "y": 359.88,
+      "w": 1423.2,
+      "h": 93.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Monsoon Live 2026"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 101.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vid-event-concert-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 421.2,
+      "y": 485.48,
+      "w": 1423.2,
+      "h": 59.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Five bands, one open-air stage"
+       }
+      ],
+      "font": "inter",
+      "size": 41,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "vid-event-concert-6",
+      "type": "text",
+      "name": "Time and place",
+      "x": 421.2,
+      "y": 577.33,
+      "w": 1423.2,
+      "h": 56.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7 PM  ·  Lakeside Grounds"
+       }
+      ],
+      "font": "inter",
+      "size": 38.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "vid-event-concert-8",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 421.2,
+      "y": 842.4,
+      "w": 367.1,
+      "h": 89.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 44.97,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1400
+       }
+      }
+     },
+     {
+      "id": "vid-event-concert-7",
+      "type": "text",
+      "name": "Call to action",
+      "x": 454.24800000000005,
+      "y": 860.76,
+      "w": 301,
+      "h": 53.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Get tickets"
+       }
+      ],
+      "font": "inter",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1400
+       }
+      }
+     }
+    ],
+    "durationMs": 5500,
+    "transition": {
+     "type": "push",
+     "ms": 500
+    }
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-event-concert",
+   "locale": "en",
+   "tags": [
+    "event",
+    "music",
+    "concert",
+    "animated",
+    "english"
+   ]
+  }
+ }
+}

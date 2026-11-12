@@ -1,0 +1,342 @@
+{
+ "id": "fb4a-story-market",
+ "title": {
+  "en": "Feature story post with photo",
+  "bn": "ছবিসহ ফিচার স্টোরি পোস্ট"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "topic:news",
+  "news",
+  "english",
+  "feature",
+  "food",
+  "community"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb4a-story-market",
+  "name": "Feature story post with photo",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "fb4a-story-market-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#efe7da"
+    },
+    "objects": [
+     {
+      "id": "fb4a-story-market-0",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-12",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 200,
+       "y": 0,
+       "w": 1200,
+       "h": 1200
+      }
+     },
+     {
+      "id": "fb4a-story-market-1",
+      "type": "shape",
+      "name": "Story card",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 576.5665868799999,
+      "w": 939.6,
+      "h": 433.23341312,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 12.96,
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 10.8,
+       "blur": 43.2
+      }
+     },
+     {
+      "id": "fb4a-story-market-2",
+      "type": "shape",
+      "name": "Card accent",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 576.5665868799999,
+      "w": 12.96,
+      "h": 433.23341312,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "fb4a-story-market-g",
+      "type": "shape",
+      "name": "Kicker shape",
+      "shape": "rect",
+      "x": 135,
+      "y": 630.57,
+      "w": 186.66,
+      "h": 64.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "radius": 32.385000000000005
+     },
+     {
+      "id": "fb4a-story-market-f",
+      "type": "text",
+      "name": "Kicker",
+      "x": 158.328,
+      "y": 643.53,
+      "w": 140,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Feature"
+       }
+      ],
+      "font": "lato",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-story-market-h",
+      "type": "text",
+      "name": "Headline",
+      "x": 135,
+      "y": 713.28,
+      "w": 810,
+      "h": 135.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The night market that feeds a whole neighbourhood"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 62.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-story-market-i",
+      "type": "text",
+      "name": "Subheading",
+      "x": 135,
+      "y": 872.25,
+      "w": 810,
+      "h": 40.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Forty stalls, three generations of cooks and one rule: nothing over $5."
+       }
+      ],
+      "font": "lato",
+      "size": 26.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-story-market-j",
+      "type": "text",
+      "name": "Byline",
+      "x": 135,
+      "y": 934.2,
+      "w": 702,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "By Sam Arden · 6 min read"
+       }
+      ],
+      "font": "lato",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-story-market-k",
+      "type": "shape",
+      "name": "Arrow disc",
+      "shape": "ellipse",
+      "x": 873.72,
+      "y": 910.44,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "fb4a-story-market-l",
+      "type": "icon",
+      "name": "Arrow",
+      "icon": "lucide:arrow-right",
+      "x": 886.68,
+      "y": 923.4,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "fb4a-story-market-n",
+      "type": "shape",
+      "name": "Brand shape",
+      "shape": "rect",
+      "x": 655.26,
+      "y": 70.2,
+      "w": 354.54,
+      "h": 70.23,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 35.115
+     },
+     {
+      "id": "fb4a-story-market-m",
+      "type": "text",
+      "name": "Brand",
+      "x": 680.528,
+      "y": 84.24000000000001,
+      "w": 304,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Weekly Lens"
+       }
+      ],
+      "font": "lato",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-12": {
+    "id": "food-12",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/food-12.webp",
+    "name": "food-12"
+   }
+  },
+  "meta": {
+   "templateId": "fb4a-story-market",
+   "locale": "en",
+   "tags": [
+    "topic:news",
+    "news",
+    "english",
+    "feature",
+    "food",
+    "community"
+   ]
+  }
+ }
+}

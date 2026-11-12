@@ -1,0 +1,221 @@
+{
+ "id": "mm4a-cap-plants",
+ "title": {
+  "en": "Plant parent meme",
+  "bn": "গাছপ্রেমীদের মিম"
+ },
+ "category": "meme",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "topic:humor",
+  "meme",
+  "funny",
+  "english",
+  "plants",
+  "topic:lifestyle"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "mm4a-cap-plants",
+  "name": "Plant parent meme",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "mm4a-cap-plants-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#111111"
+    },
+    "objects": [
+     {
+      "id": "mm4a-cap-plants-0",
+      "type": "image",
+      "name": "Photo: plants",
+      "asset": "plants-09",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 95,
+       "y": 0,
+       "w": 1411,
+       "h": 1411
+      }
+     },
+     {
+      "id": "mm4a-cap-plants-1",
+      "type": "shape",
+      "name": "Top scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 324,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#000000d9"
+        },
+        {
+         "o": 0.7,
+         "c": "#0000008c"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      }
+     },
+     {
+      "id": "mm4a-cap-plants-2",
+      "type": "shape",
+      "name": "Bottom scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 756,
+      "w": 1080,
+      "h": 324,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.3,
+         "c": "#0000008c"
+        },
+        {
+         "o": 1,
+         "c": "#000000d9"
+        }
+       ]
+      }
+     },
+     {
+      "id": "mm4a-cap-plants-3",
+      "type": "text",
+      "name": "Top caption",
+      "x": 43.2,
+      "y": 37.8,
+      "w": 993.6,
+      "h": 199.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bought one plant for my desk"
+       }
+      ],
+      "font": "anton",
+      "size": 99.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "stroke": {
+       "c": "#000000",
+       "w": 5.4
+      }
+     },
+     {
+      "id": "mm4a-cap-plants-4",
+      "type": "text",
+      "name": "Bottom caption",
+      "x": 43.2,
+      "y": 842.6,
+      "w": 993.6,
+      "h": 199.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Now I live in a small jungle"
+       }
+      ],
+      "font": "anton",
+      "size": 99.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "stroke": {
+       "c": "#000000",
+       "w": 5.4
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "plants-09": {
+    "id": "plants-09",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1411,
+    "url": "/templates/assets/plants-09.webp",
+    "name": "plants-09"
+   }
+  },
+  "meta": {
+   "templateId": "mm4a-cap-plants",
+   "locale": "en",
+   "tags": [
+    "topic:humor",
+    "meme",
+    "funny",
+    "english",
+    "plants",
+    "topic:lifestyle"
+   ]
+  }
+ }
+}

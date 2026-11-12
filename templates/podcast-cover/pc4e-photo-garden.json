@@ -1,0 +1,231 @@
+{
+ "id": "pc4e-photo-garden",
+ "title": {
+  "en": "Gardening podcast cover"
+ },
+ "category": "podcast-cover",
+ "size": {
+  "w": 3000,
+  "h": 3000,
+  "presetId": "podcast-cover"
+ },
+ "tags": [
+  "podcast cover",
+  "podcast art",
+  "podcast",
+  "show artwork",
+  "topic:nature",
+  "topic:music",
+  "gardening podcast",
+  "plants",
+  "grow your own",
+  "green",
+  "gold",
+  "natural",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pc4e-photo-garden",
+  "name": "Gardening podcast cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3000,
+   "h": 3000,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "podcast-cover"
+  },
+  "pages": [
+   {
+    "id": "pc4e-photo-garden-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b3b2e"
+    },
+    "objects": [
+     {
+      "id": "pc4e-photo-garden-0",
+      "type": "image",
+      "name": "Photo: plants",
+      "asset": "plants-07",
+      "x": 180,
+      "y": 180,
+      "w": 2640,
+      "h": 1680,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 227,
+       "w": 1600,
+       "h": 1018
+      },
+      "mask": {
+       "d": "M0 .08Q0 0 .08 0H.92Q1 0 1 .08V1H0Z"
+      }
+     },
+     {
+      "id": "pc4e-photo-garden-2",
+      "type": "shape",
+      "name": "Podcast label shape",
+      "shape": "rect",
+      "x": 300,
+      "y": 300,
+      "w": 674,
+      "h": 225,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "radius": 112.5
+     },
+     {
+      "id": "pc4e-photo-garden-1",
+      "type": "text",
+      "name": "Podcast label",
+      "x": 381,
+      "y": 345,
+      "w": 512,
+      "h": 135,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Podcast"
+       }
+      ],
+      "font": "lato",
+      "size": 90,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc4e-photo-garden-3",
+      "type": "text",
+      "name": "Title",
+      "x": 180,
+      "y": 2068.5,
+      "w": 2640,
+      "h": 315,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dirt Under Nails"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 315,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc4e-photo-garden-4",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 180,
+      "y": 2455.5,
+      "w": 480,
+      "h": 24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "pc4e-photo-garden-5",
+      "type": "text",
+      "name": "Host",
+      "x": 180,
+      "y": 2551.5,
+      "w": 2640,
+      "h": 180,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "With head gardener Ivy Moss"
+       }
+      ],
+      "font": "lato",
+      "size": 120,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "plants-07": {
+    "id": "plants-07",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1472,
+    "url": "/templates/assets/plants-07.webp",
+    "name": "plants-07"
+   }
+  },
+  "meta": {
+   "templateId": "pc4e-photo-garden",
+   "locale": "en",
+   "tags": [
+    "podcast cover",
+    "podcast art",
+    "podcast",
+    "show artwork",
+    "topic:nature",
+    "topic:music",
+    "gardening podcast",
+    "plants",
+    "grow your own",
+    "green",
+    "gold",
+    "natural",
+    "english"
+   ]
+  }
+ }
+}

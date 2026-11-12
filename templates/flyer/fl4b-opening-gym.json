@@ -1,0 +1,742 @@
+{
+ "id": "fl4b-opening-gym",
+ "title": {
+  "en": "Gym opening flyer",
+  "bn": "জিম উদ্বোধন ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "topic:fitness",
+  "flyer",
+  "gym",
+  "grand opening"
+ ],
+ "locale": "en",
+ "fonts": [
+  "oswald",
+  "source-sans-3"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl4b-opening-gym",
+  "name": "Gym opening flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "fl4b-opening-gym-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "fl4b-opening-gym-0",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "path",
+      "x": 173.6,
+      "y": 173.6,
+      "w": 2132.8,
+      "h": 1403.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334155"
+      },
+      "d": "M0 1403.2V1066.4A1066.4 1066.4 0 0 1 2132.8 1066.4V1403.2Z"
+     },
+     {
+      "id": "fl4b-opening-gym-1",
+      "type": "image",
+      "name": "Photo: fitness",
+      "asset": "fitness-02",
+      "x": 173.6,
+      "y": 173.6,
+      "w": 2132.8,
+      "h": 1403.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 74,
+       "w": 1600,
+       "h": 1053
+      },
+      "mask": {
+       "d": "M0 1V0.5C0 0.225 .22 0 .5 0C.78 0 1 0.225 1 0.5V1Z"
+      }
+     },
+     {
+      "id": "fl4b-opening-gym-2",
+      "type": "shape",
+      "name": "Ribbon",
+      "shape": "path",
+      "x": 99.2,
+      "y": 1428,
+      "w": 2281.6,
+      "h": 297.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "d": "M0 0L2281.6 0L2207.2 148.8L2281.6 297.6L0 297.6L74.4 148.8Z",
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 14.879999999999999,
+       "blur": 49.6
+      }
+     },
+     {
+      "id": "fl4b-opening-gym-3",
+      "type": "text",
+      "name": "Ribbon text",
+      "x": 322.4,
+      "y": 1493.32,
+      "w": 1835.2,
+      "h": 166.97,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Now open 24/7"
+       }
+      ],
+      "font": "oswald",
+      "size": 163.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-gym-4",
+      "type": "shape",
+      "name": "Date tile",
+      "shape": "rect",
+      "x": 1760.8,
+      "y": 1849.6,
+      "w": 545.6,
+      "h": 611.07,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 43.648,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 19.840000000000003,
+       "blur": 62
+      }
+     },
+     {
+      "id": "fl4b-opening-gym-5",
+      "type": "shape",
+      "name": "Date band",
+      "shape": "rect",
+      "x": 1760.8,
+      "y": 1849.6,
+      "w": 545.6,
+      "h": 163.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "radius": 43.648
+     },
+     {
+      "id": "fl4b-opening-gym-6",
+      "type": "shape",
+      "name": "Date band base",
+      "shape": "rect",
+      "x": 1760.8,
+      "y": 1947.81,
+      "w": 545.6,
+      "h": 65.47,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      }
+     },
+     {
+      "id": "fl4b-opening-gym-7",
+      "type": "text",
+      "name": "Month",
+      "x": 1804.45,
+      "y": 1879.915,
+      "w": 458.3,
+      "h": 103.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "May"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 68.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-gym-8",
+      "type": "text",
+      "name": "Day",
+      "x": 1793.54,
+      "y": 2036.47,
+      "w": 480.13,
+      "h": 300.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "01"
+       }
+      ],
+      "font": "oswald",
+      "size": 300.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-gym-9",
+      "type": "text",
+      "name": "Weekday",
+      "x": 1804.45,
+      "y": 2347.482,
+      "w": 458.3,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thursday"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 60,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-gym-a",
+      "type": "text",
+      "name": "Headline",
+      "x": 173.6,
+      "y": 1849.6,
+      "w": 1463.2,
+      "h": 389.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Iron Harbor Gym, Dock Road"
+       }
+      ],
+      "font": "oswald",
+      "size": 191,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-gym-b",
+      "type": "text",
+      "name": "Subheading",
+      "x": 173.6,
+      "y": 2278.92,
+      "w": 1463.2,
+      "h": 223.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1,200 square metres of free weights, rigs and recovery space."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 74.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-gym-c",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2626.12,
+      "w": 1016.8,
+      "h": 143.34,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-opening-gym-d",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:ticket",
+      "x": 248,
+      "y": 2623.39,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "fl4b-opening-gym-e",
+      "type": "text",
+      "name": "Perk",
+      "x": 446.4,
+      "y": 2653.27,
+      "w": 669.6,
+      "h": 89.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free week pass"
+       }
+      ],
+      "font": "oswald",
+      "size": 87.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-gym-f",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 1289.6,
+      "y": 2626.12,
+      "w": 1016.8,
+      "h": 143.34,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-opening-gym-g",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:activity",
+      "x": 1364,
+      "y": 2623.39,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "fl4b-opening-gym-h",
+      "type": "text",
+      "name": "Perk",
+      "x": 1562.4,
+      "y": 2608.75,
+      "w": 669.6,
+      "h": 178.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Body scan on day one"
+       }
+      ],
+      "font": "oswald",
+      "size": 87.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-gym-i",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2819.06,
+      "w": 1016.8,
+      "h": 143.34,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-opening-gym-j",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:dumbbell",
+      "x": 248,
+      "y": 2816.33,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "fl4b-opening-gym-k",
+      "type": "text",
+      "name": "Perk",
+      "x": 446.4,
+      "y": 2801.69,
+      "w": 669.6,
+      "h": 178.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Opening day classes all free"
+       }
+      ],
+      "font": "oswald",
+      "size": 87.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-gym-l",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 1289.6,
+      "y": 2819.06,
+      "w": 1016.8,
+      "h": 143.34,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-opening-gym-m",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:badge-check",
+      "x": 1364,
+      "y": 2816.33,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "fl4b-opening-gym-n",
+      "type": "text",
+      "name": "Perk",
+      "x": 1562.4,
+      "y": 2801.69,
+      "w": 669.6,
+      "h": 178.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No joining fee in May"
+       }
+      ],
+      "font": "oswald",
+      "size": 87.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-gym-o",
+      "type": "shape",
+      "name": "Footer band",
+      "shape": "rect",
+      "x": 0,
+      "y": 3210.4,
+      "w": 2480,
+      "h": 297.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      }
+     },
+     {
+      "id": "fl4b-opening-gym-p",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:calendar",
+      "x": 173.6,
+      "y": 3319.52,
+      "w": 84.32,
+      "h": 84.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      }
+     },
+     {
+      "id": "fl4b-opening-gym-q",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 287.68,
+      "y": 3315.18,
+      "w": 572.05,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Opening 1 May"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 62,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-gym-r",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:clock",
+      "x": 884.53,
+      "y": 3319.52,
+      "w": 84.32,
+      "h": 84.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      }
+     },
+     {
+      "id": "fl4b-opening-gym-s",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 998.61,
+      "y": 3315.18,
+      "w": 572.05,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Doors 6 AM"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 62,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-gym-t",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:map-pin",
+      "x": 1595.47,
+      "y": 3319.52,
+      "w": 84.32,
+      "h": 84.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      }
+     },
+     {
+      "id": "fl4b-opening-gym-u",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 1709.55,
+      "y": 3315.18,
+      "w": 572.05,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12 Dock Road"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 62,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fitness-02": {
+    "id": "fitness-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/fitness-02.webp",
+    "name": "fitness-02"
+   }
+  },
+  "meta": {
+   "templateId": "fl4b-opening-gym",
+   "locale": "en",
+   "tags": [
+    "topic:fitness",
+    "flyer",
+    "gym",
+    "grand opening"
+   ]
+  }
+ }
+}

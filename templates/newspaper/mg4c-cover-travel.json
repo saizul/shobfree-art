@@ -1,0 +1,650 @@
+{
+ "id": "mg4c-cover-travel",
+ "title": {
+  "en": "Travel magazine cover"
+ },
+ "category": "newspaper",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "magazine",
+  "magazine-cover",
+  "cover",
+  "print",
+  "a4",
+  "topic:travel",
+  "topic:lifestyle",
+  "travel-magazine",
+  "holiday",
+  "destinations",
+  "teal",
+  "calm",
+  "bold",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "bebas-neue",
+  "inter"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "mg4c-cover-travel",
+  "name": "Travel magazine cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "mg4c-cover-travel-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1a1a1a"
+    },
+    "objects": [
+     {
+      "id": "mg4c-cover-travel-0",
+      "type": "image",
+      "name": "Photo: beach",
+      "asset": "beach-09",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 3508,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 443,
+       "y": 0,
+       "w": 715,
+       "h": 1011
+      }
+     },
+     {
+      "id": "mg4c-cover-travel-1",
+      "type": "shape",
+      "name": "Top shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 1052.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000099"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      }
+     },
+     {
+      "id": "mg4c-cover-travel-2",
+      "type": "shape",
+      "name": "Side shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1537.6,
+      "h": 3508,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#000000db"
+        },
+        {
+         "o": 0.6,
+         "c": "#000000b8"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      }
+     },
+     {
+      "id": "mg4c-cover-travel-3",
+      "type": "shape",
+      "name": "Bottom shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 2034.64,
+      "w": 2480,
+      "h": 1473.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.5,
+         "c": "#000000b3"
+        },
+        {
+         "o": 1,
+         "c": "#000000e0"
+        }
+       ]
+      }
+     },
+     {
+      "id": "mg4c-cover-travel-4",
+      "type": "text",
+      "name": "Masthead",
+      "x": 148.8,
+      "y": 99.2,
+      "w": 2182.4,
+      "h": 589,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "WANDER"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 620,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-travel-5",
+      "type": "text",
+      "name": "Issue line",
+      "x": 148.8,
+      "y": 703.08,
+      "w": 2182.4,
+      "h": 57.57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Issue 42   Summer 2027   $7.99"
+       }
+      ],
+      "font": "inter",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-travel-6",
+      "type": "shape",
+      "name": "Cover line mark",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 856.84,
+      "w": 148.8,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f4a259"
+      }
+     },
+     {
+      "id": "mg4c-cover-travel-7",
+      "type": "text",
+      "name": "Cover line",
+      "x": 148.8,
+      "y": 886.6,
+      "w": 1041.6,
+      "h": 91.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Slow trains"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 99.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-travel-8",
+      "type": "text",
+      "name": "Cover line detail",
+      "x": 148.8,
+      "y": 987.78,
+      "w": 992,
+      "h": 64.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Six scenic routes worth the extra hour"
+       }
+      ],
+      "font": "inter",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-travel-9",
+      "type": "shape",
+      "name": "Cover line mark",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1107.01,
+      "w": 148.8,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f4a259"
+      }
+     },
+     {
+      "id": "mg4c-cover-travel-a",
+      "type": "text",
+      "name": "Cover line",
+      "x": 148.8,
+      "y": 1136.77,
+      "w": 1041.6,
+      "h": 91.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pack light"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 99.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-travel-b",
+      "type": "text",
+      "name": "Cover line detail",
+      "x": 148.8,
+      "y": 1237.95,
+      "w": 992,
+      "h": 64.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "One bag, two weeks: our editor’s list"
+       }
+      ],
+      "font": "inter",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-travel-c",
+      "type": "shape",
+      "name": "Cover line mark",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1357.18,
+      "w": 148.8,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f4a259"
+      }
+     },
+     {
+      "id": "mg4c-cover-travel-d",
+      "type": "text",
+      "name": "Cover line",
+      "x": 148.8,
+      "y": 1386.94,
+      "w": 1041.6,
+      "h": 91.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Street food"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 99.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-travel-e",
+      "type": "text",
+      "name": "Cover line detail",
+      "x": 148.8,
+      "y": 1488.12,
+      "w": 992,
+      "h": 64.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "What to eat in harbour towns"
+       }
+      ],
+      "font": "inter",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-travel-f",
+      "type": "shape",
+      "name": "Cover line mark",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1607.35,
+      "w": 148.8,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f4a259"
+      }
+     },
+     {
+      "id": "mg4c-cover-travel-g",
+      "type": "text",
+      "name": "Cover line",
+      "x": 148.8,
+      "y": 1637.11,
+      "w": 1041.6,
+      "h": 91.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Budget"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 99.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-travel-h",
+      "type": "text",
+      "name": "Cover line detail",
+      "x": 148.8,
+      "y": 1738.29,
+      "w": 992,
+      "h": 64.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A great week by the sea for under $900"
+       }
+      ],
+      "font": "inter",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-travel-i",
+      "type": "text",
+      "name": "Main kicker",
+      "x": 148.8,
+      "y": 2326.28,
+      "w": 1736,
+      "h": 71.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SPECIAL: ISLANDS"
+       }
+      ],
+      "font": "inter",
+      "size": 49.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-travel-j",
+      "type": "text",
+      "name": "Main cover line",
+      "x": 148.8,
+      "y": 2432.92,
+      "w": 2033.6,
+      "h": 770.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "25 beaches you can still have to yourself"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 279,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-travel-k",
+      "type": "text",
+      "name": "Main detail",
+      "x": 148.8,
+      "y": 3237.68,
+      "w": 1488,
+      "h": 71.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Quiet coves, clear water and where to stay nearby"
+       }
+      ],
+      "font": "inter",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-travel-l",
+      "type": "shape",
+      "name": "Barcode box",
+      "shape": "rect",
+      "x": 1959.2,
+      "y": 3160.8,
+      "w": 396.8,
+      "h": 248,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "mg4c-cover-travel-m",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 1984,
+      "y": 3185.6,
+      "w": 347.2,
+      "h": 158.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "d": "M0 0L7.4 0L7.4 158.7L0 158.7ZM12.6 0L15.8 0L15.8 158.7L12.6 158.7ZM20.6 0L24.9 0L24.9 158.7L20.6 158.7ZM28 0L33.8 0L33.8 158.7L28 158.7ZM40.4 0L47.2 0L47.2 158.7L40.4 158.7ZM53.3 0L60.2 0L60.2 158.7L53.3 158.7ZM65.6 0L71.2 0L71.2 158.7L65.6 158.7ZM78.4 0L85.2 0L85.2 158.7L78.4 158.7ZM90.6 0L96 0L96 158.7L90.6 158.7ZM98.6 0L105.2 0L105.2 158.7L98.6 158.7ZM109.8 0L115.3 0L115.3 158.7L109.8 158.7ZM120 0L121.6 0L121.6 158.7L120 158.7ZM126.2 0L133.1 0L133.1 158.7L126.2 158.7ZM140.1 0L144 0L144 158.7L140.1 158.7ZM149 0L151.1 0L151.1 158.7L149 158.7ZM156.6 0L163.1 0L163.1 158.7L156.6 158.7ZM167.7 0L172.9 0L172.9 158.7L167.7 158.7ZM177.1 0L183.8 0L183.8 158.7L177.1 158.7ZM186.2 0L187.8 0L187.8 158.7L186.2 158.7ZM194.7 0L199.4 0L199.4 158.7L194.7 158.7ZM205.8 0L212.6 0L212.6 158.7L205.8 158.7ZM214.7 0L219.9 0L219.9 158.7L214.7 158.7ZM226.7 0L231.5 0L231.5 158.7L226.7 158.7ZM236.7 0L238.6 0L238.6 158.7L236.7 158.7ZM242.8 0L248.9 0L248.9 158.7L242.8 158.7ZM254.7 0L261 0L261 158.7L254.7 158.7ZM264.7 0L269.1 0L269.1 158.7L264.7 158.7ZM272.1 0L275.5 0L275.5 158.7L272.1 158.7ZM279.2 0L285.8 0L285.8 158.7L279.2 158.7ZM291.2 0L296.4 0L296.4 158.7L291.2 158.7ZM300.4 0L305.8 0L305.8 158.7L300.4 158.7ZM310 0L315.7 0L315.7 158.7L310 158.7ZM323.2 0L327.6 0L327.6 158.7L323.2 158.7ZM333.9 0L338.7 0L338.7 158.7L333.9 158.7Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "beach-09": {
+    "id": "beach-09",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1011,
+    "url": "/templates/assets/beach-09.webp",
+    "name": "beach-09"
+   }
+  },
+  "meta": {
+   "templateId": "mg4c-cover-travel",
+   "locale": "en",
+   "tags": [
+    "magazine",
+    "magazine-cover",
+    "cover",
+    "print",
+    "a4",
+    "topic:travel",
+    "topic:lifestyle",
+    "travel-magazine",
+    "holiday",
+    "destinations",
+    "teal",
+    "calm",
+    "bold",
+    "english"
+   ]
+  }
+ }
+}

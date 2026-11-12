@@ -209,12 +209,12 @@ test('uploaded image is stored by blobKey and survives reload; prefs + recents p
   await expect(p.locator('[data-testid="recent-icons"] [data-testid="icon-item"]')).toHaveCount(1);
 });
 
-test('start screen in Bangla + desktop screenshot @desktop', async ({ page: p }) => {
+test('start screen (via the old /bn/editor/ URL) + notice @desktop', async ({ page: p }) => {
   await p.goto('/bn/editor/');
+  await p.waitForURL(/\/editor\/$/);
   await expect(p.locator('[data-testid="home"]')).toBeVisible();
-  await expect(p.locator('.sf-home__hero h1')).toHaveText('নতুন ডিজাইন তৈরি করুন');
+  await expect(p.locator('.sf-home__hero h1')).toHaveText('Create a design');
   await ready(p);
-  await shot(p, 'home-bn-desktop.png');
   // a private-window warning stays visible even after "Got it"; the plain notice is remembered as dismissed
   const warn = await p.locator('[data-testid="home-notice"]').evaluate((el) => el.classList.contains('is-warn'));
   await p.locator('[data-testid="notice-dismiss"]').click();
@@ -245,6 +245,5 @@ test('mobile: start screen, create, autosave, menu with file items @mobile', asy
   await expect.poll(() => cards(p).first().locator('img').evaluate((el: HTMLImageElement) => el.naturalWidth)).toBeGreaterThan(20);
   await p.goto('/bn/editor/');
   await expect(cards(p)).toHaveCount(1);
-  await expect(cards(p).first().locator('.sf-dcard__time')).toContainText('শেষ এডিট');
-  await shot(p, 'home-bn-mobile.png');
+  await expect(cards(p).first().locator('.sf-dcard__time')).toContainText('Edited');
 });

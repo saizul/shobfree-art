@@ -1,0 +1,525 @@
+{
+ "id": "vid-list-tips-bn",
+ "title": {
+  "en": "Health tips reel",
+  "bn": "স্বাস্থ্য টিপস রিল"
+ },
+ "category": "video",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "video-vertical"
+ },
+ "tags": [
+  "tips",
+  "health",
+  "list",
+  "animated",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-list-tips-bn",
+  "name": "Health tips reel",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-vertical"
+  },
+  "pages": [
+   {
+    "id": "vid-list-tips-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ecfdf5"
+      },
+      {
+       "o": 1,
+       "c": "#d1fae5"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vid-list-tips-bn-0",
+      "type": "shape",
+      "name": "Top bar",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 86.4,
+      "w": 129.6,
+      "h": 12.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "radius": 6.48,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vid-list-tips-bn-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 509.62,
+      "w": 907.2,
+      "h": 53.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "প্রতিদিনের অভ্যাস"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 35.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "vid-list-tips-bn-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 590.03,
+      "w": 907.2,
+      "h": 243,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সুস্থ থাকতে ৫টি সহজ কাজ"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 97.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "vid-list-tips-bn-3",
+      "type": "shape",
+      "name": "Item 1 dot",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 907.025,
+      "w": 34.56,
+      "h": 34.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vid-list-tips-bn-4",
+      "type": "text",
+      "name": "Item 1",
+      "x": 145.8,
+      "y": 887.03,
+      "w": 847.8,
+      "h": 74.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সকালে ২০ মিনিট হাঁটুন"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 49.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vid-list-tips-bn-5",
+      "type": "shape",
+      "name": "Item 2 dot",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 1009.655,
+      "w": 34.56,
+      "h": 34.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "vid-list-tips-bn-6",
+      "type": "text",
+      "name": "Item 2",
+      "x": 145.8,
+      "y": 989.66,
+      "w": 847.8,
+      "h": 74.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "দিনে ৮ গ্লাস পানি পান করুন"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 49.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "vid-list-tips-bn-7",
+      "type": "shape",
+      "name": "Item 3 dot",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 1112.275,
+      "w": 34.56,
+      "h": 34.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1220
+       }
+      }
+     },
+     {
+      "id": "vid-list-tips-bn-8",
+      "type": "text",
+      "name": "Item 3",
+      "x": 145.8,
+      "y": 1092.28,
+      "w": 847.8,
+      "h": 74.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "রাতে ৭ ঘণ্টা ঘুমান"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 49.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1220
+       }
+      }
+     },
+     {
+      "id": "vid-list-tips-bn-9",
+      "type": "shape",
+      "name": "Item 4 dot",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 1214.915,
+      "w": 34.56,
+      "h": 34.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1480
+       }
+      }
+     },
+     {
+      "id": "vid-list-tips-bn-a",
+      "type": "text",
+      "name": "Item 4",
+      "x": 145.8,
+      "y": 1194.92,
+      "w": 847.8,
+      "h": 74.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "চিনি কম খান"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 49.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1480
+       }
+      }
+     },
+     {
+      "id": "vid-list-tips-bn-b",
+      "type": "shape",
+      "name": "Item 5 dot",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 1317.545,
+      "w": 34.56,
+      "h": 34.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1740
+       }
+      }
+     },
+     {
+      "id": "vid-list-tips-bn-c",
+      "type": "text",
+      "name": "Item 5",
+      "x": 145.8,
+      "y": 1297.55,
+      "w": 847.8,
+      "h": 74.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "স্ক্রিন থেকে বিরতি নিন"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 49.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1740
+       }
+      }
+     },
+     {
+      "id": "vid-list-tips-bn-d",
+      "type": "text",
+      "name": "Note",
+      "x": 86.4,
+      "y": 1400.18,
+      "w": 907.2,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সেভ করে রাখুন"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 2200
+       }
+      }
+     },
+     {
+      "id": "vid-list-tips-bn-e",
+      "type": "text",
+      "name": "Brand",
+      "x": 86.4,
+      "y": 1801.2,
+      "w": 907.2,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ভালো থাকুন"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 30.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "durationMs": 6500
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-list-tips-bn",
+   "locale": "bn",
+   "tags": [
+    "tips",
+    "health",
+    "list",
+    "animated",
+    "bangla"
+   ]
+  }
+ }
+}

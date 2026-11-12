@@ -1,0 +1,484 @@
+{
+ "id": "ep4i-player-history",
+ "title": {
+  "en": "History podcast player card"
+ },
+ "category": "instagram-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "instagram post",
+  "instagram",
+  "social media post",
+  "podcast episode",
+  "episode card",
+  "new episode",
+  "podcast promo",
+  "topic:education",
+  "topic:retro",
+  "now playing",
+  "history podcast",
+  "storytelling",
+  "terracotta",
+  "brown",
+  "earthy",
+  "editorial serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ep4i-player-history",
+  "name": "History podcast player card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "ep4i-player-history-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#a34a22"
+      },
+      {
+       "o": 1,
+       "c": "#7f3c1d"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ep4i-player-history-0",
+      "type": "shape",
+      "name": "Player card",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 259.2,
+      "w": 928.8,
+      "h": 831.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 43.2,
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 15.12,
+       "blur": 54
+      }
+     },
+     {
+      "id": "ep4i-player-history-1",
+      "type": "shape",
+      "name": "Cover tile",
+      "shape": "rect",
+      "x": 129.6,
+      "y": 313.2,
+      "w": 316.01,
+      "h": 316.01,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "radius": 25.92
+     },
+     {
+      "id": "ep4i-player-history-2",
+      "type": "shape",
+      "name": "Cover waveform",
+      "shape": "path",
+      "x": 177,
+      "y": 408,
+      "w": 221.21,
+      "h": 126.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5e6e42"
+      },
+      "d": "M4.6 49.5H4.6Q9.3 49.5 9.3 54.1V72.3Q9.3 76.9 4.6 76.9H4.6Q0 76.9 0 72.3V54.1Q0 49.5 4.6 49.5ZM20.4 36.6H20.4Q25.1 36.6 25.1 41.2V85.2Q25.1 89.8 20.4 89.8H20.4Q15.8 89.8 15.8 85.2V41.2Q15.8 36.6 20.4 36.6ZM36.2 40.3H36.2Q40.9 40.3 40.9 45V81.4Q40.9 86.1 36.2 86.1H36.2Q31.6 86.1 31.6 81.4V45Q31.6 40.3 36.2 40.3ZM52 38.2H52Q56.7 38.2 56.7 42.8V83.6Q56.7 88.2 52 88.2H52Q47.4 88.2 47.4 83.6V42.8Q47.4 38.2 52 38.2ZM67.8 22.2H67.8Q72.5 22.2 72.5 26.8V99.6Q72.5 104.2 67.8 104.2H67.8Q63.2 104.2 63.2 99.6V26.8Q63.2 22.2 67.8 22.2ZM83.6 25.1H83.6Q88.3 25.1 88.3 29.8V96.6Q88.3 101.3 83.6 101.3H83.6Q79 101.3 79 96.6V29.8Q79 25.1 83.6 25.1ZM99.4 35.3H99.4Q104.1 35.3 104.1 40V86.4Q104.1 91.1 99.4 91.1H99.4Q94.8 91.1 94.8 86.4V40Q94.8 35.3 99.4 35.3ZM115.2 16.5H115.2Q119.9 16.5 119.9 21.1V105.3Q119.9 109.9 115.2 109.9H115.2Q110.6 109.9 110.6 105.3V21.1Q110.6 16.5 115.2 16.5ZM131.1 37.7H131.1Q135.7 37.7 135.7 42.4V84Q135.7 88.7 131.1 88.7H131.1Q126.4 88.7 126.4 84V42.4Q126.4 37.7 131.1 37.7ZM146.9 32.4H146.9Q151.5 32.4 151.5 37.1V89.3Q151.5 94 146.9 94H146.9Q142.2 94 142.2 89.3V37.1Q142.2 32.4 146.9 32.4ZM162.7 29.4H162.7Q167.3 29.4 167.3 34V92.4Q167.3 97.1 162.7 97.1H162.7Q158 97.1 158 92.4V34Q158 29.4 162.7 29.4ZM178.5 43.8H178.5Q183.1 43.8 183.1 48.5V77.9Q183.1 82.6 178.5 82.6H178.5Q173.8 82.6 173.8 77.9V48.5Q173.8 43.8 178.5 43.8ZM194.3 50.2H194.3Q198.9 50.2 198.9 54.9V71.5Q198.9 76.2 194.3 76.2H194.3Q189.6 76.2 189.6 71.5V54.9Q189.6 50.2 194.3 50.2ZM210.1 51H210.1Q214.7 51 214.7 55.7V70.7Q214.7 75.4 210.1 75.4H210.1Q205.4 75.4 205.4 70.7V55.7Q205.4 51 210.1 51Z"
+     },
+     {
+      "id": "ep4i-player-history-3",
+      "type": "text",
+      "name": "Show name",
+      "x": 488.81,
+      "y": 321.04,
+      "w": 461.59,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tiny History"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-history-4",
+      "type": "text",
+      "name": "Episode",
+      "x": 488.81,
+      "y": 376.15,
+      "w": 461.59,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Episode 9"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-history-5",
+      "type": "text",
+      "name": "Episode title",
+      "x": 488.81,
+      "y": 437.71,
+      "w": 461.59,
+      "h": 183.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The lighthouse keepers of Port Ellery"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 58.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-history-6",
+      "type": "shape",
+      "name": "Scrubber track",
+      "shape": "rect",
+      "x": 129.6,
+      "y": 704.81,
+      "w": 820.8,
+      "h": 12.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d231426"
+      },
+      "radius": 6.48
+     },
+     {
+      "id": "ep4i-player-history-7",
+      "type": "shape",
+      "name": "Scrubber progress",
+      "shape": "rect",
+      "x": 129.6,
+      "y": 704.81,
+      "w": 262.66,
+      "h": 12.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 6.48
+     },
+     {
+      "id": "ep4i-player-history-8",
+      "type": "shape",
+      "name": "Scrubber knob",
+      "shape": "ellipse",
+      "x": 372.82,
+      "y": 691.85,
+      "w": 38.88,
+      "h": 38.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "ep4i-player-history-9",
+      "type": "text",
+      "name": "Elapsed",
+      "x": 129.6,
+      "y": 737.21,
+      "w": 246.24,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "06:40"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-history-a",
+      "type": "text",
+      "name": "Remaining",
+      "x": 704.16,
+      "y": 737.21,
+      "w": 246.24,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "-52:10"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-history-b",
+      "type": "shape",
+      "name": "Play button",
+      "shape": "ellipse",
+      "x": 464.4,
+      "y": 802.01,
+      "w": 151.2,
+      "h": 151.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      }
+     },
+     {
+      "id": "ep4i-player-history-c",
+      "type": "shape",
+      "name": "Play icon",
+      "shape": "path",
+      "x": 515.81,
+      "y": 843.59,
+      "w": 68.04,
+      "h": 68.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "d": "M12.2 0L68 34L12.2 68Z"
+     },
+     {
+      "id": "ep4i-player-history-d",
+      "type": "icon",
+      "name": "Back",
+      "icon": "ph:skip-back-fill",
+      "x": 298.08,
+      "y": 849.53,
+      "w": 56.16,
+      "h": 56.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      }
+     },
+     {
+      "id": "ep4i-player-history-e",
+      "type": "icon",
+      "name": "Forward",
+      "icon": "ph:skip-forward-fill",
+      "x": 725.76,
+      "y": 849.53,
+      "w": 56.16,
+      "h": 56.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      }
+     },
+     {
+      "id": "ep4i-player-history-r",
+      "type": "text",
+      "name": "Description",
+      "x": 75.6,
+      "y": 1143.25,
+      "w": 928.8,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stories from the old harbour, told by the people who kept the lights on."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-history-t",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 403.76,
+      "y": 1192.19,
+      "w": 272.49,
+      "h": 72.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 36.480000000000004
+     },
+     {
+      "id": "ep4i-player-history-s",
+      "type": "text",
+      "name": "Call to action",
+      "x": 430,
+      "y": 1206.77,
+      "w": 220,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Listen free"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 29.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ep4i-player-history",
+   "locale": "en",
+   "tags": [
+    "instagram post",
+    "instagram",
+    "social media post",
+    "podcast episode",
+    "episode card",
+    "new episode",
+    "podcast promo",
+    "topic:education",
+    "topic:retro",
+    "now playing",
+    "history podcast",
+    "storytelling",
+    "terracotta",
+    "brown",
+    "earthy",
+    "editorial serif",
+    "english"
+   ]
+  }
+ }
+}

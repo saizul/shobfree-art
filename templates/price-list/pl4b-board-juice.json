@@ -1,0 +1,611 @@
+{
+ "id": "pl4b-board-juice",
+ "title": {
+  "en": "Juice bar price board",
+  "bn": "জুস বার প্রাইস বোর্ড"
+ },
+ "category": "price-list",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "topic:food",
+  "price list",
+  "juice",
+  "drinks"
+ ],
+ "locale": "en",
+ "fonts": [
+  "nunito",
+  "pacifico",
+  "fredoka"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pl4b-board-juice",
+  "name": "Juice bar price board",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "pl4b-board-juice-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ecfdf5"
+    },
+    "objects": [
+     {
+      "id": "pl4b-board-juice-0",
+      "type": "shape",
+      "name": "Board frame",
+      "shape": "rect",
+      "x": 89.28,
+      "y": 89.28,
+      "w": 2301.44,
+      "h": 3329.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#047857",
+       "w": 8.68
+      }
+     },
+     {
+      "id": "pl4b-board-juice-1",
+      "type": "shape",
+      "name": "Board frame inner",
+      "shape": "rect",
+      "x": 124,
+      "y": 124,
+      "w": 2232,
+      "h": 3260,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#04785780",
+       "w": 3.7199999999999998
+      }
+     },
+     {
+      "id": "pl4b-board-juice-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 248,
+      "y": 312.59,
+      "w": 1984,
+      "h": 96.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Squeeze Bar"
+       }
+      ],
+      "font": "nunito",
+      "size": 64.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-juice-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 248,
+      "y": 444.06,
+      "w": 1984,
+      "h": 293,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cold pressed"
+       }
+      ],
+      "font": "pacifico",
+      "size": 234.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-juice-4",
+      "type": "text",
+      "name": "Subheading",
+      "x": 248,
+      "y": 771.79,
+      "w": 1984,
+      "h": 100.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Every bottle 350 ml, pressed this morning"
+       }
+      ],
+      "font": "nunito",
+      "size": 67,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-juice-5",
+      "type": "text",
+      "name": "Price",
+      "x": 1636.8,
+      "y": 1219.85,
+      "w": 595.2,
+      "h": 143.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$5"
+       }
+      ],
+      "font": "fredoka",
+      "size": 136.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-juice-6",
+      "type": "text",
+      "name": "Item",
+      "x": 248,
+      "y": 1219.85,
+      "w": 1349.12,
+      "h": 135.66,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sunshine"
+       }
+      ],
+      "font": "fredoka",
+      "size": 129.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-juice-7",
+      "type": "text",
+      "name": "Item note",
+      "x": 248,
+      "y": 1365.43,
+      "w": 1488,
+      "h": 118.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Orange, mango, passion fruit"
+       }
+      ],
+      "font": "nunito",
+      "size": 78.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-juice-8",
+      "type": "text",
+      "name": "Price",
+      "x": 1636.8,
+      "y": 1582.29,
+      "w": 595.2,
+      "h": 143.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$6"
+       }
+      ],
+      "font": "fredoka",
+      "size": 136.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-juice-9",
+      "type": "text",
+      "name": "Item",
+      "x": 248,
+      "y": 1582.29,
+      "w": 1349.12,
+      "h": 135.66,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Green Reset"
+       }
+      ],
+      "font": "fredoka",
+      "size": 129.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-juice-a",
+      "type": "text",
+      "name": "Item note",
+      "x": 248,
+      "y": 1727.87,
+      "w": 1488,
+      "h": 118.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kale, apple, cucumber, lime"
+       }
+      ],
+      "font": "nunito",
+      "size": 78.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-juice-b",
+      "type": "text",
+      "name": "Price",
+      "x": 1636.8,
+      "y": 1944.72,
+      "w": 595.2,
+      "h": 143.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$6"
+       }
+      ],
+      "font": "fredoka",
+      "size": 136.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-juice-c",
+      "type": "text",
+      "name": "Item",
+      "x": 248,
+      "y": 1944.72,
+      "w": 1349.12,
+      "h": 135.66,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Beet It"
+       }
+      ],
+      "font": "fredoka",
+      "size": 129.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-juice-d",
+      "type": "text",
+      "name": "Item note",
+      "x": 248,
+      "y": 2090.3,
+      "w": 1488,
+      "h": 118.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Beetroot, carrot, ginger"
+       }
+      ],
+      "font": "nunito",
+      "size": 78.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-juice-e",
+      "type": "text",
+      "name": "Price",
+      "x": 1636.8,
+      "y": 2307.16,
+      "w": 595.2,
+      "h": 143.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$5.50"
+       }
+      ],
+      "font": "fredoka",
+      "size": 136.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-juice-f",
+      "type": "text",
+      "name": "Item",
+      "x": 248,
+      "y": 2307.16,
+      "w": 1349.12,
+      "h": 135.66,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Berry Kick"
+       }
+      ],
+      "font": "fredoka",
+      "size": 129.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-juice-g",
+      "type": "text",
+      "name": "Item note",
+      "x": 248,
+      "y": 2452.74,
+      "w": 1488,
+      "h": 118.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Strawberry, apple, mint"
+       }
+      ],
+      "font": "nunito",
+      "size": 78.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-juice-h",
+      "type": "text",
+      "name": "Price",
+      "x": 1636.8,
+      "y": 2669.59,
+      "w": 595.2,
+      "h": 143.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$3"
+       }
+      ],
+      "font": "fredoka",
+      "size": 136.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-juice-i",
+      "type": "text",
+      "name": "Item",
+      "x": 248,
+      "y": 2669.59,
+      "w": 1349.12,
+      "h": 135.66,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ginger shot"
+       }
+      ],
+      "font": "fredoka",
+      "size": 129.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-juice-j",
+      "type": "shape",
+      "name": "Note rule",
+      "shape": "path",
+      "x": 868,
+      "y": 3111.2,
+      "w": 744,
+      "h": 7.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "d": "M0 0L24.8 0L24.8 7.4L0 7.4ZM44.6 0L69.4 0L69.4 7.4L44.6 7.4ZM89.3 0L114.1 0L114.1 7.4L89.3 7.4ZM133.9 0L158.7 0L158.7 7.4L133.9 7.4ZM178.6 0L203.4 0L203.4 7.4L178.6 7.4ZM223.2 0L248 0L248 7.4L223.2 7.4ZM267.8 0L292.6 0L292.6 7.4L267.8 7.4ZM312.5 0L337.3 0L337.3 7.4L312.5 7.4ZM357.1 0L381.9 0L381.9 7.4L357.1 7.4ZM401.8 0L426.6 0L426.6 7.4L401.8 7.4ZM446.4 0L471.2 0L471.2 7.4L446.4 7.4ZM491 0L515.8 0L515.8 7.4L491 7.4ZM535.7 0L560.5 0L560.5 7.4L535.7 7.4ZM580.3 0L605.1 0L605.1 7.4L580.3 7.4ZM625 0L649.8 0L649.8 7.4L625 7.4ZM669.6 0L694.4 0L694.4 7.4L669.6 7.4ZM714.2 0L739 0L739 7.4L714.2 7.4Z"
+     },
+     {
+      "id": "pl4b-board-juice-k",
+      "type": "text",
+      "name": "Note",
+      "x": 248,
+      "y": 3170.72,
+      "w": 1984,
+      "h": 89.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bring back 5 bottles, get one free"
+       }
+      ],
+      "font": "nunito",
+      "size": 59.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "pl4b-board-juice",
+   "locale": "en",
+   "tags": [
+    "topic:food",
+    "price list",
+    "juice",
+    "drinks"
+   ]
+  }
+ }
+}

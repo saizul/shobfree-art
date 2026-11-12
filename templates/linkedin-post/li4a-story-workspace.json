@@ -1,0 +1,341 @@
+{
+ "id": "li4a-story-workspace",
+ "title": {
+  "en": "Workplace feature for LinkedIn",
+  "bn": "কর্মক্ষেত্র ফিচার"
+ },
+ "category": "linkedin-post",
+ "size": {
+  "w": 1200,
+  "h": 1200,
+  "presetId": "li-post"
+ },
+ "tags": [
+  "topic:news",
+  "news",
+  "english",
+  "feature",
+  "workplace",
+  "topic:business"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "li4a-story-workspace",
+  "name": "Workplace feature for LinkedIn",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 1200,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "li-post"
+  },
+  "pages": [
+   {
+    "id": "li4a-story-workspace-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#dbeafe"
+    },
+    "objects": [
+     {
+      "id": "li4a-story-workspace-0",
+      "type": "image",
+      "name": "Photo: workspace",
+      "asset": "workspace-08",
+      "x": 0,
+      "y": 0,
+      "w": 1200,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 267,
+       "w": 1067,
+       "h": 1067
+      }
+     },
+     {
+      "id": "li4a-story-workspace-1",
+      "type": "shape",
+      "name": "Story card",
+      "shape": "rect",
+      "x": 78,
+      "y": 606.94849796352,
+      "w": 1044,
+      "h": 515.05150203648,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 14.399999999999999,
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 12,
+       "blur": 48
+      }
+     },
+     {
+      "id": "li4a-story-workspace-2",
+      "type": "shape",
+      "name": "Card accent",
+      "shape": "rect",
+      "x": 78,
+      "y": 606.94849796352,
+      "w": 14.4,
+      "h": 515.05150203648,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "li4a-story-workspace-o",
+      "type": "shape",
+      "name": "Kicker shape",
+      "shape": "rect",
+      "x": 150,
+      "y": 666.95,
+      "w": 276.84,
+      "h": 72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "radius": 36
+     },
+     {
+      "id": "li4a-story-workspace-n",
+      "type": "text",
+      "name": "Kicker",
+      "x": 175.92,
+      "y": 681.35,
+      "w": 225,
+      "h": 43.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Workplace"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 28.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-story-workspace-p",
+      "type": "text",
+      "name": "Headline",
+      "x": 150,
+      "y": 756.56,
+      "w": 900,
+      "h": 194.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "What happened when a 40-person firm dropped meetings on Wednesdays"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 61.6,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-story-workspace-q",
+      "type": "text",
+      "name": "Subheading",
+      "x": 150,
+      "y": 973.5,
+      "w": 900,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Focus time doubled. Nobody missed the status calls."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-story-workspace-r",
+      "type": "text",
+      "name": "Byline",
+      "x": 150,
+      "y": 1038,
+      "w": 780,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "By Ana Ruiz · 4 min read"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-story-workspace-s",
+      "type": "shape",
+      "name": "Arrow disc",
+      "shape": "ellipse",
+      "x": 970.8,
+      "y": 1011.6,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "li4a-story-workspace-t",
+      "type": "icon",
+      "name": "Arrow",
+      "icon": "lucide:arrow-right",
+      "x": 985.2,
+      "y": 1026,
+      "w": 57.6,
+      "h": 57.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "li4a-story-workspace-v",
+      "type": "shape",
+      "name": "Brand shape",
+      "shape": "rect",
+      "x": 714.84,
+      "y": 78,
+      "w": 407.16,
+      "h": 78,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 39
+     },
+     {
+      "id": "li4a-story-workspace-u",
+      "type": "text",
+      "name": "Brand",
+      "x": 742.92,
+      "y": 93.6,
+      "w": 351,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ledger Business"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "workspace-08": {
+    "id": "workspace-08",
+    "mime": "image/webp",
+    "w": 1067,
+    "h": 1600,
+    "url": "/templates/assets/workspace-08.webp",
+    "name": "workspace-08"
+   }
+  },
+  "meta": {
+   "templateId": "li4a-story-workspace",
+   "locale": "en",
+   "tags": [
+    "topic:news",
+    "news",
+    "english",
+    "feature",
+    "workplace",
+    "topic:business"
+   ]
+  }
+ }
+}

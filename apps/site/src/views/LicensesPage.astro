@@ -1,15 +1,37 @@
 ---
 /** Auto-generated at build time from the fonts manifest, icon credits and installed packages. */
 import SiteLayout from '../layouts/SiteLayout.astro';
-import { fontsManifest, iconCredits, packageLicense, photoCredits } from '../lib/data';
+import { bgModels, fontsManifest, iconCredits, packageLicense, photoCredits } from '../lib/data';
 import { localePath, num, type Lang } from '../lib/i18n';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const fonts = fontsManifest()?.families ?? [];
 const icons = iconCredits() ?? [];
-const LIBS = ['astro', 'preact', '@preact/signals', 'fabric', 'pdf-lib', 'harfbuzzjs', 'idb', 'minisearch', 'qrcode', 'qrcode-generator', 'fflate'];
-const libs = LIBS.map((n) => ({ name: n, info: packageLicense(n) })).filter((l) => l.info);
+// Libraries whose code ships in the site's JavaScript (WP19: matched against the workspace package.json dependencies).
+const LIBS: [string, string][] = [
+  ['preact', 'User interface'],
+  ['@preact/signals', 'User interface state'],
+  ['fabric', 'Canvas editing engine'],
+  ['qrcode-generator', 'QR codes'],
+  ['idb', 'Saving designs in this browser (IndexedDB)'],
+  ['fflate', 'Share links and ZIP downloads (compression)'],
+  ['pdf-lib', 'PDF export'],
+  ['@pdf-lib/standard-fonts', 'PDF export (part of pdf-lib)'],
+  ['@pdf-lib/upng', 'PDF export (part of pdf-lib)'],
+  ['pako', 'PDF export (part of pdf-lib)'],
+  ['harfbuzzjs', 'Text shaping for SVG and PDF export (Bangla conjuncts)'],
+  ['wawoff2', 'Reading WOFF2 fonts for vector export'],
+  ['gifenc', 'GIF export'],
+  ['mp4-muxer', 'MP4 export'],
+  ['webm-muxer', 'WebM export'],
+  ['onnxruntime-web', 'Background remover (runs the AI model in your browser)'],
+  ['onnxruntime-common', 'Background remover (part of onnxruntime-web)'],
+  ['astro', 'Static site generator (build time; tiny runtime)'],
+];
+const libs = LIBS.map(([n, use]) => ({ name: n, use, info: packageLicense(n) })).filter((l) => l.info);
+const models = bgModels();
+const mb = (b: number) => `${(b / 1e6).toFixed(b < 1e7 ? 1 : 0)} MB`;
 const siteFonts = [
   { name: 'Inter', license: 'OFL-1.1', source: '@fontsource/inter', file: '/site-fonts/LICENSE-inter.txt' },
   { name: 'Hind Siliguri', license: 'OFL-1.1', source: '@fontsource/hind-siliguri', file: '/site-fonts/LICENSE-hind-siliguri.txt' },
@@ -20,10 +42,10 @@ const providerName = (p: string) => (p === 'openverse' ? 'Openverse' : 'Wikimedi
 const c = {
   en: {
     title: 'Licences & Credits — Fonts, Icons, Libraries | ShobFree Art',
-    description: 'Every font, icon set and software library used by ShobFree Art, with its licence and author. Generated automatically at each build.',
+    description: 'Every font, icon set, photo, AI model and software library used by ShobFree Art, with its licence and author. Generated automatically at each build.',
     h1: 'Licences and credits',
     lead: 'ShobFree Art is built on the generous work of type designers, icon designers and open-source developers. This page is generated automatically each time the site is built.',
-    rules: 'We only use content under open licences: fonts under OFL-1.1 or Apache-2.0, icons under MIT, ISC, Apache-2.0 or CC0, CC0 / public-domain photos, and our own original templates and illustrations. Brand logos are not included.',
+    rules: 'We only use content under open licences: fonts under OFL-1.1 or Apache-2.0, icons under MIT, ISC, Apache-2.0 or CC0, CC0 / public-domain photos, Apache-2.0 AI models, MIT / ISC / BSD software, and our own original templates and illustrations. Brand logos are not included.',
     yours: 'Designs you make are yours. These licences allow you to use the fonts and icons in personal and commercial designs.',
     siteFontsH: 'Fonts used on this website', fontsH: 'Fonts in the editor', iconsH: 'Icon sets', libsH: 'Software libraries', templatesH: 'Templates and illustrations',
     templates: 'Template layouts, shapes and illustrations are original work made for ShobFree Art. They are not copied from other services. Photos inside templates are CC0 or public domain (listed above).',
@@ -106,12 +128,26 @@ const c = {
     </section>
   )}
 
+  {models.length > 0 && (
+    <section class="section" aria-labelledby="m-h">
+      <div class="wrap">
+        <h2 id="m-h">Background remover models</h2>
+        <p>The background remover runs an open AI model in your own browser. The model is downloaded from Hugging Face only when you first use the tool (the size is shown before the download), checked against the fingerprint below and kept in your browser's cache. It is never hosted or bundled by ShobFree, and your photos are never uploaded.</p>
+        <div class="table-scroll"><table class="sizes">
+          <thead><tr><th scope="col">{c.name}</th><th scope="col">Use</th><th scope="col">{c.license}</th><th scope="col">Size</th><th scope="col">{c.source}</th></tr></thead>
+          <tbody>{models.map((m) => <tr><td>{m.name}</td><td>{m.purpose}</td><td>{m.licence}</td><td>{mb(m.bytes)}</td><td><a href={m.upstream} rel="noopener">original</a> · <a href={`https://huggingface.co/${m.repo}/tree/${m.revision}`} rel="noopener">ONNX files</a> (revision {m.revision.slice(0, 7)})</td></tr>)}</tbody>
+        </table></div>
+      </div>
+    </section>
+  )}
+
   <section class="section" aria-labelledby="l-h">
     <div class="wrap">
       <h2 id="l-h">{c.libsH}</h2>
+      <p>Open-source libraries whose code runs in the editor and on this site.</p>
       <div class="table-scroll"><table class="sizes">
-        <thead><tr><th scope="col">{c.name}</th><th scope="col">{c.version}</th><th scope="col">{c.license}</th></tr></thead>
-        <tbody>{libs.map((l) => <tr><td>{l.info!.homepage.startsWith('http') ? <a href={l.info!.homepage} rel="noopener">{l.name}</a> : l.name}</td><td>{l.info!.version}</td><td>{l.info!.license}</td></tr>)}</tbody>
+        <thead><tr><th scope="col">{c.name}</th><th scope="col">Used for</th><th scope="col">{c.version}</th><th scope="col">{c.license}</th></tr></thead>
+        <tbody>{libs.map((l) => <tr><td>{l.info!.homepage.startsWith('http') ? <a href={l.info!.homepage} rel="noopener">{l.name}</a> : l.name}</td><td>{l.use}</td><td>{l.info!.version}</td><td>{l.info!.license}</td></tr>)}</tbody>
       </table></div>
     </div>
   </section>

@@ -1,0 +1,404 @@
+{
+ "id": "bn4i-deal-cyber",
+ "title": {
+  "en": "Cyber Monday web banner"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "web banner",
+  "banner",
+  "display ad",
+  "website banner",
+  "topic:technology",
+  "topic:ecommerce",
+  "cyber monday",
+  "tech sale",
+  "navy",
+  "dark blue",
+  "techy",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-mono",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn4i-deal-cyber",
+  "name": "Cyber Monday web banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bn4i-deal-cyber-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 100,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0f172a"
+      },
+      {
+       "o": 1,
+       "c": "#1e293b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bn4i-deal-cyber-0",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 744,
+      "y": -125.6,
+      "w": 879.2,
+      "h": 879.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b659"
+      },
+      "d": "M0 439.6a439.6 439.6 0 1 0 879.2 0a439.6 439.6 0 1 0 -879.2 0ZM25.1 439.6a414.5 414.5 0 1 1 829 0a414.5 414.5 0 1 1 -829 0Z"
+     },
+     {
+      "id": "bn4i-deal-cyber-1",
+      "type": "image",
+      "name": "Photo: tech",
+      "asset": "tech-04",
+      "x": 685.04,
+      "y": 87.92,
+      "w": 452.16,
+      "h": 452.16,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 200,
+       "y": 0,
+       "w": 1200,
+       "h": 1200
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "bn4i-deal-cyber-2",
+      "type": "shape",
+      "name": "Offer badge",
+      "shape": "path",
+      "x": 657.41,
+      "y": 74.1,
+      "w": 138.16,
+      "h": 138.16,
+      "rot": -10,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "d": "M138.2 69.1L129.1 78.6L134.8 90.4L123.2 96.7L125 109.7L112.1 112.1L109.7 125L96.7 123.2L90.4 134.8L78.6 129.1L69.1 138.2L59.6 129.1L47.7 134.8L41.5 123.2L28.5 125L26.1 112.1L13.2 109.7L14.9 96.7L3.4 90.4L9 78.6L0 69.1L9 59.6L3.4 47.7L14.9 41.5L13.2 28.5L26.1 26.1L28.5 13.2L41.5 14.9L47.7 3.4L59.6 9L69.1 0L78.6 9L90.4 3.4L96.7 14.9L109.7 13.2L112.1 26.1L125 28.5L123.2 41.5L134.8 47.7L129.1 59.6Z"
+     },
+     {
+      "id": "bn4i-deal-cyber-3",
+      "type": "text",
+      "name": "Offer",
+      "x": 678.13,
+      "y": 126.08,
+      "w": 96.71,
+      "h": 34.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "-45%"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 38,
+      "weight": 700,
+      "align": "center",
+      "lineH": 0.9,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4i-deal-cyber-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 37.68,
+      "y": 169.28,
+      "w": 559.44,
+      "h": 28.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cyber Monday"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 22.6,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4i-deal-cyber-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 37.68,
+      "y": 208.83,
+      "w": 559.44,
+      "h": 147.29,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gadgets at their lowest prices"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 72.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4i-deal-cyber-6",
+      "type": "text",
+      "name": "Details",
+      "x": 37.68,
+      "y": 367.43,
+      "w": 559.44,
+      "h": 37.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Audio, laptops and smart home."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 25.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4i-deal-cyber-8",
+      "type": "shape",
+      "name": "Timer shape",
+      "shape": "rect",
+      "x": 37.68,
+      "y": 416.38,
+      "w": 67.38,
+      "h": 37.82,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "radius": 8.478
+     },
+     {
+      "id": "bn4i-deal-cyber-7",
+      "type": "text",
+      "name": "Timer",
+      "x": 50.867999999999995,
+      "y": 423.54,
+      "w": 41,
+      "h": 23.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "23H"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 18.8,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4i-deal-cyber-a",
+      "type": "shape",
+      "name": "Timer shape",
+      "shape": "rect",
+      "x": 113.85,
+      "y": 416.38,
+      "w": 67.38,
+      "h": 37.82,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "radius": 8.478
+     },
+     {
+      "id": "bn4i-deal-cyber-9",
+      "type": "text",
+      "name": "Timer",
+      "x": 127.04,
+      "y": 423.54,
+      "w": 41,
+      "h": 23.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "59M"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 18.8,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4i-deal-cyber-c",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 202.58,
+      "y": 416.38,
+      "w": 151.91,
+      "h": 42.34,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 21.17
+     },
+     {
+      "id": "bn4i-deal-cyber-b",
+      "type": "text",
+      "name": "Call to action",
+      "x": 219.53799999999998,
+      "y": 425.8,
+      "w": 118,
+      "h": 23.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "See deals"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 18.8,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "tech-04": {
+    "id": "tech-04",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/tech-04.webp",
+    "name": "tech-04"
+   }
+  },
+  "meta": {
+   "templateId": "bn4i-deal-cyber",
+   "locale": "en",
+   "tags": [
+    "web banner",
+    "banner",
+    "display ad",
+    "website banner",
+    "topic:technology",
+    "topic:ecommerce",
+    "cyber monday",
+    "tech sale",
+    "navy",
+    "dark blue",
+    "techy",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

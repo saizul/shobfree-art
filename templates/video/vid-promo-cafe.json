@@ -1,0 +1,439 @@
+{
+ "id": "vid-promo-cafe",
+ "title": {
+  "en": "Cafe combo promo",
+  "bn": "ক্যাফে কম্বো প্রোমো"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "cafe",
+  "food",
+  "promo",
+  "animated",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "poppins",
+  "dm-sans",
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-promo-cafe",
+  "name": "Cafe combo promo",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vid-promo-cafe-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fff1ec"
+      },
+      {
+       "o": 1,
+       "c": "#ffe2d6"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vid-promo-cafe-0",
+      "type": "shape",
+      "name": "Blob",
+      "shape": "path",
+      "x": 1190.4,
+      "y": -162,
+      "w": 1152,
+      "h": 1152,
+      "rot": 0,
+      "opacity": 0.9,
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a2"
+      },
+      "d": "M1082.5 576C1073.7 710.3 972.4 870.9 870.9 945.8C769.4 1020.7 602.4 1048.6 473.4 1025.4C344.5 1002.2 154 917.2 97.1 806.6C40.2 696.1 71.1 483.5 132 362.2C192.9 240.9 330.5 115.5 462.5 78.5C594.4 41.5 820.3 57.2 923.6 140.1C1026.9 223 1091.3 441.7 1082.5 576Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 700,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 4000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-promo-cafe-1",
+      "type": "shape",
+      "name": "Stripes",
+      "shape": "path",
+      "x": 75.6,
+      "y": 810,
+      "w": 324,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd3c4"
+      },
+      "d": "M0 0L0 0L37 0L0 37ZM0 74.1L74.1 0L111.1 0L0 111.1ZM0 148.1L148.1 0L185.1 0L0 185.1ZM27.8 194.4L222.2 0L259.2 0L64.8 194.4ZM101.8 194.4L296.2 0L324 0L324 9.3L138.9 194.4ZM175.9 194.4L324 46.3L324 83.3L212.9 194.4ZM249.9 194.4L324 120.3L324 157.4L287 194.4Z",
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vid-promo-cafe-2",
+      "type": "shape",
+      "name": "Badge",
+      "shape": "path",
+      "x": 1455.6,
+      "y": 302.4,
+      "w": 388.8,
+      "h": 388.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "d": "M194.4 0.0L218.7 25.1L249.2 7.9L265.5 38.8L299.5 30.9L306.4 65.1L341.3 67.1L338.3 101.9L371.2 113.6L358.5 146.2L386.8 166.7L365.5 194.4L386.8 222.1L358.5 242.6L371.2 275.2L338.3 286.9L341.3 321.7L306.4 323.7L299.5 357.9L265.5 350.0L249.2 380.9L218.7 363.7L194.4 388.8L170.1 363.7L139.6 380.9L123.3 350.0L89.3 357.9L82.4 323.7L47.5 321.7L50.5 286.9L17.6 275.2L30.3 242.6L2.0 222.1L23.3 194.4L2.0 166.7L30.3 146.2L17.6 113.6L50.5 101.9L47.5 67.1L82.4 65.1L89.3 30.9L123.3 38.8L139.6 7.9L170.1 25.1Z",
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-promo-cafe-3",
+      "type": "text",
+      "name": "Discount",
+      "x": 1502.26,
+      "y": 419.04,
+      "w": 295.49,
+      "h": 116.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "-25%"
+       }
+      ],
+      "font": "poppins",
+      "size": 108,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vid-promo-cafe-4",
+      "type": "text",
+      "name": "Discount label",
+      "x": 1513.92,
+      "y": 559.01,
+      "w": 272.16,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "combo"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vid-promo-cafe-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 222.94,
+      "w": 960,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weekday lunch"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 800,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vid-promo-cafe-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 304.99,
+      "w": 960,
+      "h": 221.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Burger + fries + drink"
+       }
+      ],
+      "font": "poppins",
+      "size": 102.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vid-promo-cafe-7",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 559.01,
+      "w": 960,
+      "h": 63.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12 PM to 4 PM, dine-in and takeaway"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "vid-promo-cafe-8",
+      "type": "text",
+      "name": "Price",
+      "x": 75.6,
+      "y": 654.56,
+      "w": 960,
+      "h": 94.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳450"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 75.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "vid-promo-cafe-a",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 842.4,
+      "w": 357.98,
+      "h": 97.23,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "radius": 48.615,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-promo-cafe-9",
+      "type": "text",
+      "name": "Call to action",
+      "x": 110.59200000000001,
+      "y": 861.84,
+      "w": 288,
+      "h": 58.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Order now"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 38.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fff1ec"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 6000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-promo-cafe",
+   "locale": "en",
+   "tags": [
+    "cafe",
+    "food",
+    "promo",
+    "animated",
+    "english"
+   ]
+  }
+ }
+}

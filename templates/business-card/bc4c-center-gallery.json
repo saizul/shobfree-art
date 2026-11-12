@@ -1,0 +1,362 @@
+{
+ "id": "bc4c-center-gallery",
+ "title": {
+  "en": "Art gallery business card"
+ },
+ "category": "business-card",
+ "size": {
+  "w": 1004,
+  "h": 650,
+  "presetId": "business-card-eu"
+ },
+ "tags": [
+  "business-card",
+  "card",
+  "print",
+  "contact",
+  "topic:elegant",
+  "topic:minimal",
+  "art-gallery",
+  "curator",
+  "museum",
+  "luxury",
+  "black-and-white",
+  "monochrome",
+  "classic",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cinzel",
+  "eb-garamond"
+ ],
+ "pages": 2,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bc4c-center-gallery",
+  "name": "Art gallery business card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1004,
+   "h": 650,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "business-card-eu"
+  },
+  "pages": [
+   {
+    "id": "bc4c-center-gallery-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "bc4c-center-gallery-0",
+      "type": "shape",
+      "name": "Frame",
+      "shape": "rect",
+      "x": 29.25,
+      "y": 29.25,
+      "w": 945.5,
+      "h": 591.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#111111b3",
+       "w": 2.275
+      }
+     },
+     {
+      "id": "bc4c-center-gallery-1",
+      "type": "shape",
+      "name": "Frame",
+      "shape": "rect",
+      "x": 39,
+      "y": 39,
+      "w": 926,
+      "h": 572,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#111111b3",
+       "w": 0.975
+      }
+     },
+     {
+      "id": "bc4c-center-gallery-2",
+      "type": "shape",
+      "name": "Logo shape",
+      "shape": "rect",
+      "x": 437,
+      "y": 164.5,
+      "w": 130,
+      "h": 130,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "radius": 28.6
+     },
+     {
+      "id": "bc4c-center-gallery-3",
+      "type": "icon",
+      "name": "Logo icon",
+      "icon": "lucide:frame",
+      "x": 469.5,
+      "y": 197,
+      "w": 65,
+      "h": 65,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "bc4c-center-gallery-4",
+      "type": "text",
+      "name": "Brand",
+      "x": 120.48,
+      "y": 314,
+      "w": 763.04,
+      "h": 71.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gallery Nord"
+       }
+      ],
+      "font": "cinzel",
+      "size": 65,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4c-center-gallery-5",
+      "type": "text",
+      "name": "Tagline",
+      "x": 120.48,
+      "y": 405,
+      "w": 763.04,
+      "h": 80.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Contemporary prints and painting"
+       }
+      ],
+      "font": "cinzel",
+      "size": 32.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     }
+    ]
+   },
+   {
+    "id": "bc4c-center-gallery-p2",
+    "name": "Back",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "bc4c-center-gallery-6",
+      "type": "text",
+      "name": "Name",
+      "x": 100.4,
+      "y": 167.37,
+      "w": 803.2,
+      "h": 67.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Clara Weiss"
+       }
+      ],
+      "font": "cinzel",
+      "size": 61.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4c-center-gallery-7",
+      "type": "text",
+      "name": "Role",
+      "x": 100.4,
+      "y": 245.75,
+      "w": 803.2,
+      "h": 40.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gallery Director"
+       }
+      ],
+      "font": "cinzel",
+      "size": 32.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4c-center-gallery-8",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 450,
+      "y": 308.75,
+      "w": 104,
+      "h": 3.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "bc4c-center-gallery-9",
+      "type": "shape",
+      "name": "Divider diamond",
+      "shape": "path",
+      "x": 492.9,
+      "y": 301.27,
+      "w": 18.2,
+      "h": 18.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "d": "M9.1 0L18.2 9.1L9.1 18.2L0 9.1Z"
+     },
+     {
+      "id": "bc4c-center-gallery-a",
+      "type": "text",
+      "name": "Contact",
+      "x": 60.24,
+      "y": 338,
+      "w": 883.52,
+      "h": 50.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0114   ·   clara@gallerynord.example"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 34.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4c-center-gallery-b",
+      "type": "text",
+      "name": "Contact",
+      "x": 60.24,
+      "y": 396.26,
+      "w": 883.52,
+      "h": 50.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "gallerynord.example"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 34.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "bc4c-center-gallery",
+   "locale": "en",
+   "tags": [
+    "business-card",
+    "card",
+    "print",
+    "contact",
+    "topic:elegant",
+    "topic:minimal",
+    "art-gallery",
+    "curator",
+    "museum",
+    "luxury",
+    "black-and-white",
+    "monochrome",
+    "classic",
+    "english"
+   ]
+  }
+ }
+}

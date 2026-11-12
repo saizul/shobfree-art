@@ -4,12 +4,14 @@
  * category chunk if present; otherwise it renders an honest "coming soon" placeholder.
  */
 import { templatesFor } from '../lib/data';
-import { editorHref, localePath, num, type Lang } from '../lib/i18n';
-import { listingFor } from '../lib/gallery';
+import { localePath, num, type Lang } from '../lib/i18n';
+import { isBangla, listingFor } from '../lib/gallery';
+import { englishFirst } from '../lib/paging';
 import { presetById } from '@art/schema';
 interface Props { lang: Lang; cat: string; presetId: string; limit?: number }
 const { lang, cat, presetId, limit = 8 } = Astro.props;
-const items = templatesFor(cat, limit);
+// English templates lead (≤ 20 % Bangla), as on the gallery (WP19)
+const items = englishFirst(templatesFor(cat, 10_000), isBangla).slice(0, limit);
 const listing = listingFor(cat);
 const p = presetById(presetId);
 const ar = p ? `${p.w} / ${p.h}` : '1';
@@ -22,7 +24,7 @@ const t = {
   <>
   <div class="strip">
     {items.map((it) => (
-      <a href={editorHref(lang, { template: it.id })} style={`--ar:${it.size.w} / ${it.size.h}`} aria-label={`${t.open}: ${(lang === 'bn' && it.title.bn) || it.title.en}`}>
+      <a href={`/templates/t/${it.id}/`} data-tpl={it.id} style={`--ar:${it.size.w} / ${it.size.h}`} aria-label={`${t.open}: ${(lang === 'bn' && it.title.bn) || it.title.en}`}>
         <img src={it.thumb} alt="" width={it.size.w > it.size.h ? 300 : Math.round((300 * it.size.w) / it.size.h)} height={it.size.w > it.size.h ? Math.round((300 * it.size.h) / it.size.w) : 300} loading="lazy" decoding="async" />
         <span>{(lang === 'bn' && it.title.bn) || it.title.en}</span>
       </a>

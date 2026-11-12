@@ -23,6 +23,7 @@ import {
   offsetAt,
   r3,
   scaleProps,
+  scalePathD,
   selectionRects,
   snapToGrapheme,
   spliceRuns,
@@ -529,6 +530,11 @@ export function createEngine(opts: EngineOptions): ArtEngine {
       if (Math.abs(w - o.w) > 1e-3) patch.w = w;
       if (!(o.type === 'text' && o.autoH) && Math.abs(h - o.h) > 1e-3) patch.h = h;
       if (Math.abs(rot - normDeg(o.rot)) > 1e-3) patch.rot = rot;
+      // freehand drawings / custom paths: `d` is in box space, so it follows the new box (WP14)
+      if ((patch.w !== undefined || patch.h !== undefined) && o.w > 0 && o.h > 0) {
+        const d = o.type === 'path' ? o.d : o.type === 'shape' && o.shape === 'path' ? o.d : undefined;
+        if (d) patch.d = scalePathD(d, (patch.w ?? o.w) / o.w, (patch.h ?? o.h) / o.h);
+      }
       if (Object.keys(patch).length) patches.push({ id: o.id, patch });
     }
     history.breakCoalescing();

@@ -1,0 +1,371 @@
+{
+ "id": "ig4b-open-house",
+ "title": {
+  "en": "Open house post",
+  "bn": "ওপেন হাউস পোস্ট"
+ },
+ "category": "instagram-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "topic:real-estate",
+  "open house",
+  "event"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ig4b-open-house",
+  "name": "Open house post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ig4b-open-house-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b3b2e"
+    },
+    "objects": [
+     {
+      "id": "ig4b-open-house-0",
+      "type": "shape",
+      "name": "Colour panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 453.6,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "ig4b-open-house-2",
+      "type": "shape",
+      "name": "Photo mat",
+      "shape": "path",
+      "x": 460.08,
+      "y": 92.88,
+      "w": 570.24,
+      "h": 786.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "d": "M0 786.2V285.1A285.1 285.1 0 0 1 570.2 285.1V786.2Z",
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 10.8,
+       "blur": 43.2
+      }
+     },
+     {
+      "id": "ig4b-open-house-3",
+      "type": "image",
+      "name": "Photo: homes",
+      "asset": "realestate-04",
+      "x": 475.2,
+      "y": 108,
+      "w": 540,
+      "h": 756,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 297,
+       "y": 0,
+       "w": 686,
+       "h": 960
+      },
+      "mask": {
+       "d": "M0 1V0.357C0 0.161 .22 0 .5 0C.78 0 1 0.161 1 0.357V1Z"
+      }
+     },
+     {
+      "id": "ig4b-open-house-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 324,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "You are invited"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-open-house-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 122.07,
+      "w": 324,
+      "h": 167.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Open house"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-open-house-6",
+      "type": "text",
+      "name": "Day",
+      "x": 64.8,
+      "y": 304.98,
+      "w": 324,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 194.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-open-house-7",
+      "type": "text",
+      "name": "Month",
+      "x": 64.8,
+      "y": 514.5,
+      "w": 324,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "October"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-open-house-8",
+      "type": "text",
+      "name": "Time",
+      "x": 64.8,
+      "y": 581.52,
+      "w": 324,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sunday, 1 – 4 PM"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-open-house-9",
+      "type": "text",
+      "name": "Address",
+      "x": 64.8,
+      "y": 858.66,
+      "w": 324,
+      "h": 68.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "27 Cedar Lane, Hillcrest"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-open-house-a",
+      "type": "text",
+      "name": "Agent",
+      "x": 64.8,
+      "y": 937.5,
+      "w": 324,
+      "h": 77.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nora Lindqvist · +1 555 0110"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-open-house-c",
+      "type": "shape",
+      "name": "Price tag shape",
+      "shape": "rect",
+      "x": 625.48,
+      "y": 831.6,
+      "w": 239.43,
+      "h": 75.54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "radius": 37.769999999999996
+     },
+     {
+      "id": "ig4b-open-house-b",
+      "type": "text",
+      "name": "Price tag",
+      "x": 652.7,
+      "y": 846.72,
+      "w": 185,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$540,000"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "realestate-04": {
+    "id": "realestate-04",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/realestate-04.webp",
+    "name": "realestate-04"
+   }
+  },
+  "meta": {
+   "templateId": "ig4b-open-house",
+   "locale": "en",
+   "tags": [
+    "topic:real-estate",
+    "open house",
+    "event"
+   ]
+  }
+ }
+}

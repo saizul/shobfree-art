@@ -1,0 +1,6 @@
+---
+import View from '../../../../views/GalleryPage.astro';
+import { liveTopics } from '../../../../lib/gallery';
+export function getStaticPaths() { return liveTopics().map((t) => ({ params: { topic: t.id } })); }
+---
+<View lang="en" cat={`topic:${Astro.params.topic}`} />

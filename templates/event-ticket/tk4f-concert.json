@@ -1,0 +1,718 @@
+{
+ "id": "tk4f-concert",
+ "title": {
+  "en": "Concert ticket"
+ },
+ "category": "event-ticket",
+ "size": {
+  "w": 2362,
+  "h": 827,
+  "presetId": "ticket"
+ },
+ "tags": [
+  "topic:music",
+  "concert ticket",
+  "gig",
+  "admission",
+  "event ticket",
+  "admission ticket",
+  "pass",
+  "navy",
+  "dark"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "bebas-neue"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "tk4f-concert",
+  "name": "Concert ticket",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2362,
+   "h": 827,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "ticket"
+  },
+  "pages": [
+   {
+    "id": "tk4f-concert-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "tk4f-concert-0",
+      "type": "shape",
+      "name": "Art strip",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 519.64,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "tk4f-concert-1",
+      "type": "shape",
+      "name": "Equaliser bars",
+      "shape": "path",
+      "x": 70.86,
+      "y": 296.34,
+      "w": 377.92,
+      "h": 234.31,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 0,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#0f172a"
+        },
+        {
+         "o": 1,
+         "c": "#0f172a99"
+        }
+       ]
+      },
+      "d": "M12.1 71L13.5 71.2L14.7 71.7L15.8 72.5L16.6 73.6L17.2 74.8L17.3 76.2L17.3 229.1L17.2 230.5L16.6 231.7L15.8 232.8L14.7 233.6L13.5 234.1L12.1 234.3L5.2 234.3L3.9 234.1L2.6 233.6L1.5 232.8L0.7 231.7L0.2 230.5L0 229.1L0 76.2L0.2 74.8L0.7 73.6L1.5 72.5L2.6 71.7L3.9 71.2L5.2 71ZM39.9 77.3L41.2 77.5L42.5 78L43.5 78.8L44.4 79.9L44.9 81.1L45.1 82.5L45.1 229.1L44.9 230.5L44.4 231.7L43.5 232.8L42.5 233.6L41.2 234.1L39.9 234.3L32.9 234.3L31.6 234.1L30.3 233.6L29.3 232.8L28.4 231.7L27.9 230.5L27.7 229.1L27.7 82.5L27.9 81.1L28.4 79.9L29.3 78.8L30.3 78L31.6 77.5L32.9 77.3ZM67.6 14.1L69 14.3L70.2 14.8L71.3 15.6L72.1 16.7L72.6 17.9L72.8 19.3L72.8 229.1L72.6 230.5L72.1 231.7L71.3 232.8L70.2 233.6L69 234.1L67.6 234.3L60.7 234.3L59.3 234.1L58.1 233.6L57 232.8L56.2 231.7L55.7 230.5L55.5 229.1L55.5 19.3L55.7 17.9L56.2 16.7L57 15.6L58.1 14.8L59.3 14.3L60.7 14.1ZM95.3 187.9L96.7 188.1L97.9 188.6L99 189.4L99.9 190.5L100.4 191.8L100.5 193.1L100.5 229.1L100.4 230.5L99.9 231.7L99 232.8L97.9 233.6L96.7 234.1L95.3 234.3L88.4 234.3L87.1 234.1L85.8 233.6L84.7 232.8L83.9 231.7L83.4 230.5L83.2 229.1L83.2 193.1L83.4 191.8L83.9 190.5L84.7 189.4L85.8 188.6L87.1 188.1L88.4 187.9ZM123.1 27.3L124.4 27.4L125.7 28L126.8 28.8L127.6 29.9L128.1 31.1L128.3 32.5L128.3 229.1L128.1 230.5L127.6 231.7L126.8 232.8L125.7 233.6L124.4 234.1L123.1 234.3L116.1 234.3L114.8 234.1L113.5 233.6L112.5 232.8L111.6 231.7L111.1 230.5L110.9 229.1L110.9 32.5L111.1 31.1L111.6 29.9L112.5 28.8L113.5 28L114.8 27.4L116.1 27.3ZM150.8 8.6L152.2 8.8L153.4 9.3L154.5 10.2L155.3 11.2L155.8 12.5L156 13.8L156 229.1L155.8 230.5L155.3 231.7L154.5 232.8L153.4 233.6L152.2 234.1L150.8 234.3L143.9 234.3L142.5 234.1L141.3 233.6L140.2 232.8L139.4 231.7L138.9 230.5L138.7 229.1L138.7 13.8L138.9 12.5L139.4 11.2L140.2 10.2L141.3 9.3L142.5 8.8L143.9 8.6ZM178.6 50.4L179.9 50.6L181.2 51.1L182.2 51.9L183.1 53L183.6 54.3L183.8 55.6L183.8 229.1L183.6 230.5L183.1 231.7L182.2 232.8L181.2 233.6L179.9 234.1L178.6 234.3L171.6 234.3L170.3 234.1L169 233.6L167.9 232.8L167.1 231.7L166.6 230.5L166.4 229.1L166.4 55.6L166.6 54.3L167.1 53L167.9 51.9L169 51.1L170.3 50.6L171.6 50.4ZM206.3 146L207.6 146.2L208.9 146.7L210 147.5L210.8 148.6L211.3 149.9L211.5 151.2L211.5 229.1L211.3 230.5L210.8 231.7L210 232.8L208.9 233.6L207.6 234.1L206.3 234.3L199.4 234.3L198 234.1L196.8 233.6L195.7 232.8L194.9 231.7L194.3 230.5L194.2 229.1L194.2 151.2L194.3 149.9L194.9 148.6L195.7 147.5L196.8 146.7L198 146.2L199.4 146ZM234 12.3L235.4 12.5L236.6 13L237.7 13.8L238.5 14.9L239.1 16.2L239.2 17.5L239.2 229.1L239.1 230.5L238.5 231.7L237.7 232.8L236.6 233.6L235.4 234.1L234 234.3L227.1 234.3L225.8 234.1L224.5 233.6L223.4 232.8L222.6 231.7L222.1 230.5L221.9 229.1L221.9 17.5L222.1 16.2L222.6 14.9L223.4 13.8L224.5 13L225.8 12.5L227.1 12.3ZM261.8 5.7L263.1 5.9L264.4 6.4L265.4 7.3L266.3 8.3L266.8 9.6L267 10.9L267 229.1L266.8 230.5L266.3 231.7L265.4 232.8L264.4 233.6L263.1 234.1L261.8 234.3L254.8 234.3L253.5 234.1L252.2 233.6L251.2 232.8L250.3 231.7L249.8 230.5L249.6 229.1L249.6 10.9L249.8 9.6L250.3 8.3L251.2 7.3L252.2 6.4L253.5 5.9L254.8 5.7ZM289.5 58.5L290.9 58.6L292.1 59.2L293.2 60L294 61.1L294.5 62.3L294.7 63.7L294.7 229.1L294.5 230.5L294 231.7L293.2 232.8L292.1 233.6L290.9 234.1L289.5 234.3L282.6 234.3L281.2 234.1L280 233.6L278.9 232.8L278.1 231.7L277.5 230.5L277.4 229.1L277.4 63.7L277.5 62.3L278.1 61.1L278.9 60L280 59.2L281.2 58.6L282.6 58.5ZM317.2 2L318.6 2.1L319.8 2.6L320.9 3.5L321.7 4.6L322.3 5.8L322.4 7.2L322.4 229.1L322.3 230.5L321.7 231.7L320.9 232.8L319.8 233.6L318.6 234.1L317.2 234.3L310.3 234.3L309 234.1L307.7 233.6L306.6 232.8L305.8 231.7L305.3 230.5L305.1 229.1L305.1 7.2L305.3 5.8L305.8 4.6L306.6 3.5L307.7 2.6L309 2.1L310.3 2ZM345 179.6L346.3 179.8L347.6 180.3L348.7 181.1L349.5 182.2L350 183.5L350.2 184.8L350.2 229.1L350 230.5L349.5 231.7L348.7 232.8L347.6 233.6L346.3 234.1L345 234.3L338 234.3L336.7 234.1L335.4 233.6L334.4 232.8L333.5 231.7L333 230.5L332.8 229.1L332.8 184.8L333 183.5L333.5 182.2L334.4 181.1L335.4 180.3L336.7 179.8L338 179.6ZM372.7 2L374.1 2.2L375.3 2.7L376.4 3.5L377.2 4.6L377.7 5.9L377.9 7.2L377.9 229.1L377.7 230.5L377.2 231.7L376.4 232.8L375.3 233.6L374.1 234.1L372.7 234.3L365.8 234.3L364.4 234.1L363.2 233.6L362.1 232.8L361.3 231.7L360.8 230.5L360.6 229.1L360.6 7.2L360.8 5.9L361.3 4.6L362.1 3.5L363.2 2.7L364.4 2.2L365.8 2Z"
+     },
+     {
+      "id": "tk4f-concert-2",
+      "type": "shape",
+      "name": "Stub",
+      "shape": "rect",
+      "x": 1795.12,
+      "y": 0,
+      "w": 566.88,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      }
+     },
+     {
+      "id": "tk4f-concert-3",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 19.85,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      }
+     },
+     {
+      "id": "tk4f-concert-4",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 86.01,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      }
+     },
+     {
+      "id": "tk4f-concert-5",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 152.17,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      }
+     },
+     {
+      "id": "tk4f-concert-6",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 218.33,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      }
+     },
+     {
+      "id": "tk4f-concert-7",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 284.49,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      }
+     },
+     {
+      "id": "tk4f-concert-8",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 350.65,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      }
+     },
+     {
+      "id": "tk4f-concert-9",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 416.81,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      }
+     },
+     {
+      "id": "tk4f-concert-a",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 482.97,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      }
+     },
+     {
+      "id": "tk4f-concert-b",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 549.13,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      }
+     },
+     {
+      "id": "tk4f-concert-c",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 615.29,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      }
+     },
+     {
+      "id": "tk4f-concert-d",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 681.45,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      }
+     },
+     {
+      "id": "tk4f-concert-e",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 747.61,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      }
+     },
+     {
+      "id": "tk4f-concert-f",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 813.77,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      }
+     },
+     {
+      "id": "tk4f-concert-g",
+      "type": "text",
+      "name": "Kicker",
+      "x": 590.5,
+      "y": 108.31,
+      "w": 1171.54,
+      "h": 67.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Live in concert"
+       }
+      ],
+      "font": "inter",
+      "size": 46.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-concert-h",
+      "type": "text",
+      "name": "Event",
+      "x": 590.5,
+      "y": 191.98,
+      "w": 1171.54,
+      "h": 190.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Low Tides"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 206.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-concert-i",
+      "type": "text",
+      "name": "Subheading",
+      "x": 590.5,
+      "y": 398.67,
+      "w": 1171.54,
+      "h": 71.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Blue Hour tour"
+       }
+      ],
+      "font": "inter",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-concert-j",
+      "type": "text",
+      "name": "Detail label",
+      "x": 590.5,
+      "y": 562.36,
+      "w": 365.7,
+      "h": 55.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "inter",
+      "size": 38,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-concert-k",
+      "type": "text",
+      "name": "Detail value",
+      "x": 590.5,
+      "y": 625.73,
+      "w": 365.7,
+      "h": 60.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fri 5 Dec"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 66.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-concert-l",
+      "type": "text",
+      "name": "Detail label",
+      "x": 981.01,
+      "y": 562.36,
+      "w": 365.7,
+      "h": 55.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Time"
+       }
+      ],
+      "font": "inter",
+      "size": 38,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-concert-m",
+      "type": "text",
+      "name": "Detail value",
+      "x": 981.01,
+      "y": 625.73,
+      "w": 365.7,
+      "h": 60.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Doors 7 PM"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 66.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-concert-n",
+      "type": "text",
+      "name": "Detail label",
+      "x": 1371.53,
+      "y": 562.36,
+      "w": 365.7,
+      "h": 55.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Venue"
+       }
+      ],
+      "font": "inter",
+      "size": 38,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-concert-o",
+      "type": "text",
+      "name": "Detail value",
+      "x": 1371.53,
+      "y": 625.73,
+      "w": 365.7,
+      "h": 121.81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Harbour Room"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 66.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-concert-p",
+      "type": "text",
+      "name": "Admit",
+      "x": 1836.47,
+      "y": 145.64,
+      "w": 484.18,
+      "h": 59.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Admit one"
+       }
+      ],
+      "font": "inter",
+      "size": 41.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-concert-q",
+      "type": "text",
+      "name": "Price",
+      "x": 1836.47,
+      "y": 218.75,
+      "w": 484.18,
+      "h": 133.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$22"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 144.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-concert-r",
+      "type": "text",
+      "name": "Seat",
+      "x": 1836.47,
+      "y": 365.11,
+      "w": 484.18,
+      "h": 59.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Standing"
+       }
+      ],
+      "font": "inter",
+      "size": 41.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-concert-s",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 1853.01,
+      "y": 562.36,
+      "w": 451.1,
+      "h": 165.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "d": "M0 0L7 0L7 165.4L0 165.4ZM11.6 0L17.3 0L17.3 165.4L11.6 165.4ZM20.1 0L27.2 0L27.2 165.4L20.1 165.4ZM36.6 0L41.8 0L41.8 165.4L36.6 165.4ZM48.9 0L55.6 0L55.6 165.4L48.9 165.4ZM59.3 0L62 0L62 165.4L59.3 165.4ZM70.2 0L78.5 0L78.5 165.4L70.2 165.4ZM84.5 0L94.1 0L94.1 165.4L84.5 165.4ZM104 0L107.8 0L107.8 165.4L104 165.4ZM116.9 0L126.2 0L126.2 165.4L116.9 165.4ZM130 0L132.8 0L132.8 165.4L130 165.4ZM141.4 0L144.8 0L144.8 165.4L141.4 165.4ZM149.9 0L152.7 0L152.7 165.4L149.9 165.4ZM160.1 0L163.6 0L163.6 165.4L160.1 165.4ZM167.4 0L170.5 0L170.5 165.4L167.4 165.4ZM175.3 0L183.1 0L183.1 165.4L175.3 165.4ZM191.2 0L195.1 0L195.1 165.4L191.2 165.4ZM199.1 0L207.1 0L207.1 165.4L199.1 165.4ZM210.5 0L219.1 0L219.1 165.4L210.5 165.4ZM223.1 0L232.6 0L232.6 165.4L223.1 165.4ZM239.6 0L246.1 0L246.1 165.4L239.6 165.4ZM251.6 0L261 0L261 165.4L251.6 165.4ZM270.1 0L275.1 0L275.1 165.4L270.1 165.4ZM279.7 0L283 0L283 165.4L279.7 165.4ZM286.4 0L290.1 0L290.1 165.4L286.4 165.4ZM298.1 0L307.4 0L307.4 165.4L298.1 165.4ZM313.5 0L321.2 0L321.2 165.4L313.5 165.4ZM330.3 0L335.7 0L335.7 165.4L330.3 165.4ZM338.6 0L341.5 0L341.5 165.4L338.6 165.4ZM349.4 0L359.3 0L359.3 165.4L349.4 165.4ZM362.8 0L364.8 0L364.8 165.4L362.8 165.4ZM373.9 0L380.9 0L380.9 165.4L373.9 165.4ZM385.4 0L392.5 0L392.5 165.4L385.4 165.4ZM397.3 0L406.9 0L406.9 165.4L397.3 165.4ZM410.7 0L418.5 0L418.5 165.4L410.7 165.4ZM427.1 0L433.7 0L433.7 165.4L427.1 165.4ZM440.4 0L447.4 0L447.4 165.4L440.4 165.4Z"
+     },
+     {
+      "id": "tk4f-concert-t",
+      "type": "text",
+      "name": "Ticket number",
+      "x": 1836.47,
+      "y": 744.3,
+      "w": 484.18,
+      "h": 52.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No. 004211"
+       }
+      ],
+      "font": "inter",
+      "size": 36.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "tk4f-concert",
+   "locale": "en",
+   "tags": [
+    "topic:music",
+    "concert ticket",
+    "gig",
+    "admission",
+    "event ticket",
+    "admission ticket",
+    "pass",
+    "navy",
+    "dark"
+   ]
+  }
+ }
+}

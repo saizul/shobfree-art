@@ -1,0 +1,468 @@
+{
+ "id": "mg4c-min-design",
+ "title": {
+  "en": "Design magazine cover, minimal"
+ },
+ "category": "newspaper",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "magazine",
+  "magazine-cover",
+  "cover",
+  "print",
+  "a4",
+  "topic:minimal",
+  "topic:lifestyle",
+  "design-magazine",
+  "architecture",
+  "editorial-cover",
+  "grey",
+  "neutral",
+  "editorial",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-serif-display",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f5f5f4",
+  "#1c1917",
+  "#292524",
+  "#a8a29e",
+  "#44403c"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "mg4c-min-design",
+  "name": "Design magazine cover, minimal",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "mg4c-min-design-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f5f5f4"
+    },
+    "objects": [
+     {
+      "id": "mg4c-min-design-0",
+      "type": "text",
+      "name": "Masthead",
+      "x": 173.6,
+      "y": 148.8,
+      "w": 2132.8,
+      "h": 322.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Form"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 322.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-min-design-1",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 533.2,
+      "w": 2132.8,
+      "h": 3.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      }
+     },
+     {
+      "id": "mg4c-min-design-2",
+      "type": "text",
+      "name": "Issue",
+      "x": 173.6,
+      "y": 558,
+      "w": 1240,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Issue 06"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-min-design-3",
+      "type": "text",
+      "name": "Date",
+      "x": 1240,
+      "y": 558,
+      "w": 1066.4,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Spring 2027  ·  $12"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-min-design-4",
+      "type": "shape",
+      "name": "Photo mat",
+      "shape": "rect",
+      "x": 431.52,
+      "y": 704.32,
+      "w": 1616.96,
+      "h": 1622.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 24.8,
+       "blur": 74.4
+      }
+     },
+     {
+      "id": "mg4c-min-design-5",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-01",
+      "x": 471.2,
+      "y": 744,
+      "w": 1537.6,
+      "h": 1543.52,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 158,
+       "w": 1280,
+       "h": 1285
+      }
+     },
+     {
+      "id": "mg4c-min-design-6",
+      "type": "text",
+      "name": "Kicker",
+      "x": 173.6,
+      "y": 2436.32,
+      "w": 2132.8,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "THE LIGHT ISSUE"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-min-design-7",
+      "type": "text",
+      "name": "Main cover line",
+      "x": 272.8,
+      "y": 2534.34,
+      "w": 1934.4,
+      "h": 140.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rooms that follow the sun"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 133.9,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-min-design-8",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 3036.8,
+      "w": 2132.8,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      }
+     },
+     {
+      "id": "mg4c-min-design-9",
+      "type": "text",
+      "name": "Cover line",
+      "x": 198.4,
+      "y": 3086.4,
+      "w": 661.33,
+      "h": 52.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Architecture"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 49.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-min-design-a",
+      "type": "text",
+      "name": "Cover line detail",
+      "x": 198.4,
+      "y": 3222.8,
+      "w": 661.33,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A school built for daylight"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-min-design-b",
+      "type": "text",
+      "name": "Cover line",
+      "x": 909.33,
+      "y": 3086.4,
+      "w": 661.33,
+      "h": 52.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Objects"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 49.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-min-design-c",
+      "type": "text",
+      "name": "Cover line detail",
+      "x": 909.33,
+      "y": 3222.8,
+      "w": 661.33,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lamps that age well"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-min-design-d",
+      "type": "text",
+      "name": "Cover line",
+      "x": 1620.27,
+      "y": 3086.4,
+      "w": 661.33,
+      "h": 52.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Interview"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 49.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-min-design-e",
+      "type": "text",
+      "name": "Cover line detail",
+      "x": 1620.27,
+      "y": 3222.8,
+      "w": 661.33,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A potter on slow work"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "interior-01": {
+    "id": "interior-01",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1600,
+    "url": "/templates/assets/interior-01.webp",
+    "name": "interior-01"
+   }
+  },
+  "meta": {
+   "templateId": "mg4c-min-design",
+   "locale": "en",
+   "tags": [
+    "magazine",
+    "magazine-cover",
+    "cover",
+    "print",
+    "a4",
+    "topic:minimal",
+    "topic:lifestyle",
+    "design-magazine",
+    "architecture",
+    "editorial-cover",
+    "grey",
+    "neutral",
+    "editorial",
+    "english"
+   ]
+  }
+ }
+}

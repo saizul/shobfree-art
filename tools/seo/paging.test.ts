@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
-import { interleave, pageCount, pageHref, pageSlice, pageWindow, PER_PAGE } from '../../apps/site/src/lib/paging';
+import { englishFirst, interleave, pageCount, pageHref, pageSlice, pageWindow, PER_PAGE } from '../../apps/site/src/lib/paging';
 // @ts-expect-error plain ESM helper without types
 import { check } from './check.mjs';
 
@@ -68,5 +68,24 @@ describe('check.mjs gallery rules', () => {
     expect(msg).toMatch(/rel=next -> \/templates\/page\/2\/ is not reciprocal/);
     expect(msg).toMatch(/\/templates\/page\/2\/: paginated page without rel=prev/);
     expect(msg).not.toMatch(/\/templates\/eid\/: gallery/);
+  });
+});
+
+describe('englishFirst (WP19)', () => {
+  const isBn = (s: string) => s.startsWith('b');
+  it('keeps at most 20 % Bangla in every prefix while English items remain', () => {
+    const list = ['b1', 'b2', 'b3', 'e1', 'b4', 'e2', 'e3', 'e4', 'e5', 'e6', 'e7', 'e8', 'b5', 'e9', 'e10'];
+    const out = englishFirst(list, isBn);
+    expect(out).toHaveLength(list.length);
+    expect(new Set(out)).toEqual(new Set(list));
+    const lastEn = out.lastIndexOf('e10');
+    for (let n = 1; n <= lastEn + 1; n++) expect(out.slice(0, n).filter(isBn).length).toBeLessThanOrEqual(0.2 * n);
+    // relative order is stable inside each language
+    expect(out.filter(isBn)).toEqual(['b1', 'b2', 'b3', 'b4', 'b5']);
+    expect(out.filter((x) => !isBn(x))).toEqual(list.filter((x) => !isBn(x)));
+  });
+  it('appends the rest when there are not enough English items', () => {
+    expect(englishFirst(['b1', 'b2', 'e1'], isBn)).toEqual(['e1', 'b1', 'b2']);
+    expect(englishFirst(['b1', 'b2'], isBn)).toEqual(['b1', 'b2']);
   });
 });

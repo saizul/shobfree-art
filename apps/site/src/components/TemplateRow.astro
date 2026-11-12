@@ -1,7 +1,7 @@
 ---
 /** Horizontally scrolling row of real template thumbnails (CSS scroll-snap; arrow buttons are a tiny progressive enhancement). */
 import type { TemplateMeta } from '@art/schema';
-import { editorHref, num, type Lang } from '../lib/i18n';
+import { num, type Lang } from '../lib/i18n';
 interface Props { lang: Lang; id: string; title: string; href: string; items: TemplateMeta[]; total: number }
 const { lang, id, title, href, items, total } = Astro.props;
 const H = 220; // display height of a card in px (CSS scales it down on phones)
@@ -12,7 +12,7 @@ const card = (t: TemplateMeta) => {
 };
 const t = lang === 'bn'
   ? { all: `সব দেখুন (${num('bn', total)})`, prev: 'আগেরগুলো', next: 'পরেরগুলো', open: 'এডিট করুন' }
-  : { all: `See all (${total})`, prev: 'Scroll back', next: 'Scroll forward', open: 'Edit this' };
+  : { all: `See all (${total})`, prev: 'Scroll back', next: 'Scroll forward', open: 'Preview' };
 ---
 <section class="trow" aria-labelledby={`row-${id}`}>
   <div class="trow__head">
@@ -29,7 +29,7 @@ const t = lang === 'bn'
       const name = (lang === 'bn' && m.title.bn) || m.title.en;
       return (
         <li style={`--w:${c.w}px`}>
-          <a class="rcard" href={editorHref(lang, { template: m.id })}>
+          <a class="rcard" href={`/templates/t/${m.id}/`} data-tpl={m.id}>
             <span class="rcard__mat"><img src={m.thumb} alt="" width={c.iw} height={c.ih} loading="lazy" decoding="async" /><span class="rcard__go" aria-hidden="true">{t.open}</span></span>
             <span class="rcard__t">{name}</span>
           </a>

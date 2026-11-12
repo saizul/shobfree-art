@@ -1,0 +1,982 @@
+{
+ "id": "pl4b-leaders-print",
+ "title": {
+  "en": "Print shop price list",
+  "bn": "প্রিন্ট শপের প্রাইস লিস্ট"
+ },
+ "category": "price-list",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "topic:ecommerce",
+  "price list",
+  "printing",
+  "services"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pl4b-leaders-print",
+  "name": "Print shop price list",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "pl4b-leaders-print-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fffdf7"
+    },
+    "objects": [
+     {
+      "id": "pl4b-leaders-print-0",
+      "type": "shape",
+      "name": "Photo shadow",
+      "shape": "path",
+      "x": 1423.52,
+      "y": 213.28,
+      "w": 843.2,
+      "h": 1473.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe4cc"
+      },
+      "d": "M0 1473.4V421.6A421.6 421.6 0 0 1 843.2 421.6V1473.4Z"
+     },
+     {
+      "id": "pl4b-leaders-print-1",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-08",
+      "x": 1463.2,
+      "y": 173.6,
+      "w": 843.2,
+      "h": 1473.36,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 128,
+       "y": 0,
+       "w": 916,
+       "h": 1600
+      },
+      "mask": {
+       "d": "M0 1V0.286C0 0.129 .22 0 .5 0C.78 0 1 0.129 1 0.286V1Z"
+      }
+     },
+     {
+      "id": "pl4b-leaders-print-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 173.6,
+      "y": 513.04,
+      "w": 1116,
+      "h": 80.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Framewell"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 64.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 173.6,
+      "y": 633.36,
+      "w": 1116,
+      "h": 416.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Framing & print prices"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 198.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-4",
+      "type": "text",
+      "name": "Subheading",
+      "x": 173.6,
+      "y": 1089.68,
+      "w": 1116,
+      "h": 217.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Museum glass and acid-free mounts as standard."
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 77.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-5",
+      "type": "text",
+      "name": "Section",
+      "x": 173.6,
+      "y": 1770.96,
+      "w": 992,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Prints"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-6",
+      "type": "text",
+      "name": "Price",
+      "x": 1066.6,
+      "y": 1903.64,
+      "w": 99,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$18"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-7",
+      "type": "text",
+      "name": "Service",
+      "x": 173.6,
+      "y": 1903.64,
+      "w": 466,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A4 giclée print"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-8",
+      "type": "shape",
+      "name": "Leader",
+      "shape": "path",
+      "x": 664.4,
+      "y": 1959.89,
+      "w": 377.4,
+      "h": 14.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "d": "M0 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM29.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM59.5 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM89.3 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM119 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM148.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM178.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM208.3 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM238.1 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM267.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM297.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM327.4 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM357.1 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0Z"
+     },
+     {
+      "id": "pl4b-leaders-print-9",
+      "type": "text",
+      "name": "Price",
+      "x": 1061.6,
+      "y": 2036.32,
+      "w": 104,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$28"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-a",
+      "type": "text",
+      "name": "Service",
+      "x": 173.6,
+      "y": 2036.32,
+      "w": 456,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A3 giclée print"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-b",
+      "type": "shape",
+      "name": "Leader",
+      "shape": "path",
+      "x": 654.4,
+      "y": 2092.57,
+      "w": 382.4,
+      "h": 14.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "d": "M0 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM29.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM59.5 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM89.3 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM119 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM148.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM178.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM208.3 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM238.1 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM267.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM297.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM327.4 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM357.1 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0Z"
+     },
+     {
+      "id": "pl4b-leaders-print-c",
+      "type": "text",
+      "name": "Price",
+      "x": 1064.6,
+      "y": 2169,
+      "w": 101,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$45"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-d",
+      "type": "text",
+      "name": "Service",
+      "x": 173.6,
+      "y": 2169,
+      "w": 459,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A2 giclée print"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-e",
+      "type": "shape",
+      "name": "Leader",
+      "shape": "path",
+      "x": 657.4,
+      "y": 2225.25,
+      "w": 382.4,
+      "h": 14.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "d": "M0 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM29.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM59.5 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM89.3 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM119 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM148.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM178.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM208.3 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM238.1 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM267.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM297.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM327.4 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM357.1 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0Z"
+     },
+     {
+      "id": "pl4b-leaders-print-f",
+      "type": "text",
+      "name": "Section",
+      "x": 173.6,
+      "y": 2351.28,
+      "w": 992,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Frames"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-g",
+      "type": "text",
+      "name": "Price",
+      "x": 1064.6,
+      "y": 2483.96,
+      "w": 101,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$39"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-h",
+      "type": "text",
+      "name": "Service",
+      "x": 173.6,
+      "y": 2483.96,
+      "w": 261,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Oak, A4"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-i",
+      "type": "shape",
+      "name": "Leader",
+      "shape": "path",
+      "x": 459.4,
+      "y": 2540.21,
+      "w": 580.4,
+      "h": 14.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "d": "M0 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM29.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM59.5 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM89.3 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM119 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM148.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM178.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM208.3 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM238.1 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM267.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM297.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM327.4 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM357.1 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM386.9 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM416.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM446.4 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM476.2 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM505.9 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM535.7 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM565.4 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0Z"
+     },
+     {
+      "id": "pl4b-leaders-print-j",
+      "type": "text",
+      "name": "Price",
+      "x": 2203.4,
+      "y": 1770.96,
+      "w": 103,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$59"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-k",
+      "type": "text",
+      "name": "Service",
+      "x": 1314.4,
+      "y": 1770.96,
+      "w": 252,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Oak, A3"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-l",
+      "type": "shape",
+      "name": "Leader",
+      "shape": "path",
+      "x": 1591.2,
+      "y": 1827.21,
+      "w": 587.4,
+      "h": 14.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "d": "M0 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM29.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM59.5 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM89.3 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM119 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM148.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM178.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM208.3 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM238.1 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM267.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM297.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM327.4 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM357.1 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM386.9 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM416.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM446.4 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM476.2 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM505.9 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM535.7 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM565.4 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0Z"
+     },
+     {
+      "id": "pl4b-leaders-print-m",
+      "type": "text",
+      "name": "Price",
+      "x": 2201.4,
+      "y": 1903.64,
+      "w": 105,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$85"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-n",
+      "type": "text",
+      "name": "Service",
+      "x": 1314.4,
+      "y": 1903.64,
+      "w": 414,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Black ash, A2"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-o",
+      "type": "shape",
+      "name": "Leader",
+      "shape": "path",
+      "x": 1753.2,
+      "y": 1959.89,
+      "w": 423.4,
+      "h": 14.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "d": "M0 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM29.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM59.5 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM89.3 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM119 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM148.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM178.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM208.3 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM238.1 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM267.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM297.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM327.4 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM357.1 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM386.9 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0Z"
+     },
+     {
+      "id": "pl4b-leaders-print-p",
+      "type": "text",
+      "name": "Note",
+      "x": 1314.4,
+      "y": 1991.68,
+      "w": 793.6,
+      "h": 89.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Includes hanging kit"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 63.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-q",
+      "type": "text",
+      "name": "Section",
+      "x": 1314.4,
+      "y": 2175.38,
+      "w": 992,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Extras"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-r",
+      "type": "text",
+      "name": "Price",
+      "x": 2214.4,
+      "y": 2308.06,
+      "w": 92,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$12"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-s",
+      "type": "text",
+      "name": "Service",
+      "x": 1314.4,
+      "y": 2308.06,
+      "w": 466,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Custom mount"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-t",
+      "type": "shape",
+      "name": "Leader",
+      "shape": "path",
+      "x": 1805.2,
+      "y": 2364.31,
+      "w": 384.4,
+      "h": 14.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "d": "M0 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM29.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM59.5 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM89.3 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM119 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM148.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM178.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM208.3 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM238.1 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM267.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM297.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM327.4 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM357.1 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0Z"
+     },
+     {
+      "id": "pl4b-leaders-print-u",
+      "type": "text",
+      "name": "Price",
+      "x": 2239.4,
+      "y": 2440.74,
+      "w": 67,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$5"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-v",
+      "type": "text",
+      "name": "Service",
+      "x": 1314.4,
+      "y": 2440.74,
+      "w": 303,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gift wrap"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-w",
+      "type": "shape",
+      "name": "Leader",
+      "shape": "path",
+      "x": 1642.2,
+      "y": 2496.99,
+      "w": 572.4,
+      "h": 14.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "d": "M0 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM29.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM59.5 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM89.3 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM119 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM148.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM178.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM208.3 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM238.1 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM267.8 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM297.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM327.4 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM357.1 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM386.9 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM416.6 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM446.4 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM476.2 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM505.9 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0ZM535.7 6.2a6.2 6.2 0 1 0 12.4 0a6.2 6.2 0 1 0 -12.4 0Z"
+     },
+     {
+      "id": "pl4b-leaders-print-x",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "line",
+      "x": 173.6,
+      "y": 3281.08,
+      "w": 2132.8,
+      "h": 7.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe4cc"
+      },
+      "stroke": {
+       "c": "#efe4cc",
+       "w": 3.7199999999999998,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl4b-leaders-print-y",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:phone",
+      "x": 173.6,
+      "y": 3349.28,
+      "w": 74.4,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      }
+     },
+     {
+      "id": "pl4b-leaders-print-z",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 272.8,
+      "y": 3341.75,
+      "w": 942.4,
+      "h": 89.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0142"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 63.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-leaders-print-10",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:globe",
+      "x": 1240,
+      "y": 3349.28,
+      "w": 74.4,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      }
+     },
+     {
+      "id": "pl4b-leaders-print-11",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 1339.2,
+      "y": 3341.75,
+      "w": 942.4,
+      "h": 89.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "framewell.example"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 63.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "interior-08": {
+    "id": "interior-08",
+    "mime": "image/webp",
+    "w": 1172,
+    "h": 1600,
+    "url": "/templates/assets/interior-08.webp",
+    "name": "interior-08"
+   }
+  },
+  "meta": {
+   "templateId": "pl4b-leaders-print",
+   "locale": "en",
+   "tags": [
+    "topic:ecommerce",
+    "price list",
+    "printing",
+    "services"
+   ]
+  }
+ }
+}

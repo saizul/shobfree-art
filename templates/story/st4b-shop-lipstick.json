@@ -1,0 +1,441 @@
+{
+ "id": "st4b-shop-lipstick",
+ "title": {
+  "en": "Lipstick shop story",
+  "bn": "লিপস্টিক শপ স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:beauty",
+  "story",
+  "lipstick",
+  "makeup"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-shop-lipstick",
+  "name": "Lipstick shop story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-shop-lipstick-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fbf5f3"
+    },
+    "objects": [
+     {
+      "id": "st4b-shop-lipstick-0",
+      "type": "image",
+      "name": "Photo: beauty",
+      "asset": "beauty-03",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1216.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 330,
+       "y": 0,
+       "w": 941,
+       "h": 1060
+      }
+     },
+     {
+      "id": "st4b-shop-lipstick-1",
+      "type": "shape",
+      "name": "Top scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 280.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#000000b3"
+        },
+        {
+         "o": 0.6,
+         "c": "#00000059"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      }
+     },
+     {
+      "id": "st4b-shop-lipstick-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 122.58,
+      "y": 75.6,
+      "w": 243,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Velour Lab"
+       }
+      ],
+      "font": "lato",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-shop-lipstick-3",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 75.6,
+      "y": 85.32,
+      "w": 29.16,
+      "h": 29.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "st4b-shop-lipstick-5",
+      "type": "shape",
+      "name": "Kicker shape",
+      "shape": "rect",
+      "x": 731.97,
+      "y": 64.8,
+      "w": 272.43,
+      "h": 75.54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "radius": 37.769999999999996
+     },
+     {
+      "id": "st4b-shop-lipstick-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 759.184,
+      "y": 79.92000000000002,
+      "w": 218,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bestseller"
+       }
+      ],
+      "font": "lato",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-shop-lipstick-6",
+      "type": "shape",
+      "name": "Sheet",
+      "shape": "rect",
+      "x": 0,
+      "y": 1152,
+      "w": 1080,
+      "h": 768,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf5f3"
+      },
+      "radius": 64.80000000000001,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": -6.48,
+       "blur": 43.2
+      }
+     },
+     {
+      "id": "st4b-shop-lipstick-7",
+      "type": "shape",
+      "name": "Sheet handle",
+      "shape": "rect",
+      "x": 475.2,
+      "y": 1177.92,
+      "w": 129.6,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0dcd5"
+      },
+      "radius": 5.4
+     },
+     {
+      "id": "st4b-shop-lipstick-8",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 1227.6,
+      "w": 928.8,
+      "h": 86.29,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Satin Matte in Rosewood"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 79.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-shop-lipstick-9",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 1331.17,
+      "w": 928.8,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Our most-loved everyday shade"
+       }
+      ],
+      "font": "lato",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-shop-lipstick-a",
+      "type": "shape",
+      "name": "Rating stars",
+      "shape": "path",
+      "x": 75.6,
+      "y": 1400.35,
+      "w": 241.06,
+      "h": 38.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "d": "M19.4 0L24.6 12.4L37.9 13.4L27.8 22.1L30.9 35.2L19.4 28.2L8 35.2L11.1 22.1L1 13.4L14.3 12.4ZM69.9 0L75.1 12.4L88.4 13.4L78.3 22.1L81.4 35.2L69.9 28.2L58.5 35.2L61.6 22.1L51.5 13.4L64.8 12.4ZM120.5 0L125.7 12.4L139 13.4L128.9 22.1L132 35.2L120.5 28.2L109.1 35.2L112.2 22.1L102.1 13.4L115.4 12.4ZM171 0L176.2 12.4L189.5 13.4L179.4 22.1L182.5 35.2L171 28.2L159.6 35.2L162.7 22.1L152.6 13.4L165.9 12.4ZM221.6 0L226.8 12.4L240.1 13.4L230 22.1L233.1 35.2L221.6 28.2L210.2 35.2L213.3 22.1L203.2 13.4L216.5 12.4Z"
+     },
+     {
+      "id": "st4b-shop-lipstick-b",
+      "type": "text",
+      "name": "Price",
+      "x": 75.6,
+      "y": 1471.63,
+      "w": 134,
+      "h": 93.31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$18"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 86.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-shop-lipstick-c",
+      "type": "text",
+      "name": "Old price",
+      "x": 242,
+      "y": 1504.03,
+      "w": 324,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$22"
+       }
+      ],
+      "font": "lato",
+      "size": 36.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true,
+      "strike": true
+     },
+     {
+      "id": "st4b-shop-lipstick-d",
+      "type": "icon",
+      "name": "Swipe cue",
+      "icon": "lucide:chevrons-up",
+      "x": 507.6,
+      "y": 1714.8,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "st4b-shop-lipstick-f",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 371.9,
+      "y": 1790.4,
+      "w": 336.21,
+      "h": 86.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "radius": 43.230000000000004
+     },
+     {
+      "id": "st4b-shop-lipstick-e",
+      "type": "text",
+      "name": "Call to action",
+      "x": 402.99999999999994,
+      "y": 1807.68,
+      "w": 274,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tap to shop"
+       }
+      ],
+      "font": "lato",
+      "size": 34.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbf5f3"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "beauty-03": {
+    "id": "beauty-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1060,
+    "url": "/templates/assets/beauty-03.webp",
+    "name": "beauty-03"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-shop-lipstick",
+   "locale": "en",
+   "tags": [
+    "topic:beauty",
+    "story",
+    "lipstick",
+    "makeup"
+   ]
+  }
+ }
+}

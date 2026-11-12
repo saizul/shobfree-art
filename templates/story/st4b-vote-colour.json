@@ -1,0 +1,535 @@
+{
+ "id": "st4b-vote-colour",
+ "title": {
+  "en": "This or that vote story",
+  "bn": "এটা না ওটা ভোট স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:ecommerce",
+  "story",
+  "poll",
+  "engagement"
+ ],
+ "locale": "en",
+ "fonts": [
+  "nunito",
+  "fredoka"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-vote-colour",
+  "name": "This or that vote story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-vote-colour-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#c4401b"
+    },
+    "objects": [
+     {
+      "id": "st4b-vote-colour-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 108.71,
+      "w": 950.4,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Help us decide"
+       }
+      ],
+      "font": "nunito",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-colour-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 165.46,
+      "w": 950.4,
+      "h": 160.23,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Which one should we restock?"
+       }
+      ],
+      "font": "fredoka",
+      "size": 76.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-colour-6",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 368.89,
+      "w": 950.4,
+      "h": 694.55,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd3c4"
+      },
+      "radius": 43.2
+     },
+     {
+      "id": "st4b-vote-colour-7",
+      "type": "image",
+      "name": "Photo: fashion",
+      "asset": "fashion-01",
+      "x": 64.8,
+      "y": 368.89,
+      "w": 950.4,
+      "h": 694.55,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 58,
+       "w": 1280,
+       "h": 935
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st4b-vote-colour-8",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 108,
+      "y": 890.65,
+      "w": 864,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffffff2"
+      },
+      "radius": 27
+     },
+     {
+      "id": "st4b-vote-colour-9",
+      "type": "shape",
+      "name": "Option disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 917.65,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "st4b-vote-colour-a",
+      "type": "text",
+      "name": "Option letter",
+      "x": 129.6,
+      "y": 938.17,
+      "w": 86.4,
+      "h": 45.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "fredoka",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-colour-b",
+      "type": "text",
+      "name": "Option",
+      "x": 237.6,
+      "y": 917.19,
+      "w": 712.8,
+      "h": 40.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Classic white"
+       }
+      ],
+      "font": "fredoka",
+      "size": 38.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-colour-c",
+      "type": "text",
+      "name": "Option detail",
+      "x": 237.6,
+      "y": 962.36,
+      "w": 712.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tap A to vote"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-colour-d",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1095.85,
+      "w": 950.4,
+      "h": 694.55,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd3c4"
+      },
+      "radius": 43.2
+     },
+     {
+      "id": "st4b-vote-colour-e",
+      "type": "image",
+      "name": "Photo: fashion",
+      "asset": "fashion-02",
+      "x": 64.8,
+      "y": 1095.85,
+      "w": 950.4,
+      "h": 694.55,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 67,
+       "w": 1280,
+       "h": 935
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st4b-vote-colour-f",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 108,
+      "y": 1617.6,
+      "w": 864,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffffff2"
+      },
+      "radius": 27
+     },
+     {
+      "id": "st4b-vote-colour-g",
+      "type": "shape",
+      "name": "Option disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 1644.6,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      }
+     },
+     {
+      "id": "st4b-vote-colour-h",
+      "type": "text",
+      "name": "Option letter",
+      "x": 129.6,
+      "y": 1665.12,
+      "w": 86.4,
+      "h": 45.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "fredoka",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-colour-i",
+      "type": "text",
+      "name": "Option",
+      "x": 237.6,
+      "y": 1644.14,
+      "w": 712.8,
+      "h": 40.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Midnight blue"
+       }
+      ],
+      "font": "fredoka",
+      "size": 38.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-colour-j",
+      "type": "text",
+      "name": "Option detail",
+      "x": 237.6,
+      "y": 1689.31,
+      "w": 712.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tap B to vote"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-colour-k",
+      "type": "shape",
+      "name": "Or badge",
+      "shape": "ellipse",
+      "x": 469.8,
+      "y": 1009.45,
+      "w": 140.4,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "stroke": {
+       "c": "#c4401b",
+       "w": 10.8
+      }
+     },
+     {
+      "id": "st4b-vote-colour-l",
+      "type": "text",
+      "name": "Or",
+      "x": 486,
+      "y": 1056.97,
+      "w": 108,
+      "h": 45.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "or"
+       }
+      ],
+      "font": "fredoka",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff1ec"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-colour-m",
+      "type": "text",
+      "name": "Brand",
+      "x": 421.42,
+      "y": 1828.2,
+      "w": 281,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Parcel & Pine"
+       }
+      ],
+      "font": "nunito",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-colour-n",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 377.58,
+      "y": 1837.24,
+      "w": 27.22,
+      "h": 27.22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fashion-01": {
+    "id": "fashion-01",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1051,
+    "url": "/templates/assets/fashion-01.webp",
+    "name": "fashion-01"
+   },
+   "fashion-02": {
+    "id": "fashion-02",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1070,
+    "url": "/templates/assets/fashion-02.webp",
+    "name": "fashion-02"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-vote-colour",
+   "locale": "en",
+   "tags": [
+    "topic:ecommerce",
+    "story",
+    "poll",
+    "engagement"
+   ]
+  }
+ }
+}

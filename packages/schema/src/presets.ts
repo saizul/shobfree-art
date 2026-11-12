@@ -62,6 +62,10 @@ export const PRESETS: SizePreset[] = [
   { id: 'label', name: { en: 'Label / sticker 4×4 in', bn: 'লেবেল / স্টিকার ৪×৪ ইঞ্চি' }, group: 'print', w: 1200, h: 1200, unit: 'in', dpi: 300, display: '4 × 4 in' },
   { id: 'tshirt', name: { en: 'T-shirt print', bn: 'টি-শার্ট প্রিন্ট' }, group: 'print', w: 3600, h: 4800, unit: 'in', dpi: 300, display: '12 × 16 in' },
   { id: 'rollup-banner', name: { en: 'Roll-up banner', bn: 'রোল-আপ ব্যানার' }, group: 'print', w: mm(850, 72), h: mm(2000, 72), unit: 'mm', dpi: 72, display: '850 × 2000 mm' },
+  { id: 'newspaper', name: { en: 'Newspaper (tabloid 11×17 in)', bn: 'নিউজপেপার' }, group: 'print', w: 3300, h: 5100, unit: 'in', dpi: 300, display: '11 × 17 in' },
+  { id: 'gift-tag', name: { en: 'Gift tag 2×3.5 in', bn: 'গিফট ট্যাগ' }, group: 'print', w: 600, h: 1050, unit: 'in', dpi: 300, display: '2 × 3.5 in' },
+  { id: 'video-landscape', name: { en: 'Video 16:9 (1080p)', bn: 'ভিডিও ১৬:৯' }, group: 'video', w: 1920, h: 1080, unit: 'px', dpi: 96 },
+  { id: 'video-vertical', name: { en: 'Vertical video / Reel / TikTok', bn: 'ভার্টিক্যাল ভিডিও' }, group: 'video', w: 1080, h: 1920, unit: 'px', dpi: 96 },
   { id: 'calendar-a4', name: { en: 'Calendar (A4 landscape)', bn: 'ক্যালেন্ডার (এ৪ আড়াআড়ি)' }, group: 'document', w: mm(297), h: mm(210), unit: 'mm', dpi: 300, display: '297 × 210 mm' },
 ];
 

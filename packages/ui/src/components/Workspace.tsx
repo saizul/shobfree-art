@@ -1,11 +1,12 @@
 import { useEffect, useLayoutEffect, useRef } from 'preact/hooks';
 import { textOf, type TextObj } from '@art/schema';
-import { doc, engine, engineKind, guides, ready, textEdit, viewport } from '../state/store';
-import { setCanvasHost } from '../lib/dom';
+import { doc, engine, engineKind, guides, readOnly, ready, textEdit, userGuides, viewport } from '../state/store';
+import { canvasHost, setCanvasHost } from '../lib/dom';
 import { cssFont } from '../lib/fonts';
 import { t } from '../i18n';
 import { addFiles } from '../lib/assets';
-import { addImage } from '../lib/actions';
+import { dropHint, onDragOver, onDrop } from '../lib/dnd';
+import { DrawLayer } from './DrawLayer';
 
 export function Workspace({ onHost }: { onHost: (el: HTMLDivElement) => void }) {
   const host = useRef<HTMLDivElement>(null);
@@ -22,16 +23,20 @@ export function Workspace({ onHost }: { onHost: (el: HTMLDivElement) => void }) 
         class="sf-canvas"
         ref={host}
         data-testid="canvas-host"
-        onDragOver={(e) => { if (e.dataTransfer?.types.includes('Files')) { e.preventDefault(); e.dataTransfer.dropEffect = 'copy'; } }}
-        onDrop={async (e) => {
-          if (!e.dataTransfer?.files.length) return;
-          e.preventDefault();
-          const { ok } = await addFiles(e.dataTransfer.files);
-          ok.forEach((a) => addImage(a));
-        }}
+        onDragOver={(e) => { onDragOver(e as DragEvent); }}
+        onDragLeave={(e) => { if (e.target === e.currentTarget) dropHint.value = null; }}
+        onDrop={(e) => void onDrop(e as DragEvent, async (files) => (await addFiles(files)).ok)}
       >
         {!ready.value && <div class="sf-canvas__loading" role="status"><span class="sf-spinner" />{t('app.loading')}</div>}
+        {readOnly.value && <div class="sf-canvas__block" aria-hidden="true" onPointerDown={(e) => e.stopPropagation()} onDblClick={(e) => e.stopPropagation()} />}
         <TextOverlay />
+        <DrawLayer />
+        {dropHint.value && (
+          <div class={`sf-drophint${dropHint.value.replace ? ' is-replace' : ''}`} aria-hidden="true" style={{
+            left: `${dropHint.value.x}px`, top: `${dropHint.value.y}px`, width: `${dropHint.value.w}px`, height: `${dropHint.value.h}px`,
+            transform: dropHint.value.rot ? `rotate(${dropHint.value.rot}deg)` : undefined,
+          }}><span>{dropHint.value.replace ? t('dnd.replace') : t('dnd.fill')}</span></div>
+        )}
       </div>
     </div>
   );
@@ -100,6 +105,7 @@ function Rulers() {
   const left = useRef<HTMLCanvasElement>(null);
   const v = viewport.value;
   const d = doc.value;
+  void userGuides.value; // redraw markers when guides change
   useEffect(() => {
     for (const [c, horiz] of [[top.current, true], [left.current, false]] as const) {
       if (!c) continue;
@@ -119,6 +125,9 @@ function Rulers() {
         const a = off, b = off + (horiz ? d.size.w : d.size.h) * v.zoom;
         horiz ? x.fillRect(a, 0, b - a, H) : x.fillRect(0, a, W, b - a);
       }
+      // guide markers: vertical guides (x) on the top ruler, horizontal guides (y) on the left ruler
+      x.fillStyle = '#ec4899';
+      for (const g of userGuides.value[horiz ? 'x' : 'y']) { const s = Math.round(g * v.zoom + off); if (horiz) x.fillRect(s - 1, 0, 3, H); else x.fillRect(0, s - 1, W, 3); }
       x.strokeStyle = '#c4c8d0'; x.fillStyle = '#6b7280'; x.font = '10px system-ui'; x.lineWidth = 1;
       const start = Math.floor(-off / v.zoom / step) * step;
       for (let p = start; p * v.zoom + off < len; p += step / 5) {
@@ -134,10 +143,40 @@ function Rulers() {
       }
     }
   });
+  /* custom guides: drag out of a ruler onto the page; drag a guide back onto the ruler to remove it */
+  const drag = useRef<{ axis: 'x' | 'y'; base: { x: number[]; y: number[] } } | null>(null);
+  const toPage = (e: PointerEvent, axis: 'x' | 'y') => {
+    const host = canvasHost();
+    if (!host) return { v: 0, inside: false };
+    const r = host.getBoundingClientRect();
+    const sx = e.clientX - r.left, sy = e.clientY - r.top;
+    const vv = viewport.value;
+    return { v: Math.round(axis === 'x' ? (sx - vv.panX) / vv.zoom : (sy - vv.panY) / vv.zoom), inside: sx >= 0 && sy >= 0 && sx <= r.width && sy <= r.height };
+  };
+  const setG = (g: { x: number[]; y: number[] }) => { userGuides.value = g; (engine.value as { setUserGuides?: (g: { x: number[]; y: number[] }) => void } | null)?.setUserGuides?.(g); };
+  const down = (axis: 'x' | 'y') => (e: PointerEvent) => {
+    (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
+    const g = userGuides.value;
+    // pressing a guide marker (the other axis, shown on this ruler) picks that guide up; else a new guide starts
+    const other: 'x' | 'y' = axis === 'x' ? 'y' : 'x';
+    const host = canvasHost()?.getBoundingClientRect();
+    const at = !host ? NaN : other === 'x' ? (e.clientX - host.left - v.panX) / v.zoom : (e.clientY - host.top - v.panY) / v.zoom;
+    const near = g[other].findIndex((p) => Math.abs(p - at) * v.zoom < 5);
+    const base = { x: g.x.slice(), y: g.y.slice() };
+    if (near >= 0) { base[other].splice(near, 1); drag.current = { axis: other, base }; return; }
+    drag.current = { axis, base };
+  };
+  const move = (e: PointerEvent) => {
+    const dg = drag.current;
+    if (!dg) return;
+    const p = toPage(e, dg.axis);
+    setG(p.inside ? { ...dg.base, [dg.axis]: [...dg.base[dg.axis], p.v] } : dg.base);
+  };
+  const up = () => { drag.current = null; };
   return (
     <>
-      <canvas class="sf-ruler sf-ruler--h" ref={top} aria-hidden="true" />
-      <canvas class="sf-ruler sf-ruler--v" ref={left} aria-hidden="true" />
+      <canvas class="sf-ruler sf-ruler--h" ref={top} aria-label={t('guide.hint')} data-tip={t('guide.hint')} onPointerDown={down('y')} onPointerMove={move} onPointerUp={up} onPointerCancel={up} data-testid="ruler-h" />
+      <canvas class="sf-ruler sf-ruler--v" ref={left} aria-label={t('guide.hint')} onPointerDown={down('x')} onPointerMove={move} onPointerUp={up} onPointerCancel={up} data-testid="ruler-v" />
       <span class="sf-ruler__corner" aria-hidden="true" />
     </>
   );

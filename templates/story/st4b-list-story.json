@@ -1,0 +1,695 @@
+{
+ "id": "st4b-list-story",
+ "title": {
+  "en": "Listing story",
+  "bn": "লিস্টিং স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:real-estate",
+  "story",
+  "listing",
+  "for sale"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-list-story",
+  "name": "Listing story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-list-story-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "st4b-list-story-0",
+      "type": "image",
+      "name": "Photo: homes",
+      "asset": "realestate-05",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 960,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 213,
+       "w": 960,
+       "h": 853
+      }
+     },
+     {
+      "id": "st4b-list-story-2",
+      "type": "shape",
+      "name": "Status shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 413.54,
+      "h": 70.23,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "radius": 35.115
+     },
+     {
+      "id": "st4b-list-story-1",
+      "type": "text",
+      "name": "Status",
+      "x": 90.07200000000002,
+      "y": 78.84000000000002,
+      "w": 363,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New on the market"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-list-story-5",
+      "type": "shape",
+      "name": "Brand plate",
+      "shape": "rect",
+      "x": 681.9,
+      "y": 58.32,
+      "w": 350.58,
+      "h": 60.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f5f9f0"
+      },
+      "radius": 30.24
+     },
+     {
+      "id": "st4b-list-story-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 735.2,
+      "y": 73.44,
+      "w": 280,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Keystone Realty"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-list-story-4",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 699.18,
+      "y": 80.86,
+      "w": 22.36,
+      "h": 22.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "st4b-list-story-6",
+      "type": "text",
+      "name": "Price",
+      "x": 64.8,
+      "y": 1003.2,
+      "w": 950.4,
+      "h": 86.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$725,000"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 82.1,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-list-story-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 1102.37,
+      "w": 950.4,
+      "h": 45.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Light-filled modern home"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 43.2,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-list-story-8",
+      "type": "text",
+      "name": "Address",
+      "x": 64.8,
+      "y": 1160.69,
+      "w": 950.4,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3 Ridge View, Hillcrest"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-list-story-9",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "line",
+      "x": 64.8,
+      "y": 1233.62,
+      "w": 950.4,
+      "h": 3.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e2e8f0"
+      },
+      "stroke": {
+       "c": "#e2e8f0",
+       "w": 1.62,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "st4b-list-story-a",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:bed-double",
+      "x": 64.8,
+      "y": 1263.32,
+      "w": 38.88,
+      "h": 38.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "st4b-list-story-b",
+      "type": "text",
+      "name": "Feature value",
+      "x": 118.8,
+      "y": 1256.84,
+      "w": 178.2,
+      "h": 34.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-list-story-c",
+      "type": "text",
+      "name": "Feature label",
+      "x": 118.8,
+      "y": 1300.04,
+      "w": 178.2,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Beds"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-list-story-d",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:bath",
+      "x": 302.4,
+      "y": 1263.32,
+      "w": 38.88,
+      "h": 38.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "st4b-list-story-e",
+      "type": "text",
+      "name": "Feature value",
+      "x": 356.4,
+      "y": 1256.84,
+      "w": 178.2,
+      "h": 34.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-list-story-f",
+      "type": "text",
+      "name": "Feature label",
+      "x": 356.4,
+      "y": 1300.04,
+      "w": 178.2,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Baths"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-list-story-g",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:ruler",
+      "x": 540,
+      "y": 1263.32,
+      "w": 38.88,
+      "h": 38.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "st4b-list-story-h",
+      "type": "text",
+      "name": "Feature value",
+      "x": 594,
+      "y": 1256.84,
+      "w": 178.2,
+      "h": 34.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2,400"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-list-story-i",
+      "type": "text",
+      "name": "Feature label",
+      "x": 594,
+      "y": 1300.04,
+      "w": 178.2,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sq ft"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-list-story-j",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:car",
+      "x": 777.6,
+      "y": 1263.32,
+      "w": 38.88,
+      "h": 38.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "st4b-list-story-k",
+      "type": "text",
+      "name": "Feature value",
+      "x": 831.6,
+      "y": 1256.84,
+      "w": 178.2,
+      "h": 34.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-list-story-l",
+      "type": "text",
+      "name": "Feature label",
+      "x": 831.6,
+      "y": 1300.04,
+      "w": 178.2,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Garage"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-list-story-m",
+      "type": "shape",
+      "name": "Agent band",
+      "shape": "rect",
+      "x": 0,
+      "y": 1801.2,
+      "w": 1080,
+      "h": 118.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      }
+     },
+     {
+      "id": "st4b-list-story-n",
+      "type": "shape",
+      "name": "Avatar",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 1828.2,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "st4b-list-story-o",
+      "type": "text",
+      "name": "Initials",
+      "x": 64.8,
+      "y": 1847,
+      "w": 64.8,
+      "h": 27.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "NL"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 25.9,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-list-story-p",
+      "type": "text",
+      "name": "Agent",
+      "x": 151.2,
+      "y": 1842.24,
+      "w": 529.2,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nora Lindqvist · Keystone Realty"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-list-story-q",
+      "type": "text",
+      "name": "Phone",
+      "x": 669.6,
+      "y": 1842.24,
+      "w": 345.6,
+      "h": 29.51,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0110"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 28.1,
+      "weight": 800,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "realestate-05": {
+    "id": "realestate-05",
+    "mime": "image/webp",
+    "w": 960,
+    "h": 1280,
+    "url": "/templates/assets/realestate-05.webp",
+    "name": "realestate-05"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-list-story",
+   "locale": "en",
+   "tags": [
+    "topic:real-estate",
+    "story",
+    "listing",
+    "for sale"
+   ]
+  }
+ }
+}

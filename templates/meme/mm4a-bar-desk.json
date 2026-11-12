@@ -1,0 +1,125 @@
+{
+ "id": "mm4a-bar-desk",
+ "title": {
+  "en": "Work from home meme",
+  "bn": "ঘর থেকে কাজের মিম"
+ },
+ "category": "meme",
+ "size": {
+  "w": 1600,
+  "h": 900,
+  "presetId": "x-post"
+ },
+ "tags": [
+  "topic:humor",
+  "meme",
+  "funny",
+  "english",
+  "remote-work",
+  "topic:business"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "mm4a-bar-desk",
+  "name": "Work from home meme",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1600,
+   "h": 900,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post"
+  },
+  "pages": [
+   {
+    "id": "mm4a-bar-desk-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "mm4a-bar-desk-0",
+      "type": "text",
+      "name": "Caption",
+      "x": 45,
+      "y": 58.95,
+      "w": 1510,
+      "h": 62.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "My “home office” after one week of working from home:"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 41.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mm4a-bar-desk-1",
+      "type": "image",
+      "name": "Photo: workspace",
+      "asset": "workspace-01",
+      "x": 0,
+      "y": 180,
+      "w": 1600,
+      "h": 720,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 174,
+       "w": 1600,
+       "h": 720
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "workspace-01": {
+    "id": "workspace-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/workspace-01.webp",
+    "name": "workspace-01"
+   }
+  },
+  "meta": {
+   "templateId": "mm4a-bar-desk",
+   "locale": "en",
+   "tags": [
+    "topic:humor",
+    "meme",
+    "funny",
+    "english",
+    "remote-work",
+    "topic:business"
+   ]
+  }
+ }
+}

@@ -1,0 +1,471 @@
+{
+ "id": "vid-list-steps",
+ "title": {
+  "en": "How-to steps reel",
+  "bn": "ধাপে ধাপে নির্দেশনা রিল"
+ },
+ "category": "video",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "video-vertical"
+ },
+ "tags": [
+  "how-to",
+  "education",
+  "list",
+  "animated",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-list-steps",
+  "name": "How-to steps reel",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-vertical"
+  },
+  "pages": [
+   {
+    "id": "vid-list-steps-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f7f3ec"
+      },
+      {
+       "o": 1,
+       "c": "#efe7da"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vid-list-steps-0",
+      "type": "shape",
+      "name": "Top bar",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 86.4,
+      "w": 129.6,
+      "h": 12.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "radius": 6.48,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vid-list-steps-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 577.46,
+      "w": 907.2,
+      "h": 53.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "How to"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 35.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "vid-list-steps-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 657.86,
+      "w": 907.2,
+      "h": 209.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Repot a plant in four steps"
+       }
+      ],
+      "font": "poppins",
+      "size": 97.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "vid-list-steps-3",
+      "type": "shape",
+      "name": "Item 1 dot",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 941.805,
+      "w": 34.56,
+      "h": 34.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vid-list-steps-4",
+      "type": "text",
+      "name": "Item 1",
+      "x": 145.8,
+      "y": 921.81,
+      "w": 847.8,
+      "h": 74.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Water the plant a day before"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 49.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vid-list-steps-5",
+      "type": "shape",
+      "name": "Item 2 dot",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 1044.435,
+      "w": 34.56,
+      "h": 34.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "vid-list-steps-6",
+      "type": "text",
+      "name": "Item 2",
+      "x": 145.8,
+      "y": 1024.44,
+      "w": 847.8,
+      "h": 74.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Loosen the roots gently"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 49.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "vid-list-steps-7",
+      "type": "shape",
+      "name": "Item 3 dot",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 1147.065,
+      "w": 34.56,
+      "h": 34.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1220
+       }
+      }
+     },
+     {
+      "id": "vid-list-steps-8",
+      "type": "text",
+      "name": "Item 3",
+      "x": 145.8,
+      "y": 1127.07,
+      "w": 847.8,
+      "h": 74.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Add fresh soil to a bigger pot"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 49.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1220
+       }
+      }
+     },
+     {
+      "id": "vid-list-steps-9",
+      "type": "shape",
+      "name": "Item 4 dot",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 1249.705,
+      "w": 34.56,
+      "h": 34.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1480
+       }
+      }
+     },
+     {
+      "id": "vid-list-steps-a",
+      "type": "text",
+      "name": "Item 4",
+      "x": 145.8,
+      "y": 1229.71,
+      "w": 847.8,
+      "h": 74.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Water again and keep in shade"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 49.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1480
+       }
+      }
+     },
+     {
+      "id": "vid-list-steps-b",
+      "type": "text",
+      "name": "Note",
+      "x": 86.4,
+      "y": 1332.34,
+      "w": 907.2,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Follow for more plant care"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1940
+       }
+      }
+     },
+     {
+      "id": "vid-list-steps-c",
+      "type": "text",
+      "name": "Brand",
+      "x": 86.4,
+      "y": 1801.2,
+      "w": 907.2,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@leafandloam"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "durationMs": 6100
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-list-steps",
+   "locale": "en",
+   "tags": [
+    "how-to",
+    "education",
+    "list",
+    "animated",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,561 @@
+{
+ "id": "st4a-app-language",
+ "title": {
+  "en": "Language app story",
+  "bn": "ভাষা শেখার অ্যাপ স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:technology",
+  "tech",
+  "english",
+  "app",
+  "language",
+  "topic:education"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4a-app-language",
+  "name": "Language app story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4a-app-language-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fbbf24"
+      },
+      {
+       "o": 1,
+       "c": "#fccd54"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "st4a-app-language-0",
+      "type": "shape",
+      "name": "Blob",
+      "shape": "path",
+      "x": -108,
+      "y": 1056,
+      "w": 1296,
+      "h": 960,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff1a"
+      },
+      "d": "M1258.6 480C1256.8 597.8 1147.5 753.8 1022.8 828.2C898.1 902.6 662.2 952.8 510.4 926.6C358.6 900.4 174.7 776.1 112.2 671.1C49.6 566.2 66.8 397 135.1 297C203.4 197.1 372.3 100.7 522.1 71.5C671.9 42.2 911.2 53.5 1033.9 121.5C1156.7 189.6 1260.5 362.2 1258.6 480Z"
+     },
+     {
+      "id": "st4a-app-language-1",
+      "type": "shape",
+      "name": "Phone body",
+      "shape": "path",
+      "x": 154.04,
+      "y": 1058.88,
+      "w": 419.52,
+      "h": 839.04,
+      "rot": -8,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111318"
+      },
+      "d": "M360.8 0L376 2L390.2 7.9L402.3 17.2L411.7 29.4L417.5 43.5L419.5 58.7L419.5 780.3L417.5 795.5L411.7 809.7L402.3 821.8L390.2 831.2L376 837L360.8 839L58.7 839L43.5 837L29.4 831.2L17.2 821.8L7.9 809.7L2 795.5L0 780.3L0 58.7L2 43.5L7.9 29.4L17.2 17.2L29.4 7.9L43.5 2L58.7 0Z",
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 10.8,
+       "blur": 43.2
+      }
+     },
+     {
+      "id": "st4a-app-language-2",
+      "type": "shape",
+      "name": "Phone screen",
+      "shape": "rect",
+      "x": 175.02,
+      "y": 1081.95,
+      "w": 377.57,
+      "h": 792.89,
+      "rot": -8,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f4f5f8"
+      },
+      "radius": 41.952
+     },
+     {
+      "id": "st4a-app-language-3",
+      "type": "shape",
+      "name": "App header",
+      "shape": "rect",
+      "x": 175.02,
+      "y": 1081.95,
+      "w": 377.57,
+      "h": 253.73,
+      "rot": -8,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 160,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#fbbf24"
+        },
+        {
+         "o": 1,
+         "c": "#b2a0a3"
+        }
+       ]
+      },
+      "radius": 41.952
+     },
+     {
+      "id": "st4a-app-language-4",
+      "type": "shape",
+      "name": "App row",
+      "shape": "rect",
+      "x": 212.77,
+      "y": 1399.11,
+      "w": 302.05,
+      "h": 71.36,
+      "rot": -8,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf2429"
+      },
+      "radius": 15.857856
+     },
+     {
+      "id": "st4a-app-language-5",
+      "type": "shape",
+      "name": "App row",
+      "shape": "rect",
+      "x": 212.77,
+      "y": 1502.19,
+      "w": 302.05,
+      "h": 71.36,
+      "rot": -8,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9ecf3"
+      },
+      "radius": 15.857856
+     },
+     {
+      "id": "st4a-app-language-6",
+      "type": "shape",
+      "name": "App row",
+      "shape": "rect",
+      "x": 212.77,
+      "y": 1605.26,
+      "w": 302.05,
+      "h": 71.36,
+      "rot": -8,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf2429"
+      },
+      "radius": 15.857856
+     },
+     {
+      "id": "st4a-app-language-7",
+      "type": "shape",
+      "name": "App row",
+      "shape": "rect",
+      "x": 212.77,
+      "y": 1708.34,
+      "w": 302.05,
+      "h": 71.36,
+      "rot": -8,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9ecf3"
+      },
+      "radius": 15.857856
+     },
+     {
+      "id": "st4a-app-language-8",
+      "type": "shape",
+      "name": "Phone body",
+      "shape": "path",
+      "x": 506.44,
+      "y": 1109.22,
+      "w": 419.52,
+      "h": 839.04,
+      "rot": 6,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111318"
+      },
+      "d": "M360.8 0L376 2L390.2 7.9L402.3 17.2L411.7 29.4L417.5 43.5L419.5 58.7L419.5 780.3L417.5 795.5L411.7 809.7L402.3 821.8L390.2 831.2L376 837L360.8 839L58.7 839L43.5 837L29.4 831.2L17.2 821.8L7.9 809.7L2 795.5L0 780.3L0 58.7L2 43.5L7.9 29.4L17.2 17.2L29.4 7.9L43.5 2L58.7 0Z",
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 10.8,
+       "blur": 43.2
+      }
+     },
+     {
+      "id": "st4a-app-language-9",
+      "type": "shape",
+      "name": "Phone screen",
+      "shape": "rect",
+      "x": 527.41,
+      "y": 1132.3,
+      "w": 377.57,
+      "h": 792.89,
+      "rot": 6,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 41.952
+     },
+     {
+      "id": "st4a-app-language-a",
+      "type": "shape",
+      "name": "App header",
+      "shape": "rect",
+      "x": 527.41,
+      "y": 1132.3,
+      "w": 377.57,
+      "h": 253.73,
+      "rot": 6,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 160,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#fbbf24"
+        },
+        {
+         "o": 1,
+         "c": "#b2a0a3"
+        }
+       ]
+      },
+      "radius": 41.952
+     },
+     {
+      "id": "st4a-app-language-b",
+      "type": "shape",
+      "name": "App row",
+      "shape": "rect",
+      "x": 565.17,
+      "y": 1449.45,
+      "w": 302.05,
+      "h": 71.36,
+      "rot": 6,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf2429"
+      },
+      "radius": 15.857856
+     },
+     {
+      "id": "st4a-app-language-c",
+      "type": "shape",
+      "name": "App row",
+      "shape": "rect",
+      "x": 565.17,
+      "y": 1552.53,
+      "w": 302.05,
+      "h": 71.36,
+      "rot": 6,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9ecf3"
+      },
+      "radius": 15.857856
+     },
+     {
+      "id": "st4a-app-language-d",
+      "type": "shape",
+      "name": "App row",
+      "shape": "rect",
+      "x": 565.17,
+      "y": 1655.61,
+      "w": 302.05,
+      "h": 71.36,
+      "rot": 6,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf2429"
+      },
+      "radius": 15.857856
+     },
+     {
+      "id": "st4a-app-language-e",
+      "type": "shape",
+      "name": "App row",
+      "shape": "rect",
+      "x": 565.17,
+      "y": 1758.68,
+      "w": 302.05,
+      "h": 71.36,
+      "rot": 6,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9ecf3"
+      },
+      "radius": 15.857856
+     },
+     {
+      "id": "st4a-app-language-g",
+      "type": "shape",
+      "name": "Kicker shape",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 70.2,
+      "w": 406.92,
+      "h": 79.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "radius": 39.5112
+     },
+     {
+      "id": "st4a-app-language-f",
+      "type": "text",
+      "name": "Kicker",
+      "x": 98.66016,
+      "y": 86.01,
+      "w": 350,
+      "h": 47.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Learn on the go"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-app-language-h",
+      "type": "text",
+      "name": "Headline",
+      "x": 70.2,
+      "y": 170.82,
+      "w": 939.6,
+      "h": 341.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Five minutes a day. "
+       },
+       {
+        "text": "A new language a year.",
+        "fill": "#818cf8"
+       }
+      ],
+      "font": "poppins",
+      "size": 105.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-app-language-i",
+      "type": "text",
+      "name": "Subheading",
+      "x": 70.2,
+      "y": 540.4,
+      "w": 939.6,
+      "h": 126.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bite-size lessons, real conversations and streaks that keep you going."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-app-language-k",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 699.4,
+      "w": 382.92,
+      "h": 79.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "radius": 39.5112
+     },
+     {
+      "id": "st4a-app-language-j",
+      "type": "text",
+      "name": "Call to action",
+      "x": 98.66016,
+      "y": 715.21,
+      "w": 326,
+      "h": 47.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Start learning"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-app-language-l",
+      "type": "shape",
+      "name": "Stars",
+      "shape": "path",
+      "x": 70.2,
+      "y": 810.82,
+      "w": 216,
+      "h": 36.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "d": "M18.4 0L23.2 11.7L35.8 12.7L26.2 20.9L29.2 33.2L18.4 26.6L7.6 33.2L10.5 20.9L0.9 12.7L13.5 11.7ZM61.6 0L66.4 11.7L79 12.7L69.4 20.9L72.4 33.2L61.6 26.6L50.8 33.2L53.7 20.9L44.1 12.7L56.7 11.7ZM104.8 0L109.6 11.7L122.2 12.7L112.6 20.9L115.6 33.2L104.8 26.6L94 33.2L96.9 20.9L87.3 12.7L99.9 11.7ZM148 0L152.8 11.7L165.4 12.7L155.8 20.9L158.8 33.2L148 26.6L137.2 33.2L140.1 20.9L130.5 12.7L143.1 11.7ZM191.2 0L196 11.7L208.6 12.7L199 20.9L202 33.2L191.2 26.6L180.4 33.2L183.3 20.9L173.7 12.7L186.3 11.7Z"
+     },
+     {
+      "id": "st4a-app-language-m",
+      "type": "text",
+      "name": "Rating",
+      "x": 307.8,
+      "y": 810.82,
+      "w": 702,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4.7 · 50k reviews"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "st4a-app-language",
+   "locale": "en",
+   "tags": [
+    "topic:technology",
+    "tech",
+    "english",
+    "app",
+    "language",
+    "topic:education"
+   ]
+  }
+ }
+}

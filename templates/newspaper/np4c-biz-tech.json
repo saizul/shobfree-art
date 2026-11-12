@@ -1,0 +1,1791 @@
+{
+ "id": "np4c-biz-tech",
+ "title": {
+  "en": "Technology business newspaper"
+ },
+ "category": "newspaper",
+ "size": {
+  "w": 3300,
+  "h": 5100,
+  "presetId": "newspaper"
+ },
+ "tags": [
+  "newspaper",
+  "front-page",
+  "print",
+  "fictional-news",
+  "editorial",
+  "topic:news",
+  "topic:technology",
+  "tech-news",
+  "startups",
+  "innovation",
+  "business-newspaper",
+  "navy",
+  "dark",
+  "tech",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-mono",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "np4c-biz-tech",
+  "name": "Technology business newspaper",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3300,
+   "h": 5100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "newspaper"
+  },
+  "pages": [
+   {
+    "id": "np4c-biz-tech-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fbeee4"
+    },
+    "objects": [
+     {
+      "id": "np4c-biz-tech-0",
+      "type": "text",
+      "name": "Nameplate",
+      "x": 165,
+      "y": 132,
+      "w": 2079,
+      "h": 302.94,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tech Ledger"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 297,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1",
+      "type": "text",
+      "name": "Date",
+      "x": 2244,
+      "y": 223.58,
+      "w": 891,
+      "h": 57.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Monday 15 February 2027"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 46.2,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-2",
+      "type": "text",
+      "name": "Price",
+      "x": 2244,
+      "y": 301.13,
+      "w": 891,
+      "h": 69.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$3.00"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 46.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-3",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 165,
+      "y": 511.5,
+      "w": 2970,
+      "h": 9.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-4",
+      "type": "text",
+      "name": "Market",
+      "x": 184.8,
+      "y": 547.8,
+      "w": 554.4,
+      "h": 45.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tech index"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.3,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-5",
+      "type": "text",
+      "name": "Market value",
+      "x": 184.8,
+      "y": 607.2,
+      "w": 326.7,
+      "h": 53.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2,431"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 52.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-6",
+      "type": "text",
+      "name": "Market change",
+      "x": 462,
+      "y": 613.8,
+      "w": 270.6,
+      "h": 61.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "▲ +1.8%"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 41.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0a6b36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-7",
+      "type": "text",
+      "name": "Market",
+      "x": 778.8,
+      "y": 547.8,
+      "w": 554.4,
+      "h": 45.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Chips"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.3,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-8",
+      "type": "text",
+      "name": "Market value",
+      "x": 778.8,
+      "y": 607.2,
+      "w": 326.7,
+      "h": 53.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "918"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 52.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-9",
+      "type": "text",
+      "name": "Market change",
+      "x": 1056,
+      "y": 613.8,
+      "w": 270.6,
+      "h": 61.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "▲ +3.1%"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 41.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0a6b36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-a",
+      "type": "shape",
+      "name": "Market rule",
+      "shape": "rect",
+      "x": 759,
+      "y": 547.8,
+      "w": 1.98,
+      "h": 125.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14104d"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-b",
+      "type": "text",
+      "name": "Market",
+      "x": 1372.8,
+      "y": 547.8,
+      "w": 554.4,
+      "h": 45.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cloud"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.3,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-c",
+      "type": "text",
+      "name": "Market value",
+      "x": 1372.8,
+      "y": 607.2,
+      "w": 326.7,
+      "h": 53.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1,544"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 52.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-d",
+      "type": "text",
+      "name": "Market change",
+      "x": 1650,
+      "y": 613.8,
+      "w": 270.6,
+      "h": 61.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "▲ +0.9%"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 41.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0a6b36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-e",
+      "type": "shape",
+      "name": "Market rule",
+      "shape": "rect",
+      "x": 1353,
+      "y": 547.8,
+      "w": 1.98,
+      "h": 125.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14104d"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-f",
+      "type": "text",
+      "name": "Market",
+      "x": 1966.8,
+      "y": 547.8,
+      "w": 554.4,
+      "h": 45.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Games"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.3,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-g",
+      "type": "text",
+      "name": "Market value",
+      "x": 1966.8,
+      "y": 607.2,
+      "w": 326.7,
+      "h": 53.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "402"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 52.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-h",
+      "type": "text",
+      "name": "Market change",
+      "x": 2244,
+      "y": 613.8,
+      "w": 270.6,
+      "h": 61.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "▼ −0.7%"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 41.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a61b1b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-i",
+      "type": "shape",
+      "name": "Market rule",
+      "shape": "rect",
+      "x": 1947,
+      "y": 547.8,
+      "w": 1.98,
+      "h": 125.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14104d"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-j",
+      "type": "text",
+      "name": "Market",
+      "x": 2560.8,
+      "y": 547.8,
+      "w": 554.4,
+      "h": 45.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Robotics"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.3,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-k",
+      "type": "text",
+      "name": "Market value",
+      "x": 2560.8,
+      "y": 607.2,
+      "w": 326.7,
+      "h": 53.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "611"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 52.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-l",
+      "type": "text",
+      "name": "Market change",
+      "x": 2838,
+      "y": 613.8,
+      "w": 270.6,
+      "h": 61.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "▲ +0.5%"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 41.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0a6b36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-m",
+      "type": "shape",
+      "name": "Market rule",
+      "shape": "rect",
+      "x": 2541,
+      "y": 547.8,
+      "w": 1.98,
+      "h": 125.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14104d"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-n",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 165,
+      "y": 709.5,
+      "w": 2970,
+      "h": 3.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-o",
+      "type": "text",
+      "name": "Lead headline",
+      "x": 165,
+      "y": 792,
+      "w": 1960.2,
+      "h": 565.49,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverton’s innovation hub fills its last empty desk"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 184.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-p",
+      "type": "text",
+      "name": "Standfirst",
+      "x": 165,
+      "y": 1390.49,
+      "w": 1960.2,
+      "h": 198,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Eighty young companies now share the converted dockside warehouse"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 66,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-q",
+      "type": "image",
+      "name": "Photo: tech",
+      "asset": "tech-06",
+      "x": 165,
+      "y": 1641.29,
+      "w": 1960.2,
+      "h": 1386,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 45,
+       "y": 0,
+       "w": 1510,
+       "h": 1068
+      },
+      "filters": {
+       "saturation": -0.3
+      }
+     },
+     {
+      "id": "np4c-biz-tech-r",
+      "type": "text",
+      "name": "Caption",
+      "x": 165,
+      "y": 3047.09,
+      "w": 1960.2,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Engineers at the Riverton Innovation Hub. (Sample photo)"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 34.7,
+      "weight": 400,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-s",
+      "type": "text",
+      "name": "Article text",
+      "x": 165,
+      "y": 3145.34,
+      "w": 618.2,
+      "h": 365.51,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Five years after it opened in a disused warehouse on Dock Road, the Riverton Innovation Hub has no empty desks left. Eighty companies, from analytics start-ups"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-t",
+      "type": "text",
+      "name": "Article text",
+      "x": 836,
+      "y": 3145.34,
+      "w": 618.2,
+      "h": 365.51,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "to a robot lawnmower maker, now work under one roof.\nThe hub offers cheap space, shared equipment and weekly talks from experienced founders. Its managers"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-u",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 809.6,
+      "y": 3145.34,
+      "w": 2.15,
+      "h": 832.66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14104d"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-v",
+      "type": "text",
+      "name": "Article text",
+      "x": 1507,
+      "y": 3145.34,
+      "w": 618.2,
+      "h": 365.51,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "say the mix of companies is its biggest strength.\nA second building is planned across the road, with labs for hardware and food-tech companies."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-w",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 1480.6,
+      "y": 3145.34,
+      "w": 2.15,
+      "h": 832.66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14104d"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-x",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 2164.8,
+      "y": 792,
+      "w": 2.64,
+      "h": 4143,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a141066"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-y",
+      "type": "text",
+      "name": "Chart title",
+      "x": 2204.4,
+      "y": 792,
+      "w": 930.6,
+      "h": 53.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Start-ups founded per year"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 52.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#217193"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-z",
+      "type": "text",
+      "name": "Chart label",
+      "x": 2204.4,
+      "y": 891,
+      "w": 558.36,
+      "h": 54.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2023"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-10",
+      "type": "text",
+      "name": "Chart value",
+      "x": 2762.76,
+      "y": 891,
+      "w": 372.24,
+      "h": 37.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 36.3,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-11",
+      "type": "shape",
+      "name": "Bar track",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 953.7,
+      "w": 930.6,
+      "h": 29.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14101a"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-12",
+      "type": "shape",
+      "name": "Bar",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 953.7,
+      "w": 322.13,
+      "h": 29.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-13",
+      "type": "text",
+      "name": "Chart label",
+      "x": 2204.4,
+      "y": 1036.2,
+      "w": 558.36,
+      "h": 54.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2024"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-14",
+      "type": "text",
+      "name": "Chart value",
+      "x": 2762.76,
+      "y": 1036.2,
+      "w": 372.24,
+      "h": 37.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 36.3,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-15",
+      "type": "shape",
+      "name": "Bar track",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 1098.9,
+      "w": 930.6,
+      "h": 29.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14101a"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-16",
+      "type": "shape",
+      "name": "Bar",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 1098.9,
+      "w": 501.09,
+      "h": 29.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-17",
+      "type": "text",
+      "name": "Chart label",
+      "x": 2204.4,
+      "y": 1181.4,
+      "w": 558.36,
+      "h": 54.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2025"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-18",
+      "type": "text",
+      "name": "Chart value",
+      "x": 2762.76,
+      "y": 1181.4,
+      "w": 372.24,
+      "h": 37.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "21"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 36.3,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-19",
+      "type": "shape",
+      "name": "Bar track",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 1244.1,
+      "w": 930.6,
+      "h": 29.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14101a"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-1a",
+      "type": "shape",
+      "name": "Bar",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 1244.1,
+      "w": 751.64,
+      "h": 29.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-1b",
+      "type": "text",
+      "name": "Chart label",
+      "x": 2204.4,
+      "y": 1326.6,
+      "w": 558.36,
+      "h": 54.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2026"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1c",
+      "type": "text",
+      "name": "Chart value",
+      "x": 2762.76,
+      "y": 1326.6,
+      "w": 372.24,
+      "h": 37.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "26"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 36.3,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1d",
+      "type": "shape",
+      "name": "Bar track",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 1389.3,
+      "w": 930.6,
+      "h": 29.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a14101a"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-1e",
+      "type": "shape",
+      "name": "Bar",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 1389.3,
+      "w": 930.6,
+      "h": 29.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-1f",
+      "type": "text",
+      "name": "Chart note",
+      "x": 2204.4,
+      "y": 1471.8,
+      "w": 930.6,
+      "h": 49.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sample data"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 33,
+      "weight": 400,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b3f36"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1g",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 1584,
+      "w": 930.6,
+      "h": 3.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-1h",
+      "type": "text",
+      "name": "Section",
+      "x": 2204.4,
+      "y": 1636.8,
+      "w": 930.6,
+      "h": 45.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "FUNDING"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.5,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#217193"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1i",
+      "type": "text",
+      "name": "Headline",
+      "x": 2204.4,
+      "y": 1699.59,
+      "w": 930.6,
+      "h": 148.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Notewell passes 200,000 users"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 72.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1j",
+      "type": "text",
+      "name": "Article text",
+      "x": 2204.4,
+      "y": 1873.43,
+      "w": 930.6,
+      "h": 60.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The note-taking app plans a team version."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1k",
+      "type": "shape",
+      "name": "Story rule",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 1987.15,
+      "w": 930.6,
+      "h": 3.3,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a141066"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-1l",
+      "type": "text",
+      "name": "Section",
+      "x": 2204.4,
+      "y": 2039.95,
+      "w": 930.6,
+      "h": 45.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "HARDWARE"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.5,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#217193"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1m",
+      "type": "text",
+      "name": "Headline",
+      "x": 2204.4,
+      "y": 2102.74,
+      "w": 930.6,
+      "h": 148.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Robot mower trial in city parks"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 72.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1n",
+      "type": "text",
+      "name": "Article text",
+      "x": 2204.4,
+      "y": 2276.58,
+      "w": 930.6,
+      "h": 60.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Quiet, electric and slow, say park staff."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1o",
+      "type": "shape",
+      "name": "Story rule",
+      "shape": "rect",
+      "x": 2204.4,
+      "y": 2390.3,
+      "w": 930.6,
+      "h": 3.3,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a141066"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-1p",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 165,
+      "y": 3997.8,
+      "w": 1960.2,
+      "h": 9.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      }
+     },
+     {
+      "id": "np4c-biz-tech-1q",
+      "type": "text",
+      "name": "Section",
+      "x": 165,
+      "y": 4044,
+      "w": 953.7,
+      "h": 45.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SKILLS"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.5,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#217193"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1r",
+      "type": "text",
+      "name": "Headline",
+      "x": 165,
+      "y": 4106.79,
+      "w": 953.7,
+      "h": 148.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free coding classes for adults"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 72.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1s",
+      "type": "text",
+      "name": "Article text",
+      "x": 165,
+      "y": 4280.63,
+      "w": 446.82,
+      "h": 60.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Library runs evening"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1t",
+      "type": "text",
+      "name": "Article text",
+      "x": 671.88,
+      "y": 4280.63,
+      "w": 446.82,
+      "h": 60.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "courses from March."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1u",
+      "type": "text",
+      "name": "Section",
+      "x": 1171.5,
+      "y": 4044,
+      "w": 953.7,
+      "h": 45.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SECURITY"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.5,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#217193"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1v",
+      "type": "text",
+      "name": "Headline",
+      "x": 1171.5,
+      "y": 4106.79,
+      "w": 953.7,
+      "h": 74.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Phishing reports rise"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 72.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1w",
+      "type": "text",
+      "name": "Article text",
+      "x": 1171.5,
+      "y": 4206.58,
+      "w": 446.82,
+      "h": 121.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Experts urge two-step sign-in"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1x",
+      "type": "text",
+      "name": "Article text",
+      "x": 1678.38,
+      "y": 4206.58,
+      "w": 446.82,
+      "h": 60.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "for all accounts."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1410"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-biz-tech-1y",
+      "type": "text",
+      "name": "Pull quote",
+      "x": 2204.4,
+      "y": 4024.2,
+      "w": 930.6,
+      "h": 171.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "“Put eighty curious teams in one building and ideas start to collide.”\n— Hub manager (fictional)"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 56.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#217193"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "tech-06": {
+    "id": "tech-06",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1068,
+    "url": "/templates/assets/tech-06.webp",
+    "name": "tech-06"
+   }
+  },
+  "meta": {
+   "templateId": "np4c-biz-tech",
+   "locale": "en",
+   "tags": [
+    "newspaper",
+    "front-page",
+    "print",
+    "fictional-news",
+    "editorial",
+    "topic:news",
+    "topic:technology",
+    "tech-news",
+    "startups",
+    "innovation",
+    "business-newspaper",
+    "navy",
+    "dark",
+    "tech",
+    "english"
+   ]
+  }
+ }
+}

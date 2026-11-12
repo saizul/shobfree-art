@@ -1,0 +1,464 @@
+{
+ "id": "id4h-staff-office",
+ "title": {
+  "en": "Staff ID card (front and back)"
+ },
+ "category": "id-card",
+ "size": {
+  "w": 638,
+  "h": 1016,
+  "presetId": "id-card"
+ },
+ "tags": [
+  "topic:business",
+  "staff id card",
+  "employee badge",
+  "company id",
+  "photo id",
+  "two-sided",
+  "id card",
+  "badge",
+  "name badge",
+  "lanyard",
+  "teal",
+  "aqua",
+  "modern",
+  "minimal",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 2,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "id4h-staff-office",
+  "name": "Staff ID card (front and back)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 638,
+   "h": 1016,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "id-card"
+  },
+  "pages": [
+   {
+    "id": "id4h-staff-office-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "id4h-staff-office-0",
+      "type": "shape",
+      "name": "Header slant",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 638,
+      "h": 426.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "d": "M0 0L638 0L638 304.8L0 426.7Z"
+     },
+     {
+      "id": "id4h-staff-office-1",
+      "type": "shape",
+      "name": "Logo shape",
+      "shape": "ellipse",
+      "x": 24.8,
+      "y": 24.8,
+      "w": 55.8,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "id4h-staff-office-2",
+      "type": "icon",
+      "name": "Logo icon",
+      "icon": "lucide:building",
+      "x": 38.19,
+      "y": 38.19,
+      "w": 29.02,
+      "h": 29.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "id4h-staff-office-3",
+      "type": "text",
+      "name": "Company",
+      "x": 93,
+      "y": 27.9,
+      "w": 520.2,
+      "h": 32.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Northwind Analytics"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id4h-staff-office-4",
+      "type": "shape",
+      "name": "Photo ring",
+      "shape": "ellipse",
+      "x": 164.51,
+      "y": 231.59,
+      "w": 308.98,
+      "h": 308.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "id4h-staff-office-5",
+      "type": "shape",
+      "name": "Photo placeholder",
+      "shape": "rect",
+      "x": 172.26,
+      "y": 239.34,
+      "w": 293.48,
+      "h": 293.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 160,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#bfe0da"
+        },
+        {
+         "o": 1,
+         "c": "#e1b886"
+        }
+       ]
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "id4h-staff-office-6",
+      "type": "shape",
+      "name": "Photo placeholder art",
+      "shape": "path",
+      "x": 172.26,
+      "y": 239.34,
+      "w": 293.48,
+      "h": 293.48,
+      "rot": 0,
+      "opacity": 0.22,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "d": "M124.4 123.3H169Q176.1 123.3 176.1 130.3V163.2Q176.1 170.2 169 170.2H124.4Q117.4 170.2 117.4 163.2V130.3Q117.4 123.3 124.4 123.3ZM125.7 127.4Q121.5 127.4 121.5 131.6V161.9Q121.5 166.1 125.7 166.1H167.8Q172 166.1 172 161.9V131.6Q172 127.4 167.8 127.4ZM153.2 138.3a5.3 5.3 0 1 0 10.6 0a5.3 5.3 0 1 0 -10.6 0ZM121.5 161.8L138.5 146.7L151.4 156.1L159.7 150.5L172 160.8L172 166.1L121.5 166.1Z",
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "id4h-staff-office-7",
+      "type": "text",
+      "name": "Name",
+      "x": 18.6,
+      "y": 636.01,
+      "w": 600.8,
+      "h": 48.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Laura Bennett"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 46.5,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id4h-staff-office-8",
+      "type": "text",
+      "name": "Job title",
+      "x": 18.6,
+      "y": 687.39,
+      "w": 600.8,
+      "h": 48.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Operations Director"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id4h-staff-office-9",
+      "type": "text",
+      "name": "ID number",
+      "x": 18.6,
+      "y": 742.67,
+      "w": 600.8,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ID NW-00412"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id4h-staff-office-a",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 31,
+      "y": 894.08,
+      "w": 576,
+      "h": 71.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "d": "M0 0L10.4 0L10.4 71.1L0 71.1ZM27.8 0L48 0L48 71.1L27.8 71.1ZM62.8 0L68.5 0L68.5 71.1L62.8 71.1ZM86.7 0L106.9 0L106.9 71.1L86.7 71.1ZM120.2 0L130.6 0L130.6 71.1L120.2 71.1ZM148.2 0L158.6 0L158.6 71.1L148.2 71.1ZM176 0L186.4 0L186.4 71.1L176 71.1ZM199.6 0L209.9 0L209.9 71.1L199.6 71.1ZM217.6 0L228 0L228 71.1L217.6 71.1ZM245.2 0L255.6 0L255.6 71.1L245.2 71.1ZM269.9 0L275.7 0L275.7 71.1L269.9 71.1ZM293.1 0L303.5 0L303.5 71.1L293.1 71.1ZM315.6 0L326 0L326 71.1L315.6 71.1ZM338.5 0L358.7 0L358.7 71.1L338.5 71.1ZM372.2 0L392.4 0L392.4 71.1L372.2 71.1ZM399.4 0L409.8 0L409.8 71.1L399.4 71.1ZM421.4 0L427.1 0L427.1 71.1L421.4 71.1ZM441 0L446.8 0L446.8 71.1L441 71.1ZM458.5 0L478.7 0L478.7 71.1L458.5 71.1ZM491.9 0L502.3 0L502.3 71.1L491.9 71.1ZM513.8 0L524.1 0L524.1 71.1L513.8 71.1ZM537.6 0L547.9 0L547.9 71.1L537.6 71.1ZM564 0L569.7 0L569.7 71.1L564 71.1Z"
+     }
+    ],
+    "name": "Front"
+   },
+   {
+    "id": "id4h-staff-office-p2",
+    "name": "Back",
+    "bg": {
+     "t": "solid",
+     "c": "#ebf3f3"
+    },
+    "objects": [
+     {
+      "id": "id4h-staff-office-b",
+      "type": "shape",
+      "name": "Top stripe",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 638,
+      "h": 18.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "id4h-staff-office-c",
+      "type": "text",
+      "name": "Return label",
+      "x": 31,
+      "y": 62,
+      "w": 576,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "If found, please return to"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id4h-staff-office-d",
+      "type": "text",
+      "name": "Return address",
+      "x": 31,
+      "y": 142.6,
+      "w": 576,
+      "h": 125.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Northwind Analytics\n18 Market Square, Portview\n+1 555 0120"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id4h-staff-office-e",
+      "type": "text",
+      "name": "Terms",
+      "x": 31,
+      "y": 558.8,
+      "w": 576,
+      "h": 139.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "This card remains the property of the company and must be shown on request."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id4h-staff-office-f",
+      "type": "text",
+      "name": "Valid until",
+      "x": 31,
+      "y": 923,
+      "w": 576,
+      "h": 32.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Valid until Dec 2028"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "id4h-staff-office",
+   "locale": "en",
+   "tags": [
+    "topic:business",
+    "staff id card",
+    "employee badge",
+    "company id",
+    "photo id",
+    "two-sided",
+    "id card",
+    "badge",
+    "name badge",
+    "lanyard",
+    "teal",
+    "aqua",
+    "modern",
+    "minimal",
+    "english"
+   ]
+  }
+ }
+}

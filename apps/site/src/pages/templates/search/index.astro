@@ -1,0 +1,36 @@
+---
+/**
+ * Static template search page: /templates/search/?q=<words>&p=<page> (noindex,follow). Filtering happens in the browser
+ * (/site-js/search-core.js + search.js over /site-data/templates.json). Without JS it shows popular templates.
+ */
+import SiteLayout from '../../../layouts/SiteLayout.astro';
+import TemplateCard from '../../../components/TemplateCard.astro';
+import { allTemplates } from '../../../lib/gallery';
+const all = allTemplates();
+const popular = all.slice(0, 30);
+---
+<SiteLayout lang="en" title="Search templates | ShobFree Art" description={`Search ${all.length.toLocaleString('en-US')} free, editable design templates by word, format or theme.`} noindex robots="noindex,follow" crumbs={[{ name: 'Templates', path: '/templates/' }, { name: 'Search', path: '/templates/search/' }]} ogImage={false}>
+  <Fragment slot="head">
+    <script is:inline src="/site-js/tpl.js" defer></script>
+    <script is:inline src="/site-js/search-core.js" defer></script>
+    <script is:inline src="/site-js/search.js" defer></script>
+  </Fragment>
+  <section class="ghero">
+    <div class="ghero__bg" aria-hidden="true"></div>
+    <div class="wrap">
+      <p class="eyebrow">Templates · search</p>
+      <h1 data-search-head>Search templates</h1>
+      <form class="gsearch gsearch--big" action="/templates/search/" method="get" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="M20 20l-4.2-4.2" /></svg>
+        <label class="sr" for="search-q">Search all templates</label>
+        <input id="search-q" name="q" type="search" placeholder="Try “birthday”, “cv”, “eid” or “sale”" autocomplete="off" enterkeyhint="search" autofocus />
+      </form>
+    </div>
+  </section>
+  <section class="gallery wrap" aria-label="Search results" data-search-page>
+    <div data-search-out>
+      <p class="gallery__count">Popular templates</p>
+      <div class="tgrid">{popular.map((m, i) => <TemplateCard lang="en" t={m} eager={i < 6} plain />)}</div>
+    </div>
+  </section>
+</SiteLayout>

@@ -1,0 +1,357 @@
+{
+ "id": "fb4b-countdown-tax",
+ "title": {
+  "en": "Tax deadline countdown post",
+  "bn": "ট্যাক্স ডেডলাইন পোস্ট"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "fb-portrait"
+ },
+ "tags": [
+  "topic:finance",
+  "tax",
+  "deadline",
+  "reminder"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-mono",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb4b-countdown-tax",
+  "name": "Tax deadline countdown post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-portrait"
+  },
+  "pages": [
+   {
+    "id": "fb4b-countdown-tax-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#7f1d1d"
+    },
+    "objects": [
+     {
+      "id": "fb4b-countdown-tax-0",
+      "type": "image",
+      "name": "Photo: workspace",
+      "asset": "workspace-07",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 607.5,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 151,
+       "w": 1600,
+       "h": 900
+      }
+     },
+     {
+      "id": "fb4b-countdown-tax-a",
+      "type": "shape",
+      "name": "Count ring",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 716.85,
+      "w": 270,
+      "h": 270,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#fbbf24",
+       "w": 13.5
+      }
+     },
+     {
+      "id": "fb4b-countdown-tax-b",
+      "type": "shape",
+      "name": "Count arc",
+      "shape": "path",
+      "x": 64.8,
+      "y": 716.85,
+      "w": 270,
+      "h": 270,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "d": "M135 0A135 135 0 1 1 6.6 176.7L19.4 172.5A121.5 121.5 0 1 0 135 13.5Z"
+     },
+     {
+      "id": "fb4b-countdown-tax-c",
+      "type": "text",
+      "name": "Days",
+      "x": 64.8,
+      "y": 770.85,
+      "w": 270,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 129.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-tax-d",
+      "type": "text",
+      "name": "Days label",
+      "x": 367.2,
+      "y": 833.14,
+      "w": 648,
+      "h": 37.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "days left"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-tax-e",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 661.5,
+      "w": 950.4,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Reminder"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-tax-f",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 1017.31,
+      "w": 950.4,
+      "h": 66.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tax return deadline"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 65,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-tax-g",
+      "type": "text",
+      "name": "Date",
+      "x": 64.8,
+      "y": 1103.05,
+      "w": 950.4,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "File by 31 January to avoid a late penalty"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 29.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-tax-i",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1179.25,
+      "w": 381.6,
+      "h": 60.75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "radius": 30.375
+     },
+     {
+      "id": "fb4b-countdown-tax-h",
+      "type": "text",
+      "name": "Call to action",
+      "x": 89.10000000000001,
+      "y": 1192.75,
+      "w": 333,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book an accountant"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-tax-j",
+      "type": "text",
+      "name": "Brand",
+      "x": 102.38,
+      "y": 1274.4,
+      "w": 372,
+      "h": 32.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ledgerwood Accounting"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 25.9,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-tax-k",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 1278.93,
+      "w": 23.33,
+      "h": 23.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "workspace-07": {
+    "id": "workspace-07",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1202,
+    "url": "/templates/assets/workspace-07.webp",
+    "name": "workspace-07"
+   }
+  },
+  "meta": {
+   "templateId": "fb4b-countdown-tax",
+   "locale": "en",
+   "tags": [
+    "topic:finance",
+    "tax",
+    "deadline",
+    "reminder"
+   ]
+  }
+ }
+}

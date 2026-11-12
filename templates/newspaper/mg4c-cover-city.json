@@ -1,0 +1,652 @@
+{
+ "id": "mg4c-cover-city",
+ "title": {
+  "en": "City culture magazine cover"
+ },
+ "category": "newspaper",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "magazine",
+  "magazine-cover",
+  "cover",
+  "print",
+  "a4",
+  "topic:music",
+  "topic:lifestyle",
+  "topic:news",
+  "city-magazine",
+  "culture",
+  "events-guide",
+  "purple",
+  "dark",
+  "bold",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton",
+  "roboto"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "mg4c-cover-city",
+  "name": "City culture magazine cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "mg4c-cover-city-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1a1a1a"
+    },
+    "objects": [
+     {
+      "id": "mg4c-cover-city-0",
+      "type": "image",
+      "name": "Photo: night",
+      "asset": "night-02",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 3508,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 234,
+       "y": 0,
+       "w": 1131,
+       "h": 1600
+      }
+     },
+     {
+      "id": "mg4c-cover-city-1",
+      "type": "shape",
+      "name": "Top shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 1052.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000099"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      }
+     },
+     {
+      "id": "mg4c-cover-city-2",
+      "type": "shape",
+      "name": "Side shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1537.6,
+      "h": 3508,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#000000db"
+        },
+        {
+         "o": 0.6,
+         "c": "#000000b8"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      }
+     },
+     {
+      "id": "mg4c-cover-city-3",
+      "type": "shape",
+      "name": "Bottom shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 2034.64,
+      "w": 2480,
+      "h": 1473.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.5,
+         "c": "#000000b3"
+        },
+        {
+         "o": 1,
+         "c": "#000000e0"
+        }
+       ]
+      }
+     },
+     {
+      "id": "mg4c-cover-city-4",
+      "type": "text",
+      "name": "Masthead",
+      "x": 148.8,
+      "y": 99.2,
+      "w": 2182.4,
+      "h": 518.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "METRO"
+       }
+      ],
+      "font": "anton",
+      "size": 545.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-city-5",
+      "type": "text",
+      "name": "Issue line",
+      "x": 148.8,
+      "y": 632.4,
+      "w": 2182.4,
+      "h": 57.57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverton   October 2027   Free"
+       }
+      ],
+      "font": "roboto",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-city-6",
+      "type": "shape",
+      "name": "Cover line mark",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 786.16,
+      "w": 148.8,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#818cf8"
+      }
+     },
+     {
+      "id": "mg4c-cover-city-7",
+      "type": "text",
+      "name": "Cover line",
+      "x": 148.8,
+      "y": 815.92,
+      "w": 1041.6,
+      "h": 87.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Music"
+       }
+      ],
+      "font": "anton",
+      "size": 87.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-city-8",
+      "type": "text",
+      "name": "Cover line detail",
+      "x": 148.8,
+      "y": 913.14,
+      "w": 992,
+      "h": 64.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ten gigs this month"
+       }
+      ],
+      "font": "roboto",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-city-9",
+      "type": "shape",
+      "name": "Cover line mark",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1032.37,
+      "w": 148.8,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#818cf8"
+      }
+     },
+     {
+      "id": "mg4c-cover-city-a",
+      "type": "text",
+      "name": "Cover line",
+      "x": 148.8,
+      "y": 1062.13,
+      "w": 1041.6,
+      "h": 87.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Food"
+       }
+      ],
+      "font": "anton",
+      "size": 87.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-city-b",
+      "type": "text",
+      "name": "Cover line detail",
+      "x": 148.8,
+      "y": 1159.35,
+      "w": 992,
+      "h": 64.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Night market guide"
+       }
+      ],
+      "font": "roboto",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-city-c",
+      "type": "shape",
+      "name": "Cover line mark",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1278.58,
+      "w": 148.8,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#818cf8"
+      }
+     },
+     {
+      "id": "mg4c-cover-city-d",
+      "type": "text",
+      "name": "Cover line",
+      "x": 148.8,
+      "y": 1308.34,
+      "w": 1041.6,
+      "h": 87.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Art"
+       }
+      ],
+      "font": "anton",
+      "size": 87.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-city-e",
+      "type": "text",
+      "name": "Cover line detail",
+      "x": 148.8,
+      "y": 1405.56,
+      "w": 992,
+      "h": 64.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Open studios weekend"
+       }
+      ],
+      "font": "roboto",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-city-f",
+      "type": "shape",
+      "name": "Cover line mark",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1524.79,
+      "w": 148.8,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#818cf8"
+      }
+     },
+     {
+      "id": "mg4c-cover-city-g",
+      "type": "text",
+      "name": "Cover line",
+      "x": 148.8,
+      "y": 1554.55,
+      "w": 1041.6,
+      "h": 87.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Walks"
+       }
+      ],
+      "font": "anton",
+      "size": 87.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-city-h",
+      "type": "text",
+      "name": "Cover line detail",
+      "x": 148.8,
+      "y": 1651.77,
+      "w": 992,
+      "h": 64.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A river path by lamplight"
+       }
+      ],
+      "font": "roboto",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-city-i",
+      "type": "text",
+      "name": "Main kicker",
+      "x": 148.8,
+      "y": 2605.32,
+      "w": 1736,
+      "h": 71.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "AFTER DARK"
+       }
+      ],
+      "font": "roboto",
+      "size": 49.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-city-j",
+      "type": "text",
+      "name": "Main cover line",
+      "x": 148.8,
+      "y": 2711.96,
+      "w": 2033.6,
+      "h": 491,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The city’s best late nights"
+       }
+      ],
+      "font": "anton",
+      "size": 245.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-city-k",
+      "type": "text",
+      "name": "Main detail",
+      "x": 148.8,
+      "y": 3237.68,
+      "w": 1488,
+      "h": 71.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Jazz bars, night markets and midnight bakeries"
+       }
+      ],
+      "font": "roboto",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-city-l",
+      "type": "shape",
+      "name": "Barcode box",
+      "shape": "rect",
+      "x": 1959.2,
+      "y": 3160.8,
+      "w": 396.8,
+      "h": 248,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "mg4c-cover-city-m",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 1984,
+      "y": 3185.6,
+      "w": 347.2,
+      "h": 158.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "d": "M0 0L5.4 0L5.4 158.7L0 158.7ZM11.5 0L13.1 0L13.1 158.7L11.5 158.7ZM15.5 0L21.8 0L21.8 158.7L15.5 158.7ZM29.2 0L30.9 0L30.9 158.7L29.2 158.7ZM33.2 0L34.9 0L34.9 158.7L33.2 158.7ZM41 0L45.5 0L45.5 158.7L41 158.7ZM48.2 0L50.8 0L50.8 158.7L48.2 158.7ZM57.1 0L61.8 0L61.8 158.7L57.1 158.7ZM66.9 0L72.6 0L72.6 158.7L66.9 158.7ZM80.3 0L85.4 0L85.4 158.7L80.3 158.7ZM89.4 0L96.6 0L96.6 158.7L89.4 158.7ZM101.4 0L108.3 0L108.3 158.7L101.4 158.7ZM113.6 0L120.6 0L120.6 158.7L113.6 158.7ZM126.7 0L130.8 0L130.8 158.7L126.7 158.7ZM136.8 0L141.9 0L141.9 158.7L136.8 158.7ZM147.3 0L153.5 0L153.5 158.7L147.3 158.7ZM158.7 0L164.4 0L164.4 158.7L158.7 158.7ZM171.3 0L176.3 0L176.3 158.7L171.3 158.7ZM183.7 0L189.5 0L189.5 158.7L183.7 158.7ZM192.5 0L197.7 0L197.7 158.7L192.5 158.7ZM199.7 0L206.5 0L206.5 158.7L199.7 158.7ZM212.2 0L217.8 0L217.8 158.7L212.2 158.7ZM221.3 0L227 0L227 158.7L221.3 158.7ZM234.6 0L236.6 0L236.6 158.7L234.6 158.7ZM239.3 0L245.7 0L245.7 158.7L239.3 158.7ZM249.5 0L255 0L255 158.7L249.5 158.7ZM261.6 0L268.1 0L268.1 158.7L261.6 158.7ZM275.6 0L279.3 0L279.3 158.7L275.6 158.7ZM281.4 0L286.9 0L286.9 158.7L281.4 158.7ZM293.5 0L297.1 0L297.1 158.7L293.5 158.7ZM304.8 0L309.2 0L309.2 158.7L304.8 158.7ZM316.8 0L321.1 0L321.1 158.7L316.8 158.7ZM328.6 0L335.7 0L335.7 158.7L328.6 158.7ZM340.4 0L344.7 0L344.7 158.7L340.4 158.7Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "night-02": {
+    "id": "night-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1600,
+    "url": "/templates/assets/night-02.webp",
+    "name": "night-02"
+   }
+  },
+  "meta": {
+   "templateId": "mg4c-cover-city",
+   "locale": "en",
+   "tags": [
+    "magazine",
+    "magazine-cover",
+    "cover",
+    "print",
+    "a4",
+    "topic:music",
+    "topic:lifestyle",
+    "topic:news",
+    "city-magazine",
+    "culture",
+    "events-guide",
+    "purple",
+    "dark",
+    "bold",
+    "english"
+   ]
+  }
+ }
+}

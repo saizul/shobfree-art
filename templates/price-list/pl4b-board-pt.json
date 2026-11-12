@@ -1,0 +1,554 @@
+{
+ "id": "pl4b-board-pt",
+ "title": {
+  "en": "Personal training price board",
+  "bn": "পার্সোনাল ট্রেনিং প্রাইস"
+ },
+ "category": "price-list",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "topic:fitness",
+  "price list",
+  "personal trainer"
+ ],
+ "locale": "en",
+ "fonts": [
+  "source-sans-3",
+  "oswald"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pl4b-board-pt",
+  "name": "Personal training price board",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "pl4b-board-pt-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "pl4b-board-pt-0",
+      "type": "shape",
+      "name": "Board frame",
+      "shape": "rect",
+      "x": 38.88,
+      "y": 38.88,
+      "w": 1002.24,
+      "h": 1002.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#38bdf8",
+       "w": 3.78
+      }
+     },
+     {
+      "id": "pl4b-board-pt-1",
+      "type": "shape",
+      "name": "Board frame inner",
+      "shape": "rect",
+      "x": 54,
+      "y": 54,
+      "w": 972,
+      "h": 972,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#38bdf880",
+       "w": 1.62
+      }
+     },
+     {
+      "id": "pl4b-board-pt-t",
+      "type": "text",
+      "name": "Brand",
+      "x": 108,
+      "y": 120.8,
+      "w": 864,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pulse Coaching"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-pt-u",
+      "type": "text",
+      "name": "Headline",
+      "x": 108,
+      "y": 171.61,
+      "w": 864,
+      "h": 62.53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Personal training"
+       }
+      ],
+      "font": "oswald",
+      "size": 61.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-pt-v",
+      "type": "text",
+      "name": "Subheading",
+      "x": 108,
+      "y": 242.8,
+      "w": 864,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "All sessions include a programme in the app"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 24,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-pt-w",
+      "type": "text",
+      "name": "Price",
+      "x": 712.8,
+      "y": 367.99,
+      "w": 259.2,
+      "h": 51.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$60"
+       }
+      ],
+      "font": "oswald",
+      "size": 50.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-pt-x",
+      "type": "text",
+      "name": "Item",
+      "x": 108,
+      "y": 367.99,
+      "w": 587.52,
+      "h": 48.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Single session"
+       }
+      ],
+      "font": "oswald",
+      "size": 47.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-pt-y",
+      "type": "text",
+      "name": "Item note",
+      "x": 108,
+      "y": 421.17,
+      "w": 648,
+      "h": 39.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "60 minutes, one-to-one"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 26.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-pt-z",
+      "type": "text",
+      "name": "Price",
+      "x": 712.8,
+      "y": 494.22,
+      "w": 259.2,
+      "h": 51.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$540"
+       }
+      ],
+      "font": "oswald",
+      "size": 50.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-pt-10",
+      "type": "text",
+      "name": "Item",
+      "x": 108,
+      "y": 494.22,
+      "w": 587.52,
+      "h": 48.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pack of 10"
+       }
+      ],
+      "font": "oswald",
+      "size": 47.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-pt-11",
+      "type": "text",
+      "name": "Item note",
+      "x": 108,
+      "y": 547.4,
+      "w": 648,
+      "h": 39.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Save $60"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 26.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-pt-12",
+      "type": "text",
+      "name": "Price",
+      "x": 712.8,
+      "y": 620.45,
+      "w": 259.2,
+      "h": 51.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$80"
+       }
+      ],
+      "font": "oswald",
+      "size": 50.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-pt-13",
+      "type": "text",
+      "name": "Item",
+      "x": 108,
+      "y": 620.45,
+      "w": 587.52,
+      "h": 48.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Partner session"
+       }
+      ],
+      "font": "oswald",
+      "size": 47.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-pt-14",
+      "type": "text",
+      "name": "Item note",
+      "x": 108,
+      "y": 673.63,
+      "w": 648,
+      "h": 39.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Train with a friend"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 26.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-pt-15",
+      "type": "text",
+      "name": "Price",
+      "x": 712.8,
+      "y": 746.69,
+      "w": 259.2,
+      "h": 51.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$99"
+       }
+      ],
+      "font": "oswald",
+      "size": 50.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-pt-16",
+      "type": "text",
+      "name": "Item",
+      "x": 108,
+      "y": 746.69,
+      "w": 587.52,
+      "h": 48.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Online coaching"
+       }
+      ],
+      "font": "oswald",
+      "size": 47.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-pt-17",
+      "type": "text",
+      "name": "Item note",
+      "x": 108,
+      "y": 799.87,
+      "w": 648,
+      "h": 39.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Per month, weekly check-ins"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 26.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-pt-18",
+      "type": "shape",
+      "name": "Note rule",
+      "shape": "path",
+      "x": 378,
+      "y": 907.2,
+      "w": 324,
+      "h": 3.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "d": "M0 0L10.8 0L10.8 3.2L0 3.2ZM19.4 0L30.2 0L30.2 3.2L19.4 3.2ZM38.9 0L49.7 0L49.7 3.2L38.9 3.2ZM58.3 0L69.1 0L69.1 3.2L58.3 3.2ZM77.8 0L88.6 0L88.6 3.2L77.8 3.2ZM97.2 0L108 0L108 3.2L97.2 3.2ZM116.6 0L127.4 0L127.4 3.2L116.6 3.2ZM136.1 0L146.9 0L146.9 3.2L136.1 3.2ZM155.5 0L166.3 0L166.3 3.2L155.5 3.2ZM175 0L185.8 0L185.8 3.2L175 3.2ZM194.4 0L205.2 0L205.2 3.2L194.4 3.2ZM213.8 0L224.6 0L224.6 3.2L213.8 3.2ZM233.3 0L244.1 0L244.1 3.2L233.3 3.2ZM252.7 0L263.5 0L263.5 3.2L252.7 3.2ZM272.2 0L283 0L283 3.2L272.2 3.2ZM291.6 0L302.4 0L302.4 3.2L291.6 3.2ZM311 0L321.8 0L321.8 3.2L311 3.2Z"
+     },
+     {
+      "id": "pl4b-board-pt-19",
+      "type": "text",
+      "name": "Note",
+      "x": 108,
+      "y": 933.12,
+      "w": 864,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free 20-minute consultation"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 25.9,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "pl4b-board-pt",
+   "locale": "en",
+   "tags": [
+    "topic:fitness",
+    "price list",
+    "personal trainer"
+   ]
+  }
+ }
+}

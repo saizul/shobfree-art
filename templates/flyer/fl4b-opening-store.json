@@ -1,0 +1,742 @@
+{
+ "id": "fl4b-opening-store",
+ "title": {
+  "en": "Store grand opening flyer",
+  "bn": "দোকান উদ্বোধনের ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "topic:ecommerce",
+  "flyer",
+  "grand opening",
+  "store"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-serif-display",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl4b-opening-store",
+  "name": "Store grand opening flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "fl4b-opening-store-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f4e9dc"
+    },
+    "objects": [
+     {
+      "id": "fl4b-opening-store-0",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "path",
+      "x": 173.6,
+      "y": 173.6,
+      "w": 2132.8,
+      "h": 1403.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6d2bb"
+      },
+      "d": "M0 1403.2V1066.4A1066.4 1066.4 0 0 1 2132.8 1066.4V1403.2Z"
+     },
+     {
+      "id": "fl4b-opening-store-1",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-10",
+      "x": 173.6,
+      "y": 173.6,
+      "w": 2132.8,
+      "h": 1403.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 59,
+       "w": 1280,
+       "h": 842
+      },
+      "mask": {
+       "d": "M0 1V0.5C0 0.225 .22 0 .5 0C.78 0 1 0.225 1 0.5V1Z"
+      }
+     },
+     {
+      "id": "fl4b-opening-store-2",
+      "type": "shape",
+      "name": "Ribbon",
+      "shape": "path",
+      "x": 99.2,
+      "y": 1428,
+      "w": 2281.6,
+      "h": 297.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "d": "M0 0L2281.6 0L2207.2 148.8L2281.6 297.6L0 297.6L74.4 148.8Z",
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 14.879999999999999,
+       "blur": 49.6
+      }
+     },
+     {
+      "id": "fl4b-opening-store-3",
+      "type": "text",
+      "name": "Ribbon text",
+      "x": 322.4,
+      "y": 1498.68,
+      "w": 1835.2,
+      "h": 156.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Grand opening"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 148.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-store-4",
+      "type": "shape",
+      "name": "Date tile",
+      "shape": "rect",
+      "x": 1760.8,
+      "y": 1849.6,
+      "w": 545.6,
+      "h": 611.07,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 43.648,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 19.840000000000003,
+       "blur": 62
+      }
+     },
+     {
+      "id": "fl4b-opening-store-5",
+      "type": "shape",
+      "name": "Date band",
+      "shape": "rect",
+      "x": 1760.8,
+      "y": 1849.6,
+      "w": 545.6,
+      "h": 163.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "radius": 43.648
+     },
+     {
+      "id": "fl4b-opening-store-6",
+      "type": "shape",
+      "name": "Date band base",
+      "shape": "rect",
+      "x": 1760.8,
+      "y": 1947.81,
+      "w": 545.6,
+      "h": 65.47,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      }
+     },
+     {
+      "id": "fl4b-opening-store-7",
+      "type": "text",
+      "name": "Month",
+      "x": 1804.45,
+      "y": 1879.915,
+      "w": 458.3,
+      "h": 103.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "June"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 68.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-store-8",
+      "type": "text",
+      "name": "Day",
+      "x": 1793.54,
+      "y": 2050.12,
+      "w": 480.13,
+      "h": 272.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 272.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-store-9",
+      "type": "text",
+      "name": "Weekday",
+      "x": 1804.45,
+      "y": 2333.832,
+      "w": 458.3,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturday"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 60,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-store-c",
+      "type": "text",
+      "name": "Headline",
+      "x": 173.6,
+      "y": 1849.6,
+      "w": 1463.2,
+      "h": 342.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Parcel & Pine opens on Elm Street"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 163.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-store-d",
+      "type": "text",
+      "name": "Subheading",
+      "x": 173.6,
+      "y": 2229.62,
+      "w": 1463.2,
+      "h": 209.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Homeware, gifts and coffee under one roof. Come say hello."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 69.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-store-e",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2584.67,
+      "w": 1016.8,
+      "h": 164.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-opening-store-f",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:shopping-bag",
+      "x": 248,
+      "y": 2592.3,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fl4b-opening-store-g",
+      "type": "text",
+      "name": "Perk",
+      "x": 446.4,
+      "y": 2583.33,
+      "w": 669.6,
+      "h": 166.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free tote for the first 100 guests"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-store-h",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 1289.6,
+      "y": 2584.67,
+      "w": 1016.8,
+      "h": 164.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-opening-store-i",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:palette",
+      "x": 1364,
+      "y": 2592.3,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fl4b-opening-store-j",
+      "type": "text",
+      "name": "Perk",
+      "x": 1562.4,
+      "y": 2583.33,
+      "w": 669.6,
+      "h": 166.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Live pottery demo at noon"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-store-k",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2798.34,
+      "w": 1016.8,
+      "h": 164.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-opening-store-l",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:tag",
+      "x": 248,
+      "y": 2805.97,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fl4b-opening-store-m",
+      "type": "text",
+      "name": "Perk",
+      "x": 446.4,
+      "y": 2797,
+      "w": 669.6,
+      "h": 166.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "15% off all weekend"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-store-n",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 1289.6,
+      "y": 2798.34,
+      "w": 1016.8,
+      "h": 164.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-opening-store-o",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:baby",
+      "x": 1364,
+      "y": 2805.97,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fl4b-opening-store-p",
+      "type": "text",
+      "name": "Perk",
+      "x": 1562.4,
+      "y": 2838.68,
+      "w": 669.6,
+      "h": 83.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kids' craft corner"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-store-q",
+      "type": "shape",
+      "name": "Footer band",
+      "shape": "rect",
+      "x": 0,
+      "y": 3210.4,
+      "w": 2480,
+      "h": 297.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      }
+     },
+     {
+      "id": "fl4b-opening-store-r",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:calendar",
+      "x": 173.6,
+      "y": 3319.52,
+      "w": 84.32,
+      "h": 84.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5e6e42"
+      }
+     },
+     {
+      "id": "fl4b-opening-store-s",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 287.68,
+      "y": 3315.18,
+      "w": 572.05,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturday 14 June"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 62,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-store-t",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:clock",
+      "x": 884.53,
+      "y": 3319.52,
+      "w": 84.32,
+      "h": 84.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5e6e42"
+      }
+     },
+     {
+      "id": "fl4b-opening-store-u",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 998.61,
+      "y": 3315.18,
+      "w": 572.05,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9 AM – 6 PM"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 62,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-store-v",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:map-pin",
+      "x": 1595.47,
+      "y": 3319.52,
+      "w": 84.32,
+      "h": 84.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5e6e42"
+      }
+     },
+     {
+      "id": "fl4b-opening-store-w",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 1709.55,
+      "y": 3315.18,
+      "w": 572.05,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "42 Elm Street"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 62,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "interior-10": {
+    "id": "interior-10",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/interior-10.webp",
+    "name": "interior-10"
+   }
+  },
+  "meta": {
+   "templateId": "fl4b-opening-store",
+   "locale": "en",
+   "tags": [
+    "topic:ecommerce",
+    "flyer",
+    "grand opening",
+    "store"
+   ]
+  }
+ }
+}

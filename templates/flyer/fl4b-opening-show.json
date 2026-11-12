@@ -1,0 +1,743 @@
+{
+ "id": "fl4b-opening-show",
+ "title": {
+  "en": "Show home opening flyer",
+  "bn": "শো হোম উদ্বোধন ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "topic:real-estate",
+  "flyer",
+  "new development",
+  "open house"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-mono",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl4b-opening-show",
+  "name": "Show home opening flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "fl4b-opening-show-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "fl4b-opening-show-0",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "path",
+      "x": 173.6,
+      "y": 173.6,
+      "w": 2132.8,
+      "h": 1403.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334155"
+      },
+      "d": "M0 1403.2V1066.4A1066.4 1066.4 0 0 1 2132.8 1066.4V1403.2Z"
+     },
+     {
+      "id": "fl4b-opening-show-1",
+      "type": "image",
+      "name": "Photo: homes",
+      "asset": "realestate-08",
+      "x": 173.6,
+      "y": 173.6,
+      "w": 2132.8,
+      "h": 1403.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 22,
+       "y": 0,
+       "w": 1236,
+       "h": 813
+      },
+      "mask": {
+       "d": "M0 1V0.5C0 0.225 .22 0 .5 0C.78 0 1 0.225 1 0.5V1Z"
+      }
+     },
+     {
+      "id": "fl4b-opening-show-2",
+      "type": "shape",
+      "name": "Ribbon",
+      "shape": "path",
+      "x": 99.2,
+      "y": 1428,
+      "w": 2281.6,
+      "h": 297.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "d": "M0 0L2281.6 0L2207.2 148.8L2281.6 297.6L0 297.6L74.4 148.8Z",
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 14.879999999999999,
+       "blur": 49.6
+      }
+     },
+     {
+      "id": "fl4b-opening-show-3",
+      "type": "text",
+      "name": "Ribbon text",
+      "x": 322.4,
+      "y": 1500.91,
+      "w": 1835.2,
+      "h": 151.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Show home now open"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 148.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-show-4",
+      "type": "shape",
+      "name": "Date tile",
+      "shape": "rect",
+      "x": 1760.8,
+      "y": 1849.6,
+      "w": 545.6,
+      "h": 611.07,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 43.648,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 19.840000000000003,
+       "blur": 62
+      }
+     },
+     {
+      "id": "fl4b-opening-show-5",
+      "type": "shape",
+      "name": "Date band",
+      "shape": "rect",
+      "x": 1760.8,
+      "y": 1849.6,
+      "w": 545.6,
+      "h": 163.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "radius": 43.648
+     },
+     {
+      "id": "fl4b-opening-show-6",
+      "type": "shape",
+      "name": "Date band base",
+      "shape": "rect",
+      "x": 1760.8,
+      "y": 1947.81,
+      "w": 545.6,
+      "h": 65.47,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      }
+     },
+     {
+      "id": "fl4b-opening-show-7",
+      "type": "text",
+      "name": "Month",
+      "x": 1804.45,
+      "y": 1888.5,
+      "w": 458.3,
+      "h": 85.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Feb"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 68.7,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-show-8",
+      "type": "text",
+      "name": "Day",
+      "x": 1793.54,
+      "y": 2050.12,
+      "w": 480.13,
+      "h": 272.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "15"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 272.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-show-9",
+      "type": "text",
+      "name": "Weekday",
+      "x": 1804.45,
+      "y": 2333.832,
+      "w": 458.3,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Launch"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 60,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-show-a",
+      "type": "text",
+      "name": "Headline",
+      "x": 173.6,
+      "y": 1849.6,
+      "w": 1463.2,
+      "h": 177.07,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Harbour Lofts"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 173.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-show-b",
+      "type": "text",
+      "name": "Subheading",
+      "x": 173.6,
+      "y": 2066.35,
+      "w": 1463.2,
+      "h": 223.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thirty-six warehouse-style lofts with roof terraces, minutes from the ferry."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 74.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-show-c",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2584.67,
+      "w": 1016.8,
+      "h": 164.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-opening-show-d",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:tag",
+      "x": 248,
+      "y": 2592.3,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "fl4b-opening-show-e",
+      "type": "text",
+      "name": "Perk",
+      "x": 446.4,
+      "y": 2585.71,
+      "w": 669.6,
+      "h": 161.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Prices from $350,000"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 79.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-show-f",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 1289.6,
+      "y": 2584.67,
+      "w": 1016.8,
+      "h": 164.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-opening-show-g",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:sun",
+      "x": 1364,
+      "y": 2592.3,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "fl4b-opening-show-h",
+      "type": "text",
+      "name": "Perk",
+      "x": 1562.4,
+      "y": 2585.71,
+      "w": 669.6,
+      "h": 161.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Roof terrace access"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 79.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-show-i",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2798.34,
+      "w": 1016.8,
+      "h": 164.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-opening-show-j",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:bike",
+      "x": 248,
+      "y": 2805.97,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "fl4b-opening-show-k",
+      "type": "text",
+      "name": "Perk",
+      "x": 446.4,
+      "y": 2799.38,
+      "w": 669.6,
+      "h": 161.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bike store and EV charging"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 79.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-show-l",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 1289.6,
+      "y": 2798.34,
+      "w": 1016.8,
+      "h": 164.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4b-opening-show-m",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:calendar",
+      "x": 1364,
+      "y": 2805.97,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "fl4b-opening-show-n",
+      "type": "text",
+      "name": "Perk",
+      "x": 1562.4,
+      "y": 2799.38,
+      "w": 669.6,
+      "h": 161.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Completion spring 2027"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 79.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-show-o",
+      "type": "shape",
+      "name": "Footer band",
+      "shape": "rect",
+      "x": 0,
+      "y": 3210.4,
+      "w": 2480,
+      "h": 297.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      }
+     },
+     {
+      "id": "fl4b-opening-show-p",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:calendar",
+      "x": 173.6,
+      "y": 3319.52,
+      "w": 84.32,
+      "h": 84.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      }
+     },
+     {
+      "id": "fl4b-opening-show-q",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 287.68,
+      "y": 3315.18,
+      "w": 572.05,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Open daily"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 62,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-show-r",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:clock",
+      "x": 884.53,
+      "y": 3319.52,
+      "w": 84.32,
+      "h": 84.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      }
+     },
+     {
+      "id": "fl4b-opening-show-s",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 998.61,
+      "y": 3315.18,
+      "w": 572.05,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10 AM – 5 PM"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 62,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-show-t",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:map-pin",
+      "x": 1595.47,
+      "y": 3319.52,
+      "w": 84.32,
+      "h": 84.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      }
+     },
+     {
+      "id": "fl4b-opening-show-u",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 1709.55,
+      "y": 3315.18,
+      "w": 572.05,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2 Ferry Wharf"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 62,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "realestate-08": {
+    "id": "realestate-08",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 813,
+    "url": "/templates/assets/realestate-08.webp",
+    "name": "realestate-08"
+   }
+  },
+  "meta": {
+   "templateId": "fl4b-opening-show",
+   "locale": "en",
+   "tags": [
+    "topic:real-estate",
+    "flyer",
+    "new development",
+    "open house"
+   ]
+  }
+ }
+}

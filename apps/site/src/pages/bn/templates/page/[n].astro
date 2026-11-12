@@ -1,6 +1,0 @@
----
-import View from '../../../../views/GalleryPage.astro';
-import { pagedParams } from '../../../../lib/gallery';
-export function getStaticPaths() { return pagedParams(''); }
----
-<View lang="bn" page={Number(Astro.params.n)} />

@@ -6,6 +6,10 @@ import { Icon } from './Icon';
 import { Slider, Toggle } from './ui';
 import { downloadBlob, getExporter, type ExportFormat, type Exporter } from '../lib/exporter';
 import { MOD } from './TopBar';
+import { estimateAll } from '../lib/estimate';
+import { assetSize } from '../lib/assets';
+import { fmtBytes } from './ShareDialog';
+import { media } from '../media/state'; // WP17 hook
 
 export function Modal({ title, onClose, children, wide, testid }: { title: string; onClose: () => void; children: ComponentChildren; wide?: boolean; testid?: string }) {
   const ref = useRef<HTMLDivElement>(null);
@@ -63,6 +67,19 @@ export function DownloadDialog() {
   const [msg, setMsg] = useState<{ k: 'ok' | 'err' | 'info'; text: string } | null>(null);
   const [exp, setExp] = useState<Exporter | null>(null);
   useEffect(() => { if (engine.value) getExporter(engine.value).then(setExp); }, []);
+  // estimated size of every format for the current options (quick downscaled encode)
+  const [est, setEst] = useState<Partial<Record<ExportFormat, number>>>({});
+  const pagesKey = (which === 'all' ? d.pages.map((p) => p.id) : which === 'current' ? [pageId.value] : picked).join(',');
+  useEffect(() => {
+    const e = engine.value;
+    if (!e) return;
+    let alive = true;
+    const tm = setTimeout(() => {
+      estimateAll(e, e.toDoc(), { scale, quality, transparent, pages: pagesKey.split(',').filter(Boolean) }, (id) => assetSize(d.assets[id]))
+        .then((r) => alive && setEst(r), () => {});
+    }, 250);
+    return () => { alive = false; clearTimeout(tm); };
+  }, [scale, quality, transparent, pagesKey]);
   const supports = exp?.supports;
   const can = (f: ExportFormat) => !supports || supports.includes(f);
   const raster = fmt === 'png' || fmt === 'jpg' || fmt === 'webp';
@@ -75,14 +92,16 @@ export function DownloadDialog() {
     try {
       const base = (d.name || 'design').replace(/[\\/:*?"<>|]+/g, '').trim() || 'design';
       const opts = { format: fmt, scale, transparent: transparent && fmt !== 'jpg', quality: quality / 100, bleed: fmt === 'pdf-print' && bleed, cropMarks: fmt === 'pdf-print' && marks };
+      let bytes = 0;
       if (raster && pages.length > 1 && supports) {
         // the mock exporter makes one image per call
-        for (const [i, p] of pages.entries()) downloadBlob(await exp.export(engine.value!.toDoc(), { ...opts, pages: [p] }), `${base}-${i + 1}.${EXT[fmt]}`);
+        for (const [i, p] of pages.entries()) { const b = await exp.export(engine.value!.toDoc(), { ...opts, pages: [p] }); bytes += b.size; downloadBlob(b, `${base}-${i + 1}.${EXT[fmt]}`); }
       } else {
         const blob = await exp.export(engine.value!.toDoc(), { ...opts, pages });
+        bytes = blob.size;
         downloadBlob(blob, `${base}.${blob.type === 'application/zip' ? 'zip' : EXT[fmt]}`);
       }
-      setMsg({ k: 'ok', text: t('dl.done') });
+      setMsg({ k: 'ok', text: `${t('dl.done')} ${t('dl.actual', { size: fmtBytes(bytes) })}` });
     } catch (e: any) {
       setMsg(e?.code === 'unsupported' ? { k: 'info', text: t('dl.notYet') } : { k: 'err', text: t('dl.failed') });
     } finally {
@@ -100,6 +119,7 @@ export function DownloadDialog() {
               <input type="radio" name="fmt" value={x.f} checked={fmt === x.f} onChange={() => { setFmt(x.f); setMsg(can(x.f) ? null : { k: 'info', text: t('dl.notYet') }); }} />
               <strong>{t(x.l)}</strong>
               <span>{t(x.h)}</span>
+              <em class="sf-format__size" data-testid={`est-${x.f}`}>{est[x.f] ? `≈ ${fmtBytes(est[x.f]!)}` : '…'}</em>
             </label>
           ))}
         </div>
@@ -139,6 +159,7 @@ export function DownloadDialog() {
       <button type="button" class="sf-btn sf-btn--primary has-text sf-wide sf-dlgo" disabled={busy || !pages.length || !exp} onClick={go} data-testid="download-go">
         {busy ? <><span class="sf-spinner" />{t('dl.working')}</> : <><Icon name="download" />{t('dl.go')}</>}
       </button>
+      <button type="button" class="sf-btn sf-btn--outline has-text sf-wide" onClick={() => { dialog.value = null; media.exportVideo(); }} data-testid="download-video">MP4 video / GIF (animated)</button>
       <p class="sf-hint sf-center">{t('dl.local')}</p>
     </Modal>
   );
@@ -148,7 +169,7 @@ export function ShortcutsDialog() {
   const rows: [string, Key][] = [
     [`${MOD}Z`, 'sc.undo'], [`${MOD}⇧Z / ${MOD}Y`, 'sc.redo'], [`${MOD}C`, 'sc.copy'], [`${MOD}V`, 'sc.paste'], [`${MOD}D`, 'sc.duplicate'],
     [`${MOD}G`, 'sc.group'], [`${MOD}⇧G`, 'sc.ungroup'], ['Delete / ⌫', 'sc.delete'], ['← ↑ → ↓', 'sc.nudge'], [`${MOD}A`, 'sc.selectAll'],
-    ['+ / −', 'sc.zoom'], [`${MOD}0`, 'sc.fit'], ['T', 'sc.text'], ['R', 'sc.rect'], ['Enter', 'sc.editText'], ['Esc', 'sc.escape'], ['?', 'sc.help'],
+    ['+ / −', 'sc.zoom'], [`${MOD}0`, 'sc.fit'], ['T', 'sc.text'], ['R', 'sc.rect'], ['D', 'sc.draw'], [`${MOD}F`, 'sc.find'], ['Enter', 'sc.editText'], ['Esc', 'sc.escape'], ['?', 'sc.help'],
   ];
   return (
     <Modal title={t('sc.title')} onClose={() => (dialog.value = null)} testid="shortcuts-dialog">

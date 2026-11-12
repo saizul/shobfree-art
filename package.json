@@ -10,6 +10,7 @@
   "scripts": {
     "dev": "npm run dev -w @art/site",
     "build": "npm run build -w @art/site",
+    "build:all": "node tools/seo/build-all.mjs",
     "preview": "npm run preview -w @art/site",
     "test": "vitest run",
     "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tools/icons/tsconfig.json --noEmit",

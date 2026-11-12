@@ -1,0 +1,522 @@
+{
+ "id": "vid-count-sale-bn",
+ "title": {
+  "en": "Sale countdown reel",
+  "bn": "সেল কাউন্টডাউন রিল"
+ },
+ "category": "video",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "video-vertical"
+ },
+ "tags": [
+  "countdown",
+  "sale",
+  "animated",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "anek-bangla"
+ ],
+ "pages": 4,
+ "palette": [
+  "#ffffff",
+  "#7f1d1d",
+  "#c81e1e",
+  "#f59e0b",
+  "#8c2a1e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-count-sale-bn",
+  "name": "Sale countdown reel",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-vertical"
+  },
+  "pages": [
+   {
+    "id": "vid-count-sale-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "vid-count-sale-bn-0",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 205.2,
+      "y": 625.2,
+      "w": 669.6,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e1e"
+      },
+      "d": "M0 334.8a334.8 334.8 0 1 0 669.6 0a334.8 334.8 0 1 0 -669.6 0ZM17.3 334.8a317.5 317.5 0 1 1 635 0a317.5 317.5 0 1 1 -635 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "spin",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-sale-bn-1",
+      "type": "text",
+      "name": "Number",
+      "x": 86.4,
+      "y": 787.2,
+      "w": 907.2,
+      "h": 382.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৩"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 324,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 350,
+        "delayMs": 50
+       }
+      }
+     },
+     {
+      "id": "vid-count-sale-bn-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 1327.2,
+      "w": 907.2,
+      "h": 53.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সেল শুরু হতে বাকি"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8c2a1e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 100
+       }
+      }
+     }
+    ],
+    "name": "Count ৩",
+    "durationMs": 1000
+   },
+   {
+    "id": "vid-count-sale-bn-p2",
+    "name": "Count ২",
+    "bg": {
+     "t": "solid",
+     "c": "#fff5f0"
+    },
+    "objects": [
+     {
+      "id": "vid-count-sale-bn-3",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 205.2,
+      "y": 625.2,
+      "w": 669.6,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e1e"
+      },
+      "d": "M0 334.8a334.8 334.8 0 1 0 669.6 0a334.8 334.8 0 1 0 -669.6 0ZM17.3 334.8a317.5 317.5 0 1 1 635 0a317.5 317.5 0 1 1 -635 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "spin",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-sale-bn-4",
+      "type": "text",
+      "name": "Number",
+      "x": 86.4,
+      "y": 787.2,
+      "w": 907.2,
+      "h": 382.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "২"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 324,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 350,
+        "delayMs": 50
+       }
+      }
+     },
+     {
+      "id": "vid-count-sale-bn-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 1327.2,
+      "w": 907.2,
+      "h": 53.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সেল শুরু হতে বাকি"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8c2a1e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 100
+       }
+      }
+     }
+    ],
+    "durationMs": 1000,
+    "transition": {
+     "type": "zoom",
+     "ms": 250
+    }
+   },
+   {
+    "id": "vid-count-sale-bn-p3",
+    "name": "Count ১",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "vid-count-sale-bn-6",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 205.2,
+      "y": 625.2,
+      "w": 669.6,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e1e"
+      },
+      "d": "M0 334.8a334.8 334.8 0 1 0 669.6 0a334.8 334.8 0 1 0 -669.6 0ZM17.3 334.8a317.5 317.5 0 1 1 635 0a317.5 317.5 0 1 1 -635 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "spin",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-sale-bn-7",
+      "type": "text",
+      "name": "Number",
+      "x": 86.4,
+      "y": 787.2,
+      "w": 907.2,
+      "h": 382.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "১"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 324,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 350,
+        "delayMs": 50
+       }
+      }
+     },
+     {
+      "id": "vid-count-sale-bn-8",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 1327.2,
+      "w": 907.2,
+      "h": 53.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সেল শুরু হতে বাকি"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8c2a1e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 100
+       }
+      }
+     }
+    ],
+    "durationMs": 1000,
+    "transition": {
+     "type": "zoom",
+     "ms": 250
+    }
+   },
+   {
+    "id": "vid-count-sale-bn-p4",
+    "name": "Reveal",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#c81e1e"
+      },
+      {
+       "o": 1,
+       "c": "#f59e0b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vid-count-sale-bn-9",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 697.22,
+      "w": 907.2,
+      "h": 356.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মেগা সেল শুরু!"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 151.2,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 100
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1500,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-sale-bn-a",
+      "type": "text",
+      "name": "Subheading",
+      "x": 86.4,
+      "y": 1097.25,
+      "w": 907.2,
+      "h": 68.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সব পণ্যে ৬০% পর্যন্ত ছাড়"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vid-count-sale-bn-b",
+      "type": "text",
+      "name": "Date",
+      "x": 86.4,
+      "y": 1198.53,
+      "w": 907.2,
+      "h": 62.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আজ রাত ১২টা পর্যন্ত"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "durationMs": 4000,
+    "transition": {
+     "type": "dissolve",
+     "ms": 400
+    }
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-count-sale-bn",
+   "locale": "bn",
+   "tags": [
+    "countdown",
+    "sale",
+    "animated",
+    "bangla"
+   ]
+  }
+ }
+}

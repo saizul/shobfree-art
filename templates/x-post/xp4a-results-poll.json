@@ -1,0 +1,538 @@
+{
+ "id": "xp4a-results-poll",
+ "title": {
+  "en": "Survey results X post",
+  "bn": "জরিপের ফলাফল এক্স পোস্ট"
+ },
+ "category": "x-post",
+ "size": {
+  "w": 1600,
+  "h": 900,
+  "presetId": "x-post"
+ },
+ "tags": [
+  "topic:politics",
+  "civic",
+  "election",
+  "english",
+  "survey",
+  "data"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "xp4a-results-poll",
+  "name": "Survey results X post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1600,
+   "h": 900,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post"
+  },
+  "pages": [
+   {
+    "id": "xp4a-results-poll-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#eff6ff"
+    },
+    "objects": [
+     {
+      "id": "xp4a-results-poll-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 58.5,
+      "y": 58.5,
+      "w": 613.5,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Reader poll"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 21.6,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-results-poll-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 58.5,
+      "y": 103.5,
+      "w": 613.5,
+      "h": 128.52,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "What should the new park include?"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 63,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-results-poll-2",
+      "type": "text",
+      "name": "Subheading",
+      "x": 58.5,
+      "y": 255.42,
+      "w": 613.5,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3,240 readers answered"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-results-poll-3",
+      "type": "text",
+      "name": "Option",
+      "x": 708,
+      "y": 76.5,
+      "w": 583.45,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Playground"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-results-poll-4",
+      "type": "text",
+      "name": "Option value",
+      "x": 1291.45,
+      "y": 71.1,
+      "w": 250.05,
+      "h": 40.39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "41%"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 39.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-results-poll-5",
+      "type": "shape",
+      "name": "Bar track",
+      "shape": "rect",
+      "x": 708,
+      "y": 125.1,
+      "w": 833.5,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#dbeafe"
+      },
+      "radius": 19.8
+     },
+     {
+      "id": "xp4a-results-poll-6",
+      "type": "shape",
+      "name": "Bar",
+      "shape": "rect",
+      "x": 708,
+      "y": 125.1,
+      "w": 341.74,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "radius": 19.8
+     },
+     {
+      "id": "xp4a-results-poll-7",
+      "type": "text",
+      "name": "Option",
+      "x": 708,
+      "y": 252,
+      "w": 583.45,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sports courts"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-results-poll-8",
+      "type": "text",
+      "name": "Option value",
+      "x": 1291.45,
+      "y": 246.6,
+      "w": 250.05,
+      "h": 40.39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "27%"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 39.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-results-poll-9",
+      "type": "shape",
+      "name": "Bar track",
+      "shape": "rect",
+      "x": 708,
+      "y": 300.6,
+      "w": 833.5,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#dbeafe"
+      },
+      "radius": 19.8
+     },
+     {
+      "id": "xp4a-results-poll-a",
+      "type": "shape",
+      "name": "Bar",
+      "shape": "rect",
+      "x": 708,
+      "y": 300.6,
+      "w": 225.05,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1740a5"
+      },
+      "radius": 19.8
+     },
+     {
+      "id": "xp4a-results-poll-b",
+      "type": "text",
+      "name": "Option",
+      "x": 708,
+      "y": 427.5,
+      "w": 583.45,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Community garden"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-results-poll-c",
+      "type": "text",
+      "name": "Option value",
+      "x": 1291.45,
+      "y": 422.1,
+      "w": 250.05,
+      "h": 40.39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "20%"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 39.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-results-poll-d",
+      "type": "shape",
+      "name": "Bar track",
+      "shape": "rect",
+      "x": 708,
+      "y": 476.1,
+      "w": 833.5,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#dbeafe"
+      },
+      "radius": 19.8
+     },
+     {
+      "id": "xp4a-results-poll-e",
+      "type": "shape",
+      "name": "Bar",
+      "shape": "rect",
+      "x": 708,
+      "y": 476.1,
+      "w": 166.7,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#93c5fd"
+      },
+      "radius": 19.8
+     },
+     {
+      "id": "xp4a-results-poll-f",
+      "type": "text",
+      "name": "Option",
+      "x": 708,
+      "y": 603,
+      "w": 583.45,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dog run"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-results-poll-g",
+      "type": "text",
+      "name": "Option value",
+      "x": 1291.45,
+      "y": 597.6,
+      "w": 250.05,
+      "h": 40.39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12%"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 39.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-results-poll-h",
+      "type": "shape",
+      "name": "Bar track",
+      "shape": "rect",
+      "x": 708,
+      "y": 651.6,
+      "w": 833.5,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#dbeafe"
+      },
+      "radius": 19.8
+     },
+     {
+      "id": "xp4a-results-poll-i",
+      "type": "shape",
+      "name": "Bar",
+      "shape": "rect",
+      "x": 708,
+      "y": 651.6,
+      "w": 100.02,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8d9fe"
+      },
+      "radius": 19.8
+     },
+     {
+      "id": "xp4a-results-poll-j",
+      "type": "text",
+      "name": "Note",
+      "x": 58.5,
+      "y": 819.9,
+      "w": 1483,
+      "h": 31.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Online poll, not scientific"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 20.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "xp4a-results-poll",
+   "locale": "en",
+   "tags": [
+    "topic:politics",
+    "civic",
+    "election",
+    "english",
+    "survey",
+    "data"
+   ]
+  }
+ }
+}

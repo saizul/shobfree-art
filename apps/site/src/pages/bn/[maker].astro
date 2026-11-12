@@ -1,9 +1,0 @@
----
-import MakerPage from '../../views/MakerPage.astro';
-import { MAKERS, type Maker } from '../../data/makers';
-export function getStaticPaths() {
-  return MAKERS.map((maker) => ({ params: { maker: maker.slug }, props: { maker } }));
-}
-const { maker } = Astro.props as { maker: Maker };
----
-<MakerPage lang="bn" maker={maker} />

@@ -1,0 +1,650 @@
+{
+ "id": "mg4c-cover-nature",
+ "title": {
+  "en": "Nature and outdoors magazine cover"
+ },
+ "category": "newspaper",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "magazine",
+  "magazine-cover",
+  "cover",
+  "print",
+  "a4",
+  "topic:nature",
+  "topic:travel",
+  "outdoor-magazine",
+  "hiking",
+  "wildlife",
+  "green",
+  "dark",
+  "editorial",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-serif-display",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "mg4c-cover-nature",
+  "name": "Nature and outdoors magazine cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "mg4c-cover-nature-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1a1a1a"
+    },
+    "objects": [
+     {
+      "id": "mg4c-cover-nature-0",
+      "type": "image",
+      "name": "Photo: mountain",
+      "asset": "mountain-02",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 3508,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 345,
+       "y": 0,
+       "w": 590,
+       "h": 835
+      }
+     },
+     {
+      "id": "mg4c-cover-nature-1",
+      "type": "shape",
+      "name": "Top shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 1052.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000099"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      }
+     },
+     {
+      "id": "mg4c-cover-nature-2",
+      "type": "shape",
+      "name": "Side shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1537.6,
+      "h": 3508,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#000000db"
+        },
+        {
+         "o": 0.6,
+         "c": "#000000b8"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      }
+     },
+     {
+      "id": "mg4c-cover-nature-3",
+      "type": "shape",
+      "name": "Bottom shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 2034.64,
+      "w": 2480,
+      "h": 1473.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.5,
+         "c": "#000000b3"
+        },
+        {
+         "o": 1,
+         "c": "#000000e0"
+        }
+       ]
+      }
+     },
+     {
+      "id": "mg4c-cover-nature-4",
+      "type": "text",
+      "name": "Masthead",
+      "x": 148.8,
+      "y": 99.2,
+      "w": 2182.4,
+      "h": 471.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wildside"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 496,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-nature-5",
+      "type": "text",
+      "name": "Issue line",
+      "x": 148.8,
+      "y": 585.28,
+      "w": 2182.4,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Issue 17   Spring 2027   $7.50"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-nature-6",
+      "type": "shape",
+      "name": "Cover line mark",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 739.04,
+      "w": 148.8,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2a9d8f"
+      }
+     },
+     {
+      "id": "mg4c-cover-nature-7",
+      "type": "text",
+      "name": "Cover line",
+      "x": 148.8,
+      "y": 768.8,
+      "w": 1041.6,
+      "h": 83.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Birdsong"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-nature-8",
+      "type": "text",
+      "name": "Cover line detail",
+      "x": 148.8,
+      "y": 862.09,
+      "w": 992,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Learn five calls in a week"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-nature-9",
+      "type": "shape",
+      "name": "Cover line mark",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 983.55,
+      "w": 148.8,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2a9d8f"
+      }
+     },
+     {
+      "id": "mg4c-cover-nature-a",
+      "type": "text",
+      "name": "Cover line",
+      "x": 148.8,
+      "y": 1013.31,
+      "w": 1041.6,
+      "h": 83.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gear"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-nature-b",
+      "type": "text",
+      "name": "Cover line detail",
+      "x": 148.8,
+      "y": 1106.6,
+      "w": 992,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Waterproofs tested in real rain"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-nature-c",
+      "type": "shape",
+      "name": "Cover line mark",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1228.06,
+      "w": 148.8,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2a9d8f"
+      }
+     },
+     {
+      "id": "mg4c-cover-nature-d",
+      "type": "text",
+      "name": "Cover line",
+      "x": 148.8,
+      "y": 1257.82,
+      "w": 1041.6,
+      "h": 83.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Camping"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-nature-e",
+      "type": "text",
+      "name": "Cover line detail",
+      "x": 148.8,
+      "y": 1351.11,
+      "w": 992,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wild camping, done respectfully"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-nature-f",
+      "type": "shape",
+      "name": "Cover line mark",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1472.57,
+      "w": 148.8,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2a9d8f"
+      }
+     },
+     {
+      "id": "mg4c-cover-nature-g",
+      "type": "text",
+      "name": "Cover line",
+      "x": 148.8,
+      "y": 1502.33,
+      "w": 1041.6,
+      "h": 83.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kids"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-nature-h",
+      "type": "text",
+      "name": "Cover line detail",
+      "x": 148.8,
+      "y": 1595.62,
+      "w": 992,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Getting families outdoors"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-nature-i",
+      "type": "text",
+      "name": "Main kicker",
+      "x": 148.8,
+      "y": 2388.28,
+      "w": 1736,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "WALKS SPECIAL"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 49.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-nature-j",
+      "type": "text",
+      "name": "Main cover line",
+      "x": 148.8,
+      "y": 2497.4,
+      "w": 2033.6,
+      "h": 703.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ten mountain trails for your first summit"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 223.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-nature-k",
+      "type": "text",
+      "name": "Main detail",
+      "x": 148.8,
+      "y": 3235.2,
+      "w": 1488,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Routes, maps and what to pack for every level"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg4c-cover-nature-l",
+      "type": "shape",
+      "name": "Barcode box",
+      "shape": "rect",
+      "x": 1959.2,
+      "y": 3160.8,
+      "w": 396.8,
+      "h": 248,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "mg4c-cover-nature-m",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 1984,
+      "y": 3185.6,
+      "w": 347.2,
+      "h": 158.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "d": "M0 0L7.6 0L7.6 158.7L0 158.7ZM10.3 0L16.2 0L16.2 158.7L10.3 158.7ZM23.3 0L30.8 0L30.8 158.7L23.3 158.7ZM36 0L40.8 0L40.8 158.7L36 158.7ZM47 0L49.1 0L49.1 158.7L47 158.7ZM55 0L61.2 0L61.2 158.7L55 158.7ZM66.9 0L69.8 0L69.8 158.7L66.9 158.7ZM74.5 0L79.4 0L79.4 158.7L74.5 158.7ZM81.7 0L89.3 0L89.3 158.7L81.7 158.7ZM95.6 0L101.9 0L101.9 158.7L95.6 158.7ZM105.9 0L109 0L109 158.7L105.9 158.7ZM113.1 0L115.7 0L115.7 158.7L113.1 158.7ZM120 0L123 0L123 158.7L120 158.7ZM129 0L131.7 0L131.7 158.7L129 158.7ZM137.9 0L142.7 0L142.7 158.7L137.9 158.7ZM147.3 0L150.3 0L150.3 158.7L147.3 158.7ZM156.1 0L161.2 0L161.2 158.7L156.1 158.7ZM166.7 0L168.3 0L168.3 158.7L166.7 158.7ZM171.6 0L176 0L176 158.7L171.6 158.7ZM182.7 0L190.3 0L190.3 158.7L182.7 158.7ZM197 0L198.9 0L198.9 158.7L197 158.7ZM202.4 0L204 0L204 158.7L202.4 158.7ZM210.4 0L212.6 0L212.6 158.7L210.4 158.7ZM216.9 0L224.3 0L224.3 158.7L216.9 158.7ZM231.5 0L235.2 0L235.2 158.7L231.5 158.7ZM238.3 0L243.9 0L243.9 158.7L238.3 158.7ZM251.2 0L255.4 0L255.4 158.7L251.2 158.7ZM257.7 0L265.3 0L265.3 158.7L257.7 158.7ZM271.7 0L276.7 0L276.7 158.7L271.7 158.7ZM280.6 0L286.9 0L286.9 158.7L280.6 158.7ZM294.5 0L298.4 0L298.4 158.7L294.5 158.7ZM301.2 0L303.1 0L303.1 158.7L301.2 158.7ZM306.8 0L311.3 0L311.3 158.7L306.8 158.7ZM315.9 0L322.1 0L322.1 158.7L315.9 158.7ZM327.8 0L329.5 0L329.5 158.7L327.8 158.7ZM333.1 0L337.4 0L337.4 158.7L333.1 158.7Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "mountain-02": {
+    "id": "mountain-02",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 835,
+    "url": "/templates/assets/mountain-02.webp",
+    "name": "mountain-02"
+   }
+  },
+  "meta": {
+   "templateId": "mg4c-cover-nature",
+   "locale": "en",
+   "tags": [
+    "magazine",
+    "magazine-cover",
+    "cover",
+    "print",
+    "a4",
+    "topic:nature",
+    "topic:travel",
+    "outdoor-magazine",
+    "hiking",
+    "wildlife",
+    "green",
+    "dark",
+    "editorial",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,524 @@
+{
+ "id": "bn4b-trio-beauty",
+ "title": {
+  "en": "Skincare products web banner",
+  "bn": "স্কিনকেয়ার ব্যানার"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "topic:beauty",
+  "banner",
+  "skincare",
+  "web"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn4b-trio-beauty",
+  "name": "Skincare products web banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bn4b-trio-beauty-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fbf5f3"
+      },
+      {
+       "o": 1,
+       "c": "#f6e7e2"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bn4b-trio-beauty-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 37.68,
+      "y": 162.76,
+      "w": 370.32,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dewpoint"
+       }
+      ],
+      "font": "lato",
+      "size": 17.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-beauty-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 37.68,
+      "y": 200.47,
+      "w": 370.32,
+      "h": 171.07,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Your three-step glow"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 52.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-beauty-2",
+      "type": "text",
+      "name": "Offer",
+      "x": 37.68,
+      "y": 382.84,
+      "w": 370.32,
+      "h": 27.11,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bundle and save 20%"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 25.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-beauty-4",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 37.68,
+      "y": 421.26,
+      "w": 182.65,
+      "h": 43.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "radius": 21.991999999999997
+     },
+     {
+      "id": "bn4b-trio-beauty-3",
+      "type": "text",
+      "name": "Call to action",
+      "x": 53.5056,
+      "y": 430.05,
+      "w": 151,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop the set"
+       }
+      ],
+      "font": "lato",
+      "size": 17.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbf5f3"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-beauty-5",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 420.56,
+      "y": 37.68,
+      "w": 234.69,
+      "h": 552.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.700000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.768,
+       "blur": 15.072
+      }
+     },
+     {
+      "id": "bn4b-trio-beauty-6",
+      "type": "image",
+      "name": "Photo: beauty",
+      "asset": "beauty-04",
+      "x": 430.61,
+      "y": 47.73,
+      "w": 214.6,
+      "h": 445.88,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 148,
+       "y": 0,
+       "w": 770,
+       "h": 1600
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-beauty-7",
+      "type": "text",
+      "name": "Product",
+      "x": 439.4,
+      "y": 508.68,
+      "w": 197.01,
+      "h": 20.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cleanser"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 18.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-beauty-8",
+      "type": "text",
+      "name": "Price",
+      "x": 439.4,
+      "y": 540.08,
+      "w": 197.01,
+      "h": 24.41,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$16"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 22.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-beauty-9",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 674.09,
+      "y": 37.68,
+      "w": 234.69,
+      "h": 552.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.700000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.768,
+       "blur": 15.072
+      }
+     },
+     {
+      "id": "bn4b-trio-beauty-a",
+      "type": "image",
+      "name": "Photo: flowers",
+      "asset": "flowers-13",
+      "x": 684.14,
+      "y": 47.73,
+      "w": 214.6,
+      "h": 445.88,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 543,
+       "y": 0,
+       "w": 514,
+       "h": 1068
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-beauty-b",
+      "type": "text",
+      "name": "Product",
+      "x": 692.93,
+      "y": 508.68,
+      "w": 197.01,
+      "h": 20.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Serum"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 18.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-beauty-c",
+      "type": "text",
+      "name": "Price",
+      "x": 692.93,
+      "y": 540.08,
+      "w": 197.01,
+      "h": 24.41,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$29"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 22.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-beauty-d",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 927.63,
+      "y": 37.68,
+      "w": 234.69,
+      "h": 552.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.700000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.768,
+       "blur": 15.072
+      }
+     },
+     {
+      "id": "bn4b-trio-beauty-e",
+      "type": "image",
+      "name": "Photo: beauty",
+      "asset": "beauty-02",
+      "x": 937.67,
+      "y": 47.73,
+      "w": 214.6,
+      "h": 445.88,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 511,
+       "y": 0,
+       "w": 578,
+       "h": 1200
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-beauty-f",
+      "type": "text",
+      "name": "Product",
+      "x": 946.47,
+      "y": 508.68,
+      "w": 197.01,
+      "h": 20.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SPF 50"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 18.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-beauty-g",
+      "type": "text",
+      "name": "Price",
+      "x": 946.47,
+      "y": 540.08,
+      "w": 197.01,
+      "h": 24.41,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$22"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 22.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "beauty-04": {
+    "id": "beauty-04",
+    "mime": "image/webp",
+    "w": 1067,
+    "h": 1600,
+    "url": "/templates/assets/beauty-04.webp",
+    "name": "beauty-04"
+   },
+   "flowers-13": {
+    "id": "flowers-13",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1068,
+    "url": "/templates/assets/flowers-13.webp",
+    "name": "flowers-13"
+   },
+   "beauty-02": {
+    "id": "beauty-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/beauty-02.webp",
+    "name": "beauty-02"
+   }
+  },
+  "meta": {
+   "templateId": "bn4b-trio-beauty",
+   "locale": "en",
+   "tags": [
+    "topic:beauty",
+    "banner",
+    "skincare",
+    "web"
+   ]
+  }
+ }
+}

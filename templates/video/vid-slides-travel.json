@@ -1,0 +1,532 @@
+{
+ "id": "vid-slides-travel",
+ "title": {
+  "en": "Travel slideshow",
+  "bn": "ভ্রমণ স্লাইডশো"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "slideshow",
+  "travel",
+  "animated",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "open-sans",
+  "montserrat"
+ ],
+ "pages": 3,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-slides-travel",
+  "name": "Travel slideshow",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vid-slides-travel-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "vid-slides-travel-0",
+      "type": "image",
+      "name": "Photo: beach",
+      "asset": "beach-11",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 500,
+       "w": 1067,
+       "h": 600
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 1200,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vid-slides-travel-1",
+      "type": "shape",
+      "name": "Caption scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 453.6,
+      "w": 1920,
+      "h": 626.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.42,
+         "c": "#000000b8"
+        },
+        {
+         "o": 1,
+         "c": "#000000db"
+        }
+       ]
+      }
+     },
+     {
+      "id": "vid-slides-travel-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 734.4,
+      "w": 1768.8,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Trip diary"
+       }
+      ],
+      "font": "open-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vid-slides-travel-3",
+      "type": "text",
+      "name": "Caption",
+      "x": 75.6,
+      "y": 799.2,
+      "w": 1768.8,
+      "h": 70.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Day 1: the long drive"
+       }
+      ],
+      "font": "montserrat",
+      "size": 70.2,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vid-slides-travel-4",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 976.32,
+      "w": 1768.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@wanderdiary"
+       }
+      ],
+      "font": "open-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "name": "Slide 1",
+    "durationMs": 3500
+   },
+   {
+    "id": "vid-slides-travel-p2",
+    "name": "Slide 2",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "vid-slides-travel-5",
+      "type": "image",
+      "name": "Photo: travel",
+      "asset": "travel-03",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 67,
+       "w": 1280,
+       "h": 720
+      },
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 1200,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vid-slides-travel-6",
+      "type": "shape",
+      "name": "Caption scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 453.6,
+      "w": 1920,
+      "h": 626.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.42,
+         "c": "#000000b8"
+        },
+        {
+         "o": 1,
+         "c": "#000000db"
+        }
+       ]
+      }
+     },
+     {
+      "id": "vid-slides-travel-7",
+      "type": "text",
+      "name": "Caption",
+      "x": 75.6,
+      "y": 799.2,
+      "w": 1768.8,
+      "h": 70.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Day 2: hills at sunrise"
+       }
+      ],
+      "font": "montserrat",
+      "size": 70.2,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vid-slides-travel-8",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 976.32,
+      "w": 1768.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@wanderdiary"
+       }
+      ],
+      "font": "open-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "durationMs": 3500,
+    "transition": {
+     "type": "slide",
+     "ms": 600
+    }
+   },
+   {
+    "id": "vid-slides-travel-p3",
+    "name": "Slide 3",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "vid-slides-travel-9",
+      "type": "image",
+      "name": "Photo: travel",
+      "asset": "travel-05",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 77,
+       "w": 1600,
+       "h": 900
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 1200,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vid-slides-travel-a",
+      "type": "shape",
+      "name": "Caption scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 453.6,
+      "w": 1920,
+      "h": 626.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.42,
+         "c": "#000000b8"
+        },
+        {
+         "o": 1,
+         "c": "#000000db"
+        }
+       ]
+      }
+     },
+     {
+      "id": "vid-slides-travel-b",
+      "type": "text",
+      "name": "Caption",
+      "x": 75.6,
+      "y": 799.2,
+      "w": 1768.8,
+      "h": 70.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Day 3: back by the sea"
+       }
+      ],
+      "font": "montserrat",
+      "size": 70.2,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vid-slides-travel-c",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 976.32,
+      "w": 1768.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@wanderdiary"
+       }
+      ],
+      "font": "open-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "durationMs": 3500,
+    "transition": {
+     "type": "push",
+     "ms": 600
+    }
+   }
+  ],
+  "assets": {
+   "beach-11": {
+    "id": "beach-11",
+    "mime": "image/webp",
+    "w": 1067,
+    "h": 1600,
+    "url": "/templates/assets/beach-11.webp",
+    "name": "beach-11"
+   },
+   "travel-03": {
+    "id": "travel-03",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 853,
+    "url": "/templates/assets/travel-03.webp",
+    "name": "travel-03"
+   },
+   "travel-05": {
+    "id": "travel-05",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1054,
+    "url": "/templates/assets/travel-05.webp",
+    "name": "travel-05"
+   }
+  },
+  "meta": {
+   "templateId": "vid-slides-travel",
+   "locale": "en",
+   "tags": [
+    "slideshow",
+    "travel",
+    "animated",
+    "english"
+   ]
+  }
+ }
+}

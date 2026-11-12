@@ -1,0 +1,522 @@
+{
+ "id": "bn4b-trio-homes",
+ "title": {
+  "en": "Featured listings cover banner",
+  "bn": "ফিচার্ড লিস্টিং কভার"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1640,
+  "h": 624,
+  "presetId": "fb-cover"
+ },
+ "tags": [
+  "topic:real-estate",
+  "banner",
+  "listing"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn4b-trio-homes",
+  "name": "Featured listings cover banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1640,
+   "h": 624,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-cover"
+  },
+  "pages": [
+   {
+    "id": "bn4b-trio-homes-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fffdf7"
+      },
+      {
+       "o": 1,
+       "c": "#f8f1e2"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bn4b-trio-homes-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 37.44,
+      "y": 219.53,
+      "w": 520.16,
+      "h": 26.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Featured this week"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 17.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-homes-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 37.44,
+      "y": 257.01,
+      "w": 520.16,
+      "h": 55.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Three homes we love"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-homes-2",
+      "type": "text",
+      "name": "Offer",
+      "x": 37.44,
+      "y": 323.27,
+      "w": 520.16,
+      "h": 26.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Viewings this Saturday"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 25,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-homes-4",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 37.44,
+      "y": 360.75,
+      "w": 215.45,
+      "h": 43.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "radius": 21.860999999999997
+     },
+     {
+      "id": "bn4b-trio-homes-3",
+      "type": "text",
+      "name": "Call to action",
+      "x": 53.1648,
+      "y": 369.48,
+      "w": 184,
+      "h": 26.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book a viewing"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 17.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fffdf7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-homes-5",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 570.08,
+      "y": 37.44,
+      "w": 331.68,
+      "h": 549.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.600000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.7439999999999998,
+       "blur": 14.975999999999999
+      }
+     },
+     {
+      "id": "bn4b-trio-homes-6",
+      "type": "image",
+      "name": "Photo: homes",
+      "asset": "realestate-04",
+      "x": 580.06,
+      "y": 47.42,
+      "w": 311.71,
+      "h": 443.04,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 302,
+       "y": 0,
+       "w": 675,
+       "h": 960
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-homes-7",
+      "type": "text",
+      "name": "Product",
+      "x": 588.8,
+      "y": 505.44,
+      "w": 294.24,
+      "h": 19.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Maple Grove"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 18.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-homes-8",
+      "type": "text",
+      "name": "Price",
+      "x": 588.8,
+      "y": 536.64,
+      "w": 294.24,
+      "h": 23.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$685K"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 22.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-homes-9",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 920.48,
+      "y": 37.44,
+      "w": 331.68,
+      "h": 549.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.600000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.7439999999999998,
+       "blur": 14.975999999999999
+      }
+     },
+     {
+      "id": "bn4b-trio-homes-a",
+      "type": "image",
+      "name": "Photo: homes",
+      "asset": "realestate-01",
+      "x": 930.46,
+      "y": 47.42,
+      "w": 311.71,
+      "h": 443.04,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 302,
+       "y": 0,
+       "w": 675,
+       "h": 960
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-homes-b",
+      "type": "text",
+      "name": "Product",
+      "x": 939.2,
+      "y": 505.44,
+      "w": 294.24,
+      "h": 19.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cedar Lane"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 18.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-homes-c",
+      "type": "text",
+      "name": "Price",
+      "x": 939.2,
+      "y": 536.64,
+      "w": 294.24,
+      "h": 23.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$540K"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 22.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-homes-d",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 1270.88,
+      "y": 37.44,
+      "w": 331.68,
+      "h": 549.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.600000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.7439999999999998,
+       "blur": 14.975999999999999
+      }
+     },
+     {
+      "id": "bn4b-trio-homes-e",
+      "type": "image",
+      "name": "Photo: homes",
+      "asset": "realestate-07",
+      "x": 1280.86,
+      "y": 47.42,
+      "w": 311.71,
+      "h": 443.04,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 345,
+       "y": 0,
+       "w": 590,
+       "h": 839
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-homes-f",
+      "type": "text",
+      "name": "Product",
+      "x": 1289.6,
+      "y": 505.44,
+      "w": 294.24,
+      "h": 19.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dockside Mews"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 18.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-homes-g",
+      "type": "text",
+      "name": "Price",
+      "x": 1289.6,
+      "y": 536.64,
+      "w": 294.24,
+      "h": 23.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$399K"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 22.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "realestate-04": {
+    "id": "realestate-04",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/realestate-04.webp",
+    "name": "realestate-04"
+   },
+   "realestate-01": {
+    "id": "realestate-01",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/realestate-01.webp",
+    "name": "realestate-01"
+   },
+   "realestate-07": {
+    "id": "realestate-07",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 839,
+    "url": "/templates/assets/realestate-07.webp",
+    "name": "realestate-07"
+   }
+  },
+  "meta": {
+   "templateId": "bn4b-trio-homes",
+   "locale": "en",
+   "tags": [
+    "topic:real-estate",
+    "banner",
+    "listing"
+   ]
+  }
+ }
+}

@@ -1,0 +1,434 @@
+{
+ "id": "vid-list-agenda-bn",
+ "title": {
+  "en": "Event agenda video",
+  "bn": "অনুষ্ঠানসূচি ভিডিও"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "agenda",
+  "event",
+  "list",
+  "animated",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "anek-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-list-agenda-bn",
+  "name": "Event agenda video",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vid-list-agenda-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#1e1b4b"
+      },
+      {
+       "o": 1,
+       "c": "#312e81"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vid-list-agenda-bn-0",
+      "type": "shape",
+      "name": "Top bar",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 129.6,
+      "h": 12.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "radius": 6.48,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vid-list-agenda-bn-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 269.3,
+      "w": 1768.8,
+      "h": 51.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বার্ষিক সম্মেলন"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 35.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "vid-list-agenda-bn-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 347.92,
+      "w": 1768.8,
+      "h": 95.58,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "অনুষ্ঠানসূচি"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 81,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "vid-list-agenda-bn-3",
+      "type": "shape",
+      "name": "Item 1 dot",
+      "shape": "ellipse",
+      "x": 75.6,
+      "y": 511.54,
+      "w": 34.56,
+      "h": 34.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vid-list-agenda-bn-4",
+      "type": "text",
+      "name": "Item 1",
+      "x": 135,
+      "y": 497.5,
+      "w": 1709.4,
+      "h": 62.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সকাল ১০টা: উদ্বোধন"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 43.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vid-list-agenda-bn-5",
+      "type": "shape",
+      "name": "Item 2 dot",
+      "shape": "ellipse",
+      "x": 75.6,
+      "y": 602.26,
+      "w": 34.56,
+      "h": 34.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "vid-list-agenda-bn-6",
+      "type": "text",
+      "name": "Item 2",
+      "x": 135,
+      "y": 588.22,
+      "w": 1709.4,
+      "h": 62.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "১১টা: প্যানেল আলোচনা"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 43.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "vid-list-agenda-bn-7",
+      "type": "shape",
+      "name": "Item 3 dot",
+      "shape": "ellipse",
+      "x": 75.6,
+      "y": 692.98,
+      "w": 34.56,
+      "h": 34.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1220
+       }
+      }
+     },
+     {
+      "id": "vid-list-agenda-bn-8",
+      "type": "text",
+      "name": "Item 3",
+      "x": 135,
+      "y": 678.94,
+      "w": 1709.4,
+      "h": 62.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "দুপুর ১টা: মধ্যাহ্নভোজ"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 43.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1220
+       }
+      }
+     },
+     {
+      "id": "vid-list-agenda-bn-9",
+      "type": "shape",
+      "name": "Item 4 dot",
+      "shape": "ellipse",
+      "x": 75.6,
+      "y": 783.6999999999999,
+      "w": 34.56,
+      "h": 34.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1480
+       }
+      }
+     },
+     {
+      "id": "vid-list-agenda-bn-a",
+      "type": "text",
+      "name": "Item 4",
+      "x": 135,
+      "y": 769.66,
+      "w": 1709.4,
+      "h": 62.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বিকাল ৩টা: পুরস্কার বিতরণ"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 43.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1480
+       }
+      }
+     },
+     {
+      "id": "vid-list-agenda-bn-b",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 972,
+      "w": 1768.8,
+      "h": 43.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "তরুণ উদ্যোক্তা ফোরাম"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 30.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "durationMs": 6100
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-list-agenda-bn",
+   "locale": "bn",
+   "tags": [
+    "agenda",
+    "event",
+    "list",
+    "animated",
+    "bangla"
+   ]
+  }
+ }
+}

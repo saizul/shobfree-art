@@ -1,0 +1,531 @@
+{
+ "id": "vid-slides-wedding",
+ "title": {
+  "en": "Wedding memories slideshow",
+  "bn": "বিয়ের স্মৃতি স্লাইডশো"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "slideshow",
+  "wedding",
+  "animated",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond"
+ ],
+ "pages": 3,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-slides-wedding",
+  "name": "Wedding memories slideshow",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vid-slides-wedding-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "vid-slides-wedding-0",
+      "type": "image",
+      "name": "Photo: wedding",
+      "asset": "wedding-01",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 150,
+       "w": 1600,
+       "h": 900
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 1200,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vid-slides-wedding-1",
+      "type": "shape",
+      "name": "Caption scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 453.6,
+      "w": 1920,
+      "h": 626.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.42,
+         "c": "#000000b8"
+        },
+        {
+         "o": 1,
+         "c": "#000000db"
+        }
+       ]
+      }
+     },
+     {
+      "id": "vid-slides-wedding-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 734.4,
+      "w": 1768.8,
+      "h": 43.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Our day"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vid-slides-wedding-3",
+      "type": "text",
+      "name": "Caption",
+      "x": 75.6,
+      "y": 799.2,
+      "w": 1768.8,
+      "h": 73.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The promise"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 70.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vid-slides-wedding-4",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 976.32,
+      "w": 1768.8,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nadia & Imran"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "name": "Slide 1",
+    "durationMs": 3500
+   },
+   {
+    "id": "vid-slides-wedding-p2",
+    "name": "Slide 2",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "vid-slides-wedding-5",
+      "type": "image",
+      "name": "Photo: flowers",
+      "asset": "flowers-14",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 84,
+       "w": 1600,
+       "h": 900
+      },
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 1200,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vid-slides-wedding-6",
+      "type": "shape",
+      "name": "Caption scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 453.6,
+      "w": 1920,
+      "h": 626.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.42,
+         "c": "#000000b8"
+        },
+        {
+         "o": 1,
+         "c": "#000000db"
+        }
+       ]
+      }
+     },
+     {
+      "id": "vid-slides-wedding-7",
+      "type": "text",
+      "name": "Caption",
+      "x": 75.6,
+      "y": 799.2,
+      "w": 1768.8,
+      "h": 73.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The family"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 70.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vid-slides-wedding-8",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 976.32,
+      "w": 1768.8,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nadia & Imran"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "durationMs": 3500,
+    "transition": {
+     "type": "slide",
+     "ms": 600
+    }
+   },
+   {
+    "id": "vid-slides-wedding-p3",
+    "name": "Slide 3",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "vid-slides-wedding-9",
+      "type": "image",
+      "name": "Photo: flowers",
+      "asset": "flowers-13",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 84,
+       "w": 1600,
+       "h": 900
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 1200,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vid-slides-wedding-a",
+      "type": "shape",
+      "name": "Caption scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 453.6,
+      "w": 1920,
+      "h": 626.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.42,
+         "c": "#000000b8"
+        },
+        {
+         "o": 1,
+         "c": "#000000db"
+        }
+       ]
+      }
+     },
+     {
+      "id": "vid-slides-wedding-b",
+      "type": "text",
+      "name": "Caption",
+      "x": 75.6,
+      "y": 799.2,
+      "w": 1768.8,
+      "h": 73.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The dance"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 70.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vid-slides-wedding-c",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 976.32,
+      "w": 1768.8,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nadia & Imran"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "durationMs": 3500,
+    "transition": {
+     "type": "push",
+     "ms": 600
+    }
+   }
+  ],
+  "assets": {
+   "wedding-01": {
+    "id": "wedding-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/wedding-01.webp",
+    "name": "wedding-01"
+   },
+   "flowers-14": {
+    "id": "flowers-14",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/flowers-14.webp",
+    "name": "flowers-14"
+   },
+   "flowers-13": {
+    "id": "flowers-13",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1068,
+    "url": "/templates/assets/flowers-13.webp",
+    "name": "flowers-13"
+   }
+  },
+  "meta": {
+   "templateId": "vid-slides-wedding",
+   "locale": "en",
+   "tags": [
+    "slideshow",
+    "wedding",
+    "animated",
+    "english"
+   ]
+  }
+ }
+}

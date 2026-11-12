@@ -1,0 +1,387 @@
+{
+ "id": "bc4k-appt-dental",
+ "title": {
+  "en": "Dental appointment card"
+ },
+ "category": "business-card",
+ "size": {
+  "w": 1004,
+  "h": 650,
+  "presetId": "business-card-eu"
+ },
+ "tags": [
+  "business card",
+  "visiting card",
+  "print card",
+  "local business",
+  "small business",
+  "topic:health",
+  "topic:business",
+  "dentist",
+  "dental clinic",
+  "appointment card",
+  "reminder card",
+  "blue",
+  "light blue",
+  "trustworthy",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 2,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bc4k-appt-dental",
+  "name": "Dental appointment card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1004,
+   "h": 650,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "business-card-eu"
+  },
+  "pages": [
+   {
+    "id": "bc4k-appt-dental-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1d4ed8"
+    },
+    "objects": [
+     {
+      "id": "bc4k-appt-dental-0",
+      "type": "icon",
+      "name": "Mark icon",
+      "icon": "lucide:sparkles",
+      "x": 58.5,
+      "y": 58.5,
+      "w": 135.2,
+      "h": 135.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#93c5fd"
+      }
+     },
+     {
+      "id": "bc4k-appt-dental-1",
+      "type": "text",
+      "name": "Brand",
+      "x": 58.5,
+      "y": 332.8,
+      "w": 702.8,
+      "h": 191.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bright Smile Dental"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 91,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-dental-2",
+      "type": "text",
+      "name": "Tagline",
+      "x": 58.5,
+      "y": 536.9,
+      "w": 702.8,
+      "h": 54.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Family dentistry"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-dental-3",
+      "type": "shape",
+      "name": "Deco ring",
+      "shape": "path",
+      "x": 744,
+      "y": -65,
+      "w": 325,
+      "h": 325,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#93c5fd99"
+      },
+      "d": "M0 162.5a162.5 162.5 0 1 0 325 0a162.5 162.5 0 1 0 -325 0ZM9.1 162.5a153.4 153.4 0 1 1 306.8 0a153.4 153.4 0 1 1 -306.8 0Z"
+     }
+    ]
+   },
+   {
+    "id": "bc4k-appt-dental-p2",
+    "name": "Back",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "bc4k-appt-dental-4",
+      "type": "shape",
+      "name": "Edge band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 19.5,
+      "h": 650,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "bc4k-appt-dental-5",
+      "type": "text",
+      "name": "Title",
+      "x": 52,
+      "y": 39,
+      "w": 900,
+      "h": 58.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Your next appointment"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 39,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-dental-6",
+      "type": "text",
+      "name": "Field label",
+      "x": 52,
+      "y": 156,
+      "w": 195,
+      "h": 54.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-dental-7",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 247,
+      "y": 207.35,
+      "w": 705,
+      "h": 3.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      }
+     },
+     {
+      "id": "bc4k-appt-dental-8",
+      "type": "text",
+      "name": "Field label",
+      "x": 52,
+      "y": 266.5,
+      "w": 195,
+      "h": 54.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Time"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-dental-9",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 247,
+      "y": 317.85,
+      "w": 705,
+      "h": 3.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      }
+     },
+     {
+      "id": "bc4k-appt-dental-a",
+      "type": "text",
+      "name": "Field label",
+      "x": 52,
+      "y": 377,
+      "w": 195,
+      "h": 54.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "With"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-dental-b",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 247,
+      "y": 428.35,
+      "w": 705,
+      "h": 3.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      }
+     },
+     {
+      "id": "bc4k-appt-dental-c",
+      "type": "text",
+      "name": "Note",
+      "x": 52,
+      "y": 572,
+      "w": 900,
+      "h": 50.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0161  ·  24 h notice to change"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 33.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "bc4k-appt-dental",
+   "locale": "en",
+   "tags": [
+    "business card",
+    "visiting card",
+    "print card",
+    "local business",
+    "small business",
+    "topic:health",
+    "topic:business",
+    "dentist",
+    "dental clinic",
+    "appointment card",
+    "reminder card",
+    "blue",
+    "light blue",
+    "trustworthy",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

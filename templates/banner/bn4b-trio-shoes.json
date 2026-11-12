@@ -1,0 +1,524 @@
+{
+ "id": "bn4b-trio-shoes",
+ "title": {
+  "en": "Shoe collection web banner",
+  "bn": "জুতার কালেকশন ব্যানার"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "topic:fashion",
+  "banner",
+  "shoes",
+  "web"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn4b-trio-shoes",
+  "name": "Shoe collection web banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bn4b-trio-shoes-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f7f3ec"
+      },
+      {
+       "o": 1,
+       "c": "#efe7da"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bn4b-trio-shoes-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 37.68,
+      "y": 199.6,
+      "w": 370.32,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stride Lab"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 17.6,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-shoes-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 37.68,
+      "y": 232.9,
+      "w": 370.32,
+      "h": 107.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Walk into the weekend"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 52.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-shoes-2",
+      "type": "text",
+      "name": "Offer",
+      "x": 37.68,
+      "y": 351.92,
+      "w": 370.32,
+      "h": 25.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free returns"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 25.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-shoes-4",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 37.68,
+      "y": 388.82,
+      "w": 153.65,
+      "h": 39.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "radius": 19.792
+     },
+     {
+      "id": "bn4b-trio-shoes-3",
+      "type": "text",
+      "name": "Call to action",
+      "x": 53.5056,
+      "y": 397.61,
+      "w": 122,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop shoes"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 17.6,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f7f3ec"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-shoes-5",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 420.56,
+      "y": 37.68,
+      "w": 234.69,
+      "h": 552.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.700000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.768,
+       "blur": 15.072
+      }
+     },
+     {
+      "id": "bn4b-trio-shoes-6",
+      "type": "image",
+      "name": "Photo: shoes",
+      "asset": "shoes-01",
+      "x": 430.61,
+      "y": 47.73,
+      "w": 214.6,
+      "h": 445.88,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 215,
+       "y": 0,
+       "w": 770,
+       "h": 1600
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-shoes-7",
+      "type": "text",
+      "name": "Product",
+      "x": 439.4,
+      "y": 508.68,
+      "w": 197.01,
+      "h": 19.18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "City Walker"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 18.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-shoes-8",
+      "type": "text",
+      "name": "Price",
+      "x": 439.4,
+      "y": 540.08,
+      "w": 197.01,
+      "h": 23.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$110"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 22.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-shoes-9",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 674.09,
+      "y": 37.68,
+      "w": 234.69,
+      "h": 552.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.700000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.768,
+       "blur": 15.072
+      }
+     },
+     {
+      "id": "bn4b-trio-shoes-a",
+      "type": "image",
+      "name": "Photo: footwear",
+      "asset": "shoes-02",
+      "x": 684.14,
+      "y": 47.73,
+      "w": 214.6,
+      "h": 445.88,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 562,
+       "y": 0,
+       "w": 477,
+       "h": 991
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-shoes-b",
+      "type": "text",
+      "name": "Product",
+      "x": 692.93,
+      "y": 508.68,
+      "w": 197.01,
+      "h": 19.18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Evening heel"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 18.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-shoes-c",
+      "type": "text",
+      "name": "Price",
+      "x": 692.93,
+      "y": 540.08,
+      "w": 197.01,
+      "h": 23.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$140"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 22.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-shoes-d",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 927.63,
+      "y": 37.68,
+      "w": 234.69,
+      "h": 552.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.700000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.768,
+       "blur": 15.072
+      }
+     },
+     {
+      "id": "bn4b-trio-shoes-e",
+      "type": "image",
+      "name": "Photo: footwear",
+      "asset": "shoes-04",
+      "x": 937.67,
+      "y": 47.73,
+      "w": 214.6,
+      "h": 445.88,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 511,
+       "y": 0,
+       "w": 578,
+       "h": 1200
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-shoes-f",
+      "type": "text",
+      "name": "Product",
+      "x": 946.47,
+      "y": 508.68,
+      "w": 197.01,
+      "h": 19.18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Classic court"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 18.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-shoes-g",
+      "type": "text",
+      "name": "Price",
+      "x": 946.47,
+      "y": 540.08,
+      "w": 197.01,
+      "h": 23.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$125"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 22.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "shoes-01": {
+    "id": "shoes-01",
+    "mime": "image/webp",
+    "w": 1200,
+    "h": 1600,
+    "url": "/templates/assets/shoes-01.webp",
+    "name": "shoes-01"
+   },
+   "shoes-02": {
+    "id": "shoes-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 991,
+    "url": "/templates/assets/shoes-02.webp",
+    "name": "shoes-02"
+   },
+   "shoes-04": {
+    "id": "shoes-04",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/shoes-04.webp",
+    "name": "shoes-04"
+   }
+  },
+  "meta": {
+   "templateId": "bn4b-trio-shoes",
+   "locale": "en",
+   "tags": [
+    "topic:fashion",
+    "banner",
+    "shoes",
+    "web"
+   ]
+  }
+ }
+}

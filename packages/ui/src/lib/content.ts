@@ -84,3 +84,15 @@ export async function loadTemplate(meta: TemplateMeta): Promise<TemplateFile> {
   if (meta.src.startsWith('fixture:')) return fixtureTemplate(meta.id)!;
   return call<TemplateFile>('loadTemplate', [meta], async () => (await fetch(meta.src)).json());
 }
+
+/** Never-empty template search (assets-client worker); fixtures: plain filter with a popular fallback. */
+export async function findTemplates(q: string, o: { category?: string; limit?: number } = {}): Promise<{ items: TemplateMeta[]; note: string; tier: string }> {
+  const c = await client();
+  if (typeof c.findTemplates === 'function') {
+    try { return await c.findTemplates(q, o); } catch (e) { console.warn('[ui] findTemplates failed', e); }
+  }
+  const all = TEMPLATE_METAS.filter((m) => !o.category || m.category === o.category);
+  const ql = q.trim().toLowerCase();
+  const hit = all.filter((m) => m.title.en.toLowerCase().includes(ql) || m.tags.some((x) => x.includes(ql)));
+  return hit.length ? { items: hit, note: '', tier: 'exact' } : { items: all, note: `No match for “${q.trim()}”. Here are popular templates.`, tier: 'popular' };
+}

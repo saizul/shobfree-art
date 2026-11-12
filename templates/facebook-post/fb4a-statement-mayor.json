@@ -1,0 +1,354 @@
+{
+ "id": "fb4a-statement-mayor",
+ "title": {
+  "en": "Official statement quote card",
+  "bn": "অফিসিয়াল বিবৃতি কার্ড"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "topic:news",
+  "news",
+  "english",
+  "statement",
+  "quote"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb4a-statement-mayor",
+  "name": "Official statement quote card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "fb4a-statement-mayor-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 170,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f7f3ec"
+      },
+      {
+       "o": 1,
+       "c": "#efe7da"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "fb4a-statement-mayor-0",
+      "type": "shape",
+      "name": "Top rule",
+      "shape": "rect",
+      "x": 77.22,
+      "y": 77.22,
+      "w": 925.56,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      }
+     },
+     {
+      "id": "fb4a-statement-mayor-1",
+      "type": "shape",
+      "name": "Top rule thin",
+      "shape": "rect",
+      "x": 77.22,
+      "y": 90.18,
+      "w": 925.56,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      }
+     },
+     {
+      "id": "fb4a-statement-mayor-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 77.22,
+      "y": 109.62,
+      "w": 540,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Statement"
+       }
+      ],
+      "font": "lato",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-statement-mayor-3",
+      "type": "text",
+      "name": "Date",
+      "x": 540,
+      "y": 109.62,
+      "w": 462.78,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12 March"
+       }
+      ],
+      "font": "lato",
+      "size": 28.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-statement-mayor-4",
+      "type": "shape",
+      "name": "Quote marks",
+      "shape": "path",
+      "x": 77.22,
+      "y": 198.12,
+      "w": 172.8,
+      "h": 138.24,
+      "rot": 0,
+      "opacity": 0.9,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "d": "M0 104.9a33.4 33.4 0 1 0 66.8 0a33.4 33.4 0 1 0 -66.8 0ZM0 104.9C0 48.4 23.8 8.3 71.5 0L73.1 16.6C39.7 27.6 27.8 55.3 33.4 98.2ZM93.3 104.9a33.4 33.4 0 1 0 66.8 0a33.4 33.4 0 1 0 -66.8 0ZM93.3 104.9C93.3 48.4 117.2 8.3 164.9 0L166.4 16.6C133.1 27.6 121.1 55.3 126.7 98.2Z"
+     },
+     {
+      "id": "fb4a-statement-mayor-5",
+      "type": "text",
+      "name": "Quote",
+      "x": 77.22,
+      "y": 379.86,
+      "w": 925.56,
+      "h": 385.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "“Every neighbourhood deserves a park within a ten-minute walk. This budget gets us there by 2030.”"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 71.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-statement-mayor-6",
+      "type": "shape",
+      "name": "Attribution rule",
+      "shape": "rect",
+      "x": 77.22,
+      "y": 813.78,
+      "w": 108,
+      "h": 6.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "fb4a-statement-mayor-7",
+      "type": "shape",
+      "name": "Avatar",
+      "shape": "ellipse",
+      "x": 81.54,
+      "y": 839.7,
+      "w": 99.36,
+      "h": 99.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "fb4a-statement-mayor-8",
+      "type": "text",
+      "name": "Initials",
+      "x": 81.54,
+      "y": 867.9399999999999,
+      "w": 99.36,
+      "h": 42.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "DW"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 39.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-statement-mayor-9",
+      "type": "text",
+      "name": "Name",
+      "x": 217.62,
+      "y": 842.94,
+      "w": 540,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dana Whitfield"
+       }
+      ],
+      "font": "lato",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-statement-mayor-a",
+      "type": "text",
+      "name": "Role",
+      "x": 217.62,
+      "y": 901.32,
+      "w": 785.16,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Parks Commissioner, City of Riverton (fictional)"
+       }
+      ],
+      "font": "lato",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-statement-mayor-b",
+      "type": "text",
+      "name": "Brand",
+      "x": 540,
+      "y": 862.38,
+      "w": 462.78,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverton Daily"
+       }
+      ],
+      "font": "lato",
+      "size": 28.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "fb4a-statement-mayor",
+   "locale": "en",
+   "tags": [
+    "topic:news",
+    "news",
+    "english",
+    "statement",
+    "quote"
+   ]
+  }
+ }
+}

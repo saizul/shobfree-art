@@ -49,6 +49,8 @@ export function parsePage(html) {
     title,
     description: attr(meta('name', 'description') ?? '', 'content'),
     robots: attr(meta('name', 'robots') ?? '', 'content'),
+    /** meta refresh target URL ("0; url=/x/" -> "/x/") */
+    refresh: (attr(metas.find((t) => (attr(t, 'http-equiv') ?? '').toLowerCase() === 'refresh') ?? '', 'content') ?? '').replace(/^\s*\d+\s*;\s*url=/i, '') || null,
     canonical: attr(links.find((l) => (attr(l, 'rel') ?? '') === 'canonical') ?? '', 'href'),
     prev: attr(links.find((l) => (attr(l, 'rel') ?? '') === 'prev') ?? '', 'href'),
     next: attr(links.find((l) => (attr(l, 'rel') ?? '') === 'next') ?? '', 'href'),

@@ -1,0 +1,447 @@
+{
+ "id": "bn4i-deal-flash",
+ "title": {
+  "en": "Flash sale web banner"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "web banner",
+  "banner",
+  "display ad",
+  "website banner",
+  "topic:ecommerce",
+  "topic:bold",
+  "flash sale",
+  "countdown",
+  "yellow",
+  "black",
+  "bold",
+  "condensed type",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "bebas-neue",
+  "inter"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffd23f",
+  "#1a1a1a",
+  "#c81e4a",
+  "#3a3424"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn4i-deal-flash",
+  "name": "Flash sale web banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bn4i-deal-flash-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 100,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ffd23f"
+      },
+      {
+       "o": 1,
+       "c": "#ffc61a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bn4i-deal-flash-0",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 744,
+      "y": -125.6,
+      "w": 879.2,
+      "h": 879.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e4a59"
+      },
+      "d": "M0 439.6a439.6 439.6 0 1 0 879.2 0a439.6 439.6 0 1 0 -879.2 0ZM25.1 439.6a414.5 414.5 0 1 1 829 0a414.5 414.5 0 1 1 -829 0Z"
+     },
+     {
+      "id": "bn4i-deal-flash-1",
+      "type": "image",
+      "name": "Photo: coffee",
+      "asset": "coffee-03",
+      "x": 685.04,
+      "y": 87.92,
+      "w": 452.16,
+      "h": 452.16,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 267,
+       "y": 0,
+       "w": 1067,
+       "h": 1067
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "bn4i-deal-flash-2",
+      "type": "shape",
+      "name": "Offer badge",
+      "shape": "path",
+      "x": 657.41,
+      "y": 74.1,
+      "w": 138.16,
+      "h": 138.16,
+      "rot": -10,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "d": "M138.2 69.1L129.1 78.6L134.8 90.4L123.2 96.7L125 109.7L112.1 112.1L109.7 125L96.7 123.2L90.4 134.8L78.6 129.1L69.1 138.2L59.6 129.1L47.7 134.8L41.5 123.2L28.5 125L26.1 112.1L13.2 109.7L14.9 96.7L3.4 90.4L9 78.6L0 69.1L9 59.6L3.4 47.7L14.9 41.5L13.2 28.5L26.1 26.1L28.5 13.2L41.5 14.9L47.7 3.4L59.6 9L69.1 0L78.6 9L90.4 3.4L96.7 14.9L109.7 13.2L112.1 26.1L125 28.5L123.2 41.5L134.8 47.7L129.1 59.6Z"
+     },
+     {
+      "id": "bn4i-deal-flash-3",
+      "type": "text",
+      "name": "Offer",
+      "x": 678.13,
+      "y": 121.81,
+      "w": 96.71,
+      "h": 42.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "35%"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 47.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.9,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4i-deal-flash-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 37.68,
+      "y": 145.48,
+      "w": 559.44,
+      "h": 32.77,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Flash sale"
+       }
+      ],
+      "font": "inter",
+      "size": 22.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4i-deal-flash-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 37.68,
+      "y": 189.55,
+      "w": 559.44,
+      "h": 187.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Six hours. Huge savings."
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 102.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4i-deal-flash-6",
+      "type": "text",
+      "name": "Details",
+      "x": 37.68,
+      "y": 388.72,
+      "w": 559.44,
+      "h": 36.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "On every coffee machine."
+       }
+      ],
+      "font": "inter",
+      "size": 25.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4i-deal-flash-8",
+      "type": "shape",
+      "name": "Timer shape",
+      "shape": "rect",
+      "x": 37.68,
+      "y": 436.42,
+      "w": 75.38,
+      "h": 41.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "radius": 8.478
+     },
+     {
+      "id": "bn4i-deal-flash-7",
+      "type": "text",
+      "name": "Timer",
+      "x": 50.867999999999995,
+      "y": 443.58,
+      "w": 49,
+      "h": 27.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "05H"
+       }
+      ],
+      "font": "inter",
+      "size": 18.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4i-deal-flash-a",
+      "type": "shape",
+      "name": "Timer shape",
+      "shape": "rect",
+      "x": 121.85,
+      "y": 436.42,
+      "w": 78.38,
+      "h": 41.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "radius": 8.478
+     },
+     {
+      "id": "bn4i-deal-flash-9",
+      "type": "text",
+      "name": "Timer",
+      "x": 135.04,
+      "y": 443.58,
+      "w": 52,
+      "h": 27.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "59M"
+       }
+      ],
+      "font": "inter",
+      "size": 18.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4i-deal-flash-c",
+      "type": "shape",
+      "name": "Timer shape",
+      "shape": "rect",
+      "x": 209.02,
+      "y": 436.42,
+      "w": 73.38,
+      "h": 41.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "radius": 8.478
+     },
+     {
+      "id": "bn4i-deal-flash-b",
+      "type": "text",
+      "name": "Timer",
+      "x": 222.20999999999998,
+      "y": 443.58,
+      "w": 47,
+      "h": 27.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "59S"
+       }
+      ],
+      "font": "inter",
+      "size": 18.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4i-deal-flash-e",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 303.75,
+      "y": 436.42,
+      "w": 114.91,
+      "h": 46.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "radius": 23.05
+     },
+     {
+      "id": "bn4i-deal-flash-d",
+      "type": "text",
+      "name": "Call to action",
+      "x": 320.70799999999997,
+      "y": 445.84,
+      "w": 81,
+      "h": 27.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hurry"
+       }
+      ],
+      "font": "inter",
+      "size": 18.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "coffee-03": {
+    "id": "coffee-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/coffee-03.webp",
+    "name": "coffee-03"
+   }
+  },
+  "meta": {
+   "templateId": "bn4i-deal-flash",
+   "locale": "en",
+   "tags": [
+    "web banner",
+    "banner",
+    "display ad",
+    "website banner",
+    "topic:ecommerce",
+    "topic:bold",
+    "flash sale",
+    "countdown",
+    "yellow",
+    "black",
+    "bold",
+    "condensed type",
+    "english"
+   ]
+  }
+ }
+}

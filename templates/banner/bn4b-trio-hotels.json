@@ -1,0 +1,524 @@
+{
+ "id": "bn4b-trio-hotels",
+ "title": {
+  "en": "Hotel deals web banner",
+  "bn": "হোটেল ডিল ব্যানার"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "topic:travel",
+  "banner",
+  "hotel",
+  "deal"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn4b-trio-hotels",
+  "name": "Hotel deals web banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bn4b-trio-hotels-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f7f3ec"
+      },
+      {
+       "o": 1,
+       "c": "#efe7da"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bn4b-trio-hotels-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 37.68,
+      "y": 193.23,
+      "w": 370.32,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hotel deals"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 17.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-hotels-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 37.68,
+      "y": 230.94,
+      "w": 370.32,
+      "h": 110.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stay longer, pay less"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 52.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-hotels-2",
+      "type": "text",
+      "name": "Offer",
+      "x": 37.68,
+      "y": 353.12,
+      "w": 370.32,
+      "h": 26.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4th night free"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 25.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-hotels-4",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 37.68,
+      "y": 390.79,
+      "w": 160.65,
+      "h": 43.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "radius": 21.991999999999997
+     },
+     {
+      "id": "bn4b-trio-hotels-3",
+      "type": "text",
+      "name": "Call to action",
+      "x": 53.5056,
+      "y": 399.58,
+      "w": 129,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "See hotels"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 17.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f7f3ec"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-hotels-5",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 420.56,
+      "y": 37.68,
+      "w": 234.69,
+      "h": 552.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.700000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.768,
+       "blur": 15.072
+      }
+     },
+     {
+      "id": "bn4b-trio-hotels-6",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-02",
+      "x": 430.61,
+      "y": 47.73,
+      "w": 214.6,
+      "h": 445.88,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 511,
+       "y": 0,
+       "w": 578,
+       "h": 1200
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-hotels-7",
+      "type": "text",
+      "name": "Product",
+      "x": 439.4,
+      "y": 508.68,
+      "w": 197.01,
+      "h": 19.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sea View Suite"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 18.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-hotels-8",
+      "type": "text",
+      "name": "Price",
+      "x": 439.4,
+      "y": 540.08,
+      "w": 197.01,
+      "h": 23.73,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$180"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 22.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-hotels-9",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 674.09,
+      "y": 37.68,
+      "w": 234.69,
+      "h": 552.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.700000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.768,
+       "blur": 15.072
+      }
+     },
+     {
+      "id": "bn4b-trio-hotels-a",
+      "type": "image",
+      "name": "Photo: rooms",
+      "asset": "realestate-10",
+      "x": 684.14,
+      "y": 47.73,
+      "w": 214.6,
+      "h": 445.88,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 544,
+       "y": 0,
+       "w": 512,
+       "h": 1063
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-hotels-b",
+      "type": "text",
+      "name": "Product",
+      "x": 692.93,
+      "y": 508.68,
+      "w": 197.01,
+      "h": 19.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Garden Room"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 18.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-hotels-c",
+      "type": "text",
+      "name": "Price",
+      "x": 692.93,
+      "y": 540.08,
+      "w": 197.01,
+      "h": 23.73,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$120"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 22.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-hotels-d",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 927.63,
+      "y": 37.68,
+      "w": 234.69,
+      "h": 552.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.700000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.768,
+       "blur": 15.072
+      }
+     },
+     {
+      "id": "bn4b-trio-hotels-e",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-04",
+      "x": 937.67,
+      "y": 47.73,
+      "w": 214.6,
+      "h": 445.88,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 543,
+       "y": 0,
+       "w": 514,
+       "h": 1067
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-hotels-f",
+      "type": "text",
+      "name": "Product",
+      "x": 946.47,
+      "y": 508.68,
+      "w": 197.01,
+      "h": 19.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Loft Studio"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 18.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-hotels-g",
+      "type": "text",
+      "name": "Price",
+      "x": 946.47,
+      "y": 540.08,
+      "w": 197.01,
+      "h": 23.73,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$140"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 22.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "interior-02": {
+    "id": "interior-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/interior-02.webp",
+    "name": "interior-02"
+   },
+   "realestate-10": {
+    "id": "realestate-10",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1063,
+    "url": "/templates/assets/realestate-10.webp",
+    "name": "realestate-10"
+   },
+   "interior-04": {
+    "id": "interior-04",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/interior-04.webp",
+    "name": "interior-04"
+   }
+  },
+  "meta": {
+   "templateId": "bn4b-trio-hotels",
+   "locale": "en",
+   "tags": [
+    "topic:travel",
+    "banner",
+    "hotel",
+    "deal"
+   ]
+  }
+ }
+}

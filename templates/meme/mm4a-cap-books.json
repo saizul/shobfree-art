@@ -1,0 +1,221 @@
+{
+ "id": "mm4a-cap-books",
+ "title": {
+  "en": "Book lover meme",
+  "bn": "বইপ্রেমীদের মিম"
+ },
+ "category": "meme",
+ "size": {
+  "w": 1600,
+  "h": 900,
+  "presetId": "x-post"
+ },
+ "tags": [
+  "topic:humor",
+  "meme",
+  "funny",
+  "english",
+  "books",
+  "reading"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "mm4a-cap-books",
+  "name": "Book lover meme",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1600,
+   "h": 900,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post"
+  },
+  "pages": [
+   {
+    "id": "mm4a-cap-books-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#111111"
+    },
+    "objects": [
+     {
+      "id": "mm4a-cap-books-0",
+      "type": "image",
+      "name": "Photo: books",
+      "asset": "books-13",
+      "x": 0,
+      "y": 0,
+      "w": 1600,
+      "h": 900,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 370,
+       "w": 960,
+       "h": 540
+      }
+     },
+     {
+      "id": "mm4a-cap-books-1",
+      "type": "shape",
+      "name": "Top scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1600,
+      "h": 270,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#000000d9"
+        },
+        {
+         "o": 0.7,
+         "c": "#0000008c"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      }
+     },
+     {
+      "id": "mm4a-cap-books-2",
+      "type": "shape",
+      "name": "Bottom scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 630,
+      "w": 1600,
+      "h": 270,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.3,
+         "c": "#0000008c"
+        },
+        {
+         "o": 1,
+         "c": "#000000d9"
+        }
+       ]
+      }
+     },
+     {
+      "id": "mm4a-cap-books-3",
+      "type": "text",
+      "name": "Top caption",
+      "x": 36,
+      "y": 31.5,
+      "w": 1528,
+      "h": 97,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "I will just read one chapter"
+       }
+      ],
+      "font": "anton",
+      "size": 97,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "stroke": {
+       "c": "#000000",
+       "w": 4.5
+      }
+     },
+     {
+      "id": "mm4a-cap-books-4",
+      "type": "text",
+      "name": "Bottom caption",
+      "x": 36,
+      "y": 771.5,
+      "w": 1528,
+      "h": 97,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "It is 3 AM and the book is finished"
+       }
+      ],
+      "font": "anton",
+      "size": 97,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "stroke": {
+       "c": "#000000",
+       "w": 4.5
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "books-13": {
+    "id": "books-13",
+    "mime": "image/webp",
+    "w": 960,
+    "h": 1280,
+    "url": "/templates/assets/books-13.webp",
+    "name": "books-13"
+   }
+  },
+  "meta": {
+   "templateId": "mm4a-cap-books",
+   "locale": "en",
+   "tags": [
+    "topic:humor",
+    "meme",
+    "funny",
+    "english",
+    "books",
+    "reading"
+   ]
+  }
+ }
+}

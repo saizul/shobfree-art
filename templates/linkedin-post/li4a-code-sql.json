@@ -1,0 +1,704 @@
+{
+ "id": "li4a-code-sql",
+ "title": {
+  "en": "SQL tip for LinkedIn",
+  "bn": "এসকিউএল টিপ"
+ },
+ "category": "linkedin-post",
+ "size": {
+  "w": 1200,
+  "h": 1200,
+  "presetId": "li-post"
+ },
+ "tags": [
+  "topic:technology",
+  "tech",
+  "english",
+  "coding",
+  "sql",
+  "data",
+  "topic:business"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans",
+  "jetbrains-mono"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "li4a-code-sql",
+  "name": "SQL tip for LinkedIn",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 1200,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "li-post"
+  },
+  "pages": [
+   {
+    "id": "li4a-code-sql-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#eff6ff"
+    },
+    "objects": [
+     {
+      "id": "li4a-code-sql-0",
+      "type": "shape",
+      "name": "Grid",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1200,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b25450f"
+      },
+      "d": "M71.3 0L72.7 0L72.7 1200L71.3 1200ZM143.3 0L144.7 0L144.7 1200L143.3 1200ZM215.3 0L216.7 0L216.7 1200L215.3 1200ZM287.3 0L288.7 0L288.7 1200L287.3 1200ZM359.3 0L360.7 0L360.7 1200L359.3 1200ZM431.3 0L432.7 0L432.7 1200L431.3 1200ZM503.3 0L504.7 0L504.7 1200L503.3 1200ZM575.3 0L576.7 0L576.7 1200L575.3 1200ZM647.3 0L648.7 0L648.7 1200L647.3 1200ZM719.3 0L720.7 0L720.7 1200L719.3 1200ZM791.3 0L792.7 0L792.7 1200L791.3 1200ZM863.3 0L864.7 0L864.7 1200L863.3 1200ZM935.3 0L936.7 0L936.7 1200L935.3 1200ZM1007.3 0L1008.7 0L1008.7 1200L1007.3 1200ZM1079.3 0L1080.7 0L1080.7 1200L1079.3 1200ZM1151.3 0L1152.7 0L1152.7 1200L1151.3 1200ZM0 71.3L1200 71.3L1200 72.7L0 72.7ZM0 143.3L1200 143.3L1200 144.7L0 144.7ZM0 215.3L1200 215.3L1200 216.7L0 216.7ZM0 287.3L1200 287.3L1200 288.7L0 288.7ZM0 359.3L1200 359.3L1200 360.7L0 360.7ZM0 431.3L1200 431.3L1200 432.7L0 432.7ZM0 503.3L1200 503.3L1200 504.7L0 504.7ZM0 575.3L1200 575.3L1200 576.7L0 576.7ZM0 647.3L1200 647.3L1200 648.7L0 648.7ZM0 719.3L1200 719.3L1200 720.7L0 720.7ZM0 791.3L1200 791.3L1200 792.7L0 792.7ZM0 863.3L1200 863.3L1200 864.7L0 864.7ZM0 935.3L1200 935.3L1200 936.7L0 936.7ZM0 1007.3L1200 1007.3L1200 1008.7L0 1008.7ZM0 1079.3L1200 1079.3L1200 1080.7L0 1080.7ZM0 1151.3L1200 1151.3L1200 1152.7L0 1152.7Z"
+     },
+     {
+      "id": "li4a-code-sql-2",
+      "type": "shape",
+      "name": "Kicker shape",
+      "shape": "rect",
+      "x": 78,
+      "y": 78,
+      "w": 210.84,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "radius": 32.4
+     },
+     {
+      "id": "li4a-code-sql-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 103.92,
+      "y": 92.4,
+      "w": 159,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Data tip"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.8,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-code-sql-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 78,
+      "y": 166.8,
+      "w": 1044,
+      "h": 171.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Find your top 5 customers by revenue"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 84,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-code-sql-4",
+      "type": "shape",
+      "name": "Editor window",
+      "shape": "rect",
+      "x": 78,
+      "y": 417.32,
+      "w": 1044,
+      "h": 502.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#14161f"
+      },
+      "radius": 24,
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 14.399999999999999,
+       "blur": 48
+      }
+     },
+     {
+      "id": "li4a-code-sql-5",
+      "type": "shape",
+      "name": "Editor bar",
+      "shape": "rect",
+      "x": 78,
+      "y": 417.32,
+      "w": 1044,
+      "h": 72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#232634"
+      },
+      "radius": 24
+     },
+     {
+      "id": "li4a-code-sql-6",
+      "type": "shape",
+      "name": "Editor bar base",
+      "shape": "rect",
+      "x": 78,
+      "y": 465.32,
+      "w": 1044,
+      "h": 24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#232634"
+      }
+     },
+     {
+      "id": "li4a-code-sql-7",
+      "type": "shape",
+      "name": "Window dot",
+      "shape": "ellipse",
+      "x": 109.2,
+      "y": 442.52,
+      "w": 21.6,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff5f57"
+      }
+     },
+     {
+      "id": "li4a-code-sql-8",
+      "type": "shape",
+      "name": "Window dot",
+      "shape": "ellipse",
+      "x": 145.2,
+      "y": 442.52,
+      "w": 21.6,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#febc2e"
+      }
+     },
+     {
+      "id": "li4a-code-sql-9",
+      "type": "shape",
+      "name": "Window dot",
+      "shape": "ellipse",
+      "x": 181.2,
+      "y": 442.52,
+      "w": 21.6,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#28c840"
+      }
+     },
+     {
+      "id": "li4a-code-sql-a",
+      "type": "text",
+      "name": "File name",
+      "x": 246,
+      "y": 435.324,
+      "w": 626.4,
+      "h": 41.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "report.sql"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 27.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c9cdd8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-code-sql-b",
+      "type": "text",
+      "name": "Line number",
+      "x": 96,
+      "y": 525.32,
+      "w": 48,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a93a8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-code-sql-c",
+      "type": "text",
+      "name": "Code line",
+      "x": 162,
+      "y": 525.32,
+      "w": 924,
+      "h": 50.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SELECT",
+        "fill": "#c792ea"
+       },
+       {
+        "text": " customer, SUM(total) AS revenue"
+       }
+      ],
+      "font": "jetbrains-mono",
+      "size": 36,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e6e9f2"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-code-sql-d",
+      "type": "text",
+      "name": "Line number",
+      "x": 96,
+      "y": 581.12,
+      "w": 48,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a93a8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-code-sql-e",
+      "type": "text",
+      "name": "Code line",
+      "x": 162,
+      "y": 581.12,
+      "w": 924,
+      "h": 50.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "FROM",
+        "fill": "#c792ea"
+       },
+       {
+        "text": " orders"
+       }
+      ],
+      "font": "jetbrains-mono",
+      "size": 36,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e6e9f2"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-code-sql-f",
+      "type": "text",
+      "name": "Line number",
+      "x": 96,
+      "y": 636.92,
+      "w": 48,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a93a8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-code-sql-g",
+      "type": "text",
+      "name": "Code line",
+      "x": 162,
+      "y": 636.92,
+      "w": 924,
+      "h": 50.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "WHERE",
+        "fill": "#c792ea"
+       },
+       {
+        "text": " year = "
+       },
+       {
+        "text": "2025",
+        "fill": "#f78c6c"
+       }
+      ],
+      "font": "jetbrains-mono",
+      "size": 36,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e6e9f2"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-code-sql-h",
+      "type": "text",
+      "name": "Line number",
+      "x": 96,
+      "y": 692.72,
+      "w": 48,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a93a8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-code-sql-i",
+      "type": "text",
+      "name": "Code line",
+      "x": 162,
+      "y": 692.72,
+      "w": 924,
+      "h": 50.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "GROUP "
+       },
+       {
+        "text": "BY",
+        "fill": "#c792ea"
+       },
+       {
+        "text": " customer"
+       }
+      ],
+      "font": "jetbrains-mono",
+      "size": 36,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e6e9f2"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-code-sql-j",
+      "type": "text",
+      "name": "Line number",
+      "x": 96,
+      "y": 748.52,
+      "w": 48,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a93a8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-code-sql-k",
+      "type": "text",
+      "name": "Code line",
+      "x": 162,
+      "y": 748.52,
+      "w": 924,
+      "h": 50.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ORDER",
+        "fill": "#c792ea"
+       },
+       {
+        "text": " "
+       },
+       {
+        "text": "BY",
+        "fill": "#c792ea"
+       },
+       {
+        "text": " revenue DESC"
+       }
+      ],
+      "font": "jetbrains-mono",
+      "size": 36,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e6e9f2"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-code-sql-l",
+      "type": "text",
+      "name": "Line number",
+      "x": 96,
+      "y": 804.32,
+      "w": 48,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a93a8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-code-sql-m",
+      "type": "text",
+      "name": "Code line",
+      "x": 162,
+      "y": 804.32,
+      "w": 924,
+      "h": 50.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "LIMIT "
+       },
+       {
+        "text": "5",
+        "fill": "#f78c6c"
+       },
+       {
+        "text": ";"
+       }
+      ],
+      "font": "jetbrains-mono",
+      "size": 36,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e6e9f2"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li4a-code-sql-n",
+      "type": "icon",
+      "name": "Tip icon",
+      "icon": "lucide:lightbulb",
+      "x": 78,
+      "y": 970.52,
+      "w": 48,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "li4a-code-sql-o",
+      "type": "text",
+      "name": "Takeaway",
+      "x": 150,
+      "y": 968.12,
+      "w": 972,
+      "h": 52.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Swap SUM for COUNT to find your most frequent buyers."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 34.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "li4a-code-sql",
+   "locale": "en",
+   "tags": [
+    "topic:technology",
+    "tech",
+    "english",
+    "coding",
+    "sql",
+    "data",
+    "topic:business"
+   ]
+  }
+ }
+}

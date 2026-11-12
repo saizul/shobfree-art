@@ -1,0 +1,416 @@
+{
+ "id": "id4h-student-uni",
+ "title": {
+  "en": "University student card"
+ },
+ "category": "id-card",
+ "size": {
+  "w": 638,
+  "h": 1016,
+  "presetId": "id-card"
+ },
+ "tags": [
+  "topic:education",
+  "university id",
+  "student card",
+  "college id",
+  "photo id",
+  "campus card",
+  "id card",
+  "badge",
+  "name badge",
+  "lanyard",
+  "red",
+  "burgundy",
+  "serif",
+  "modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-serif-display",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "id4h-student-uni",
+  "name": "University student card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 638,
+   "h": 1016,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "id-card"
+  },
+  "pages": [
+   {
+    "id": "id4h-student-uni-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "id4h-student-uni-0",
+      "type": "shape",
+      "name": "Side stripe",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 127.6,
+      "h": 1016,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      }
+     },
+     {
+      "id": "id4h-student-uni-1",
+      "type": "text",
+      "name": "School",
+      "x": -343,
+      "y": 491,
+      "w": 812.8,
+      "h": 34.23,
+      "rot": -90,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kingsbridge University"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 32.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id4h-student-uni-2",
+      "type": "text",
+      "name": "Card type",
+      "x": 149.3,
+      "y": 24.8,
+      "w": 467,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Student card"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#836313"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id4h-student-uni-3",
+      "type": "shape",
+      "name": "Photo placeholder",
+      "shape": "rect",
+      "x": 149.3,
+      "y": 80.6,
+      "w": 289.54,
+      "h": 345.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 160,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#9b2c2c"
+        },
+        {
+         "o": 1,
+         "c": "#dba569"
+        }
+       ]
+      },
+      "mask": {
+       "frame": "rounded"
+      },
+      "radius": 15.5
+     },
+     {
+      "id": "id4h-student-uni-4",
+      "type": "shape",
+      "name": "Photo placeholder art",
+      "shape": "path",
+      "x": 149.3,
+      "y": 80.6,
+      "w": 289.54,
+      "h": 345.58,
+      "rot": 0,
+      "opacity": 0.22,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M122.8 149.6H166.8Q173.7 149.6 173.7 156.6V189Q173.7 196 166.8 196H122.8Q115.8 196 115.8 189V156.6Q115.8 149.6 122.8 149.6ZM124 153.7Q119.9 153.7 119.9 157.8V187.7Q119.9 191.9 124 191.9H165.5Q169.7 191.9 169.7 187.7V157.8Q169.7 153.7 165.5 153.7ZM151.1 164.5a5.2 5.2 0 1 0 10.4 0a5.2 5.2 0 1 0 -10.4 0ZM119.9 187.6L136.7 172.8L149.4 182.1L157.5 176.5L169.7 186.7L169.7 191.9L119.9 191.9Z",
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "id4h-student-uni-5",
+      "type": "text",
+      "name": "Name",
+      "x": 149.3,
+      "y": 447.88,
+      "w": 467,
+      "h": 40.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Leo Fischer"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 38.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id4h-student-uni-6",
+      "type": "text",
+      "name": "Field label",
+      "x": 149.3,
+      "y": 504.12,
+      "w": 186.8,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Grade"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#75484f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id4h-student-uni-7",
+      "type": "text",
+      "name": "Field value",
+      "x": 326.76,
+      "y": 504.12,
+      "w": 289.54,
+      "h": 32.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "BSc Biology"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id4h-student-uni-8",
+      "type": "text",
+      "name": "Field label",
+      "x": 149.3,
+      "y": 549.07,
+      "w": 186.8,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ID"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#75484f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id4h-student-uni-9",
+      "type": "text",
+      "name": "Field value",
+      "x": 326.76,
+      "y": 549.07,
+      "w": 289.54,
+      "h": 32.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "K2027-55102"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id4h-student-uni-a",
+      "type": "text",
+      "name": "Field label",
+      "x": 149.3,
+      "y": 594.02,
+      "w": 186.8,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Valid"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#75484f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id4h-student-uni-b",
+      "type": "text",
+      "name": "Field value",
+      "x": 326.76,
+      "y": 594.02,
+      "w": 289.54,
+      "h": 32.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sep 2030"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id4h-student-uni-c",
+      "type": "shape",
+      "name": "Code pattern",
+      "shape": "path",
+      "x": 420.16,
+      "y": 798.16,
+      "w": 196.14,
+      "h": 196.14,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "d": "M0 0L21.8 0L21.8 21.8L0 21.8ZM0 21.8L21.8 21.8L21.8 43.6L0 43.6ZM0 43.6L21.8 43.6L21.8 65.4L0 65.4ZM0 109L21.8 109L21.8 130.8L0 130.8ZM0 130.8L21.8 130.8L21.8 152.6L0 152.6ZM0 152.6L21.8 152.6L21.8 174.3L0 174.3ZM0 174.3L21.8 174.3L21.8 196.1L0 196.1ZM21.8 0L43.6 0L43.6 21.8L21.8 21.8ZM21.8 43.6L43.6 43.6L43.6 65.4L21.8 65.4ZM21.8 109L43.6 109L43.6 130.8L21.8 130.8ZM21.8 130.8L43.6 130.8L43.6 152.6L21.8 152.6ZM21.8 174.3L43.6 174.3L43.6 196.1L21.8 196.1ZM43.6 0L65.4 0L65.4 21.8L43.6 21.8ZM43.6 21.8L65.4 21.8L65.4 43.6L43.6 43.6ZM43.6 43.6L65.4 43.6L65.4 65.4L43.6 65.4ZM43.6 65.4L65.4 65.4L65.4 87.2L43.6 87.2ZM43.6 87.2L65.4 87.2L65.4 109L43.6 109ZM43.6 130.8L65.4 130.8L65.4 152.6L43.6 152.6ZM43.6 152.6L65.4 152.6L65.4 174.3L43.6 174.3ZM43.6 174.3L65.4 174.3L65.4 196.1L43.6 196.1ZM65.4 0L87.2 0L87.2 21.8L65.4 21.8ZM65.4 43.6L87.2 43.6L87.2 65.4L65.4 65.4ZM65.4 130.8L87.2 130.8L87.2 152.6L65.4 152.6ZM65.4 152.6L87.2 152.6L87.2 174.3L65.4 174.3ZM65.4 174.3L87.2 174.3L87.2 196.1L65.4 196.1ZM87.2 0L109 0L109 21.8L87.2 21.8ZM87.2 21.8L109 21.8L109 43.6L87.2 43.6ZM87.2 43.6L109 43.6L109 65.4L87.2 65.4ZM87.2 65.4L109 65.4L109 87.2L87.2 87.2ZM87.2 87.2L109 87.2L109 109L87.2 109ZM87.2 130.8L109 130.8L109 152.6L87.2 152.6ZM109 43.6L130.8 43.6L130.8 65.4L109 65.4ZM109 65.4L130.8 65.4L130.8 87.2L109 87.2ZM109 152.6L130.8 152.6L130.8 174.3L109 174.3ZM109 174.3L130.8 174.3L130.8 196.1L109 196.1ZM130.8 0L152.6 0L152.6 21.8L130.8 21.8ZM130.8 21.8L152.6 21.8L152.6 43.6L130.8 43.6ZM130.8 43.6L152.6 43.6L152.6 65.4L130.8 65.4ZM130.8 174.3L152.6 174.3L152.6 196.1L130.8 196.1ZM152.6 0L174.3 0L174.3 21.8L152.6 21.8ZM152.6 43.6L174.3 43.6L174.3 65.4L152.6 65.4ZM152.6 65.4L174.3 65.4L174.3 87.2L152.6 87.2ZM152.6 87.2L174.3 87.2L174.3 109L152.6 109ZM152.6 152.6L174.3 152.6L174.3 174.3L152.6 174.3ZM174.3 0L196.1 0L196.1 21.8L174.3 21.8ZM174.3 21.8L196.1 21.8L196.1 43.6L174.3 43.6ZM174.3 43.6L196.1 43.6L196.1 65.4L174.3 65.4ZM174.3 87.2L196.1 87.2L196.1 109L174.3 109ZM174.3 130.8L196.1 130.8L196.1 152.6L174.3 152.6ZM174.3 174.3L196.1 174.3L196.1 196.1L174.3 196.1Z"
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "id4h-student-uni",
+   "locale": "en",
+   "tags": [
+    "topic:education",
+    "university id",
+    "student card",
+    "college id",
+    "photo id",
+    "campus card",
+    "id card",
+    "badge",
+    "name badge",
+    "lanyard",
+    "red",
+    "burgundy",
+    "serif",
+    "modern",
+    "english"
+   ]
+  }
+ }
+}

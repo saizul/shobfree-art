@@ -1,0 +1,962 @@
+{
+ "id": "fl4k-route-mountain",
+ "title": {
+  "en": "Mountain hike tour flyer"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "flyer",
+  "leaflet",
+  "handout",
+  "print",
+  "local business",
+  "small business",
+  "topic:travel",
+  "topic:nature",
+  "topic:fitness",
+  "hiking tour",
+  "mountain guide",
+  "trekking",
+  "adventure tour",
+  "outdoor",
+  "green",
+  "gold",
+  "natural",
+  "condensed sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "source-sans-3",
+  "oswald"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl4k-route-mountain",
+  "name": "Mountain hike tour flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "fl4k-route-mountain-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b3b2e"
+    },
+    "objects": [
+     {
+      "id": "fl4k-route-mountain-0",
+      "type": "image",
+      "name": "Photo: mountain",
+      "asset": "mountain-02",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 1192.72,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 110,
+       "w": 1280,
+       "h": 616
+      }
+     },
+     {
+      "id": "fl4k-route-mountain-1",
+      "type": "shape",
+      "name": "Photo scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 238.54,
+      "w": 2480,
+      "h": 954.18,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#0000000d"
+        },
+        {
+         "o": 0.4,
+         "c": "#00000080"
+        },
+        {
+         "o": 1,
+         "c": "#000000b3"
+        }
+       ]
+      }
+     },
+     {
+      "id": "fl4k-route-mountain-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 148.8,
+      "y": 443.2,
+      "w": 2182.4,
+      "h": 96.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Guided day hike"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 64.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 148.8,
+      "y": 564.75,
+      "w": 2182.4,
+      "h": 528.77,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Summit of Pine Ridge"
+       }
+      ],
+      "font": "oswald",
+      "size": 259.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-4",
+      "type": "text",
+      "name": "Subheading",
+      "x": 148.8,
+      "y": 1291.92,
+      "w": 2182.4,
+      "h": 104.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A moderate hike with a qualified mountain leader. Lunch included."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 69.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-5",
+      "type": "shape",
+      "name": "Route",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 3508,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "d": "M238.5 1618L257.4 1632.9L268.2 1619.2L249.3 1604.4ZM249.1 1626L269.2 1643.3L280.5 1630.2L260.4 1612.9ZM289.6 1662.5L313.1 1685.4L325.2 1673L301.7 1650.1ZM305.7 1678.1L330.3 1702.3L342.5 1690L317.8 1665.7ZM360.2 1731.9L387.7 1758.7L399.8 1746.3L372.4 1719.5ZM380.2 1751.5L408.4 1778.6L420.5 1766.1L392.3 1739ZM444.2 1812.1L474.3 1839.1L485.9 1826.2L455.8 1799.2ZM466.6 1832.3L497.1 1858.7L508.5 1845.6L477.9 1819.2ZM535.5 1889.8L567 1913.2L577.4 1899.3L545.9 1875.9ZM558.8 1907.3L590.5 1929.2L600.3 1914.9L568.7 1893ZM628.4 1951.9L660.2 1967.5L667.8 1951.9L636 1936.3ZM651.2 1963.5L682.9 1976.3L689.4 1960.2L657.7 1947.4ZM718 1985.3L748.6 1987.5L749.8 1970.1L719.2 1968ZM739.6 1987.5L769.8 1984.9L768.3 1967.6L738.1 1970.2ZM803 1974.1L832 1958.7L823.9 1943.4L794.9 1958.7ZM823.7 1963.6L852.3 1945L842.8 1930.5L814.3 1949ZM884.9 1918.7L912.4 1893.3L900.7 1880.6L873.2 1906ZM905.1 1900.3L932.4 1873.4L920.2 1861L892.9 1888ZM965.1 1838.7L992 1809.4L979.2 1797.6L952.3 1827ZM985 1817L1011.8 1787.5L999 1775.8L972.2 1805.4ZM1044.2 1752.3L1071.3 1724.3L1058.8 1712.2L1031.7 1740.3ZM1063.8 1731.8L1091.1 1704.9L1078.9 1692.6L1051.6 1719.5ZM1122 1677.3L1150.2 1656.1L1139.7 1642.2L1111.6 1663.5ZM1141.2 1662.4L1169.7 1643.8L1160.3 1629.3L1131.7 1647.8ZM1197.4 1630.7L1227.3 1623.3L1223.1 1606.5L1193.2 1613.9ZM1215.7 1625.2L1245.9 1622.6L1244.4 1605.3L1214.2 1607.9ZM1271.6 1627.2L1301.2 1638.9L1307.6 1622.7L1278 1611.1ZM1290.9 1634.1L1319.9 1649.5L1328 1634.2L1299 1618.8ZM1349.5 1670.5L1377.2 1694.1L1388.5 1680.8L1360.7 1657.3ZM1369.2 1686.9L1396.7 1712.3L1408.4 1699.6L1380.9 1674.2ZM1428.5 1744.7L1455.4 1773.6L1468.1 1761.7L1441.2 1732.8ZM1448.3 1765.8L1475.2 1795.2L1488 1783.5L1461.1 1754.1ZM1507.9 1831.1L1534.8 1860L1547.5 1848.2L1520.6 1819.3ZM1527.7 1852.6L1554.8 1880.6L1567.3 1868.6L1540.2 1840.5ZM1587.5 1912.1L1615.3 1935.6L1626.5 1922.3L1598.8 1898.8ZM1607.6 1929.4L1635.7 1950.6L1646.2 1936.8L1618 1915.5ZM1668.4 1970.1L1698 1981.8L1704.4 1965.7L1674.8 1954ZM1689.2 1979L1719.1 1986.4L1723.3 1969.6L1693.4 1962.1ZM1752.8 1986.5L1783.9 1980.4L1780.6 1963.4L1749.4 1969.5ZM1774.7 1982.7L1806.2 1973L1801.1 1956.4L1769.6 1966.1ZM1842.9 1956.5L1874.7 1938.6L1866.2 1923.4L1834.3 1941.4ZM1866.1 1943.7L1897.9 1923.6L1888.7 1909L1856.9 1929ZM1936.4 1896L1967.7 1871.4L1956.9 1857.7L1925.7 1882.4ZM1959.7 1877.8L1990.7 1852.1L1979.6 1838.8L1948.7 1864.4ZM2028.2 1819.1L2057.7 1791.8L2045.9 1779L2016.4 1806.3ZM2050.2 1798.8L2079.1 1771.5L2067.1 1758.9L2038.2 1786.2ZM2112.4 1739.2L2138.9 1713L2126.7 1700.6L2100.2 1726.8ZM2131.5 1720.3L2157.1 1695L2144.9 1682.7L2119.3 1708ZM2182.8 1669.8L2205.3 1648.5L2193.3 1635.9L2170.9 1657.2ZM2197.5 1655.7L2218.8 1636.3L2207.1 1623.5L2185.8 1642.9ZM2210.8 1643.3L2230.9 1626L2219.6 1612.9L2199.5 1630.2Z"
+     },
+     {
+      "id": "fl4k-route-mountain-6",
+      "type": "shape",
+      "name": "Stop disc",
+      "shape": "ellipse",
+      "x": 148.8,
+      "y": 1515.23,
+      "w": 198.4,
+      "h": 198.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "stroke": {
+       "c": "#e9c46a",
+       "w": 12.4
+      }
+     },
+     {
+      "id": "fl4k-route-mountain-7",
+      "type": "text",
+      "name": "Stop number",
+      "x": 148.8,
+      "y": 1573.53,
+      "w": 198.4,
+      "h": 81.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "oswald",
+      "size": 81.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-8",
+      "type": "text",
+      "name": "Stop",
+      "x": 148.8,
+      "y": 1748.35,
+      "w": 567.42,
+      "h": 66.81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Trailhead"
+       }
+      ],
+      "font": "oswald",
+      "size": 65.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-9",
+      "type": "shape",
+      "name": "Stop disc",
+      "shape": "ellipse",
+      "x": 644.8,
+      "y": 1879.23,
+      "w": 198.4,
+      "h": 198.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "stroke": {
+       "c": "#e9c46a",
+       "w": 12.4
+      }
+     },
+     {
+      "id": "fl4k-route-mountain-a",
+      "type": "text",
+      "name": "Stop number",
+      "x": 644.8,
+      "y": 1937.53,
+      "w": 198.4,
+      "h": 81.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "oswald",
+      "size": 81.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-b",
+      "type": "text",
+      "name": "Stop",
+      "x": 460.29,
+      "y": 2112.35,
+      "w": 567.42,
+      "h": 66.81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Waterfall"
+       }
+      ],
+      "font": "oswald",
+      "size": 65.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-c",
+      "type": "shape",
+      "name": "Stop disc",
+      "shape": "ellipse",
+      "x": 1140.8,
+      "y": 1515.23,
+      "w": 198.4,
+      "h": 198.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "stroke": {
+       "c": "#e9c46a",
+       "w": 12.4
+      }
+     },
+     {
+      "id": "fl4k-route-mountain-d",
+      "type": "text",
+      "name": "Stop number",
+      "x": 1140.8,
+      "y": 1573.53,
+      "w": 198.4,
+      "h": 81.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3"
+       }
+      ],
+      "font": "oswald",
+      "size": 81.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-e",
+      "type": "text",
+      "name": "Stop",
+      "x": 956.29,
+      "y": 1748.35,
+      "w": 567.42,
+      "h": 66.81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lake lunch"
+       }
+      ],
+      "font": "oswald",
+      "size": 65.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-f",
+      "type": "shape",
+      "name": "Stop disc",
+      "shape": "ellipse",
+      "x": 1636.8,
+      "y": 1879.23,
+      "w": 198.4,
+      "h": 198.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "stroke": {
+       "c": "#e9c46a",
+       "w": 12.4
+      }
+     },
+     {
+      "id": "fl4k-route-mountain-g",
+      "type": "text",
+      "name": "Stop number",
+      "x": 1636.8,
+      "y": 1937.53,
+      "w": 198.4,
+      "h": 81.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4"
+       }
+      ],
+      "font": "oswald",
+      "size": 81.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-h",
+      "type": "text",
+      "name": "Stop",
+      "x": 1452.29,
+      "y": 2112.35,
+      "w": 567.42,
+      "h": 66.81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ridge path"
+       }
+      ],
+      "font": "oswald",
+      "size": 65.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-i",
+      "type": "shape",
+      "name": "Stop disc",
+      "shape": "ellipse",
+      "x": 2132.8,
+      "y": 1515.23,
+      "w": 198.4,
+      "h": 198.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "stroke": {
+       "c": "#e9c46a",
+       "w": 12.4
+      }
+     },
+     {
+      "id": "fl4k-route-mountain-j",
+      "type": "text",
+      "name": "Stop number",
+      "x": 2132.8,
+      "y": 1573.53,
+      "w": 198.4,
+      "h": 81.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5"
+       }
+      ],
+      "font": "oswald",
+      "size": 81.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-k",
+      "type": "text",
+      "name": "Stop",
+      "x": 1763.78,
+      "y": 1748.35,
+      "w": 567.42,
+      "h": 66.81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Summit"
+       }
+      ],
+      "font": "oswald",
+      "size": 65.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-l",
+      "type": "shape",
+      "name": "Info card",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2689.6,
+      "w": 2182.4,
+      "h": 372,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl4k-route-mountain-m",
+      "type": "text",
+      "name": "Info label",
+      "x": 173.6,
+      "y": 2773.12,
+      "w": 496,
+      "h": 78.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Duration"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 52.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-n",
+      "type": "text",
+      "name": "Info value",
+      "x": 173.6,
+      "y": 2861.19,
+      "w": 496,
+      "h": 116.89,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7 hours"
+       }
+      ],
+      "font": "oswald",
+      "size": 114.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-o",
+      "type": "shape",
+      "name": "Info divider",
+      "shape": "rect",
+      "x": 694.4,
+      "y": 2764,
+      "w": 4.96,
+      "h": 223.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d5e4b"
+      }
+     },
+     {
+      "id": "fl4k-route-mountain-p",
+      "type": "text",
+      "name": "Info label",
+      "x": 719.2,
+      "y": 2773.12,
+      "w": 496,
+      "h": 78.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ascent"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 52.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-q",
+      "type": "text",
+      "name": "Info value",
+      "x": 719.2,
+      "y": 2861.19,
+      "w": 496,
+      "h": 116.89,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "850 m"
+       }
+      ],
+      "font": "oswald",
+      "size": 114.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-r",
+      "type": "shape",
+      "name": "Info divider",
+      "shape": "rect",
+      "x": 1240,
+      "y": 2764,
+      "w": 4.96,
+      "h": 223.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d5e4b"
+      }
+     },
+     {
+      "id": "fl4k-route-mountain-s",
+      "type": "text",
+      "name": "Info label",
+      "x": 1264.8,
+      "y": 2773.12,
+      "w": 496,
+      "h": 78.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Level"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 52.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-t",
+      "type": "text",
+      "name": "Info value",
+      "x": 1264.8,
+      "y": 2861.19,
+      "w": 496,
+      "h": 116.89,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Moderate"
+       }
+      ],
+      "font": "oswald",
+      "size": 114.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-u",
+      "type": "shape",
+      "name": "Info divider",
+      "shape": "rect",
+      "x": 1785.6,
+      "y": 2764,
+      "w": 4.96,
+      "h": 223.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d5e4b"
+      }
+     },
+     {
+      "id": "fl4k-route-mountain-v",
+      "type": "text",
+      "name": "Info label",
+      "x": 1810.4,
+      "y": 2773.12,
+      "w": 496,
+      "h": 78.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Price"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 52.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-w",
+      "type": "text",
+      "name": "Info value",
+      "x": 1810.4,
+      "y": 2861.19,
+      "w": 496,
+      "h": 116.89,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$95"
+       }
+      ],
+      "font": "oswald",
+      "size": 114.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-x",
+      "type": "text",
+      "name": "Call to action",
+      "x": 148.8,
+      "y": 3129.58,
+      "w": 2182.4,
+      "h": 94.66,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturdays May – Sept"
+       }
+      ],
+      "font": "oswald",
+      "size": 92.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-mountain-y",
+      "type": "text",
+      "name": "Contact",
+      "x": 148.8,
+      "y": 3244.08,
+      "w": 2182.4,
+      "h": 96.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0116  ·  pineridgeguides.example"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 64.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "mountain-02": {
+    "id": "mountain-02",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 835,
+    "url": "/templates/assets/mountain-02.webp",
+    "name": "mountain-02"
+   }
+  },
+  "meta": {
+   "templateId": "fl4k-route-mountain",
+   "locale": "en",
+   "tags": [
+    "flyer",
+    "leaflet",
+    "handout",
+    "print",
+    "local business",
+    "small business",
+    "topic:travel",
+    "topic:nature",
+    "topic:fitness",
+    "hiking tour",
+    "mountain guide",
+    "trekking",
+    "adventure tour",
+    "outdoor",
+    "green",
+    "gold",
+    "natural",
+    "condensed sans",
+    "english"
+   ]
+  }
+ }
+}

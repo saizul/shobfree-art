@@ -7,10 +7,11 @@ import { newDoc, presetById, type Command, type DesignDoc, type Engine } from '@
 import {
   createAutosaver, duplicateDesign, exportProject, getDesign, getPrefs, importProject, isPrivateModeLikely, isSafari,
   isQuotaError, projectFileName, restoreDesign, restoreVersion, saveDesign, setPrefs, storageEstimate, StorageError,
+  decodeShare, parseShareHash,
   type Autosaver, type Prefs, type StorageNoticeContext,
 } from '@art/storage';
 import { locale, t } from '../i18n';
-import { dialog, doc, engine, guides, panel, popover, saveError, saveState, toast, tplCat, view } from '../state/store';
+import { dialog, doc, engine, guides, panel, popover, readOnly, saveError, saveState, toast, tplCat, view } from '../state/store';
 import { designUrl, homeUrl, newDesignUrl, thumbScale, type StartState } from './urlstate';
 import { adoptDocAssets } from './assets';
 import { loadRecents } from './recents';
@@ -271,6 +272,50 @@ async function applyTemplateById(id: string) {
   } catch { /* ignore unknown template */ }
 }
 
+/* ---------- share links (#d= edit a copy, #v= view only; WP14) ---------- */
+function clearHash() {
+  try { history.replaceState(history.state, '', location.pathname + location.search); } catch { /* sandboxed */ }
+}
+
+/** Opens the design carried in a share-link fragment. Returns false when the hash is not a share link. */
+export async function openShared(hash: string): Promise<boolean> {
+  const sh = parseShareHash(hash);
+  if (!sh) return false;
+  await flushSafe();
+  let d: DesignDoc;
+  try { d = await decodeShare(sh.payload); } catch { toast(t('share.badLink'), undefined, 6000); clearHash(); return false; }
+  currentTrashed.value = false;
+  saveError.value = null;
+  urlFor = '';
+  view.value = 'editor';
+  if (sh.mode === 'view') {
+    readOnly.value = true;
+    panel.value = null;
+    await loadDoc(d, true); // pristine: never stored unless the visitor makes an editable copy
+    saveState.value = 'idle';
+    engine.value?.select([]);
+    return true;
+  }
+  readOnly.value = false;
+  await loadDoc(d, false);
+  clearHash();
+  setUrl(newDesignUrl(location.pathname, location.search.replace(/[?&]d=[^&]*/, ''), { w: d.size.w, h: d.size.h }));
+  saver?.notifyChange();
+  toast(t('share.openedCopy'), undefined, 5000);
+  return true;
+}
+
+/** View-only link → an editable local copy (stored in this browser). */
+export function editSharedCopy() {
+  if (!readOnly.value) return;
+  readOnly.value = false;
+  pristine = false;
+  hasOpenDesign.value = true;
+  clearHash();
+  saver?.notifyChange();
+  toast(t('share.openedCopy'), undefined, 5000);
+}
+
 /** Called once after the engine is mounted. */
 export async function startSession(e: Engine, start: StartState): Promise<void> {
   saver?.dispose();
@@ -281,6 +326,8 @@ export async function startSession(e: Engine, start: StartState): Promise<void> 
   try { prefs.value = await getPrefs(); } catch { /* defaults */ }
   guides.value = { ...guides.value, snap: prefs.value.snap, grid: prefs.value.grid ? 40 : 0 };
   e.setGuides({ snap: guides.value.snap, rulers: guides.value.rulers, grid: guides.value.grid, smartGuides: guides.value.snap });
+  addEventListener('hashchange', () => { if (parseShareHash(location.hash)) void openShared(location.hash); });
+  if (await openShared(location.hash)) return;
   if (start.cat) tplCat.value = start.cat;
   if (start.panel) panel.value = start.panel;
   else if (start.cat) panel.value = 'templates';

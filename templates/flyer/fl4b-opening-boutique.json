@@ -1,0 +1,741 @@
+{
+ "id": "fl4b-opening-boutique",
+ "title": {
+  "en": "Boutique opening flyer",
+  "bn": "বুটিক উদ্বোধন ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 1748,
+  "h": 2480,
+  "presetId": "a5"
+ },
+ "tags": [
+  "topic:fashion",
+  "flyer",
+  "boutique",
+  "grand opening"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cinzel",
+  "eb-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl4b-opening-boutique",
+  "name": "Boutique opening flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1748,
+   "h": 2480,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a5"
+  },
+  "pages": [
+   {
+    "id": "fl4b-opening-boutique-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fffdf7"
+    },
+    "objects": [
+     {
+      "id": "fl4b-opening-boutique-0",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "path",
+      "x": 122.36,
+      "y": 122.36,
+      "w": 1503.28,
+      "h": 992,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe4cc"
+      },
+      "d": "M0 992V751.6A751.6 751.6 0 0 1 1503.3 751.6V992Z"
+     },
+     {
+      "id": "fl4b-opening-boutique-1",
+      "type": "image",
+      "name": "Photo: fashion",
+      "asset": "fashion-03",
+      "x": 122.36,
+      "y": 122.36,
+      "w": 1503.28,
+      "h": 992,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 6,
+       "w": 1600,
+       "h": 1056
+      },
+      "mask": {
+       "d": "M0 1V0.5C0 0.225 .22 0 .5 0C.78 0 1 0.225 1 0.5V1Z"
+      }
+     },
+     {
+      "id": "fl4b-opening-boutique-2",
+      "type": "shape",
+      "name": "Ribbon",
+      "shape": "path",
+      "x": 69.92,
+      "y": 1009.48,
+      "w": 1608.16,
+      "h": 209.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "d": "M0 0L1608.2 0L1555.7 104.9L1608.2 209.8L0 209.8L52.4 104.9Z",
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 10.488,
+       "blur": 34.96
+      }
+     },
+     {
+      "id": "fl4b-opening-boutique-3",
+      "type": "text",
+      "name": "Ribbon text",
+      "x": 227.24,
+      "y": 1056.67,
+      "w": 1293.52,
+      "h": 115.39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Grand opening"
+       }
+      ],
+      "font": "cinzel",
+      "size": 104.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-boutique-4",
+      "type": "shape",
+      "name": "Date tile",
+      "shape": "rect",
+      "x": 1241.08,
+      "y": 1306.64,
+      "w": 384.56,
+      "h": 430.71,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 30.7648,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 13.984000000000002,
+       "blur": 43.7
+      }
+     },
+     {
+      "id": "fl4b-opening-boutique-5",
+      "type": "shape",
+      "name": "Date band",
+      "shape": "rect",
+      "x": 1241.08,
+      "y": 1306.64,
+      "w": 384.56,
+      "h": 115.37,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "radius": 30.7648
+     },
+     {
+      "id": "fl4b-opening-boutique-6",
+      "type": "shape",
+      "name": "Date band base",
+      "shape": "rect",
+      "x": 1241.08,
+      "y": 1375.86,
+      "w": 384.56,
+      "h": 46.15,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      }
+     },
+     {
+      "id": "fl4b-opening-boutique-7",
+      "type": "text",
+      "name": "Month",
+      "x": 1271.84,
+      "y": 1334.0089999999998,
+      "w": 323.03,
+      "h": 60.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sept"
+       }
+      ],
+      "font": "cinzel",
+      "size": 48.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#fffdf7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-boutique-8",
+      "type": "text",
+      "name": "Day",
+      "x": 1264.15,
+      "y": 1446.5469999999998,
+      "w": 338.41,
+      "h": 192.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12"
+       }
+      ],
+      "font": "cinzel",
+      "size": 192.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-boutique-9",
+      "type": "text",
+      "name": "Weekday",
+      "x": 1271.84,
+      "y": 1646.5381999999997,
+      "w": 323.03,
+      "h": 66.27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Friday"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 45.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-boutique-g",
+      "type": "text",
+      "name": "Headline",
+      "x": 122.36,
+      "y": 1306.64,
+      "w": 1031.32,
+      "h": 335.28,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Atelier Juno comes to Market Street"
+       }
+      ],
+      "font": "cinzel",
+      "size": 101.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-boutique-h",
+      "type": "text",
+      "name": "Subheading",
+      "x": 122.36,
+      "y": 1665.15,
+      "w": 1031.32,
+      "h": 68.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Handmade bags, leather goods and a few lovely surprises."
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 47,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-boutique-i",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 122.36,
+      "y": 1824.75,
+      "w": 716.68,
+      "h": 117.87,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 34.96
+     },
+     {
+      "id": "fl4b-opening-boutique-j",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:wine",
+      "x": 174.8,
+      "y": 1831.24,
+      "w": 104.88,
+      "h": 104.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      }
+     },
+     {
+      "id": "fl4b-opening-boutique-k",
+      "type": "text",
+      "name": "Perk",
+      "x": 314.64,
+      "y": 1822.19,
+      "w": 471.96,
+      "h": 122.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Champagne and live jazz"
+       }
+      ],
+      "font": "cinzel",
+      "size": 55.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-boutique-l",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 908.96,
+      "y": 1824.75,
+      "w": 716.68,
+      "h": 117.87,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 34.96
+     },
+     {
+      "id": "fl4b-opening-boutique-m",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:pencil",
+      "x": 961.4,
+      "y": 1831.24,
+      "w": 104.88,
+      "h": 104.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      }
+     },
+     {
+      "id": "fl4b-opening-boutique-n",
+      "type": "text",
+      "name": "Perk",
+      "x": 1101.24,
+      "y": 1829.23,
+      "w": 471.96,
+      "h": 108.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free monogramming"
+       }
+      ],
+      "font": "cinzel",
+      "size": 49.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-boutique-o",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 122.36,
+      "y": 1977.57,
+      "w": 716.68,
+      "h": 117.87,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 34.96
+     },
+     {
+      "id": "fl4b-opening-boutique-p",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:tag",
+      "x": 174.8,
+      "y": 1984.07,
+      "w": 104.88,
+      "h": 104.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      }
+     },
+     {
+      "id": "fl4b-opening-boutique-q",
+      "type": "text",
+      "name": "Perk",
+      "x": 314.64,
+      "y": 1975.02,
+      "w": 471.96,
+      "h": 122.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10% off opening day"
+       }
+      ],
+      "font": "cinzel",
+      "size": 55.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-boutique-r",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 908.96,
+      "y": 1977.57,
+      "w": 716.68,
+      "h": 117.87,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 34.96
+     },
+     {
+      "id": "fl4b-opening-boutique-s",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:users",
+      "x": 961.4,
+      "y": 1984.07,
+      "w": 104.88,
+      "h": 104.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      }
+     },
+     {
+      "id": "fl4b-opening-boutique-t",
+      "type": "text",
+      "name": "Perk",
+      "x": 1101.24,
+      "y": 1975.02,
+      "w": 471.96,
+      "h": 122.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Meet the makers"
+       }
+      ],
+      "font": "cinzel",
+      "size": 55.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-boutique-u",
+      "type": "shape",
+      "name": "Footer band",
+      "shape": "rect",
+      "x": 0,
+      "y": 2270.24,
+      "w": 1748,
+      "h": 209.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      }
+     },
+     {
+      "id": "fl4b-opening-boutique-v",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:calendar",
+      "x": 122.36,
+      "y": 2347.15,
+      "w": 59.43,
+      "h": 59.43,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      }
+     },
+     {
+      "id": "fl4b-opening-boutique-w",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 202.77,
+      "y": 2342.65,
+      "w": 403.21,
+      "h": 68.44,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Friday 12 September"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 47.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fffdf7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-boutique-x",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:clock",
+      "x": 623.45,
+      "y": 2347.15,
+      "w": 59.43,
+      "h": 59.43,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      }
+     },
+     {
+      "id": "fl4b-opening-boutique-y",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 703.86,
+      "y": 2342.65,
+      "w": 403.21,
+      "h": 68.44,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5 – 9 PM"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 47.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fffdf7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-boutique-z",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:map-pin",
+      "x": 1124.55,
+      "y": 2347.15,
+      "w": 59.43,
+      "h": 59.43,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      }
+     },
+     {
+      "id": "fl4b-opening-boutique-10",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 1204.95,
+      "y": 2342.65,
+      "w": 403.21,
+      "h": 68.44,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7 Market Street"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 47.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fffdf7"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fashion-03": {
+    "id": "fashion-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/fashion-03.webp",
+    "name": "fashion-03"
+   }
+  },
+  "meta": {
+   "templateId": "fl4b-opening-boutique",
+   "locale": "en",
+   "tags": [
+    "topic:fashion",
+    "flyer",
+    "boutique",
+    "grand opening"
+   ]
+  }
+ }
+}

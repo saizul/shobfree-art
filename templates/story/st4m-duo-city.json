@@ -1,0 +1,263 @@
+{
+ "id": "st4m-duo-city",
+ "title": {
+  "en": "Two-photo city break story"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "photo collage",
+  "collage",
+  "photo grid",
+  "picture collage",
+  "drag and drop photos",
+  "photo frame",
+  "story",
+  "instagram story",
+  "facebook story",
+  "personal",
+  "everyday",
+  "topic:travel",
+  "2 photos",
+  "city break",
+  "weekend trip",
+  "travel story",
+  "vertical 9:16",
+  "navy",
+  "dark blue",
+  "techy",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4m-duo-city",
+  "name": "Two-photo city break story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4m-duo-city-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "st4m-duo-city-0",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-16",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 682.56,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 76,
+       "w": 1280,
+       "h": 809
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "st4m-duo-city-1",
+      "type": "image",
+      "name": "Photo: night",
+      "asset": "night-03",
+      "x": 0,
+      "y": 699.84,
+      "w": 1080,
+      "h": 682.56,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 28,
+       "w": 1600,
+       "h": 1011
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "st4m-duo-city-2",
+      "type": "shape",
+      "name": "Title band",
+      "shape": "rect",
+      "x": 0,
+      "y": 1382.4,
+      "w": 1080,
+      "h": 537.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "st4m-duo-city-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 1564.77,
+      "w": 950.4,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weekend in the city"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4m-duo-city-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 1607.73,
+      "w": 950.4,
+      "h": 82.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Day Lights, Night Lights"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 81,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4m-duo-city-5",
+      "type": "text",
+      "name": "Date and place",
+      "x": 64.8,
+      "y": 1707.63,
+      "w": 950.4,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12 – 14 September"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-16": {
+    "id": "city-16",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/city-16.webp",
+    "name": "city-16"
+   },
+   "night-03": {
+    "id": "night-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/night-03.webp",
+    "name": "night-03"
+   }
+  },
+  "meta": {
+   "templateId": "st4m-duo-city",
+   "locale": "en",
+   "tags": [
+    "photo collage",
+    "collage",
+    "photo grid",
+    "picture collage",
+    "drag and drop photos",
+    "photo frame",
+    "story",
+    "instagram story",
+    "facebook story",
+    "personal",
+    "everyday",
+    "topic:travel",
+    "2 photos",
+    "city break",
+    "weekend trip",
+    "travel story",
+    "vertical 9:16",
+    "navy",
+    "dark blue",
+    "techy",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

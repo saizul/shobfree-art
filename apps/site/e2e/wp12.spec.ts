@@ -2,7 +2,7 @@ import { expect, test, type Page } from '@playwright/test';
 
 /**
  * WP12: home -> centre button opens a blank design; home -> Templates -> page 2 (30 cards) -> card -> editor loads it.
- * Needs the static build served on :4345 (`cd art && npm run build && python3 -m http.server 4345 -d dist`).
+ * Needs the static build served on :4362 (`cd art && npm run build && python3 -m http.server 4362 -d dist`).
  * Run: `cd art/apps/site && npx playwright test -c playwright.config.ts`
  */
 type Doc = { size: { w: number; h: number }; pages: { objects: unknown[] }[] };
@@ -38,8 +38,9 @@ test('mega menu: keyboard open/close (desktop) and accordion drawer (mobile)', a
   await expect(page.locator('[data-tpl-card]').first()).toBeVisible();
 });
 
-for (const lang of ['en', 'bn'] as const) {
-  const pre = lang === 'bn' ? '/bn' : '';
+// WP15: English-only site (the /bn/ variants are now redirects, covered in wp15.spec.ts).
+for (const lang of ['en'] as const) {
+  const pre = '';
 
   test(`${lang}: centre button opens the editor with a blank square design`, async ({ page }) => {
     await page.goto(`${pre}/`);
@@ -81,7 +82,8 @@ for (const lang of ['en', 'bn'] as const) {
       return null;
     }, id);
     expect(meta).not.toBeNull();
-    await card.click();
+    await card.click(); // WP15: opens the preview modal first
+    await page.locator('.tpm [data-edit-btn]').click();
     await expect(page).toHaveURL(new RegExp(`${pre}/editor/\\?template=${id}`));
     const d = await waitDoc(page, (x) => x.pages[0]!.objects.length > 0);
     expect(d.size.w).toBe(meta!.size.w);

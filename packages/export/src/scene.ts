@@ -344,15 +344,18 @@ interface GlyphRun {
 }
 
 /** Outline every visible run of a text object in box space. */
-function outlineRuns(o: TextObj, h: number, cx: BuildCtx): { runs: GlyphRun[]; decor: { segs: Seg[]; fill?: string }[]; bg: Seg[] } {
+function outlineRuns(o: TextObj, h: number, cx: BuildCtx): { runs: GlyphRun[]; decor: { segs: Seg[]; fill?: string }[]; bg: Seg[]; sys: TextDraw[] } {
   const te = cx.text;
   const runs: GlyphRun[] = [];
   const decor: { segs: Seg[]; fill?: string }[] = [];
   const bg: Seg[] = [];
+  const sys: TextDraw[] = [];
   let tofu = false;
   const add = (text: string, st: TStyle, x: number, y: number, m?: M) => {
     const r = te.shape(text, st, x, y);
     if (r.tofu && text.trim()) tofu = true;
+    // clusters no font file has (symbols, emoji): native system-font text, rasterised by the backends
+    for (const s of r.sys) sys.push({ text: s.text, x: s.x, y, css: te.css(st), ls: 0, ...(m ? { m } : {}), ...(st.fill ? { fill: st.fill } : {}) });
     runs.push({ segs: m ? transformSegs(r.segs, m) : r.segs, ...(st.fill ? { fill: st.fill } : {}), bold: r.synthBold ? st.size / 32 : 0 });
   };
   if (o.curve) {
@@ -390,12 +393,12 @@ function outlineRuns(o: TextObj, h: number, cx: BuildCtx): { runs: GlyphRun[]; d
   }
   if (tofu) cx.warn({ code: 'missing-font', message: `text ${o.id}: some characters have no glyph in the font files`, pageId: cx.pageId, objId: o.id });
   void h;
-  return { runs, decor, bg };
+  return { runs, decor, bg, sys };
 }
 
 async function buildTextOutline(o: TextObj, P: M, h: number, out: Node[], cx: BuildCtx, shadow: boolean) {
   const paint = (await toPaint(o.fill, o.w, h, cx)) ?? null;
-  const { runs, decor, bg } = outlineRuns(o, h, cx);
+  const { runs, decor, bg, sys } = outlineRuns(o, h, cx);
   if (bg.length && o.bgBox) out.push(pathNode(P, bg, { t: 'solid', c: o.bgBox.c }));
   const all = runs.flatMap((r) => r.segs);
   const passes = textPasses(o);
@@ -434,6 +437,7 @@ async function buildTextOutline(o: TextObj, P: M, h: number, out: Node[], cx: Bu
         const p: Paint | null = d.fill ? { t: 'solid', c: d.fill } : paint;
         if (p) out.push(pathNode(P, d.segs, p));
       }
+      if (sys.length) out.push({ k: 'text', m: P, draws: sys, paint: paint ?? { t: 'solid', c: fillColor(o.fill) }, mode: 'fill' });
     }
   }
 }

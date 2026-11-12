@@ -1,0 +1,586 @@
+{
+ "id": "st4b-perks-delivery",
+ "title": {
+  "en": "Food delivery perks story",
+  "bn": "ফুড ডেলিভারি স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:food",
+  "story",
+  "delivery",
+  "restaurant"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-perks-delivery",
+  "name": "Food delivery perks story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-perks-delivery-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fff1ec"
+    },
+    "objects": [
+     {
+      "id": "st4b-perks-delivery-0",
+      "type": "shape",
+      "name": "Corner circle",
+      "shape": "ellipse",
+      "x": 734.4,
+      "y": -345.6,
+      "w": 691.2,
+      "h": 691.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd3c4"
+      }
+     },
+     {
+      "id": "st4b-perks-delivery-1",
+      "type": "shape",
+      "name": "Corner circle",
+      "shape": "ellipse",
+      "x": -237.6,
+      "y": 1682.4,
+      "w": 475.2,
+      "h": 475.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b1f"
+      }
+     },
+     {
+      "id": "st4b-perks-delivery-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 212.02,
+      "w": 842.4,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Forno Nove delivers"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-perks-delivery-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 265.48,
+      "w": 842.4,
+      "h": 163.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pizza at your door, still hot"
+       }
+      ],
+      "font": "poppins",
+      "size": 75.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-perks-delivery-4",
+      "type": "shape",
+      "name": "Perk tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 638.44,
+      "w": 459,
+      "h": 481.95,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "radius": 27
+     },
+     {
+      "id": "st4b-perks-delivery-5",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:truck",
+      "x": 101.52,
+      "y": 675.16,
+      "w": 56.16,
+      "h": 56.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "st4b-perks-delivery-6",
+      "type": "text",
+      "name": "Perk title",
+      "x": 101.52,
+      "y": 751.84,
+      "w": 385.56,
+      "h": 39.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "30-minute delivery"
+       }
+      ],
+      "font": "poppins",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-perks-delivery-7",
+      "type": "text",
+      "name": "Perk text",
+      "x": 101.52,
+      "y": 800.12,
+      "w": 385.56,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Or your next pizza is free"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-perks-delivery-8",
+      "type": "shape",
+      "name": "Perk tile",
+      "shape": "rect",
+      "x": 556.2,
+      "y": 638.44,
+      "w": 459,
+      "h": 481.95,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 27,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 4.32,
+       "blur": 17.28
+      }
+     },
+     {
+      "id": "st4b-perks-delivery-9",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:package",
+      "x": 592.92,
+      "y": 675.16,
+      "w": 56.16,
+      "h": 56.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "st4b-perks-delivery-a",
+      "type": "text",
+      "name": "Perk title",
+      "x": 592.92,
+      "y": 751.84,
+      "w": 385.56,
+      "h": 39.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Insulated boxes"
+       }
+      ],
+      "font": "poppins",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-perks-delivery-b",
+      "type": "text",
+      "name": "Perk text",
+      "x": 592.92,
+      "y": 800.12,
+      "w": 385.56,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Crisp crust, every time"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-perks-delivery-c",
+      "type": "shape",
+      "name": "Perk tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1152.79,
+      "w": 459,
+      "h": 481.95,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 27,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 4.32,
+       "blur": 17.28
+      }
+     },
+     {
+      "id": "st4b-perks-delivery-d",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:map-pin",
+      "x": 101.52,
+      "y": 1189.51,
+      "w": 56.16,
+      "h": 56.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "st4b-perks-delivery-e",
+      "type": "text",
+      "name": "Perk title",
+      "x": 101.52,
+      "y": 1266.19,
+      "w": 385.56,
+      "h": 39.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Track your rider"
+       }
+      ],
+      "font": "poppins",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-perks-delivery-f",
+      "type": "text",
+      "name": "Perk text",
+      "x": 101.52,
+      "y": 1314.47,
+      "w": 385.56,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Live in the app"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-perks-delivery-g",
+      "type": "shape",
+      "name": "Perk tile",
+      "shape": "rect",
+      "x": 556.2,
+      "y": 1152.79,
+      "w": 459,
+      "h": 481.95,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "radius": 27
+     },
+     {
+      "id": "st4b-perks-delivery-h",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:tag",
+      "x": 592.92,
+      "y": 1189.51,
+      "w": 56.16,
+      "h": 56.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "st4b-perks-delivery-i",
+      "type": "text",
+      "name": "Perk title",
+      "x": 592.92,
+      "y": 1266.19,
+      "w": 385.56,
+      "h": 39.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Zero-fee Tuesdays"
+       }
+      ],
+      "font": "poppins",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-perks-delivery-j",
+      "type": "text",
+      "name": "Perk text",
+      "x": 592.92,
+      "y": 1314.47,
+      "w": 385.56,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No delivery charge"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-perks-delivery-k",
+      "type": "text",
+      "name": "Brand",
+      "x": 102.38,
+      "y": 1837.92,
+      "w": 207,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Forno Nove"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-perks-delivery-l",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 1845.68,
+      "w": 23.33,
+      "h": 23.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "st4b-perks-delivery-m",
+      "type": "text",
+      "name": "Website",
+      "x": 540,
+      "y": 1837.92,
+      "w": 475.2,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "fornonove.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 24.8,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "st4b-perks-delivery",
+   "locale": "en",
+   "tags": [
+    "topic:food",
+    "story",
+    "delivery",
+    "restaurant"
+   ]
+  }
+ }
+}

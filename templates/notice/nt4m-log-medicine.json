@@ -1,0 +1,695 @@
+{
+ "id": "nt4m-log-medicine",
+ "title": {
+  "en": "Medication log"
+ },
+ "category": "notice",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "notice",
+  "sign",
+  "printable sign",
+  "printable",
+  "blank template",
+  "topic:health",
+  "medication log",
+  "medicine tracker",
+  "health record",
+  "log sheet",
+  "a4",
+  "print",
+  "mint green",
+  "green",
+  "fresh",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "poppins",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "nt4m-log-medicine",
+  "name": "Medication log",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "nt4m-log-medicine-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "nt4m-log-medicine-0",
+      "type": "shape",
+      "name": "Header band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 446.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#024230"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-1",
+      "type": "icon",
+      "name": "Header icon",
+      "icon": "lucide:pill",
+      "x": 148.8,
+      "y": 99.2,
+      "w": 248,
+      "h": 248,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#82bcab"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 496,
+      "y": 114.45,
+      "w": 1835.2,
+      "h": 139.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Medication Log"
+       }
+      ],
+      "font": "poppins",
+      "size": 129,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-medicine-3",
+      "type": "text",
+      "name": "Subheading",
+      "x": 496,
+      "y": 268.65,
+      "w": 1835.2,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Record each dose given."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-medicine-4",
+      "type": "text",
+      "name": "Field label",
+      "x": 148.8,
+      "y": 545.6,
+      "w": 149,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Name"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-medicine-5",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 317.64,
+      "y": 606.42,
+      "w": 509.03,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9ced4"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-6",
+      "type": "text",
+      "name": "Field label",
+      "x": 901.07,
+      "y": 545.6,
+      "w": 216,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Doctor"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-medicine-7",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 1136.91,
+      "y": 606.42,
+      "w": 442.02,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9ced4"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-8",
+      "type": "text",
+      "name": "Field label",
+      "x": 1653.33,
+      "y": 545.6,
+      "w": 278,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Allergies"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-medicine-9",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 1951.17,
+      "y": 606.42,
+      "w": 380.03,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9ced4"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-a",
+      "type": "shape",
+      "name": "Table header",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 719.2,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#024230"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-b",
+      "type": "text",
+      "name": "Column heading",
+      "x": 173.6,
+      "y": 739.75,
+      "w": 255.94,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-medicine-c",
+      "type": "text",
+      "name": "Column heading",
+      "x": 479.14,
+      "y": 739.75,
+      "w": 212.29,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Time"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-medicine-d",
+      "type": "text",
+      "name": "Column heading",
+      "x": 741.02,
+      "y": 739.75,
+      "w": 692.42,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Medicine"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-medicine-e",
+      "type": "text",
+      "name": "Column heading",
+      "x": 1483.04,
+      "y": 739.75,
+      "w": 299.58,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dose"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-medicine-f",
+      "type": "text",
+      "name": "Column heading",
+      "x": 1832.22,
+      "y": 739.75,
+      "w": 474.18,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Given by"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-medicine-g",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 920.48,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ebf4f2"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-h",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1121.76,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ebf4f2"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-i",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1323.04,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ebf4f2"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-j",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1524.32,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ebf4f2"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-k",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1725.6,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ebf4f2"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-l",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1926.88,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ebf4f2"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-m",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2128.16,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ebf4f2"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-n",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2329.44,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ebf4f2"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-o",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2530.72,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ebf4f2"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-p",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2732,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ebf4f2"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-q",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2933.28,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ebf4f2"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-r",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 3134.56,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ebf4f2"
+      }
+     },
+     {
+      "id": "nt4m-log-medicine-s",
+      "type": "shape",
+      "name": "Table lines",
+      "shape": "path",
+      "x": 148.8,
+      "y": 819.84,
+      "w": 2182.4,
+      "h": 2415.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d5d9de"
+      },
+      "d": "M304.3 0L306.8 0L306.8 2415.4L304.3 2415.4ZM566.2 0L568.7 0L568.7 2415.4L566.2 2415.4ZM1308.2 0L1310.7 0L1310.7 2415.4L1308.2 2415.4ZM1657.4 0L1659.9 0L1659.9 2415.4L1657.4 2415.4ZM0 99.4L2182.4 99.4L2182.4 101.9L0 101.9ZM0 200L2182.4 200L2182.4 202.5L0 202.5ZM0 300.7L2182.4 300.7L2182.4 303.2L0 303.2ZM0 401.3L2182.4 401.3L2182.4 403.8L0 403.8ZM0 502L2182.4 502L2182.4 504.4L0 504.4ZM0 602.6L2182.4 602.6L2182.4 605.1L0 605.1ZM0 703.2L2182.4 703.2L2182.4 705.7L0 705.7ZM0 803.9L2182.4 803.9L2182.4 806.4L0 806.4ZM0 904.5L2182.4 904.5L2182.4 907L0 907ZM0 1005.2L2182.4 1005.2L2182.4 1007.6L0 1007.6ZM0 1105.8L2182.4 1105.8L2182.4 1108.3L0 1108.3ZM0 1206.4L2182.4 1206.4L2182.4 1208.9L0 1208.9ZM0 1307.1L2182.4 1307.1L2182.4 1309.6L0 1309.6ZM0 1407.7L2182.4 1407.7L2182.4 1410.2L0 1410.2ZM0 1508.4L2182.4 1508.4L2182.4 1510.8L0 1510.8ZM0 1609L2182.4 1609L2182.4 1611.5L0 1611.5ZM0 1709.6L2182.4 1709.6L2182.4 1712.1L0 1712.1ZM0 1810.3L2182.4 1810.3L2182.4 1812.8L0 1812.8ZM0 1910.9L2182.4 1910.9L2182.4 1913.4L0 1913.4ZM0 2011.6L2182.4 2011.6L2182.4 2014L0 2014ZM0 2112.2L2182.4 2112.2L2182.4 2114.7L0 2114.7ZM0 2212.8L2182.4 2212.8L2182.4 2215.3L0 2215.3ZM0 2313.5L2182.4 2313.5L2182.4 2316L0 2316Z"
+     },
+     {
+      "id": "nt4m-log-medicine-t",
+      "type": "shape",
+      "name": "Table border",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 719.2,
+      "w": 2182.4,
+      "h": 2516,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#d5d9de",
+       "w": 3.4720000000000004
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "nt4m-log-medicine",
+   "locale": "en",
+   "tags": [
+    "notice",
+    "sign",
+    "printable sign",
+    "printable",
+    "blank template",
+    "topic:health",
+    "medication log",
+    "medicine tracker",
+    "health record",
+    "log sheet",
+    "a4",
+    "print",
+    "mint green",
+    "green",
+    "fresh",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

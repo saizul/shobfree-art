@@ -1,0 +1,1432 @@
+{
+ "id": "iv4h-bold-cleaning",
+ "title": {
+  "en": "Cleaning service invoice"
+ },
+ "category": "invoice",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "topic:business",
+  "invoice",
+  "cleaning invoice",
+  "service invoice",
+  "small business",
+  "billing",
+  "bill",
+  "receipt",
+  "billing template",
+  "teal",
+  "aqua",
+  "modern",
+  "clean",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "poppins",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "iv4h-bold-cleaning",
+  "name": "Cleaning service invoice",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "iv4h-bold-cleaning-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "iv4h-bold-cleaning-0",
+      "type": "shape",
+      "name": "Header band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 644.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "iv4h-bold-cleaning-1",
+      "type": "text",
+      "name": "Document title",
+      "x": 198.4,
+      "y": 198.4,
+      "w": 1240,
+      "h": 171.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "INVOICE"
+       }
+      ],
+      "font": "poppins",
+      "size": 158.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-2",
+      "type": "text",
+      "name": "Company",
+      "x": 198.4,
+      "y": 406.72,
+      "w": 1240,
+      "h": 53.57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fresh Nest Cleaning"
+       }
+      ],
+      "font": "poppins",
+      "size": 49.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-3",
+      "type": "text",
+      "name": "Company details",
+      "x": 198.4,
+      "y": 481.12,
+      "w": 1364,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Northfield  ·  accounts@freshnest.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-4",
+      "type": "shape",
+      "name": "Amount tile",
+      "shape": "rect",
+      "x": 1289.6,
+      "y": 148.8,
+      "w": 992,
+      "h": 595.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 39.68000000000001,
+      "shadow": {
+       "c": "#00000026",
+       "x": 0,
+       "y": 14.879999999999999,
+       "blur": 49.6
+      }
+     },
+     {
+      "id": "iv4h-bold-cleaning-5",
+      "type": "text",
+      "name": "Amount label",
+      "x": 1349.12,
+      "y": 208.32,
+      "w": 872.96,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Amount due"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-6",
+      "type": "text",
+      "name": "Amount due",
+      "x": 1349.12,
+      "y": 282.72,
+      "w": 872.96,
+      "h": 117.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1,157.76"
+       }
+      ],
+      "font": "poppins",
+      "size": 109.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-7",
+      "type": "text",
+      "name": "Meta label",
+      "x": 1349.12,
+      "y": 456.32,
+      "w": 446.4,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Invoice no."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-8",
+      "type": "text",
+      "name": "Meta value",
+      "x": 1736,
+      "y": 456.32,
+      "w": 486.08,
+      "h": 34.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "FN-0342"
+       }
+      ],
+      "font": "poppins",
+      "size": 32.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-9",
+      "type": "text",
+      "name": "Meta label",
+      "x": 1349.12,
+      "y": 530.72,
+      "w": 446.4,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-a",
+      "type": "text",
+      "name": "Meta value",
+      "x": 1736,
+      "y": 530.72,
+      "w": 486.08,
+      "h": 34.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "31 March 2027"
+       }
+      ],
+      "font": "poppins",
+      "size": 32.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-b",
+      "type": "text",
+      "name": "Meta label",
+      "x": 1349.12,
+      "y": 605.12,
+      "w": 446.4,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Due date"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-c",
+      "type": "text",
+      "name": "Meta value",
+      "x": 1736,
+      "y": 605.12,
+      "w": 486.08,
+      "h": 34.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14 April 2027"
+       }
+      ],
+      "font": "poppins",
+      "size": 32.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-d",
+      "type": "text",
+      "name": "Bill to label",
+      "x": 198.4,
+      "y": 843.2,
+      "w": 1240,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bill to"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-e",
+      "type": "text",
+      "name": "Client",
+      "x": 198.4,
+      "y": 912.64,
+      "w": 1240,
+      "h": 40.18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Harper Dental Practice"
+       }
+      ],
+      "font": "poppins",
+      "size": 37.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-f",
+      "type": "text",
+      "name": "Client detail",
+      "x": 198.4,
+      "y": 972.16,
+      "w": 1240,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Accounts Payable"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-g",
+      "type": "text",
+      "name": "Client detail",
+      "x": 198.4,
+      "y": 1031.68,
+      "w": 1240,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14 High Street"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-h",
+      "type": "shape",
+      "name": "Table header",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1215.2,
+      "w": 2083.2,
+      "h": 114.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "radius": 19.840000000000003
+     },
+     {
+      "id": "iv4h-bold-cleaning-i",
+      "type": "text",
+      "name": "Table heading",
+      "x": 228.16,
+      "y": 1246.59,
+      "w": 982.08,
+      "h": 51.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Description"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-j",
+      "type": "text",
+      "name": "Table heading",
+      "x": 1269.76,
+      "y": 1246.59,
+      "w": 190.46,
+      "h": 51.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Qty"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-k",
+      "type": "text",
+      "name": "Table heading",
+      "x": 1519.74,
+      "y": 1246.59,
+      "w": 315.46,
+      "h": 51.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rate"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-l",
+      "type": "text",
+      "name": "Table heading",
+      "x": 1894.72,
+      "y": 1246.59,
+      "w": 357.12,
+      "h": 51.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Amount"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-m",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 228.16,
+      "y": 1363.38,
+      "w": 982.08,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Office cleaning (weekly)"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-n",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1269.76,
+      "y": 1363.38,
+      "w": 190.46,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-o",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1519.74,
+      "y": 1363.38,
+      "w": 315.46,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$180.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-p",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1894.72,
+      "y": 1363.38,
+      "w": 357.12,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$720.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-q",
+      "type": "shape",
+      "name": "Table row band",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1453.28,
+      "w": 2083.2,
+      "h": 124,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ebf3f3"
+      }
+     },
+     {
+      "id": "iv4h-bold-cleaning-r",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 228.16,
+      "y": 1487.38,
+      "w": 982.08,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Window cleaning"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-s",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1269.76,
+      "y": 1487.38,
+      "w": 190.46,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-t",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1519.74,
+      "y": 1487.38,
+      "w": 315.46,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$120.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-u",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1894.72,
+      "y": 1487.38,
+      "w": 357.12,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$120.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-v",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 228.16,
+      "y": 1611.38,
+      "w": 982.08,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Carpet deep clean"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-w",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1269.76,
+      "y": 1611.38,
+      "w": 190.46,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-x",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1519.74,
+      "y": 1611.38,
+      "w": 315.46,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$95.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-y",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1894.72,
+      "y": 1611.38,
+      "w": 357.12,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$190.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-z",
+      "type": "shape",
+      "name": "Table row band",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1701.28,
+      "w": 2083.2,
+      "h": 124,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ebf3f3"
+      }
+     },
+     {
+      "id": "iv4h-bold-cleaning-10",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 228.16,
+      "y": 1735.38,
+      "w": 982.08,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Consumables and supplies"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-11",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1269.76,
+      "y": 1735.38,
+      "w": 190.46,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-12",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1519.74,
+      "y": 1735.38,
+      "w": 315.46,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$42.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-13",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1894.72,
+      "y": 1735.38,
+      "w": 357.12,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$42.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-14",
+      "type": "text",
+      "name": "Total label",
+      "x": 1041.6,
+      "y": 1924.48,
+      "w": 682,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Subtotal"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-15",
+      "type": "text",
+      "name": "Total value",
+      "x": 1599.6,
+      "y": 1924.48,
+      "w": 682,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1,072.00"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-16",
+      "type": "text",
+      "name": "Total label",
+      "x": 1041.6,
+      "y": 2008.8,
+      "w": 682,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tax (8%)"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-17",
+      "type": "text",
+      "name": "Total value",
+      "x": 1599.6,
+      "y": 2008.8,
+      "w": 682,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$85.76"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-18",
+      "type": "shape",
+      "name": "Amount due band",
+      "shape": "rect",
+      "x": 1041.6,
+      "y": 2117.92,
+      "w": 1240,
+      "h": 133.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "radius": 24.8
+     },
+     {
+      "id": "iv4h-bold-cleaning-19",
+      "type": "text",
+      "name": "Total due label",
+      "x": 1081.28,
+      "y": 2155.11,
+      "w": 620,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Total due"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-1a",
+      "type": "text",
+      "name": "Total due",
+      "x": 1537.6,
+      "y": 2155.4,
+      "w": 704.32,
+      "h": 58.97,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1,157.76"
+       }
+      ],
+      "font": "poppins",
+      "size": 54.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-1b",
+      "type": "shape",
+      "name": "Payment box",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 2664.8,
+      "w": 1041.6,
+      "h": 496,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ebf3f3"
+      },
+      "radius": 34.72
+     },
+     {
+      "id": "iv4h-bold-cleaning-1c",
+      "type": "text",
+      "name": "Payment title",
+      "x": 248,
+      "y": 2714.4,
+      "w": 992,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Payment details"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-1d",
+      "type": "text",
+      "name": "Payment details",
+      "x": 248,
+      "y": 2788.8,
+      "w": 942.4,
+      "h": 104.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pay online: pay.freshnest.example\nOr transfer to account 4455 0099"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-1e",
+      "type": "text",
+      "name": "Terms",
+      "x": 198.4,
+      "y": 3260,
+      "w": 2083.2,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thank you for choosing Fresh Nest. Payment terms: 14 days."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-cleaning-1f",
+      "type": "text",
+      "name": "Thank you",
+      "x": 198.4,
+      "y": 3359.2,
+      "w": 2083.2,
+      "h": 42.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thank you for your business!"
+       }
+      ],
+      "font": "poppins",
+      "size": 39.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "iv4h-bold-cleaning",
+   "locale": "en",
+   "tags": [
+    "topic:business",
+    "invoice",
+    "cleaning invoice",
+    "service invoice",
+    "small business",
+    "billing",
+    "bill",
+    "receipt",
+    "billing template",
+    "teal",
+    "aqua",
+    "modern",
+    "clean",
+    "english"
+   ]
+  }
+ }
+}

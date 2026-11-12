@@ -5,26 +5,16 @@ import { kmeans } from '../src/lib/kmeans';
 import { keyToAction } from '../src/lib/keymap';
 import { fillCss, hsvToRgb, normHex, parseColor, rgbToHsv, toHex, docColors } from '../src/lib/color';
 import en from '../src/i18n/en.json';
-import bn from '../src/i18n/bn.json';
 import { num, t, locale } from '../src/i18n';
 
 const rect = (id: string, x: number, y = 0, w = 100, h = 100): Obj => ({ id, type: 'shape', shape: 'rect', x, y, w, h, rot: 0, opacity: 1, fill: { t: 'solid', c: '#ff0000' } });
 
-describe('i18n', () => {
-  it('en and bn have exactly the same keys and no empty strings', () => {
-    expect(Object.keys(bn).sort()).toEqual(Object.keys(en).sort());
-    for (const [k, v] of Object.entries(bn)) expect(v, k).not.toBe('');
-  });
-  it('bn strings are actually Bangla (not English copies) for UI words', () => {
-    const same = Object.keys(en).filter((k) => (en as any)[k] === (bn as any)[k] && !/^(app\.name|text\.(bnHeading|defaultBn)|dl\.(png|jpg|webp|svg|pdf)|tb\.[xy])$/.test(k));
-    expect(same).toEqual([]);
-  });
-  it('interpolates and localises digits', () => {
-    locale.value = 'bn';
-    expect(t('pages.page', { n: 12 })).toBe('পেজ ১২');
-    expect(num(50)).toBe('৫০');
+describe('i18n (English-only UI)', () => {
+  it('has no empty strings and interpolates', () => {
+    for (const [k, v] of Object.entries(en)) expect(v, k).not.toBe('');
     locale.value = 'en';
     expect(t('pages.of', { n: 1, m: 3 })).toBe('Page 1 of 3');
+    expect(num(50)).toBe('50');
   });
 });
 

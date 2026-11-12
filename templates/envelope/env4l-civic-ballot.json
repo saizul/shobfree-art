@@ -1,0 +1,430 @@
+{
+ "id": "env4l-civic-ballot",
+ "title": {
+  "en": "Election mail envelope (fictional county)"
+ },
+ "category": "envelope",
+ "size": {
+  "w": 2598,
+  "h": 1299,
+  "presetId": "envelope-dl"
+ },
+ "tags": [
+  "election mail",
+  "ballot envelope",
+  "voter information",
+  "civic",
+  "topic:politics",
+  "community",
+  "election",
+  "vote",
+  "campaign",
+  "envelope",
+  "dl envelope",
+  "mailing",
+  "stationery",
+  "letter envelope",
+  "blue",
+  "light blue",
+  "bold",
+  "condensed",
+  "dl 220 x 110 mm",
+  "english",
+  "template"
+ ],
+ "locale": "en",
+ "fonts": [
+  "barlow-condensed",
+  "source-sans-3"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "env4l-civic-ballot",
+  "name": "Election mail envelope (fictional county)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2598,
+   "h": 1299,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "envelope-dl"
+  },
+  "pages": [
+   {
+    "id": "env4l-civic-ballot-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#eff6ff"
+    },
+    "objects": [
+     {
+      "id": "env4l-civic-ballot-0",
+      "type": "shape",
+      "name": "Top band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2598,
+      "h": 259.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "env4l-civic-ballot-1",
+      "type": "shape",
+      "name": "Band stripe",
+      "shape": "rect",
+      "x": 0,
+      "y": 259.8,
+      "w": 2598,
+      "h": 14.29,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#93c5fd"
+      }
+     },
+     {
+      "id": "env4l-civic-ballot-2",
+      "type": "shape",
+      "name": "Ballot mark",
+      "shape": "path",
+      "x": 90.93,
+      "y": 49.36,
+      "w": 161.08,
+      "h": 161.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M12.9 32.2H128.9V148.2H12.9ZM35.4 88.6L67.7 120.8L154.6 8.1",
+      "stroke": {
+       "c": "#ffffff",
+       "w": 7.144500000000001,
+       "cap": "round",
+       "join": "round"
+      }
+     },
+     {
+      "id": "env4l-civic-ballot-3",
+      "type": "text",
+      "name": "Band headline",
+      "x": 290.98,
+      "y": 89.74000000000001,
+      "w": 1558.8,
+      "h": 80.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Official election mail"
+       }
+      ],
+      "font": "barlow-condensed",
+      "size": 87.3,
+      "weight": 900,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "env4l-civic-ballot-5",
+      "type": "shape",
+      "name": "Notice chip shape",
+      "shape": "rect",
+      "x": 2142.28,
+      "y": 77.94,
+      "w": 364.79,
+      "h": 84.47,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 6.7548
+     },
+     {
+      "id": "env4l-civic-ballot-4",
+      "type": "text",
+      "name": "Notice chip",
+      "x": 2172.6734,
+      "y": 94.827,
+      "w": 304,
+      "h": 50.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Time sensitive"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 33.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "env4l-civic-ballot-6",
+      "type": "text",
+      "name": "Sender",
+      "x": 90.93,
+      "y": 337.74,
+      "w": 1039.2,
+      "h": 49.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lakeview County Elections Office"
+       }
+      ],
+      "font": "barlow-condensed",
+      "size": 49.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.04,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "env4l-civic-ballot-7",
+      "type": "text",
+      "name": "Return address",
+      "x": 90.93,
+      "y": 393.74,
+      "w": 1039.2,
+      "h": 97.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "100 Civic Plaza\nLakeview LV1 1CP"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 32.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "env4l-civic-ballot-8",
+      "type": "shape",
+      "name": "Ballot watermark",
+      "shape": "path",
+      "x": 415.68,
+      "y": 428.67,
+      "w": 805.38,
+      "h": 805.38,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M64.4 161.1H644.3V740.9H64.4ZM177.2 443L338.3 604L773.2 40.3",
+      "stroke": {
+       "c": "#1d4ed81a",
+       "w": 28.578000000000003,
+       "cap": "round",
+       "join": "round"
+      }
+     },
+     {
+      "id": "env4l-civic-ballot-9",
+      "type": "shape",
+      "name": "Bar code (decorative)",
+      "shape": "path",
+      "x": 90.93,
+      "y": 1156.11,
+      "w": 531.29,
+      "h": 51.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "d": "M0 23.4L6.5 23.4L6.5 52L0 52ZM12.3 0L15.6 0L15.6 52L12.3 52ZM21.4 23.4L24.7 23.4L24.7 52L21.4 52ZM30.5 0L37 0L37 52L30.5 52ZM42.9 23.4L46.1 23.4L46.1 52L42.9 52ZM52 0L55.2 0L55.2 52L52 52ZM61.1 23.4L67.5 23.4L67.5 52L61.1 52ZM73.4 0L76.6 0L76.6 52L73.4 52ZM82.5 23.4L85.7 23.4L85.7 52L82.5 52ZM91.6 0L98.1 0L98.1 52L91.6 52ZM103.9 23.4L107.2 23.4L107.2 52L103.9 52ZM113 0L116.3 0L116.3 52L113 52ZM122.1 23.4L128.6 23.4L128.6 52L122.1 52ZM134.4 0L137.7 0L137.7 52L134.4 52ZM143.5 23.4L146.8 23.4L146.8 52L143.5 52ZM152.6 0L159.1 0L159.1 52L152.6 52ZM165 23.4L168.2 23.4L168.2 52L165 52ZM174.1 0L177.3 0L177.3 52L174.1 52ZM183.2 23.4L189.7 23.4L189.7 52L183.2 52ZM195.5 0L198.7 0L198.7 52L195.5 52ZM204.6 23.4L207.8 23.4L207.8 52L204.6 52ZM213.7 0L220.2 0L220.2 52L213.7 52ZM226 23.4L229.3 23.4L229.3 52L226 52ZM235.1 0L238.4 0L238.4 52L235.1 52ZM244.2 23.4L250.7 23.4L250.7 52L244.2 52ZM256.6 0L259.8 0L259.8 52L256.6 52ZM265.6 23.4L268.9 23.4L268.9 52L265.6 52ZM274.7 0L281.2 0L281.2 52L274.7 52ZM287.1 23.4L290.3 23.4L290.3 52L287.1 52ZM296.2 0L299.4 0L299.4 52L296.2 52ZM305.3 23.4L311.8 23.4L311.8 52L305.3 52ZM317.6 0L320.9 0L320.9 52L317.6 52ZM326.7 23.4L329.9 23.4L329.9 52L326.7 52ZM335.8 0L342.3 0L342.3 52L335.8 52ZM348.1 23.4L351.4 23.4L351.4 52L348.1 52ZM357.2 0L360.5 0L360.5 52L357.2 52ZM366.3 23.4L372.8 23.4L372.8 52L366.3 52ZM378.7 0L381.9 0L381.9 52L378.7 52ZM387.8 23.4L391 23.4L391 52L387.8 52ZM396.8 0L403.3 0L403.3 52L396.8 52ZM409.2 23.4L412.4 23.4L412.4 52L409.2 52ZM418.3 0L421.5 0L421.5 52L418.3 52ZM427.4 23.4L433.9 23.4L433.9 52L427.4 52ZM439.7 0L443 0L443 52L439.7 52ZM448.8 23.4L452.1 23.4L452.1 52L448.8 52ZM457.9 0L464.4 0L464.4 52L457.9 52ZM470.2 23.4L473.5 23.4L473.5 52L470.2 52ZM479.3 0L482.6 0L482.6 52L479.3 52ZM488.4 23.4L494.9 23.4L494.9 52L488.4 52ZM500.8 0L504 0L504 52L500.8 52ZM509.9 23.4L513.1 23.4L513.1 52L509.9 52ZM519 0L525.4 0L525.4 52L519 52Z"
+     },
+     {
+      "id": "env4l-civic-ballot-a",
+      "type": "text",
+      "name": "To label",
+      "x": 1195.08,
+      "y": 613.25,
+      "w": 1221.06,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "To the voter at"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 31.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "env4l-civic-ballot-b",
+      "type": "text",
+      "name": "Recipient name",
+      "x": 1195.08,
+      "y": 667.85,
+      "w": 1221.06,
+      "h": 93.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Registered voter"
+       }
+      ],
+      "font": "barlow-condensed",
+      "size": 93.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.04,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "env4l-civic-ballot-c",
+      "type": "text",
+      "name": "Recipient address",
+      "x": 1195.08,
+      "y": 767.44,
+      "w": 1221.06,
+      "h": 136.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "27 Orchard Close\nLakeview LV2 8AA"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 45.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "env4l-civic-ballot-d",
+      "type": "text",
+      "name": "Note",
+      "x": 1195.08,
+      "y": 924.73,
+      "w": 1221.06,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Voter guide enclosed. Return by 3 November."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "env4l-civic-ballot",
+   "locale": "en",
+   "tags": [
+    "election mail",
+    "ballot envelope",
+    "voter information",
+    "civic",
+    "topic:politics",
+    "community",
+    "election",
+    "vote",
+    "campaign",
+    "envelope",
+    "dl envelope",
+    "mailing",
+    "stationery",
+    "letter envelope",
+    "blue",
+    "light blue",
+    "bold",
+    "condensed",
+    "dl 220 x 110 mm",
+    "english",
+    "template"
+   ]
+  }
+ }
+}

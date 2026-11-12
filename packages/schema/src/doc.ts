@@ -49,6 +49,8 @@ export interface Page {
   /** Phase 2 */
   durationMs?: number;
   transition?: { type: string; ms: number };
+  /** v1.4: private page notes (never rendered or exported). */
+  notes?: string;
 }
 
 export interface Stop {
@@ -131,6 +133,8 @@ export interface ObjBase {
   /** Hyperlink (PDF export only). */
   link?: string;
   anim?: AnimSpec;
+  /** v1.4: editable smart-element model (table, chart, frame, connector, sticky note, mockup). Renderers ignore it. */
+  app?: { kind: string; [k: string]: unknown };
 }
 
 export interface TextRun {

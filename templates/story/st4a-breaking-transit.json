@@ -1,0 +1,566 @@
+{
+ "id": "st4a-breaking-transit",
+ "title": {
+  "en": "Breaking news story",
+  "bn": "ব্রেকিং নিউজ স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:news",
+  "news",
+  "english",
+  "breaking",
+  "transport"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4a-breaking-transit",
+  "name": "Breaking news story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4a-breaking-transit-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "st4a-breaking-transit-0",
+      "type": "image",
+      "name": "Photo: night",
+      "asset": "night-03",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 806.4,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 85,
+       "y": 0,
+       "w": 1429,
+       "h": 1067
+      }
+     },
+     {
+      "id": "st4a-breaking-transit-1",
+      "type": "shape",
+      "name": "Photo fade",
+      "shape": "rect",
+      "x": 0,
+      "y": 443.52,
+      "w": 1080,
+      "h": 362.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#0f172a00"
+        },
+        {
+         "o": 0.55,
+         "c": "#0f172ad1"
+        },
+        {
+         "o": 1,
+         "c": "#0f172af5"
+        }
+       ]
+      }
+     },
+     {
+      "id": "st4a-breaking-transit-3",
+      "type": "shape",
+      "name": "Breaking flag shape",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 70.2,
+      "w": 237.32,
+      "h": 72.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 6.48
+     },
+     {
+      "id": "st4a-breaking-transit-2",
+      "type": "text",
+      "name": "Breaking flag",
+      "x": 99.36000000000001,
+      "y": 86.4,
+      "w": 179,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "BREAKING"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 32.4,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-breaking-transit-4",
+      "type": "shape",
+      "name": "Live box",
+      "shape": "rect",
+      "x": 307.52,
+      "y": 70.2,
+      "w": 129.6,
+      "h": 72.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "st4a-breaking-transit-5",
+      "type": "shape",
+      "name": "Live dot",
+      "shape": "ellipse",
+      "x": 324.8,
+      "y": 95.85,
+      "w": 21.6,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e11d2e"
+      }
+     },
+     {
+      "id": "st4a-breaking-transit-6",
+      "type": "text",
+      "name": "Live",
+      "x": 355.04,
+      "y": 89.09,
+      "w": 79,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "LIVE"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-breaking-transit-7",
+      "type": "text",
+      "name": "Kicker",
+      "x": 70.2,
+      "y": 844.8,
+      "w": 939.6,
+      "h": 39.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Transport"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 31.6,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-breaking-transit-8",
+      "type": "text",
+      "name": "Headline",
+      "x": 70.2,
+      "y": 905.9,
+      "w": 939.6,
+      "h": 215.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Night trains return to the "
+       },
+       {
+        "text": "Green Line",
+        "fill": "#38bdf8"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 105.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-breaking-transit-9",
+      "type": "text",
+      "name": "Subheading",
+      "x": 70.2,
+      "y": 1149,
+      "w": 939.6,
+      "h": 126.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Services every 20 minutes from midnight to 5 AM, starting this Friday."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-breaking-transit-a",
+      "type": "icon",
+      "name": "Icon 09:15 PM",
+      "icon": "lucide:clock",
+      "x": 70.2,
+      "y": 1314.07,
+      "w": 39.76,
+      "h": 39.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "st4a-breaking-transit-b",
+      "type": "text",
+      "name": "Detail",
+      "x": 123.79,
+      "y": 1308,
+      "w": 153,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "09:15 PM"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-breaking-transit-d",
+      "type": "shape",
+      "name": "Timestamp shape",
+      "shape": "rect",
+      "x": 804.26,
+      "y": 70.2,
+      "w": 205.54,
+      "h": 63.21,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0000009e"
+      },
+      "radius": 6.48
+     },
+     {
+      "id": "st4a-breaking-transit-c",
+      "type": "text",
+      "name": "Timestamp",
+      "x": 829.528,
+      "y": 84.24000000000001,
+      "w": 155,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "09:15 PM"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.1,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-breaking-transit-e",
+      "type": "shape",
+      "name": "Ticker",
+      "shape": "rect",
+      "x": 0,
+      "y": 1839,
+      "w": 1080,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      }
+     },
+     {
+      "id": "st4a-breaking-transit-f",
+      "type": "shape",
+      "name": "Ticker tag",
+      "shape": "rect",
+      "x": 0,
+      "y": 1839,
+      "w": 237.6,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "st4a-breaking-transit-g",
+      "type": "text",
+      "name": "Ticker label",
+      "x": 0,
+      "y": 1861.94,
+      "w": 237.6,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "LATEST"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.1,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-breaking-transit-h",
+      "type": "text",
+      "name": "Ticker text",
+      "x": 270,
+      "y": 1858.43,
+      "w": 777.6,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New late-night bus links   •   Fares unchanged"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-breaking-transit-i",
+      "type": "text",
+      "name": "Brand",
+      "x": 121.50000000000001,
+      "y": 1779.6,
+      "w": 204,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Metro Pulse"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-breaking-transit-j",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 70.2,
+      "y": 1778.93,
+      "w": 35.1,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "d": "M17.6 0L22.8 12.3L35.1 17.6L22.8 22.8L17.6 35.1L12.3 22.8L0 17.6L12.3 12.3Z"
+     },
+     {
+      "id": "st4a-breaking-transit-k",
+      "type": "text",
+      "name": "Handle",
+      "x": 558.79,
+      "y": 1779.6,
+      "w": 451.01,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "metropulse.example"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "night-03": {
+    "id": "night-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/night-03.webp",
+    "name": "night-03"
+   }
+  },
+  "meta": {
+   "templateId": "st4a-breaking-transit",
+   "locale": "en",
+   "tags": [
+    "topic:news",
+    "news",
+    "english",
+    "breaking",
+    "transport"
+   ]
+  }
+ }
+}

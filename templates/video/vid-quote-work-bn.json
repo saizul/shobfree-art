@@ -1,0 +1,220 @@
+{
+ "id": "vid-quote-work-bn",
+ "title": {
+  "en": "Work quote reel",
+  "bn": "কাজ নিয়ে উক্তি রিল"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "quote",
+  "motivation",
+  "work",
+  "animated",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "noto-serif-bengali",
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-quote-work-bn",
+  "name": "Work quote reel",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vid-quote-work-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f7f3ec"
+    },
+    "objects": [
+     {
+      "id": "vid-quote-work-bn-0",
+      "type": "shape",
+      "name": "Side bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 17.28,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vid-quote-work-bn-1",
+      "type": "shape",
+      "name": "Quote marks",
+      "shape": "path",
+      "x": 75.6,
+      "y": 151.2,
+      "w": 172.8,
+      "h": 138.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "d": "M0 104.9a33.4 33.4 0 1 0 66.8 0a33.4 33.4 0 1 0 -66.8 0ZM0 104.9C0 48.4 23.8 8.3 71.5 0L73.1 16.6C39.7 27.6 27.8 55.3 33.4 98.2ZM93.3 104.9a33.4 33.4 0 1 0 66.8 0a33.4 33.4 0 1 0 -66.8 0ZM93.3 104.9C93.3 48.4 117.2 8.3 164.9 0L166.4 16.6C133.1 27.6 121.1 55.3 126.7 98.2Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vid-quote-work-bn-2",
+      "type": "text",
+      "name": "Quote",
+      "x": 75.6,
+      "y": 345.6,
+      "w": 1267.2,
+      "h": 235.01,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "যে কাজ আজ শুরু করবেন, কাল সেটাই আপনার অভ্যাস হবে।"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 91.8,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "typewriter",
+        "ms": 1700,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vid-quote-work-bn-3",
+      "type": "text",
+      "name": "Author",
+      "x": 75.6,
+      "y": 634.61,
+      "w": 1768.8,
+      "h": 58.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "— দৈনিক অনুপ্রেরণা"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 38.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 2100
+       }
+      }
+     },
+     {
+      "id": "vid-quote-work-bn-4",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 972,
+      "w": 1768.8,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ভালো থাকুন পেজ"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 2300
+       }
+      }
+     }
+    ],
+    "durationMs": 6000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-quote-work-bn",
+   "locale": "bn",
+   "tags": [
+    "quote",
+    "motivation",
+    "work",
+    "animated",
+    "bangla"
+   ]
+  }
+ }
+}

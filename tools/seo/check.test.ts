@@ -9,14 +9,16 @@ import { check } from './check.mjs';
 
 const SITE = 'https://art.shobfree.com';
 
-function page(path: string, lang: 'en' | 'bn', opts: { title?: string; desc?: string; noindex?: boolean; links?: string[] } = {}) {
+function page(path: string, lang: 'en' | 'bn', opts: { title?: string; desc?: string; noindex?: boolean; links?: string[]; hreflang?: boolean } = {}) {
   const en = path.replace(/^\/bn\//, '/');
   const bn = en === '/' ? '/bn/' : `/bn${en}`;
+  const alts = opts.hreflang
+    ? `<link rel="alternate" hreflang="en" href="${SITE}${en}"><link rel="alternate" hreflang="bn" href="${SITE}${bn}"><link rel="alternate" hreflang="x-default" href="${SITE}${en}">`
+    : '';
   const ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebApplication', offers: { price: '0' } });
   return `<!doctype html><html lang="${lang}"><head><title>${opts.title ?? `T ${path}`}</title>
 <meta name="description" content="${opts.desc ?? `D ${path}`}">${opts.noindex ? '<meta name="robots" content="noindex">' : ''}
-<link rel="canonical" href="${SITE}${path}"><link rel="alternate" hreflang="en" href="${SITE}${en}">
-<link rel="alternate" hreflang="bn" href="${SITE}${bn}"><link rel="alternate" hreflang="x-default" href="${SITE}${en}">
+<link rel="canonical" href="${SITE}${path}">${alts}
 <meta property="og:image" content="${SITE}/og/x.png"><script type="application/ld+json">${ld}</script></head>
 <body><h1>H ${path}</h1>${(opts.links ?? []).map((l) => `<a href="${l}">l</a>`).join('')}</body></html>`;
 }
@@ -35,12 +37,14 @@ const base = {
   'og/x.png': 'png',
   'robots.txt': `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap-index.xml\n`,
   'sitemap-index.xml': `<?xml version="1.0"?><sitemapindex><sitemap><loc>${SITE}/sitemap-pages.xml</loc></sitemap></sitemapindex>`,
-  'sitemap-pages.xml': sitemap(['/', '/bn/']),
+  'sitemap-pages.xml': sitemap(['/', '/a/']),
 };
+/** WP15: former /bn/ URL -> noindex redirect page */
+const redirect = (to: string) => `<!doctype html><html lang="en"><head><title>Moved ${to}</title><meta name="description" content="moved"><meta name="robots" content="noindex,follow"><link rel="canonical" href="${SITE}${to}"><meta http-equiv="refresh" content="0; url=${to}"></head><body></body></html>`;
 
 describe('lib', () => {
   it('parses SEO facts', () => {
-    const p = parsePage(page('/a/', 'en', { title: 'A &amp; B' }));
+    const p = parsePage(page('/a/', 'en', { title: 'A &amp; B', hreflang: true }));
     expect(p.title).toBe('A & B');
     expect(p.lang).toBe('en');
     expect(p.hreflang.bn).toBe(`${SITE}/bn/a/`);
@@ -68,16 +72,23 @@ describe('lib', () => {
 
 describe('check', () => {
   it('passes a minimal correct site', () => {
-    const dir = site({ ...base, 'index.html': page('/', 'en'), 'bn/index.html': page('/bn/', 'bn') });
+    const dir = site({ ...base, 'index.html': page('/', 'en'), 'a/index.html': page('/a/', 'en'), 'bn/index.html': redirect('/'), 'bn/a/index.html': redirect('/a/') });
     const r = check(dir);
     expect(r.errors).toEqual([]);
+  });
+  it('rejects hreflang, indexable /bn/ pages and bad redirects (English-only)', () => {
+    const dir = site({ ...base, 'index.html': page('/', 'en', { hreflang: true }), 'a/index.html': page('/a/', 'en'), 'bn/index.html': page('/bn/', 'bn'), 'bn/a/index.html': redirect('/b/') });
+    const msg = check(dir).errors.join('\n');
+    expect(msg).toMatch(/hreflang alternates found/);
+    expect(msg).toMatch(/indexable \/bn\/ page/);
+    expect(msg).toMatch(/meta refresh should point to \/a\//);
   });
   it('catches long titles, duplicate descriptions, broken links and missing mirrors', () => {
     const dir = site({
       ...base,
       'index.html': page('/', 'en', { title: 'x'.repeat(61), desc: 'same', links: ['/missing/'] }),
-      'bn/index.html': page('/bn/', 'bn', { desc: 'same' }),
-      'sitemap-pages.xml': sitemap(['/', '/bn/', '/gone/']),
+      'a/index.html': page('/a/', 'en', { desc: 'same' }),
+      'sitemap-pages.xml': sitemap(['/', '/a/', '/gone/']),
     });
     const msg = check(dir).errors.join('\n');
     expect(msg).toMatch(/title 61 chars/);
@@ -89,7 +100,7 @@ describe('check', () => {
     const dir = site({
       ...base,
       'index.html': page('/', 'en').replace('</head>', '<script src="https://cdn.example.com/x.js"></script></head>'),
-      'bn/index.html': page('/bn/', 'bn'),
+      'a/index.html': page('/a/', 'en'),
       'leak.txt': '/Users/someone/project',
     });
     const msg = check(dir).errors.join('\n');

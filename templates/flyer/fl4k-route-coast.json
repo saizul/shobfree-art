@@ -1,0 +1,889 @@
+{
+ "id": "fl4k-route-coast",
+ "title": {
+  "en": "Coastal walking tour flyer"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 1748,
+  "h": 2480,
+  "presetId": "a5"
+ },
+ "tags": [
+  "flyer",
+  "leaflet",
+  "handout",
+  "print",
+  "local business",
+  "small business",
+  "topic:travel",
+  "topic:nature",
+  "walking tour",
+  "tour operator",
+  "guided tour",
+  "coast",
+  "day trip",
+  "teal",
+  "aqua",
+  "calm",
+  "modern sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "open-sans",
+  "montserrat"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl4k-route-coast",
+  "name": "Coastal walking tour flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1748,
+   "h": 2480,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a5"
+  },
+  "pages": [
+   {
+    "id": "fl4k-route-coast-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#e6f4f1"
+    },
+    "objects": [
+     {
+      "id": "fl4k-route-coast-0",
+      "type": "image",
+      "name": "Photo: beach",
+      "asset": "beach-11",
+      "x": 0,
+      "y": 0,
+      "w": 1748,
+      "h": 843.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 543,
+       "w": 1067,
+       "h": 515
+      }
+     },
+     {
+      "id": "fl4k-route-coast-1",
+      "type": "shape",
+      "name": "Photo scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 168.64,
+      "w": 1748,
+      "h": 674.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#0000000d"
+        },
+        {
+         "o": 0.4,
+         "c": "#00000080"
+        },
+        {
+         "o": 1,
+         "c": "#000000b3"
+        }
+       ]
+      }
+     },
+     {
+      "id": "fl4k-route-coast-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 104.88,
+      "y": 355.5,
+      "w": 1538.24,
+      "h": 68.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Guided walking tour"
+       }
+      ],
+      "font": "open-sans",
+      "size": 45.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 104.88,
+      "y": 441.08,
+      "w": 1538.24,
+      "h": 332.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Cliff Path Walk"
+       }
+      ],
+      "font": "montserrat",
+      "size": 166.1,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-4",
+      "type": "text",
+      "name": "Subheading",
+      "x": 104.88,
+      "y": 913.12,
+      "w": 1538.24,
+      "h": 73.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Five stops, stunning views and a fish-and-chip finish."
+       }
+      ],
+      "font": "open-sans",
+      "size": 48.9,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-5",
+      "type": "shape",
+      "name": "Route",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1748,
+      "h": 2480,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "d": "M168.1 1143.8L181.4 1154.4L189 1144.8L175.7 1134.2ZM175.6 1149.5L189.7 1161.8L197.7 1152.6L183.6 1140.3ZM204.1 1175.5L220.7 1191.7L229.2 1183L212.7 1166.7ZM215.4 1186.5L232.8 1203.7L241.4 1195L224 1177.9ZM253.9 1224.8L273.2 1243.8L281.8 1235.1L262.5 1216ZM268 1238.7L287.8 1258L296.4 1249.2L276.5 1229.9ZM313.1 1281.8L334.3 1300.9L342.5 1291.9L321.3 1272.7ZM328.9 1296.1L350.4 1314.9L358.4 1305.7L336.9 1286.9ZM377.4 1337L399.6 1353.6L407 1343.8L384.8 1327.2ZM393.8 1349.5L416.2 1365L423.2 1354.9L400.8 1339.4ZM442.9 1381.1L465.3 1392.2L470.7 1381.2L448.3 1370.2ZM459 1389.4L481.3 1398.4L485.9 1387.1L463.6 1378ZM506.1 1404.9L527.6 1406.4L528.5 1394.2L506.9 1392.7ZM521.3 1406.5L542.6 1404.6L541.5 1392.4L520.2 1394.3ZM566 1396.9L586.5 1386L580.7 1375.2L560.2 1386.1ZM580.6 1389.4L600.7 1376.2L594 1366L573.9 1379.2ZM623.8 1357.5L643.1 1339.5L634.8 1330.5L615.4 1348.6ZM638 1344.4L657.2 1325.3L648.5 1316.7L629.4 1335.8ZM680.3 1300.7L699.2 1279.8L690.1 1271.6L671.2 1292.5ZM694.3 1285.3L713.2 1264.3L704.1 1256.1L685.2 1277.1ZM736 1239.3L755.1 1219.3L746.3 1210.9L727.2 1230.8ZM749.9 1224.7L769 1205.6L760.4 1196.9L741.2 1216ZM790.9 1186L810.7 1170.9L803.3 1161.1L783.5 1176.2ZM804.4 1175.4L824.5 1162.2L817.8 1151.9L797.7 1165.1ZM844 1152.8L865.1 1147.6L862.1 1135.7L841 1141ZM856.9 1148.9L878.2 1147.1L877.1 1134.9L855.8 1136.7ZM896.3 1150.3L917.1 1158.6L921.6 1147.3L900.8 1139ZM909.8 1155.3L930.3 1166.2L936.1 1155.4L915.6 1144.5ZM951.1 1181.1L970.7 1197.8L978.7 1188.5L959.1 1171.8ZM965 1192.8L984.4 1210.8L992.7 1201.9L973.4 1183.8ZM1006.9 1233.8L1025.8 1254.4L1034.8 1246L1015.8 1225.5ZM1020.8 1248.9L1039.7 1269.8L1048.8 1261.5L1029.9 1240.7ZM1062.8 1295.3L1081.8 1315.8L1090.7 1307.5L1071.8 1287ZM1076.8 1310.5L1095.9 1330.5L1104.7 1322L1085.6 1302.1ZM1118.9 1352.8L1138.5 1369.5L1146.5 1360.2L1126.9 1343.5ZM1133.1 1365.1L1152.9 1380.2L1160.3 1370.5L1140.5 1355.4ZM1176 1394.1L1196.8 1402.4L1201.3 1391L1180.5 1382.7ZM1190.6 1400.4L1211.7 1405.7L1214.7 1393.8L1193.6 1388.5ZM1235.4 1405.7L1257.4 1401.4L1255 1389.4L1233.1 1393.7ZM1250.9 1403L1273.1 1396.2L1269.5 1384.5L1247.3 1391.3ZM1298.9 1384.4L1321.4 1371.7L1315.3 1361L1292.9 1373.8ZM1315.3 1375.3L1337.7 1361L1331.2 1350.7L1308.8 1365ZM1364.9 1341.4L1386.9 1323.9L1379.3 1314.3L1357.3 1331.8ZM1381.3 1328.4L1403.1 1310.2L1395.3 1300.8L1373.5 1319.1ZM1429.6 1286.7L1450.4 1267.3L1442 1258.4L1421.2 1277.7ZM1445.1 1272.3L1465.4 1252.9L1457 1244.1L1436.6 1263.5ZM1488.9 1229.9L1507.6 1211.3L1499 1202.7L1480.3 1221.2ZM1502.4 1216.5L1520.4 1198.6L1511.8 1189.9L1493.8 1207.8ZM1538.6 1180.6L1554.4 1165.5L1545.9 1156.7L1530.1 1171.8ZM1548.9 1170.6L1563.9 1156.8L1555.6 1147.8L1540.6 1161.6ZM1558.3 1161.8L1572.4 1149.5L1564.4 1140.3L1550.3 1152.6Z"
+     },
+     {
+      "id": "fl4k-route-coast-6",
+      "type": "shape",
+      "name": "Stop disc",
+      "shape": "ellipse",
+      "x": 104.88,
+      "y": 1071.4,
+      "w": 139.84,
+      "h": 139.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "stroke": {
+       "c": "#0b6e6d",
+       "w": 8.74
+      }
+     },
+     {
+      "id": "fl4k-route-coast-7",
+      "type": "text",
+      "name": "Stop number",
+      "x": 104.88,
+      "y": 1115.12,
+      "w": 139.84,
+      "h": 52.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "montserrat",
+      "size": 52.4,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-8",
+      "type": "text",
+      "name": "Stop",
+      "x": 104.88,
+      "y": 1235.71,
+      "w": 399.94,
+      "h": 42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Harbour steps"
+       }
+      ],
+      "font": "montserrat",
+      "size": 42,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-9",
+      "type": "shape",
+      "name": "Stop disc",
+      "shape": "ellipse",
+      "x": 454.48,
+      "y": 1330.12,
+      "w": 139.84,
+      "h": 139.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "stroke": {
+       "c": "#0b6e6d",
+       "w": 8.74
+      }
+     },
+     {
+      "id": "fl4k-route-coast-a",
+      "type": "text",
+      "name": "Stop number",
+      "x": 454.48,
+      "y": 1373.84,
+      "w": 139.84,
+      "h": 52.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "montserrat",
+      "size": 52.4,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-b",
+      "type": "text",
+      "name": "Stop",
+      "x": 324.43,
+      "y": 1494.43,
+      "w": 399.94,
+      "h": 42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lighthouse"
+       }
+      ],
+      "font": "montserrat",
+      "size": 42,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-c",
+      "type": "shape",
+      "name": "Stop disc",
+      "shape": "ellipse",
+      "x": 804.08,
+      "y": 1071.4,
+      "w": 139.84,
+      "h": 139.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "stroke": {
+       "c": "#0b6e6d",
+       "w": 8.74
+      }
+     },
+     {
+      "id": "fl4k-route-coast-d",
+      "type": "text",
+      "name": "Stop number",
+      "x": 804.08,
+      "y": 1115.12,
+      "w": 139.84,
+      "h": 52.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3"
+       }
+      ],
+      "font": "montserrat",
+      "size": 52.4,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-e",
+      "type": "text",
+      "name": "Stop",
+      "x": 674.03,
+      "y": 1235.71,
+      "w": 399.94,
+      "h": 42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Seal cove"
+       }
+      ],
+      "font": "montserrat",
+      "size": 42,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-f",
+      "type": "shape",
+      "name": "Stop disc",
+      "shape": "ellipse",
+      "x": 1153.68,
+      "y": 1330.12,
+      "w": 139.84,
+      "h": 139.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "stroke": {
+       "c": "#0b6e6d",
+       "w": 8.74
+      }
+     },
+     {
+      "id": "fl4k-route-coast-g",
+      "type": "text",
+      "name": "Stop number",
+      "x": 1153.68,
+      "y": 1373.84,
+      "w": 139.84,
+      "h": 52.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4"
+       }
+      ],
+      "font": "montserrat",
+      "size": 52.4,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-h",
+      "type": "text",
+      "name": "Stop",
+      "x": 1023.63,
+      "y": 1494.43,
+      "w": 399.94,
+      "h": 42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Smugglers’ cave"
+       }
+      ],
+      "font": "montserrat",
+      "size": 42,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-i",
+      "type": "shape",
+      "name": "Stop disc",
+      "shape": "ellipse",
+      "x": 1503.28,
+      "y": 1071.4,
+      "w": 139.84,
+      "h": 139.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "stroke": {
+       "c": "#0b6e6d",
+       "w": 8.74
+      }
+     },
+     {
+      "id": "fl4k-route-coast-j",
+      "type": "text",
+      "name": "Stop number",
+      "x": 1503.28,
+      "y": 1115.12,
+      "w": 139.84,
+      "h": 52.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5"
+       }
+      ],
+      "font": "montserrat",
+      "size": 52.4,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-k",
+      "type": "text",
+      "name": "Stop",
+      "x": 1243.18,
+      "y": 1235.71,
+      "w": 399.94,
+      "h": 42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Beach café"
+       }
+      ],
+      "font": "montserrat",
+      "size": 42,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-l",
+      "type": "shape",
+      "name": "Info card",
+      "shape": "rect",
+      "x": 104.88,
+      "y": 1903.16,
+      "w": 1538.24,
+      "h": 262.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d3ebe6"
+      },
+      "radius": 34.96
+     },
+     {
+      "id": "fl4k-route-coast-m",
+      "type": "text",
+      "name": "Info label",
+      "x": 122.36,
+      "y": 1966.54,
+      "w": 477.79,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Duration"
+       }
+      ],
+      "font": "open-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-n",
+      "type": "text",
+      "name": "Info value",
+      "x": 122.36,
+      "y": 2028.58,
+      "w": 477.79,
+      "h": 73.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3 hours"
+       }
+      ],
+      "font": "montserrat",
+      "size": 73.4,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-o",
+      "type": "shape",
+      "name": "Info divider",
+      "shape": "rect",
+      "x": 617.63,
+      "y": 1955.6,
+      "w": 3.5,
+      "h": 157.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#bfe0da"
+      }
+     },
+     {
+      "id": "fl4k-route-coast-p",
+      "type": "text",
+      "name": "Info label",
+      "x": 635.11,
+      "y": 1966.54,
+      "w": 477.79,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Distance"
+       }
+      ],
+      "font": "open-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-q",
+      "type": "text",
+      "name": "Info value",
+      "x": 635.11,
+      "y": 2028.58,
+      "w": 477.79,
+      "h": 73.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8 km"
+       }
+      ],
+      "font": "montserrat",
+      "size": 73.4,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-r",
+      "type": "shape",
+      "name": "Info divider",
+      "shape": "rect",
+      "x": 1130.37,
+      "y": 1955.6,
+      "w": 3.5,
+      "h": 157.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#bfe0da"
+      }
+     },
+     {
+      "id": "fl4k-route-coast-s",
+      "type": "text",
+      "name": "Info label",
+      "x": 1147.85,
+      "y": 1966.54,
+      "w": 477.79,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Price"
+       }
+      ],
+      "font": "open-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-t",
+      "type": "text",
+      "name": "Info value",
+      "x": 1147.85,
+      "y": 2028.58,
+      "w": 477.79,
+      "h": 73.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$35"
+       }
+      ],
+      "font": "montserrat",
+      "size": 73.4,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-u",
+      "type": "text",
+      "name": "Call to action",
+      "x": 104.88,
+      "y": 2216.98,
+      "w": 1538.24,
+      "h": 59.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Daily at 9:30 am"
+       }
+      ],
+      "font": "montserrat",
+      "size": 59.4,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4k-route-coast-v",
+      "type": "text",
+      "name": "Contact",
+      "x": 104.88,
+      "y": 2290.36,
+      "w": 1538.24,
+      "h": 68.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0182  ·  cliffpathtours.example"
+       }
+      ],
+      "font": "open-sans",
+      "size": 45.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "beach-11": {
+    "id": "beach-11",
+    "mime": "image/webp",
+    "w": 1067,
+    "h": 1600,
+    "url": "/templates/assets/beach-11.webp",
+    "name": "beach-11"
+   }
+  },
+  "meta": {
+   "templateId": "fl4k-route-coast",
+   "locale": "en",
+   "tags": [
+    "flyer",
+    "leaflet",
+    "handout",
+    "print",
+    "local business",
+    "small business",
+    "topic:travel",
+    "topic:nature",
+    "walking tour",
+    "tour operator",
+    "guided tour",
+    "coast",
+    "day trip",
+    "teal",
+    "aqua",
+    "calm",
+    "modern sans",
+    "english"
+   ]
+  }
+ }
+}

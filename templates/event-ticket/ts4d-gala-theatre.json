@@ -1,0 +1,322 @@
+{
+ "id": "ts4d-gala-theatre",
+ "title": {
+  "en": "Theatre ticket (velvet red)"
+ },
+ "category": "event-ticket",
+ "size": {
+  "w": 2362,
+  "h": 827,
+  "presetId": "ticket"
+ },
+ "tags": [
+  "topic:music",
+  "theatre ticket",
+  "play",
+  "stalls",
+  "show",
+  "red",
+  "ticket",
+  "admission",
+  "event",
+  "burgundy",
+  "dark",
+  "serif",
+  "classic",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ts4d-gala-theatre",
+  "name": "Theatre ticket (velvet red)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2362,
+   "h": 827,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "ticket"
+  },
+  "pages": [
+   {
+    "id": "ts4d-gala-theatre-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#7f1d1d"
+      },
+      {
+       "o": 1,
+       "c": "#991b1b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ts4d-gala-theatre-0",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "path",
+      "x": 1793.47,
+      "y": 0,
+      "w": 3.31,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24cc"
+      },
+      "d": "M0 0L3.3 0L3.3 19.8L0 19.8ZM0 34.7L3.3 34.7L3.3 54.6L0 54.6ZM0 69.5L3.3 69.5L3.3 89.3L0 89.3ZM0 104.2L3.3 104.2L3.3 124L0 124ZM0 138.9L3.3 138.9L3.3 158.8L0 158.8ZM0 173.7L3.3 173.7L3.3 193.5L0 193.5ZM0 208.4L3.3 208.4L3.3 228.3L0 228.3ZM0 243.1L3.3 243.1L3.3 263L0 263ZM0 277.9L3.3 277.9L3.3 297.7L0 297.7ZM0 312.6L3.3 312.6L3.3 332.5L0 332.5ZM0 347.3L3.3 347.3L3.3 367.2L0 367.2ZM0 382.1L3.3 382.1L3.3 401.9L0 401.9ZM0 416.8L3.3 416.8L3.3 436.7L0 436.7ZM0 451.5L3.3 451.5L3.3 471.4L0 471.4ZM0 486.3L3.3 486.3L3.3 506.1L0 506.1ZM0 521L3.3 521L3.3 540.9L0 540.9ZM0 555.7L3.3 555.7L3.3 575.6L0 575.6ZM0 590.5L3.3 590.5L3.3 610.3L0 610.3ZM0 625.2L3.3 625.2L3.3 645.1L0 645.1ZM0 659.9L3.3 659.9L3.3 679.8L0 679.8ZM0 694.7L3.3 694.7L3.3 714.5L0 714.5ZM0 729.4L3.3 729.4L3.3 749.3L0 749.3ZM0 764.1L3.3 764.1L3.3 784L0 784ZM0 798.9L3.3 798.9L3.3 818.7L0 818.7Z"
+     },
+     {
+      "id": "ts4d-gala-theatre-1",
+      "type": "shape",
+      "name": "Gold frame",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1795.12,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M24.8 24.8L1770.3 24.8L1770.3 802.2L24.8 802.2ZM29.8 797.2L1765.3 797.2L1765.3 29.8L29.8 29.8ZM41.3 41.3L1753.8 41.3L1753.8 785.7L41.3 785.7ZM43.8 783.2L1751.3 783.2L1751.3 43.8L43.8 43.8Z"
+     },
+     {
+      "id": "ts4d-gala-theatre-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 99.24,
+      "y": 254.29,
+      "w": 1596.64,
+      "h": 49.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Old Vic Players present"
+       }
+      ],
+      "font": "lato",
+      "size": 33.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ts4d-gala-theatre-3",
+      "type": "text",
+      "name": "Event",
+      "x": 99.24,
+      "y": 320.48,
+      "w": 1596.64,
+      "h": 116.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A Midsummer Night's Dream"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 107.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ts4d-gala-theatre-4",
+      "type": "text",
+      "name": "Details",
+      "x": 99.24,
+      "y": 453.12,
+      "w": 1596.64,
+      "h": 54.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thu 9 Sep  ·  7:30 PM  ·  Riverton Playhouse"
+       }
+      ],
+      "font": "lato",
+      "size": 36.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ts4d-gala-theatre-5",
+      "type": "text",
+      "name": "Dress code",
+      "x": 99.24,
+      "y": 524.26,
+      "w": 1596.64,
+      "h": 48.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stalls · interval 20 minutes"
+       }
+      ],
+      "font": "lato",
+      "size": 32.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ts4d-gala-theatre-6",
+      "type": "text",
+      "name": "Admit",
+      "x": 1828.2,
+      "y": 311.56,
+      "w": 500.72,
+      "h": 49.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stalls"
+       }
+      ],
+      "font": "lato",
+      "size": 33.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ts4d-gala-theatre-7",
+      "type": "text",
+      "name": "Ticket number",
+      "x": 1828.2,
+      "y": 377.75,
+      "w": 500.72,
+      "h": 71.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "H 12"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 66.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ts4d-gala-theatre-8",
+      "type": "text",
+      "name": "Table",
+      "x": 1828.2,
+      "y": 465.79,
+      "w": 500.72,
+      "h": 49.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Row H"
+       }
+      ],
+      "font": "lato",
+      "size": 33.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ts4d-gala-theatre",
+   "locale": "en",
+   "tags": [
+    "topic:music",
+    "theatre ticket",
+    "play",
+    "stalls",
+    "show",
+    "red",
+    "ticket",
+    "admission",
+    "event",
+    "burgundy",
+    "dark",
+    "serif",
+    "classic",
+    "english"
+   ]
+  }
+ }
+}

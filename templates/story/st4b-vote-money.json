@@ -1,0 +1,536 @@
+{
+ "id": "st4b-vote-money",
+ "title": {
+  "en": "Money habits poll story",
+  "bn": "টাকার অভ্যাস ভোট স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:finance",
+  "story",
+  "poll",
+  "savings"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-vote-money",
+  "name": "Money habits poll story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-vote-money-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#e9c46a"
+    },
+    "objects": [
+     {
+      "id": "st4b-vote-money-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 147.78,
+      "w": 950.4,
+      "h": 37.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Money poll"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 30.2,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-money-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 198.49,
+      "w": 950.4,
+      "h": 88.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cash or card?"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 86.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-money-2",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 329.82,
+      "w": 950.4,
+      "h": 714.09,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d5e4b"
+      },
+      "radius": 43.2
+     },
+     {
+      "id": "st4b-vote-money-3",
+      "type": "image",
+      "name": "Photo: workspace",
+      "asset": "workspace-06",
+      "x": 64.8,
+      "y": 329.82,
+      "w": 950.4,
+      "h": 714.09,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 72,
+       "y": 0,
+       "w": 1135,
+       "h": 853
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st4b-vote-money-4",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 108,
+      "y": 871.11,
+      "w": 864,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503ff2"
+      },
+      "radius": 27
+     },
+     {
+      "id": "st4b-vote-money-5",
+      "type": "shape",
+      "name": "Option disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 898.11,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "st4b-vote-money-6",
+      "type": "text",
+      "name": "Option letter",
+      "x": 129.6,
+      "y": 919.28,
+      "w": 86.4,
+      "h": 44.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-money-7",
+      "type": "text",
+      "name": "Option",
+      "x": 237.6,
+      "y": 898.24,
+      "w": 712.8,
+      "h": 39.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cash envelopes"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 38.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-money-8",
+      "type": "text",
+      "name": "Option detail",
+      "x": 237.6,
+      "y": 942.24,
+      "w": 712.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "See it, spend less"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-money-9",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1076.31,
+      "w": 950.4,
+      "h": 714.09,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d5e4b"
+      },
+      "radius": 43.2
+     },
+     {
+      "id": "st4b-vote-money-a",
+      "type": "image",
+      "name": "Photo: tech",
+      "asset": "tech-03",
+      "x": 64.8,
+      "y": 1076.31,
+      "w": 950.4,
+      "h": 714.09,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 1,
+       "y": 0,
+       "w": 1597,
+       "h": 1200
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st4b-vote-money-b",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 108,
+      "y": 1617.6,
+      "w": 864,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503ff2"
+      },
+      "radius": 27
+     },
+     {
+      "id": "st4b-vote-money-c",
+      "type": "shape",
+      "name": "Option disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 1644.6,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      }
+     },
+     {
+      "id": "st4b-vote-money-d",
+      "type": "text",
+      "name": "Option letter",
+      "x": 129.6,
+      "y": 1665.77,
+      "w": 86.4,
+      "h": 44.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-money-e",
+      "type": "text",
+      "name": "Option",
+      "x": 237.6,
+      "y": 1644.73,
+      "w": 712.8,
+      "h": 39.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Card with alerts"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 38.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-money-f",
+      "type": "text",
+      "name": "Option detail",
+      "x": 237.6,
+      "y": 1688.73,
+      "w": 712.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Track it in the app"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-money-g",
+      "type": "shape",
+      "name": "Or badge",
+      "shape": "ellipse",
+      "x": 469.8,
+      "y": 989.91,
+      "w": 140.4,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "stroke": {
+       "c": "#e9c46a",
+       "w": 10.8
+      }
+     },
+     {
+      "id": "st4b-vote-money-h",
+      "type": "text",
+      "name": "Or",
+      "x": 486,
+      "y": 1038.08,
+      "w": 108,
+      "h": 44.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "or"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-money-i",
+      "type": "text",
+      "name": "Brand",
+      "x": 396.42,
+      "y": 1828.2,
+      "w": 331,
+      "h": 37.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brightpath Money"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 30.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-money-j",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 352.58,
+      "y": 1833.47,
+      "w": 27.22,
+      "h": 27.22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "workspace-06": {
+    "id": "workspace-06",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 853,
+    "url": "/templates/assets/workspace-06.webp",
+    "name": "workspace-06"
+   },
+   "tech-03": {
+    "id": "tech-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/tech-03.webp",
+    "name": "tech-03"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-vote-money",
+   "locale": "en",
+   "tags": [
+    "topic:finance",
+    "story",
+    "poll",
+    "savings"
+   ]
+  }
+ }
+}

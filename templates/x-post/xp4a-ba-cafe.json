@@ -1,0 +1,430 @@
+{
+ "id": "xp4a-ba-cafe",
+ "title": {
+  "en": "Café refit before/after X post",
+  "bn": "ক্যাফে রিফিট আগে/পরে"
+ },
+ "category": "x-post",
+ "size": {
+  "w": 1600,
+  "h": 900,
+  "presetId": "x-post"
+ },
+ "tags": [
+  "topic:marketing",
+  "marketing",
+  "english",
+  "before-after",
+  "cafe",
+  "interior"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "xp4a-ba-cafe",
+  "name": "Café refit before/after X post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1600,
+   "h": 900,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post"
+  },
+  "pages": [
+   {
+    "id": "xp4a-ba-cafe-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f4e9dc"
+    },
+    "objects": [
+     {
+      "id": "xp4a-ba-cafe-0",
+      "type": "image",
+      "name": "Photo: coffee",
+      "asset": "coffee-05",
+      "x": 640,
+      "y": 0,
+      "w": 480,
+      "h": 900,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 515,
+       "y": 0,
+       "w": 569,
+       "h": 1067
+      }
+     },
+     {
+      "id": "xp4a-ba-cafe-1",
+      "type": "shape",
+      "name": "Before tint",
+      "shape": "rect",
+      "x": 640,
+      "y": 0,
+      "w": 480,
+      "h": 900,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3a3a59"
+      }
+     },
+     {
+      "id": "xp4a-ba-cafe-2",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-10",
+      "x": 1120,
+      "y": 0,
+      "w": 480,
+      "h": 900,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 384,
+       "y": 0,
+       "w": 512,
+       "h": 960
+      }
+     },
+     {
+      "id": "xp4a-ba-cafe-3",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 1116.4,
+      "y": 0,
+      "w": 7.2,
+      "h": 900,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "xp4a-ba-cafe-4",
+      "type": "shape",
+      "name": "Handle",
+      "shape": "ellipse",
+      "x": 1078.6,
+      "y": 408.6,
+      "w": 82.8,
+      "h": 82.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 4.5,
+       "blur": 18
+      }
+     },
+     {
+      "id": "xp4a-ba-cafe-5",
+      "type": "shape",
+      "name": "Handle arrows",
+      "shape": "path",
+      "x": 1093,
+      "y": 435.6,
+      "w": 54,
+      "h": 28.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2430"
+      },
+      "d": "M0 14.4L16.2 0L16.2 28.8ZM37.8 28.8L37.8 0L54 14.4Z"
+     },
+     {
+      "id": "xp4a-ba-cafe-7",
+      "type": "shape",
+      "name": "Before label shape",
+      "shape": "rect",
+      "x": 667,
+      "y": 819,
+      "w": 152.12,
+      "h": 58.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2430"
+      },
+      "radius": 29.25
+     },
+     {
+      "id": "xp4a-ba-cafe-6",
+      "type": "text",
+      "name": "Before label",
+      "x": 688.06,
+      "y": 830.7,
+      "w": 110,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "BEFORE"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 23.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-ba-cafe-9",
+      "type": "shape",
+      "name": "After label shape",
+      "shape": "rect",
+      "x": 1439.88,
+      "y": 819,
+      "w": 133.12,
+      "h": 58.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 29.25
+     },
+     {
+      "id": "xp4a-ba-cafe-8",
+      "type": "text",
+      "name": "After label",
+      "x": 1460.94,
+      "y": 830.7,
+      "w": 91,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "AFTER"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 23.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-ba-cafe-b",
+      "type": "shape",
+      "name": "Kicker shape",
+      "shape": "rect",
+      "x": 58.5,
+      "y": 286.34,
+      "w": 236.88,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 27
+     },
+     {
+      "id": "xp4a-ba-cafe-a",
+      "type": "text",
+      "name": "Kicker",
+      "x": 77.94,
+      "y": 297.14,
+      "w": 198,
+      "h": 32.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "We reopened!"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 21.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-ba-cafe-c",
+      "type": "text",
+      "name": "Headline",
+      "x": 58.5,
+      "y": 358.34,
+      "w": 545.5,
+      "h": 136.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brighter, warmer, more seats"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 64.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-ba-cafe-d",
+      "type": "text",
+      "name": "Subheading",
+      "x": 58.5,
+      "y": 517.82,
+      "w": 545.5,
+      "h": 41.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Come see the new corner by the window."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-ba-cafe-e",
+      "type": "text",
+      "name": "Brand",
+      "x": 101.25,
+      "y": 835.2,
+      "w": 177,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Corner Cup"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 22.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-ba-cafe-f",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 58.5,
+      "y": 837.45,
+      "w": 29.25,
+      "h": 29.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "d": "M14.6 0L19 10.3L29.3 14.6L19 19L14.6 29.3L10.3 19L0 14.6L10.3 10.3Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "coffee-05": {
+    "id": "coffee-05",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/coffee-05.webp",
+    "name": "coffee-05"
+   },
+   "interior-10": {
+    "id": "interior-10",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/interior-10.webp",
+    "name": "interior-10"
+   }
+  },
+  "meta": {
+   "templateId": "xp4a-ba-cafe",
+   "locale": "en",
+   "tags": [
+    "topic:marketing",
+    "marketing",
+    "english",
+    "before-after",
+    "cafe",
+    "interior"
+   ]
+  }
+ }
+}

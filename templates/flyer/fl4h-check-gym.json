@@ -1,0 +1,782 @@
+{
+ "id": "fl4h-check-gym",
+ "title": {
+  "en": "Gym membership flyer"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 1748,
+  "h": 2480,
+  "presetId": "a5"
+ },
+ "tags": [
+  "topic:fitness",
+  "gym flyer",
+  "fitness center",
+  "membership offer",
+  "workout",
+  "health club",
+  "flyer",
+  "leaflet",
+  "printable flyer",
+  "handout",
+  "charcoal",
+  "lime",
+  "neon",
+  "bold",
+  "condensed",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "bebas-neue"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl4h-check-gym",
+  "name": "Gym membership flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1748,
+   "h": 2480,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a5"
+  },
+  "pages": [
+   {
+    "id": "fl4h-check-gym-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "fl4h-check-gym-0",
+      "type": "image",
+      "name": "Photo: fitness",
+      "asset": "fitness-03",
+      "x": 0,
+      "y": 0,
+      "w": 1748,
+      "h": 1041.6,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 99,
+       "w": 1280,
+       "h": 763
+      },
+      "mask": {
+       "d": "M0 0H1V.82L0 1Z"
+      }
+     },
+     {
+      "id": "fl4h-check-gym-1",
+      "type": "shape",
+      "name": "Diagonal stripe",
+      "shape": "path",
+      "x": 0,
+      "y": 812.45,
+      "w": 1748,
+      "h": 249.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "d": "M0 229.2L1748 0L1748 62.5L0 250Z"
+     },
+     {
+      "id": "fl4h-check-gym-2",
+      "type": "shape",
+      "name": "Price burst",
+      "shape": "path",
+      "x": 1241.08,
+      "y": 661.83,
+      "w": 384.56,
+      "h": 384.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "d": "M192.3 0L220.3 33.2L258 11.6L273 52.4L315.9 45L316 88.5L358.8 96.1L344.1 137L381.6 158.9L353.8 192.3L381.6 225.7L344.1 247.5L358.8 288.4L316 296.1L315.9 339.6L273 332.2L258 373L220.3 351.3L192.3 384.6L164.2 351.3L126.5 373L111.5 332.2L68.7 339.6L68.6 296.1L25.8 288.4L40.5 247.5L2.9 225.7L30.8 192.3L2.9 158.9L40.5 137L25.8 96.1L68.6 88.5L68.7 45L111.5 52.4L126.5 11.6L164.2 33.2Z"
+     },
+     {
+      "id": "fl4h-check-gym-3",
+      "type": "text",
+      "name": "Price label",
+      "x": 1298.76,
+      "y": 783.66,
+      "w": 269.19,
+      "h": 44.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Per month"
+       }
+      ],
+      "font": "inter",
+      "size": 31,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#161616"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4h-check-gym-4",
+      "type": "text",
+      "name": "Price",
+      "x": 1298.76,
+      "y": 832.1,
+      "w": 269.19,
+      "h": 92.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$29"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 100.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#161616"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4h-check-gym-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 122.36,
+      "y": 1111.52,
+      "w": 1048.8,
+      "h": 45.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New members"
+       }
+      ],
+      "font": "inter",
+      "size": 31.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#55781c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4h-check-gym-6",
+      "type": "text",
+      "name": "Title",
+      "x": 122.36,
+      "y": 1174.68,
+      "w": 1503.28,
+      "h": 128.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stronger starts today"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 139.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4h-check-gym-7",
+      "type": "text",
+      "name": "Intro",
+      "x": 122.36,
+      "y": 1338.26,
+      "w": 1503.28,
+      "h": 48.14,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Join this month and get your first 2 weeks free."
+       }
+      ],
+      "font": "inter",
+      "size": 33.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#42454e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4h-check-gym-8",
+      "type": "shape",
+      "name": "Check circle",
+      "shape": "ellipse",
+      "x": 122.36,
+      "y": 1438.84,
+      "w": 78.66,
+      "h": 78.66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "fl4h-check-gym-9",
+      "type": "shape",
+      "name": "Check mark",
+      "shape": "path",
+      "x": 122.36,
+      "y": 1438.84,
+      "w": 78.66,
+      "h": 78.66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "d": "M25.1 37.8L37.7 50.4L31.6 56.5L19 44ZM31.3 50.7L53.3 24L60 29.5L38 56.2ZM26.4 40.9L25.9 42.8L24.7 44.3L23 45.1L21.1 45.1L19.3 44.3L18.1 42.8L17.7 40.9L18.1 39L19.3 37.5L21.1 36.7L23 36.7L24.7 37.5L25.9 39ZM38.9 53.5L38.5 55.4L37.3 56.9L35.6 57.7L33.6 57.7L31.9 56.9L30.7 55.4L30.3 53.5L30.7 51.6L31.9 50.1L33.6 49.3L35.6 49.3L37.3 50.1L38.5 51.6ZM61 26.7L60.5 28.6L59.3 30.1L57.6 31L55.7 31L53.9 30.1L52.7 28.6L52.3 26.7L52.7 24.9L53.9 23.4L55.7 22.5L57.6 22.5L59.3 23.4L60.5 24.9Z"
+     },
+     {
+      "id": "fl4h-check-gym-a",
+      "type": "text",
+      "name": "Checklist item",
+      "x": 228.99,
+      "y": 1442.07,
+      "w": 610.05,
+      "h": 72.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "24/7 gym access"
+       }
+      ],
+      "font": "inter",
+      "size": 49.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4h-check-gym-b",
+      "type": "shape",
+      "name": "Check circle",
+      "shape": "ellipse",
+      "x": 122.36,
+      "y": 1575.18,
+      "w": 78.66,
+      "h": 78.66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "fl4h-check-gym-c",
+      "type": "shape",
+      "name": "Check mark",
+      "shape": "path",
+      "x": 122.36,
+      "y": 1575.18,
+      "w": 78.66,
+      "h": 78.66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "d": "M25.1 37.8L37.7 50.4L31.6 56.5L19 44ZM31.3 50.7L53.3 24L60 29.5L38 56.2ZM26.4 40.9L25.9 42.8L24.7 44.3L23 45.1L21.1 45.1L19.3 44.3L18.1 42.8L17.7 40.9L18.1 39L19.3 37.5L21.1 36.7L23 36.7L24.7 37.5L25.9 39ZM38.9 53.5L38.5 55.4L37.3 56.9L35.6 57.7L33.6 57.7L31.9 56.9L30.7 55.4L30.3 53.5L30.7 51.6L31.9 50.1L33.6 49.3L35.6 49.3L37.3 50.1L38.5 51.6ZM61 26.7L60.5 28.6L59.3 30.1L57.6 31L55.7 31L53.9 30.1L52.7 28.6L52.3 26.7L52.7 24.9L53.9 23.4L55.7 22.5L57.6 22.5L59.3 23.4L60.5 24.9Z"
+     },
+     {
+      "id": "fl4h-check-gym-d",
+      "type": "text",
+      "name": "Checklist item",
+      "x": 228.99,
+      "y": 1578.41,
+      "w": 610.05,
+      "h": 72.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "60+ classes a week"
+       }
+      ],
+      "font": "inter",
+      "size": 49.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4h-check-gym-e",
+      "type": "shape",
+      "name": "Check circle",
+      "shape": "ellipse",
+      "x": 122.36,
+      "y": 1711.53,
+      "w": 78.66,
+      "h": 78.66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "fl4h-check-gym-f",
+      "type": "shape",
+      "name": "Check mark",
+      "shape": "path",
+      "x": 122.36,
+      "y": 1711.53,
+      "w": 78.66,
+      "h": 78.66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "d": "M25.1 37.8L37.7 50.4L31.6 56.5L19 44ZM31.3 50.7L53.3 24L60 29.5L38 56.2ZM26.4 40.9L25.9 42.8L24.7 44.3L23 45.1L21.1 45.1L19.3 44.3L18.1 42.8L17.7 40.9L18.1 39L19.3 37.5L21.1 36.7L23 36.7L24.7 37.5L25.9 39ZM38.9 53.5L38.5 55.4L37.3 56.9L35.6 57.7L33.6 57.7L31.9 56.9L30.7 55.4L30.3 53.5L30.7 51.6L31.9 50.1L33.6 49.3L35.6 49.3L37.3 50.1L38.5 51.6ZM61 26.7L60.5 28.6L59.3 30.1L57.6 31L55.7 31L53.9 30.1L52.7 28.6L52.3 26.7L52.7 24.9L53.9 23.4L55.7 22.5L57.6 22.5L59.3 23.4L60.5 24.9Z"
+     },
+     {
+      "id": "fl4h-check-gym-g",
+      "type": "text",
+      "name": "Checklist item",
+      "x": 228.99,
+      "y": 1714.75,
+      "w": 610.05,
+      "h": 72.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free induction"
+       }
+      ],
+      "font": "inter",
+      "size": 49.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4h-check-gym-h",
+      "type": "shape",
+      "name": "Check circle",
+      "shape": "ellipse",
+      "x": 908.96,
+      "y": 1438.84,
+      "w": 78.66,
+      "h": 78.66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "fl4h-check-gym-i",
+      "type": "shape",
+      "name": "Check mark",
+      "shape": "path",
+      "x": 908.96,
+      "y": 1438.84,
+      "w": 78.66,
+      "h": 78.66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "d": "M25.1 37.8L37.7 50.4L31.6 56.5L19 44ZM31.3 50.7L53.3 24L60 29.5L38 56.2ZM26.4 40.9L25.9 42.8L24.7 44.3L23 45.1L21.1 45.1L19.3 44.3L18.1 42.8L17.7 40.9L18.1 39L19.3 37.5L21.1 36.7L23 36.7L24.7 37.5L25.9 39ZM38.9 53.5L38.5 55.4L37.3 56.9L35.6 57.7L33.6 57.7L31.9 56.9L30.7 55.4L30.3 53.5L30.7 51.6L31.9 50.1L33.6 49.3L35.6 49.3L37.3 50.1L38.5 51.6ZM61 26.7L60.5 28.6L59.3 30.1L57.6 31L55.7 31L53.9 30.1L52.7 28.6L52.3 26.7L52.7 24.9L53.9 23.4L55.7 22.5L57.6 22.5L59.3 23.4L60.5 24.9Z"
+     },
+     {
+      "id": "fl4h-check-gym-j",
+      "type": "text",
+      "name": "Checklist item",
+      "x": 1015.59,
+      "y": 1442.07,
+      "w": 610.05,
+      "h": 72.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Personal training"
+       }
+      ],
+      "font": "inter",
+      "size": 49.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4h-check-gym-k",
+      "type": "shape",
+      "name": "Check circle",
+      "shape": "ellipse",
+      "x": 908.96,
+      "y": 1575.18,
+      "w": 78.66,
+      "h": 78.66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "fl4h-check-gym-l",
+      "type": "shape",
+      "name": "Check mark",
+      "shape": "path",
+      "x": 908.96,
+      "y": 1575.18,
+      "w": 78.66,
+      "h": 78.66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "d": "M25.1 37.8L37.7 50.4L31.6 56.5L19 44ZM31.3 50.7L53.3 24L60 29.5L38 56.2ZM26.4 40.9L25.9 42.8L24.7 44.3L23 45.1L21.1 45.1L19.3 44.3L18.1 42.8L17.7 40.9L18.1 39L19.3 37.5L21.1 36.7L23 36.7L24.7 37.5L25.9 39ZM38.9 53.5L38.5 55.4L37.3 56.9L35.6 57.7L33.6 57.7L31.9 56.9L30.7 55.4L30.3 53.5L30.7 51.6L31.9 50.1L33.6 49.3L35.6 49.3L37.3 50.1L38.5 51.6ZM61 26.7L60.5 28.6L59.3 30.1L57.6 31L55.7 31L53.9 30.1L52.7 28.6L52.3 26.7L52.7 24.9L53.9 23.4L55.7 22.5L57.6 22.5L59.3 23.4L60.5 24.9Z"
+     },
+     {
+      "id": "fl4h-check-gym-m",
+      "type": "text",
+      "name": "Checklist item",
+      "x": 1015.59,
+      "y": 1578.41,
+      "w": 610.05,
+      "h": 72.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sauna and showers"
+       }
+      ],
+      "font": "inter",
+      "size": 49.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4h-check-gym-n",
+      "type": "shape",
+      "name": "Check circle",
+      "shape": "ellipse",
+      "x": 908.96,
+      "y": 1711.53,
+      "w": 78.66,
+      "h": 78.66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "fl4h-check-gym-o",
+      "type": "shape",
+      "name": "Check mark",
+      "shape": "path",
+      "x": 908.96,
+      "y": 1711.53,
+      "w": 78.66,
+      "h": 78.66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "d": "M25.1 37.8L37.7 50.4L31.6 56.5L19 44ZM31.3 50.7L53.3 24L60 29.5L38 56.2ZM26.4 40.9L25.9 42.8L24.7 44.3L23 45.1L21.1 45.1L19.3 44.3L18.1 42.8L17.7 40.9L18.1 39L19.3 37.5L21.1 36.7L23 36.7L24.7 37.5L25.9 39ZM38.9 53.5L38.5 55.4L37.3 56.9L35.6 57.7L33.6 57.7L31.9 56.9L30.7 55.4L30.3 53.5L30.7 51.6L31.9 50.1L33.6 49.3L35.6 49.3L37.3 50.1L38.5 51.6ZM61 26.7L60.5 28.6L59.3 30.1L57.6 31L55.7 31L53.9 30.1L52.7 28.6L52.3 26.7L52.7 24.9L53.9 23.4L55.7 22.5L57.6 22.5L59.3 23.4L60.5 24.9Z"
+     },
+     {
+      "id": "fl4h-check-gym-p",
+      "type": "text",
+      "name": "Checklist item",
+      "x": 1015.59,
+      "y": 1714.75,
+      "w": 610.05,
+      "h": 72.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No joining fee"
+       }
+      ],
+      "font": "inter",
+      "size": 49.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4h-check-gym-r",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 122.36,
+      "y": 1882.83,
+      "w": 374.93,
+      "h": 75.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "radius": 37.58
+     },
+     {
+      "id": "fl4h-check-gym-q",
+      "type": "text",
+      "name": "Call to action",
+      "x": 153.824,
+      "y": 1900.3120000000004,
+      "w": 312,
+      "h": 40.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Claim your free pass"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 43.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4h-check-gym-s",
+      "type": "shape",
+      "name": "Contact bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 2287.72,
+      "w": 1748,
+      "h": 192.28,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "fl4h-check-gym-t",
+      "type": "icon",
+      "name": "Phone icon",
+      "icon": "lucide:phone",
+      "x": 122.36,
+      "y": 2347.15,
+      "w": 59.43,
+      "h": 59.43,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fl4h-check-gym-u",
+      "type": "text",
+      "name": "Phone",
+      "x": 209.76,
+      "y": 2340.16,
+      "w": 786.6,
+      "h": 52.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0146"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 56.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4h-check-gym-v",
+      "type": "text",
+      "name": "Contact",
+      "x": 786.6,
+      "y": 2350.65,
+      "w": 839.04,
+      "h": 44.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "pulsefit.example"
+       }
+      ],
+      "font": "inter",
+      "size": 31,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fitness-03": {
+    "id": "fitness-03",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/fitness-03.webp",
+    "name": "fitness-03"
+   }
+  },
+  "meta": {
+   "templateId": "fl4h-check-gym",
+   "locale": "en",
+   "tags": [
+    "topic:fitness",
+    "gym flyer",
+    "fitness center",
+    "membership offer",
+    "workout",
+    "health club",
+    "flyer",
+    "leaflet",
+    "printable flyer",
+    "handout",
+    "charcoal",
+    "lime",
+    "neon",
+    "bold",
+    "condensed",
+    "english"
+   ]
+  }
+ }
+}

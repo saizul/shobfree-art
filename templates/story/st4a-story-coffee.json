@@ -1,0 +1,342 @@
+{
+ "id": "st4a-story-coffee",
+ "title": {
+  "en": "Feature story (story size)",
+  "bn": "ফিচার স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:news",
+  "news",
+  "english",
+  "feature",
+  "coffee",
+  "business"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4a-story-coffee",
+  "name": "Feature story (story size)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4a-story-coffee-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ecdcc8"
+    },
+    "objects": [
+     {
+      "id": "st4a-story-coffee-0",
+      "type": "image",
+      "name": "Photo: coffee",
+      "asset": "coffee-13",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 500,
+       "y": 0,
+       "w": 600,
+       "h": 1067
+      }
+     },
+     {
+      "id": "st4a-story-coffee-1",
+      "type": "shape",
+      "name": "Story card",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 1162.4699999999998,
+      "w": 939.6,
+      "h": 687.3300000000002,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 12.96,
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 10.8,
+       "blur": 43.2
+      }
+     },
+     {
+      "id": "st4a-story-coffee-2",
+      "type": "shape",
+      "name": "Card accent",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 1162.4699999999998,
+      "w": 12.96,
+      "h": 687.3300000000002,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "st4a-story-coffee-4",
+      "type": "shape",
+      "name": "Kicker shape",
+      "shape": "rect",
+      "x": 135,
+      "y": 1216.47,
+      "w": 328.81,
+      "h": 69.22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 34.6098
+     },
+     {
+      "id": "st4a-story-coffee-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 159.90264,
+      "y": 1230.3,
+      "w": 279,
+      "h": 41.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Small business"
+       }
+      ],
+      "font": "lato",
+      "size": 27.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-story-coffee-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 135,
+      "y": 1307.29,
+      "w": 810,
+      "h": 298.73,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "How a corner café survived its toughest year"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 92.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-story-coffee-6",
+      "type": "text",
+      "name": "Subheading",
+      "x": 135,
+      "y": 1634.1,
+      "w": 810,
+      "h": 118.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pay-what-you-can Mondays started as a joke. Now there is a queue."
+       }
+      ],
+      "font": "lato",
+      "size": 39.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-story-coffee-7",
+      "type": "text",
+      "name": "Byline",
+      "x": 135,
+      "y": 1774.2,
+      "w": 702,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "By Lena Hart · 5 min read"
+       }
+      ],
+      "font": "lato",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-story-coffee-8",
+      "type": "shape",
+      "name": "Arrow disc",
+      "shape": "ellipse",
+      "x": 873.72,
+      "y": 1750.44,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "st4a-story-coffee-9",
+      "type": "icon",
+      "name": "Arrow",
+      "icon": "lucide:arrow-right",
+      "x": 886.68,
+      "y": 1763.4,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "st4a-story-coffee-b",
+      "type": "shape",
+      "name": "Brand shape",
+      "shape": "rect",
+      "x": 725.26,
+      "y": 70.2,
+      "w": 284.54,
+      "h": 70.23,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 35.115
+     },
+     {
+      "id": "st4a-story-coffee-a",
+      "type": "text",
+      "name": "Brand",
+      "x": 750.528,
+      "y": 84.24000000000001,
+      "w": 234,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Metro Pulse"
+       }
+      ],
+      "font": "lato",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "coffee-13": {
+    "id": "coffee-13",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/coffee-13.webp",
+    "name": "coffee-13"
+   }
+  },
+  "meta": {
+   "templateId": "st4a-story-coffee",
+   "locale": "en",
+   "tags": [
+    "topic:news",
+    "news",
+    "english",
+    "feature",
+    "coffee",
+    "business"
+   ]
+  }
+ }
+}

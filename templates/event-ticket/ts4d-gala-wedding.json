@@ -1,0 +1,322 @@
+{
+ "id": "ts4d-gala-wedding",
+ "title": {
+  "en": "Wedding reception ticket"
+ },
+ "category": "event-ticket",
+ "size": {
+  "w": 2362,
+  "h": 827,
+  "presetId": "ticket"
+ },
+ "tags": [
+  "topic:love",
+  "wedding ticket",
+  "reception",
+  "admit two",
+  "blush",
+  "elegant",
+  "ticket",
+  "admission",
+  "event",
+  "pink",
+  "pastel",
+  "script",
+  "calligraphy",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond",
+  "great-vibes"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ts4d-gala-wedding",
+  "name": "Wedding reception ticket",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2362,
+   "h": 827,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "ticket"
+  },
+  "pages": [
+   {
+    "id": "ts4d-gala-wedding-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fbf5f3"
+      },
+      {
+       "o": 1,
+       "c": "#f6e7e2"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ts4d-gala-wedding-0",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "path",
+      "x": 1793.47,
+      "y": 0,
+      "w": 3.31,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5ccc"
+      },
+      "d": "M0 0L3.3 0L3.3 19.8L0 19.8ZM0 34.7L3.3 34.7L3.3 54.6L0 54.6ZM0 69.5L3.3 69.5L3.3 89.3L0 89.3ZM0 104.2L3.3 104.2L3.3 124L0 124ZM0 138.9L3.3 138.9L3.3 158.8L0 158.8ZM0 173.7L3.3 173.7L3.3 193.5L0 193.5ZM0 208.4L3.3 208.4L3.3 228.3L0 228.3ZM0 243.1L3.3 243.1L3.3 263L0 263ZM0 277.9L3.3 277.9L3.3 297.7L0 297.7ZM0 312.6L3.3 312.6L3.3 332.5L0 332.5ZM0 347.3L3.3 347.3L3.3 367.2L0 367.2ZM0 382.1L3.3 382.1L3.3 401.9L0 401.9ZM0 416.8L3.3 416.8L3.3 436.7L0 436.7ZM0 451.5L3.3 451.5L3.3 471.4L0 471.4ZM0 486.3L3.3 486.3L3.3 506.1L0 506.1ZM0 521L3.3 521L3.3 540.9L0 540.9ZM0 555.7L3.3 555.7L3.3 575.6L0 575.6ZM0 590.5L3.3 590.5L3.3 610.3L0 610.3ZM0 625.2L3.3 625.2L3.3 645.1L0 645.1ZM0 659.9L3.3 659.9L3.3 679.8L0 679.8ZM0 694.7L3.3 694.7L3.3 714.5L0 714.5ZM0 729.4L3.3 729.4L3.3 749.3L0 749.3ZM0 764.1L3.3 764.1L3.3 784L0 784ZM0 798.9L3.3 798.9L3.3 818.7L0 818.7Z"
+     },
+     {
+      "id": "ts4d-gala-wedding-1",
+      "type": "shape",
+      "name": "Gold frame",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1795.12,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "d": "M24.8 24.8L1770.3 24.8L1770.3 802.2L24.8 802.2ZM29.8 797.2L1765.3 797.2L1765.3 29.8L29.8 29.8ZM41.3 41.3L1753.8 41.3L1753.8 785.7L41.3 785.7ZM43.8 783.2L1751.3 783.2L1751.3 43.8L43.8 43.8Z"
+     },
+     {
+      "id": "ts4d-gala-wedding-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 99.24,
+      "y": 237.28,
+      "w": 1596.64,
+      "h": 41.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "You are invited to the wedding of"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 33.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ts4d-gala-wedding-3",
+      "type": "text",
+      "name": "Event",
+      "x": 99.24,
+      "y": 295.2,
+      "w": 1596.64,
+      "h": 153.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ava & Leo"
+       }
+      ],
+      "font": "great-vibes",
+      "size": 139.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ts4d-gala-wedding-4",
+      "type": "text",
+      "name": "Details",
+      "x": 99.24,
+      "y": 465.52,
+      "w": 1596.64,
+      "h": 57.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12 June 2027  ·  4 PM  ·  Riverside Hall"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 40.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ts4d-gala-wedding-5",
+      "type": "text",
+      "name": "Dress code",
+      "x": 99.24,
+      "y": 539.18,
+      "w": 1596.64,
+      "h": 50.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dinner, dancing and a lot of love"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 36.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ts4d-gala-wedding-6",
+      "type": "text",
+      "name": "Admit",
+      "x": 1828.2,
+      "y": 315.62,
+      "w": 500.72,
+      "h": 41.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Guest pass"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 33.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ts4d-gala-wedding-7",
+      "type": "text",
+      "name": "Ticket number",
+      "x": 1828.2,
+      "y": 373.54,
+      "w": 500.72,
+      "h": 69.51,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Admit two"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 66.2,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ts4d-gala-wedding-8",
+      "type": "text",
+      "name": "Table",
+      "x": 1828.2,
+      "y": 459.59,
+      "w": 500.72,
+      "h": 51.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Table 3"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 37,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ts4d-gala-wedding",
+   "locale": "en",
+   "tags": [
+    "topic:love",
+    "wedding ticket",
+    "reception",
+    "admit two",
+    "blush",
+    "elegant",
+    "ticket",
+    "admission",
+    "event",
+    "pink",
+    "pastel",
+    "script",
+    "calligraphy",
+    "english"
+   ]
+  }
+ }
+}

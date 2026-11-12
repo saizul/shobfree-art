@@ -1,0 +1,742 @@
+{
+ "id": "fl4b-opening-cafe",
+ "title": {
+  "en": "Café opening flyer",
+  "bn": "ক্যাফে উদ্বোধন ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 1748,
+  "h": 2480,
+  "presetId": "a5"
+ },
+ "tags": [
+  "topic:food",
+  "flyer",
+  "cafe",
+  "grand opening"
+ ],
+ "locale": "en",
+ "fonts": [
+  "alfa-slab-one",
+  "work-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl4b-opening-cafe",
+  "name": "Café opening flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1748,
+   "h": 2480,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a5"
+  },
+  "pages": [
+   {
+    "id": "fl4b-opening-cafe-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f4e9dc"
+    },
+    "objects": [
+     {
+      "id": "fl4b-opening-cafe-0",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "path",
+      "x": 122.36,
+      "y": 122.36,
+      "w": 1503.28,
+      "h": 992,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6d2bb"
+      },
+      "d": "M0 992V751.6A751.6 751.6 0 0 1 1503.3 751.6V992Z"
+     },
+     {
+      "id": "fl4b-opening-cafe-1",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-10",
+      "x": 122.36,
+      "y": 122.36,
+      "w": 1503.28,
+      "h": 992,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 58,
+       "w": 1280,
+       "h": 845
+      },
+      "mask": {
+       "d": "M0 1V0.5C0 0.225 .22 0 .5 0C.78 0 1 0.225 1 0.5V1Z"
+      }
+     },
+     {
+      "id": "fl4b-opening-cafe-2",
+      "type": "shape",
+      "name": "Ribbon",
+      "shape": "path",
+      "x": 69.92,
+      "y": 1009.48,
+      "w": 1608.16,
+      "h": 209.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "d": "M0 0L1608.2 0L1555.7 104.9L1608.2 209.8L0 209.8L52.4 104.9Z",
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 10.488,
+       "blur": 34.96
+      }
+     },
+     {
+      "id": "fl4b-opening-cafe-3",
+      "type": "text",
+      "name": "Ribbon text",
+      "x": 227.24,
+      "y": 1059.28,
+      "w": 1293.52,
+      "h": 110.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Now brewing"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 104.9,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-cafe-4",
+      "type": "shape",
+      "name": "Date tile",
+      "shape": "rect",
+      "x": 1241.08,
+      "y": 1306.64,
+      "w": 384.56,
+      "h": 430.71,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 30.7648,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 13.984000000000002,
+       "blur": 43.7
+      }
+     },
+     {
+      "id": "fl4b-opening-cafe-5",
+      "type": "shape",
+      "name": "Date band",
+      "shape": "rect",
+      "x": 1241.08,
+      "y": 1306.64,
+      "w": 384.56,
+      "h": 115.37,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "radius": 30.7648
+     },
+     {
+      "id": "fl4b-opening-cafe-6",
+      "type": "shape",
+      "name": "Date band base",
+      "shape": "rect",
+      "x": 1241.08,
+      "y": 1375.86,
+      "w": 384.56,
+      "h": 46.15,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      }
+     },
+     {
+      "id": "fl4b-opening-cafe-7",
+      "type": "text",
+      "name": "Month",
+      "x": 1271.84,
+      "y": 1327.9489999999998,
+      "w": 323.03,
+      "h": 72.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Oct"
+       }
+      ],
+      "font": "work-sans",
+      "size": 48.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-cafe-8",
+      "type": "text",
+      "name": "Day",
+      "x": 1264.15,
+      "y": 1447.9569999999999,
+      "w": 338.41,
+      "h": 192.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "04"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 192.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-cafe-9",
+      "type": "text",
+      "name": "Weekday",
+      "x": 1271.84,
+      "y": 1647.9481999999998,
+      "w": 323.03,
+      "h": 63.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturday"
+       }
+      ],
+      "font": "work-sans",
+      "size": 42.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-cafe-a",
+      "type": "text",
+      "name": "Headline",
+      "x": 122.36,
+      "y": 1306.64,
+      "w": 1031.32,
+      "h": 257.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Crumb Club Café, Riverside"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 122.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-cafe-b",
+      "type": "text",
+      "name": "Subheading",
+      "x": 122.36,
+      "y": 1591.65,
+      "w": 1031.32,
+      "h": 157.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Our third café: bigger tables, the same croissants."
+       }
+      ],
+      "font": "work-sans",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-cafe-c",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 122.36,
+      "y": 1836.25,
+      "w": 716.68,
+      "h": 112.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 34.96
+     },
+     {
+      "id": "fl4b-opening-cafe-d",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:coffee",
+      "x": 174.8,
+      "y": 1839.87,
+      "w": 104.88,
+      "h": 104.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fl4b-opening-cafe-e",
+      "type": "text",
+      "name": "Perk",
+      "x": 314.64,
+      "y": 1833.61,
+      "w": 471.96,
+      "h": 117.39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free coffee 7–9 AM"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 55.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-cafe-f",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 908.96,
+      "y": 1836.25,
+      "w": 716.68,
+      "h": 112.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 34.96
+     },
+     {
+      "id": "fl4b-opening-cafe-g",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:baby",
+      "x": 961.4,
+      "y": 1839.87,
+      "w": 104.88,
+      "h": 104.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fl4b-opening-cafe-h",
+      "type": "text",
+      "name": "Perk",
+      "x": 1101.24,
+      "y": 1833.61,
+      "w": 471.96,
+      "h": 117.39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kids eat free all weekend"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 55.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-cafe-i",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 122.36,
+      "y": 1983.32,
+      "w": 716.68,
+      "h": 112.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 34.96
+     },
+     {
+      "id": "fl4b-opening-cafe-j",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:guitar",
+      "x": 174.8,
+      "y": 1986.94,
+      "w": 104.88,
+      "h": 104.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fl4b-opening-cafe-k",
+      "type": "text",
+      "name": "Perk",
+      "x": 314.64,
+      "y": 1980.69,
+      "w": 471.96,
+      "h": 117.39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Live acoustic sets"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 55.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-cafe-l",
+      "type": "shape",
+      "name": "Perk card",
+      "shape": "rect",
+      "x": 908.96,
+      "y": 1983.32,
+      "w": 716.68,
+      "h": 112.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 34.96
+     },
+     {
+      "id": "fl4b-opening-cafe-m",
+      "type": "icon",
+      "name": "Perk icon",
+      "icon": "lucide:star",
+      "x": 961.4,
+      "y": 1986.94,
+      "w": 104.88,
+      "h": 104.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fl4b-opening-cafe-n",
+      "type": "text",
+      "name": "Perk",
+      "x": 1101.24,
+      "y": 1980.69,
+      "w": 471.96,
+      "h": 117.39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Loyalty card double stamps"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 55.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-cafe-o",
+      "type": "shape",
+      "name": "Footer band",
+      "shape": "rect",
+      "x": 0,
+      "y": 2270.24,
+      "w": 1748,
+      "h": 209.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      }
+     },
+     {
+      "id": "fl4b-opening-cafe-p",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:calendar",
+      "x": 122.36,
+      "y": 2347.15,
+      "w": 59.43,
+      "h": 59.43,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5e6e42"
+      }
+     },
+     {
+      "id": "fl4b-opening-cafe-q",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 202.77,
+      "y": 2311.32,
+      "w": 403.21,
+      "h": 131.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturday 4 October"
+       }
+      ],
+      "font": "work-sans",
+      "size": 43.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-cafe-r",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:clock",
+      "x": 623.45,
+      "y": 2347.15,
+      "w": 59.43,
+      "h": 59.43,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5e6e42"
+      }
+     },
+     {
+      "id": "fl4b-opening-cafe-s",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 703.86,
+      "y": 2344.09,
+      "w": 403.21,
+      "h": 65.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7 AM – 6 PM"
+       }
+      ],
+      "font": "work-sans",
+      "size": 43.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4b-opening-cafe-t",
+      "type": "icon",
+      "name": "Footer icon",
+      "icon": "lucide:map-pin",
+      "x": 1124.55,
+      "y": 2347.15,
+      "w": 59.43,
+      "h": 59.43,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5e6e42"
+      }
+     },
+     {
+      "id": "fl4b-opening-cafe-u",
+      "type": "text",
+      "name": "Footer detail",
+      "x": 1204.95,
+      "y": 2344.09,
+      "w": 403.21,
+      "h": 65.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9 Riverside Walk"
+       }
+      ],
+      "font": "work-sans",
+      "size": 43.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "interior-10": {
+    "id": "interior-10",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/interior-10.webp",
+    "name": "interior-10"
+   }
+  },
+  "meta": {
+   "templateId": "fl4b-opening-cafe",
+   "locale": "en",
+   "tags": [
+    "topic:food",
+    "flyer",
+    "cafe",
+    "grand opening"
+   ]
+  }
+ }
+}

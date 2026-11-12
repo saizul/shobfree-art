@@ -1,0 +1,425 @@
+{
+ "id": "fb4b-dest-city",
+ "title": {
+  "en": "City break post",
+  "bn": "সিটি ব্রেক পোস্ট"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "topic:travel",
+  "city break",
+  "weekend"
+ ],
+ "locale": "en",
+ "fonts": [
+  "roboto",
+  "anton"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb4b-dest-city",
+  "name": "City break post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "fb4b-dest-city-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "fb4b-dest-city-0",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-08",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 353,
+       "y": 0,
+       "w": 894,
+       "h": 894
+      }
+     },
+     {
+      "id": "fb4b-dest-city-1",
+      "type": "shape",
+      "name": "Bottom scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 410.4,
+      "w": 1080,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#06121f00"
+        },
+        {
+         "o": 0.55,
+         "c": "#06121fd1"
+        },
+        {
+         "o": 1,
+         "c": "#06121ff5"
+        }
+       ]
+      }
+     },
+     {
+      "id": "fb4b-dest-city-2",
+      "type": "shape",
+      "name": "Top scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#06121fbf"
+        },
+        {
+         "o": 1,
+         "c": "#06121f00"
+        }
+       ]
+      }
+     },
+     {
+      "id": "fb4b-dest-city-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 103.95,
+      "y": 64.8,
+      "w": 275,
+      "h": 39.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wayfarer Trips"
+       }
+      ],
+      "font": "roboto",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-dest-city-4",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 72.23,
+      "w": 24.3,
+      "h": 24.3,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "fb4b-dest-city-5",
+      "type": "shape",
+      "name": "Fare stub",
+      "shape": "path",
+      "x": 756,
+      "y": 54,
+      "w": 259.2,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "d": "M0 0H259.2V103.2A17.3 17.3 0 0 0 259.2 137.8V194.4H0V137.8A17.3 17.3 0 0 0 0 103.2Z",
+      "shadow": {
+       "c": "#00000040",
+       "x": 0,
+       "y": 6.48,
+       "blur": 21.6
+      }
+     },
+     {
+      "id": "fb4b-dest-city-6",
+      "type": "text",
+      "name": "Fare label",
+      "x": 772.2,
+      "y": 71.28,
+      "w": 226.8,
+      "h": 34.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "from"
+       }
+      ],
+      "font": "roboto",
+      "size": 24,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-dest-city-7",
+      "type": "text",
+      "name": "Fare",
+      "x": 772.2,
+      "y": 118.07,
+      "w": 226.8,
+      "h": 54.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$429"
+       }
+      ],
+      "font": "anton",
+      "size": 54.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-dest-city-8",
+      "type": "text",
+      "name": "Fare note",
+      "x": 772.2,
+      "y": 194.06,
+      "w": 226.8,
+      "h": 34.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "per person"
+       }
+      ],
+      "font": "roboto",
+      "size": 24,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-dest-city-9",
+      "type": "text",
+      "name": "Destination",
+      "x": 54,
+      "y": 690.9300000000001,
+      "w": 972,
+      "h": 227.07,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "BUDAPEST"
+       }
+      ],
+      "font": "anton",
+      "size": 252.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.9,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-dest-city-a",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 565.49,
+      "w": 950.4,
+      "h": 40.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3 nights · hotel + flights"
+       }
+      ],
+      "font": "roboto",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-dest-city-b",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 617.03,
+      "w": 950.4,
+      "h": 52.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bridges, baths and late dinners"
+       }
+      ],
+      "font": "anton",
+      "size": 52.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-dest-city-d",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 943.92,
+      "w": 426.54,
+      "h": 68.82,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      },
+      "radius": 34.410000000000004
+     },
+     {
+      "id": "fb4b-dest-city-c",
+      "type": "text",
+      "name": "Call to action",
+      "x": 90.07200000000002,
+      "y": 957.96,
+      "w": 376,
+      "h": 40.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book the city break"
+       }
+      ],
+      "font": "roboto",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-08": {
+    "id": "city-08",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 894,
+    "url": "/templates/assets/city-08.webp",
+    "name": "city-08"
+   }
+  },
+  "meta": {
+   "templateId": "fb4b-dest-city",
+   "locale": "en",
+   "tags": [
+    "topic:travel",
+    "city break",
+    "weekend"
+   ]
+  }
+ }
+}

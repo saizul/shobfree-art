@@ -1,0 +1,219 @@
+{
+ "id": "vid-quote-motivation",
+ "title": {
+  "en": "Motivation quote",
+  "bn": "অনুপ্রেরণার উক্তি"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "quote",
+  "motivation",
+  "animated",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "playfair-display",
+  "lato"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-quote-motivation",
+  "name": "Motivation quote",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vid-quote-motivation-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "vid-quote-motivation-0",
+      "type": "shape",
+      "name": "Side bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 17.28,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vid-quote-motivation-1",
+      "type": "shape",
+      "name": "Quote marks",
+      "shape": "path",
+      "x": 75.6,
+      "y": 151.2,
+      "w": 172.8,
+      "h": 138.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "d": "M0 104.9a33.4 33.4 0 1 0 66.8 0a33.4 33.4 0 1 0 -66.8 0ZM0 104.9C0 48.4 23.8 8.3 71.5 0L73.1 16.6C39.7 27.6 27.8 55.3 33.4 98.2ZM93.3 104.9a33.4 33.4 0 1 0 66.8 0a33.4 33.4 0 1 0 -66.8 0ZM93.3 104.9C93.3 48.4 117.2 8.3 164.9 0L166.4 16.6C133.1 27.6 121.1 55.3 126.7 98.2Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vid-quote-motivation-2",
+      "type": "text",
+      "name": "Quote",
+      "x": 75.6,
+      "y": 345.6,
+      "w": 1267.2,
+      "h": 198.29,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Small steps every day beat big plans every year."
+       }
+      ],
+      "font": "playfair-display",
+      "size": 91.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "typewriter",
+        "ms": 1700,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vid-quote-motivation-3",
+      "type": "text",
+      "name": "Author",
+      "x": 75.6,
+      "y": 597.89,
+      "w": 1768.8,
+      "h": 58.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "— Studio Notes"
+       }
+      ],
+      "font": "lato",
+      "size": 38.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 2100
+       }
+      }
+     },
+     {
+      "id": "vid-quote-motivation-4",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 972,
+      "w": 1768.8,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@studionotes"
+       }
+      ],
+      "font": "lato",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 2300
+       }
+      }
+     }
+    ],
+    "durationMs": 6000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-quote-motivation",
+   "locale": "en",
+   "tags": [
+    "quote",
+    "motivation",
+    "animated",
+    "english"
+   ]
+  }
+ }
+}

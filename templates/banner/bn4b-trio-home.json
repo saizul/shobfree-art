@@ -1,0 +1,524 @@
+{
+ "id": "bn4b-trio-home",
+ "title": {
+  "en": "Three product web banner",
+  "bn": "তিন প্রোডাক্টের ব্যানার"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "topic:ecommerce",
+  "banner",
+  "home",
+  "web"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn4b-trio-home",
+  "name": "Three product web banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bn4b-trio-home-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fffdf7"
+      },
+      {
+       "o": 1,
+       "c": "#f8f1e2"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bn4b-trio-home-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 37.68,
+      "y": 193.23,
+      "w": 370.32,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Autumn edit"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 17.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-home-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 37.68,
+      "y": 230.94,
+      "w": 370.32,
+      "h": 110.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cosy corners start here"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 52.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-home-2",
+      "type": "text",
+      "name": "Offer",
+      "x": 37.68,
+      "y": 353.12,
+      "w": 370.32,
+      "h": 26.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From $29"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 25.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-home-4",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 37.68,
+      "y": 390.79,
+      "w": 193.65,
+      "h": 43.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "radius": 21.991999999999997
+     },
+     {
+      "id": "bn4b-trio-home-3",
+      "type": "text",
+      "name": "Call to action",
+      "x": 53.5056,
+      "y": 399.58,
+      "w": 162,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop the edit"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 17.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fffdf7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-home-5",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 420.56,
+      "y": 37.68,
+      "w": 234.69,
+      "h": 552.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.700000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.768,
+       "blur": 15.072
+      }
+     },
+     {
+      "id": "bn4b-trio-home-6",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-09",
+      "x": 430.61,
+      "y": 47.73,
+      "w": 214.6,
+      "h": 445.88,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 255,
+       "y": 0,
+       "w": 770,
+       "h": 1600
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-home-7",
+      "type": "text",
+      "name": "Product",
+      "x": 439.4,
+      "y": 508.68,
+      "w": 197.01,
+      "h": 19.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Linen lamp"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 18.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-home-8",
+      "type": "text",
+      "name": "Price",
+      "x": 439.4,
+      "y": 540.08,
+      "w": 197.01,
+      "h": 23.73,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$79"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 22.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-home-9",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 674.09,
+      "y": 37.68,
+      "w": 234.69,
+      "h": 552.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.700000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.768,
+       "blur": 15.072
+      }
+     },
+     {
+      "id": "bn4b-trio-home-a",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-05",
+      "x": 684.14,
+      "y": 47.73,
+      "w": 214.6,
+      "h": 445.88,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 543,
+       "y": 0,
+       "w": 514,
+       "h": 1067
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-home-b",
+      "type": "text",
+      "name": "Product",
+      "x": 692.93,
+      "y": 508.68,
+      "w": 197.01,
+      "h": 19.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wool throw"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 18.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-home-c",
+      "type": "text",
+      "name": "Price",
+      "x": 692.93,
+      "y": 540.08,
+      "w": 197.01,
+      "h": 23.73,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$65"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 22.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-home-d",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 927.63,
+      "y": 37.68,
+      "w": 234.69,
+      "h": 552.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.700000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.768,
+       "blur": 15.072
+      }
+     },
+     {
+      "id": "bn4b-trio-home-e",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-01",
+      "x": 937.67,
+      "y": 47.73,
+      "w": 214.6,
+      "h": 445.88,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 255,
+       "y": 0,
+       "w": 770,
+       "h": 1600
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-home-f",
+      "type": "text",
+      "name": "Product",
+      "x": 946.47,
+      "y": 508.68,
+      "w": 197.01,
+      "h": 19.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Oak tray"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 18.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-home-g",
+      "type": "text",
+      "name": "Price",
+      "x": 946.47,
+      "y": 540.08,
+      "w": 197.01,
+      "h": 23.73,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$29"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 22.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "interior-09": {
+    "id": "interior-09",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1600,
+    "url": "/templates/assets/interior-09.webp",
+    "name": "interior-09"
+   },
+   "interior-05": {
+    "id": "interior-05",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/interior-05.webp",
+    "name": "interior-05"
+   },
+   "interior-01": {
+    "id": "interior-01",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1600,
+    "url": "/templates/assets/interior-01.webp",
+    "name": "interior-01"
+   }
+  },
+  "meta": {
+   "templateId": "bn4b-trio-home",
+   "locale": "en",
+   "tags": [
+    "topic:ecommerce",
+    "banner",
+    "home",
+    "web"
+   ]
+  }
+ }
+}

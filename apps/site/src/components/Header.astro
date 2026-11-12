@@ -3,19 +3,20 @@
  * Site header with a mega menu (Templates / Create / Help). Pure HTML <details> + CSS (hover on desktop, click/Enter
  * everywhere); /site-js/menu.js only closes other open menus, closes on Escape / outside click. Mobile: accordion drawer.
  */
-import { UI, editorHref, localePath, num, switchPath, type Lang } from '../lib/i18n';
+import { UI, editorHref, localePath, num, type Lang } from '../lib/i18n';
 import { createColumns, helpLinks, templateColumns, templateTotal } from '../lib/nav';
+import { liveTopics } from '../lib/gallery';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = UI[lang];
 const bn = lang === 'bn';
 const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
-const other: Lang = lang === 'en' ? 'bn' : 'en';
-const switchHref = switchPath(path, other);
 const tplCols = templateColumns(lang);
 const total = templateTotal();
 const createCols = createColumns(lang);
 const help = helpLinks(lang);
+const topics = liveTopics();
+const TONES = ['#0a57d6', '#08a89a', '#6ed157', '#ff7a45', '#e64b8c', '#8b5cf6', '#f5b30b', '#0ea5e9'];
 const L = bn
   ? { templates: 'টেমপ্লেট', create: 'তৈরি করুন', help: 'সাহায্য', all: `সব টেমপ্লেট দেখুন (${num('bn', total)})`, custom: 'নিজের মাপে খালি পেজ', open: 'প্রজেক্ট ফাইল খুলুন', yours: 'আপনার ডিজাইন', start: 'ডিজাইন শুরু করুন', blankH: 'খালি পেজ, সঠিক মাপে', tplH: 'ধরন অনুযায়ী টেমপ্লেট' }
   : { templates: 'Templates', create: 'Create', help: 'Help', all: `See all templates (${total})`, custom: 'Custom size', open: 'Open a project file', yours: 'Your designs', start: 'Start designing', blankH: 'Blank designs at the right size', tplH: 'Templates by type' };
@@ -49,6 +50,15 @@ const box = (ar = 1) => {
         </div>
       </details>
       <details class="mm mm--wide" data-mm>
+        <summary class:list={['mm__t', { 'is-cur': path.startsWith('/templates/topic/') }]}>Themes<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg></summary>
+        <div class="mm__panel">
+          <p class="mm__h">Templates by theme — every format, one mood</p>
+          <ul class="mm__topics">
+            {topics.map((x, i) => <li><a href={`/templates/topic/${x.id}/`}><span class="mm__dot" style={`--c:${TONES[i % TONES.length]}`} aria-hidden="true"></span><span class="mm__l">{x.name}</span><span class="mm__m">{x.count}</span></a></li>)}
+          </ul>
+        </div>
+      </details>
+      <details class="mm mm--wide" data-mm>
         <summary class="mm__t">{L.create}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg></summary>
         <div class="mm__panel">
           <p class="mm__h">{L.blankH}</p>
@@ -74,8 +84,12 @@ const box = (ar = 1) => {
         </div>
       </details>
     </nav>
+    <form class="hsearch" action="/templates/search/" method="get" role="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="M20 20l-4.2-4.2" /></svg>
+      <label class="sr" for="hdr-q">Search templates</label>
+      <input id="hdr-q" name="q" type="search" placeholder="Search templates" autocomplete="off" enterkeyhint="search" />
+    </form>
     <div class="hdr__end">
-      <a class="lang" href={switchHref} hreflang={other} lang={other} title={t.langLabel}>{t.langName}</a>
       <a class="btn btn-primary hdr__cta" href={editorHref(lang, { size: 'fb-post' })}>{L.start}</a>
     </div>
     <details class="menu" data-mm>
@@ -93,6 +107,10 @@ const box = (ar = 1) => {
           <a class="acc__all" href={localePath(lang, '/templates/')}>{L.all} →</a>
         </details>
         <details class="acc">
+          <summary>Themes</summary>
+          <ul>{topics.map((x) => <li><a href={`/templates/topic/${x.id}/`}>{x.name} <span>{x.count}</span></a></li>)}</ul>
+        </details>
+        <details class="acc">
           <summary>{L.create}</summary>
           {createCols.map((col) => (
             <details class="acc acc--sub">
@@ -106,7 +124,6 @@ const box = (ar = 1) => {
           <summary>{L.help}</summary>
           <ul>{help.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
         </details>
-        <a class="acc__lang" href={switchHref} hreflang={other} lang={other}>{t.langName}</a>
       </div>
     </details>
   </div>

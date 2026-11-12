@@ -1,0 +1,723 @@
+{
+ "id": "np4c-tab-weekend",
+ "title": {
+  "en": "Weekend tabloid front page"
+ },
+ "category": "newspaper",
+ "size": {
+  "w": 3300,
+  "h": 5100,
+  "presetId": "newspaper"
+ },
+ "tags": [
+  "newspaper",
+  "front-page",
+  "print",
+  "fictional-news",
+  "editorial",
+  "topic:news",
+  "topic:lifestyle",
+  "tabloid",
+  "weekend",
+  "entertainment",
+  "celebration",
+  "purple",
+  "dark",
+  "bold",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton",
+  "roboto"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "np4c-tab-weekend",
+  "name": "Weekend tabloid front page",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3300,
+   "h": 5100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "newspaper"
+  },
+  "pages": [
+   {
+    "id": "np4c-tab-weekend-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "np4c-tab-weekend-0",
+      "type": "shape",
+      "name": "Nameplate box",
+      "shape": "rect",
+      "x": 132,
+      "y": 132,
+      "w": 1914,
+      "h": 495,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      }
+     },
+     {
+      "id": "np4c-tab-weekend-1",
+      "type": "text",
+      "name": "Nameplate",
+      "x": 198,
+      "y": 205.25,
+      "w": 1782,
+      "h": 348.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SUNDAY STAR"
+       }
+      ],
+      "font": "anton",
+      "size": 348.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-weekend-2",
+      "type": "text",
+      "name": "Date",
+      "x": 2112,
+      "y": 243.11,
+      "w": 1056,
+      "h": 76.56,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sunday 22 August 2027"
+       }
+      ],
+      "font": "roboto",
+      "size": 52.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-weekend-3",
+      "type": "text",
+      "name": "Edition",
+      "x": 2112,
+      "y": 339.48,
+      "w": 1056,
+      "h": 62.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Port Ellery & the coast"
+       }
+      ],
+      "font": "roboto",
+      "size": 42.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#444444"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-weekend-4",
+      "type": "text",
+      "name": "Price",
+      "x": 2112,
+      "y": 421.48,
+      "w": 1056,
+      "h": 94.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1.50"
+       }
+      ],
+      "font": "anton",
+      "size": 94.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-weekend-5",
+      "type": "shape",
+      "name": "Teaser box",
+      "shape": "rect",
+      "x": 132,
+      "y": 693,
+      "w": 985.6,
+      "h": 297,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1842"
+      }
+     },
+     {
+      "id": "np4c-tab-weekend-6",
+      "type": "text",
+      "name": "Teaser section",
+      "x": 178.2,
+      "y": 732.6,
+      "w": 893.2,
+      "h": 57.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "FOOD"
+       }
+      ],
+      "font": "roboto",
+      "size": 39.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-weekend-7",
+      "type": "text",
+      "name": "Teaser",
+      "x": 178.2,
+      "y": 798.6,
+      "w": 893.2,
+      "h": 69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The best festival bites"
+       }
+      ],
+      "font": "anton",
+      "size": 69,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-weekend-8",
+      "type": "shape",
+      "name": "Teaser box",
+      "shape": "rect",
+      "x": 1157.2,
+      "y": 693,
+      "w": 985.6,
+      "h": 297,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#141231"
+      }
+     },
+     {
+      "id": "np4c-tab-weekend-9",
+      "type": "text",
+      "name": "Teaser section",
+      "x": 1203.4,
+      "y": 732.6,
+      "w": 893.2,
+      "h": 57.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "PICTURES"
+       }
+      ],
+      "font": "roboto",
+      "size": 39.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-weekend-a",
+      "type": "text",
+      "name": "Teaser",
+      "x": 1203.4,
+      "y": 798.6,
+      "w": 893.2,
+      "h": 69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Our 20-page photo special"
+       }
+      ],
+      "font": "anton",
+      "size": 69,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-weekend-b",
+      "type": "shape",
+      "name": "Teaser box",
+      "shape": "rect",
+      "x": 2182.4,
+      "y": 693,
+      "w": 985.6,
+      "h": 297,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1c1c"
+      }
+     },
+     {
+      "id": "np4c-tab-weekend-c",
+      "type": "text",
+      "name": "Teaser section",
+      "x": 2228.6,
+      "y": 732.6,
+      "w": 893.2,
+      "h": 57.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "MUSIC"
+       }
+      ],
+      "font": "roboto",
+      "size": 39.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-weekend-d",
+      "type": "text",
+      "name": "Teaser",
+      "x": 2228.6,
+      "y": 798.6,
+      "w": 893.2,
+      "h": 69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Next year’s first acts"
+       }
+      ],
+      "font": "anton",
+      "size": 69,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-weekend-e",
+      "type": "text",
+      "name": "Headline",
+      "x": 132,
+      "y": 1056,
+      "w": 3036,
+      "h": 896.61,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "FESTIVAL MAGIC BY THE RIVER"
+       }
+      ],
+      "font": "anton",
+      "size": 471.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-weekend-f",
+      "type": "text",
+      "name": "Subhead",
+      "x": 132,
+      "y": 1992.21,
+      "w": 3036,
+      "h": 101.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "40,000 dance the night away at Riverlight"
+       }
+      ],
+      "font": "anton",
+      "size": 101.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-weekend-g",
+      "type": "image",
+      "name": "Photo: festival",
+      "asset": "festival-03",
+      "x": 132,
+      "y": 2159.81,
+      "w": 3036,
+      "h": 2277.19,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 167,
+       "y": 0,
+       "w": 1265,
+       "h": 949
+      }
+     },
+     {
+      "id": "np4c-tab-weekend-i",
+      "type": "shape",
+      "name": "Caption box",
+      "shape": "rect",
+      "x": 184.8,
+      "y": 4226.63,
+      "w": 1742.4,
+      "h": 150.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#000000c7"
+      }
+     },
+     {
+      "id": "np4c-tab-weekend-h",
+      "type": "text",
+      "name": "Caption",
+      "x": 231,
+      "y": 4266.23,
+      "w": 1650,
+      "h": 71.77,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lanterns over the water on the last night of the festival. (Sample photo)"
+       }
+      ],
+      "font": "roboto",
+      "size": 49.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-weekend-j",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 132,
+      "y": 4470,
+      "w": 3036,
+      "h": 9.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "np4c-tab-weekend-k",
+      "type": "text",
+      "name": "Article text",
+      "x": 132,
+      "y": 4503,
+      "w": 719.4,
+      "h": 121.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Three nights of music, food and lights ended on Saturday with a lantern"
+       }
+      ],
+      "font": "roboto",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-weekend-l",
+      "type": "text",
+      "name": "Article text",
+      "x": 904.2,
+      "y": 4503,
+      "w": 719.4,
+      "h": 182.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "parade along the riverfront. Organisers said it was the busiest Riverlight yet, with"
+       }
+      ],
+      "font": "roboto",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-weekend-m",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 877.8,
+      "y": 4503,
+      "w": 2.15,
+      "h": 498,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1111114d"
+      }
+     },
+     {
+      "id": "np4c-tab-weekend-n",
+      "type": "text",
+      "name": "Article text",
+      "x": 1676.4,
+      "y": 4503,
+      "w": 719.4,
+      "h": 182.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "forty-two acts on three stages and a food court of local traders. Volunteers"
+       }
+      ],
+      "font": "roboto",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-weekend-o",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 1650,
+      "y": 4503,
+      "w": 2.15,
+      "h": 498,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1111114d"
+      }
+     },
+     {
+      "id": "np4c-tab-weekend-p",
+      "type": "text",
+      "name": "Article text",
+      "x": 2448.6,
+      "y": 4503,
+      "w": 719.4,
+      "h": 182.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "collected two tonnes of recycling, and next year’s dates have already been announced."
+       }
+      ],
+      "font": "roboto",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-weekend-q",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 2422.2,
+      "y": 4503,
+      "w": 2.15,
+      "h": 498,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1111114d"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "festival-03": {
+    "id": "festival-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 949,
+    "url": "/templates/assets/festival-03.webp",
+    "name": "festival-03"
+   }
+  },
+  "meta": {
+   "templateId": "np4c-tab-weekend",
+   "locale": "en",
+   "tags": [
+    "newspaper",
+    "front-page",
+    "print",
+    "fictional-news",
+    "editorial",
+    "topic:news",
+    "topic:lifestyle",
+    "tabloid",
+    "weekend",
+    "entertainment",
+    "celebration",
+    "purple",
+    "dark",
+    "bold",
+    "english"
+   ]
+  }
+ }
+}

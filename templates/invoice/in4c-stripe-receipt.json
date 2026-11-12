@@ -1,0 +1,1241 @@
+{
+ "id": "in4c-stripe-receipt",
+ "title": {
+  "en": "Payment receipt"
+ },
+ "category": "invoice",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "invoice",
+  "billing",
+  "a4",
+  "business-document",
+  "payment",
+  "topic:business",
+  "topic:food",
+  "receipt",
+  "payment-receipt",
+  "paid",
+  "shop",
+  "green",
+  "gold",
+  "elegant",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "playfair-display",
+  "lato"
+ ],
+ "pages": 1,
+ "palette": [
+  "#064e3b",
+  "#fffbeb",
+  "#f5c451",
+  "#34d399",
+  "#bfe9d6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "in4c-stripe-receipt",
+  "name": "Payment receipt",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "in4c-stripe-receipt-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "in4c-stripe-receipt-0",
+      "type": "shape",
+      "name": "Header band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 545.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      }
+     },
+     {
+      "id": "in4c-stripe-receipt-1",
+      "type": "shape",
+      "name": "Header cut",
+      "shape": "path",
+      "x": 0,
+      "y": 471.2,
+      "w": 2480,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M0 74.4L2480 0L2480 74.4Z"
+     },
+     {
+      "id": "in4c-stripe-receipt-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 456.32,
+      "y": 148.63400000000001,
+      "w": 982.08,
+      "h": 111.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Willow Brook Farm"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 103.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-3",
+      "type": "text",
+      "name": "Tagline",
+      "x": 456.32,
+      "y": 275.966,
+      "w": 982.08,
+      "h": 71.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Vegetables, eggs and honey"
+       }
+      ],
+      "font": "lato",
+      "size": 47.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffd9"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-4",
+      "type": "shape",
+      "name": "Logo shape",
+      "shape": "path",
+      "x": 198.4,
+      "y": 148.8,
+      "w": 198.4,
+      "h": 198.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      },
+      "d": "M0 198.4C0 79.36000000000001 79.36000000000001 0 198.4 0C198.4 119.03999999999999 119.03999999999999 198.4 0 198.4Z"
+     },
+     {
+      "id": "in4c-stripe-receipt-5",
+      "type": "icon",
+      "name": "Logo icon",
+      "icon": "lucide:wheat",
+      "x": 248,
+      "y": 198.4,
+      "w": 99.2,
+      "h": 99.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      }
+     },
+     {
+      "id": "in4c-stripe-receipt-6",
+      "type": "text",
+      "name": "Document title",
+      "x": 1240,
+      "y": 136.4,
+      "w": 1041.6,
+      "h": 147.31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Receipt"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 136.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-7",
+      "type": "text",
+      "name": "Meta label",
+      "x": 198.4,
+      "y": 644.8,
+      "w": 644.8,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Receipt no."
+       }
+      ],
+      "font": "lato",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a6228"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-8",
+      "type": "text",
+      "name": "Meta value",
+      "x": 198.4,
+      "y": 709.28,
+      "w": 644.8,
+      "h": 48.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "R-20714"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 44.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-9",
+      "type": "text",
+      "name": "Meta label",
+      "x": 892.8,
+      "y": 644.8,
+      "w": 644.8,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "lato",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a6228"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-a",
+      "type": "text",
+      "name": "Meta value",
+      "x": 892.8,
+      "y": 709.28,
+      "w": 644.8,
+      "h": 48.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14 July 2027"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 44.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-b",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 818.4,
+      "w": 2083.2,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d26"
+      }
+     },
+     {
+      "id": "in4c-stripe-receipt-c",
+      "type": "text",
+      "name": "Block label",
+      "x": 198.4,
+      "y": 868,
+      "w": 1041.6,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Billed to"
+       }
+      ],
+      "font": "lato",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a6228"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-d",
+      "type": "text",
+      "name": "Block text",
+      "x": 198.4,
+      "y": 939.89,
+      "w": 1041.6,
+      "h": 172.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Morning Ritual Café\n4 Riverside Street\nRiverton"
+       }
+      ],
+      "font": "lato",
+      "size": 39.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-e",
+      "type": "text",
+      "name": "Block label",
+      "x": 1289.6,
+      "y": 868,
+      "w": 992,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From"
+       }
+      ],
+      "font": "lato",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a6228"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-f",
+      "type": "text",
+      "name": "Block text",
+      "x": 1289.6,
+      "y": 939.89,
+      "w": 992,
+      "h": 172.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Willow Brook Farm\nWillow Brook Lane, Lakeview County\nhello@willowbrook.example"
+       }
+      ],
+      "font": "lato",
+      "size": 39.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-g",
+      "type": "shape",
+      "name": "Table header",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1314.4,
+      "w": 2083.2,
+      "h": 128.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b1f"
+      },
+      "radius": 7.4399999999999995
+     },
+     {
+      "id": "in4c-stripe-receipt-h",
+      "type": "text",
+      "name": "Column head",
+      "x": 233.12,
+      "y": 1350.68,
+      "w": 1013.82,
+      "h": 56.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Description"
+       }
+      ],
+      "font": "lato",
+      "size": 37.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-i",
+      "type": "text",
+      "name": "Column head",
+      "x": 1316.38,
+      "y": 1350.68,
+      "w": 180.54,
+      "h": 56.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Qty"
+       }
+      ],
+      "font": "lato",
+      "size": 37.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-j",
+      "type": "text",
+      "name": "Column head",
+      "x": 1566.37,
+      "y": 1350.68,
+      "w": 284.7,
+      "h": 56.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rate"
+       }
+      ],
+      "font": "lato",
+      "size": 37.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-k",
+      "type": "text",
+      "name": "Column head",
+      "x": 1920.51,
+      "y": 1350.68,
+      "w": 326.37,
+      "h": 56.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Amount"
+       }
+      ],
+      "font": "lato",
+      "size": 37.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-l",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1570.34,
+      "w": 2083.2,
+      "h": 1.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d1a"
+      }
+     },
+     {
+      "id": "in4c-stripe-receipt-m",
+      "type": "text",
+      "name": "Item",
+      "x": 233.12,
+      "y": 1485.76,
+      "w": 1013.82,
+      "h": 44.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free-range eggs, tray of 30"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 40.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-n",
+      "type": "text",
+      "name": "Cell",
+      "x": 1306.46,
+      "y": 1477.17,
+      "w": 190.46,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6"
+       }
+      ],
+      "font": "lato",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-o",
+      "type": "text",
+      "name": "Cell",
+      "x": 1556.45,
+      "y": 1477.17,
+      "w": 294.62,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$11.00"
+       }
+      ],
+      "font": "lato",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-p",
+      "type": "text",
+      "name": "Cell",
+      "x": 1910.59,
+      "y": 1477.17,
+      "w": 336.29,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$66.00"
+       }
+      ],
+      "font": "lato",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-q",
+      "type": "shape",
+      "name": "Table stripe",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1572.32,
+      "w": 2083.2,
+      "h": 128.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b0d"
+      }
+     },
+     {
+      "id": "in4c-stripe-receipt-r",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1699.3,
+      "w": 2083.2,
+      "h": 1.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d1a"
+      }
+     },
+     {
+      "id": "in4c-stripe-receipt-s",
+      "type": "text",
+      "name": "Item",
+      "x": 233.12,
+      "y": 1614.72,
+      "w": 1013.82,
+      "h": 44.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wildflower honey, 340 g"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 40.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-t",
+      "type": "text",
+      "name": "Cell",
+      "x": 1306.46,
+      "y": 1606.13,
+      "w": 190.46,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12"
+       }
+      ],
+      "font": "lato",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-u",
+      "type": "text",
+      "name": "Cell",
+      "x": 1556.45,
+      "y": 1606.13,
+      "w": 294.62,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$7.50"
+       }
+      ],
+      "font": "lato",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-v",
+      "type": "text",
+      "name": "Cell",
+      "x": 1910.59,
+      "y": 1606.13,
+      "w": 336.29,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$90.00"
+       }
+      ],
+      "font": "lato",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-w",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1828.26,
+      "w": 2083.2,
+      "h": 1.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d1a"
+      }
+     },
+     {
+      "id": "in4c-stripe-receipt-x",
+      "type": "text",
+      "name": "Item",
+      "x": 233.12,
+      "y": 1743.68,
+      "w": 1013.82,
+      "h": 44.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Seasonal veg box, café size"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 40.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-y",
+      "type": "text",
+      "name": "Cell",
+      "x": 1306.46,
+      "y": 1735.09,
+      "w": 190.46,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "lato",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-z",
+      "type": "text",
+      "name": "Cell",
+      "x": 1556.45,
+      "y": 1735.09,
+      "w": 294.62,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$36.00"
+       }
+      ],
+      "font": "lato",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-10",
+      "type": "text",
+      "name": "Cell",
+      "x": 1910.59,
+      "y": 1735.09,
+      "w": 336.29,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$72.00"
+       }
+      ],
+      "font": "lato",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-11",
+      "type": "text",
+      "name": "Total label",
+      "x": 1438.4,
+      "y": 1929.44,
+      "w": 463.76,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Subtotal"
+       }
+      ],
+      "font": "lato",
+      "size": 40.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5058"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-12",
+      "type": "text",
+      "name": "Total value",
+      "x": 1817.84,
+      "y": 1929.44,
+      "w": 429.04,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$228.00"
+       }
+      ],
+      "font": "lato",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-13",
+      "type": "shape",
+      "name": "Total band",
+      "shape": "rect",
+      "x": 1403.68,
+      "y": 2025.51,
+      "w": 877.92,
+      "h": 158.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "radius": 9.920000000000002
+     },
+     {
+      "id": "in4c-stripe-receipt-14",
+      "type": "text",
+      "name": "Total due label",
+      "x": 1438.4,
+      "y": 2073.59,
+      "w": 421.6,
+      "h": 62.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Paid in full"
+       }
+      ],
+      "font": "lato",
+      "size": 41.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-15",
+      "type": "text",
+      "name": "Total due",
+      "x": 1775.68,
+      "y": 2073.93,
+      "w": 471.2,
+      "h": 61.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$228.00"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 57.3,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-16",
+      "type": "text",
+      "name": "Block label",
+      "x": 198.4,
+      "y": 1929.44,
+      "w": 1041.6,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Payment"
+       }
+      ],
+      "font": "lato",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a6228"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-17",
+      "type": "text",
+      "name": "Block text",
+      "x": 198.4,
+      "y": 2001.33,
+      "w": 1041.6,
+      "h": 57.57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Paid by card on 14 July 2027"
+       }
+      ],
+      "font": "lato",
+      "size": 39.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-18",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 3111.2,
+      "w": 2083.2,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d26"
+      }
+     },
+     {
+      "id": "in4c-stripe-receipt-19",
+      "type": "text",
+      "name": "Terms",
+      "x": 198.4,
+      "y": 3160.8,
+      "w": 2083.2,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thank you for buying local. This receipt confirms payment in full."
+       }
+      ],
+      "font": "lato",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5058"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-receipt-1a",
+      "type": "text",
+      "name": "Footer",
+      "x": 198.4,
+      "y": 3359.2,
+      "w": 2083.2,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0167  ·  willowbrook.example"
+       }
+      ],
+      "font": "lato",
+      "size": 34.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a6228"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "in4c-stripe-receipt",
+   "locale": "en",
+   "tags": [
+    "invoice",
+    "billing",
+    "a4",
+    "business-document",
+    "payment",
+    "topic:business",
+    "topic:food",
+    "receipt",
+    "payment-receipt",
+    "paid",
+    "shop",
+    "green",
+    "gold",
+    "elegant",
+    "english"
+   ]
+  }
+ }
+}

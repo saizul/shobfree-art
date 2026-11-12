@@ -1,0 +1,449 @@
+{
+ "id": "fb4a-results-measure",
+ "title": {
+  "en": "Election results card",
+  "bn": "নির্বাচনী ফলাফল কার্ড"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "topic:politics",
+  "civic",
+  "election",
+  "english",
+  "results",
+  "data"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb4a-results-measure",
+  "name": "Election results card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "fb4a-results-measure-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f7f3ec"
+    },
+    "objects": [
+     {
+      "id": "fb4a-results-measure-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 70.2,
+      "y": 70.2,
+      "w": 680.4,
+      "h": 32.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Unofficial results"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 25.9,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-results-measure-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 70.2,
+      "y": 122.88,
+      "w": 680.4,
+      "h": 145.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Measure 3: library funding"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 71.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-results-measure-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 70.2,
+      "y": 294.32,
+      "w": 680.4,
+      "h": 45.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "48 of 48 precincts reporting"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 30.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-results-measure-6",
+      "type": "shape",
+      "name": "Donut track",
+      "shape": "path",
+      "x": 793.8,
+      "y": 70.2,
+      "w": 216,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e7dccb"
+      },
+      "d": "M0 108a108 108 0 1 0 216 0a108 108 0 1 0 -216 0ZM34.6 108a73.4 73.4 0 1 1 146.9 0a73.4 73.4 0 1 1 -146.9 0Z"
+     },
+     {
+      "id": "fb4a-results-measure-7",
+      "type": "shape",
+      "name": "Donut value",
+      "shape": "path",
+      "x": 793.8,
+      "y": 70.2,
+      "w": 216,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "d": "M108 0A108 108 0 1 1 24.8 176.8L51.4 154.8A73.4 73.4 0 1 0 108 34.6Z"
+     },
+     {
+      "id": "fb4a-results-measure-8",
+      "type": "text",
+      "name": "Turnout value",
+      "x": 793.8,
+      "y": 145.34,
+      "w": 216,
+      "h": 48.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "64%"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-results-measure-9",
+      "type": "text",
+      "name": "Turnout label",
+      "x": 793.8,
+      "y": 199.8,
+      "w": 216,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "TURNOUT"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-results-measure-a",
+      "type": "text",
+      "name": "Option",
+      "x": 70.2,
+      "y": 394.07,
+      "w": 657.72,
+      "h": 43.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Yes"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 34.6,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-results-measure-b",
+      "type": "text",
+      "name": "Option value",
+      "x": 727.92,
+      "y": 387.59,
+      "w": 281.88,
+      "h": 48.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "57%"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.5,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-results-measure-c",
+      "type": "shape",
+      "name": "Bar track",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 452.44,
+      "w": 939.6,
+      "h": 47.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe7da"
+      },
+      "radius": 23.760000000000005
+     },
+     {
+      "id": "fb4a-results-measure-d",
+      "type": "shape",
+      "name": "Bar",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 452.44,
+      "w": 535.57,
+      "h": 47.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "radius": 23.760000000000005
+     },
+     {
+      "id": "fb4a-results-measure-e",
+      "type": "text",
+      "name": "Option",
+      "x": 70.2,
+      "y": 664.13,
+      "w": 657.72,
+      "h": 43.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 34.6,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-results-measure-f",
+      "type": "text",
+      "name": "Option value",
+      "x": 727.92,
+      "y": 657.65,
+      "w": 281.88,
+      "h": 48.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "43%"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.5,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-results-measure-g",
+      "type": "shape",
+      "name": "Bar track",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 722.5,
+      "w": 939.6,
+      "h": 47.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe7da"
+      },
+      "radius": 23.760000000000005
+     },
+     {
+      "id": "fb4a-results-measure-h",
+      "type": "shape",
+      "name": "Bar",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 722.5,
+      "w": 404.03,
+      "h": 47.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#813310"
+      },
+      "radius": 23.760000000000005
+     },
+     {
+      "id": "fb4a-results-measure-i",
+      "type": "text",
+      "name": "Note",
+      "x": 70.2,
+      "y": 983.88,
+      "w": 939.6,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Certified results expected on 19 November · sample data"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 24.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "fb4a-results-measure",
+   "locale": "en",
+   "tags": [
+    "topic:politics",
+    "civic",
+    "election",
+    "english",
+    "results",
+    "data"
+   ]
+  }
+ }
+}

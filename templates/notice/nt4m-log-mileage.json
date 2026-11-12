@@ -1,0 +1,754 @@
+{
+ "id": "nt4m-log-mileage",
+ "title": {
+  "en": "Mileage log"
+ },
+ "category": "notice",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "notice",
+  "sign",
+  "printable sign",
+  "printable",
+  "blank template",
+  "topic:business",
+  "topic:finance",
+  "mileage log",
+  "vehicle log",
+  "travel expenses",
+  "log sheet",
+  "a4",
+  "print",
+  "teal",
+  "grey",
+  "professional",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-sans",
+  "ibm-plex-mono"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "nt4m-log-mileage",
+  "name": "Mileage log",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "nt4m-log-mileage-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "nt4m-log-mileage-0",
+      "type": "shape",
+      "name": "Header band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 446.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#08413d"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-1",
+      "type": "icon",
+      "name": "Header icon",
+      "icon": "lucide:car",
+      "x": 148.8,
+      "y": 99.2,
+      "w": 248,
+      "h": 248,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#87bbb7"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 496,
+      "y": 118.32,
+      "w": 1835.2,
+      "h": 131.58,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mileage Log"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 129,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-mileage-3",
+      "type": "text",
+      "name": "Subheading",
+      "x": 496,
+      "y": 264.78,
+      "w": 1835.2,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "For expense claims."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-mileage-4",
+      "type": "text",
+      "name": "Field label",
+      "x": 148.8,
+      "y": 545.6,
+      "w": 117,
+      "h": 52.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Name"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-mileage-5",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 285.64,
+      "y": 595.87,
+      "w": 541.03,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9ced4"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-6",
+      "type": "text",
+      "name": "Field label",
+      "x": 901.07,
+      "y": 545.6,
+      "w": 203,
+      "h": 52.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Vehicle"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-mileage-7",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 1123.91,
+      "y": 595.87,
+      "w": 455.02,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9ced4"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-8",
+      "type": "text",
+      "name": "Field label",
+      "x": 1653.33,
+      "y": 545.6,
+      "w": 146,
+      "h": 52.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Month"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-mileage-9",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 1819.17,
+      "y": 595.87,
+      "w": 512.03,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9ced4"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-a",
+      "type": "shape",
+      "name": "Table header",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 719.2,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#08413d"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-b",
+      "type": "text",
+      "name": "Column heading",
+      "x": 173.6,
+      "y": 744.71,
+      "w": 212.29,
+      "h": 49.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 39.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-mileage-c",
+      "type": "text",
+      "name": "Column heading",
+      "x": 435.49,
+      "y": 744.71,
+      "w": 299.58,
+      "h": 49.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 39.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-mileage-d",
+      "type": "text",
+      "name": "Column heading",
+      "x": 784.67,
+      "y": 744.71,
+      "w": 299.58,
+      "h": 49.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "To"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 39.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-mileage-e",
+      "type": "text",
+      "name": "Column heading",
+      "x": 1133.86,
+      "y": 744.71,
+      "w": 386.88,
+      "h": 49.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Purpose"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 39.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-mileage-f",
+      "type": "text",
+      "name": "Column heading",
+      "x": 1570.34,
+      "y": 744.71,
+      "w": 212.29,
+      "h": 49.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Start"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 39.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-mileage-g",
+      "type": "text",
+      "name": "Column heading",
+      "x": 1832.22,
+      "y": 744.71,
+      "w": 212.29,
+      "h": 49.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "End"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 39.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-mileage-h",
+      "type": "text",
+      "name": "Column heading",
+      "x": 2094.11,
+      "y": 744.71,
+      "w": 212.29,
+      "h": 49.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Miles"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 39.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-mileage-i",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 920.48,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ecf4f3"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-j",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1121.76,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ecf4f3"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-k",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1323.04,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ecf4f3"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-l",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1524.32,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ecf4f3"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-m",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1725.6,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ecf4f3"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-n",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1926.88,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ecf4f3"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-o",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2128.16,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ecf4f3"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-p",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2329.44,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ecf4f3"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-q",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2530.72,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ecf4f3"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-r",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2732,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ecf4f3"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-s",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2933.28,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ecf4f3"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-t",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 3134.56,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ecf4f3"
+      }
+     },
+     {
+      "id": "nt4m-log-mileage-u",
+      "type": "shape",
+      "name": "Table lines",
+      "shape": "path",
+      "x": 148.8,
+      "y": 819.84,
+      "w": 2182.4,
+      "h": 2415.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d5d9de"
+      },
+      "d": "M260.6 0L263.1 0L263.1 2415.4L260.6 2415.4ZM609.8 0L612.3 0L612.3 2415.4L609.8 2415.4ZM959 0L961.5 0L961.5 2415.4L959 2415.4ZM1395.5 0L1398 0L1398 2415.4L1395.5 2415.4ZM1657.4 0L1659.9 0L1659.9 2415.4L1657.4 2415.4ZM1919.3 0L1921.8 0L1921.8 2415.4L1919.3 2415.4ZM0 99.4L2182.4 99.4L2182.4 101.9L0 101.9ZM0 200L2182.4 200L2182.4 202.5L0 202.5ZM0 300.7L2182.4 300.7L2182.4 303.2L0 303.2ZM0 401.3L2182.4 401.3L2182.4 403.8L0 403.8ZM0 502L2182.4 502L2182.4 504.4L0 504.4ZM0 602.6L2182.4 602.6L2182.4 605.1L0 605.1ZM0 703.2L2182.4 703.2L2182.4 705.7L0 705.7ZM0 803.9L2182.4 803.9L2182.4 806.4L0 806.4ZM0 904.5L2182.4 904.5L2182.4 907L0 907ZM0 1005.2L2182.4 1005.2L2182.4 1007.6L0 1007.6ZM0 1105.8L2182.4 1105.8L2182.4 1108.3L0 1108.3ZM0 1206.4L2182.4 1206.4L2182.4 1208.9L0 1208.9ZM0 1307.1L2182.4 1307.1L2182.4 1309.6L0 1309.6ZM0 1407.7L2182.4 1407.7L2182.4 1410.2L0 1410.2ZM0 1508.4L2182.4 1508.4L2182.4 1510.8L0 1510.8ZM0 1609L2182.4 1609L2182.4 1611.5L0 1611.5ZM0 1709.6L2182.4 1709.6L2182.4 1712.1L0 1712.1ZM0 1810.3L2182.4 1810.3L2182.4 1812.8L0 1812.8ZM0 1910.9L2182.4 1910.9L2182.4 1913.4L0 1913.4ZM0 2011.6L2182.4 2011.6L2182.4 2014L0 2014ZM0 2112.2L2182.4 2112.2L2182.4 2114.7L0 2114.7ZM0 2212.8L2182.4 2212.8L2182.4 2215.3L0 2215.3ZM0 2313.5L2182.4 2313.5L2182.4 2316L0 2316Z"
+     },
+     {
+      "id": "nt4m-log-mileage-v",
+      "type": "shape",
+      "name": "Table border",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 719.2,
+      "w": 2182.4,
+      "h": 2516,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#d5d9de",
+       "w": 3.4720000000000004
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "nt4m-log-mileage",
+   "locale": "en",
+   "tags": [
+    "notice",
+    "sign",
+    "printable sign",
+    "printable",
+    "blank template",
+    "topic:business",
+    "topic:finance",
+    "mileage log",
+    "vehicle log",
+    "travel expenses",
+    "log sheet",
+    "a4",
+    "print",
+    "teal",
+    "grey",
+    "professional",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

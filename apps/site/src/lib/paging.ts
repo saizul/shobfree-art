@@ -30,3 +30,21 @@ export function interleave<T>(groups: T[][]): T[] {
   for (let i = 0; i < max; i++) for (const g of groups) if (i < g.length) out.push(g[i]!);
   return out;
 }
+
+/**
+ * Stable reorder so that every prefix of the list has at most `share` (default 20 %) items for which `isBn`
+ * is true, as long as enough other items exist; the rest keep their order and follow at the end (WP19:
+ * the English site's "popular" rows, hero thumbnails and gallery page 1 lead with English templates).
+ */
+export function englishFirst<T>(list: T[], isBn: (x: T) => boolean, share = 0.2): T[] {
+  const en = list.filter((x) => !isBn(x));
+  const bn = list.filter(isBn);
+  const out: T[] = [];
+  let b = 0;
+  for (const x of en) {
+    while (b < bn.length && b + 1 <= share * (out.length + 1)) out.push(bn[b++]!);
+    out.push(x);
+  }
+  while (b < bn.length) out.push(bn[b++]!);
+  return out;
+}

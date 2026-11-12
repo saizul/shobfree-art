@@ -27,4 +27,18 @@ export {
   type FontRanges,
   type FontCssSpec,
 } from './fonts';
-export { loadTemplatesIndex, loadCategory, loadTemplateCategory, loadAllTemplates, loadTemplate, searchTemplates, filterTemplates, setTemplatesBase } from './templates';
+export { loadTemplatesIndex, loadCategory, loadTemplateCategory, loadAllTemplates, loadTemplate, searchTemplates, filterTemplates, setTemplatesBase, findTemplates } from './templates';
+export {
+  buildTemplateIndex,
+  searchTemplateIndex,
+  matchTemplates,
+  editDistance,
+  isSubsequence,
+  tokenize,
+  SYNONYMS,
+  type SearchableTemplate,
+  type TemplateMatch,
+  type TemplateSearchIndex,
+  type MatchTier,
+  type MatchOptions,
+} from './search-templates';

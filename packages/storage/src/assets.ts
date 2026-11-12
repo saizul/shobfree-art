@@ -22,14 +22,19 @@ export async function putAsset(blob: Blob): Promise<AssetInfo> {
     const row = await tx.store.get(key);
     // On a dedupe hit refresh createdAt so a concurrent gc() keeps it (grace period).
     if (row) await tx.store.put({ ...row, createdAt: Date.now() });
-    else await tx.store.put({ key, blob: new Blob([buf], { type }), type, size: buf.byteLength, createdAt: Date.now() });
+    // WP19: bytes, not a Blob — Safari private windows (and Playwright WebKit) reject Blobs in IndexedDB
+    else await tx.store.put({ key, buf, type, size: buf.byteLength, createdAt: Date.now() });
     await tx.done;
   });
   return { key, size: buf.byteLength, type };
 }
 
 export async function getAsset(key: string): Promise<Blob | undefined> {
-  return guard(async (db) => (await db.get('assets', key))?.blob);
+  return guard(async (db) => {
+    const row = await db.get('assets', key);
+    if (!row) return undefined;
+    return row.blob ?? (row.buf ? new Blob([row.buf], { type: row.type }) : undefined);
+  });
 }
 
 export async function hasAsset(key: string): Promise<boolean> {

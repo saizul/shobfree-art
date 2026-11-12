@@ -1,0 +1,666 @@
+{
+ "id": "st4b-recipe-smoothie",
+ "title": {
+  "en": "Smoothie recipe story",
+  "bn": "স্মুদি রেসিপি স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:food",
+  "story",
+  "recipe",
+  "drinks",
+  "smoothie"
+ ],
+ "locale": "en",
+ "fonts": [
+  "nunito",
+  "fredoka"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff0f6",
+  "#3f0d2e",
+  "#be185d",
+  "#60a5fa",
+  "#831843"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-recipe-smoothie",
+  "name": "Smoothie recipe story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-recipe-smoothie-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fff0f6"
+    },
+    "objects": [
+     {
+      "id": "st4b-recipe-smoothie-0",
+      "type": "image",
+      "name": "Photo: produce",
+      "asset": "food-17",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 806.4,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 352,
+       "w": 1200,
+       "h": 896
+      }
+     },
+     {
+      "id": "st4b-recipe-smoothie-1",
+      "type": "shape",
+      "name": "Photo wave",
+      "shape": "path",
+      "x": 0,
+      "y": 741.6,
+      "w": 1080,
+      "h": 70.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff0f6"
+      },
+      "d": "M0 70.2L0 43.2Q270 0 540 NaN 32.4L1080 70.2Z"
+     },
+     {
+      "id": "st4b-recipe-smoothie-3",
+      "type": "shape",
+      "name": "Kicker shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 54,
+      "w": 399.66,
+      "h": 64.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      },
+      "radius": 32.385000000000005
+     },
+     {
+      "id": "st4b-recipe-smoothie-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 88.12800000000001,
+      "y": 66.96000000000001,
+      "w": 353,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5-minute breakfast"
+       }
+      ],
+      "font": "nunito",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-recipe-smoothie-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 822.6,
+      "w": 950.4,
+      "h": 72.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Berry oat smoothie"
+       }
+      ],
+      "font": "fredoka",
+      "size": 69.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-recipe-smoothie-5",
+      "type": "icon",
+      "name": "Icon 5 min",
+      "icon": "lucide:clock",
+      "x": 64.8,
+      "y": 923.23,
+      "w": 31.05,
+      "h": 31.05,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      }
+     },
+     {
+      "id": "st4b-recipe-smoothie-6",
+      "type": "text",
+      "name": "Detail",
+      "x": 106.65,
+      "y": 918.505,
+      "w": 70,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5 min"
+       }
+      ],
+      "font": "nunito",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-recipe-smoothie-7",
+      "type": "icon",
+      "name": "Icon 1 glass",
+      "icon": "lucide:users",
+      "x": 219.85,
+      "y": 923.23,
+      "w": 31.05,
+      "h": 31.05,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      }
+     },
+     {
+      "id": "st4b-recipe-smoothie-8",
+      "type": "text",
+      "name": "Detail",
+      "x": 261.7,
+      "y": 918.505,
+      "w": 90,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 glass"
+       }
+      ],
+      "font": "nunito",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-recipe-smoothie-9",
+      "type": "icon",
+      "name": "Icon 310 kcal",
+      "icon": "lucide:flame",
+      "x": 394.9,
+      "y": 923.23,
+      "w": 31.05,
+      "h": 31.05,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      }
+     },
+     {
+      "id": "st4b-recipe-smoothie-a",
+      "type": "text",
+      "name": "Detail",
+      "x": 436.75,
+      "y": 918.505,
+      "w": 106,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "310 kcal"
+       }
+      ],
+      "font": "nunito",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-recipe-smoothie-b",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "line",
+      "x": 64.8,
+      "y": 981.01,
+      "w": 950.4,
+      "h": 3.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fecde3"
+      },
+      "stroke": {
+       "c": "#fecde3",
+       "w": 1.62,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "st4b-recipe-smoothie-c",
+      "type": "text",
+      "name": "List title",
+      "x": 64.8,
+      "y": 1010.71,
+      "w": 950.4,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Blend together"
+       }
+      ],
+      "font": "nunito",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-recipe-smoothie-d",
+      "type": "shape",
+      "name": "Bullet",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 1076.56,
+      "w": 15.12,
+      "h": 15.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      }
+     },
+     {
+      "id": "st4b-recipe-smoothie-e",
+      "type": "text",
+      "name": "Ingredient",
+      "x": 92.88,
+      "y": 1066.84,
+      "w": 425.52,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 cup frozen berries"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-recipe-smoothie-f",
+      "type": "shape",
+      "name": "Bullet",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 1126.24,
+      "w": 15.12,
+      "h": 15.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      }
+     },
+     {
+      "id": "st4b-recipe-smoothie-g",
+      "type": "text",
+      "name": "Ingredient",
+      "x": 92.88,
+      "y": 1116.52,
+      "w": 425.52,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 banana"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-recipe-smoothie-h",
+      "type": "shape",
+      "name": "Bullet",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 1175.92,
+      "w": 15.12,
+      "h": 15.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      }
+     },
+     {
+      "id": "st4b-recipe-smoothie-i",
+      "type": "text",
+      "name": "Ingredient",
+      "x": 92.88,
+      "y": 1166.2,
+      "w": 425.52,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2 tbsp oats"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-recipe-smoothie-j",
+      "type": "shape",
+      "name": "Bullet",
+      "shape": "ellipse",
+      "x": 561.6,
+      "y": 1076.56,
+      "w": 15.12,
+      "h": 15.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      }
+     },
+     {
+      "id": "st4b-recipe-smoothie-k",
+      "type": "text",
+      "name": "Ingredient",
+      "x": 589.68,
+      "y": 1066.84,
+      "w": 425.52,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 cup milk of choice"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-recipe-smoothie-l",
+      "type": "shape",
+      "name": "Bullet",
+      "shape": "ellipse",
+      "x": 561.6,
+      "y": 1126.24,
+      "w": 15.12,
+      "h": 15.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      }
+     },
+     {
+      "id": "st4b-recipe-smoothie-m",
+      "type": "text",
+      "name": "Ingredient",
+      "x": 589.68,
+      "y": 1116.52,
+      "w": 425.52,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 tsp honey"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-recipe-smoothie-n",
+      "type": "shape",
+      "name": "Bullet",
+      "shape": "ellipse",
+      "x": 561.6,
+      "y": 1175.92,
+      "w": 15.12,
+      "h": 15.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      }
+     },
+     {
+      "id": "st4b-recipe-smoothie-o",
+      "type": "text",
+      "name": "Ingredient",
+      "x": 589.68,
+      "y": 1166.2,
+      "w": 425.52,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ice to taste"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-recipe-smoothie-p",
+      "type": "text",
+      "name": "Brand",
+      "x": 100.82,
+      "y": 1849.8,
+      "w": 213,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Squeeze Bar"
+       }
+      ],
+      "font": "nunito",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#831843"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-recipe-smoothie-q",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 1857.22,
+      "w": 22.36,
+      "h": 22.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-17": {
+    "id": "food-17",
+    "mime": "image/webp",
+    "w": 1200,
+    "h": 1600,
+    "url": "/templates/assets/food-17.webp",
+    "name": "food-17"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-recipe-smoothie",
+   "locale": "en",
+   "tags": [
+    "topic:food",
+    "story",
+    "recipe",
+    "drinks",
+    "smoothie"
+   ]
+  }
+ }
+}

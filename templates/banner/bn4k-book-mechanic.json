@@ -1,0 +1,664 @@
+{
+ "id": "bn4k-book-mechanic",
+ "title": {
+  "en": "Garage service booking banner"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "web banner",
+  "banner",
+  "website banner",
+  "local business",
+  "small business",
+  "topic:business",
+  "garage",
+  "car service",
+  "online booking",
+  "black",
+  "lime green",
+  "energetic",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn4k-book-mechanic",
+  "name": "Garage service booking banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bn4k-book-mechanic-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 120,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#18181b"
+      },
+      {
+       "o": 1,
+       "c": "#27272a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bn4k-book-mechanic-0",
+      "type": "shape",
+      "name": "Deco disc",
+      "shape": "ellipse",
+      "x": -218,
+      "y": 345.4,
+      "w": 628,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3f3f46"
+      }
+     },
+     {
+      "id": "bn4k-book-mechanic-1",
+      "type": "text",
+      "name": "Brand",
+      "x": 43.96,
+      "y": 207.9,
+      "w": 558.96,
+      "h": 23.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Torque Garage"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 18.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4k-book-mechanic-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 43.96,
+      "y": 240.19,
+      "w": 558.96,
+      "h": 140.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book a Service Online"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 69.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4k-book-mechanic-3",
+      "type": "text",
+      "name": "Subheading",
+      "x": 43.96,
+      "y": 389.95,
+      "w": 558.96,
+      "h": 30.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Drop off by 9, ready by 5."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 20.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4k-book-mechanic-4",
+      "type": "shape",
+      "name": "Booking card",
+      "shape": "rect",
+      "x": 634.32,
+      "y": 50.24,
+      "w": 528,
+      "h": 527.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 18.84,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 6.28,
+       "blur": 18.84
+      }
+     },
+     {
+      "id": "bn4k-book-mechanic-5",
+      "type": "text",
+      "name": "Card title",
+      "x": 659.44,
+      "y": 65.31,
+      "w": 477.76,
+      "h": 19.18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pick a time"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 18.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4k-book-mechanic-6",
+      "type": "shape",
+      "name": "Day tile",
+      "shape": "rect",
+      "x": 659.44,
+      "y": 166.29,
+      "w": 112.85,
+      "h": 126.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 8.792
+     },
+     {
+      "id": "bn4k-book-mechanic-7",
+      "type": "text",
+      "name": "Day",
+      "x": 662.58,
+      "y": 220.63,
+      "w": 106.57,
+      "h": 17.93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mon 12"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 16.3,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.1,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4k-book-mechanic-8",
+      "type": "shape",
+      "name": "Day tile",
+      "shape": "rect",
+      "x": 781.08,
+      "y": 166.29,
+      "w": 112.85,
+      "h": 126.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 8.792
+     },
+     {
+      "id": "bn4k-book-mechanic-9",
+      "type": "text",
+      "name": "Day",
+      "x": 784.22,
+      "y": 220.63,
+      "w": 106.57,
+      "h": 17.93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tue 13"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 16.3,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.1,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4k-book-mechanic-a",
+      "type": "shape",
+      "name": "Day tile",
+      "shape": "rect",
+      "x": 902.72,
+      "y": 166.29,
+      "w": 112.85,
+      "h": 126.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 8.792
+     },
+     {
+      "id": "bn4k-book-mechanic-b",
+      "type": "text",
+      "name": "Day",
+      "x": 905.86,
+      "y": 220.63,
+      "w": 106.57,
+      "h": 17.93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wed 14"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 16.3,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.1,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4k-book-mechanic-c",
+      "type": "shape",
+      "name": "Day tile",
+      "shape": "rect",
+      "x": 1024.35,
+      "y": 166.29,
+      "w": 112.85,
+      "h": 126.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 8.792
+     },
+     {
+      "id": "bn4k-book-mechanic-d",
+      "type": "text",
+      "name": "Day",
+      "x": 1027.49,
+      "y": 220.63,
+      "w": 106.57,
+      "h": 17.93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thu 15"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 16.3,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.1,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4k-book-mechanic-e",
+      "type": "shape",
+      "name": "Time chip",
+      "shape": "rect",
+      "x": 659.44,
+      "y": 329.83,
+      "w": 112.85,
+      "h": 84.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 42.2016,
+      "stroke": {
+       "c": "#a3e635",
+       "w": 2.198
+      }
+     },
+     {
+      "id": "bn4k-book-mechanic-f",
+      "type": "text",
+      "name": "Time",
+      "x": 659.44,
+      "y": 364.02,
+      "w": 112.85,
+      "h": 16.01,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 15.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4k-book-mechanic-g",
+      "type": "shape",
+      "name": "Time chip",
+      "shape": "rect",
+      "x": 781.08,
+      "y": 329.83,
+      "w": 112.85,
+      "h": 84.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 42.2016,
+      "stroke": {
+       "c": "#a3e635",
+       "w": 2.198
+      }
+     },
+     {
+      "id": "bn4k-book-mechanic-h",
+      "type": "text",
+      "name": "Time",
+      "x": 781.08,
+      "y": 364.02,
+      "w": 112.85,
+      "h": 16.01,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 15.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4k-book-mechanic-i",
+      "type": "shape",
+      "name": "Time chip",
+      "shape": "rect",
+      "x": 902.72,
+      "y": 329.83,
+      "w": 112.85,
+      "h": 84.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 42.2016,
+      "stroke": {
+       "c": "#3f3f46",
+       "w": 2.198
+      }
+     },
+     {
+      "id": "bn4k-book-mechanic-j",
+      "type": "text",
+      "name": "Time",
+      "x": 902.72,
+      "y": 364.02,
+      "w": 112.85,
+      "h": 16.01,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "13:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 15.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true,
+      "strike": true
+     },
+     {
+      "id": "bn4k-book-mechanic-k",
+      "type": "shape",
+      "name": "Time chip",
+      "shape": "rect",
+      "x": 1024.35,
+      "y": 329.83,
+      "w": 112.85,
+      "h": 84.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 42.2016,
+      "stroke": {
+       "c": "#a3e635",
+       "w": 2.198
+      }
+     },
+     {
+      "id": "bn4k-book-mechanic-l",
+      "type": "text",
+      "name": "Time",
+      "x": 1024.35,
+      "y": 364.02,
+      "w": 112.85,
+      "h": 16.01,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 15.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4k-book-mechanic-m",
+      "type": "shape",
+      "name": "Book button",
+      "shape": "rect",
+      "x": 659.44,
+      "y": 473.01,
+      "w": 477.76,
+      "h": 89.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 10.048000000000002
+     },
+     {
+      "id": "bn4k-book-mechanic-n",
+      "type": "text",
+      "name": "Call to action",
+      "x": 659.44,
+      "y": 506.1,
+      "w": 477.76,
+      "h": 23.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pick a slot"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 18.8,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "bn4k-book-mechanic",
+   "locale": "en",
+   "tags": [
+    "web banner",
+    "banner",
+    "website banner",
+    "local business",
+    "small business",
+    "topic:business",
+    "garage",
+    "car service",
+    "online booking",
+    "black",
+    "lime green",
+    "energetic",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

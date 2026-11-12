@@ -8,5 +8,5 @@
     "dev": "astro dev --root ../../apps/site --port 4332",
     "e2e": "playwright test -c playwright.config.ts"
   },
-  "dependencies": { "@art/schema": "*", "@art/engine": "*", "@art/storage": "*", "@art/export": "*", "@art/assets-client": "*", "preact": "11.2.0", "@preact/signals": "2.11.4" }
+  "dependencies": { "@art/schema": "*", "@art/engine": "*", "@art/storage": "*", "@art/export": "*", "@art/media": "*", "@art/assets-client": "*", "preact": "11.2.0", "@preact/signals": "2.11.4" }
 }

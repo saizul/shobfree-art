@@ -1,0 +1,357 @@
+{
+ "id": "st4b-countdown-launch",
+ "title": {
+  "en": "New development countdown story",
+  "bn": "নতুন প্রকল্প কাউন্টডাউন"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:real-estate",
+  "story",
+  "new development",
+  "launch"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-mono",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-countdown-launch",
+  "name": "New development countdown story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-countdown-launch-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "st4b-countdown-launch-0",
+      "type": "image",
+      "name": "Photo: homes",
+      "asset": "realestate-08",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 864,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 132,
+       "y": 0,
+       "w": 1016,
+       "h": 813
+      }
+     },
+     {
+      "id": "st4b-countdown-launch-1",
+      "type": "shape",
+      "name": "Count ring",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 973.35,
+      "w": 384,
+      "h": 384,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#38bdf8",
+       "w": 19.200000000000003
+      }
+     },
+     {
+      "id": "st4b-countdown-launch-2",
+      "type": "shape",
+      "name": "Count arc",
+      "shape": "path",
+      "x": 64.8,
+      "y": 973.35,
+      "w": 384,
+      "h": 384,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "d": "M192 0A192 192 0 1 1 9.4 251.3L27.7 245.4A172.8 172.8 0 1 0 192 19.2Z"
+     },
+     {
+      "id": "st4b-countdown-launch-3",
+      "type": "text",
+      "name": "Days",
+      "x": 64.8,
+      "y": 1050.16,
+      "w": 384,
+      "h": 184.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 184.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-launch-4",
+      "type": "text",
+      "name": "Days label",
+      "x": 481.2,
+      "y": 1146.64,
+      "w": 534,
+      "h": 37.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "days to go"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-launch-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 918,
+      "w": 950.4,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Harbour Lofts"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-launch-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 1389.75,
+      "w": 950.4,
+      "h": 70.48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sales launch weekend"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 69.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-launch-7",
+      "type": "text",
+      "name": "Date",
+      "x": 64.8,
+      "y": 1479.67,
+      "w": 950.4,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Show apartment opens Saturday 10 AM"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 29.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-launch-9",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1555.87,
+      "w": 363.6,
+      "h": 60.75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "radius": 30.375
+     },
+     {
+      "id": "st4b-countdown-launch-8",
+      "type": "text",
+      "name": "Call to action",
+      "x": 89.10000000000001,
+      "y": 1569.37,
+      "w": 315,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Register interest"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-launch-a",
+      "type": "text",
+      "name": "Brand",
+      "x": 102.38,
+      "y": 1844.4,
+      "w": 267,
+      "h": 32.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Keystone Realty"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 25.9,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-launch-b",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 1848.93,
+      "w": 23.33,
+      "h": 23.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "realestate-08": {
+    "id": "realestate-08",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 813,
+    "url": "/templates/assets/realestate-08.webp",
+    "name": "realestate-08"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-countdown-launch",
+   "locale": "en",
+   "tags": [
+    "topic:real-estate",
+    "story",
+    "new development",
+    "launch"
+   ]
+  }
+ }
+}

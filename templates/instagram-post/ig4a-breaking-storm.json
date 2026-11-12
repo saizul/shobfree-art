@@ -1,0 +1,565 @@
+{
+ "id": "ig4a-breaking-storm",
+ "title": {
+  "en": "Breaking weather update",
+  "bn": "ব্রেকিং আবহাওয়া আপডেট"
+ },
+ "category": "instagram-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "topic:news",
+  "news",
+  "english",
+  "breaking",
+  "weather"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "bebas-neue"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#7f1d1d",
+  "#c81e1e",
+  "#f59e0b",
+  "#8c2a1e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ig4a-breaking-storm",
+  "name": "Breaking weather update",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "ig4a-breaking-storm-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "ig4a-breaking-storm-0",
+      "type": "image",
+      "name": "Photo: beach",
+      "asset": "beach-07",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 594,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 128,
+       "w": 1280,
+       "h": 704
+      }
+     },
+     {
+      "id": "ig4a-breaking-storm-1",
+      "type": "shape",
+      "name": "Photo fade",
+      "shape": "rect",
+      "x": 0,
+      "y": 326.7,
+      "w": 1080,
+      "h": 267.3,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#ffffff00"
+        },
+        {
+         "o": 0.55,
+         "c": "#ffffffd1"
+        },
+        {
+         "o": 1,
+         "c": "#fffffff5"
+        }
+       ]
+      }
+     },
+     {
+      "id": "ig4a-breaking-storm-3",
+      "type": "shape",
+      "name": "Breaking flag shape",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 70.2,
+      "w": 217.32,
+      "h": 79.38,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e1e"
+      },
+      "radius": 6.48
+     },
+     {
+      "id": "ig4a-breaking-storm-2",
+      "type": "text",
+      "name": "Breaking flag",
+      "x": 99.36000000000001,
+      "y": 86.4,
+      "w": 159,
+      "h": 46.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "UPDATE"
+       }
+      ],
+      "font": "inter",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-breaking-storm-4",
+      "type": "shape",
+      "name": "Live box",
+      "shape": "rect",
+      "x": 287.52,
+      "y": 70.2,
+      "w": 129.6,
+      "h": 79.38,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "ig4a-breaking-storm-5",
+      "type": "shape",
+      "name": "Live dot",
+      "shape": "ellipse",
+      "x": 304.8,
+      "y": 99.09,
+      "w": 21.6,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e11d2e"
+      }
+     },
+     {
+      "id": "ig4a-breaking-storm-6",
+      "type": "text",
+      "name": "Live",
+      "x": 335.04,
+      "y": 89.52,
+      "w": 80,
+      "h": 40.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "LIVE"
+       }
+      ],
+      "font": "inter",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-breaking-storm-7",
+      "type": "text",
+      "name": "Kicker",
+      "x": 70.2,
+      "y": 567,
+      "w": 939.6,
+      "h": 39.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weather alert"
+       }
+      ],
+      "font": "inter",
+      "size": 27.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c81e1e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-breaking-storm-8",
+      "type": "text",
+      "name": "Headline",
+      "x": 70.2,
+      "y": 628.48,
+      "w": 939.6,
+      "h": 210.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Coastal storm warning "
+       },
+       {
+        "text": "lifted",
+        "fill": "#c81e1e"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 114.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-breaking-storm-9",
+      "type": "text",
+      "name": "Subheading",
+      "x": 70.2,
+      "y": 867.24,
+      "w": 939.6,
+      "h": 106.14,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ferries resume at noon. Schools in Port Ellery reopen tomorrow."
+       }
+      ],
+      "font": "inter",
+      "size": 36.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8c2a1e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-breaking-storm-a",
+      "type": "icon",
+      "name": "Icon 11:05 AM",
+      "icon": "lucide:clock",
+      "x": 70.2,
+      "y": 1010.26,
+      "w": 34.55,
+      "h": 34.55,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e1e"
+      }
+     },
+     {
+      "id": "ig4a-breaking-storm-b",
+      "type": "text",
+      "name": "Detail",
+      "x": 116.76,
+      "y": 1005.78,
+      "w": 129,
+      "h": 43.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11:05 AM"
+       }
+      ],
+      "font": "inter",
+      "size": 30,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-breaking-storm-d",
+      "type": "shape",
+      "name": "Timestamp shape",
+      "shape": "rect",
+      "x": 801.26,
+      "y": 70.2,
+      "w": 208.54,
+      "h": 68.82,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0000009e"
+      },
+      "radius": 6.48
+     },
+     {
+      "id": "ig4a-breaking-storm-c",
+      "type": "text",
+      "name": "Timestamp",
+      "x": 826.528,
+      "y": 84.24000000000001,
+      "w": 158,
+      "h": 40.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11:05 AM"
+       }
+      ],
+      "font": "inter",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-breaking-storm-e",
+      "type": "shape",
+      "name": "Ticker",
+      "shape": "rect",
+      "x": 0,
+      "y": 1269,
+      "w": 1080,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff5f0"
+      }
+     },
+     {
+      "id": "ig4a-breaking-storm-f",
+      "type": "shape",
+      "name": "Ticker tag",
+      "shape": "rect",
+      "x": 0,
+      "y": 1269,
+      "w": 237.6,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e1e"
+      }
+     },
+     {
+      "id": "ig4a-breaking-storm-g",
+      "type": "text",
+      "name": "Ticker label",
+      "x": 0,
+      "y": 1289.13,
+      "w": 237.6,
+      "h": 40.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "LATEST"
+       }
+      ],
+      "font": "inter",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-breaking-storm-h",
+      "type": "text",
+      "name": "Ticker text",
+      "x": 270,
+      "y": 1289.13,
+      "w": 777.6,
+      "h": 40.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Beaches stay closed until Sunday"
+       }
+      ],
+      "font": "inter",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-breaking-storm-i",
+      "type": "text",
+      "name": "Brand",
+      "x": 121.50000000000001,
+      "y": 1209.6,
+      "w": 282,
+      "h": 39.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Harbor Herald"
+       }
+      ],
+      "font": "inter",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#8c2a1e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-breaking-storm-j",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 70.2,
+      "y": 1211.63,
+      "w": 35.1,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e1e"
+      },
+      "d": "M17.6 0L22.8 12.3L35.1 17.6L22.8 22.8L17.6 35.1L12.3 22.8L0 17.6L12.3 12.3Z"
+     },
+     {
+      "id": "ig4a-breaking-storm-k",
+      "type": "text",
+      "name": "Handle",
+      "x": 558.79,
+      "y": 1209.6,
+      "w": 451.01,
+      "h": 39.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@harborherald.example"
+       }
+      ],
+      "font": "inter",
+      "size": 27,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8c2a1e"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "beach-07": {
+    "id": "beach-07",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/beach-07.webp",
+    "name": "beach-07"
+   }
+  },
+  "meta": {
+   "templateId": "ig4a-breaking-storm",
+   "locale": "en",
+   "tags": [
+    "topic:news",
+    "news",
+    "english",
+    "breaking",
+    "weather"
+   ]
+  }
+ }
+}

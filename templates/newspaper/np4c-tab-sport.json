@@ -1,0 +1,723 @@
+{
+ "id": "np4c-tab-sport",
+ "title": {
+  "en": "Sports newspaper front page"
+ },
+ "category": "newspaper",
+ "size": {
+  "w": 3300,
+  "h": 5100,
+  "presetId": "newspaper"
+ },
+ "tags": [
+  "newspaper",
+  "front-page",
+  "print",
+  "fictional-news",
+  "editorial",
+  "topic:news",
+  "topic:fitness",
+  "sports-newspaper",
+  "football",
+  "match-report",
+  "back-page",
+  "dark",
+  "neon",
+  "bold",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "bebas-neue",
+  "inter"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "np4c-tab-sport",
+  "name": "Sports newspaper front page",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3300,
+   "h": 5100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "newspaper"
+  },
+  "pages": [
+   {
+    "id": "np4c-tab-sport-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "np4c-tab-sport-0",
+      "type": "shape",
+      "name": "Nameplate box",
+      "shape": "rect",
+      "x": 132,
+      "y": 132,
+      "w": 1914,
+      "h": 495,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "np4c-tab-sport-1",
+      "type": "text",
+      "name": "Nameplate",
+      "x": 198,
+      "y": 189.75,
+      "w": 1782,
+      "h": 379.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "MATCHDAY"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 412.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-sport-2",
+      "type": "text",
+      "name": "Date",
+      "x": 2112,
+      "y": 240.96,
+      "w": 1056,
+      "h": 76.56,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Monday 17 May 2027"
+       }
+      ],
+      "font": "inter",
+      "size": 52.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-sport-3",
+      "type": "text",
+      "name": "Edition",
+      "x": 2112,
+      "y": 337.32,
+      "w": 1056,
+      "h": 62.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sports daily · Northgate"
+       }
+      ],
+      "font": "inter",
+      "size": 42.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#444444"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-sport-4",
+      "type": "text",
+      "name": "Price",
+      "x": 2112,
+      "y": 419.33,
+      "w": 1056,
+      "h": 98.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1.20"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 107.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-sport-5",
+      "type": "shape",
+      "name": "Teaser box",
+      "shape": "rect",
+      "x": 132,
+      "y": 693,
+      "w": 985.6,
+      "h": 297,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#151518"
+      }
+     },
+     {
+      "id": "np4c-tab-sport-6",
+      "type": "text",
+      "name": "Teaser section",
+      "x": 178.2,
+      "y": 732.6,
+      "w": 893.2,
+      "h": 57.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "PLAYER RATINGS"
+       }
+      ],
+      "font": "inter",
+      "size": 39.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-sport-7",
+      "type": "text",
+      "name": "Teaser",
+      "x": 178.2,
+      "y": 798.6,
+      "w": 893.2,
+      "h": 72.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Who starred on the big day"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 78.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-sport-8",
+      "type": "shape",
+      "name": "Teaser box",
+      "shape": "rect",
+      "x": 1157.2,
+      "y": 693,
+      "w": 985.6,
+      "h": 297,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#101012"
+      }
+     },
+     {
+      "id": "np4c-tab-sport-9",
+      "type": "text",
+      "name": "Teaser section",
+      "x": 1203.4,
+      "y": 732.6,
+      "w": 893.2,
+      "h": 57.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "CRICKET"
+       }
+      ],
+      "font": "inter",
+      "size": 39.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-sport-a",
+      "type": "text",
+      "name": "Teaser",
+      "x": 1203.4,
+      "y": 798.6,
+      "w": 893.2,
+      "h": 72.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverton win by six wickets"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 78.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-sport-b",
+      "type": "shape",
+      "name": "Teaser box",
+      "shape": "rect",
+      "x": 2182.4,
+      "y": 693,
+      "w": 985.6,
+      "h": 297,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1c1c"
+      }
+     },
+     {
+      "id": "np4c-tab-sport-c",
+      "type": "text",
+      "name": "Teaser section",
+      "x": 2228.6,
+      "y": 732.6,
+      "w": 893.2,
+      "h": 57.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "RUNNING"
+       }
+      ],
+      "font": "inter",
+      "size": 39.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-sport-d",
+      "type": "text",
+      "name": "Teaser",
+      "x": 2228.6,
+      "y": 798.6,
+      "w": 893.2,
+      "h": 72.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "City 10 km breaks records"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 78.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-sport-e",
+      "type": "text",
+      "name": "Headline",
+      "x": 132,
+      "y": 1056,
+      "w": 3036,
+      "h": 1018.97,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ROVERS ARE GOING UP!"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 536.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-sport-f",
+      "type": "text",
+      "name": "Subhead",
+      "x": 132,
+      "y": 2114.57,
+      "w": 3036,
+      "h": 106.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Last-minute header seals promotion in front of 18,000 fans"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 115.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-sport-g",
+      "type": "image",
+      "name": "Photo: sports",
+      "asset": "sports-06",
+      "x": 132,
+      "y": 2286.83,
+      "w": 3036,
+      "h": 2150.17,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 38,
+       "y": 0,
+       "w": 1204,
+       "h": 853
+      }
+     },
+     {
+      "id": "np4c-tab-sport-i",
+      "type": "shape",
+      "name": "Caption box",
+      "shape": "rect",
+      "x": 184.8,
+      "y": 4154.85,
+      "w": 1742.4,
+      "h": 222.75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#000000c7"
+      }
+     },
+     {
+      "id": "np4c-tab-sport-h",
+      "type": "text",
+      "name": "Caption",
+      "x": 231,
+      "y": 4194.45,
+      "w": 1650,
+      "h": 143.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fans celebrate at Northgate Park after the final whistle. (Sample photo)"
+       }
+      ],
+      "font": "inter",
+      "size": 49.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-sport-j",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 132,
+      "y": 4470,
+      "w": 3036,
+      "h": 9.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "np4c-tab-sport-k",
+      "type": "text",
+      "name": "Article text",
+      "x": 132,
+      "y": 4503,
+      "w": 719.4,
+      "h": 182.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Northgate Rovers will play in the top division next season after a dramatic 2–1 win"
+       }
+      ],
+      "font": "inter",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-sport-l",
+      "type": "text",
+      "name": "Article text",
+      "x": 904.2,
+      "y": 4503,
+      "w": 719.4,
+      "h": 182.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "over Port Ellery on Saturday. With the score level and the clock showing ninety minutes,"
+       }
+      ],
+      "font": "inter",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-sport-m",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 877.8,
+      "y": 4503,
+      "w": 2.15,
+      "h": 498,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1111114d"
+      }
+     },
+     {
+      "id": "np4c-tab-sport-n",
+      "type": "text",
+      "name": "Article text",
+      "x": 1676.4,
+      "y": 4503,
+      "w": 719.4,
+      "h": 182.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "the captain rose to head home a corner and send the home crowd wild. The"
+       }
+      ],
+      "font": "inter",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-sport-o",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 1650,
+      "y": 4503,
+      "w": 2.15,
+      "h": 498,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1111114d"
+      }
+     },
+     {
+      "id": "np4c-tab-sport-p",
+      "type": "text",
+      "name": "Article text",
+      "x": 2448.6,
+      "y": 4503,
+      "w": 719.4,
+      "h": 182.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "manager praised his young squad, eight of whom came through the club’s own academy."
+       }
+      ],
+      "font": "inter",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-sport-q",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 2422.2,
+      "y": 4503,
+      "w": 2.15,
+      "h": 498,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1111114d"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "sports-06": {
+    "id": "sports-06",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 853,
+    "url": "/templates/assets/sports-06.webp",
+    "name": "sports-06"
+   }
+  },
+  "meta": {
+   "templateId": "np4c-tab-sport",
+   "locale": "en",
+   "tags": [
+    "newspaper",
+    "front-page",
+    "print",
+    "fictional-news",
+    "editorial",
+    "topic:news",
+    "topic:fitness",
+    "sports-newspaper",
+    "football",
+    "match-report",
+    "back-page",
+    "dark",
+    "neon",
+    "bold",
+    "english"
+   ]
+  }
+ }
+}

@@ -65,7 +65,7 @@ test('desktop: add, edit, colour, panels, undo/redo, download, Bangla @desktop',
   await p.keyboard.press('Escape');
 
   // every panel opens
-  for (const id of ['templates', 'elements', 'text', 'uploads', 'background', 'layers', 'resize', 'more']) {
+  for (const id of ['templates', 'elements', 'text', 'uploads', 'draw', 'tools', 'projects', 'apps', 'background', 'layers', 'more']) {
     await p.locator(`[data-panel="${id}"]`).click();
     await expect(p.locator(`[data-open-panel="${id}"]`)).toBeVisible();
     await expect(p.locator('.sf-panel__loading')).toHaveCount(0);
@@ -95,22 +95,18 @@ test('desktop: add, edit, colour, panels, undo/redo, download, Bangla @desktop',
   expect((await dl).suggestedFilename()).toMatch(/\.png$/);
   await p.keyboard.press('Escape');
 
-  // switch to Bangla in place (design kept)
-  await p.locator('.sf-lang').click();
-  await expect(p.locator('[data-locale="bn"]')).toBeVisible();
-  await expect(p.locator('[data-panel="templates"]')).toContainText('টেমপ্লেট');
-  expect(p.url()).toContain('/bn/editor/');
+  // WP14: English-only editor UI, no language switch
+  await expect(p.locator('.sf-lang')).toHaveCount(0);
   expect((await objs(p)).length).toBe(2);
-  await p.locator('[data-panel="text"]').click();
-  await p.waitForTimeout(300);
-  await p.screenshot({ path: SHOTS + 'desktop-bangla.png' });
   expect(errors).toEqual([]);
 });
 
-test('/bn/editor/ starts in Bangla @desktop', async ({ page: p }) => {
-  await open(p, '/bn/editor/?mock=1&size=fb-post');
-  await expect(p.locator('[data-locale="bn"]')).toBeVisible();
-  await expect(p.locator('[data-testid="download-btn"]')).toContainText('ডাউনলোড');
+test('/bn/editor/ redirects to the English editor, keeping query and hash @desktop', async ({ page: p }) => {
+  await p.goto('/bn/editor/?mock=1&size=fb-post#x=1');
+  await p.waitForURL(/\/editor\/\?mock=1&size=fb-post#x=1$/);
+  expect(new URL(p.url()).pathname).toBe('/editor/');
+  await expect(p.locator('[data-locale="en"]')).toBeVisible();
+  await expect(p.locator('[data-testid="download-btn"]')).toContainText('Download');
 });
 
 test('mobile: tab bar, bottom sheet open/closed, toolbar strip @mobile', async ({ page: p }) => {

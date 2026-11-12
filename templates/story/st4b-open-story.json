@@ -1,0 +1,271 @@
+{
+ "id": "st4b-open-story",
+ "title": {
+  "en": "Open house story",
+  "bn": "ওপেন হাউস স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:real-estate",
+  "story",
+  "open house"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-open-story",
+  "name": "Open house story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-open-story-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f4e9dc"
+    },
+    "objects": [
+     {
+      "id": "st4b-open-story-0",
+      "type": "shape",
+      "name": "Colour panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 806.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "st4b-open-story-2",
+      "type": "shape",
+      "name": "Photo mat",
+      "shape": "path",
+      "x": 190.08,
+      "y": 560.88,
+      "w": 699.84,
+      "h": 836.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "d": "M0 836.6V349.9A349.9 349.9 0 0 1 699.8 349.9V836.6Z",
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 10.8,
+       "blur": 43.2
+      }
+     },
+     {
+      "id": "st4b-open-story-3",
+      "type": "image",
+      "name": "Photo: homes",
+      "asset": "realestate-03",
+      "x": 205.2,
+      "y": 576,
+      "w": 669.6,
+      "h": 806.4,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 126,
+       "w": 853,
+       "h": 1027
+      },
+      "mask": {
+       "d": "M0 1V0.415C0 0.187 .22 0 .5 0C.78 0 1 0.187 1 0.415V1Z"
+      }
+     },
+     {
+      "id": "st4b-open-story-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 158.46,
+      "w": 950.4,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Open house"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-open-story-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 215.73,
+      "w": 950.4,
+      "h": 167.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Come and see it this Saturday"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-open-story-6",
+      "type": "text",
+      "name": "Time",
+      "x": 64.8,
+      "y": 398.64,
+      "w": 950.4,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturday 11 AM – 2 PM"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-open-story-7",
+      "type": "text",
+      "name": "Address",
+      "x": 64.8,
+      "y": 1425.6,
+      "w": 950.4,
+      "h": 34.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "41 Elm Terrace, Old Town"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 32.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-open-story-8",
+      "type": "text",
+      "name": "Agent",
+      "x": 64.8,
+      "y": 1470.42,
+      "w": 950.4,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nora Lindqvist · +1 555 0110"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "realestate-03": {
+    "id": "realestate-03",
+    "mime": "image/webp",
+    "w": 853,
+    "h": 1280,
+    "url": "/templates/assets/realestate-03.webp",
+    "name": "realestate-03"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-open-story",
+   "locale": "en",
+   "tags": [
+    "topic:real-estate",
+    "story",
+    "open house"
+   ]
+  }
+ }
+}

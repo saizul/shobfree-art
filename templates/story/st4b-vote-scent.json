@@ -1,0 +1,534 @@
+{
+ "id": "st4b-vote-scent",
+ "title": {
+  "en": "Perfume this or that story",
+  "bn": "পারফিউম ভোট স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:beauty",
+  "story",
+  "perfume",
+  "poll"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-vote-scent",
+  "name": "Perfume this or that story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-vote-scent-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#8a6a32"
+    },
+    "objects": [
+     {
+      "id": "st4b-vote-scent-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 146.49,
+      "w": 950.4,
+      "h": 37.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Scent check"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-scent-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 197.2,
+      "w": 950.4,
+      "h": 90.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Floral or woody?"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 86.4,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-scent-2",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 331.12,
+      "w": 950.4,
+      "h": 713.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe4cc"
+      },
+      "radius": 43.2
+     },
+     {
+      "id": "st4b-vote-scent-3",
+      "type": "image",
+      "name": "Photo: flowers",
+      "asset": "flowers-06",
+      "x": 64.8,
+      "y": 331.12,
+      "w": 950.4,
+      "h": 713.44,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 400,
+       "w": 1067,
+       "h": 801
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st4b-vote-scent-4",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 108,
+      "y": 871.76,
+      "w": 864,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffffff2"
+      },
+      "radius": 27
+     },
+     {
+      "id": "st4b-vote-scent-5",
+      "type": "shape",
+      "name": "Option disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 898.76,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      }
+     },
+     {
+      "id": "st4b-vote-scent-6",
+      "type": "text",
+      "name": "Option letter",
+      "x": 129.6,
+      "y": 919.28,
+      "w": 86.4,
+      "h": 45.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 43.2,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-scent-7",
+      "type": "text",
+      "name": "Option",
+      "x": 237.6,
+      "y": 897.39,
+      "w": 712.8,
+      "h": 40.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Garden Bloom"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 38.9,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-scent-8",
+      "type": "text",
+      "name": "Option detail",
+      "x": 237.6,
+      "y": 942.56,
+      "w": 712.8,
+      "h": 43.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rose, peony, pear"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 31.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-scent-9",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1076.96,
+      "w": 950.4,
+      "h": 713.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe4cc"
+      },
+      "radius": 43.2
+     },
+     {
+      "id": "st4b-vote-scent-a",
+      "type": "image",
+      "name": "Photo: nature",
+      "asset": "nature-02",
+      "x": 64.8,
+      "y": 1076.96,
+      "w": 950.4,
+      "h": 713.44,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 72,
+       "y": 0,
+       "w": 1136,
+       "h": 853
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st4b-vote-scent-b",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 108,
+      "y": 1617.6,
+      "w": 864,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffffff2"
+      },
+      "radius": 27
+     },
+     {
+      "id": "st4b-vote-scent-c",
+      "type": "shape",
+      "name": "Option disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 1644.6,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      }
+     },
+     {
+      "id": "st4b-vote-scent-d",
+      "type": "text",
+      "name": "Option letter",
+      "x": 129.6,
+      "y": 1665.12,
+      "w": 86.4,
+      "h": 45.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 43.2,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-scent-e",
+      "type": "text",
+      "name": "Option",
+      "x": 237.6,
+      "y": 1643.24,
+      "w": 712.8,
+      "h": 40.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cedar Hour"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 38.9,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-scent-f",
+      "type": "text",
+      "name": "Option detail",
+      "x": 237.6,
+      "y": 1688.41,
+      "w": 712.8,
+      "h": 43.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cedar, vetiver, musk"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 31.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-scent-g",
+      "type": "shape",
+      "name": "Or badge",
+      "shape": "ellipse",
+      "x": 469.8,
+      "y": 990.56,
+      "w": 140.4,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "stroke": {
+       "c": "#8a6a32",
+       "w": 10.8
+      }
+     },
+     {
+      "id": "st4b-vote-scent-h",
+      "type": "text",
+      "name": "Or",
+      "x": 486,
+      "y": 1038.08,
+      "w": 108,
+      "h": 45.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "or"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 43.2,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fffdf7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-scent-i",
+      "type": "text",
+      "name": "Brand",
+      "x": 419.92,
+      "y": 1828.2,
+      "w": 284,
+      "h": 37.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Maison Arlo"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-scent-j",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 376.08,
+      "y": 1833.47,
+      "w": 27.22,
+      "h": 27.22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "flowers-06": {
+    "id": "flowers-06",
+    "mime": "image/webp",
+    "w": 1067,
+    "h": 1600,
+    "url": "/templates/assets/flowers-06.webp",
+    "name": "flowers-06"
+   },
+   "nature-02": {
+    "id": "nature-02",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 853,
+    "url": "/templates/assets/nature-02.webp",
+    "name": "nature-02"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-vote-scent",
+   "locale": "en",
+   "tags": [
+    "topic:beauty",
+    "story",
+    "perfume",
+    "poll"
+   ]
+  }
+ }
+}

@@ -1,0 +1,356 @@
+{
+ "id": "st4b-countdown-sale",
+ "title": {
+  "en": "Sale countdown story",
+  "bn": "সেল কাউন্টডাউন স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:fashion",
+  "story",
+  "sale",
+  "countdown"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton",
+  "roboto"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-countdown-sale",
+  "name": "Sale countdown story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-countdown-sale-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#7f1d1d"
+    },
+    "objects": [
+     {
+      "id": "st4b-countdown-sale-0",
+      "type": "image",
+      "name": "Photo: fashion",
+      "asset": "fashion-02",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 864,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 23,
+       "w": 1280,
+       "h": 1024
+      }
+     },
+     {
+      "id": "st4b-countdown-sale-1",
+      "type": "shape",
+      "name": "Count ring",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 978.75,
+      "w": 384,
+      "h": 384,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#fbbf24",
+       "w": 19.200000000000003
+      }
+     },
+     {
+      "id": "st4b-countdown-sale-2",
+      "type": "shape",
+      "name": "Count arc",
+      "shape": "path",
+      "x": 64.8,
+      "y": 978.75,
+      "w": 384,
+      "h": 384,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "d": "M192 0A192 192 0 1 1 9.4 251.3L27.7 245.4A172.8 172.8 0 1 0 192 19.2Z"
+     },
+     {
+      "id": "st4b-countdown-sale-3",
+      "type": "text",
+      "name": "Days",
+      "x": 64.8,
+      "y": 1046.31,
+      "w": 384,
+      "h": 202.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "anton",
+      "size": 202.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-sale-4",
+      "type": "text",
+      "name": "Days label",
+      "x": 481.2,
+      "y": 1150.55,
+      "w": 534,
+      "h": 40.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "day to go"
+       }
+      ],
+      "font": "anton",
+      "size": 40.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-sale-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 918,
+      "w": 950.4,
+      "h": 39.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Members first"
+       }
+      ],
+      "font": "roboto",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-sale-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 1395.15,
+      "w": 950.4,
+      "h": 76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Winter sale starts soon"
+       }
+      ],
+      "font": "anton",
+      "size": 76,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-sale-7",
+      "type": "text",
+      "name": "Date",
+      "x": 64.8,
+      "y": 1490.59,
+      "w": 950.4,
+      "h": 42.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Early access Thursday 9 AM"
+       }
+      ],
+      "font": "roboto",
+      "size": 29.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-sale-9",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1565.33,
+      "w": 281.6,
+      "h": 66.15,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "radius": 33.075
+     },
+     {
+      "id": "st4b-countdown-sale-8",
+      "type": "text",
+      "name": "Call to action",
+      "x": 89.10000000000001,
+      "y": 1578.83,
+      "w": 233,
+      "h": 39.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Join the list"
+       }
+      ],
+      "font": "roboto",
+      "size": 27,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-sale-a",
+      "type": "text",
+      "name": "Brand",
+      "x": 102.38,
+      "y": 1844.4,
+      "w": 182,
+      "h": 37.56,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Linen Lane"
+       }
+      ],
+      "font": "roboto",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-sale-b",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 1851.52,
+      "w": 23.33,
+      "h": 23.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fashion-02": {
+    "id": "fashion-02",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1070,
+    "url": "/templates/assets/fashion-02.webp",
+    "name": "fashion-02"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-countdown-sale",
+   "locale": "en",
+   "tags": [
+    "topic:fashion",
+    "story",
+    "sale",
+    "countdown"
+   ]
+  }
+ }
+}

@@ -1,0 +1,373 @@
+{
+ "id": "vid-event-book-bn",
+ "title": {
+  "en": "Book launch video",
+  "bn": "বই প্রকাশনা ভিডিও"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "event",
+  "books",
+  "launch",
+  "animated",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "tiro-bangla",
+  "noto-sans-bengali"
+ ],
+ "pages": 2,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-event-book-bn",
+  "name": "Book launch video",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vid-event-book-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#8a6a32"
+    },
+    "objects": [
+     {
+      "id": "vid-event-book-bn-0",
+      "type": "text",
+      "name": "Teaser",
+      "x": 75.6,
+      "y": 432,
+      "w": 1768.8,
+      "h": 122.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নতুন বই আসছে"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 90.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "typewriter",
+        "ms": 1100,
+        "delayMs": 200
+       }
+      }
+     }
+    ],
+    "name": "Teaser",
+    "durationMs": 3000
+   },
+   {
+    "id": "vid-event-book-bn-p2",
+    "name": "Details",
+    "bg": {
+     "t": "solid",
+     "c": "#fffdf7"
+    },
+    "objects": [
+     {
+      "id": "vid-event-book-bn-1",
+      "type": "shape",
+      "name": "Date block",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 399.6,
+      "w": 280.8,
+      "h": 280.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "radius": 32.400000000000006,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vid-event-book-bn-2",
+      "type": "text",
+      "name": "Day",
+      "x": 75.6,
+      "y": 433.3,
+      "w": 280.8,
+      "h": 138.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "১৫"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 102.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 350
+       }
+      }
+     },
+     {
+      "id": "vid-event-book-bn-3",
+      "type": "text",
+      "name": "Month",
+      "x": 75.6,
+      "y": 584.93,
+      "w": 280.8,
+      "h": 58.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ফেব্রুয়ারি"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 38.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 450
+       }
+      }
+     },
+     {
+      "id": "vid-event-book-bn-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 421.2,
+      "y": 347.03,
+      "w": 1423.2,
+      "h": 114.89,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নদীর নাম মধুমতি"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 85.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vid-event-book-bn-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 421.2,
+      "y": 494.32,
+      "w": 1423.2,
+      "h": 61.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "লেখকের সাথে আড্ডা ও অটোগ্রাফ"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 41,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "vid-event-book-bn-6",
+      "type": "text",
+      "name": "Time and place",
+      "x": 421.2,
+      "y": 588.22,
+      "w": 1423.2,
+      "h": 58.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বিকাল ৪টা  ·  স্টল ১২৪, বইমেলা"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 38.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "vid-event-book-bn-8",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 421.2,
+      "y": 842.4,
+      "w": 279.1,
+      "h": 91.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "radius": 45.885,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1400
+       }
+      }
+     },
+     {
+      "id": "vid-event-book-bn-7",
+      "type": "text",
+      "name": "Call to action",
+      "x": 454.24800000000005,
+      "y": 860.76,
+      "w": 213,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আসছেন তো?"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fffdf7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1400
+       }
+      }
+     }
+    ],
+    "durationMs": 5500,
+    "transition": {
+     "type": "push",
+     "ms": 500
+    }
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-event-book-bn",
+   "locale": "bn",
+   "tags": [
+    "event",
+    "books",
+    "launch",
+    "animated",
+    "bangla"
+   ]
+  }
+ }
+}

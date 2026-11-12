@@ -13,14 +13,13 @@ import { toast } from '../state/store';
 import { Icon } from './Icon';
 import { Pop } from './ui';
 import { Modal } from './Dialogs';
-import { switchLocale } from './TopBar';
 import { Logo } from './Logo';
 
 const POPULAR = ['fb-post', 'ig-portrait', 'story', 'yt-thumb', 'fb-cover', 'presentation', 'a4', 'a3', 'business-card', 'invitation-5x7', 'resume', 'logo'];
 const PAGE = 48;
 
 const thumbUrls = new Map<string, string>();
-async function thumbUrl(key: string): Promise<string | null> {
+export async function thumbUrl(key: string): Promise<string | null> {
   const hit = thumbUrls.get(key);
   if (hit) return hit;
   const b = await getAsset(key).catch(() => undefined);
@@ -199,16 +198,12 @@ export function Home() {
   const last = prefs.value.lastPreset && presetById(prefs.value.lastPreset) ? prefs.value.lastPreset : null;
   const ids = last ? [last, ...POPULAR.filter((x) => x !== last)] : POPULAR;
   const presets = ids.map((id) => PRESETS.find((p) => p.id === id)!).filter(Boolean);
-  const other: Locale = l === 'bn' ? 'en' : 'bn';
 
   return (
     <div class="sf-home" data-testid="home" role="region" aria-label={t('home.title')}>
       <header class="sf-home__top">
         <a class="sf-logo" href={l === 'bn' ? '/bn/' : '/'} aria-label={t('app.home')}><Logo full size={30} /></a>
         <div class="sf-top__grow" />
-        <button type="button" class="sf-btn sf-btn--ghost has-text sf-lang" lang={other} aria-label={t('top.langLabel')} onClick={() => switchLocale(other)}>
-          <Icon name="globe" /><span class="sf-btn__text">{t('top.lang')}</span>
-        </button>
         {hasOpenDesign.value && (
           <button type="button" class="sf-btn sf-btn--outline has-text" onClick={backToEditor} data-testid="home-back"><Icon name="chevron-left" /><span class="sf-btn__text">{t('home.back')}</span></button>
         )}

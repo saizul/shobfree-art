@@ -1,0 +1,342 @@
+{
+ "id": "em4e-issue-tech",
+ "title": {
+  "en": "Tech newsletter masthead"
+ },
+ "category": "email-header",
+ "size": {
+  "w": 1200,
+  "h": 400,
+  "presetId": "email-header"
+ },
+ "tags": [
+  "email header",
+  "newsletter header",
+  "email banner",
+  "email marketing",
+  "topic:technology",
+  "topic:news",
+  "tech newsletter",
+  "developer",
+  "weekly digest",
+  "masthead",
+  "teal",
+  "grey",
+  "professional",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "em4e-issue-tech",
+  "name": "Tech newsletter masthead",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 400,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "email-header"
+  },
+  "pages": [
+   {
+    "id": "em4e-issue-tech-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "em4e-issue-tech-0",
+      "type": "text",
+      "name": "Issue",
+      "x": 40,
+      "y": 32,
+      "w": 320,
+      "h": 18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Vol. 7 · Issue 3"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 14.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "em4e-issue-tech-1",
+      "type": "text",
+      "name": "Date",
+      "x": 760,
+      "y": 32,
+      "w": 400,
+      "h": 18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "May 2027"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 14.4,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "em4e-issue-tech-2",
+      "type": "shape",
+      "name": "Rule top",
+      "shape": "rect",
+      "x": 40,
+      "y": 64,
+      "w": 1120,
+      "h": 3.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      }
+     },
+     {
+      "id": "em4e-issue-tech-3",
+      "type": "shape",
+      "name": "Hairline top",
+      "shape": "rect",
+      "x": 40,
+      "y": 72,
+      "w": 1120,
+      "h": 1.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      }
+     },
+     {
+      "id": "em4e-issue-tech-4",
+      "type": "shape",
+      "name": "Logo mark 1",
+      "shape": "path",
+      "x": 582,
+      "y": 88,
+      "w": 36,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "d": "M18 1.4L34.6 10.1L18 18.7L1.4 10.1Z"
+     },
+     {
+      "id": "em4e-issue-tech-5",
+      "type": "shape",
+      "name": "Logo mark 2",
+      "shape": "path",
+      "x": 582,
+      "y": 88,
+      "w": 36,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "d": "M1.4 16.6L7.2 13.7L18 21.6L28.8 13.7L34.6 16.6L18 25.9Z"
+     },
+     {
+      "id": "em4e-issue-tech-6",
+      "type": "shape",
+      "name": "Logo mark 3",
+      "shape": "path",
+      "x": 582,
+      "y": 88,
+      "w": 36,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b534d"
+      },
+      "d": "M1.4 23.8L7.2 20.9L18 28.8L28.8 20.9L34.6 23.8L18 33.8Z"
+     },
+     {
+      "id": "em4e-issue-tech-7",
+      "type": "text",
+      "name": "Masthead",
+      "x": 40,
+      "y": 164,
+      "w": 1120,
+      "h": 72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Patch Notes"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 72,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "em4e-issue-tech-8",
+      "type": "text",
+      "name": "Subheading",
+      "x": 80,
+      "y": 240,
+      "w": 1040,
+      "h": 24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The week in software, explained in five minutes"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 16,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true,
+      "italic": false
+     },
+     {
+      "id": "em4e-issue-tech-9",
+      "type": "shape",
+      "name": "Hairline bottom",
+      "shape": "rect",
+      "x": 40,
+      "y": 328,
+      "w": 1120,
+      "h": 1.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      }
+     },
+     {
+      "id": "em4e-issue-tech-a",
+      "type": "shape",
+      "name": "Rule bottom",
+      "shape": "rect",
+      "x": 40,
+      "y": 333.6,
+      "w": 1120,
+      "h": 3.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      }
+     },
+     {
+      "id": "em4e-issue-tech-b",
+      "type": "text",
+      "name": "Sections",
+      "x": 40,
+      "y": 354,
+      "w": 1120,
+      "h": 18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Releases   ·   Deep dive   ·   Jobs"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 14.4,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "em4e-issue-tech",
+   "locale": "en",
+   "tags": [
+    "email header",
+    "newsletter header",
+    "email banner",
+    "email marketing",
+    "topic:technology",
+    "topic:news",
+    "tech newsletter",
+    "developer",
+    "weekly digest",
+    "masthead",
+    "teal",
+    "grey",
+    "professional",
+    "english"
+   ]
+  }
+ }
+}

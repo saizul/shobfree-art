@@ -1,0 +1,6 @@
+---
+import View from '../../../../views/TemplatePage.astro';
+import { allTemplates } from '../../../../lib/gallery';
+export function getStaticPaths() { return allTemplates().map((m) => ({ params: { id: m.id } })); }
+---
+<View id={Astro.params.id!} />

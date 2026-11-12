@@ -1,0 +1,220 @@
+{
+ "id": "vid-quote-tagore-bn",
+ "title": {
+  "en": "Tagore quote reel",
+  "bn": "রবীন্দ্রনাথের উক্তি রিল"
+ },
+ "category": "video",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "video-vertical"
+ },
+ "tags": [
+  "quote",
+  "tagore",
+  "literature",
+  "animated",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "tiro-bangla",
+  "noto-sans-bengali"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-quote-tagore-bn",
+  "name": "Tagore quote reel",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-vertical"
+  },
+  "pages": [
+   {
+    "id": "vid-quote-tagore-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fffdf7"
+    },
+    "objects": [
+     {
+      "id": "vid-quote-tagore-bn-0",
+      "type": "shape",
+      "name": "Side bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 17.28,
+      "h": 1920,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vid-quote-tagore-bn-1",
+      "type": "shape",
+      "name": "Quote marks",
+      "shape": "path",
+      "x": 86.4,
+      "y": 384,
+      "w": 172.8,
+      "h": 138.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "d": "M0 104.9a33.4 33.4 0 1 0 66.8 0a33.4 33.4 0 1 0 -66.8 0ZM0 104.9C0 48.4 23.8 8.3 71.5 0L73.1 16.6C39.7 27.6 27.8 55.3 33.4 98.2ZM93.3 104.9a33.4 33.4 0 1 0 66.8 0a33.4 33.4 0 1 0 -66.8 0ZM93.3 104.9C93.3 48.4 117.2 8.3 164.9 0L166.4 16.6C133.1 27.6 121.1 55.3 126.7 98.2Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vid-quote-tagore-bn-2",
+      "type": "text",
+      "name": "Quote",
+      "x": 86.4,
+      "y": 633.6,
+      "w": 907.2,
+      "h": 413.51,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মেঘের পরে মেঘ জমেছে, আঁধার করে আসে।"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 102.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "typewriter",
+        "ms": 1700,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vid-quote-tagore-bn-3",
+      "type": "text",
+      "name": "Author",
+      "x": 86.4,
+      "y": 1101.11,
+      "w": 907.2,
+      "h": 58.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "— রবীন্দ্রনাথ ঠাকুর"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 38.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 2100
+       }
+      }
+     },
+     {
+      "id": "vid-quote-tagore-bn-4",
+      "type": "text",
+      "name": "Handle",
+      "x": 86.4,
+      "y": 1801.2,
+      "w": 907.2,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "কবিতার খাতা"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 2300
+       }
+      }
+     }
+    ],
+    "durationMs": 6000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-quote-tagore-bn",
+   "locale": "bn",
+   "tags": [
+    "quote",
+    "tagore",
+    "literature",
+    "animated",
+    "bangla"
+   ]
+  }
+ }
+}

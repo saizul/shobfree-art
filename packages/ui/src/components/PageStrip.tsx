@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type { Page } from '@art/schema';
-import { doc, engine, isMobile, pageId, ready, viewport } from '../state/store';
+import { dialog, doc, engine, isMobile, pageId, ready, viewport } from '../state/store';
+import { NotesBody, notesOf } from './PagesDialog';
 import { num, t } from '../i18n';
 import { addPage, duplicatePage, movePage, removePage, zoomBy, zoomTo } from '../lib/actions';
 import { Btn, Pop } from './ui';
@@ -10,7 +11,7 @@ import { MOD } from './TopBar';
 
 const thumbs = new Map<string, { at: number; url: string }>();
 
-function Thumb({ p, w, h, version }: { p: Page; w: number; h: number; version: number }) {
+export function Thumb({ p, w, h, version }: { p: Page; w: number; h: number; version: number }) {
   const [url, setUrl] = useState(thumbs.get(p.id)?.url ?? '');
   useEffect(() => {
     const e = engine.value;
@@ -75,6 +76,8 @@ export function PageStrip() {
         <Btn icon="chevron-right" label={t('pages.right')} disabled={idx >= d.pages.length - 1} onClick={() => movePage(active, idx + 1)} tipBelow={false} />
         <Btn icon="copy" label={t('pages.dup')} onClick={() => duplicatePage()} tipBelow={false} />
         <Btn icon="trash" label={t('pages.del')} disabled={d.pages.length < 2} onClick={() => removePage()} tipBelow={false} />
+        <Btn icon="grid-view" label={t('pages.grid')} onClick={() => (dialog.value = 'pages')} tipBelow={false} data-testid="pages-grid-btn" />
+        <Pop id="notes" width={320} trigger={(open, toggle) => <Btn icon="notes" label={t('notes.title')} active={open || !!notesOf(d.pages[idx])} onClick={toggle} tipBelow={false} data-testid="notes-btn" />}>{() => <NotesBody />}</Pop>
       </div>
       <span class="sf-strip__grow" />
       <Zoom />

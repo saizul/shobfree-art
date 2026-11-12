@@ -1,0 +1,265 @@
+{
+ "id": "st4m-split-grad",
+ "title": {
+  "en": "Diagonal split graduation story"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "photo collage",
+  "collage",
+  "photo grid",
+  "picture collage",
+  "drag and drop photos",
+  "photo frame",
+  "story",
+  "instagram story",
+  "facebook story",
+  "personal",
+  "everyday",
+  "topic:education",
+  "topic:celebration",
+  "2 photos",
+  "diagonal",
+  "graduation",
+  "class of 2026",
+  "vertical 9:16",
+  "purple",
+  "gold",
+  "premium",
+  "modern sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "open-sans",
+  "montserrat"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4m-split-grad",
+  "name": "Diagonal split graduation story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4m-split-grad-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1e1b4b"
+    },
+    "objects": [
+     {
+      "id": "st4m-split-grad-0",
+      "type": "image",
+      "name": "Photo: school",
+      "asset": "school-02",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 864,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 238,
+       "y": 0,
+       "w": 1125,
+       "h": 900
+      },
+      "mask": {
+       "d": "M0 0H1V0.778L0 1Z"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "M0 0H1V0.778L0 1Z"
+      }
+     },
+     {
+      "id": "st4m-split-grad-1",
+      "type": "shape",
+      "name": "Frame",
+      "shape": "rect",
+      "x": 0,
+      "y": 1056,
+      "w": 1080,
+      "h": 864,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "id": "diagonal",
+       "c1": "#8482a8",
+       "c2": "#4f4c83",
+       "scale": 6.17
+      },
+      "mask": {
+       "d": "M0 0.222L1 0V1H0Z"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "M0 0.222L1 0V1H0Z"
+      }
+     },
+     {
+      "id": "st4m-split-grad-3",
+      "type": "shape",
+      "name": "Slanted band",
+      "shape": "path",
+      "x": 0,
+      "y": 672,
+      "w": 1080,
+      "h": 576,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M0 192L1080 0L1080 384L0 576Z"
+     },
+     {
+      "id": "st4m-split-grad-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 140.4,
+      "y": 870.91,
+      "w": 799.2,
+      "h": 42.15,
+      "rot": -10.1,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Class of 2026"
+       }
+      ],
+      "font": "open-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4m-split-grad-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 140.4,
+      "y": 919.54,
+      "w": 799.2,
+      "h": 79.9,
+      "rot": -10.1,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "We Did It!"
+       }
+      ],
+      "font": "montserrat",
+      "size": 79.9,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4m-split-grad-6",
+      "type": "text",
+      "name": "Date and place",
+      "x": 140.4,
+      "y": 1010.24,
+      "w": 799.2,
+      "h": 38.85,
+      "rot": -10.1,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Graduation day"
+       }
+      ],
+      "font": "open-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "school-02": {
+    "id": "school-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 900,
+    "url": "/templates/assets/school-02.webp",
+    "name": "school-02"
+   }
+  },
+  "meta": {
+   "templateId": "st4m-split-grad",
+   "locale": "en",
+   "tags": [
+    "photo collage",
+    "collage",
+    "photo grid",
+    "picture collage",
+    "drag and drop photos",
+    "photo frame",
+    "story",
+    "instagram story",
+    "facebook story",
+    "personal",
+    "everyday",
+    "topic:education",
+    "topic:celebration",
+    "2 photos",
+    "diagonal",
+    "graduation",
+    "class of 2026",
+    "vertical 9:16",
+    "purple",
+    "gold",
+    "premium",
+    "modern sans",
+    "english"
+   ]
+  }
+ }
+}

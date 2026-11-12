@@ -1,0 +1,785 @@
+{
+ "id": "tk4f-match",
+ "title": {
+  "en": "Football match ticket"
+ },
+ "category": "event-ticket",
+ "size": {
+  "w": 2362,
+  "h": 827,
+  "presetId": "ticket"
+ },
+ "tags": [
+  "topic:fitness",
+  "match ticket",
+  "football",
+  "stadium",
+  "event ticket",
+  "admission ticket",
+  "pass",
+  "green",
+  "gold"
+ ],
+ "locale": "en",
+ "fonts": [
+  "roboto",
+  "anton"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "tk4f-match",
+  "name": "Football match ticket",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2362,
+   "h": 827,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "ticket"
+  },
+  "pages": [
+   {
+    "id": "tk4f-match-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b3b2e"
+    },
+    "objects": [
+     {
+      "id": "tk4f-match-0",
+      "type": "shape",
+      "name": "Art strip",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 519.64,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "tk4f-match-1",
+      "type": "shape",
+      "name": "Ball",
+      "shape": "path",
+      "x": 133.88,
+      "y": 287.56,
+      "w": 251.88,
+      "h": 251.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M251.9 125.9L251.1 140L248.7 154L244.8 167.5L239.4 180.6L232.6 192.9L224.4 204.5L215 215L204.5 224.4L192.9 232.6L180.6 239.4L167.5 244.8L154 248.7L140 251.1L125.9 251.9L111.8 251.1L97.9 248.7L84.3 244.8L71.3 239.4L58.9 232.6L47.4 224.4L36.9 215L27.5 204.5L19.3 192.9L12.5 180.6L7.1 167.5L3.2 154L0.8 140L0 125.9L0.8 111.8L3.2 97.9L7.1 84.3L12.5 71.3L19.3 58.9L27.5 47.4L36.9 36.9L47.4 27.5L58.9 19.3L71.3 12.5L84.3 7.1L97.9 3.2L111.8 0.8L125.9 0L140 0.8L154 3.2L167.5 7.1L180.6 12.5L192.9 19.3L204.5 27.5L215 36.9L224.4 47.4L232.6 58.9L239.4 71.3L244.8 84.3L248.7 97.9L251.1 111.8Z",
+      "stroke": {
+       "c": "#f6f3e7",
+       "w": 3.7792000000000003
+      },
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 6.616,
+       "blur": 16.54
+      }
+     },
+     {
+      "id": "tk4f-match-2",
+      "type": "shape",
+      "name": "Ball patches",
+      "shape": "path",
+      "x": 133.88,
+      "y": 287.56,
+      "w": 251.88,
+      "h": 251.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d1d1d"
+      },
+      "d": "M125.9 90.7L159.5 115L146.7 154.5L105.2 154.5L92.4 115ZM201.4 22L210.6 50.2L186.6 67.6L162.7 50.2L171.8 22ZM248.1 165.6L224.2 183L200.2 165.6L209.4 137.5L239 137.5ZM125.9 254.4L102 237L111.1 208.8L140.7 208.8L149.9 237ZM3.8 165.6L12.9 137.5L42.5 137.5L51.7 165.6L27.7 183ZM50.4 22L80 22L89.2 50.2L65.2 67.6L41.3 50.2Z"
+     },
+     {
+      "id": "tk4f-match-3",
+      "type": "shape",
+      "name": "Speed line",
+      "shape": "rect",
+      "x": 20.53,
+      "y": 363.12,
+      "w": 70.53,
+      "h": 7.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "radius": 4.724
+     },
+     {
+      "id": "tk4f-match-4",
+      "type": "shape",
+      "name": "Speed line",
+      "shape": "rect",
+      "x": 20.53,
+      "y": 413.5,
+      "w": 57.93,
+      "h": 7.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "radius": 4.724
+     },
+     {
+      "id": "tk4f-match-5",
+      "type": "shape",
+      "name": "Speed line",
+      "shape": "rect",
+      "x": 20.53,
+      "y": 463.88,
+      "w": 45.34,
+      "h": 7.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "radius": 4.724
+     },
+     {
+      "id": "tk4f-match-6",
+      "type": "shape",
+      "name": "Stub",
+      "shape": "rect",
+      "x": 1795.12,
+      "y": 0,
+      "w": 566.88,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f4d3c"
+      }
+     },
+     {
+      "id": "tk4f-match-7",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 19.85,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      }
+     },
+     {
+      "id": "tk4f-match-8",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 86.01,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      }
+     },
+     {
+      "id": "tk4f-match-9",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 152.17,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      }
+     },
+     {
+      "id": "tk4f-match-a",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 218.33,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      }
+     },
+     {
+      "id": "tk4f-match-b",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 284.49,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      }
+     },
+     {
+      "id": "tk4f-match-c",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 350.65,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      }
+     },
+     {
+      "id": "tk4f-match-d",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 416.81,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      }
+     },
+     {
+      "id": "tk4f-match-e",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 482.97,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      }
+     },
+     {
+      "id": "tk4f-match-f",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 549.13,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      }
+     },
+     {
+      "id": "tk4f-match-g",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 615.29,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      }
+     },
+     {
+      "id": "tk4f-match-h",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 681.45,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      }
+     },
+     {
+      "id": "tk4f-match-i",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 747.61,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      }
+     },
+     {
+      "id": "tk4f-match-j",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "ellipse",
+      "x": 1781.89,
+      "y": 813.77,
+      "w": 26.46,
+      "h": 26.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      }
+     },
+     {
+      "id": "tk4f-match-k",
+      "type": "text",
+      "name": "Kicker",
+      "x": 590.5,
+      "y": 114.09,
+      "w": 1171.54,
+      "h": 67.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "League round 12"
+       }
+      ],
+      "font": "roboto",
+      "size": 46.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-match-l",
+      "type": "text",
+      "name": "Event",
+      "x": 590.5,
+      "y": 197.76,
+      "w": 1171.54,
+      "h": 178.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rovers v United"
+       }
+      ],
+      "font": "anton",
+      "size": 178.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-match-m",
+      "type": "text",
+      "name": "Subheading",
+      "x": 590.5,
+      "y": 392.9,
+      "w": 1171.54,
+      "h": 71.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverton Rovers vs Northgate United"
+       }
+      ],
+      "font": "roboto",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-match-n",
+      "type": "text",
+      "name": "Detail label",
+      "x": 590.5,
+      "y": 562.36,
+      "w": 365.7,
+      "h": 55.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "roboto",
+      "size": 38,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-match-o",
+      "type": "text",
+      "name": "Detail value",
+      "x": 590.5,
+      "y": 625.73,
+      "w": 365.7,
+      "h": 58.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sat 9 Nov"
+       }
+      ],
+      "font": "anton",
+      "size": 58.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-match-p",
+      "type": "text",
+      "name": "Detail label",
+      "x": 981.01,
+      "y": 562.36,
+      "w": 365.7,
+      "h": 55.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Time"
+       }
+      ],
+      "font": "roboto",
+      "size": 38,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-match-q",
+      "type": "text",
+      "name": "Detail value",
+      "x": 981.01,
+      "y": 625.73,
+      "w": 365.7,
+      "h": 58.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "KO 3 PM"
+       }
+      ],
+      "font": "anton",
+      "size": 58.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-match-r",
+      "type": "text",
+      "name": "Detail label",
+      "x": 1371.53,
+      "y": 562.36,
+      "w": 365.7,
+      "h": 55.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Venue"
+       }
+      ],
+      "font": "roboto",
+      "size": 38,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-match-s",
+      "type": "text",
+      "name": "Detail value",
+      "x": 1371.53,
+      "y": 625.73,
+      "w": 365.7,
+      "h": 116.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverside Ground"
+       }
+      ],
+      "font": "anton",
+      "size": 58.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-match-t",
+      "type": "text",
+      "name": "Admit",
+      "x": 1836.47,
+      "y": 148.5,
+      "w": 484.18,
+      "h": 59.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Admit one"
+       }
+      ],
+      "font": "roboto",
+      "size": 41.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-match-u",
+      "type": "text",
+      "name": "Price",
+      "x": 1836.47,
+      "y": 221.61,
+      "w": 484.18,
+      "h": 127.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$10"
+       }
+      ],
+      "font": "anton",
+      "size": 127.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-match-v",
+      "type": "text",
+      "name": "Seat",
+      "x": 1836.47,
+      "y": 362.25,
+      "w": 484.18,
+      "h": 59.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "East Stand · Block B"
+       }
+      ],
+      "font": "roboto",
+      "size": 41.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk4f-match-w",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 1853.01,
+      "y": 562.36,
+      "w": 451.1,
+      "h": 165.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "d": "M0 0L7.9 0L7.9 165.4L0 165.4ZM10.4 0L19.6 0L19.6 165.4L10.4 165.4ZM25.1 0L34.1 0L34.1 165.4L25.1 165.4ZM41.8 0L48.2 0L48.2 165.4L41.8 165.4ZM53.6 0L59.8 0L59.8 165.4L53.6 165.4ZM66 0L75.7 0L75.7 165.4L66 165.4ZM80.3 0L84.5 0L84.5 165.4L80.3 165.4ZM92.6 0L99.7 0L99.7 165.4L92.6 165.4ZM103.4 0L108.4 0L108.4 165.4L103.4 165.4ZM113.6 0L116.3 0L116.3 165.4L113.6 165.4ZM123 0L125 0L125 165.4L123 165.4ZM135 0L137.7 0L137.7 165.4L135 165.4ZM146.5 0L151.1 0L151.1 165.4L146.5 165.4ZM159.6 0L168.5 0L168.5 165.4L159.6 165.4ZM173.6 0L177.3 0L177.3 165.4L173.6 165.4ZM184.3 0L188.1 0L188.1 165.4L184.3 165.4ZM192.6 0L195.1 0L195.1 165.4L192.6 165.4ZM197.8 0L204.6 0L204.6 165.4L197.8 165.4ZM209.7 0L214.4 0L214.4 165.4L209.7 165.4ZM219.8 0L229.4 0L229.4 165.4L219.8 165.4ZM236.6 0L244.9 0L244.9 165.4L236.6 165.4ZM251 0L259.2 0L259.2 165.4L251 165.4ZM263.3 0L270.7 0L270.7 165.4L263.3 165.4ZM276.3 0L279.8 0L279.8 165.4L276.3 165.4ZM285.5 0L288.9 0L288.9 165.4L285.5 165.4ZM296.3 0L302 0L302 165.4L296.3 165.4ZM305.4 0L314.2 0L314.2 165.4L305.4 165.4ZM321.8 0L325 0L325 165.4L321.8 165.4ZM327.8 0L331.7 0L331.7 165.4L327.8 165.4ZM336 0L346 0L346 165.4L336 165.4ZM348.6 0L353.7 0L353.7 165.4L348.6 165.4ZM357.8 0L363.5 0L363.5 165.4L357.8 165.4ZM366.1 0L370.1 0L370.1 165.4L366.1 165.4ZM378.6 0L383.2 0L383.2 165.4L378.6 165.4ZM393 0L401.4 0L401.4 165.4L393 165.4ZM406.4 0L415.8 0L415.8 165.4L406.4 165.4ZM421.9 0L425.5 0L425.5 165.4L421.9 165.4ZM428.4 0L437 0L437 165.4L428.4 165.4ZM440 0L444.5 0L444.5 165.4L440 165.4Z"
+     },
+     {
+      "id": "tk4f-match-x",
+      "type": "text",
+      "name": "Ticket number",
+      "x": 1836.47,
+      "y": 744.3,
+      "w": 484.18,
+      "h": 52.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No. 007714"
+       }
+      ],
+      "font": "roboto",
+      "size": 36.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "tk4f-match",
+   "locale": "en",
+   "tags": [
+    "topic:fitness",
+    "match ticket",
+    "football",
+    "stadium",
+    "event ticket",
+    "admission ticket",
+    "pass",
+    "green",
+    "gold"
+   ]
+  }
+ }
+}

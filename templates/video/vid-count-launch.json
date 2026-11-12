@@ -1,0 +1,529 @@
+{
+ "id": "vid-count-launch",
+ "title": {
+  "en": "Launch countdown",
+  "bn": "লঞ্চ কাউন্টডাউন"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "countdown",
+  "launch",
+  "tech",
+  "animated",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "bebas-neue",
+  "inter"
+ ],
+ "pages": 4,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-count-launch",
+  "name": "Launch countdown",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vid-count-launch-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "vid-count-launch-0",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 625.2,
+      "y": 205.2,
+      "w": 669.6,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "d": "M0 334.8a334.8 334.8 0 1 0 669.6 0a334.8 334.8 0 1 0 -669.6 0ZM17.3 334.8a317.5 317.5 0 1 1 635 0a317.5 317.5 0 1 1 -635 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "spin",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-launch-1",
+      "type": "text",
+      "name": "Number",
+      "x": 75.6,
+      "y": 367.2,
+      "w": 1768.8,
+      "h": 372.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 405,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 350,
+        "delayMs": 50
+       }
+      }
+     },
+     {
+      "id": "vid-count-launch-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 907.2,
+      "w": 1768.8,
+      "h": 53.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Launching in"
+       }
+      ],
+      "font": "inter",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 100
+       }
+      }
+     }
+    ],
+    "name": "Count 3",
+    "durationMs": 1000
+   },
+   {
+    "id": "vid-count-launch-p2",
+    "name": "Count 2",
+    "bg": {
+     "t": "solid",
+     "c": "#1e293b"
+    },
+    "objects": [
+     {
+      "id": "vid-count-launch-3",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 625.2,
+      "y": 205.2,
+      "w": 669.6,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "d": "M0 334.8a334.8 334.8 0 1 0 669.6 0a334.8 334.8 0 1 0 -669.6 0ZM17.3 334.8a317.5 317.5 0 1 1 635 0a317.5 317.5 0 1 1 -635 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "spin",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-launch-4",
+      "type": "text",
+      "name": "Number",
+      "x": 75.6,
+      "y": 367.2,
+      "w": 1768.8,
+      "h": 372.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 405,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 350,
+        "delayMs": 50
+       }
+      }
+     },
+     {
+      "id": "vid-count-launch-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 907.2,
+      "w": 1768.8,
+      "h": 53.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Launching in"
+       }
+      ],
+      "font": "inter",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 100
+       }
+      }
+     }
+    ],
+    "durationMs": 1000,
+    "transition": {
+     "type": "zoom",
+     "ms": 250
+    }
+   },
+   {
+    "id": "vid-count-launch-p3",
+    "name": "Count 1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "vid-count-launch-6",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 625.2,
+      "y": 205.2,
+      "w": 669.6,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "d": "M0 334.8a334.8 334.8 0 1 0 669.6 0a334.8 334.8 0 1 0 -669.6 0ZM17.3 334.8a317.5 317.5 0 1 1 635 0a317.5 317.5 0 1 1 -635 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "spin",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-launch-7",
+      "type": "text",
+      "name": "Number",
+      "x": 75.6,
+      "y": 367.2,
+      "w": 1768.8,
+      "h": 372.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 405,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 350,
+        "delayMs": 50
+       }
+      }
+     },
+     {
+      "id": "vid-count-launch-8",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 907.2,
+      "w": 1768.8,
+      "h": 53.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Launching in"
+       }
+      ],
+      "font": "inter",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 100
+       }
+      }
+     }
+    ],
+    "durationMs": 1000,
+    "transition": {
+     "type": "zoom",
+     "ms": 250
+    }
+   },
+   {
+    "id": "vid-count-launch-p4",
+    "name": "Reveal",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#38bdf8"
+      },
+      {
+       "o": 1,
+       "c": "#f472b6"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vid-count-launch-9",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 372.72,
+      "w": 1768.8,
+      "h": 149.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "We are live!"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 162,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 100
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1500,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-launch-a",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 564.96,
+      "w": 1768.8,
+      "h": 68.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The new app is ready to download"
+       }
+      ],
+      "font": "inter",
+      "size": 47.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vid-count-launch-b",
+      "type": "text",
+      "name": "Date",
+      "x": 75.6,
+      "y": 666.24,
+      "w": 1768.8,
+      "h": 62.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "notesapp.example"
+       }
+      ],
+      "font": "inter",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "durationMs": 4000,
+    "transition": {
+     "type": "dissolve",
+     "ms": 400
+    }
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-count-launch",
+   "locale": "en",
+   "tags": [
+    "countdown",
+    "launch",
+    "tech",
+    "animated",
+    "english"
+   ]
+  }
+ }
+}

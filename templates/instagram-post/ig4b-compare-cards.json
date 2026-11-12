@@ -1,0 +1,793 @@
+{
+ "id": "ig4b-compare-cards",
+ "title": {
+  "en": "Debit vs credit post",
+  "bn": "ডেবিট বনাম ক্রেডিট পোস্ট"
+ },
+ "category": "instagram-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "topic:finance",
+  "education",
+  "cards",
+  "banking"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ig4b-compare-cards",
+  "name": "Debit vs credit post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ig4b-compare-cards-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "ig4b-compare-cards-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 102.28,
+      "w": 950.4,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Money basics"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 148.99,
+      "w": 950.4,
+      "h": 72.73,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Debit or credit card?"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 71.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-2",
+      "type": "shape",
+      "name": "Column card",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 254.12,
+      "w": 462.24,
+      "h": 685.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 27,
+      "stroke": {
+       "c": "#334155",
+       "w": 2.7
+      }
+     },
+     {
+      "id": "ig4b-compare-cards-3",
+      "type": "shape",
+      "name": "Column header",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 254.12,
+      "w": 462.24,
+      "h": 97.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "radius": 27
+     },
+     {
+      "id": "ig4b-compare-cards-4",
+      "type": "shape",
+      "name": "Column header base",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 308.12,
+      "w": 462.24,
+      "h": 43.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      }
+     },
+     {
+      "id": "ig4b-compare-cards-5",
+      "type": "text",
+      "name": "Column title",
+      "x": 86.4,
+      "y": 286.2,
+      "w": 419.04,
+      "h": 33.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Debit card"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-6",
+      "type": "text",
+      "name": "Row label",
+      "x": 97.2,
+      "y": 383.72,
+      "w": 397.44,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Money used"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-7",
+      "type": "text",
+      "name": "Row value",
+      "x": 97.2,
+      "y": 418.28,
+      "w": 397.44,
+      "h": 30.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Your own"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-8",
+      "type": "text",
+      "name": "Row label",
+      "x": 97.2,
+      "y": 517.29,
+      "w": 397.44,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Interest"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-9",
+      "type": "text",
+      "name": "Row value",
+      "x": 97.2,
+      "y": 551.85,
+      "w": 397.44,
+      "h": 30.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "None"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-a",
+      "type": "text",
+      "name": "Row label",
+      "x": 97.2,
+      "y": 650.86,
+      "w": 397.44,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Builds credit"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-b",
+      "type": "text",
+      "name": "Row value",
+      "x": 97.2,
+      "y": 685.42,
+      "w": 397.44,
+      "h": 30.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-c",
+      "type": "text",
+      "name": "Row label",
+      "x": 97.2,
+      "y": 784.43,
+      "w": 397.44,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Best for"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-d",
+      "type": "text",
+      "name": "Row value",
+      "x": 97.2,
+      "y": 818.99,
+      "w": 397.44,
+      "h": 30.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Everyday spending"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-e",
+      "type": "shape",
+      "name": "Column card",
+      "shape": "rect",
+      "x": 552.96,
+      "y": 254.12,
+      "w": 462.24,
+      "h": 685.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 27
+     },
+     {
+      "id": "ig4b-compare-cards-f",
+      "type": "shape",
+      "name": "Column header",
+      "shape": "rect",
+      "x": 552.96,
+      "y": 254.12,
+      "w": 462.24,
+      "h": 97.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2a8eba"
+      },
+      "radius": 27
+     },
+     {
+      "id": "ig4b-compare-cards-g",
+      "type": "shape",
+      "name": "Column header base",
+      "shape": "rect",
+      "x": 552.96,
+      "y": 308.12,
+      "w": 462.24,
+      "h": 43.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2a8eba"
+      }
+     },
+     {
+      "id": "ig4b-compare-cards-h",
+      "type": "text",
+      "name": "Column title",
+      "x": 574.56,
+      "y": 286.2,
+      "w": 419.04,
+      "h": 33.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Credit card"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-i",
+      "type": "text",
+      "name": "Row label",
+      "x": 585.36,
+      "y": 383.72,
+      "w": 397.44,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Money used"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-j",
+      "type": "text",
+      "name": "Row value",
+      "x": 585.36,
+      "y": 418.28,
+      "w": 397.44,
+      "h": 30.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Borrowed"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-k",
+      "type": "text",
+      "name": "Row label",
+      "x": 585.36,
+      "y": 517.29,
+      "w": 397.44,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Interest"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-l",
+      "type": "text",
+      "name": "Row value",
+      "x": 585.36,
+      "y": 551.85,
+      "w": 397.44,
+      "h": 30.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "If not paid in full"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-m",
+      "type": "text",
+      "name": "Row label",
+      "x": 585.36,
+      "y": 650.86,
+      "w": 397.44,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Builds credit"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-n",
+      "type": "text",
+      "name": "Row value",
+      "x": 585.36,
+      "y": 685.42,
+      "w": 397.44,
+      "h": 30.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Yes, used well"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-o",
+      "type": "text",
+      "name": "Row label",
+      "x": 585.36,
+      "y": 784.43,
+      "w": 397.44,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Best for"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-p",
+      "type": "text",
+      "name": "Row value",
+      "x": 585.36,
+      "y": 818.99,
+      "w": 397.44,
+      "h": 30.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Planned bigger buys"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-q",
+      "type": "text",
+      "name": "Takeaway",
+      "x": 64.8,
+      "y": 972,
+      "w": 950.4,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pay credit cards in full each month to avoid interest."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-r",
+      "type": "text",
+      "name": "Brand",
+      "x": 425.23,
+      "y": 1021.68,
+      "w": 264,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brightpath Money"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4b-compare-cards-s",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 390.77,
+      "y": 1025.99,
+      "w": 21.38,
+      "h": 21.38,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ig4b-compare-cards",
+   "locale": "en",
+   "tags": [
+    "topic:finance",
+    "education",
+    "cards",
+    "banking"
+   ]
+  }
+ }
+}

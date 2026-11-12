@@ -1,0 +1,460 @@
+{
+ "id": "ig4g-cover-style",
+ "title": {
+  "en": "Fashion magazine cover post"
+ },
+ "category": "instagram-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "topic:fashion",
+  "magazine cover",
+  "editorial",
+  "style issue",
+  "fashion week",
+  "topic:elegant",
+  "fashion",
+  "style",
+  "outfit",
+  "clothing",
+  "elegant",
+  "luxury",
+  "premium",
+  "instagram post",
+  "instagram",
+  "social media post",
+  "black and white",
+  "monochrome",
+  "serif",
+  "classic",
+  "portrait post 4:5",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "bodoni-moda",
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ig4g-cover-style",
+  "name": "Fashion magazine cover post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "ig4g-cover-style-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#111111"
+    },
+    "objects": [
+     {
+      "id": "ig4g-cover-style-0",
+      "type": "image",
+      "name": "Photo: fashion",
+      "asset": "fashion-02",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 212,
+       "y": 0,
+       "w": 856,
+       "h": 1070
+      }
+     },
+     {
+      "id": "ig4g-cover-style-1",
+      "type": "shape",
+      "name": "Top scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 486,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#000000cc"
+        },
+        {
+         "o": 0.6,
+         "c": "#0000008c"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      }
+     },
+     {
+      "id": "ig4g-cover-style-2",
+      "type": "shape",
+      "name": "Bottom scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 405,
+      "w": 1080,
+      "h": 945,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#0b0b0b00"
+        },
+        {
+         "o": 0.3,
+         "c": "#0b0b0bc7"
+        },
+        {
+         "o": 1,
+         "c": "#0b0b0bf5"
+        }
+       ]
+      }
+     },
+     {
+      "id": "ig4g-cover-style-3",
+      "type": "text",
+      "name": "Masthead",
+      "x": 64.8,
+      "y": 45.36,
+      "w": 950.4,
+      "h": 170.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "FOLIO"
+       }
+      ],
+      "font": "bodoni-moda",
+      "size": 170.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.04,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4g-cover-style-4",
+      "type": "text",
+      "name": "Issue line",
+      "x": 64.8,
+      "y": 221.94,
+      "w": 950.4,
+      "h": 48.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No. 41 · Autumn"
+       }
+      ],
+      "font": "lato",
+      "size": 32.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4g-cover-style-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 729.26,
+      "w": 950.4,
+      "h": 44.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The style issue"
+       }
+      ],
+      "font": "lato",
+      "size": 29.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4g-cover-style-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 784.76,
+      "w": 950.4,
+      "h": 207.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Quiet luxury, loud colour"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 96.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4g-cover-style-7",
+      "type": "text",
+      "name": "Subheading",
+      "x": 64.8,
+      "y": 1007.67,
+      "w": 950.4,
+      "h": 51.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "How to wear the season’s brightest shades."
+       }
+      ],
+      "font": "lato",
+      "size": 34.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e8e8e8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4g-cover-style-8",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "line",
+      "x": 64.8,
+      "y": 1076.4,
+      "w": 151.2,
+      "h": 3.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "stroke": {
+       "c": "#ffffff",
+       "w": 1.62,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "ig4g-cover-style-9",
+      "type": "text",
+      "name": "Cover line",
+      "x": 64.8,
+      "y": 1094.76,
+      "w": 950.4,
+      "h": 49.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "30 pieces under $100"
+       }
+      ],
+      "font": "lato",
+      "size": 33.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4g-cover-style-a",
+      "type": "text",
+      "name": "Cover line",
+      "x": 64.8,
+      "y": 1154.28,
+      "w": 950.4,
+      "h": 49.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The perfect white shirt"
+       }
+      ],
+      "font": "lato",
+      "size": 33.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4g-cover-style-b",
+      "type": "text",
+      "name": "Cover line",
+      "x": 64.8,
+      "y": 1213.8,
+      "w": 950.4,
+      "h": 49.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shoes you can walk in"
+       }
+      ],
+      "font": "lato",
+      "size": 33.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4g-cover-style-c",
+      "type": "text",
+      "name": "Handle",
+      "x": 64.8,
+      "y": 1300.32,
+      "w": 950.4,
+      "h": 37.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@folio.example"
+       }
+      ],
+      "font": "lato",
+      "size": 25.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e8e8e8"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fashion-02": {
+    "id": "fashion-02",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1070,
+    "url": "/templates/assets/fashion-02.webp",
+    "name": "fashion-02"
+   }
+  },
+  "meta": {
+   "templateId": "ig4g-cover-style",
+   "locale": "en",
+   "tags": [
+    "topic:fashion",
+    "magazine cover",
+    "editorial",
+    "style issue",
+    "fashion week",
+    "topic:elegant",
+    "fashion",
+    "style",
+    "outfit",
+    "clothing",
+    "elegant",
+    "luxury",
+    "premium",
+    "instagram post",
+    "instagram",
+    "social media post",
+    "black and white",
+    "monochrome",
+    "serif",
+    "classic",
+    "portrait post 4:5",
+    "english"
+   ]
+  }
+ }
+}

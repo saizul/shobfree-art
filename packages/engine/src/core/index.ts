@@ -41,3 +41,4 @@ export {
   type CurveGlyph,
   type TextLike,
 } from './text/layout';
+export { parsePath, serializePath, mapPath, scalePathD, samplePath, distToPath, pathBounds, simplify, smoothPathD, type PSeg } from './pathd';

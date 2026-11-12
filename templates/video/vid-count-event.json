@@ -1,0 +1,529 @@
+{
+ "id": "vid-count-event",
+ "title": {
+  "en": "Event countdown reel",
+  "bn": "ইভেন্ট কাউন্টডাউন রিল"
+ },
+ "category": "video",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "video-vertical"
+ },
+ "tags": [
+  "countdown",
+  "event",
+  "music",
+  "animated",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "oswald",
+  "source-sans-3"
+ ],
+ "pages": 4,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-count-event",
+  "name": "Event countdown reel",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-vertical"
+  },
+  "pages": [
+   {
+    "id": "vid-count-event-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#7f1d1d"
+    },
+    "objects": [
+     {
+      "id": "vid-count-event-0",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 205.2,
+      "y": 625.2,
+      "w": 669.6,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M0 334.8a334.8 334.8 0 1 0 669.6 0a334.8 334.8 0 1 0 -669.6 0ZM17.3 334.8a317.5 317.5 0 1 1 635 0a317.5 317.5 0 1 1 -635 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "spin",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-event-1",
+      "type": "text",
+      "name": "Number",
+      "x": 86.4,
+      "y": 787.2,
+      "w": 907.2,
+      "h": 363.53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3"
+       }
+      ],
+      "font": "oswald",
+      "size": 356.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 350,
+        "delayMs": 50
+       }
+      }
+     },
+     {
+      "id": "vid-count-event-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 1327.2,
+      "w": 907.2,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Doors open in"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 100
+       }
+      }
+     }
+    ],
+    "name": "Count 3",
+    "durationMs": 1000
+   },
+   {
+    "id": "vid-count-event-p2",
+    "name": "Count 2",
+    "bg": {
+     "t": "solid",
+     "c": "#991b1b"
+    },
+    "objects": [
+     {
+      "id": "vid-count-event-3",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 205.2,
+      "y": 625.2,
+      "w": 669.6,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M0 334.8a334.8 334.8 0 1 0 669.6 0a334.8 334.8 0 1 0 -669.6 0ZM17.3 334.8a317.5 317.5 0 1 1 635 0a317.5 317.5 0 1 1 -635 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "spin",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-event-4",
+      "type": "text",
+      "name": "Number",
+      "x": 86.4,
+      "y": 787.2,
+      "w": 907.2,
+      "h": 363.53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "oswald",
+      "size": 356.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 350,
+        "delayMs": 50
+       }
+      }
+     },
+     {
+      "id": "vid-count-event-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 1327.2,
+      "w": 907.2,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Doors open in"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 100
+       }
+      }
+     }
+    ],
+    "durationMs": 1000,
+    "transition": {
+     "type": "zoom",
+     "ms": 250
+    }
+   },
+   {
+    "id": "vid-count-event-p3",
+    "name": "Count 1",
+    "bg": {
+     "t": "solid",
+     "c": "#7f1d1d"
+    },
+    "objects": [
+     {
+      "id": "vid-count-event-6",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 205.2,
+      "y": 625.2,
+      "w": 669.6,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M0 334.8a334.8 334.8 0 1 0 669.6 0a334.8 334.8 0 1 0 -669.6 0ZM17.3 334.8a317.5 317.5 0 1 1 635 0a317.5 317.5 0 1 1 -635 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "spin",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-event-7",
+      "type": "text",
+      "name": "Number",
+      "x": 86.4,
+      "y": 787.2,
+      "w": 907.2,
+      "h": 363.53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "oswald",
+      "size": 356.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 350,
+        "delayMs": 50
+       }
+      }
+     },
+     {
+      "id": "vid-count-event-8",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 1327.2,
+      "w": 907.2,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Doors open in"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 100
+       }
+      }
+     }
+    ],
+    "durationMs": 1000,
+    "transition": {
+     "type": "zoom",
+     "ms": 250
+    }
+   },
+   {
+    "id": "vid-count-event-p4",
+    "name": "Reveal",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fbbf24"
+      },
+      {
+       "o": 1,
+       "c": "#fde68a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vid-count-event-9",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 788.56,
+      "w": 907.2,
+      "h": 169.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Showtime!"
+       }
+      ],
+      "font": "oswald",
+      "size": 166.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 100
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1500,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-event-a",
+      "type": "text",
+      "name": "Subheading",
+      "x": 86.4,
+      "y": 1001.39,
+      "w": 907.2,
+      "h": 71.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Indie Night at The Warehouse"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 47.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vid-count-event-b",
+      "type": "text",
+      "name": "Date",
+      "x": 86.4,
+      "y": 1105.04,
+      "w": 907.2,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Friday · 8 PM"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "durationMs": 4000,
+    "transition": {
+     "type": "dissolve",
+     "ms": 400
+    }
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-count-event",
+   "locale": "en",
+   "tags": [
+    "countdown",
+    "event",
+    "music",
+    "animated",
+    "english"
+   ]
+  }
+ }
+}

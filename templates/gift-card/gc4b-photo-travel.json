@@ -1,0 +1,310 @@
+{
+ "id": "gc4b-photo-travel",
+ "title": {
+  "en": "Travel gift voucher",
+  "bn": "ট্রাভেল গিফট ভাউচার"
+ },
+ "category": "gift-card",
+ "size": {
+  "w": 1800,
+  "h": 1200,
+  "presetId": "postcard"
+ },
+ "tags": [
+  "topic:travel",
+  "gift card",
+  "gift",
+  "voucher",
+  "holiday"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond",
+  "great-vibes"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "gc4b-photo-travel",
+  "name": "Travel gift voucher",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1800,
+   "h": 1200,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "postcard"
+  },
+  "pages": [
+   {
+    "id": "gc4b-photo-travel-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "gc4b-photo-travel-0",
+      "type": "image",
+      "name": "Photo: beach",
+      "asset": "beach-07",
+      "x": 0,
+      "y": 0,
+      "w": 828,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 309,
+       "y": 0,
+       "w": 662,
+       "h": 960
+      }
+     },
+     {
+      "id": "gc4b-photo-travel-1",
+      "type": "shape",
+      "name": "Divider band",
+      "shape": "rect",
+      "x": 828,
+      "y": 0,
+      "w": 16.8,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "gc4b-photo-travel-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 912,
+      "y": 72,
+      "w": 816,
+      "h": 42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wayfarer Trips"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 33.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc4b-photo-travel-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 912,
+      "y": 130.8,
+      "w": 816,
+      "h": 102.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Go somewhere"
+       }
+      ],
+      "font": "great-vibes",
+      "size": 93.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc4b-photo-travel-4",
+      "type": "text",
+      "name": "Value",
+      "x": 912,
+      "y": 250.56,
+      "w": 816,
+      "h": 151.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$250"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 144,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc4b-photo-travel-5",
+      "type": "text",
+      "name": "Field label",
+      "x": 912,
+      "y": 418.56,
+      "w": 144,
+      "h": 39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "To"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 31.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc4b-photo-travel-6",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 1068,
+      "y": 455.16,
+      "w": 660,
+      "h": 3,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      }
+     },
+     {
+      "id": "gc4b-photo-travel-7",
+      "type": "text",
+      "name": "Field label",
+      "x": 912,
+      "y": 514.56,
+      "w": 144,
+      "h": 39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 31.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc4b-photo-travel-8",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 1068,
+      "y": 551.16,
+      "w": 660,
+      "h": 3,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      }
+     },
+     {
+      "id": "gc4b-photo-travel-9",
+      "type": "text",
+      "name": "Note",
+      "x": 912,
+      "y": 1098,
+      "w": 816,
+      "h": 45.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Use towards any trip. Valid two years."
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 32.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "beach-07": {
+    "id": "beach-07",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/beach-07.webp",
+    "name": "beach-07"
+   }
+  },
+  "meta": {
+   "templateId": "gc4b-photo-travel",
+   "locale": "en",
+   "tags": [
+    "topic:travel",
+    "gift card",
+    "gift",
+    "voucher",
+    "holiday"
+   ]
+  }
+ }
+}

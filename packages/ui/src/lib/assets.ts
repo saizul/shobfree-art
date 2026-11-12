@@ -107,3 +107,12 @@ function runKmeans(data: Uint8ClampedArray, k: number): Promise<string[]> {
   const id = ++wid;
   return new Promise((ok) => { waits.set(id, ok); worker!.postMessage({ id, data, k }, [data.buffer]); });
 }
+
+/** Best-known byte size of an asset (blob in memory, data URL, else a rough guess from its pixels). */
+export function assetSize(a: Asset | undefined): number {
+  if (!a) return 0;
+  const b = a.blobKey ? blobs.get(a.blobKey) : undefined;
+  if (b) return b.size;
+  if (a.dataUrl) return Math.round(a.dataUrl.length * 0.75);
+  return Math.round(a.w * a.h * 0.12);
+}

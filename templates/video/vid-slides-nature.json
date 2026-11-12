@@ -1,0 +1,532 @@
+{
+ "id": "vid-slides-nature",
+ "title": {
+  "en": "Nature photo slideshow",
+  "bn": "প্রকৃতির ছবির স্লাইডশো"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "slideshow",
+  "nature",
+  "animated",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 3,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-slides-nature",
+  "name": "Nature photo slideshow",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vid-slides-nature-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#11503f"
+    },
+    "objects": [
+     {
+      "id": "vid-slides-nature-0",
+      "type": "image",
+      "name": "Photo: tea",
+      "asset": "tea-06",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 0,
+       "w": 1600,
+       "h": 900
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 1200,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vid-slides-nature-1",
+      "type": "shape",
+      "name": "Caption scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 453.6,
+      "w": 1920,
+      "h": 626.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.42,
+         "c": "#000000b8"
+        },
+        {
+         "o": 1,
+         "c": "#000000db"
+        }
+       ]
+      }
+     },
+     {
+      "id": "vid-slides-nature-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 734.4,
+      "w": 1768.8,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Green Bangladesh"
+       }
+      ],
+      "font": "lato",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vid-slides-nature-3",
+      "type": "text",
+      "name": "Caption",
+      "x": 75.6,
+      "y": 799.2,
+      "w": 1768.8,
+      "h": 75.82,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rivers"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 70.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vid-slides-nature-4",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 976.32,
+      "w": 1768.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Green Lens Club"
+       }
+      ],
+      "font": "lato",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "name": "Slide 1",
+    "durationMs": 3500
+   },
+   {
+    "id": "vid-slides-nature-p2",
+    "name": "Slide 2",
+    "bg": {
+     "t": "solid",
+     "c": "#11503f"
+    },
+    "objects": [
+     {
+      "id": "vid-slides-nature-5",
+      "type": "image",
+      "name": "Photo: nature",
+      "asset": "nature-10",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 84,
+       "w": 1600,
+       "h": 900
+      },
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 1200,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vid-slides-nature-6",
+      "type": "shape",
+      "name": "Caption scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 453.6,
+      "w": 1920,
+      "h": 626.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.42,
+         "c": "#000000b8"
+        },
+        {
+         "o": 1,
+         "c": "#000000db"
+        }
+       ]
+      }
+     },
+     {
+      "id": "vid-slides-nature-7",
+      "type": "text",
+      "name": "Caption",
+      "x": 75.6,
+      "y": 799.2,
+      "w": 1768.8,
+      "h": 75.82,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tea gardens"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 70.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vid-slides-nature-8",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 976.32,
+      "w": 1768.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Green Lens Club"
+       }
+      ],
+      "font": "lato",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "durationMs": 3500,
+    "transition": {
+     "type": "slide",
+     "ms": 600
+    }
+   },
+   {
+    "id": "vid-slides-nature-p3",
+    "name": "Slide 3",
+    "bg": {
+     "t": "solid",
+     "c": "#11503f"
+    },
+    "objects": [
+     {
+      "id": "vid-slides-nature-9",
+      "type": "image",
+      "name": "Photo: bangladesh",
+      "asset": "bangladesh-04",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 0,
+       "w": 1280,
+       "h": 720
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 1200,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vid-slides-nature-a",
+      "type": "shape",
+      "name": "Caption scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 453.6,
+      "w": 1920,
+      "h": 626.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.42,
+         "c": "#000000b8"
+        },
+        {
+         "o": 1,
+         "c": "#000000db"
+        }
+       ]
+      }
+     },
+     {
+      "id": "vid-slides-nature-b",
+      "type": "text",
+      "name": "Caption",
+      "x": 75.6,
+      "y": 799.2,
+      "w": 1768.8,
+      "h": 75.82,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Forests"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 70.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vid-slides-nature-c",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 976.32,
+      "w": 1768.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Green Lens Club"
+       }
+      ],
+      "font": "lato",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "durationMs": 3500,
+    "transition": {
+     "type": "push",
+     "ms": 600
+    }
+   }
+  ],
+  "assets": {
+   "tea-06": {
+    "id": "tea-06",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 900,
+    "url": "/templates/assets/tea-06.webp",
+    "name": "tea-06"
+   },
+   "nature-10": {
+    "id": "nature-10",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/nature-10.webp",
+    "name": "nature-10"
+   },
+   "bangladesh-04": {
+    "id": "bangladesh-04",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 720,
+    "url": "/templates/assets/bangladesh-04.webp",
+    "name": "bangladesh-04"
+   }
+  },
+  "meta": {
+   "templateId": "vid-slides-nature",
+   "locale": "en",
+   "tags": [
+    "slideshow",
+    "nature",
+    "animated",
+    "english"
+   ]
+  }
+ }
+}

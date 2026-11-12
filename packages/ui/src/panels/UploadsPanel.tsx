@@ -1,6 +1,7 @@
 import { useRef, useState } from 'preact/hooks';
 import { addFiles, assetUrl, palettes, uploads } from '../lib/assets';
 import { addImage } from '../lib/actions';
+import { dragEnd, dragStart } from '../lib/dnd';
 import { t } from '../i18n';
 import { Icon } from '../components/Icon';
 import { Section, VGrid } from '../components/ui';
@@ -31,13 +32,15 @@ export default function UploadsPanel() {
       >
         <button type="button" class="sf-btn sf-btn--primary has-text sf-wide" onClick={() => input.current?.click()}><Icon name="uploads" />{t('up.button')}</button>
         <p class="sf-hint sf-center">{t('up.drop')}</p>
+        <p class="sf-hint sf-center">{t('dnd.tip')}</p>
       </div>
       <Section title={t('up.yours')}>
         {!list.length && <p class="sf-empty">{t('up.none')}</p>}
         {list.length > 0 && (
           <VGrid class="sf-upgrid" label={t('up.yours')} items={list} minCell={92} gap={8} keyOf={(a) => a.id}
             render={(a) => (
-              <button type="button" class="sf-upcell" aria-label={a.name ?? 'image'} onClick={() => addImage(a)} draggable>
+              <button type="button" class="sf-upcell" aria-label={a.name ?? 'image'} onClick={() => addImage(a)} draggable
+                onDragStart={(e) => dragStart(e as DragEvent, { kind: 'asset', asset: a })} onDragEnd={dragEnd} data-testid="upload-item">
                 <img src={assetUrl(a)} alt="" loading="lazy" decoding="async" />
               </button>
             )} />

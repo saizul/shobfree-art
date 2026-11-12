@@ -1,0 +1,307 @@
+{
+ "id": "bm4l-duo-books",
+ "title": {
+  "en": "Book club bookmark (duotone books)"
+ },
+ "category": "bookmark",
+ "size": {
+  "w": 600,
+  "h": 1800,
+  "presetId": "bookmark"
+ },
+ "tags": [
+  "book club",
+  "monthly read",
+  "reading group",
+  "topic:education",
+  "topic:bold",
+  "education",
+  "school",
+  "learning",
+  "students",
+  "bold",
+  "vibrant",
+  "colorful",
+  "bookmark",
+  "book mark",
+  "reading",
+  "printable bookmark",
+  "duotone",
+  "photo",
+  "two tone",
+  "color overlay",
+  "purple",
+  "lilac",
+  "pastel",
+  "serif",
+  "modern",
+  "2 x 6 in",
+  "english",
+  "template"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "archivo"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f3f0ff",
+  "#2e1065",
+  "#6d28d9",
+  "#f0abfc",
+  "#5b21b6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bm4l-duo-books",
+  "name": "Book club bookmark (duotone books)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 600,
+   "h": 1800,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "bookmark"
+  },
+  "pages": [
+   {
+    "id": "bm4l-duo-books-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f3f0ff"
+    },
+    "objects": [
+     {
+      "id": "bm4l-duo-books-0",
+      "type": "image",
+      "name": "Photo: books",
+      "asset": "books-11",
+      "x": 0,
+      "y": 0,
+      "w": 600,
+      "h": 936,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 415,
+       "y": 0,
+       "w": 769,
+       "h": 1200
+      },
+      "filters": {
+       "grayscale": true,
+       "contrast": 0.18
+      }
+     },
+     {
+      "id": "bm4l-duo-books-1",
+      "type": "shape",
+      "name": "Duotone shadows",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 600,
+      "h": 936,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "blend": "screen"
+     },
+     {
+      "id": "bm4l-duo-books-2",
+      "type": "shape",
+      "name": "Duotone highlights",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 600,
+      "h": 936,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe9ff"
+      },
+      "blend": "multiply"
+     },
+     {
+      "id": "bm4l-duo-books-3",
+      "type": "shape",
+      "name": "Curve",
+      "shape": "path",
+      "x": 0,
+      "y": 888,
+      "w": 600,
+      "h": 96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f3f0ff"
+      },
+      "d": "M0 48Q300 -24 600 48V96H0Z"
+     },
+     {
+      "id": "bm4l-duo-books-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 60,
+      "y": 1197.6,
+      "w": 480,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book club · March"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm4l-duo-books-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 60,
+      "y": 1252.2,
+      "w": 480,
+      "h": 136.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Salt Year"
+       }
+      ],
+      "font": "archivo",
+      "size": 72,
+      "weight": 900,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm4l-duo-books-6",
+      "type": "text",
+      "name": "Subheading",
+      "x": 60,
+      "y": 1401,
+      "w": 480,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "We meet 27 March, 7 PM"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm4l-duo-books-7",
+      "type": "text",
+      "name": "Brand",
+      "x": 60,
+      "y": 1467.6,
+      "w": 480,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pages & Co."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "books-11": {
+    "id": "books-11",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/books-11.webp",
+    "name": "books-11"
+   }
+  },
+  "meta": {
+   "templateId": "bm4l-duo-books",
+   "locale": "en",
+   "tags": [
+    "book club",
+    "monthly read",
+    "reading group",
+    "topic:education",
+    "topic:bold",
+    "education",
+    "school",
+    "learning",
+    "students",
+    "bold",
+    "vibrant",
+    "colorful",
+    "bookmark",
+    "book mark",
+    "reading",
+    "printable bookmark",
+    "duotone",
+    "photo",
+    "two tone",
+    "color overlay",
+    "purple",
+    "lilac",
+    "pastel",
+    "serif",
+    "modern",
+    "2 x 6 in",
+    "english",
+    "template"
+   ]
+  }
+ }
+}

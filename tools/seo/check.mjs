@@ -12,7 +12,9 @@ const dist = resolve(args.find((a) => !a.startsWith('--')) ?? join(here, '../../
 const asJson = args.includes('--json');
 
 /** Routes owned by other work packages that may legitimately not exist yet (reported as warnings). */
-const PENDING_ROUTES = ['/bn/editor/'];
+const PENDING_ROUTES = [];
+/** Home page JS budget (WP15: <= 30 KB gz). */
+const HOME_JS_GZ = 30 * 1024;
 
 export function check(distDir) {
   const errors = [];
@@ -47,27 +49,33 @@ export function check(distDir) {
     if (seenDesc.has(p.description)) err(p.path, `duplicate description with ${seenDesc.get(p.description)}`);
     else seenDesc.set(p.description, p.path);
     if (p.canonical !== `${SITE}${p.path}`) err(p.path, `canonical "${p.canonical}" should be ${SITE}${p.path}`);
-    for (const l of ['en', 'bn', 'x-default']) if (!p.hreflang[l]) err(p.path, `missing hreflang ${l}`);
-    // reciprocal: the alternate page exists and points back at this page
-    for (const l of ['en', 'bn']) {
-      const href = p.hreflang[l];
-      if (!href) continue;
-      const altPath = href.replace(SITE, '');
-      const alt = byPath.get(altPath);
-      if (!alt) { err(p.path, `hreflang ${l} target ${altPath} not built`); continue; }
-      const back = alt.hreflang[p.lang === 'bn' ? 'bn' : 'en'];
-      if (back !== `${SITE}${p.path}`) err(p.path, `hreflang ${l} -> ${altPath} is not reciprocal`);
-      if (alt.lang !== l) err(altPath, `lang="${alt.lang}" but listed as hreflang ${l}`);
-    }
+    // English-only site (WP15): no hreflang alternates, every indexable page is lang="en"
+    if (Object.keys(p.hreflang).length) err(p.path, 'hreflang alternates found (site is English-only)');
+    if (p.lang !== 'en') err(p.path, `lang="${p.lang}" (site is English-only)`);
+    if (p.path.startsWith('/bn/')) err(p.path, 'indexable /bn/ page (must be a noindex redirect)');
     if (!p.ogImage) err(p.path, 'missing og:image');
     else if (!resolves(distDir, p.ogImage.replace(SITE, ''))) err(p.path, `og:image file missing: ${p.ogImage} (run tools/seo/og.mjs)`);
     if (p.jsonld.length === 0) err(p.path, 'no JSON-LD');
   }
   for (const p of pages) for (const e of validJsonLd(p.jsonld)) err(p.path, e);
 
+  // 1a. Former /bn/ URLs: noindex redirect pages to the English URL; template preview pages are noindex,follow
+  for (const p of pages.filter((x) => x.path.startsWith('/bn/') && !isEditor(x.path))) {
+    const to = p.path.slice(3);
+    if (!(p.robots ?? '').includes('noindex')) err(p.path, '/bn/ redirect page must be noindex');
+    if (p.canonical !== `${SITE}${to}`) err(p.path, `/bn/ redirect canonical should be ${SITE}${to}`);
+    if (p.refresh !== to) err(p.path, `/bn/ redirect meta refresh should point to ${to} (got ${p.refresh})`);
+    if (!byPath.has(to)) err(p.path, `/bn/ redirect target ${to} not built`);
+  }
+  for (const p of pages.filter((x) => x.path.startsWith('/templates/t/'))) {
+    if (p.robots !== 'noindex,follow') err(p.path, 'template preview page must be noindex,follow');
+    if (p.h1s.length !== 1) err(p.path, `expected exactly one <h1>, found ${p.h1s.length}`);
+    if (!/\/editor\/\?template=/.test(p.html)) err(p.path, 'no "Edit this template" editor link');
+  }
+
   // 1b. Templates gallery pagination: 30 cards per page (last page 1..30), reciprocal rel=prev/next
   const PER_PAGE = 30;
-  const gallery = pages.filter((p) => /^\/(bn\/)?templates\//.test(p.path));
+  const gallery = pages.filter((p) => /^\/templates\//.test(p.path) && !/^\/templates\/(t|search)\//.test(p.path));
   for (const p of gallery) {
     if (p.cards === 0) { err(p.path, 'gallery page without template cards'); continue; }
     if (p.next ? p.cards !== PER_PAGE : p.cards > PER_PAGE) err(p.path, `gallery page has ${p.cards} cards (expected ${p.next ? PER_PAGE : `1-${PER_PAGE}`})`);
@@ -124,6 +132,7 @@ export function check(distDir) {
         if (!pg) errors.push(`sitemap URL not in dist: ${u}`);
         else if ((pg.robots ?? '').includes('noindex')) errors.push(`sitemap lists noindex page ${path}`);
         if (isEditor(path)) errors.push(`editor route in sitemap: ${path}`);
+        if (path.startsWith('/bn/')) errors.push(`/bn/ URL in sitemap: ${path}`);
       }
     }
     for (const p of indexable) if (!sitemapPaths.has(p.path)) warnings.push(`${p.path} indexable but not in any sitemap`);
@@ -146,15 +155,24 @@ export function check(distDir) {
     const all = new Set();
     for (const s of local) jsClosure(distDir, s, all);
     const total = [...all].reduce((a, s) => a + jsGz(s), 0);
-    const limit = isEditor(p.path) ? LIMITS.editorJsGz : LIMITS.landingJsGz;
+    const limit = isEditor(p.path) ? LIMITS.editorJsGz : p.path === '/' ? HOME_JS_GZ : LIMITS.landingJsGz;
     budgets.push({ path: p.path, jsGz: total, htmlGz: gz(Buffer.from(p.html)) });
     if (total > limit) err(p.path, `JS ${Math.round(total / 1024)} KB gz > ${limit / 1024} KB budget`);
+  }
+
+  // 4b. Search index budget (must scale to ~5,000 templates: <= 150 KB gz)
+  const sidx = join(distDir, 'site-data/templates.json');
+  if (existsSync(sidx)) {
+    const size = gz(readFileSync(sidx));
+    budgets.push({ path: '/site-data/templates.json', jsGz: 0, htmlGz: size });
+    if (size > 150 * 1024) errors.push(`search index ${Math.round(size / 1024)} KB gz > 150 KB`);
   }
 
   // 5. No local paths or private data leaked into the output
   for (const f of walk(distDir).filter((f) => /\.(html|js|css|json|xml|txt|webmanifest|svg)$/.test(f))) {
     const s = readFileSync(f, 'utf8');
-    if (/\/Users\/|\/home\/[a-z]/.test(s)) errors.push(`local filesystem path leaked in ${f.replace(distDir, '')}`);
+    // /home/web_user is the Emscripten virtual HOME inside onnxruntime-web / harfbuzz wasm glue, not a leak
+    if (/\/Users\/|\/home\/(?!web_user\b)[a-z]/.test(s)) errors.push(`local filesystem path leaked in ${f.replace(distDir, '')}`);
   }
 
   return { errors, warnings, galleryPages: gallery.length, pages: pages.map((p) => p.path), indexable: indexable.length, sitemapUrls: sitemapPaths.size, budgets };

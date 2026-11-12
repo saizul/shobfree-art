@@ -36,3 +36,15 @@ export type { ExportOptions, ImportOptions } from './project';
 export { getPrefs, setPrefs, pushRecent, getRecents, clearRecents, DEFAULT_PREFS, MAX_RECENTS } from './prefs';
 export type { Prefs, RecentKind } from './prefs';
 export { blobToDataUrl, dataUrlToBlob } from './blob';
+export {
+  encodeShare,
+  decodeShare,
+  packDoc,
+  shareHash,
+  parseShareHash,
+  toBase64Url,
+  fromBase64Url,
+  SHARE_MAX_BYTES,
+  SHARE_IMAGE_STEPS,
+} from './share';
+export type { EncodeShareOptions, EncodedShare, ShareMode } from './share';

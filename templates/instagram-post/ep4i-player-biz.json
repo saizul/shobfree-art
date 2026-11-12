@@ -1,0 +1,411 @@
+{
+ "id": "ep4i-player-biz",
+ "title": {
+  "en": "Business podcast player card"
+ },
+ "category": "instagram-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "instagram post",
+  "instagram",
+  "social media post",
+  "podcast episode",
+  "episode card",
+  "new episode",
+  "podcast promo",
+  "topic:business",
+  "topic:marketing",
+  "now playing",
+  "business podcast",
+  "small business",
+  "teal",
+  "grey",
+  "professional",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ep4i-player-biz",
+  "name": "Business podcast player card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ep4i-player-biz-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0f766e"
+      },
+      {
+       "o": 1,
+       "c": "#155b5b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ep4i-player-biz-0",
+      "type": "shape",
+      "name": "Player card",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 928.8,
+      "h": 928.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f5f9"
+      },
+      "radius": 43.2,
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 15.12,
+       "blur": 54
+      }
+     },
+     {
+      "id": "ep4i-player-biz-1",
+      "type": "shape",
+      "name": "Cover tile",
+      "shape": "rect",
+      "x": 129.6,
+      "y": 129.6,
+      "w": 352.94,
+      "h": 352.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "radius": 25.92
+     },
+     {
+      "id": "ep4i-player-biz-2",
+      "type": "shape",
+      "name": "Cover waveform",
+      "shape": "path",
+      "x": 182.54,
+      "y": 235.48,
+      "w": 247.06,
+      "h": 141.18,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "d": "M5.2 42.4H5.2Q10.4 42.4 10.4 47.6V93.6Q10.4 98.8 5.2 98.8H5.2Q0 98.8 0 93.6V47.6Q0 42.4 5.2 42.4ZM22.8 45.9H22.8Q28 45.9 28 51.1V90Q28 95.2 22.8 95.2H22.8Q17.6 95.2 17.6 90V51.1Q17.6 45.9 22.8 45.9ZM40.5 48.3H40.5Q45.7 48.3 45.7 53.5V87.7Q45.7 92.8 40.5 92.8H40.5Q35.3 92.8 35.3 87.7V53.5Q35.3 48.3 40.5 48.3ZM58.1 24.8H58.1Q63.3 24.8 63.3 30V111.1Q63.3 116.3 58.1 116.3H58.1Q52.9 116.3 52.9 111.1V30Q52.9 24.8 58.1 24.8ZM75.8 41.5H75.8Q81 41.5 81 46.6V94.5Q81 99.7 75.8 99.7H75.8Q70.6 99.7 70.6 94.5V46.6Q70.6 41.5 75.8 41.5ZM93.4 37.4H93.4Q98.6 37.4 98.6 42.5V98.6Q98.6 103.8 93.4 103.8H93.4Q88.2 103.8 88.2 98.6V42.5Q88.2 37.4 93.4 37.4ZM111.1 23.2H111.1Q116.3 23.2 116.3 28.4V112.8Q116.3 118 111.1 118H111.1Q105.9 118 105.9 112.8V28.4Q105.9 23.2 111.1 23.2ZM128.7 32.4H128.7Q133.9 32.4 133.9 37.5V103.6Q133.9 108.8 128.7 108.8H128.7Q123.5 108.8 123.5 103.6V37.5Q123.5 32.4 128.7 32.4ZM146.4 39.4H146.4Q151.6 39.4 151.6 44.6V96.6Q151.6 101.8 146.4 101.8H146.4Q141.2 101.8 141.2 96.6V44.6Q141.2 39.4 146.4 39.4ZM164 23.7H164Q169.2 23.7 169.2 28.9V112.3Q169.2 117.5 164 117.5H164Q158.8 117.5 158.8 112.3V28.9Q158.8 23.7 164 23.7ZM181.7 48.8H181.7Q186.9 48.8 186.9 54V87.2Q186.9 92.4 181.7 92.4H181.7Q176.5 92.4 176.5 87.2V54Q176.5 48.8 181.7 48.8ZM199.3 31.8H199.3Q204.5 31.8 204.5 37V104.2Q204.5 109.4 199.3 109.4H199.3Q194.1 109.4 194.1 104.2V37Q194.1 31.8 199.3 31.8ZM217 37.8H217Q222.1 37.8 222.1 43V98.1Q222.1 103.3 217 103.3H217Q211.8 103.3 211.8 98.1V43Q211.8 37.8 217 37.8ZM234.6 49.4H234.6Q239.8 49.4 239.8 54.6V86.5Q239.8 91.7 234.6 91.7H234.6Q229.4 91.7 229.4 86.5V54.6Q229.4 49.4 234.6 49.4Z"
+     },
+     {
+      "id": "ep4i-player-biz-3",
+      "type": "text",
+      "name": "Show name",
+      "x": 525.74,
+      "y": 186.52,
+      "w": 424.66,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Main Street Talks"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-biz-4",
+      "type": "text",
+      "name": "Episode",
+      "x": 525.74,
+      "y": 241.63,
+      "w": 424.66,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Episode 48"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-biz-5",
+      "type": "text",
+      "name": "Episode title",
+      "x": 525.74,
+      "y": 303.19,
+      "w": 424.66,
+      "h": 122.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pricing without panic"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 58.3,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-biz-6",
+      "type": "shape",
+      "name": "Scrubber track",
+      "shape": "rect",
+      "x": 129.6,
+      "y": 558.14,
+      "w": 820.8,
+      "h": 12.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f293726"
+      },
+      "radius": 6.48
+     },
+     {
+      "id": "ep4i-player-biz-7",
+      "type": "shape",
+      "name": "Scrubber progress",
+      "shape": "rect",
+      "x": 129.6,
+      "y": 558.14,
+      "w": 262.66,
+      "h": 12.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "radius": 6.48
+     },
+     {
+      "id": "ep4i-player-biz-8",
+      "type": "shape",
+      "name": "Scrubber knob",
+      "shape": "ellipse",
+      "x": 372.82,
+      "y": 545.18,
+      "w": 38.88,
+      "h": 38.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "ep4i-player-biz-9",
+      "type": "text",
+      "name": "Elapsed",
+      "x": 129.6,
+      "y": 590.54,
+      "w": 246.24,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "09:30"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-biz-a",
+      "type": "text",
+      "name": "Remaining",
+      "x": 704.16,
+      "y": 590.54,
+      "w": 246.24,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "-33:45"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-biz-b",
+      "type": "shape",
+      "name": "Play button",
+      "shape": "ellipse",
+      "x": 464.4,
+      "y": 655.34,
+      "w": 151.2,
+      "h": 151.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      }
+     },
+     {
+      "id": "ep4i-player-biz-c",
+      "type": "shape",
+      "name": "Play icon",
+      "shape": "path",
+      "x": 515.81,
+      "y": 696.92,
+      "w": 68.04,
+      "h": 68.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f5f9"
+      },
+      "d": "M12.2 0L68 34L12.2 68Z"
+     },
+     {
+      "id": "ep4i-player-biz-d",
+      "type": "icon",
+      "name": "Back",
+      "icon": "ph:skip-back-fill",
+      "x": 298.08,
+      "y": 702.86,
+      "w": 56.16,
+      "h": 56.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      }
+     },
+     {
+      "id": "ep4i-player-biz-e",
+      "type": "icon",
+      "name": "Forward",
+      "icon": "ph:skip-forward-fill",
+      "x": 725.76,
+      "y": 702.86,
+      "w": 56.16,
+      "h": 56.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ep4i-player-biz",
+   "locale": "en",
+   "tags": [
+    "instagram post",
+    "instagram",
+    "social media post",
+    "podcast episode",
+    "episode card",
+    "new episode",
+    "podcast promo",
+    "topic:business",
+    "topic:marketing",
+    "now playing",
+    "business podcast",
+    "small business",
+    "teal",
+    "grey",
+    "professional",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

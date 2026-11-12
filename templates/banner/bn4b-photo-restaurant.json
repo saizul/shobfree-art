@@ -1,0 +1,300 @@
+{
+ "id": "bn4b-photo-restaurant",
+ "title": {
+  "en": "Restaurant web banner",
+  "bn": "রেস্টুরেন্ট ওয়েব ব্যানার"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "topic:food",
+  "banner",
+  "restaurant",
+  "web"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn4b-photo-restaurant",
+  "name": "Restaurant web banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bn4b-photo-restaurant-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b3b2e"
+    },
+    "objects": [
+     {
+      "id": "bn4b-photo-restaurant-0",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-01",
+      "x": 600,
+      "y": 0,
+      "w": 600,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 181,
+       "y": 0,
+       "w": 917,
+       "h": 960
+      }
+     },
+     {
+      "id": "bn4b-photo-restaurant-1",
+      "type": "shape",
+      "name": "Diagonal edge",
+      "shape": "path",
+      "x": 599,
+      "y": 0,
+      "w": 100.48,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "d": "M0 0L100.5 0L0 628Z"
+     },
+     {
+      "id": "bn4b-photo-restaurant-2",
+      "type": "shape",
+      "name": "Accent stripe",
+      "shape": "path",
+      "x": 600,
+      "y": 0,
+      "w": 125.6,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "d": "M100.5 0L125.6 0L25.1 628L0 628Z"
+     },
+     {
+      "id": "bn4b-photo-restaurant-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 61.36,
+      "y": 37.68,
+      "w": 158,
+      "h": 24.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saffron Table"
+       }
+      ],
+      "font": "lato",
+      "size": 16.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-photo-restaurant-4",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 37.68,
+      "y": 42.56,
+      "w": 14.7,
+      "h": 14.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "bn4b-photo-restaurant-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 37.68,
+      "y": 200.21,
+      "w": 537.2,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book a table"
+       }
+      ],
+      "font": "lato",
+      "size": 17.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-photo-restaurant-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 37.68,
+      "y": 239.17,
+      "w": 537.2,
+      "h": 122.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dinner worth dressing up for"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 56.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-photo-restaurant-7",
+      "type": "text",
+      "name": "Subheading",
+      "x": 37.68,
+      "y": 373.77,
+      "w": 537.2,
+      "h": 32.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Seasonal tasting menu, Thursday to Sunday"
+       }
+      ],
+      "font": "lato",
+      "size": 21.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-photo-restaurant-9",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 37.68,
+      "y": 418.43,
+      "w": 197.91,
+      "h": 47.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "radius": 23.52
+     },
+     {
+      "id": "bn4b-photo-restaurant-8",
+      "type": "text",
+      "name": "Call to action",
+      "x": 54.635999999999996,
+      "y": 427.85,
+      "w": 164,
+      "h": 28.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Reserve now"
+       }
+      ],
+      "font": "lato",
+      "size": 18.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-01": {
+    "id": "food-01",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/food-01.webp",
+    "name": "food-01"
+   }
+  },
+  "meta": {
+   "templateId": "bn4b-photo-restaurant",
+   "locale": "en",
+   "tags": [
+    "topic:food",
+    "banner",
+    "restaurant",
+    "web"
+   ]
+  }
+ }
+}

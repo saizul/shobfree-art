@@ -1,0 +1,355 @@
+{
+ "id": "fb4b-countdown-watch",
+ "title": {
+  "en": "Watch launch countdown post",
+  "bn": "ঘড়ি লঞ্চ কাউন্টডাউন পোস্ট"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "fb-portrait"
+ },
+ "tags": [
+  "topic:ecommerce",
+  "launch",
+  "countdown",
+  "accessories",
+  "topic:elegant"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cinzel",
+  "eb-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb4b-countdown-watch",
+  "name": "Watch launch countdown post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-portrait"
+  },
+  "pages": [
+   {
+    "id": "fb4b-countdown-watch-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1e1b4b"
+    },
+    "objects": [
+     {
+      "id": "fb4b-countdown-watch-0",
+      "type": "image",
+      "name": "Photo: fashion",
+      "asset": "fashion-01",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 607.5,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 166,
+       "w": 1280,
+       "h": 720
+      }
+     },
+     {
+      "id": "fb4b-countdown-watch-j",
+      "type": "shape",
+      "name": "Count ring",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 716.85,
+      "w": 270,
+      "h": 270,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#fbbf24",
+       "w": 13.5
+      }
+     },
+     {
+      "id": "fb4b-countdown-watch-k",
+      "type": "shape",
+      "name": "Count arc",
+      "shape": "path",
+      "x": 64.8,
+      "y": 716.85,
+      "w": 270,
+      "h": 270,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M135 0A135 135 0 1 1 6.6 176.7L19.4 172.5A121.5 121.5 0 1 0 135 13.5Z"
+     },
+     {
+      "id": "fb4b-countdown-watch-l",
+      "type": "text",
+      "name": "Days",
+      "x": 64.8,
+      "y": 770.85,
+      "w": 270,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7"
+       }
+      ],
+      "font": "cinzel",
+      "size": 129.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-watch-m",
+      "type": "text",
+      "name": "Days label",
+      "x": 367.2,
+      "y": 831.67,
+      "w": 648,
+      "h": 40.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "days left"
+       }
+      ],
+      "font": "cinzel",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-watch-n",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 661.5,
+      "w": 950.4,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Meridian collection"
+       }
+      ],
+      "font": "cinzel",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-watch-o",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 1015.48,
+      "w": 950.4,
+      "h": 67.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Time, reimagined"
+       }
+      ],
+      "font": "cinzel",
+      "size": 61.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-watch-p",
+      "type": "text",
+      "name": "Date",
+      "x": 64.8,
+      "y": 1102.13,
+      "w": 950.4,
+      "h": 45.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Unveiling 1 December, 7 PM"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 31.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-watch-r",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1180.21,
+      "w": 387.6,
+      "h": 60.75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 30.375
+     },
+     {
+      "id": "fb4b-countdown-watch-q",
+      "type": "text",
+      "name": "Call to action",
+      "x": 89.10000000000001,
+      "y": 1193.71,
+      "w": 339,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Join the waitlist"
+       }
+      ],
+      "font": "cinzel",
+      "size": 27,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-watch-s",
+      "type": "text",
+      "name": "Brand",
+      "x": 102.38,
+      "y": 1274.4,
+      "w": 340,
+      "h": 32.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Halden Watch Co."
+       }
+      ],
+      "font": "cinzel",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-countdown-watch-t",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 1278.93,
+      "w": 23.33,
+      "h": 23.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fashion-01": {
+    "id": "fashion-01",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1051,
+    "url": "/templates/assets/fashion-01.webp",
+    "name": "fashion-01"
+   }
+  },
+  "meta": {
+   "templateId": "fb4b-countdown-watch",
+   "locale": "en",
+   "tags": [
+    "topic:ecommerce",
+    "launch",
+    "countdown",
+    "accessories",
+    "topic:elegant"
+   ]
+  }
+ }
+}

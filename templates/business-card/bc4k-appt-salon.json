@@ -1,0 +1,386 @@
+{
+ "id": "bc4k-appt-salon",
+ "title": {
+  "en": "Salon appointment card"
+ },
+ "category": "business-card",
+ "size": {
+  "w": 1004,
+  "h": 650,
+  "presetId": "business-card-eu"
+ },
+ "tags": [
+  "business card",
+  "visiting card",
+  "print card",
+  "local business",
+  "small business",
+  "topic:beauty",
+  "salon",
+  "hair salon",
+  "appointment card",
+  "stylist",
+  "pink",
+  "rose",
+  "soft",
+  "elegant serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "playfair-display",
+  "lato"
+ ],
+ "pages": 2,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bc4k-appt-salon",
+  "name": "Salon appointment card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1004,
+   "h": 650,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "business-card-eu"
+  },
+  "pages": [
+   {
+    "id": "bc4k-appt-salon-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#9e4f5c"
+    },
+    "objects": [
+     {
+      "id": "bc4k-appt-salon-0",
+      "type": "icon",
+      "name": "Mark icon",
+      "icon": "lucide:scissors",
+      "x": 58.5,
+      "y": 58.5,
+      "w": 135.2,
+      "h": 135.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e8c4b8"
+      }
+     },
+     {
+      "id": "bc4k-appt-salon-1",
+      "type": "text",
+      "name": "Brand",
+      "x": 58.5,
+      "y": 425.62,
+      "w": 702.8,
+      "h": 98.28,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ivy Hair Studio"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 91,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-salon-2",
+      "type": "text",
+      "name": "Tagline",
+      "x": 58.5,
+      "y": 536.9,
+      "w": 702.8,
+      "h": 54.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cut · colour · care"
+       }
+      ],
+      "font": "lato",
+      "size": 36.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-salon-3",
+      "type": "shape",
+      "name": "Deco ring",
+      "shape": "path",
+      "x": 744,
+      "y": -65,
+      "w": 325,
+      "h": 325,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e8c4b899"
+      },
+      "d": "M0 162.5a162.5 162.5 0 1 0 325 0a162.5 162.5 0 1 0 -325 0ZM9.1 162.5a153.4 153.4 0 1 1 306.8 0a153.4 153.4 0 1 1 -306.8 0Z"
+     }
+    ]
+   },
+   {
+    "id": "bc4k-appt-salon-p2",
+    "name": "Back",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "bc4k-appt-salon-4",
+      "type": "shape",
+      "name": "Edge band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 19.5,
+      "h": 650,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "bc4k-appt-salon-5",
+      "type": "text",
+      "name": "Title",
+      "x": 52,
+      "y": 39,
+      "w": 900,
+      "h": 58.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Your next appointment"
+       }
+      ],
+      "font": "lato",
+      "size": 39,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-salon-6",
+      "type": "text",
+      "name": "Field label",
+      "x": 52,
+      "y": 156,
+      "w": 195,
+      "h": 54.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "lato",
+      "size": 36.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-salon-7",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 247,
+      "y": 207.35,
+      "w": 705,
+      "h": 3.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      }
+     },
+     {
+      "id": "bc4k-appt-salon-8",
+      "type": "text",
+      "name": "Field label",
+      "x": 52,
+      "y": 266.5,
+      "w": 195,
+      "h": 54.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Time"
+       }
+      ],
+      "font": "lato",
+      "size": 36.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-salon-9",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 247,
+      "y": 317.85,
+      "w": 705,
+      "h": 3.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      }
+     },
+     {
+      "id": "bc4k-appt-salon-a",
+      "type": "text",
+      "name": "Field label",
+      "x": 52,
+      "y": 377,
+      "w": 195,
+      "h": 54.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "With"
+       }
+      ],
+      "font": "lato",
+      "size": 36.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-salon-b",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 247,
+      "y": 428.35,
+      "w": 705,
+      "h": 3.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      }
+     },
+     {
+      "id": "bc4k-appt-salon-c",
+      "type": "text",
+      "name": "Note",
+      "x": 52,
+      "y": 572,
+      "w": 900,
+      "h": 50.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0107  ·  Running late? Call us"
+       }
+      ],
+      "font": "lato",
+      "size": 33.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "bc4k-appt-salon",
+   "locale": "en",
+   "tags": [
+    "business card",
+    "visiting card",
+    "print card",
+    "local business",
+    "small business",
+    "topic:beauty",
+    "salon",
+    "hair salon",
+    "appointment card",
+    "stylist",
+    "pink",
+    "rose",
+    "soft",
+    "elegant serif",
+    "english"
+   ]
+  }
+ }
+}

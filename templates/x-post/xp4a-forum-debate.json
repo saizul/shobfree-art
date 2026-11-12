@@ -1,0 +1,632 @@
+{
+ "id": "xp4a-forum-debate",
+ "title": {
+  "en": "Debate night X post",
+  "bn": "বিতর্কের রাতের এক্স পোস্ট"
+ },
+ "category": "x-post",
+ "size": {
+  "w": 1600,
+  "h": 900,
+  "presetId": "x-post"
+ },
+ "tags": [
+  "topic:politics",
+  "civic",
+  "election",
+  "english",
+  "debate"
+ ],
+ "locale": "en",
+ "fonts": [
+  "oswald",
+  "source-sans-3"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "xp4a-forum-debate",
+  "name": "Debate night X post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1600,
+   "h": 900,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post"
+  },
+  "pages": [
+   {
+    "id": "xp4a-forum-debate-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "xp4a-forum-debate-0",
+      "type": "shape",
+      "name": "Stage",
+      "shape": "rect",
+      "x": 800,
+      "y": 0,
+      "w": 800,
+      "h": 900,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#f1f5f9"
+        },
+        {
+         "o": 1,
+         "c": "#ffffff"
+        }
+       ]
+      }
+     },
+     {
+      "id": "xp4a-forum-debate-1",
+      "type": "shape",
+      "name": "Spotlight",
+      "shape": "path",
+      "x": 880,
+      "y": 0,
+      "w": 320,
+      "h": 900,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#cbd5e180"
+        },
+        {
+         "o": 1,
+         "c": "#cbd5e100"
+        }
+       ]
+      },
+      "d": "M128 0L192 0L320 900L0 900Z"
+     },
+     {
+      "id": "xp4a-forum-debate-2",
+      "type": "shape",
+      "name": "Microphone",
+      "shape": "path",
+      "x": 1028.48,
+      "y": 594,
+      "w": 42.24,
+      "h": 92.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "d": "M21.1 0L23.3 0.3L25.3 1.1L27.1 2.5L28.4 4.2L29.3 6.3L29.6 8.4L29.6 30.3L29.3 32.4L28.4 34.5L27.1 36.2L25.3 37.6L23.3 38.4L21.1 38.7L21.1 38.7L18.9 38.4L16.9 37.6L15.1 36.2L13.8 34.5L13 32.4L12.7 30.3L12.7 8.4L13 6.3L13.8 4.2L15.1 2.5L16.9 1.1L18.9 0.3L21.1 0ZM23 36.9L23 64.5L19.2 64.5L19.2 36.9ZM23 64.2L28.1 91.8L24.3 92.5L19.3 64.9ZM23 36.9L22.8 37.7L22.3 38.4L21.5 38.7L20.7 38.7L19.9 38.4L19.4 37.7L19.2 36.9L19.4 36L19.9 35.4L20.7 35L21.5 35L22.3 35.4L22.8 36ZM23 64.5L22.8 65.3L22.3 66L21.5 66.4L20.7 66.4L19.9 66L19.4 65.3L19.2 64.5L19.4 63.7L19.9 63L20.7 62.7L21.5 62.7L22.3 63L22.8 63.7ZM28.1 92.2L27.9 93L27.4 93.6L26.6 94L25.8 94L25 93.6L24.5 93L24.3 92.2L24.5 91.3L25 90.7L25.8 90.3L26.6 90.3L27.4 90.7L27.9 91.3Z"
+     },
+     {
+      "id": "xp4a-forum-debate-3",
+      "type": "shape",
+      "name": "Lectern",
+      "shape": "path",
+      "x": 944,
+      "y": 670.8,
+      "w": 192,
+      "h": 211.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#136360"
+      },
+      "d": "M11.5 21.1L180.5 21.1L161.3 211.2L30.7 211.2Z"
+     },
+     {
+      "id": "xp4a-forum-debate-4",
+      "type": "shape",
+      "name": "Lectern top",
+      "shape": "path",
+      "x": 944,
+      "y": 670.8,
+      "w": 192,
+      "h": 211.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#579f9a"
+      },
+      "d": "M185.7 0L187.3 0.2L188.8 0.8L190.1 1.9L191.2 3.2L191.8 4.7L192 6.3L192 14.8L191.8 16.4L191.2 18L190.1 19.3L188.8 20.3L187.3 20.9L185.7 21.1L6.3 21.1L4.7 20.9L3.2 20.3L1.9 19.3L0.8 18L0.2 16.4L0 14.8L0 6.3L0.2 4.7L0.8 3.2L1.9 1.9L3.2 0.8L4.7 0.2L6.3 0Z"
+     },
+     {
+      "id": "xp4a-forum-debate-5",
+      "type": "text",
+      "name": "Lectern letter",
+      "x": 944,
+      "y": 756.82,
+      "w": 192,
+      "h": 60.28,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "oswald",
+      "size": 59.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-forum-debate-6",
+      "type": "shape",
+      "name": "Spotlight",
+      "shape": "path",
+      "x": 1200,
+      "y": 0,
+      "w": 320,
+      "h": 900,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#cbd5e180"
+        },
+        {
+         "o": 1,
+         "c": "#cbd5e100"
+        }
+       ]
+      },
+      "d": "M128 0L192 0L320 900L0 900Z"
+     },
+     {
+      "id": "xp4a-forum-debate-7",
+      "type": "shape",
+      "name": "Microphone",
+      "shape": "path",
+      "x": 1348.48,
+      "y": 594,
+      "w": 42.24,
+      "h": 92.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "d": "M21.1 0L23.3 0.3L25.3 1.1L27.1 2.5L28.4 4.2L29.3 6.3L29.6 8.4L29.6 30.3L29.3 32.4L28.4 34.5L27.1 36.2L25.3 37.6L23.3 38.4L21.1 38.7L21.1 38.7L18.9 38.4L16.9 37.6L15.1 36.2L13.8 34.5L13 32.4L12.7 30.3L12.7 8.4L13 6.3L13.8 4.2L15.1 2.5L16.9 1.1L18.9 0.3L21.1 0ZM23 36.9L23 64.5L19.2 64.5L19.2 36.9ZM23 64.2L28.1 91.8L24.3 92.5L19.3 64.9ZM23 36.9L22.8 37.7L22.3 38.4L21.5 38.7L20.7 38.7L19.9 38.4L19.4 37.7L19.2 36.9L19.4 36L19.9 35.4L20.7 35L21.5 35L22.3 35.4L22.8 36ZM23 64.5L22.8 65.3L22.3 66L21.5 66.4L20.7 66.4L19.9 66L19.4 65.3L19.2 64.5L19.4 63.7L19.9 63L20.7 62.7L21.5 62.7L22.3 63L22.8 63.7ZM28.1 92.2L27.9 93L27.4 93.6L26.6 94L25.8 94L25 93.6L24.5 93L24.3 92.2L24.5 91.3L25 90.7L25.8 90.3L26.6 90.3L27.4 90.7L27.9 91.3Z"
+     },
+     {
+      "id": "xp4a-forum-debate-8",
+      "type": "shape",
+      "name": "Lectern",
+      "shape": "path",
+      "x": 1264,
+      "y": 670.8,
+      "w": 192,
+      "h": 211.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "d": "M11.5 21.1L180.5 21.1L161.3 211.2L30.7 211.2Z"
+     },
+     {
+      "id": "xp4a-forum-debate-9",
+      "type": "shape",
+      "name": "Lectern top",
+      "shape": "path",
+      "x": 1264,
+      "y": 670.8,
+      "w": 192,
+      "h": 211.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#579f9a"
+      },
+      "d": "M185.7 0L187.3 0.2L188.8 0.8L190.1 1.9L191.2 3.2L191.8 4.7L192 6.3L192 14.8L191.8 16.4L191.2 18L190.1 19.3L188.8 20.3L187.3 20.9L185.7 21.1L6.3 21.1L4.7 20.9L3.2 20.3L1.9 19.3L0.8 18L0.2 16.4L0 14.8L0 6.3L0.2 4.7L0.8 3.2L1.9 1.9L3.2 0.8L4.7 0.2L6.3 0Z"
+     },
+     {
+      "id": "xp4a-forum-debate-a",
+      "type": "text",
+      "name": "Lectern letter",
+      "x": 1264,
+      "y": 756.82,
+      "w": 192,
+      "h": 60.28,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "oswald",
+      "size": 59.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-forum-debate-b",
+      "type": "shape",
+      "name": "Stage edge",
+      "shape": "rect",
+      "x": 800,
+      "y": 882,
+      "w": 800,
+      "h": 18,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "xp4a-forum-debate-c",
+      "type": "text",
+      "name": "Kicker",
+      "x": 58.5,
+      "y": 247.43,
+      "w": 705.5,
+      "h": 37.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mayoral debate"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 25.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-forum-debate-d",
+      "type": "text",
+      "name": "Headline",
+      "x": 58.5,
+      "y": 299.63,
+      "w": 705.5,
+      "h": 80.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Debate night "
+       },
+       {
+        "text": "tonight",
+        "fill": "#0f766e"
+       }
+      ],
+      "font": "oswald",
+      "size": 79.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-forum-debate-e",
+      "type": "text",
+      "name": "Subheading",
+      "x": 58.5,
+      "y": 402.01,
+      "w": 705.5,
+      "h": 43.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Housing, transport and the harbour plan."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 28.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-forum-debate-f",
+      "type": "shape",
+      "name": "Date tile",
+      "shape": "rect",
+      "x": 58.5,
+      "y": 481.21,
+      "w": 153,
+      "h": 171.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f5f9"
+      },
+      "radius": 12.24,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 7.2,
+       "blur": 22.5
+      }
+     },
+     {
+      "id": "xp4a-forum-debate-g",
+      "type": "shape",
+      "name": "Date band",
+      "shape": "rect",
+      "x": 58.5,
+      "y": 481.21,
+      "w": 153,
+      "h": 45.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "radius": 12.24
+     },
+     {
+      "id": "xp4a-forum-debate-h",
+      "type": "shape",
+      "name": "Date band base",
+      "shape": "rect",
+      "x": 58.5,
+      "y": 508.75,
+      "w": 153,
+      "h": 18.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "xp4a-forum-debate-i",
+      "type": "text",
+      "name": "Month",
+      "x": 70.74,
+      "y": 489.16,
+      "w": 128.52,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SEP"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 20,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-forum-debate-j",
+      "type": "text",
+      "name": "Day",
+      "x": 67.68,
+      "y": 531.21,
+      "w": 134.64,
+      "h": 84.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "30"
+       }
+      ],
+      "font": "oswald",
+      "size": 84.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-forum-debate-k",
+      "type": "text",
+      "name": "Weekday",
+      "x": 70.74,
+      "y": 618.47,
+      "w": 128.52,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Monday"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 20,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-forum-debate-l",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:clock",
+      "x": 256.5,
+      "y": 520.99,
+      "w": 33.75,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "xp4a-forum-debate-m",
+      "type": "text",
+      "name": "List item",
+      "x": 310.5,
+      "y": 520.99,
+      "w": 453.5,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8:00 PM, streamed live"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-forum-debate-n",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:map-pin",
+      "x": 256.5,
+      "y": 572.29,
+      "w": 33.75,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "xp4a-forum-debate-o",
+      "type": "text",
+      "name": "List item",
+      "x": 310.5,
+      "y": 572.29,
+      "w": 453.5,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Port Ellery Arts Centre"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "xp4a-forum-debate",
+   "locale": "en",
+   "tags": [
+    "topic:politics",
+    "civic",
+    "election",
+    "english",
+    "debate"
+   ]
+  }
+ }
+}

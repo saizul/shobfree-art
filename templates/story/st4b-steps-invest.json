@@ -1,0 +1,658 @@
+{
+ "id": "st4b-steps-invest",
+ "title": {
+  "en": "Investing basics story",
+  "bn": "বিনিয়োগ বেসিক স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:finance",
+  "story",
+  "investing",
+  "education"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-steps-invest",
+  "name": "Investing basics story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-steps-invest-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1e1b4b"
+    },
+    "objects": [
+     {
+      "id": "st4b-steps-invest-0",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-15",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 652.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 50,
+       "w": 1600,
+       "h": 967
+      }
+     },
+     {
+      "id": "st4b-steps-invest-1",
+      "type": "shape",
+      "name": "Photo curve",
+      "shape": "path",
+      "x": 0,
+      "y": 598.8,
+      "w": 1080,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "d": "M0 64.80000000000001L0 21.6Q540 -21.6 1080 21.6L1080 64.80000000000001Z"
+     },
+     {
+      "id": "st4b-steps-invest-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 685.2,
+      "w": 950.4,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Investing 101"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-steps-invest-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 737.01,
+      "w": 950.4,
+      "h": 140.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Before you invest a single dollar"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 67,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-steps-invest-4",
+      "type": "shape",
+      "name": "Step disc",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 915.51,
+      "w": 75.6,
+      "h": 75.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "st4b-steps-invest-5",
+      "type": "text",
+      "name": "Step number",
+      "x": 64.8,
+      "y": 937.46,
+      "w": 75.6,
+      "h": 31.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "01"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 30.2,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-steps-invest-6",
+      "type": "text",
+      "name": "Step title",
+      "x": 172.8,
+      "y": 915.51,
+      "w": 842.4,
+      "h": 38.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Clear expensive debt"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.7,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-steps-invest-7",
+      "type": "text",
+      "name": "Step text",
+      "x": 172.8,
+      "y": 960.53,
+      "w": 842.4,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cards first"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-steps-invest-8",
+      "type": "shape",
+      "name": "Step disc",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 1037.75,
+      "w": 75.6,
+      "h": 75.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e2a6b"
+      },
+      "stroke": {
+       "c": "#fbbf24",
+       "w": 3.24
+      }
+     },
+     {
+      "id": "st4b-steps-invest-9",
+      "type": "text",
+      "name": "Step number",
+      "x": 64.8,
+      "y": 1059.7,
+      "w": 75.6,
+      "h": 31.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "02"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 30.2,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-steps-invest-a",
+      "type": "text",
+      "name": "Step title",
+      "x": 172.8,
+      "y": 1037.75,
+      "w": 842.4,
+      "h": 38.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Build a cushion"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.7,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-steps-invest-b",
+      "type": "text",
+      "name": "Step text",
+      "x": 172.8,
+      "y": 1082.77,
+      "w": 842.4,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Three months of costs"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-steps-invest-c",
+      "type": "shape",
+      "name": "Step disc",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 1159.99,
+      "w": 75.6,
+      "h": 75.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e2a6b"
+      },
+      "stroke": {
+       "c": "#fbbf24",
+       "w": 3.24
+      }
+     },
+     {
+      "id": "st4b-steps-invest-d",
+      "type": "text",
+      "name": "Step number",
+      "x": 64.8,
+      "y": 1181.94,
+      "w": 75.6,
+      "h": 31.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "03"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 30.2,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-steps-invest-e",
+      "type": "text",
+      "name": "Step title",
+      "x": 172.8,
+      "y": 1159.99,
+      "w": 842.4,
+      "h": 38.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Think long term"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.7,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-steps-invest-f",
+      "type": "text",
+      "name": "Step text",
+      "x": 172.8,
+      "y": 1205.01,
+      "w": 842.4,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Five years or more"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-steps-invest-g",
+      "type": "shape",
+      "name": "Step disc",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 1282.23,
+      "w": 75.6,
+      "h": 75.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e2a6b"
+      },
+      "stroke": {
+       "c": "#fbbf24",
+       "w": 3.24
+      }
+     },
+     {
+      "id": "st4b-steps-invest-h",
+      "type": "text",
+      "name": "Step number",
+      "x": 64.8,
+      "y": 1304.18,
+      "w": 75.6,
+      "h": 31.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "04"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 30.2,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-steps-invest-i",
+      "type": "text",
+      "name": "Step title",
+      "x": 172.8,
+      "y": 1282.23,
+      "w": 842.4,
+      "h": 38.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Spread it out"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.7,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-steps-invest-j",
+      "type": "text",
+      "name": "Step text",
+      "x": 172.8,
+      "y": 1327.25,
+      "w": 842.4,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Do not bet on one thing"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-steps-invest-k",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "line",
+      "x": 64.8,
+      "y": 1815.78,
+      "w": 950.4,
+      "h": 3.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3730a3"
+      },
+      "stroke": {
+       "c": "#3730a3",
+       "w": 1.62,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "st4b-steps-invest-l",
+      "type": "text",
+      "name": "Brand",
+      "x": 102.38,
+      "y": 1839,
+      "w": 324,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brightpath Money"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-steps-invest-m",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 1846.76,
+      "w": 23.33,
+      "h": 23.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "st4b-steps-invest-n",
+      "type": "text",
+      "name": "Website",
+      "x": 635.04,
+      "y": 1839,
+      "w": 380.16,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "brightpath.example"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24.8,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-15": {
+    "id": "city-15",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/city-15.webp",
+    "name": "city-15"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-steps-invest",
+   "locale": "en",
+   "tags": [
+    "topic:finance",
+    "story",
+    "investing",
+    "education"
+   ]
+  }
+ }
+}

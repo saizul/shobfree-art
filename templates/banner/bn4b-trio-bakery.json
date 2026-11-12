@@ -1,0 +1,522 @@
+{
+ "id": "bn4b-trio-bakery",
+ "title": {
+  "en": "Bakery products cover banner",
+  "bn": "বেকারি কভার ব্যানার"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1640,
+  "h": 624,
+  "presetId": "fb-cover"
+ },
+ "tags": [
+  "topic:food",
+  "banner",
+  "bakery"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn4b-trio-bakery",
+  "name": "Bakery products cover banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1640,
+   "h": 624,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-cover"
+  },
+  "pages": [
+   {
+    "id": "bn4b-trio-bakery-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f4e9dc"
+      },
+      {
+       "o": 1,
+       "c": "#ecdcc8"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bn4b-trio-bakery-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 37.44,
+      "y": 219.53,
+      "w": 520.16,
+      "h": 26.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Crumb Club"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 17.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-bakery-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 37.44,
+      "y": 257.01,
+      "w": 520.16,
+      "h": 55.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Baked before sunrise"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-bakery-2",
+      "type": "text",
+      "name": "Offer",
+      "x": 37.44,
+      "y": 323.27,
+      "w": 520.16,
+      "h": 26.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Order by 9 PM"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 25,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-bakery-4",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 37.44,
+      "y": 360.75,
+      "w": 156.45,
+      "h": 43.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "radius": 21.860999999999997
+     },
+     {
+      "id": "bn4b-trio-bakery-3",
+      "type": "text",
+      "name": "Call to action",
+      "x": 53.1648,
+      "y": 369.48,
+      "w": 125,
+      "h": 26.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pre-order"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 17.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-bakery-5",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 570.08,
+      "y": 37.44,
+      "w": 331.68,
+      "h": 549.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 15.600000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.7439999999999998,
+       "blur": 14.975999999999999
+      }
+     },
+     {
+      "id": "bn4b-trio-bakery-6",
+      "type": "image",
+      "name": "Photo: bakery",
+      "asset": "bakery-04",
+      "x": 580.06,
+      "y": 47.42,
+      "w": 311.71,
+      "h": 443.04,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 376,
+       "y": 0,
+       "w": 848,
+       "h": 1205
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-bakery-7",
+      "type": "text",
+      "name": "Product",
+      "x": 588.8,
+      "y": 505.44,
+      "w": 294.24,
+      "h": 19.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Croissant"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 18.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-bakery-8",
+      "type": "text",
+      "name": "Price",
+      "x": 588.8,
+      "y": 536.64,
+      "w": 294.24,
+      "h": 23.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$4"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 22.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-bakery-9",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 920.48,
+      "y": 37.44,
+      "w": 331.68,
+      "h": 549.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 15.600000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.7439999999999998,
+       "blur": 14.975999999999999
+      }
+     },
+     {
+      "id": "bn4b-trio-bakery-a",
+      "type": "image",
+      "name": "Photo: bakery",
+      "asset": "bakery-13",
+      "x": 930.46,
+      "y": 47.42,
+      "w": 311.71,
+      "h": 443.04,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 190,
+       "y": 0,
+       "w": 901,
+       "h": 1280
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-bakery-b",
+      "type": "text",
+      "name": "Product",
+      "x": 939.2,
+      "y": 505.44,
+      "w": 294.24,
+      "h": 19.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sourdough"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 18.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-bakery-c",
+      "type": "text",
+      "name": "Price",
+      "x": 939.2,
+      "y": 536.64,
+      "w": 294.24,
+      "h": 23.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$7"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 22.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-bakery-d",
+      "type": "shape",
+      "name": "Product card",
+      "shape": "rect",
+      "x": 1270.88,
+      "y": 37.44,
+      "w": 331.68,
+      "h": 549.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 15.600000000000001,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 3.7439999999999998,
+       "blur": 14.975999999999999
+      }
+     },
+     {
+      "id": "bn4b-trio-bakery-e",
+      "type": "image",
+      "name": "Photo: bakery",
+      "asset": "bakery-09",
+      "x": 1280.86,
+      "y": 47.42,
+      "w": 311.71,
+      "h": 443.04,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 425,
+       "y": 0,
+       "w": 751,
+       "h": 1067
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "bn4b-trio-bakery-f",
+      "type": "text",
+      "name": "Product",
+      "x": 1289.6,
+      "y": 505.44,
+      "w": 294.24,
+      "h": 19.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cinnamon bun"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 18.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn4b-trio-bakery-g",
+      "type": "text",
+      "name": "Price",
+      "x": 1289.6,
+      "y": 536.64,
+      "w": 294.24,
+      "h": 23.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$4.50"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 22.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "bakery-04": {
+    "id": "bakery-04",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1205,
+    "url": "/templates/assets/bakery-04.webp",
+    "name": "bakery-04"
+   },
+   "bakery-13": {
+    "id": "bakery-13",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1280,
+    "url": "/templates/assets/bakery-13.webp",
+    "name": "bakery-13"
+   },
+   "bakery-09": {
+    "id": "bakery-09",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/bakery-09.webp",
+    "name": "bakery-09"
+   }
+  },
+  "meta": {
+   "templateId": "bn4b-trio-bakery",
+   "locale": "en",
+   "tags": [
+    "topic:food",
+    "banner",
+    "bakery"
+   ]
+  }
+ }
+}

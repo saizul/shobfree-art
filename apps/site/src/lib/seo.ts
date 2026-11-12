@@ -22,10 +22,31 @@ export function webApplication(lang: Lang, description: string) {
     applicationCategory: 'DesignApplication',
     operatingSystem: 'Any (runs in a modern web browser)',
     browserRequirements: 'Requires JavaScript and a modern browser',
-    inLanguage: ['en', 'bn'],
+    inLanguage: 'en',
     description,
+    creator: DEVELOPER,
+    author: DEVELOPER,
     isAccessibleForFree: true,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  };
+}
+
+/** The developer (shown subtly in the footer and on /about/). */
+export const DEVELOPER = {
+  '@type': 'Person',
+  name: 'Saizul Amin',
+  url: 'https://www.saizul.com',
+  image: `${SITE}/brand/saizul-amin.webp`,
+  jobTitle: 'Developer',
+};
+
+export function itemList(name: string, items: { name: string; url: string; image: string }[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name,
+    numberOfItems: items.length,
+    itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, url: abs(it.url), image: abs(it.image) })),
   };
 }
 

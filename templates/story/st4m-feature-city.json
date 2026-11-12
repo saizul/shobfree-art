@@ -1,0 +1,382 @@
+{
+ "id": "st4m-feature-city",
+ "title": {
+  "en": "Magazine-style city guide story"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "photo collage",
+  "collage",
+  "photo grid",
+  "picture collage",
+  "drag and drop photos",
+  "photo frame",
+  "story",
+  "instagram story",
+  "facebook story",
+  "personal",
+  "everyday",
+  "topic:travel",
+  "3 photos",
+  "magazine style",
+  "city guide",
+  "weekend",
+  "vertical 9:16",
+  "teal",
+  "grey",
+  "professional",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4m-feature-city",
+  "name": "Magazine-style city guide story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4m-feature-city-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "st4m-feature-city-0",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-10",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 960,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 231,
+       "y": 0,
+       "w": 1139,
+       "h": 1012
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "st4m-feature-city-1",
+      "type": "shape",
+      "name": "Inset border",
+      "shape": "rect",
+      "x": 54,
+      "y": 725.64,
+      "w": 453.6,
+      "h": 518.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 6.48,
+       "blur": 21.6
+      }
+     },
+     {
+      "id": "st4m-feature-city-2",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-06",
+      "x": 64.8,
+      "y": 736.44,
+      "w": 432,
+      "h": 496.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 264,
+       "y": 0,
+       "w": 1072,
+       "h": 1233
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "st4m-feature-city-3",
+      "type": "shape",
+      "name": "Inset border",
+      "shape": "rect",
+      "x": 572.4,
+      "y": 725.64,
+      "w": 453.6,
+      "h": 518.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 6.48,
+       "blur": 21.6
+      }
+     },
+     {
+      "id": "st4m-feature-city-4",
+      "type": "image",
+      "name": "Photo: night",
+      "asset": "night-02",
+      "x": 583.2,
+      "y": 736.44,
+      "w": 432,
+      "h": 496.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 104,
+       "y": 0,
+       "w": 1391,
+       "h": 1600
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "st4m-feature-city-6",
+      "type": "shape",
+      "name": "Issue tag panel",
+      "shape": "rect",
+      "x": 60.48,
+      "y": 863.88,
+      "w": 209.24,
+      "h": 51.82,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1b1b1b"
+      },
+      "radius": 4.32
+     },
+     {
+      "id": "st4m-feature-city-5",
+      "type": "text",
+      "name": "Issue tag",
+      "x": 75.6,
+      "y": 873.6,
+      "w": 179,
+      "h": 32.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "City guide"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 25.9,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4m-feature-city-7",
+      "type": "shape",
+      "name": "Accent rule",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 1276.44,
+      "w": 64.8,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "st4m-feature-city-8",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 1420.67,
+      "w": 928.8,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "48 hours in"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4m-feature-city-9",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 1463.63,
+      "w": 928.8,
+      "h": 220.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Old Harbour City"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 108,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4m-feature-city-a",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 1701.23,
+      "w": 928.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Where we ate, walked and watched the sunset."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-10": {
+    "id": "city-10",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1012,
+    "url": "/templates/assets/city-10.webp",
+    "name": "city-10"
+   },
+   "food-06": {
+    "id": "food-06",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1233,
+    "url": "/templates/assets/food-06.webp",
+    "name": "food-06"
+   },
+   "night-02": {
+    "id": "night-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1600,
+    "url": "/templates/assets/night-02.webp",
+    "name": "night-02"
+   }
+  },
+  "meta": {
+   "templateId": "st4m-feature-city",
+   "locale": "en",
+   "tags": [
+    "photo collage",
+    "collage",
+    "photo grid",
+    "picture collage",
+    "drag and drop photos",
+    "photo frame",
+    "story",
+    "instagram story",
+    "facebook story",
+    "personal",
+    "everyday",
+    "topic:travel",
+    "3 photos",
+    "magazine style",
+    "city guide",
+    "weekend",
+    "vertical 9:16",
+    "teal",
+    "grey",
+    "professional",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

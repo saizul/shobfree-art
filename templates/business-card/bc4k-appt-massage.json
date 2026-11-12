@@ -1,0 +1,387 @@
+{
+ "id": "bc4k-appt-massage",
+ "title": {
+  "en": "Massage appointment card"
+ },
+ "category": "business-card",
+ "size": {
+  "w": 1004,
+  "h": 650,
+  "presetId": "business-card-eu"
+ },
+ "tags": [
+  "business card",
+  "visiting card",
+  "print card",
+  "local business",
+  "small business",
+  "topic:beauty",
+  "topic:health",
+  "massage therapist",
+  "spa",
+  "appointment card",
+  "wellness",
+  "green",
+  "gold",
+  "natural",
+  "script",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond"
+ ],
+ "pages": 2,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bc4k-appt-massage",
+  "name": "Massage appointment card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1004,
+   "h": 650,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "business-card-eu"
+  },
+  "pages": [
+   {
+    "id": "bc4k-appt-massage-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b3b2e"
+    },
+    "objects": [
+     {
+      "id": "bc4k-appt-massage-0",
+      "type": "icon",
+      "name": "Mark icon",
+      "icon": "lucide:leaf",
+      "x": 58.5,
+      "y": 58.5,
+      "w": 135.2,
+      "h": 135.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2a9d8f"
+      }
+     },
+     {
+      "id": "bc4k-appt-massage-1",
+      "type": "text",
+      "name": "Brand",
+      "x": 58.5,
+      "y": 425.83,
+      "w": 702.8,
+      "h": 95.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stillwater Spa"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 91,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-massage-2",
+      "type": "text",
+      "name": "Tagline",
+      "x": 58.5,
+      "y": 534.38,
+      "w": 702.8,
+      "h": 57.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Massage & wellness"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 40.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-massage-3",
+      "type": "shape",
+      "name": "Deco ring",
+      "shape": "path",
+      "x": 744,
+      "y": -65,
+      "w": 325,
+      "h": 325,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2a9d8f99"
+      },
+      "d": "M0 162.5a162.5 162.5 0 1 0 325 0a162.5 162.5 0 1 0 -325 0ZM9.1 162.5a153.4 153.4 0 1 1 306.8 0a153.4 153.4 0 1 1 -306.8 0Z"
+     }
+    ]
+   },
+   {
+    "id": "bc4k-appt-massage-p2",
+    "name": "Back",
+    "bg": {
+     "t": "solid",
+     "c": "#11503f"
+    },
+    "objects": [
+     {
+      "id": "bc4k-appt-massage-4",
+      "type": "shape",
+      "name": "Edge band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 19.5,
+      "h": 650,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "bc4k-appt-massage-5",
+      "type": "text",
+      "name": "Title",
+      "x": 52,
+      "y": 39,
+      "w": 900,
+      "h": 48.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Your next appointment"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 39,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-massage-6",
+      "type": "text",
+      "name": "Field label",
+      "x": 52,
+      "y": 156,
+      "w": 195,
+      "h": 57.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 40.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-massage-7",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 247,
+      "y": 209.87,
+      "w": 705,
+      "h": 3.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      }
+     },
+     {
+      "id": "bc4k-appt-massage-8",
+      "type": "text",
+      "name": "Field label",
+      "x": 52,
+      "y": 266.5,
+      "w": 195,
+      "h": 57.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Time"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 40.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-massage-9",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 247,
+      "y": 320.37,
+      "w": 705,
+      "h": 3.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      }
+     },
+     {
+      "id": "bc4k-appt-massage-a",
+      "type": "text",
+      "name": "Field label",
+      "x": 52,
+      "y": 377,
+      "w": 195,
+      "h": 57.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Treatment"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 40.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4k-appt-massage-b",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 247,
+      "y": 430.87,
+      "w": 705,
+      "h": 3.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      }
+     },
+     {
+      "id": "bc4k-appt-massage-c",
+      "type": "text",
+      "name": "Note",
+      "x": 52,
+      "y": 572,
+      "w": 900,
+      "h": 53.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0156  ·  Arrive 10 min early"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 37.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "bc4k-appt-massage",
+   "locale": "en",
+   "tags": [
+    "business card",
+    "visiting card",
+    "print card",
+    "local business",
+    "small business",
+    "topic:beauty",
+    "topic:health",
+    "massage therapist",
+    "spa",
+    "appointment card",
+    "wellness",
+    "green",
+    "gold",
+    "natural",
+    "script",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,999 @@
+{
+ "id": "fl4m-tear-rent",
+ "title": {
+  "en": "Room for rent tear-off flyer"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "flyer",
+  "leaflet",
+  "handout",
+  "printable",
+  "topic:real-estate",
+  "for rent",
+  "room for rent",
+  "tear off flyer",
+  "apartment",
+  "a4",
+  "print",
+  "teal",
+  "aqua",
+  "calm",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton",
+  "poppins",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl4m-tear-rent",
+  "name": "Room for rent tear-off flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "fl4m-tear-rent-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "fl4m-tear-rent-0",
+      "type": "shape",
+      "name": "Title band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 446.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl4m-tear-rent-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 148.8,
+      "y": 102.67,
+      "w": 2182.4,
+      "h": 241.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "For Rent"
+       }
+      ],
+      "font": "anton",
+      "size": 223.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4m-tear-rent-2",
+      "type": "text",
+      "name": "Subheading",
+      "x": 148.8,
+      "y": 545.6,
+      "w": 2182.4,
+      "h": 85.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bright double room in a quiet shared house"
+       }
+      ],
+      "font": "poppins",
+      "size": 79.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4m-tear-rent-3",
+      "type": "image",
+      "name": "Photo: rooms",
+      "asset": "realestate-10",
+      "x": 148.8,
+      "y": 705.75,
+      "w": 2182.4,
+      "h": 1004.24,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 163,
+       "w": 1600,
+       "h": 736
+      },
+      "mask": {
+       "frame": "rounded"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "fl4m-tear-rent-5",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 1510.9,
+      "y": 1486.79,
+      "w": 770.7,
+      "h": 185.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f4a259"
+      },
+      "radius": 92.86
+     },
+     {
+      "id": "fl4m-tear-rent-4",
+      "type": "text",
+      "name": "Button text",
+      "x": 1591.248,
+      "y": 1531.4316,
+      "w": 610,
+      "h": 96.44,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$650 / month"
+       }
+      ],
+      "font": "poppins",
+      "size": 89.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#161616"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4m-tear-rent-6",
+      "type": "shape",
+      "name": "Icon disc",
+      "shape": "ellipse",
+      "x": 148.8,
+      "y": 1784.39,
+      "w": 109.12,
+      "h": 109.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#dae9e9"
+      }
+     },
+     {
+      "id": "fl4m-tear-rent-7",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:bed",
+      "x": 171.12,
+      "y": 1806.71,
+      "w": 64.48,
+      "h": 64.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl4m-tear-rent-8",
+      "type": "text",
+      "name": "Feature",
+      "x": 297.6,
+      "y": 1801.75,
+      "w": 917.6,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Furnished room"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4m-tear-rent-9",
+      "type": "shape",
+      "name": "Icon disc",
+      "shape": "ellipse",
+      "x": 1240,
+      "y": 1784.39,
+      "w": 109.12,
+      "h": 109.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#dae9e9"
+      }
+     },
+     {
+      "id": "fl4m-tear-rent-a",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:wifi",
+      "x": 1262.32,
+      "y": 1806.71,
+      "w": 64.48,
+      "h": 64.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl4m-tear-rent-b",
+      "type": "text",
+      "name": "Feature",
+      "x": 1388.8,
+      "y": 1801.75,
+      "w": 917.6,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fast Wi-Fi included"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4m-tear-rent-c",
+      "type": "shape",
+      "name": "Icon disc",
+      "shape": "ellipse",
+      "x": 148.8,
+      "y": 1943.11,
+      "w": 109.12,
+      "h": 109.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#dae9e9"
+      }
+     },
+     {
+      "id": "fl4m-tear-rent-d",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:bus",
+      "x": 171.12,
+      "y": 1965.43,
+      "w": 64.48,
+      "h": 64.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl4m-tear-rent-e",
+      "type": "text",
+      "name": "Feature",
+      "x": 297.6,
+      "y": 1960.47,
+      "w": 917.6,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5 min to bus stop"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4m-tear-rent-f",
+      "type": "shape",
+      "name": "Icon disc",
+      "shape": "ellipse",
+      "x": 1240,
+      "y": 1943.11,
+      "w": 109.12,
+      "h": 109.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#dae9e9"
+      }
+     },
+     {
+      "id": "fl4m-tear-rent-g",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:sofa",
+      "x": 1262.32,
+      "y": 1965.43,
+      "w": 64.48,
+      "h": 64.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl4m-tear-rent-h",
+      "type": "text",
+      "name": "Feature",
+      "x": 1388.8,
+      "y": 1960.47,
+      "w": 917.6,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shared lounge"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4m-tear-rent-i",
+      "type": "shape",
+      "name": "Icon disc",
+      "shape": "ellipse",
+      "x": 148.8,
+      "y": 2101.83,
+      "w": 109.12,
+      "h": 109.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#dae9e9"
+      }
+     },
+     {
+      "id": "fl4m-tear-rent-j",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:calendar",
+      "x": 171.12,
+      "y": 2124.15,
+      "w": 64.48,
+      "h": 64.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl4m-tear-rent-k",
+      "type": "text",
+      "name": "Feature",
+      "x": 297.6,
+      "y": 2119.19,
+      "w": 917.6,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Available 1 May"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4m-tear-rent-l",
+      "type": "shape",
+      "name": "Icon disc",
+      "shape": "ellipse",
+      "x": 1240,
+      "y": 2101.83,
+      "w": 109.12,
+      "h": 109.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#dae9e9"
+      }
+     },
+     {
+      "id": "fl4m-tear-rent-m",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:ban",
+      "x": 1262.32,
+      "y": 2124.15,
+      "w": 64.48,
+      "h": 64.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl4m-tear-rent-n",
+      "type": "text",
+      "name": "Feature",
+      "x": 1388.8,
+      "y": 2119.19,
+      "w": 917.6,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No smoking"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4m-tear-rent-o",
+      "type": "text",
+      "name": "Call to action",
+      "x": 148.8,
+      "y": 2285.35,
+      "w": 2182.4,
+      "h": 80.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Call or text  +1 555 0148"
+       }
+      ],
+      "font": "poppins",
+      "size": 74.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4m-tear-rent-p",
+      "type": "shape",
+      "name": "Tear line",
+      "shape": "path",
+      "x": 0,
+      "y": 2944.24,
+      "w": 2480,
+      "h": 4.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9aa0a6"
+      },
+      "d": "M0 0L29.8 0L29.8 5L0 5ZM52.1 0L81.8 0L81.8 5L52.1 5ZM104.2 0L133.9 0L133.9 5L104.2 5ZM156.2 0L186 0L186 5L156.2 5ZM208.3 0L238.1 0L238.1 5L208.3 5ZM260.4 0L290.2 0L290.2 5L260.4 5ZM312.5 0L342.2 0L342.2 5L312.5 5ZM364.6 0L394.3 0L394.3 5L364.6 5ZM416.6 0L446.4 0L446.4 5L416.6 5ZM468.7 0L498.5 0L498.5 5L468.7 5ZM520.8 0L550.6 0L550.6 5L520.8 5ZM572.9 0L602.6 0L602.6 5L572.9 5ZM625 0L654.7 0L654.7 5L625 5ZM677 0L706.8 0L706.8 5L677 5ZM729.1 0L758.9 0L758.9 5L729.1 5ZM781.2 0L811 0L811 5L781.2 5ZM833.3 0L863 0L863 5L833.3 5ZM885.4 0L915.1 0L915.1 5L885.4 5ZM937.4 0L967.2 0L967.2 5L937.4 5ZM989.5 0L1019.3 0L1019.3 5L989.5 5ZM1041.6 0L1071.4 0L1071.4 5L1041.6 5ZM1093.7 0L1123.4 0L1123.4 5L1093.7 5ZM1145.8 0L1175.5 0L1175.5 5L1145.8 5ZM1197.8 0L1227.6 0L1227.6 5L1197.8 5ZM1249.9 0L1279.7 0L1279.7 5L1249.9 5ZM1302 0L1331.8 0L1331.8 5L1302 5ZM1354.1 0L1383.8 0L1383.8 5L1354.1 5ZM1406.2 0L1435.9 0L1435.9 5L1406.2 5ZM1458.2 0L1488 0L1488 5L1458.2 5ZM1510.3 0L1540.1 0L1540.1 5L1510.3 5ZM1562.4 0L1592.2 0L1592.2 5L1562.4 5ZM1614.5 0L1644.2 0L1644.2 5L1614.5 5ZM1666.6 0L1696.3 0L1696.3 5L1666.6 5ZM1718.6 0L1748.4 0L1748.4 5L1718.6 5ZM1770.7 0L1800.5 0L1800.5 5L1770.7 5ZM1822.8 0L1852.6 0L1852.6 5L1822.8 5ZM1874.9 0L1904.6 0L1904.6 5L1874.9 5ZM1927 0L1956.7 0L1956.7 5L1927 5ZM1979 0L2008.8 0L2008.8 5L1979 5ZM2031.1 0L2060.9 0L2060.9 5L2031.1 5ZM2083.2 0L2113 0L2113 5L2083.2 5ZM2135.3 0L2165 0L2165 5L2135.3 5ZM2187.4 0L2217.1 0L2217.1 5L2187.4 5ZM2239.4 0L2269.2 0L2269.2 5L2239.4 5ZM2291.5 0L2321.3 0L2321.3 5L2291.5 5ZM2343.6 0L2373.4 0L2373.4 5L2343.6 5ZM2395.7 0L2425.4 0L2425.4 5L2395.7 5ZM2447.8 0L2477.5 0L2477.5 5L2447.8 5Z"
+     },
+     {
+      "id": "fl4m-tear-rent-q",
+      "type": "shape",
+      "name": "Scissors",
+      "shape": "path",
+      "x": 24.8,
+      "y": 2902.08,
+      "w": 89.28,
+      "h": 89.28,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6b7177"
+      },
+      "d": "M33 22.3L32.7 25.7L31.5 28.9L29.7 31.8L27.3 34.2L24.4 36L21.2 37.1L17.9 37.5L14.5 37.1L11.3 36L8.4 34.2L6 31.8L4.2 28.9L3.1 25.7L2.7 22.3L3.1 18.9L4.2 15.7L6 12.9L8.4 10.5L11.3 8.6L14.5 7.5L17.9 7.1L21.2 7.5L24.4 8.6L27.3 10.5L29.7 12.9L31.5 15.7L32.7 18.9ZM27.4 20.1L26.7 18.1L25.5 16.2L24 14.6L22.1 13.5L20 12.7L17.9 12.5L15.7 12.7L13.6 13.5L11.7 14.6L10.2 16.2L9 18.1L8.3 20.1L8 22.3L8.3 24.5L9 26.6L10.2 28.4L11.7 30L13.6 31.2L15.7 31.9L17.9 32.1L20 31.9L22.1 31.2L24 30L25.5 28.4L26.7 26.6L27.4 24.5L27.7 22.3ZM33 67L32.7 70.3L31.5 73.5L29.7 76.4L27.3 78.8L24.4 80.6L21.2 81.8L17.9 82.1L14.5 81.8L11.3 80.6L8.4 78.8L6 76.4L4.2 73.5L3.1 70.3L2.7 67L3.1 63.6L4.2 60.4L6 57.5L8.4 55.1L11.3 53.3L14.5 52.2L17.9 51.8L21.2 52.2L24.4 53.3L27.3 55.1L29.7 57.5L31.5 60.4L32.7 63.6ZM27.4 64.8L26.7 62.7L25.5 60.8L24 59.3L22.1 58.1L20 57.4L17.9 57.1L15.7 57.4L13.6 58.1L11.7 59.3L10.2 60.8L9 62.7L8.3 64.8L8 67L8.3 69.1L9 71.2L10.2 73.1L11.7 74.6L13.6 75.8L15.7 76.5L17.9 76.8L20 76.5L22.1 75.8L24 74.6L25.5 73.1L26.7 71.2L27.4 69.1L27.7 67ZM29.5 28.6L89.3 53.6L85.7 58.9L26.8 35.7ZM26.8 53.6L85.7 30.4L89.3 35.7L29.5 60.7Z"
+     },
+     {
+      "id": "fl4m-tear-rent-r",
+      "type": "text",
+      "name": "Tab text",
+      "x": -88.44,
+      "y": 3156.71,
+      "w": 486.88,
+      "h": 141.3,
+      "rot": -90,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Room  +1 555 0148"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4m-tear-rent-s",
+      "type": "shape",
+      "name": "Tab cut",
+      "shape": "path",
+      "x": 307.52,
+      "y": 2971.52,
+      "w": 4.96,
+      "h": 536.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b5babf"
+      },
+      "d": "M0 0L5 0L5 24.8L0 24.8ZM0 44.6L5 44.6L5 69.4L0 69.4ZM0 89.3L5 89.3L5 114.1L0 114.1ZM0 133.9L5 133.9L5 158.7L0 158.7ZM0 178.6L5 178.6L5 203.4L0 203.4ZM0 223.2L5 223.2L5 248L0 248ZM0 267.8L5 267.8L5 292.6L0 292.6ZM0 312.5L5 312.5L5 337.3L0 337.3ZM0 357.1L5 357.1L5 381.9L0 381.9ZM0 401.8L5 401.8L5 426.6L0 426.6ZM0 446.4L5 446.4L5 471.2L0 471.2ZM0 491L5 491L5 515.8L0 515.8ZM0 535.7L5 535.7L5 536.5L0 536.5Z"
+     },
+     {
+      "id": "fl4m-tear-rent-t",
+      "type": "text",
+      "name": "Tab text",
+      "x": 221.56,
+      "y": 3156.71,
+      "w": 486.88,
+      "h": 141.3,
+      "rot": -90,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Room  +1 555 0148"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4m-tear-rent-u",
+      "type": "shape",
+      "name": "Tab cut",
+      "shape": "path",
+      "x": 617.52,
+      "y": 2971.52,
+      "w": 4.96,
+      "h": 536.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b5babf"
+      },
+      "d": "M0 0L5 0L5 24.8L0 24.8ZM0 44.6L5 44.6L5 69.4L0 69.4ZM0 89.3L5 89.3L5 114.1L0 114.1ZM0 133.9L5 133.9L5 158.7L0 158.7ZM0 178.6L5 178.6L5 203.4L0 203.4ZM0 223.2L5 223.2L5 248L0 248ZM0 267.8L5 267.8L5 292.6L0 292.6ZM0 312.5L5 312.5L5 337.3L0 337.3ZM0 357.1L5 357.1L5 381.9L0 381.9ZM0 401.8L5 401.8L5 426.6L0 426.6ZM0 446.4L5 446.4L5 471.2L0 471.2ZM0 491L5 491L5 515.8L0 515.8ZM0 535.7L5 535.7L5 536.5L0 536.5Z"
+     },
+     {
+      "id": "fl4m-tear-rent-v",
+      "type": "text",
+      "name": "Tab text",
+      "x": 531.56,
+      "y": 3156.71,
+      "w": 486.88,
+      "h": 141.3,
+      "rot": -90,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Room  +1 555 0148"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4m-tear-rent-w",
+      "type": "shape",
+      "name": "Tab cut",
+      "shape": "path",
+      "x": 927.52,
+      "y": 2971.52,
+      "w": 4.96,
+      "h": 536.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b5babf"
+      },
+      "d": "M0 0L5 0L5 24.8L0 24.8ZM0 44.6L5 44.6L5 69.4L0 69.4ZM0 89.3L5 89.3L5 114.1L0 114.1ZM0 133.9L5 133.9L5 158.7L0 158.7ZM0 178.6L5 178.6L5 203.4L0 203.4ZM0 223.2L5 223.2L5 248L0 248ZM0 267.8L5 267.8L5 292.6L0 292.6ZM0 312.5L5 312.5L5 337.3L0 337.3ZM0 357.1L5 357.1L5 381.9L0 381.9ZM0 401.8L5 401.8L5 426.6L0 426.6ZM0 446.4L5 446.4L5 471.2L0 471.2ZM0 491L5 491L5 515.8L0 515.8ZM0 535.7L5 535.7L5 536.5L0 536.5Z"
+     },
+     {
+      "id": "fl4m-tear-rent-x",
+      "type": "text",
+      "name": "Tab text",
+      "x": 841.56,
+      "y": 3156.71,
+      "w": 486.88,
+      "h": 141.3,
+      "rot": -90,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Room  +1 555 0148"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4m-tear-rent-y",
+      "type": "shape",
+      "name": "Tab cut",
+      "shape": "path",
+      "x": 1237.52,
+      "y": 2971.52,
+      "w": 4.96,
+      "h": 536.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b5babf"
+      },
+      "d": "M0 0L5 0L5 24.8L0 24.8ZM0 44.6L5 44.6L5 69.4L0 69.4ZM0 89.3L5 89.3L5 114.1L0 114.1ZM0 133.9L5 133.9L5 158.7L0 158.7ZM0 178.6L5 178.6L5 203.4L0 203.4ZM0 223.2L5 223.2L5 248L0 248ZM0 267.8L5 267.8L5 292.6L0 292.6ZM0 312.5L5 312.5L5 337.3L0 337.3ZM0 357.1L5 357.1L5 381.9L0 381.9ZM0 401.8L5 401.8L5 426.6L0 426.6ZM0 446.4L5 446.4L5 471.2L0 471.2ZM0 491L5 491L5 515.8L0 515.8ZM0 535.7L5 535.7L5 536.5L0 536.5Z"
+     },
+     {
+      "id": "fl4m-tear-rent-z",
+      "type": "text",
+      "name": "Tab text",
+      "x": 1151.56,
+      "y": 3156.71,
+      "w": 486.88,
+      "h": 141.3,
+      "rot": -90,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Room  +1 555 0148"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4m-tear-rent-10",
+      "type": "shape",
+      "name": "Tab cut",
+      "shape": "path",
+      "x": 1547.52,
+      "y": 2971.52,
+      "w": 4.96,
+      "h": 536.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b5babf"
+      },
+      "d": "M0 0L5 0L5 24.8L0 24.8ZM0 44.6L5 44.6L5 69.4L0 69.4ZM0 89.3L5 89.3L5 114.1L0 114.1ZM0 133.9L5 133.9L5 158.7L0 158.7ZM0 178.6L5 178.6L5 203.4L0 203.4ZM0 223.2L5 223.2L5 248L0 248ZM0 267.8L5 267.8L5 292.6L0 292.6ZM0 312.5L5 312.5L5 337.3L0 337.3ZM0 357.1L5 357.1L5 381.9L0 381.9ZM0 401.8L5 401.8L5 426.6L0 426.6ZM0 446.4L5 446.4L5 471.2L0 471.2ZM0 491L5 491L5 515.8L0 515.8ZM0 535.7L5 535.7L5 536.5L0 536.5Z"
+     },
+     {
+      "id": "fl4m-tear-rent-11",
+      "type": "text",
+      "name": "Tab text",
+      "x": 1461.56,
+      "y": 3156.71,
+      "w": 486.88,
+      "h": 141.3,
+      "rot": -90,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Room  +1 555 0148"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4m-tear-rent-12",
+      "type": "shape",
+      "name": "Tab cut",
+      "shape": "path",
+      "x": 1857.52,
+      "y": 2971.52,
+      "w": 4.96,
+      "h": 536.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b5babf"
+      },
+      "d": "M0 0L5 0L5 24.8L0 24.8ZM0 44.6L5 44.6L5 69.4L0 69.4ZM0 89.3L5 89.3L5 114.1L0 114.1ZM0 133.9L5 133.9L5 158.7L0 158.7ZM0 178.6L5 178.6L5 203.4L0 203.4ZM0 223.2L5 223.2L5 248L0 248ZM0 267.8L5 267.8L5 292.6L0 292.6ZM0 312.5L5 312.5L5 337.3L0 337.3ZM0 357.1L5 357.1L5 381.9L0 381.9ZM0 401.8L5 401.8L5 426.6L0 426.6ZM0 446.4L5 446.4L5 471.2L0 471.2ZM0 491L5 491L5 515.8L0 515.8ZM0 535.7L5 535.7L5 536.5L0 536.5Z"
+     },
+     {
+      "id": "fl4m-tear-rent-13",
+      "type": "text",
+      "name": "Tab text",
+      "x": 1771.56,
+      "y": 3156.71,
+      "w": 486.88,
+      "h": 141.3,
+      "rot": -90,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Room  +1 555 0148"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl4m-tear-rent-14",
+      "type": "shape",
+      "name": "Tab cut",
+      "shape": "path",
+      "x": 2167.52,
+      "y": 2971.52,
+      "w": 4.96,
+      "h": 536.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b5babf"
+      },
+      "d": "M0 0L5 0L5 24.8L0 24.8ZM0 44.6L5 44.6L5 69.4L0 69.4ZM0 89.3L5 89.3L5 114.1L0 114.1ZM0 133.9L5 133.9L5 158.7L0 158.7ZM0 178.6L5 178.6L5 203.4L0 203.4ZM0 223.2L5 223.2L5 248L0 248ZM0 267.8L5 267.8L5 292.6L0 292.6ZM0 312.5L5 312.5L5 337.3L0 337.3ZM0 357.1L5 357.1L5 381.9L0 381.9ZM0 401.8L5 401.8L5 426.6L0 426.6ZM0 446.4L5 446.4L5 471.2L0 471.2ZM0 491L5 491L5 515.8L0 515.8ZM0 535.7L5 535.7L5 536.5L0 536.5Z"
+     },
+     {
+      "id": "fl4m-tear-rent-15",
+      "type": "text",
+      "name": "Tab text",
+      "x": 2081.56,
+      "y": 3156.71,
+      "w": 486.88,
+      "h": 141.3,
+      "rot": -90,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Room  +1 555 0148"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "realestate-10": {
+    "id": "realestate-10",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1063,
+    "url": "/templates/assets/realestate-10.webp",
+    "name": "realestate-10"
+   }
+  },
+  "meta": {
+   "templateId": "fl4m-tear-rent",
+   "locale": "en",
+   "tags": [
+    "flyer",
+    "leaflet",
+    "handout",
+    "printable",
+    "topic:real-estate",
+    "for rent",
+    "room for rent",
+    "tear off flyer",
+    "apartment",
+    "a4",
+    "print",
+    "teal",
+    "aqua",
+    "calm",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

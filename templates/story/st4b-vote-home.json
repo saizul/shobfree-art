@@ -1,0 +1,535 @@
+{
+ "id": "st4b-vote-home",
+ "title": {
+  "en": "Dream home poll story",
+  "bn": "স্বপ্নের বাড়ি ভোট স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:real-estate",
+  "story",
+  "poll",
+  "engagement"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-vote-home",
+  "name": "Dream home poll story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-vote-home-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#8a6a32"
+    },
+    "objects": [
+     {
+      "id": "st4b-vote-home-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 142.71,
+      "w": 950.4,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dream home"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-home-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 200.97,
+      "w": 950.4,
+      "h": 90.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Classic or modern?"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 86.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-home-2",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 334.89,
+      "w": 950.4,
+      "h": 711.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe4cc"
+      },
+      "radius": 43.2
+     },
+     {
+      "id": "st4b-vote-home-3",
+      "type": "image",
+      "name": "Photo: homes",
+      "asset": "realestate-04",
+      "x": 64.8,
+      "y": 334.89,
+      "w": 950.4,
+      "h": 711.56,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 1,
+       "w": 1280,
+       "h": 958
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st4b-vote-home-4",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 108,
+      "y": 873.65,
+      "w": 864,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffffff2"
+      },
+      "radius": 27
+     },
+     {
+      "id": "st4b-vote-home-5",
+      "type": "shape",
+      "name": "Option disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 900.65,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      }
+     },
+     {
+      "id": "st4b-vote-home-6",
+      "type": "text",
+      "name": "Option letter",
+      "x": 129.6,
+      "y": 921.17,
+      "w": 86.4,
+      "h": 45.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 43.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-home-7",
+      "type": "text",
+      "name": "Option",
+      "x": 237.6,
+      "y": 900.19,
+      "w": 712.8,
+      "h": 40.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Classic"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 38.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-home-8",
+      "type": "text",
+      "name": "Option detail",
+      "x": 237.6,
+      "y": 945.35,
+      "w": 712.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Porch, gables, character"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-home-9",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1078.85,
+      "w": 950.4,
+      "h": 711.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe4cc"
+      },
+      "radius": 43.2
+     },
+     {
+      "id": "st4b-vote-home-a",
+      "type": "image",
+      "name": "Photo: homes",
+      "asset": "realestate-06",
+      "x": 64.8,
+      "y": 1078.85,
+      "w": 950.4,
+      "h": 711.56,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 41,
+       "w": 1600,
+       "h": 1198
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st4b-vote-home-b",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 108,
+      "y": 1617.6,
+      "w": 864,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffffff2"
+      },
+      "radius": 27
+     },
+     {
+      "id": "st4b-vote-home-c",
+      "type": "shape",
+      "name": "Option disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 1644.6,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      }
+     },
+     {
+      "id": "st4b-vote-home-d",
+      "type": "text",
+      "name": "Option letter",
+      "x": 129.6,
+      "y": 1665.12,
+      "w": 86.4,
+      "h": 45.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 43.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-home-e",
+      "type": "text",
+      "name": "Option",
+      "x": 237.6,
+      "y": 1644.14,
+      "w": 712.8,
+      "h": 40.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Modern"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 38.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-home-f",
+      "type": "text",
+      "name": "Option detail",
+      "x": 237.6,
+      "y": 1689.31,
+      "w": 712.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Glass, light, clean lines"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-home-g",
+      "type": "shape",
+      "name": "Or badge",
+      "shape": "ellipse",
+      "x": 469.8,
+      "y": 992.45,
+      "w": 140.4,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "stroke": {
+       "c": "#8a6a32",
+       "w": 10.8
+      }
+     },
+     {
+      "id": "st4b-vote-home-h",
+      "type": "text",
+      "name": "Or",
+      "x": 486,
+      "y": 1039.96,
+      "w": 108,
+      "h": 45.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "or"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 43.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fffdf7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-home-i",
+      "type": "text",
+      "name": "Brand",
+      "x": 393.92,
+      "y": 1828.2,
+      "w": 336,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Keystone Realty"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-vote-home-j",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 350.08,
+      "y": 1837.24,
+      "w": 27.22,
+      "h": 27.22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "realestate-04": {
+    "id": "realestate-04",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/realestate-04.webp",
+    "name": "realestate-04"
+   },
+   "realestate-06": {
+    "id": "realestate-06",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1280,
+    "url": "/templates/assets/realestate-06.webp",
+    "name": "realestate-06"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-vote-home",
+   "locale": "en",
+   "tags": [
+    "topic:real-estate",
+    "story",
+    "poll",
+    "engagement"
+   ]
+  }
+ }
+}

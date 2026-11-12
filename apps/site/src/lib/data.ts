@@ -83,6 +83,14 @@ export function photoCredits(): PhotoCredit[] | null {
   return Array.isArray(raw?.photos) ? raw!.photos : null;
 }
 
+export interface ModelInfo { id: string; name: string; purpose: string; licence: string; upstream: string; repo: string; revision: string; url: string; card: string; bytes: number; sha256: string }
+
+/** Background-remover models offered in the editor (art/data/models.json, WP17). */
+export function bgModels(): ModelInfo[] {
+  const raw = readJson<{ models?: ModelInfo[] }>('data/models.json');
+  return Array.isArray(raw?.models) ? raw!.models : [];
+}
+
 export function publicFileExists(urlPath: string): boolean {
   return existsSync(join(PUBLIC, urlPath.replace(/^\//, '')));
 }

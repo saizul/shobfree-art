@@ -1,3 +1,4 @@
+import { scalePathD } from './pathd';
 import type { Obj, Shadow, Stroke } from '@art/schema';
 import { DEG, boxMapper, centerOf, normDeg, r3, type Box } from './geom';
 
@@ -60,12 +61,20 @@ function mapObj<T extends Obj>(o: T, M: ReturnType<typeof boxMapper>, fromRot: n
   const uniform = Math.abs(M.sx - M.sy) < 1e-6;
   if (uniform && Math.abs(M.sx - 1) > 1e-9) n = scaleProps(n, M.sx);
   if (o.type === 'group') n.children = o.children.map((ch) => mapObj(ch, M, fromRot));
+  scaleD(n, o);
   return n;
+}
+
+/** Box-space path data follows the box (freehand drawings, custom path shapes). */
+function scaleD(n: any, o: Obj) {
+  const d = o.type === 'path' || (o.type === 'shape' && o.shape === 'path') ? (o as { d?: string }).d : undefined;
+  if (d && o.w > 0 && o.h > 0 && (n.w !== o.w || n.h !== o.h)) n.d = scalePathD(d, n.w / o.w, n.h / o.h);
 }
 
 /** Uniformly scale + offset an object (and its children) — used by doc.resize with content scaling. */
 export function scaleObjAbout(o: Obj, s: number, ox: number, oy: number): Obj {
   const n: any = scaleProps({ ...o, x: r3(o.x * s + ox), y: r3(o.y * s + oy), w: r3(o.w * s), h: r3(o.h * s) }, s);
   if (o.type === 'group') n.children = o.children.map((c) => scaleObjAbout(c, s, ox, oy));
+  scaleD(n, o);
   return n;
 }

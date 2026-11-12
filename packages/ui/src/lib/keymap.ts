@@ -1,7 +1,7 @@
 /** Pure key -> action mapping (no DOM, unit tested). */
 export type ShortcutAction =
   | 'undo' | 'redo' | 'copy' | 'duplicate' | 'group' | 'ungroup' | 'delete' | 'selectAll' | 'zoomIn' | 'zoomOut' | 'fit'
-  | 'text' | 'rect' | 'help' | 'escape' | 'edit' | 'bold' | 'italic' | 'underline'
+  | 'text' | 'rect' | 'help' | 'escape' | 'edit' | 'bold' | 'italic' | 'underline' | 'find' | 'draw'
   | { nudge: [number, number] } | null;
 
 export function keyToAction(e: Pick<KeyboardEvent, 'key' | 'ctrlKey' | 'metaKey' | 'shiftKey' | 'altKey'>): ShortcutAction {
@@ -20,6 +20,7 @@ export function keyToAction(e: Pick<KeyboardEvent, 'key' | 'ctrlKey' | 'metaKey'
     if (k === 'b') return 'bold';
     if (k === 'i') return 'italic';
     if (k === 'u') return 'underline';
+    if (k === 'f') return 'find';
     return null;
   }
   if (e.altKey) return null;
@@ -34,6 +35,7 @@ export function keyToAction(e: Pick<KeyboardEvent, 'key' | 'ctrlKey' | 'metaKey'
     case '-': return 'zoomOut';
     case 't': return 'text';
     case 'r': return 'rect';
+    case 'd': return 'draw';
     case '?': return 'help';
     case 'Escape': return 'escape';
     case 'Enter': return 'edit';

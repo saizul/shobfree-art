@@ -1,0 +1,1489 @@
+{
+ "id": "in4c-stripe-print",
+ "title": {
+  "en": "Print shop invoice"
+ },
+ "category": "invoice",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "invoice",
+  "billing",
+  "a4",
+  "business-document",
+  "payment",
+  "topic:business",
+  "topic:retro",
+  "print-shop",
+  "printing",
+  "small-business",
+  "order-invoice",
+  "yellow",
+  "bright",
+  "retro",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "alfa-slab-one",
+  "work-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffd23f",
+  "#1a1a1a",
+  "#c81e4a",
+  "#3a3424"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "in4c-stripe-print",
+  "name": "Print shop invoice",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "in4c-stripe-print-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "in4c-stripe-print-0",
+      "type": "shape",
+      "name": "Header band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 545.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "in4c-stripe-print-1",
+      "type": "shape",
+      "name": "Header cut",
+      "shape": "path",
+      "x": 0,
+      "y": 471.2,
+      "w": 2480,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M0 74.4L2480 0L2480 74.4Z"
+     },
+     {
+      "id": "in4c-stripe-print-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 456.32,
+      "y": 114.48399999999998,
+      "w": 982.08,
+      "h": 108.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Inkwell Print Co."
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 103.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-3",
+      "type": "text",
+      "name": "Tagline",
+      "x": 456.32,
+      "y": 238.716,
+      "w": 982.08,
+      "h": 142.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cards, signs and banners in 24 h"
+       }
+      ],
+      "font": "work-sans",
+      "size": 47.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffd9"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-4",
+      "type": "shape",
+      "name": "Logo shape",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 148.8,
+      "w": 198.4,
+      "h": 198.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 43.648
+     },
+     {
+      "id": "in4c-stripe-print-5",
+      "type": "icon",
+      "name": "Logo icon",
+      "icon": "lucide:printer",
+      "x": 248,
+      "y": 198.4,
+      "w": 99.2,
+      "h": 99.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "in4c-stripe-print-6",
+      "type": "text",
+      "name": "Document title",
+      "x": 1240,
+      "y": 136.4,
+      "w": 1041.6,
+      "h": 143.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Invoice"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 136.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-7",
+      "type": "text",
+      "name": "Meta label",
+      "x": 198.4,
+      "y": 644.8,
+      "w": 644.8,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Invoice no."
+       }
+      ],
+      "font": "work-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-8",
+      "type": "text",
+      "name": "Meta value",
+      "x": 198.4,
+      "y": 709.28,
+      "w": 644.8,
+      "h": 46.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "IPC-5521"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-9",
+      "type": "text",
+      "name": "Meta label",
+      "x": 892.8,
+      "y": 644.8,
+      "w": 644.8,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "work-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-a",
+      "type": "text",
+      "name": "Meta value",
+      "x": 892.8,
+      "y": 709.28,
+      "w": 644.8,
+      "h": 46.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6 August 2027"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-b",
+      "type": "text",
+      "name": "Meta label",
+      "x": 1587.2,
+      "y": 644.8,
+      "w": 644.8,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Due date"
+       }
+      ],
+      "font": "work-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-c",
+      "type": "text",
+      "name": "Meta value",
+      "x": 1587.2,
+      "y": 709.28,
+      "w": 644.8,
+      "h": 46.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "20 August 2027"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-d",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 818.4,
+      "w": 2083.2,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a26"
+      }
+     },
+     {
+      "id": "in4c-stripe-print-e",
+      "type": "text",
+      "name": "Block label",
+      "x": 198.4,
+      "y": 868,
+      "w": 1041.6,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Billed to"
+       }
+      ],
+      "font": "work-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-f",
+      "type": "text",
+      "name": "Block text",
+      "x": 198.4,
+      "y": 939.89,
+      "w": 1041.6,
+      "h": 172.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverlight Festival\nFestival Office\n3 Wharf Street, Riverton"
+       }
+      ],
+      "font": "work-sans",
+      "size": 39.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-g",
+      "type": "text",
+      "name": "Block label",
+      "x": 1289.6,
+      "y": 868,
+      "w": 992,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From"
+       }
+      ],
+      "font": "work-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-h",
+      "type": "text",
+      "name": "Block text",
+      "x": 1289.6,
+      "y": 939.89,
+      "w": 992,
+      "h": 172.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Inkwell Print Co.\n22 Mill Street, Riverton\nhello@inkwellprint.example"
+       }
+      ],
+      "font": "work-sans",
+      "size": 39.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-i",
+      "type": "shape",
+      "name": "Table header",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1314.4,
+      "w": 2083.2,
+      "h": 128.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a1f"
+      },
+      "radius": 7.4399999999999995
+     },
+     {
+      "id": "in4c-stripe-print-j",
+      "type": "text",
+      "name": "Column head",
+      "x": 233.12,
+      "y": 1350.68,
+      "w": 1013.82,
+      "h": 56.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Description"
+       }
+      ],
+      "font": "work-sans",
+      "size": 37.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-k",
+      "type": "text",
+      "name": "Column head",
+      "x": 1316.38,
+      "y": 1350.68,
+      "w": 180.54,
+      "h": 56.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Qty"
+       }
+      ],
+      "font": "work-sans",
+      "size": 37.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-l",
+      "type": "text",
+      "name": "Column head",
+      "x": 1566.37,
+      "y": 1350.68,
+      "w": 284.7,
+      "h": 56.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rate"
+       }
+      ],
+      "font": "work-sans",
+      "size": 37.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-m",
+      "type": "text",
+      "name": "Column head",
+      "x": 1920.51,
+      "y": 1350.68,
+      "w": 326.37,
+      "h": 56.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Amount"
+       }
+      ],
+      "font": "work-sans",
+      "size": 37.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-n",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1570.34,
+      "w": 2083.2,
+      "h": 1.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a1a"
+      }
+     },
+     {
+      "id": "in4c-stripe-print-o",
+      "type": "text",
+      "name": "Item",
+      "x": 233.12,
+      "y": 1486.37,
+      "w": 1013.82,
+      "h": 42.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A2 posters"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 40.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-p",
+      "type": "text",
+      "name": "Cell",
+      "x": 1306.46,
+      "y": 1477.17,
+      "w": 190.46,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "500"
+       }
+      ],
+      "font": "work-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-q",
+      "type": "text",
+      "name": "Cell",
+      "x": 1556.45,
+      "y": 1477.17,
+      "w": 294.62,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1.20"
+       }
+      ],
+      "font": "work-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-r",
+      "type": "text",
+      "name": "Cell",
+      "x": 1910.59,
+      "y": 1477.17,
+      "w": 336.29,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$600.00"
+       }
+      ],
+      "font": "work-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-s",
+      "type": "shape",
+      "name": "Table stripe",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1572.32,
+      "w": 2083.2,
+      "h": 128.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a0d"
+      }
+     },
+     {
+      "id": "in4c-stripe-print-t",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1699.3,
+      "w": 2083.2,
+      "h": 1.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a1a"
+      }
+     },
+     {
+      "id": "in4c-stripe-print-u",
+      "type": "text",
+      "name": "Item",
+      "x": 233.12,
+      "y": 1615.33,
+      "w": 1013.82,
+      "h": 42.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stage banners 3 × 1 m"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 40.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-v",
+      "type": "text",
+      "name": "Cell",
+      "x": 1306.46,
+      "y": 1606.13,
+      "w": 190.46,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6"
+       }
+      ],
+      "font": "work-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-w",
+      "type": "text",
+      "name": "Cell",
+      "x": 1556.45,
+      "y": 1606.13,
+      "w": 294.62,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$85.00"
+       }
+      ],
+      "font": "work-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-x",
+      "type": "text",
+      "name": "Cell",
+      "x": 1910.59,
+      "y": 1606.13,
+      "w": 336.29,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$510.00"
+       }
+      ],
+      "font": "work-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-y",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1828.26,
+      "w": 2083.2,
+      "h": 1.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a1a"
+      }
+     },
+     {
+      "id": "in4c-stripe-print-z",
+      "type": "text",
+      "name": "Item",
+      "x": 233.12,
+      "y": 1744.29,
+      "w": 1013.82,
+      "h": 42.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wristbands"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 40.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-10",
+      "type": "text",
+      "name": "Cell",
+      "x": 1306.46,
+      "y": 1735.09,
+      "w": 190.46,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8000"
+       }
+      ],
+      "font": "work-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-11",
+      "type": "text",
+      "name": "Cell",
+      "x": 1556.45,
+      "y": 1735.09,
+      "w": 294.62,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$0.08"
+       }
+      ],
+      "font": "work-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-12",
+      "type": "text",
+      "name": "Cell",
+      "x": 1910.59,
+      "y": 1735.09,
+      "w": 336.29,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$640.00"
+       }
+      ],
+      "font": "work-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-13",
+      "type": "shape",
+      "name": "Table stripe",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1830.24,
+      "w": 2083.2,
+      "h": 128.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a0d"
+      }
+     },
+     {
+      "id": "in4c-stripe-print-14",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1957.22,
+      "w": 2083.2,
+      "h": 1.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a1a"
+      }
+     },
+     {
+      "id": "in4c-stripe-print-15",
+      "type": "text",
+      "name": "Item",
+      "x": 233.12,
+      "y": 1873.25,
+      "w": 1013.82,
+      "h": 42.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Volunteer badges"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 40.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-16",
+      "type": "text",
+      "name": "Cell",
+      "x": 1306.46,
+      "y": 1864.05,
+      "w": 190.46,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "120"
+       }
+      ],
+      "font": "work-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-17",
+      "type": "text",
+      "name": "Cell",
+      "x": 1556.45,
+      "y": 1864.05,
+      "w": 294.62,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1.50"
+       }
+      ],
+      "font": "work-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-18",
+      "type": "text",
+      "name": "Cell",
+      "x": 1910.59,
+      "y": 1864.05,
+      "w": 336.29,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$180.00"
+       }
+      ],
+      "font": "work-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-19",
+      "type": "text",
+      "name": "Total label",
+      "x": 1438.4,
+      "y": 2058.4,
+      "w": 463.76,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Subtotal"
+       }
+      ],
+      "font": "work-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-1a",
+      "type": "text",
+      "name": "Total value",
+      "x": 1817.84,
+      "y": 2058.4,
+      "w": 429.04,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1,930.00"
+       }
+      ],
+      "font": "work-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-1b",
+      "type": "text",
+      "name": "Total label",
+      "x": 1438.4,
+      "y": 2144.55,
+      "w": 463.76,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tax (8%)"
+       }
+      ],
+      "font": "work-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-1c",
+      "type": "text",
+      "name": "Total value",
+      "x": 1817.84,
+      "y": 2144.55,
+      "w": 429.04,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$154.40"
+       }
+      ],
+      "font": "work-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-1d",
+      "type": "shape",
+      "name": "Total band",
+      "shape": "rect",
+      "x": 1403.68,
+      "y": 2240.62,
+      "w": 877.92,
+      "h": 158.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "radius": 9.920000000000002
+     },
+     {
+      "id": "in4c-stripe-print-1e",
+      "type": "text",
+      "name": "Total due label",
+      "x": 1438.4,
+      "y": 2288.71,
+      "w": 421.6,
+      "h": 62.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Total due"
+       }
+      ],
+      "font": "work-sans",
+      "size": 41.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-1f",
+      "type": "text",
+      "name": "Total due",
+      "x": 1775.68,
+      "y": 2289.9,
+      "w": 471.2,
+      "h": 60.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$2,084.40"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 57.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-1g",
+      "type": "text",
+      "name": "Block label",
+      "x": 198.4,
+      "y": 2058.4,
+      "w": 1041.6,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Payment"
+       }
+      ],
+      "font": "work-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-1h",
+      "type": "text",
+      "name": "Block text",
+      "x": 198.4,
+      "y": 2130.29,
+      "w": 1041.6,
+      "h": 57.57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Card, bank transfer or account"
+       }
+      ],
+      "font": "work-sans",
+      "size": 39.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-1i",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 3111.2,
+      "w": 2083.2,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a26"
+      }
+     },
+     {
+      "id": "in4c-stripe-print-1j",
+      "type": "text",
+      "name": "Terms",
+      "x": 198.4,
+      "y": 3160.8,
+      "w": 2083.2,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Payment is due within 14 days. Thank you!"
+       }
+      ],
+      "font": "work-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in4c-stripe-print-1k",
+      "type": "text",
+      "name": "Footer",
+      "x": 198.4,
+      "y": 3359.2,
+      "w": 2083.2,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0179  ·  inkwellprint.example"
+       }
+      ],
+      "font": "work-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "in4c-stripe-print",
+   "locale": "en",
+   "tags": [
+    "invoice",
+    "billing",
+    "a4",
+    "business-document",
+    "payment",
+    "topic:business",
+    "topic:retro",
+    "print-shop",
+    "printing",
+    "small-business",
+    "order-invoice",
+    "yellow",
+    "bright",
+    "retro",
+    "english"
+   ]
+  }
+ }
+}

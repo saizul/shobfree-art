@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@art/media playground</title>
+    <style>
+      body { margin: 0; font: 14px/1.4 system-ui, sans-serif; background: #fff; color: #111827; }
+      header { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 10px 14px; border-bottom: 1px solid #e5e7eb; }
+      header button, header select { font: inherit; padding: 6px 10px; border: 1px solid #d1d5db; border-radius: 8px; background: #fff; cursor: pointer; }
+      #status { color: #4b5563; margin-left: auto; }
+      #stage, #helper { position: absolute; left: -10000px; top: 0; width: 600px; height: 600px; }
+      main { display: flex; flex-wrap: wrap; gap: 14px; padding: 14px; }
+      canvas.view { max-width: min(640px, 92vw); height: auto; border: 1px solid #e5e7eb; border-radius: 10px; background: repeating-conic-gradient(#f3f4f6 0 25%, #fff 0 50%) 0 0 / 16px 16px; }
+      input[type=range] { width: min(640px, 92vw); }
+    </style>
+  </head>
+  <body>
+    <header>
+      <button id="play">Play</button>
+      <span id="time">0.0 s</span>
+      <button id="gif">GIF</button><button id="mp4">MP4</button><button id="webm">WebM</button>
+      <span id="status">loading…</span>
+    </header>
+    <main>
+      <div>
+        <canvas id="view" class="view"></canvas><br />
+        <input id="scrub" type="range" min="0" max="1000" value="0" />
+      </div>
+      <div id="out"></div>
+    </main>
+    <div id="stage"></div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

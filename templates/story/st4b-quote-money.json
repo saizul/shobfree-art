@@ -1,0 +1,256 @@
+{
+ "id": "st4b-quote-money",
+ "title": {
+  "en": "Money quote story",
+  "bn": "টাকা নিয়ে উক্তি স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:finance",
+  "story",
+  "quote",
+  "topic:motivation"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-quote-money",
+  "name": "Money quote story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-quote-money-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b3b2e"
+    },
+    "objects": [
+     {
+      "id": "st4b-quote-money-0",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-15",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 500,
+       "y": 0,
+       "w": 600,
+       "h": 1067
+      }
+     },
+     {
+      "id": "st4b-quote-money-1",
+      "type": "shape",
+      "name": "Dark wash",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11111185"
+      }
+     },
+     {
+      "id": "st4b-quote-money-2",
+      "type": "shape",
+      "name": "Frame",
+      "shape": "rect",
+      "x": 97.2,
+      "y": 233.28,
+      "w": 885.6,
+      "h": 1453.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#ffffffb3",
+       "w": 3.24
+      }
+     },
+     {
+      "id": "st4b-quote-money-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 162,
+      "y": 672.48,
+      "w": 756,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thought for the week"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-quote-money-4",
+      "type": "text",
+      "name": "Quote",
+      "x": 162,
+      "y": 747.03,
+      "w": 756,
+      "h": 419.48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A budget is just telling your money where to go instead of wondering where it went."
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.9,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-quote-money-5",
+      "type": "text",
+      "name": "Author",
+      "x": 162,
+      "y": 1198.92,
+      "w": 756,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "— Brightpath Money"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-quote-money-7",
+      "type": "shape",
+      "name": "Handle plate",
+      "shape": "rect",
+      "x": 301.2,
+      "y": 1659.17,
+      "w": 477.6,
+      "h": 55.11,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111e6"
+      }
+     },
+     {
+      "id": "st4b-quote-money-6",
+      "type": "text",
+      "name": "Handle",
+      "x": 312,
+      "y": 1665.645,
+      "w": 456,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@brightpath.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-15": {
+    "id": "city-15",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/city-15.webp",
+    "name": "city-15"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-quote-money",
+   "locale": "en",
+   "tags": [
+    "topic:finance",
+    "story",
+    "quote",
+    "topic:motivation"
+   ]
+  }
+ }
+}

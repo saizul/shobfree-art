@@ -1,0 +1,244 @@
+{
+ "id": "ig4m-split-vs",
+ "title": {
+  "en": "Diagonal split two-photo collage"
+ },
+ "category": "instagram-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "photo collage",
+  "collage",
+  "photo grid",
+  "picture collage",
+  "drag and drop photos",
+  "photo frame",
+  "instagram post",
+  "instagram",
+  "social media post",
+  "personal",
+  "everyday",
+  "topic:travel",
+  "topic:bold",
+  "2 photos",
+  "diagonal",
+  "split",
+  "mountains vs beach",
+  "square",
+  "red",
+  "maroon",
+  "bold",
+  "bold condensed",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "roboto",
+  "anton"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ig4m-split-vs",
+  "name": "Diagonal split two-photo collage",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ig4m-split-vs-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#7f1d1d"
+    },
+    "objects": [
+     {
+      "id": "ig4m-split-vs-0",
+      "type": "image",
+      "name": "Photo: mountain",
+      "asset": "mountain-04",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 475.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 180,
+       "w": 1600,
+       "h": 704
+      },
+      "mask": {
+       "d": "M0 0H1V0.682L0 1Z"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "M0 0H1V0.682L0 1Z"
+      }
+     },
+     {
+      "id": "ig4m-split-vs-1",
+      "type": "image",
+      "name": "Photo: beach",
+      "asset": "beach-03",
+      "x": 0,
+      "y": 604.8,
+      "w": 1080,
+      "h": 475.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 200,
+       "w": 1280,
+       "h": 563
+      },
+      "mask": {
+       "d": "M0 0.318L1 0V1H0Z"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "M0 0.318L1 0V1H0Z"
+      }
+     },
+     {
+      "id": "ig4m-split-vs-2",
+      "type": "shape",
+      "name": "Slanted band",
+      "shape": "path",
+      "x": 0,
+      "y": 324,
+      "w": 1080,
+      "h": 432,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M0 151.2L1080 0L1080 280.8L0 432Z"
+     },
+     {
+      "id": "ig4m-split-vs-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 140.4,
+      "y": 472.44,
+      "w": 799.2,
+      "h": 40.74,
+      "rot": -8,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pick one"
+       }
+      ],
+      "font": "roboto",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4m-split-vs-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 140.4,
+      "y": 519.66,
+      "w": 799.2,
+      "h": 87.9,
+      "rot": -8,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mountains or Beach?"
+       }
+      ],
+      "font": "anton",
+      "size": 87.9,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "mountain-04": {
+    "id": "mountain-04",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1064,
+    "url": "/templates/assets/mountain-04.webp",
+    "name": "mountain-04"
+   },
+   "beach-03": {
+    "id": "beach-03",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 964,
+    "url": "/templates/assets/beach-03.webp",
+    "name": "beach-03"
+   }
+  },
+  "meta": {
+   "templateId": "ig4m-split-vs",
+   "locale": "en",
+   "tags": [
+    "photo collage",
+    "collage",
+    "photo grid",
+    "picture collage",
+    "drag and drop photos",
+    "photo frame",
+    "instagram post",
+    "instagram",
+    "social media post",
+    "personal",
+    "everyday",
+    "topic:travel",
+    "topic:bold",
+    "2 photos",
+    "diagonal",
+    "split",
+    "mountains vs beach",
+    "square",
+    "red",
+    "maroon",
+    "bold",
+    "bold condensed",
+    "english"
+   ]
+  }
+ }
+}

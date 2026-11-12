@@ -1,0 +1,397 @@
+{
+ "id": "xp4a-factcheck-stats",
+ "title": {
+  "en": "Statistic fact check X post",
+  "bn": "পরিসংখ্যান ফ্যাক্ট চেক"
+ },
+ "category": "x-post",
+ "size": {
+  "w": 1600,
+  "h": 900,
+  "presetId": "x-post"
+ },
+ "tags": [
+  "topic:news",
+  "news",
+  "english",
+  "fact-check",
+  "data"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "xp4a-factcheck-stats",
+  "name": "Statistic fact check X post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1600,
+   "h": 900,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post"
+  },
+  "pages": [
+   {
+    "id": "xp4a-factcheck-stats-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.5,
+     "cy": 0,
+     "r": 1.1,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#dbeafe"
+      },
+      {
+       "o": 1,
+       "c": "#eff6ff"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "xp4a-factcheck-stats-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 58.5,
+      "y": 58.5,
+      "w": 800,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Numbers check"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-factcheck-stats-1",
+      "type": "shape",
+      "name": "Claim card",
+      "shape": "rect",
+      "x": 58.5,
+      "y": 326.88,
+      "w": 741.5,
+      "h": 246.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 18,
+      "shadow": {
+       "c": "#00000029",
+       "x": 0,
+       "y": 7.2,
+       "blur": 27
+      }
+     },
+     {
+      "id": "xp4a-factcheck-stats-2",
+      "type": "text",
+      "name": "Claim label",
+      "x": 103.5,
+      "y": 371.88,
+      "w": 800,
+      "h": 32.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "THE CLAIM"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 21.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-factcheck-stats-3",
+      "type": "text",
+      "name": "Claim",
+      "x": 103.5,
+      "y": 422.28,
+      "w": 651.5,
+      "h": 105.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "“Bus ridership doubled this year.”"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 50.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-factcheck-stats-4",
+      "type": "shape",
+      "name": "Gauge sector",
+      "shape": "path",
+      "x": 948,
+      "y": 94.5,
+      "w": 504,
+      "h": 504,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f9d55"
+      },
+      "d": "M0 252A252 252 0 0 1 118.5 38.3L150.5 89.6A191.5 191.5 0 0 0 60.5 252Z"
+     },
+     {
+      "id": "xp4a-factcheck-stats-5",
+      "type": "shape",
+      "name": "Gauge sector",
+      "shape": "path",
+      "x": 948,
+      "y": 94.5,
+      "w": 504,
+      "h": 504,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d98a0b"
+      },
+      "d": "M133.7 29.5A252 252 0 0 1 370.3 29.5L341.9 82.9A191.5 191.5 0 0 0 162.1 82.9Z"
+     },
+     {
+      "id": "xp4a-factcheck-stats-6",
+      "type": "shape",
+      "name": "Gauge sector",
+      "shape": "path",
+      "x": 948,
+      "y": 94.5,
+      "w": 504,
+      "h": 504,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d1332e"
+      },
+      "d": "M385.5 38.3A252 252 0 0 1 504 252L443.5 252A191.5 191.5 0 0 0 353.5 89.6Z"
+     },
+     {
+      "id": "xp4a-factcheck-stats-7",
+      "type": "shape",
+      "name": "Gauge needle",
+      "shape": "path",
+      "x": 948,
+      "y": 94.5,
+      "w": 504,
+      "h": 504,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "d": "M234 244.9L315.8 90.8L270 259.1ZM284.9 252L284.1 259.3L281.6 266.3L277.7 272.5L272.5 277.7L266.3 281.6L259.3 284.1L252 284.9L244.7 284.1L237.7 281.6L231.5 277.7L226.3 272.5L222.4 266.3L219.9 259.3L219.1 252L219.9 244.7L222.4 237.7L226.3 231.5L231.5 226.3L237.7 222.4L244.7 219.9L252 219.1L259.3 219.9L266.3 222.4L272.5 226.3L277.7 231.5L281.6 237.7L284.1 244.7Z"
+     },
+     {
+      "id": "xp4a-factcheck-stats-8",
+      "type": "text",
+      "name": "Verdict",
+      "x": 800,
+      "y": 382.5,
+      "w": 741.5,
+      "h": 75.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "EXAGGERATED"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 72,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-factcheck-stats-9",
+      "type": "shape",
+      "name": "Verdict rule",
+      "shape": "rect",
+      "x": 1098.75,
+      "y": 467.1,
+      "w": 144,
+      "h": 7.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d98a0b"
+      }
+     },
+     {
+      "id": "xp4a-factcheck-stats-a",
+      "type": "text",
+      "name": "Explanation",
+      "x": 818,
+      "y": 494.1,
+      "w": 723.5,
+      "h": 89.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ridership rose 18%, from 2.1 to 2.5 million trips a month. Strong growth, but not double."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 29.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-factcheck-stats-b",
+      "type": "text",
+      "name": "Brand",
+      "x": 101.25,
+      "y": 823.5,
+      "w": 159,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Civic Wire"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 22.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-factcheck-stats-c",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 58.5,
+      "y": 825.75,
+      "w": 29.25,
+      "h": 29.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "d": "M14.6 0L19 10.3L29.3 14.6L19 19L14.6 29.3L10.3 19L0 14.6L10.3 10.3Z"
+     },
+     {
+      "id": "xp4a-factcheck-stats-d",
+      "type": "text",
+      "name": "Handle",
+      "x": 829.66,
+      "y": 823.5,
+      "w": 711.84,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@civicwire.example"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 22.5,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "xp4a-factcheck-stats",
+   "locale": "en",
+   "tags": [
+    "topic:news",
+    "news",
+    "english",
+    "fact-check",
+    "data"
+   ]
+  }
+ }
+}

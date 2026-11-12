@@ -1,0 +1,484 @@
+{
+ "id": "ep4i-player-book-st",
+ "title": {
+  "en": "Book podcast player story"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "story",
+  "instagram story",
+  "vertical",
+  "podcast episode",
+  "episode card",
+  "new episode",
+  "podcast promo",
+  "topic:education",
+  "topic:lifestyle",
+  "now playing",
+  "book podcast",
+  "reading",
+  "cream",
+  "orange",
+  "warm",
+  "serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lora",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ep4i-player-book-st",
+  "name": "Book podcast player story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "ep4i-player-book-st-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#b8410c"
+      },
+      {
+       "o": 1,
+       "c": "#813310"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ep4i-player-book-st-0",
+      "type": "shape",
+      "name": "Player card",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 364.8,
+      "w": 928.8,
+      "h": 1190.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 43.2,
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 15.12,
+       "blur": 54
+      }
+     },
+     {
+      "id": "ep4i-player-book-st-1",
+      "type": "shape",
+      "name": "Cover tile",
+      "shape": "rect",
+      "x": 129.6,
+      "y": 418.8,
+      "w": 390.1,
+      "h": 390.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "radius": 25.92
+     },
+     {
+      "id": "ep4i-player-book-st-2",
+      "type": "shape",
+      "name": "Cover waveform",
+      "shape": "path",
+      "x": 188.11,
+      "y": 535.83,
+      "w": 273.07,
+      "h": 156.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f2c14e"
+      },
+      "d": "M5.7 47.5H5.7Q11.5 47.5 11.5 53.2V102.8Q11.5 108.5 5.7 108.5H5.7Q0 108.5 0 102.8V53.2Q0 47.5 5.7 47.5ZM25.2 36.7H25.2Q31 36.7 31 42.5V113.6Q31 119.3 25.2 119.3H25.2Q19.5 119.3 19.5 113.6V42.5Q19.5 36.7 25.2 36.7ZM44.7 51.7H44.7Q50.5 51.7 50.5 57.5V98.6Q50.5 104.3 44.7 104.3H44.7Q39 104.3 39 98.6V57.5Q39 51.7 44.7 51.7ZM64.3 50.9H64.3Q70 50.9 70 56.6V99.4Q70 105.1 64.3 105.1H64.3Q58.5 105.1 58.5 99.4V56.6Q58.5 50.9 64.3 50.9ZM83.8 34.5H83.8Q89.5 34.5 89.5 40.3V115.8Q89.5 121.5 83.8 121.5H83.8Q78 121.5 78 115.8V40.3Q78 34.5 83.8 34.5ZM103.3 36.7H103.3Q109 36.7 109 42.5V113.6Q109 119.3 103.3 119.3H103.3Q97.5 119.3 97.5 113.6V42.5Q97.5 36.7 103.3 36.7ZM122.8 11.9H122.8Q128.5 11.9 128.5 17.6V138.4Q128.5 144.2 122.8 144.2H122.8Q117 144.2 117 138.4V17.6Q117 11.9 122.8 11.9ZM142.3 40.1H142.3Q148 40.1 148 45.8V110.2Q148 116 142.3 116H142.3Q136.5 116 136.5 110.2V45.8Q136.5 40.1 142.3 40.1ZM161.8 5H161.8Q167.5 5 167.5 10.7V145.3Q167.5 151.1 161.8 151.1H161.8Q156 151.1 156 145.3V10.7Q156 5 161.8 5ZM181.3 26H181.3Q187 26 187 31.7V124.3Q187 130.1 181.3 130.1H181.3Q175.5 130.1 175.5 124.3V31.7Q175.5 26 181.3 26ZM200.8 33.7H200.8Q206.5 33.7 206.5 39.4V116.6Q206.5 122.4 200.8 122.4H200.8Q195 122.4 195 116.6V39.4Q195 33.7 200.8 33.7ZM220.3 26.2H220.3Q226 26.2 226 31.9V124.1Q226 129.9 220.3 129.9H220.3Q214.6 129.9 214.6 124.1V31.9Q214.6 26.2 220.3 26.2ZM239.8 53.9H239.8Q245.5 53.9 245.5 59.6V96.4Q245.5 102.2 239.8 102.2H239.8Q234.1 102.2 234.1 96.4V59.6Q234.1 53.9 239.8 53.9ZM259.3 57.8H259.3Q265 57.8 265 63.5V92.5Q265 98.3 259.3 98.3H259.3Q253.6 98.3 253.6 92.5V63.5Q253.6 57.8 259.3 57.8Z"
+     },
+     {
+      "id": "ep4i-player-book-st-3",
+      "type": "text",
+      "name": "Show name",
+      "x": 562.9,
+      "y": 461.07,
+      "w": 387.5,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Margins & Mugs"
+       }
+      ],
+      "font": "lora",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-book-st-4",
+      "type": "text",
+      "name": "Episode",
+      "x": 562.9,
+      "y": 516.18,
+      "w": 387.5,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Episode 21"
+       }
+      ],
+      "font": "lora",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-book-st-5",
+      "type": "text",
+      "name": "Episode title",
+      "x": 562.9,
+      "y": 577.74,
+      "w": 387.5,
+      "h": 188.89,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Books we abandoned (and why)"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 58.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-book-st-6",
+      "type": "shape",
+      "name": "Scrubber track",
+      "shape": "rect",
+      "x": 129.6,
+      "y": 884.5,
+      "w": 820.8,
+      "h": 12.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c191726"
+      },
+      "radius": 6.48
+     },
+     {
+      "id": "ep4i-player-book-st-7",
+      "type": "shape",
+      "name": "Scrubber progress",
+      "shape": "rect",
+      "x": 129.6,
+      "y": 884.5,
+      "w": 262.66,
+      "h": 12.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "radius": 6.48
+     },
+     {
+      "id": "ep4i-player-book-st-8",
+      "type": "shape",
+      "name": "Scrubber knob",
+      "shape": "ellipse",
+      "x": 372.82,
+      "y": 871.54,
+      "w": 38.88,
+      "h": 38.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "ep4i-player-book-st-9",
+      "type": "text",
+      "name": "Elapsed",
+      "x": 129.6,
+      "y": 916.9,
+      "w": 246.24,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "03:12"
+       }
+      ],
+      "font": "lora",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-book-st-a",
+      "type": "text",
+      "name": "Remaining",
+      "x": 704.16,
+      "y": 916.9,
+      "w": 246.24,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "-47:30"
+       }
+      ],
+      "font": "lora",
+      "size": 27,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-book-st-b",
+      "type": "shape",
+      "name": "Play button",
+      "shape": "ellipse",
+      "x": 464.4,
+      "y": 981.7,
+      "w": 151.2,
+      "h": 151.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      }
+     },
+     {
+      "id": "ep4i-player-book-st-c",
+      "type": "shape",
+      "name": "Play icon",
+      "shape": "path",
+      "x": 515.81,
+      "y": 1023.28,
+      "w": 68.04,
+      "h": 68.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M12.2 0L68 34L12.2 68Z"
+     },
+     {
+      "id": "ep4i-player-book-st-d",
+      "type": "icon",
+      "name": "Back",
+      "icon": "ph:skip-back-fill",
+      "x": 298.08,
+      "y": 1029.22,
+      "w": 56.16,
+      "h": 56.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      }
+     },
+     {
+      "id": "ep4i-player-book-st-e",
+      "type": "icon",
+      "name": "Forward",
+      "icon": "ph:skip-forward-fill",
+      "x": 725.76,
+      "y": 1029.22,
+      "w": 56.16,
+      "h": 56.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      }
+     },
+     {
+      "id": "ep4i-player-book-st-f",
+      "type": "text",
+      "name": "Description",
+      "x": 75.6,
+      "y": 1653.57,
+      "w": 928.8,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "An honest chat about quitting books without guilt."
+       }
+      ],
+      "font": "lora",
+      "size": 34.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ep4i-player-book-st-h",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 383.76,
+      "y": 1716.27,
+      "w": 312.49,
+      "h": 72.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 36.480000000000004
+     },
+     {
+      "id": "ep4i-player-book-st-g",
+      "type": "text",
+      "name": "Call to action",
+      "x": 410,
+      "y": 1730.85,
+      "w": 260,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Play episode"
+       }
+      ],
+      "font": "lora",
+      "size": 29.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ep4i-player-book-st",
+   "locale": "en",
+   "tags": [
+    "story",
+    "instagram story",
+    "vertical",
+    "podcast episode",
+    "episode card",
+    "new episode",
+    "podcast promo",
+    "topic:education",
+    "topic:lifestyle",
+    "now playing",
+    "book podcast",
+    "reading",
+    "cream",
+    "orange",
+    "warm",
+    "serif",
+    "english"
+   ]
+  }
+ }
+}

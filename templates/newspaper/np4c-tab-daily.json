@@ -1,0 +1,723 @@
+{
+ "id": "np4c-tab-daily",
+ "title": {
+  "en": "Tabloid newspaper front page"
+ },
+ "category": "newspaper",
+ "size": {
+  "w": 3300,
+  "h": 5100,
+  "presetId": "newspaper"
+ },
+ "tags": [
+  "newspaper",
+  "front-page",
+  "print",
+  "fictional-news",
+  "editorial",
+  "topic:news",
+  "topic:bold",
+  "tabloid",
+  "big-headline",
+  "red-top",
+  "daily-news",
+  "coral",
+  "warm",
+  "bold",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton",
+  "roboto"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "np4c-tab-daily",
+  "name": "Tabloid newspaper front page",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3300,
+   "h": 5100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "newspaper"
+  },
+  "pages": [
+   {
+    "id": "np4c-tab-daily-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "np4c-tab-daily-0",
+      "type": "shape",
+      "name": "Nameplate box",
+      "shape": "rect",
+      "x": 132,
+      "y": 132,
+      "w": 1914,
+      "h": 495,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "np4c-tab-daily-1",
+      "type": "text",
+      "name": "Nameplate",
+      "x": 198,
+      "y": 248.5,
+      "w": 1782,
+      "h": 262,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "THE DAILY BEACON"
+       }
+      ],
+      "font": "anton",
+      "size": 262,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-daily-2",
+      "type": "text",
+      "name": "Date",
+      "x": 2112,
+      "y": 243.11,
+      "w": 1056,
+      "h": 76.56,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Friday 12 March 2027"
+       }
+      ],
+      "font": "roboto",
+      "size": 52.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-daily-3",
+      "type": "text",
+      "name": "Edition",
+      "x": 2112,
+      "y": 339.48,
+      "w": 1056,
+      "h": 62.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverton’s favourite paper"
+       }
+      ],
+      "font": "roboto",
+      "size": 42.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#444444"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-daily-4",
+      "type": "text",
+      "name": "Price",
+      "x": 2112,
+      "y": 421.48,
+      "w": 1056,
+      "h": 94.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1"
+       }
+      ],
+      "font": "anton",
+      "size": 94.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-daily-5",
+      "type": "shape",
+      "name": "Teaser box",
+      "shape": "rect",
+      "x": 132,
+      "y": 693,
+      "w": 985.6,
+      "h": 297,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ac3818"
+      }
+     },
+     {
+      "id": "np4c-tab-daily-6",
+      "type": "text",
+      "name": "Teaser section",
+      "x": 178.2,
+      "y": 732.6,
+      "w": 893.2,
+      "h": 57.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SPORT"
+       }
+      ],
+      "font": "roboto",
+      "size": 39.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-daily-7",
+      "type": "text",
+      "name": "Teaser",
+      "x": 178.2,
+      "y": 798.6,
+      "w": 893.2,
+      "h": 69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rovers in the semi-final!"
+       }
+      ],
+      "font": "anton",
+      "size": 69,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-daily-8",
+      "type": "shape",
+      "name": "Teaser box",
+      "shape": "rect",
+      "x": 1157.2,
+      "y": 693,
+      "w": 985.6,
+      "h": 297,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#7f2a12"
+      }
+     },
+     {
+      "id": "np4c-tab-daily-9",
+      "type": "text",
+      "name": "Teaser section",
+      "x": 1203.4,
+      "y": 732.6,
+      "w": 893.2,
+      "h": 57.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "MONEY"
+       }
+      ],
+      "font": "roboto",
+      "size": 39.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-daily-a",
+      "type": "text",
+      "name": "Teaser",
+      "x": 1203.4,
+      "y": 798.6,
+      "w": 893.2,
+      "h": 69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Win a year of free groceries"
+       }
+      ],
+      "font": "anton",
+      "size": 69,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-daily-b",
+      "type": "shape",
+      "name": "Teaser box",
+      "shape": "rect",
+      "x": 2182.4,
+      "y": 693,
+      "w": 985.6,
+      "h": 297,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1c1c"
+      }
+     },
+     {
+      "id": "np4c-tab-daily-c",
+      "type": "text",
+      "name": "Teaser section",
+      "x": 2228.6,
+      "y": 732.6,
+      "w": 893.2,
+      "h": 57.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "TV"
+       }
+      ],
+      "font": "roboto",
+      "size": 39.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-daily-d",
+      "type": "text",
+      "name": "Teaser",
+      "x": 2228.6,
+      "y": 798.6,
+      "w": 893.2,
+      "h": 69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Your weekend guide inside"
+       }
+      ],
+      "font": "anton",
+      "size": 69,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-daily-e",
+      "type": "text",
+      "name": "Headline",
+      "x": 132,
+      "y": 1056,
+      "w": 3036,
+      "h": 1239.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "CAT RESCUED FROM CRANE AFTER THREE DAYS"
+       }
+      ],
+      "font": "anton",
+      "size": 434.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-daily-f",
+      "type": "text",
+      "name": "Subhead",
+      "x": 132,
+      "y": 2335.06,
+      "w": 3036,
+      "h": 101.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Firefighters climb 40 metres to bring Biscuit home"
+       }
+      ],
+      "font": "anton",
+      "size": 101.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-daily-g",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-09",
+      "x": 132,
+      "y": 2502.66,
+      "w": 3036,
+      "h": 1934.34,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 23,
+       "w": 1600,
+       "h": 1019
+      }
+     },
+     {
+      "id": "np4c-tab-daily-i",
+      "type": "shape",
+      "name": "Caption box",
+      "shape": "rect",
+      "x": 184.8,
+      "y": 4154.85,
+      "w": 1742.4,
+      "h": 222.75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#000000c7"
+      }
+     },
+     {
+      "id": "np4c-tab-daily-h",
+      "type": "text",
+      "name": "Caption",
+      "x": 231,
+      "y": 4194.45,
+      "w": 1650,
+      "h": 143.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The crane at the Dock Road building site where Biscuit spent three nights. (Sample photo)"
+       }
+      ],
+      "font": "roboto",
+      "size": 49.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-daily-j",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 132,
+      "y": 4470,
+      "w": 3036,
+      "h": 9.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "np4c-tab-daily-k",
+      "type": "text",
+      "name": "Article text",
+      "x": 132,
+      "y": 4503,
+      "w": 719.4,
+      "h": 182.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A ginger cat called Biscuit is home safe after spending three days at the top of a"
+       }
+      ],
+      "font": "roboto",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-daily-l",
+      "type": "text",
+      "name": "Article text",
+      "x": 904.2,
+      "y": 4503,
+      "w": 719.4,
+      "h": 243.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "building-site crane in Riverton. Builders spotted the cat on Tuesday morning and called the fire service when"
+       }
+      ],
+      "font": "roboto",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-daily-m",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 877.8,
+      "y": 4503,
+      "w": 2.15,
+      "h": 498,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1111114d"
+      }
+     },
+     {
+      "id": "np4c-tab-daily-n",
+      "type": "text",
+      "name": "Article text",
+      "x": 1676.4,
+      "y": 4503,
+      "w": 719.4,
+      "h": 182.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "it would not come down. Firefighters climbed the crane on Thursday evening and carried Biscuit down in"
+       }
+      ],
+      "font": "roboto",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-daily-o",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 1650,
+      "y": 4503,
+      "w": 2.15,
+      "h": 498,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1111114d"
+      }
+     },
+     {
+      "id": "np4c-tab-daily-p",
+      "type": "text",
+      "name": "Article text",
+      "x": 2448.6,
+      "y": 4503,
+      "w": 719.4,
+      "h": 121.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "a backpack. Her owner said she would not be allowed out for a while."
+       }
+      ],
+      "font": "roboto",
+      "size": 42.9,
+      "weight": 400,
+      "align": "justify",
+      "lineH": 1.42,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np4c-tab-daily-q",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 2422.2,
+      "y": 4503,
+      "w": 2.15,
+      "h": 498,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1111114d"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-09": {
+    "id": "city-09",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1065,
+    "url": "/templates/assets/city-09.webp",
+    "name": "city-09"
+   }
+  },
+  "meta": {
+   "templateId": "np4c-tab-daily",
+   "locale": "en",
+   "tags": [
+    "newspaper",
+    "front-page",
+    "print",
+    "fictional-news",
+    "editorial",
+    "topic:news",
+    "topic:bold",
+    "tabloid",
+    "big-headline",
+    "red-top",
+    "daily-news",
+    "coral",
+    "warm",
+    "bold",
+    "english"
+   ]
+  }
+ }
+}

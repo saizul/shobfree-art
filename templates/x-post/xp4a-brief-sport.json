@@ -1,0 +1,767 @@
+{
+ "id": "xp4a-brief-sport",
+ "title": {
+  "en": "Sports news roundup X post",
+  "bn": "খেলার খবর রাউন্ডআপ"
+ },
+ "category": "x-post",
+ "size": {
+  "w": 1600,
+  "h": 900,
+  "presetId": "x-post"
+ },
+ "tags": [
+  "topic:news",
+  "news",
+  "english",
+  "briefing",
+  "sports"
+ ],
+ "locale": "en",
+ "fonts": [
+  "source-sans-3",
+  "oswald"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "xp4a-brief-sport",
+  "name": "Sports news roundup X post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1600,
+   "h": 900,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post"
+  },
+  "pages": [
+   {
+    "id": "xp4a-brief-sport-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#18181b"
+    },
+    "objects": [
+     {
+      "id": "xp4a-brief-sport-0",
+      "type": "shape",
+      "name": "Header panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 576,
+      "h": 900,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      }
+     },
+     {
+      "id": "xp4a-brief-sport-1",
+      "type": "shape",
+      "name": "Date tile",
+      "shape": "rect",
+      "x": 58.5,
+      "y": 58.5,
+      "w": 180,
+      "h": 201.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 14.4,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 7.2,
+       "blur": 22.5
+      }
+     },
+     {
+      "id": "xp4a-brief-sport-2",
+      "type": "shape",
+      "name": "Date band",
+      "shape": "rect",
+      "x": 58.5,
+      "y": 58.5,
+      "w": 180,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 14.4
+     },
+     {
+      "id": "xp4a-brief-sport-3",
+      "type": "shape",
+      "name": "Date band base",
+      "shape": "rect",
+      "x": 58.5,
+      "y": 90.9,
+      "w": 180,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "xp4a-brief-sport-4",
+      "type": "text",
+      "name": "Month",
+      "x": 72.9,
+      "y": 68.475,
+      "w": 151.2,
+      "h": 34.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "JUL"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 22.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-5",
+      "type": "text",
+      "name": "Day",
+      "x": 69.3,
+      "y": 120.00000000000001,
+      "w": 158.4,
+      "h": 99,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "08"
+       }
+      ],
+      "font": "oswald",
+      "size": 99,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-6",
+      "type": "text",
+      "name": "Weekday",
+      "x": 72.9,
+      "y": 222.6,
+      "w": 151.2,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Monday"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 20,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 58.5,
+      "y": 296.1,
+      "w": 459,
+      "h": 141.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weekend sport in brief"
+       }
+      ],
+      "font": "oswald",
+      "size": 69.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-8",
+      "type": "text",
+      "name": "Subheading",
+      "x": 58.5,
+      "y": 455.47,
+      "w": 459,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Scores, signings and what is next"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-9",
+      "type": "text",
+      "name": "Number",
+      "x": 621,
+      "y": 72,
+      "w": 90,
+      "h": 59.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "01"
+       }
+      ],
+      "font": "oswald",
+      "size": 59.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-b",
+      "type": "shape",
+      "name": "Category shape",
+      "shape": "rect",
+      "x": 729,
+      "y": 72.9,
+      "w": 152.64,
+      "h": 49.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 24.9
+     },
+     {
+      "id": "xp4a-brief-sport-a",
+      "type": "text",
+      "name": "Category",
+      "x": 746.82,
+      "y": 82.80000000000001,
+      "w": 117,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Football"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 20,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-c",
+      "type": "text",
+      "name": "Headline item",
+      "x": 729,
+      "y": 133.5,
+      "w": 812.5,
+      "h": 35.39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rovers win the derby 2–1 in stoppage time"
+       }
+      ],
+      "font": "oswald",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-d",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 729,
+      "y": 253.35,
+      "w": 812.5,
+      "h": 1.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3f3f46"
+      }
+     },
+     {
+      "id": "xp4a-brief-sport-e",
+      "type": "text",
+      "name": "Number",
+      "x": 621,
+      "y": 267.75,
+      "w": 90,
+      "h": 59.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "02"
+       }
+      ],
+      "font": "oswald",
+      "size": 59.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-g",
+      "type": "shape",
+      "name": "Category shape",
+      "shape": "rect",
+      "x": 729,
+      "y": 268.65,
+      "w": 141.64,
+      "h": 49.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 24.9
+     },
+     {
+      "id": "xp4a-brief-sport-f",
+      "type": "text",
+      "name": "Category",
+      "x": 746.82,
+      "y": 278.54999999999995,
+      "w": 106,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Running"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 20,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-h",
+      "type": "text",
+      "name": "Headline item",
+      "x": 729,
+      "y": 329.25,
+      "w": 812.5,
+      "h": 35.39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "City marathon sells out in 40 minutes"
+       }
+      ],
+      "font": "oswald",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-i",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 729,
+      "y": 449.1,
+      "w": 812.5,
+      "h": 1.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3f3f46"
+      }
+     },
+     {
+      "id": "xp4a-brief-sport-j",
+      "type": "text",
+      "name": "Number",
+      "x": 621,
+      "y": 463.5,
+      "w": 90,
+      "h": 59.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "03"
+       }
+      ],
+      "font": "oswald",
+      "size": 59.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-l",
+      "type": "shape",
+      "name": "Category shape",
+      "shape": "rect",
+      "x": 729,
+      "y": 464.4,
+      "w": 133.64,
+      "h": 49.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 24.9
+     },
+     {
+      "id": "xp4a-brief-sport-k",
+      "type": "text",
+      "name": "Category",
+      "x": 746.82,
+      "y": 474.29999999999995,
+      "w": 98,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cricket"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 20,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-m",
+      "type": "text",
+      "name": "Headline item",
+      "x": 729,
+      "y": 525,
+      "w": 812.5,
+      "h": 35.39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Women’s cricket final moves to the main stadium"
+       }
+      ],
+      "font": "oswald",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-n",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 729,
+      "y": 644.85,
+      "w": 812.5,
+      "h": 1.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3f3f46"
+      }
+     },
+     {
+      "id": "xp4a-brief-sport-o",
+      "type": "text",
+      "name": "Number",
+      "x": 621,
+      "y": 659.25,
+      "w": 90,
+      "h": 59.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "04"
+       }
+      ],
+      "font": "oswald",
+      "size": 59.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-q",
+      "type": "shape",
+      "name": "Category shape",
+      "shape": "rect",
+      "x": 729,
+      "y": 660.15,
+      "w": 172.64,
+      "h": 49.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 24.9
+     },
+     {
+      "id": "xp4a-brief-sport-p",
+      "type": "text",
+      "name": "Category",
+      "x": 746.82,
+      "y": 670.05,
+      "w": 137,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Community"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 20,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-r",
+      "type": "text",
+      "name": "Headline item",
+      "x": 729,
+      "y": 720.75,
+      "w": 812.5,
+      "h": 35.39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Swim club opens free lessons for kids"
+       }
+      ],
+      "font": "oswald",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-s",
+      "type": "text",
+      "name": "Brand",
+      "x": 101.25,
+      "y": 823.5,
+      "w": 206,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Matchday Wire"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 22.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp4a-brief-sport-t",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 58.5,
+      "y": 825.75,
+      "w": 29.25,
+      "h": 29.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "d": "M14.6 0L19 10.3L29.3 14.6L19 19L14.6 29.3L10.3 19L0 14.6L10.3 10.3Z"
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "xp4a-brief-sport",
+   "locale": "en",
+   "tags": [
+    "topic:news",
+    "news",
+    "english",
+    "briefing",
+    "sports"
+   ]
+  }
+ }
+}

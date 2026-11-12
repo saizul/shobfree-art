@@ -24,6 +24,17 @@ const c = INFO[kind][lang];
     </section>
   ))}
   {kind === 'about' && (
+    <section class="section" aria-labelledby="dev-h">
+      <div class="wrap prose">
+        <h2 id="dev-h">Who makes it</h2>
+        <div class="dev">
+          <img src="/brand/saizul-amin.webp" alt="Saizul Amin" width="64" height="64" loading="lazy" decoding="async" />
+          <p>ShobFree Art is designed and built by <a href="https://www.saizul.com" rel="author noopener">Saizul Amin</a>, the developer behind ShobFree. Ideas, bug reports and kind words are always welcome through his website.</p>
+        </div>
+      </div>
+    </section>
+  )}
+  {kind === 'about' && (
     <section class="section"><div class="wrap"><a class="btn btn-primary btn-lg" href={editorHref(lang)}>{lang === 'bn' ? 'এডিটর খুলুন' : 'Open the editor'}</a></div></section>
   )}
 </SiteLayout>

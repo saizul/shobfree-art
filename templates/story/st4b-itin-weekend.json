@@ -1,0 +1,651 @@
+{
+ "id": "st4b-itin-weekend",
+ "title": {
+  "en": "Weekend itinerary story",
+  "bn": "উইকেন্ড ভ্রমণসূচি স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:travel",
+  "story",
+  "itinerary",
+  "city break"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-itin-weekend",
+  "name": "Weekend itinerary story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-itin-weekend-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f7f3ec"
+    },
+    "objects": [
+     {
+      "id": "st4b-itin-weekend-0",
+      "type": "shape",
+      "name": "Photo shadow",
+      "shape": "path",
+      "x": 453.6,
+      "y": 86.4,
+      "w": 540,
+      "h": 576,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e7dccb"
+      },
+      "d": "M0 576V270A270 270 0 0 1 540 270V576Z"
+     },
+     {
+      "id": "st4b-itin-weekend-1",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-09",
+      "x": 475.2,
+      "y": 64.8,
+      "w": 540,
+      "h": 576,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 301,
+       "y": 0,
+       "w": 998,
+       "h": 1065
+      },
+      "mask": {
+       "d": "M0 1V0.469C0 0.211 .22 0 .5 0C.78 0 1 0.211 1 0.469V1Z"
+      }
+     },
+     {
+      "id": "st4b-itin-weekend-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 234.38,
+      "w": 345.6,
+      "h": 67.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "48 hours in the old town"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-itin-weekend-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 317,
+      "w": 345.6,
+      "h": 154.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A perfect weekend"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 75.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-itin-weekend-k",
+      "type": "shape",
+      "name": "Timeline line",
+      "shape": "rect",
+      "x": 84.78,
+      "y": 701.28,
+      "w": 3.24,
+      "h": 480.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e7dccb"
+      }
+     },
+     {
+      "id": "st4b-itin-weekend-4",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 72.36,
+      "y": 687.24,
+      "w": 28.08,
+      "h": 28.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "st4b-itin-weekend-5",
+      "type": "text",
+      "name": "Day",
+      "x": 129.6,
+      "y": 684,
+      "w": 864,
+      "h": 31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Friday"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-itin-weekend-6",
+      "type": "text",
+      "name": "Stop",
+      "x": 129.6,
+      "y": 719.32,
+      "w": 864,
+      "h": 33.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rooftop dinner"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-itin-weekend-7",
+      "type": "text",
+      "name": "Stop detail",
+      "x": 129.6,
+      "y": 756.69,
+      "w": 864,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book ahead"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-itin-weekend-8",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 72.36,
+      "y": 824.7,
+      "w": 28.08,
+      "h": 28.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "st4b-itin-weekend-9",
+      "type": "text",
+      "name": "Day",
+      "x": 129.6,
+      "y": 821.46,
+      "w": 864,
+      "h": 31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturday AM"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-itin-weekend-a",
+      "type": "text",
+      "name": "Stop",
+      "x": 129.6,
+      "y": 856.78,
+      "w": 864,
+      "h": 33.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Market and bakery crawl"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-itin-weekend-b",
+      "type": "text",
+      "name": "Stop detail",
+      "x": 129.6,
+      "y": 894.15,
+      "w": 864,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bring cash"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-itin-weekend-c",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 72.36,
+      "y": 962.16,
+      "w": 28.08,
+      "h": 28.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "st4b-itin-weekend-d",
+      "type": "text",
+      "name": "Day",
+      "x": 129.6,
+      "y": 958.92,
+      "w": 864,
+      "h": 31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturday PM"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-itin-weekend-e",
+      "type": "text",
+      "name": "Stop",
+      "x": 129.6,
+      "y": 994.24,
+      "w": 864,
+      "h": 33.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "River cruise at sunset"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-itin-weekend-f",
+      "type": "text",
+      "name": "Stop detail",
+      "x": 129.6,
+      "y": 1031.61,
+      "w": 864,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 hour"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-itin-weekend-g",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 72.36,
+      "y": 1099.62,
+      "w": 28.08,
+      "h": 28.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "st4b-itin-weekend-h",
+      "type": "text",
+      "name": "Day",
+      "x": 129.6,
+      "y": 1096.38,
+      "w": 864,
+      "h": 31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sunday"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-itin-weekend-i",
+      "type": "text",
+      "name": "Stop",
+      "x": 129.6,
+      "y": 1131.7,
+      "w": 864,
+      "h": 33.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Museum and long lunch"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-itin-weekend-j",
+      "type": "text",
+      "name": "Stop detail",
+      "x": 129.6,
+      "y": 1169.07,
+      "w": 864,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free entry before noon"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-itin-weekend-l",
+      "type": "text",
+      "name": "Price",
+      "x": 64.8,
+      "y": 1814.74,
+      "w": 540,
+      "h": 50.69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "from $310"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 49.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-itin-weekend-n",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 670.6,
+      "y": 1812,
+      "w": 344.6,
+      "h": 60.75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "radius": 30.375
+     },
+     {
+      "id": "st4b-itin-weekend-m",
+      "type": "text",
+      "name": "Call to action",
+      "x": 694.9,
+      "y": 1825.5,
+      "w": 296,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book the weekend"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-09": {
+    "id": "city-09",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1065,
+    "url": "/templates/assets/city-09.webp",
+    "name": "city-09"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-itin-weekend",
+   "locale": "en",
+   "tags": [
+    "topic:travel",
+    "story",
+    "itinerary",
+    "city break"
+   ]
+  }
+ }
+}

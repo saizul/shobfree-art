@@ -14,5 +14,6 @@ const GENERIC: Record<string, string> = { serif: 'Georgia, serif', mono: 'ui-mon
 export function cssFont(id: string): string {
   const f = names.get(id);
   const name = f?.name ?? id.replace(/(^|-)([a-z])/g, (_, s, c) => (s ? ' ' : '') + c.toUpperCase());
-  return `'${name}', ${BN_FALLBACK}, ${GENERIC[f?.category ?? 'sans']}`;
+  // the engine/assets client register faces under the family id; the display name is a fallback for system fonts
+  return `'${id}', '${name}', ${BN_FALLBACK}, ${GENERIC[f?.category ?? 'sans']}`;
 }

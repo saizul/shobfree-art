@@ -1,0 +1,650 @@
+{
+ "id": "fb4b-itin-food",
+ "title": {
+  "en": "Food tour itinerary post",
+  "bn": "ফুড ট্যুর পোস্ট"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "fb-portrait"
+ },
+ "tags": [
+  "topic:food",
+  "topic:travel",
+  "food tour",
+  "itinerary"
+ ],
+ "locale": "en",
+ "fonts": [
+  "work-sans",
+  "alfa-slab-one"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb4b-itin-food",
+  "name": "Food tour itinerary post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-portrait"
+  },
+  "pages": [
+   {
+    "id": "fb4b-itin-food-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fff1ec"
+    },
+    "objects": [
+     {
+      "id": "fb4b-itin-food-0",
+      "type": "shape",
+      "name": "Photo shadow",
+      "shape": "path",
+      "x": 453.6,
+      "y": 86.4,
+      "w": 540,
+      "h": 405,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd3c4"
+      },
+      "d": "M0 405V270A270 270 0 0 1 540 270V405Z"
+     },
+     {
+      "id": "fb4b-itin-food-1",
+      "type": "image",
+      "name": "Photo: produce",
+      "asset": "food-19",
+      "x": 475.2,
+      "y": 64.8,
+      "w": 540,
+      "h": 405,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 88,
+       "y": 0,
+       "w": 1424,
+       "h": 1068
+      },
+      "mask": {
+       "d": "M0 1V0.5C0 0.225 .22 0 .5 0C.78 0 1 0.225 1 0.5V1Z"
+      }
+     },
+     {
+      "id": "fb4b-itin-food-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 84.42,
+      "w": 345.6,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturday food walk"
+       }
+      ],
+      "font": "work-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-itin-food-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 180.54,
+      "w": 345.6,
+      "h": 269.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Five stops, one happy stomach"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 64.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-itin-food-k",
+      "type": "shape",
+      "name": "Timeline line",
+      "shape": "rect",
+      "x": 84.78,
+      "y": 530.28,
+      "w": 3.24,
+      "h": 509.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd3c4"
+      }
+     },
+     {
+      "id": "fb4b-itin-food-4",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 72.36,
+      "y": 516.24,
+      "w": 28.08,
+      "h": 28.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "fb4b-itin-food-5",
+      "type": "text",
+      "name": "Day",
+      "x": 129.6,
+      "y": 513,
+      "w": 864,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10:00"
+       }
+      ],
+      "font": "work-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-itin-food-6",
+      "type": "text",
+      "name": "Stop",
+      "x": 129.6,
+      "y": 554.52,
+      "w": 864,
+      "h": 34.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Market breakfast"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-itin-food-7",
+      "type": "text",
+      "name": "Stop detail",
+      "x": 129.6,
+      "y": 592.86,
+      "w": 864,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pastries and coffee"
+       }
+      ],
+      "font": "work-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-itin-food-8",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 72.36,
+      "y": 660.87,
+      "w": 28.08,
+      "h": 28.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "fb4b-itin-food-9",
+      "type": "text",
+      "name": "Day",
+      "x": 129.6,
+      "y": 657.63,
+      "w": 864,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11:00"
+       }
+      ],
+      "font": "work-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-itin-food-a",
+      "type": "text",
+      "name": "Stop",
+      "x": 129.6,
+      "y": 699.15,
+      "w": 864,
+      "h": 34.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cheese cave tasting"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-itin-food-b",
+      "type": "text",
+      "name": "Stop detail",
+      "x": 129.6,
+      "y": 737.49,
+      "w": 864,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Three local cheeses"
+       }
+      ],
+      "font": "work-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-itin-food-c",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 72.36,
+      "y": 805.5,
+      "w": 28.08,
+      "h": 28.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "fb4b-itin-food-d",
+      "type": "text",
+      "name": "Day",
+      "x": 129.6,
+      "y": 802.26,
+      "w": 864,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12:30"
+       }
+      ],
+      "font": "work-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-itin-food-e",
+      "type": "text",
+      "name": "Stop",
+      "x": 129.6,
+      "y": 843.78,
+      "w": 864,
+      "h": 34.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Street food alley"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-itin-food-f",
+      "type": "text",
+      "name": "Stop detail",
+      "x": 129.6,
+      "y": 882.12,
+      "w": 864,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dumplings and bao"
+       }
+      ],
+      "font": "work-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-itin-food-g",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 72.36,
+      "y": 950.13,
+      "w": 28.08,
+      "h": 28.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "fb4b-itin-food-h",
+      "type": "text",
+      "name": "Day",
+      "x": 129.6,
+      "y": 946.89,
+      "w": 864,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14:00"
+       }
+      ],
+      "font": "work-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-itin-food-i",
+      "type": "text",
+      "name": "Stop",
+      "x": 129.6,
+      "y": 988.41,
+      "w": 864,
+      "h": 34.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gelato finale"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-itin-food-j",
+      "type": "text",
+      "name": "Stop detail",
+      "x": 129.6,
+      "y": 1026.75,
+      "w": 864,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Two scoops each"
+       }
+      ],
+      "font": "work-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-itin-food-l",
+      "type": "text",
+      "name": "Price",
+      "x": 64.8,
+      "y": 1243.98,
+      "w": 540,
+      "h": 52.19,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$65"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 49.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4b-itin-food-n",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 689.6,
+      "y": 1242,
+      "w": 325.6,
+      "h": 67.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "radius": 33.75
+     },
+     {
+      "id": "fb4b-itin-food-m",
+      "type": "text",
+      "name": "Call to action",
+      "x": 713.9,
+      "y": 1255.5,
+      "w": 277,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book the walk"
+       }
+      ],
+      "font": "work-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-19": {
+    "id": "food-19",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1068,
+    "url": "/templates/assets/food-19.webp",
+    "name": "food-19"
+   }
+  },
+  "meta": {
+   "templateId": "fb4b-itin-food",
+   "locale": "en",
+   "tags": [
+    "topic:food",
+    "topic:travel",
+    "food tour",
+    "itinerary"
+   ]
+  }
+ }
+}

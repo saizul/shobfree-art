@@ -1,0 +1,404 @@
+{
+ "id": "vid-promo-flash-sale",
+ "title": {
+  "en": "Flash sale promo",
+  "bn": "ফ্ল্যাশ সেল প্রোমো"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "sale",
+  "promo",
+  "ecommerce",
+  "animated",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton",
+  "roboto",
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffd23f",
+  "#1a1a1a",
+  "#c81e4a",
+  "#3a3424"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-promo-flash-sale",
+  "name": "Flash sale promo",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vid-promo-flash-sale-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ffd23f"
+      },
+      {
+       "o": 1,
+       "c": "#ffc61a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vid-promo-flash-sale-0",
+      "type": "shape",
+      "name": "Blob",
+      "shape": "path",
+      "x": 1190.4,
+      "y": -162,
+      "w": 1152,
+      "h": 1152,
+      "rot": 0,
+      "opacity": 0.9,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e4a"
+      },
+      "d": "M1085.6 576C1080.5 711.4 989 878.1 884.7 963.1C780.4 1048.1 589.2 1112.9 459.6 1086.1C329.9 1059.2 165.2 924.5 106.7 802C48.3 679.5 49.8 472.1 109 351.1C168.2 230.2 327.5 109.6 461.9 76.2C596.3 42.8 811.3 67.2 915.3 150.5C1019.2 233.8 1090.7 440.6 1085.6 576Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 700,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 4000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-promo-flash-sale-1",
+      "type": "shape",
+      "name": "Stripes",
+      "shape": "path",
+      "x": 75.6,
+      "y": 810,
+      "w": 324,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffe58a"
+      },
+      "d": "M0 0L0 0L37 0L0 37ZM0 74.1L74.1 0L111.1 0L0 111.1ZM0 148.1L148.1 0L185.1 0L0 185.1ZM27.8 194.4L222.2 0L259.2 0L64.8 194.4ZM101.8 194.4L296.2 0L324 0L324 9.3L138.9 194.4ZM175.9 194.4L324 46.3L324 83.3L212.9 194.4ZM249.9 194.4L324 120.3L324 157.4L287 194.4Z",
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vid-promo-flash-sale-2",
+      "type": "shape",
+      "name": "Badge",
+      "shape": "path",
+      "x": 1455.6,
+      "y": 302.4,
+      "w": 388.8,
+      "h": 388.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "d": "M194.4 0.0L218.7 25.1L249.2 7.9L265.5 38.8L299.5 30.9L306.4 65.1L341.3 67.1L338.3 101.9L371.2 113.6L358.5 146.2L386.8 166.7L365.5 194.4L386.8 222.1L358.5 242.6L371.2 275.2L338.3 286.9L341.3 321.7L306.4 323.7L299.5 357.9L265.5 350.0L249.2 380.9L218.7 363.7L194.4 388.8L170.1 363.7L139.6 380.9L123.3 350.0L89.3 357.9L82.4 323.7L47.5 321.7L50.5 286.9L17.6 275.2L30.3 242.6L2.0 222.1L23.3 194.4L2.0 166.7L30.3 146.2L17.6 113.6L50.5 101.9L47.5 67.1L82.4 65.1L89.3 30.9L123.3 38.8L139.6 7.9L170.1 25.1Z",
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-promo-flash-sale-3",
+      "type": "text",
+      "name": "Discount",
+      "x": 1502.26,
+      "y": 419.04,
+      "w": 295.49,
+      "h": 118.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "50%"
+       }
+      ],
+      "font": "anton",
+      "size": 118.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vid-promo-flash-sale-4",
+      "type": "text",
+      "name": "Discount label",
+      "x": 1513.92,
+      "y": 559.01,
+      "w": 272.16,
+      "h": 46.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "OFF"
+       }
+      ],
+      "font": "roboto",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vid-promo-flash-sale-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 285.22,
+      "w": 960,
+      "h": 53.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "48 hours only"
+       }
+      ],
+      "font": "roboto",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 800,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vid-promo-flash-sale-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 365.44,
+      "w": 960,
+      "h": 225.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Flash Sale on everything"
+       }
+      ],
+      "font": "anton",
+      "size": 112.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vid-promo-flash-sale-7",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 623.64,
+      "w": 960,
+      "h": 63.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free delivery over ৳999"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 42.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "vid-promo-flash-sale-9",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 842.4,
+      "w": 316.98,
+      "h": 95.28,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "radius": 47.64,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-promo-flash-sale-8",
+      "type": "text",
+      "name": "Call to action",
+      "x": 110.59200000000001,
+      "y": 861.84,
+      "w": 247,
+      "h": 56.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop now"
+       }
+      ],
+      "font": "roboto",
+      "size": 38.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 6000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-promo-flash-sale",
+   "locale": "en",
+   "tags": [
+    "sale",
+    "promo",
+    "ecommerce",
+    "animated",
+    "english"
+   ]
+  }
+ }
+}

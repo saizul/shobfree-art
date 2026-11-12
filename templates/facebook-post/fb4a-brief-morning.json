@@ -1,0 +1,794 @@
+{
+ "id": "fb4a-brief-morning",
+ "title": {
+  "en": "Morning news briefing",
+  "bn": "সকালের সংবাদ সংক্ষেপ"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "topic:news",
+  "news",
+  "english",
+  "briefing",
+  "daily"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb4a-brief-morning",
+  "name": "Morning news briefing",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "fb4a-brief-morning-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f7f3ec"
+    },
+    "objects": [
+     {
+      "id": "fb4a-brief-morning-0",
+      "type": "shape",
+      "name": "Date tile",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 70.2,
+      "w": 216,
+      "h": 241.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 17.28,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 8.64,
+       "blur": 27
+      }
+     },
+     {
+      "id": "fb4a-brief-morning-1",
+      "type": "shape",
+      "name": "Date band",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 70.2,
+      "w": 216,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "radius": 17.28
+     },
+     {
+      "id": "fb4a-brief-morning-2",
+      "type": "shape",
+      "name": "Date band base",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 109.08,
+      "w": 216,
+      "h": 25.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "fb4a-brief-morning-3",
+      "type": "text",
+      "name": "Month",
+      "x": 87.48,
+      "y": 82.2,
+      "w": 181.44,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "MAR"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-4",
+      "type": "text",
+      "name": "Day",
+      "x": 83.16,
+      "y": 149.4,
+      "w": 190.08,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 108,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-5",
+      "type": "text",
+      "name": "Weekday",
+      "x": 87.48,
+      "y": 261.71999999999997,
+      "w": 181.44,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thursday"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 24,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 340.2,
+      "y": 80.64,
+      "w": 669.6,
+      "h": 154.14,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Your morning briefing"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 73.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-7",
+      "type": "text",
+      "name": "Subheading",
+      "x": 340.2,
+      "y": 256.38,
+      "w": 669.6,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Four stories to know before 9 AM"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-8",
+      "type": "shape",
+      "name": "Header rule",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 339.12,
+      "w": 939.6,
+      "h": 4.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      }
+     },
+     {
+      "id": "fb4a-brief-morning-9",
+      "type": "text",
+      "name": "Number",
+      "x": 70.2,
+      "y": 382.32,
+      "w": 108,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "01"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 64.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-b",
+      "type": "shape",
+      "name": "Category shape",
+      "shape": "rect",
+      "x": 199.8,
+      "y": 383.4,
+      "w": 112.77,
+      "h": 59.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe7da"
+      },
+      "radius": 29.880000000000003
+     },
+     {
+      "id": "fb4a-brief-morning-a",
+      "type": "text",
+      "name": "Category",
+      "x": 221.18400000000003,
+      "y": 395.28,
+      "w": 70,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "City"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 24,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-c",
+      "type": "text",
+      "name": "Headline item",
+      "x": 199.8,
+      "y": 456.12,
+      "w": 810,
+      "h": 38.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Harbour bridge opens two months early"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 36.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-d",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 199.8,
+      "y": 509.76,
+      "w": 810,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e7dccb"
+      }
+     },
+     {
+      "id": "fb4a-brief-morning-e",
+      "type": "text",
+      "name": "Number",
+      "x": 70.2,
+      "y": 527.04,
+      "w": 108,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "02"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 64.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-g",
+      "type": "shape",
+      "name": "Category shape",
+      "shape": "rect",
+      "x": 199.8,
+      "y": 528.12,
+      "w": 182.77,
+      "h": 59.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe7da"
+      },
+      "radius": 29.880000000000003
+     },
+     {
+      "id": "fb4a-brief-morning-f",
+      "type": "text",
+      "name": "Category",
+      "x": 221.18400000000003,
+      "y": 540,
+      "w": 140,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weather"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 24,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-h",
+      "type": "text",
+      "name": "Headline item",
+      "x": 199.8,
+      "y": 600.84,
+      "w": 810,
+      "h": 38.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rain returns by the weekend, 18°C highs"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 36.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-i",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 199.8,
+      "y": 654.48,
+      "w": 810,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e7dccb"
+      }
+     },
+     {
+      "id": "fb4a-brief-morning-j",
+      "type": "text",
+      "name": "Number",
+      "x": 70.2,
+      "y": 671.76,
+      "w": 108,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "03"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 64.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-l",
+      "type": "shape",
+      "name": "Category shape",
+      "shape": "rect",
+      "x": 199.8,
+      "y": 672.84,
+      "w": 212.77,
+      "h": 59.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe7da"
+      },
+      "radius": 29.880000000000003
+     },
+     {
+      "id": "fb4a-brief-morning-k",
+      "type": "text",
+      "name": "Category",
+      "x": 221.18400000000003,
+      "y": 684.7199999999999,
+      "w": 170,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Education"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 24,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-m",
+      "type": "text",
+      "name": "Headline item",
+      "x": 199.8,
+      "y": 745.56,
+      "w": 810,
+      "h": 38.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Schools add free breakfast in three districts"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 36.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-n",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 199.8,
+      "y": 799.2,
+      "w": 810,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e7dccb"
+      }
+     },
+     {
+      "id": "fb4a-brief-morning-o",
+      "type": "text",
+      "name": "Number",
+      "x": 70.2,
+      "y": 816.48,
+      "w": 108,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "04"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 64.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-q",
+      "type": "shape",
+      "name": "Category shape",
+      "shape": "rect",
+      "x": 199.8,
+      "y": 817.56,
+      "w": 139.77,
+      "h": 59.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe7da"
+      },
+      "radius": 29.880000000000003
+     },
+     {
+      "id": "fb4a-brief-morning-p",
+      "type": "text",
+      "name": "Category",
+      "x": 221.18400000000003,
+      "y": 829.4399999999999,
+      "w": 97,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sport"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 24,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-r",
+      "type": "text",
+      "name": "Headline item",
+      "x": 199.8,
+      "y": 890.28,
+      "w": 810,
+      "h": 38.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverton Rovers sign a new goalkeeper"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 36.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-s",
+      "type": "text",
+      "name": "Brand",
+      "x": 121.50000000000001,
+      "y": 988.2,
+      "w": 268,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverton Daily"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb4a-brief-morning-t",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 70.2,
+      "y": 990.9,
+      "w": 35.1,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "d": "M17.6 0L22.8 12.3L35.1 17.6L22.8 22.8L17.6 35.1L12.3 22.8L0 17.6L12.3 12.3Z"
+     },
+     {
+      "id": "fb4a-brief-morning-u",
+      "type": "text",
+      "name": "Handle",
+      "x": 558.79,
+      "y": 988.2,
+      "w": 451.01,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "rivertondaily.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "fb4a-brief-morning",
+   "locale": "en",
+   "tags": [
+    "topic:news",
+    "news",
+    "english",
+    "briefing",
+    "daily"
+   ]
+  }
+ }
+}

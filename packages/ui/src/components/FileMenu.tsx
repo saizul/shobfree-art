@@ -38,6 +38,9 @@ export function FileMenuItems() {
       {item('uploads', t('file.openDevice'), () => pickFile?.(), 'file-open')}
       <div class="sf-menu__sep" />
       {item('rotate', t('file.versions'), () => (dialog.value = 'versions'), 'file-versions')}
+      {item('find', t('find.title'), () => (dialog.value = 'find'), 'file-find')}
+      {item('grid-view', t('pages.grid'), () => (dialog.value = 'pages'), 'file-pages')}
+      {item('share', t('share.button'), () => (dialog.value = 'share'), 'file-share')}
       {item('templates', t('file.yourDesigns'), () => void showHome(), 'file-home')}
     </>
   );

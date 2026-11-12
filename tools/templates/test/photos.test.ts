@@ -9,9 +9,9 @@ const ART = join(import.meta.dirname, '..', '..', '..');
 const credits = JSON.parse(readFileSync(join(ART, 'data', 'photos-credits.json'), 'utf8'));
 
 describe('photo credits', () => {
-  it('every photo is CC0 or public domain with a source, creator and unique id (<= 250)', () => {
+  it('every photo is CC0 or public domain with a source, creator and unique id (<= 400)', () => {
     const ids = new Set<string>();
-    expect(credits.photos.length).toBeLessThanOrEqual(250);
+    expect(credits.photos.length).toBeLessThanOrEqual(400);
     for (const p of credits.photos) {
       expect(['CC0-1.0', 'Public domain', 'Public Domain Mark 1.0'], p.id).toContain(p.license);
       expect(p.source, p.id).toMatch(/^https:\/\//);

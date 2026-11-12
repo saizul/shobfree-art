@@ -1,0 +1,301 @@
+{
+ "id": "bm4l-duo-nature",
+ "title": {
+  "en": "Nature bookmark (duotone forest)"
+ },
+ "category": "bookmark",
+ "size": {
+  "w": 600,
+  "h": 1800,
+  "presetId": "bookmark"
+ },
+ "tags": [
+  "outdoors",
+  "reading",
+  "eco",
+  "topic:nature",
+  "topic:bold",
+  "nature",
+  "environment",
+  "bold",
+  "vibrant",
+  "colorful",
+  "bookmark",
+  "book mark",
+  "printable bookmark",
+  "duotone",
+  "photo",
+  "two tone",
+  "color overlay",
+  "green",
+  "gold",
+  "dark green",
+  "modern",
+  "sans serif",
+  "2 x 6 in",
+  "english",
+  "template"
+ ],
+ "locale": "en",
+ "fonts": [
+  "open-sans",
+  "archivo"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bm4l-duo-nature",
+  "name": "Nature bookmark (duotone forest)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 600,
+   "h": 1800,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "bookmark"
+  },
+  "pages": [
+   {
+    "id": "bm4l-duo-nature-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b3b2e"
+    },
+    "objects": [
+     {
+      "id": "bm4l-duo-nature-0",
+      "type": "image",
+      "name": "Photo: nature",
+      "asset": "nature-06",
+      "x": 0,
+      "y": 0,
+      "w": 600,
+      "h": 936,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 332,
+       "y": 0,
+       "w": 615,
+       "h": 960
+      },
+      "filters": {
+       "grayscale": true,
+       "contrast": 0.18
+      }
+     },
+     {
+      "id": "bm4l-duo-nature-1",
+      "type": "shape",
+      "name": "Duotone shadows",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 600,
+      "h": 936,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "blend": "screen"
+     },
+     {
+      "id": "bm4l-duo-nature-2",
+      "type": "shape",
+      "name": "Duotone highlights",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 600,
+      "h": 936,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9f5e1"
+      },
+      "blend": "multiply"
+     },
+     {
+      "id": "bm4l-duo-nature-3",
+      "type": "shape",
+      "name": "Curve",
+      "shape": "path",
+      "x": 0,
+      "y": 888,
+      "w": 600,
+      "h": 96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "d": "M0 48Q300 -24 600 48V96H0Z"
+     },
+     {
+      "id": "bm4l-duo-nature-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 60,
+      "y": 1163.4,
+      "w": 480,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stay wild"
+       }
+      ],
+      "font": "open-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm4l-duo-nature-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 60,
+      "y": 1218,
+      "w": 480,
+      "h": 205.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Every page plants a seed"
+       }
+      ],
+      "font": "archivo",
+      "size": 72,
+      "weight": 900,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm4l-duo-nature-6",
+      "type": "text",
+      "name": "Subheading",
+      "x": 60,
+      "y": 1435.2,
+      "w": 480,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Printed on recycled card"
+       }
+      ],
+      "font": "open-sans",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm4l-duo-nature-7",
+      "type": "text",
+      "name": "Brand",
+      "x": 60,
+      "y": 1501.8,
+      "w": 480,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fern & Field"
+       }
+      ],
+      "font": "open-sans",
+      "size": 31.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "nature-06": {
+    "id": "nature-06",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/nature-06.webp",
+    "name": "nature-06"
+   }
+  },
+  "meta": {
+   "templateId": "bm4l-duo-nature",
+   "locale": "en",
+   "tags": [
+    "outdoors",
+    "reading",
+    "eco",
+    "topic:nature",
+    "topic:bold",
+    "nature",
+    "environment",
+    "bold",
+    "vibrant",
+    "colorful",
+    "bookmark",
+    "book mark",
+    "printable bookmark",
+    "duotone",
+    "photo",
+    "two tone",
+    "color overlay",
+    "green",
+    "gold",
+    "dark green",
+    "modern",
+    "sans serif",
+    "2 x 6 in",
+    "english",
+    "template"
+   ]
+  }
+ }
+}

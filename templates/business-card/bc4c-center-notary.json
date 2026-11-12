@@ -1,0 +1,365 @@
+{
+ "id": "bc4c-center-notary",
+ "title": {
+  "en": "Notary public business card"
+ },
+ "category": "business-card",
+ "size": {
+  "w": 1004,
+  "h": 650,
+  "presetId": "business-card-eu"
+ },
+ "tags": [
+  "business-card",
+  "card",
+  "print",
+  "contact",
+  "topic:business",
+  "topic:minimal",
+  "notary",
+  "legal",
+  "documents",
+  "professional",
+  "grey",
+  "neutral",
+  "serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "playfair-display",
+  "lora"
+ ],
+ "pages": 2,
+ "palette": [
+  "#f5f5f4",
+  "#1c1917",
+  "#292524",
+  "#a8a29e",
+  "#44403c"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bc4c-center-notary",
+  "name": "Notary public business card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1004,
+   "h": 650,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "business-card-eu"
+  },
+  "pages": [
+   {
+    "id": "bc4c-center-notary-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f5f5f4"
+    },
+    "objects": [
+     {
+      "id": "bc4c-center-notary-0",
+      "type": "shape",
+      "name": "Frame",
+      "shape": "rect",
+      "x": 29.25,
+      "y": 29.25,
+      "w": 945.5,
+      "h": 591.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#292524b3",
+       "w": 2.275
+      }
+     },
+     {
+      "id": "bc4c-center-notary-1",
+      "type": "shape",
+      "name": "Frame",
+      "shape": "rect",
+      "x": 39,
+      "y": 39,
+      "w": 926,
+      "h": 572,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#292524b3",
+       "w": 0.975
+      }
+     },
+     {
+      "id": "bc4c-center-notary-2",
+      "type": "shape",
+      "name": "Logo shape",
+      "shape": "rect",
+      "x": 437,
+      "y": 157.1,
+      "w": 130,
+      "h": 130,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "radius": 28.6
+     },
+     {
+      "id": "bc4c-center-notary-3",
+      "type": "icon",
+      "name": "Logo icon",
+      "icon": "lucide:stamp",
+      "x": 469.5,
+      "y": 189.6,
+      "w": 65,
+      "h": 65,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "bc4c-center-notary-4",
+      "type": "text",
+      "name": "Brand",
+      "x": 120.48,
+      "y": 306.6,
+      "w": 763.04,
+      "h": 70.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ashby Notary Office"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 65,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4c-center-notary-5",
+      "type": "text",
+      "name": "Tagline",
+      "x": 120.48,
+      "y": 396.3,
+      "w": 763.04,
+      "h": 96.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Same-day signings and apostilles"
+       }
+      ],
+      "font": "lora",
+      "size": 32.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     }
+    ]
+   },
+   {
+    "id": "bc4c-center-notary-p2",
+    "name": "Back",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "bc4c-center-notary-6",
+      "type": "text",
+      "name": "Name",
+      "x": 100.4,
+      "y": 160.56,
+      "w": 803.2,
+      "h": 66.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Robert Ashby"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 61.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4c-center-notary-7",
+      "type": "text",
+      "name": "Role",
+      "x": 100.4,
+      "y": 237.7,
+      "w": 803.2,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Notary Public"
+       }
+      ],
+      "font": "lora",
+      "size": 32.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4c-center-notary-8",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 450,
+      "y": 308.75,
+      "w": 104,
+      "h": 3.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      }
+     },
+     {
+      "id": "bc4c-center-notary-9",
+      "type": "shape",
+      "name": "Divider diamond",
+      "shape": "path",
+      "x": 492.9,
+      "y": 301.27,
+      "w": 18.2,
+      "h": 18.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "d": "M9.1 0L18.2 9.1L9.1 18.2L0 9.1Z"
+     },
+     {
+      "id": "bc4c-center-notary-a",
+      "type": "text",
+      "name": "Contact",
+      "x": 60.24,
+      "y": 338,
+      "w": 883.52,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0159   ·   robert@ashbynotary.example"
+       }
+      ],
+      "font": "lora",
+      "size": 32.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc4c-center-notary-b",
+      "type": "text",
+      "name": "Contact",
+      "x": 60.24,
+      "y": 394.1,
+      "w": 883.52,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ashbynotary.example"
+       }
+      ],
+      "font": "lora",
+      "size": 32.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "bc4c-center-notary",
+   "locale": "en",
+   "tags": [
+    "business-card",
+    "card",
+    "print",
+    "contact",
+    "topic:business",
+    "topic:minimal",
+    "notary",
+    "legal",
+    "documents",
+    "professional",
+    "grey",
+    "neutral",
+    "serif",
+    "english"
+   ]
+  }
+ }
+}

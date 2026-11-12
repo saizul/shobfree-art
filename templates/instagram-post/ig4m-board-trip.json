@@ -1,0 +1,698 @@
+{
+ "id": "ig4m-board-trip",
+ "title": {
+  "en": "Trip announcement boarding pass"
+ },
+ "category": "instagram-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "instagram post",
+  "instagram",
+  "social media post",
+  "personal",
+  "everyday",
+  "topic:travel",
+  "boarding pass",
+  "trip announcement",
+  "vacation countdown",
+  "portrait 4:5",
+  "yellow",
+  "black",
+  "bold",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffd23f",
+  "#1a1a1a",
+  "#c81e4a",
+  "#3a3424"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ig4m-board-trip",
+  "name": "Trip announcement boarding pass",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "ig4m-board-trip-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ffd23f"
+      },
+      {
+       "o": 1,
+       "c": "#ffc61a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ig4m-board-trip-0",
+      "type": "shape",
+      "name": "Ticket",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 135,
+      "w": 950.4,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 32.400000000000006,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 10.8,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "ig4m-board-trip-1",
+      "type": "shape",
+      "name": "Ticket header",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 135,
+      "w": 950.4,
+      "h": 118.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "radius": 32.400000000000006
+     },
+     {
+      "id": "ig4m-board-trip-2",
+      "type": "shape",
+      "name": "Ticket header base",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 221.4,
+      "w": 950.4,
+      "h": 32.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "ig4m-board-trip-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 118.8,
+      "y": 174.15,
+      "w": 570.24,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Boarding pass"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 32.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4m-board-trip-4",
+      "type": "icon",
+      "name": "Plane icon",
+      "icon": "lucide:plane",
+      "x": 907.2,
+      "y": 166.32,
+      "w": 56.16,
+      "h": 56.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      }
+     },
+     {
+      "id": "ig4m-board-trip-5",
+      "type": "text",
+      "name": "From code",
+      "x": 118.8,
+      "y": 307.8,
+      "w": 342.14,
+      "h": 121.18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "WRK"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 118.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4m-board-trip-6",
+      "type": "text",
+      "name": "To code",
+      "x": 619.06,
+      "y": 307.8,
+      "w": 342.14,
+      "h": 121.18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "FUN"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 118.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4m-board-trip-7",
+      "type": "shape",
+      "name": "Route",
+      "shape": "path",
+      "x": 460.94,
+      "y": 373.14,
+      "w": 158.11,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "d": "M0 0L13 0L13 3.2L0 3.2ZM23.8 0L36.7 0L36.7 3.2L23.8 3.2ZM47.5 0L60.5 0L60.5 3.2L47.5 3.2ZM71.3 0L84.2 0L84.2 3.2L71.3 3.2ZM95 0L108 0L108 3.2L95 3.2ZM118.8 0L131.8 0L131.8 3.2L118.8 3.2ZM142.6 0L155.5 0L155.5 3.2L142.6 3.2Z"
+     },
+     {
+      "id": "ig4m-board-trip-8",
+      "type": "text",
+      "name": "From name",
+      "x": 118.8,
+      "y": 444.42,
+      "w": 342.14,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Work"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5d5d66"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4m-board-trip-9",
+      "type": "text",
+      "name": "To name",
+      "x": 619.06,
+      "y": 444.42,
+      "w": 342.14,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fun"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5d5d66"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4m-board-trip-a",
+      "type": "text",
+      "name": "Field label",
+      "x": 118.8,
+      "y": 529.77,
+      "w": 399.6,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Passengers"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5d5d66"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4m-board-trip-b",
+      "type": "text",
+      "name": "Field value",
+      "x": 118.8,
+      "y": 566.49,
+      "w": 399.6,
+      "h": 37.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Squad"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4m-board-trip-c",
+      "type": "text",
+      "name": "Field label",
+      "x": 540,
+      "y": 529.77,
+      "w": 399.6,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Departs"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5d5d66"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4m-board-trip-d",
+      "type": "text",
+      "name": "Field value",
+      "x": 540,
+      "y": 566.49,
+      "w": 399.6,
+      "h": 37.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3 June"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4m-board-trip-e",
+      "type": "text",
+      "name": "Field label",
+      "x": 118.8,
+      "y": 637.77,
+      "w": 399.6,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Class"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5d5d66"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4m-board-trip-f",
+      "type": "text",
+      "name": "Field value",
+      "x": 118.8,
+      "y": 674.49,
+      "w": 399.6,
+      "h": 37.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "First class fun"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4m-board-trip-g",
+      "type": "text",
+      "name": "Field label",
+      "x": 540,
+      "y": 637.77,
+      "w": 399.6,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bags"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5d5d66"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4m-board-trip-h",
+      "type": "text",
+      "name": "Field value",
+      "x": 540,
+      "y": 674.49,
+      "w": 399.6,
+      "h": 37.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Too many"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4m-board-trip-i",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "path",
+      "x": 97.2,
+      "y": 756.57,
+      "w": 885.6,
+      "h": 4.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c8c8d0"
+      },
+      "d": "M0 0L10.8 0L10.8 3.2L0 3.2ZM20.5 0L31.3 0L31.3 3.2L20.5 3.2ZM41 0L51.8 0L51.8 3.2L41 3.2ZM61.6 0L72.4 0L72.4 3.2L61.6 3.2ZM82.1 0L92.9 0L92.9 3.2L82.1 3.2ZM102.6 0L113.4 0L113.4 3.2L102.6 3.2ZM123.1 0L133.9 0L133.9 3.2L123.1 3.2ZM143.6 0L154.4 0L154.4 3.2L143.6 3.2ZM164.2 0L175 0L175 3.2L164.2 3.2ZM184.7 0L195.5 0L195.5 3.2L184.7 3.2ZM205.2 0L216 0L216 3.2L205.2 3.2ZM225.7 0L236.5 0L236.5 3.2L225.7 3.2ZM246.2 0L257 0L257 3.2L246.2 3.2ZM266.8 0L277.6 0L277.6 3.2L266.8 3.2ZM287.3 0L298.1 0L298.1 3.2L287.3 3.2ZM307.8 0L318.6 0L318.6 3.2L307.8 3.2ZM328.3 0L339.1 0L339.1 3.2L328.3 3.2ZM348.8 0L359.6 0L359.6 3.2L348.8 3.2ZM369.4 0L380.2 0L380.2 3.2L369.4 3.2ZM389.9 0L400.7 0L400.7 3.2L389.9 3.2ZM410.4 0L421.2 0L421.2 3.2L410.4 3.2ZM430.9 0L441.7 0L441.7 3.2L430.9 3.2ZM451.4 0L462.2 0L462.2 3.2L451.4 3.2ZM472 0L482.8 0L482.8 3.2L472 3.2ZM492.5 0L503.3 0L503.3 3.2L492.5 3.2ZM513 0L523.8 0L523.8 3.2L513 3.2ZM533.5 0L544.3 0L544.3 3.2L533.5 3.2ZM554 0L564.8 0L564.8 3.2L554 3.2ZM574.6 0L585.4 0L585.4 3.2L574.6 3.2ZM595.1 0L605.9 0L605.9 3.2L595.1 3.2ZM615.6 0L626.4 0L626.4 3.2L615.6 3.2ZM636.1 0L646.9 0L646.9 3.2L636.1 3.2ZM656.6 0L667.4 0L667.4 3.2L656.6 3.2ZM677.2 0L688 0L688 3.2L677.2 3.2ZM697.7 0L708.5 0L708.5 3.2L697.7 3.2ZM718.2 0L729 0L729 3.2L718.2 3.2ZM738.7 0L749.5 0L749.5 3.2L738.7 3.2ZM759.2 0L770 0L770 3.2L759.2 3.2ZM779.8 0L790.6 0L790.6 3.2L779.8 3.2ZM800.3 0L811.1 0L811.1 3.2L800.3 3.2ZM820.8 0L831.6 0L831.6 3.2L820.8 3.2ZM841.3 0L852.1 0L852.1 3.2L841.3 3.2ZM861.8 0L872.6 0L872.6 3.2L861.8 3.2ZM882.4 0L885.6 0L885.6 3.2L882.4 3.2Z"
+     },
+     {
+      "id": "ig4m-board-trip-j",
+      "type": "shape",
+      "name": "Notch",
+      "shape": "ellipse",
+      "x": 38.88,
+      "y": 730.65,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      }
+     },
+     {
+      "id": "ig4m-board-trip-k",
+      "type": "shape",
+      "name": "Notch",
+      "shape": "ellipse",
+      "x": 989.28,
+      "y": 730.65,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffc61a"
+      }
+     },
+     {
+      "id": "ig4m-board-trip-l",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-15",
+      "x": 118.8,
+      "y": 799.77,
+      "w": 475.2,
+      "h": 372.03,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 119,
+       "y": 0,
+       "w": 1363,
+       "h": 1067
+      },
+      "mask": {
+       "frame": "rounded"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "ig4m-board-trip-m",
+      "type": "text",
+      "name": "Headline",
+      "x": 626.4,
+      "y": 799.77,
+      "w": 334.8,
+      "h": 48.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Girls Trip 2026"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4m-board-trip-n",
+      "type": "text",
+      "name": "Caption",
+      "x": 626.4,
+      "y": 859.02,
+      "w": 334.8,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Five friends, one villa, zero plans."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5d5d66"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4m-board-trip-o",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 626.4,
+      "y": 1060.19,
+      "w": 334.8,
+      "h": 111.61,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f24"
+      },
+      "d": "M0 0L7.1 0L7.1 111.6L0 111.6ZM9.5 0L15 0L15 111.6L9.5 111.6ZM17.3 0L22.8 0L22.8 111.6L17.3 111.6ZM27.6 0L30.8 0L30.8 111.6L27.6 111.6ZM37.1 0L40.7 0L40.7 111.6L37.1 111.6ZM45.5 0L50.7 0L50.7 111.6L45.5 111.6ZM55.8 0L58.8 0L58.8 111.6L55.8 111.6ZM63.4 0L69.9 0L69.9 111.6L63.4 111.6ZM75.4 0L78 0L78 111.6L75.4 111.6ZM84.3 0L90 0L90 111.6L84.3 111.6ZM93.2 0L96 0L96 111.6L93.2 111.6ZM100.2 0L104 0L104 111.6L100.2 111.6ZM108.4 0L114.8 0L114.8 111.6L108.4 111.6ZM120.9 0L128.2 0L128.2 111.6L120.9 111.6ZM130.3 0L136.6 0L136.6 111.6L130.3 111.6ZM138.8 0L143.1 0L143.1 111.6L138.8 111.6ZM145.6 0L150.2 0L150.2 111.6L145.6 111.6ZM154.2 0L161.6 0L161.6 111.6L154.2 111.6ZM163.8 0L168.1 0L168.1 111.6L163.8 111.6ZM173 0L179 0L179 111.6L173 111.6ZM185.1 0L190.3 0L190.3 111.6L185.1 111.6ZM192.3 0L197 0L197 111.6L192.3 111.6ZM201.9 0L205.2 0L205.2 111.6L201.9 111.6ZM207.6 0L214.8 0L214.8 111.6L207.6 111.6ZM217.7 0L222.6 0L222.6 111.6L217.7 111.6ZM226.1 0L230.8 0L230.8 111.6L226.1 111.6ZM235.3 0L241.8 0L241.8 111.6L235.3 111.6ZM247.8 0L253.4 0L253.4 111.6L247.8 111.6ZM256.4 0L263.7 0L263.7 111.6L256.4 111.6ZM268.2 0L273.3 0L273.3 111.6L268.2 111.6ZM277.4 0L282.2 0L282.2 111.6L277.4 111.6ZM284.4 0L290.4 0L290.4 111.6L284.4 111.6ZM293.2 0L297.3 0L297.3 111.6L293.2 111.6ZM302.4 0L308.3 0L308.3 111.6L302.4 111.6ZM311.6 0L317.8 0L317.8 111.6L311.6 111.6ZM323 0L328.6 0L328.6 111.6L323 111.6Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-15": {
+    "id": "city-15",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/city-15.webp",
+    "name": "city-15"
+   }
+  },
+  "meta": {
+   "templateId": "ig4m-board-trip",
+   "locale": "en",
+   "tags": [
+    "instagram post",
+    "instagram",
+    "social media post",
+    "personal",
+    "everyday",
+    "topic:travel",
+    "boarding pass",
+    "trip announcement",
+    "vacation countdown",
+    "portrait 4:5",
+    "yellow",
+    "black",
+    "bold",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

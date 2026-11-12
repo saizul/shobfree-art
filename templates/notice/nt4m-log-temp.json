@@ -1,0 +1,653 @@
+{
+ "id": "nt4m-log-temp",
+ "title": {
+  "en": "Fridge temperature log"
+ },
+ "category": "notice",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "notice",
+  "sign",
+  "printable sign",
+  "printable",
+  "blank template",
+  "topic:food",
+  "topic:business",
+  "temperature log",
+  "fridge log",
+  "food safety",
+  "kitchen",
+  "a4",
+  "print",
+  "red",
+  "maroon",
+  "bold",
+  "condensed sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "oswald",
+  "source-sans-3"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "nt4m-log-temp",
+  "name": "Fridge temperature log",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "nt4m-log-temp-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "nt4m-log-temp-0",
+      "type": "shape",
+      "name": "Header band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 446.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6914"
+      }
+     },
+     {
+      "id": "nt4m-log-temp-1",
+      "type": "icon",
+      "name": "Header icon",
+      "icon": "lucide:thermometer",
+      "x": 148.8,
+      "y": 99.2,
+      "w": 248,
+      "h": 248,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fddf92"
+      }
+     },
+     {
+      "id": "nt4m-log-temp-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 496,
+      "y": 111.74,
+      "w": 1835.2,
+      "h": 144.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fridge Temperature Log"
+       }
+      ],
+      "font": "oswald",
+      "size": 141.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-temp-3",
+      "type": "text",
+      "name": "Subheading",
+      "x": 496,
+      "y": 271.36,
+      "w": 1835.2,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Keep between 1 °C and 5 °C. Record twice daily."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-temp-4",
+      "type": "text",
+      "name": "Field label",
+      "x": 148.8,
+      "y": 545.6,
+      "w": 118,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Unit"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-temp-5",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 286.64,
+      "y": 606.42,
+      "w": 916.16,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9ced4"
+      }
+     },
+     {
+      "id": "nt4m-log-temp-6",
+      "type": "text",
+      "name": "Field label",
+      "x": 1277.2,
+      "y": 545.6,
+      "w": 173,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Month"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2328"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-temp-7",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "rect",
+      "x": 1470.04,
+      "y": 606.42,
+      "w": 861.16,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9ced4"
+      }
+     },
+     {
+      "id": "nt4m-log-temp-8",
+      "type": "shape",
+      "name": "Table header",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 719.2,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6914"
+      }
+     },
+     {
+      "id": "nt4m-log-temp-9",
+      "type": "text",
+      "name": "Column heading",
+      "x": 173.6,
+      "y": 739.75,
+      "w": 299.58,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-temp-a",
+      "type": "text",
+      "name": "Column heading",
+      "x": 522.78,
+      "y": 739.75,
+      "w": 234.11,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "AM °C"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-temp-b",
+      "type": "text",
+      "name": "Column heading",
+      "x": 806.5,
+      "y": 739.75,
+      "w": 234.11,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "PM °C"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-temp-c",
+      "type": "text",
+      "name": "Column heading",
+      "x": 1090.21,
+      "y": 739.75,
+      "w": 277.76,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Initials"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-temp-d",
+      "type": "text",
+      "name": "Column heading",
+      "x": 1417.57,
+      "y": 739.75,
+      "w": 888.83,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Action taken"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt4m-log-temp-e",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 920.48,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffaed"
+      }
+     },
+     {
+      "id": "nt4m-log-temp-f",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1121.76,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffaed"
+      }
+     },
+     {
+      "id": "nt4m-log-temp-g",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1323.04,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffaed"
+      }
+     },
+     {
+      "id": "nt4m-log-temp-h",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1524.32,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffaed"
+      }
+     },
+     {
+      "id": "nt4m-log-temp-i",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1725.6,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffaed"
+      }
+     },
+     {
+      "id": "nt4m-log-temp-j",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1926.88,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffaed"
+      }
+     },
+     {
+      "id": "nt4m-log-temp-k",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2128.16,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffaed"
+      }
+     },
+     {
+      "id": "nt4m-log-temp-l",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2329.44,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffaed"
+      }
+     },
+     {
+      "id": "nt4m-log-temp-m",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2530.72,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffaed"
+      }
+     },
+     {
+      "id": "nt4m-log-temp-n",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2732,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffaed"
+      }
+     },
+     {
+      "id": "nt4m-log-temp-o",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2933.28,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffaed"
+      }
+     },
+     {
+      "id": "nt4m-log-temp-p",
+      "type": "shape",
+      "name": "Row fill",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 3134.56,
+      "w": 2182.4,
+      "h": 100.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffaed"
+      }
+     },
+     {
+      "id": "nt4m-log-temp-q",
+      "type": "shape",
+      "name": "Table lines",
+      "shape": "path",
+      "x": 148.8,
+      "y": 819.84,
+      "w": 2182.4,
+      "h": 2415.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d5d9de"
+      },
+      "d": "M347.9 0L350.4 0L350.4 2415.4L347.9 2415.4ZM631.7 0L634.1 0L634.1 2415.4L631.7 2415.4ZM915.4 0L917.8 0L917.8 2415.4L915.4 2415.4ZM1242.7 0L1245.2 0L1245.2 2415.4L1242.7 2415.4ZM0 99.4L2182.4 99.4L2182.4 101.9L0 101.9ZM0 200L2182.4 200L2182.4 202.5L0 202.5ZM0 300.7L2182.4 300.7L2182.4 303.2L0 303.2ZM0 401.3L2182.4 401.3L2182.4 403.8L0 403.8ZM0 502L2182.4 502L2182.4 504.4L0 504.4ZM0 602.6L2182.4 602.6L2182.4 605.1L0 605.1ZM0 703.2L2182.4 703.2L2182.4 705.7L0 705.7ZM0 803.9L2182.4 803.9L2182.4 806.4L0 806.4ZM0 904.5L2182.4 904.5L2182.4 907L0 907ZM0 1005.2L2182.4 1005.2L2182.4 1007.6L0 1007.6ZM0 1105.8L2182.4 1105.8L2182.4 1108.3L0 1108.3ZM0 1206.4L2182.4 1206.4L2182.4 1208.9L0 1208.9ZM0 1307.1L2182.4 1307.1L2182.4 1309.6L0 1309.6ZM0 1407.7L2182.4 1407.7L2182.4 1410.2L0 1410.2ZM0 1508.4L2182.4 1508.4L2182.4 1510.8L0 1510.8ZM0 1609L2182.4 1609L2182.4 1611.5L0 1611.5ZM0 1709.6L2182.4 1709.6L2182.4 1712.1L0 1712.1ZM0 1810.3L2182.4 1810.3L2182.4 1812.8L0 1812.8ZM0 1910.9L2182.4 1910.9L2182.4 1913.4L0 1913.4ZM0 2011.6L2182.4 2011.6L2182.4 2014L0 2014ZM0 2112.2L2182.4 2112.2L2182.4 2114.7L0 2114.7ZM0 2212.8L2182.4 2212.8L2182.4 2215.3L0 2215.3ZM0 2313.5L2182.4 2313.5L2182.4 2316L0 2316Z"
+     },
+     {
+      "id": "nt4m-log-temp-r",
+      "type": "shape",
+      "name": "Table border",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 719.2,
+      "w": 2182.4,
+      "h": 2516,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#d5d9de",
+       "w": 3.4720000000000004
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "nt4m-log-temp",
+   "locale": "en",
+   "tags": [
+    "notice",
+    "sign",
+    "printable sign",
+    "printable",
+    "blank template",
+    "topic:food",
+    "topic:business",
+    "temperature log",
+    "fridge log",
+    "food safety",
+    "kitchen",
+    "a4",
+    "print",
+    "red",
+    "maroon",
+    "bold",
+    "condensed sans",
+    "english"
+   ]
+  }
+ }
+}

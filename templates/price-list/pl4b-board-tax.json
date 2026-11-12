@@ -1,0 +1,557 @@
+{
+ "id": "pl4b-board-tax",
+ "title": {
+  "en": "Tax services price board",
+  "bn": "ট্যাক্স সার্ভিস প্রাইস বোর্ড"
+ },
+ "category": "price-list",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "topic:finance",
+  "price list",
+  "tax",
+  "services"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pl4b-board-tax",
+  "name": "Tax services price board",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "pl4b-board-tax-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1e1b4b"
+    },
+    "objects": [
+     {
+      "id": "pl4b-board-tax-0",
+      "type": "shape",
+      "name": "Board frame",
+      "shape": "rect",
+      "x": 38.88,
+      "y": 38.88,
+      "w": 1002.24,
+      "h": 1002.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#fbbf24",
+       "w": 3.78
+      }
+     },
+     {
+      "id": "pl4b-board-tax-1",
+      "type": "shape",
+      "name": "Board frame inner",
+      "shape": "rect",
+      "x": 54,
+      "y": 54,
+      "w": 972,
+      "h": 972,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#fbbf2480",
+       "w": 1.62
+      }
+     },
+     {
+      "id": "pl4b-board-tax-k",
+      "type": "text",
+      "name": "Brand",
+      "x": 108,
+      "y": 119.58,
+      "w": 864,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ledgerwood Accounting"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.1,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-tax-l",
+      "type": "text",
+      "name": "Headline",
+      "x": 108,
+      "y": 165.15,
+      "w": 864,
+      "h": 68.44,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tax season prices"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 67.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-tax-m",
+      "type": "text",
+      "name": "Subheading",
+      "x": 108,
+      "y": 244.02,
+      "w": 864,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fixed fees agreed before we start"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 24,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-tax-n",
+      "type": "text",
+      "name": "Price",
+      "x": 712.8,
+      "y": 377.68,
+      "w": 259.2,
+      "h": 46.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$180"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 46,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-tax-o",
+      "type": "text",
+      "name": "Item",
+      "x": 108,
+      "y": 377.68,
+      "w": 587.52,
+      "h": 44.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Simple tax return"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 43.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-tax-p",
+      "type": "text",
+      "name": "Item note",
+      "x": 108,
+      "y": 426.37,
+      "w": 648,
+      "h": 39.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Employment income only"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 26.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-tax-q",
+      "type": "text",
+      "name": "Price",
+      "x": 712.8,
+      "y": 499.35,
+      "w": 259.2,
+      "h": 46.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$290"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 46,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-tax-r",
+      "type": "text",
+      "name": "Item",
+      "x": 108,
+      "y": 499.35,
+      "w": 587.52,
+      "h": 44.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Self-employed return"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 43.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-tax-s",
+      "type": "text",
+      "name": "Item note",
+      "x": 108,
+      "y": 548.04,
+      "w": 648,
+      "h": 39.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Includes expenses review"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 26.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-tax-t",
+      "type": "text",
+      "name": "Price",
+      "x": 712.8,
+      "y": 621.02,
+      "w": 259.2,
+      "h": 46.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$90"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 46,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-tax-u",
+      "type": "text",
+      "name": "Item",
+      "x": 108,
+      "y": 621.02,
+      "w": 587.52,
+      "h": 44.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rental property add-on"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 43.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-tax-v",
+      "type": "text",
+      "name": "Item note",
+      "x": 108,
+      "y": 669.71,
+      "w": 648,
+      "h": 39.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Per property"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 26.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-tax-w",
+      "type": "text",
+      "name": "Price",
+      "x": 712.8,
+      "y": 742.7,
+      "w": 259.2,
+      "h": 46.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$350"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 46,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-tax-x",
+      "type": "text",
+      "name": "Item",
+      "x": 108,
+      "y": 742.7,
+      "w": 587.52,
+      "h": 44.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Late filing rescue"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 43.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-tax-y",
+      "type": "text",
+      "name": "Item note",
+      "x": 108,
+      "y": 791.39,
+      "w": 648,
+      "h": 39.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Up to three years"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 26.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl4b-board-tax-z",
+      "type": "shape",
+      "name": "Note rule",
+      "shape": "path",
+      "x": 378,
+      "y": 907.2,
+      "w": 324,
+      "h": 3.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M0 0L10.8 0L10.8 3.2L0 3.2ZM19.4 0L30.2 0L30.2 3.2L19.4 3.2ZM38.9 0L49.7 0L49.7 3.2L38.9 3.2ZM58.3 0L69.1 0L69.1 3.2L58.3 3.2ZM77.8 0L88.6 0L88.6 3.2L77.8 3.2ZM97.2 0L108 0L108 3.2L97.2 3.2ZM116.6 0L127.4 0L127.4 3.2L116.6 3.2ZM136.1 0L146.9 0L146.9 3.2L136.1 3.2ZM155.5 0L166.3 0L166.3 3.2L155.5 3.2ZM175 0L185.8 0L185.8 3.2L175 3.2ZM194.4 0L205.2 0L205.2 3.2L194.4 3.2ZM213.8 0L224.6 0L224.6 3.2L213.8 3.2ZM233.3 0L244.1 0L244.1 3.2L233.3 3.2ZM252.7 0L263.5 0L263.5 3.2L252.7 3.2ZM272.2 0L283 0L283 3.2L272.2 3.2ZM291.6 0L302.4 0L302.4 3.2L291.6 3.2ZM311 0L321.8 0L321.8 3.2L311 3.2Z"
+     },
+     {
+      "id": "pl4b-board-tax-10",
+      "type": "text",
+      "name": "Note",
+      "x": 108,
+      "y": 933.12,
+      "w": 864,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free 15-minute call first"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "pl4b-board-tax",
+   "locale": "en",
+   "tags": [
+    "topic:finance",
+    "price list",
+    "tax",
+    "services"
+   ]
+  }
+ }
+}

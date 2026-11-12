@@ -1,0 +1,377 @@
+{
+ "id": "vid-event-webinar",
+ "title": {
+  "en": "Webinar invite video",
+  "bn": "ওয়েবিনার আমন্ত্রণ ভিডিও"
+ },
+ "category": "video",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "video-vertical"
+ },
+ "tags": [
+  "event",
+  "webinar",
+  "business",
+  "animated",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-mono",
+  "ibm-plex-sans"
+ ],
+ "pages": 2,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-event-webinar",
+  "name": "Webinar invite video",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-vertical"
+  },
+  "pages": [
+   {
+    "id": "vid-event-webinar-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1d4ed8"
+    },
+    "objects": [
+     {
+      "id": "vid-event-webinar-0",
+      "type": "text",
+      "name": "Teaser",
+      "x": 86.4,
+      "y": 768,
+      "w": 907.2,
+      "h": 99.14,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free webinar"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 97.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "typewriter",
+        "ms": 1100,
+        "delayMs": 200
+       }
+      }
+     }
+    ],
+    "name": "Teaser",
+    "durationMs": 3000
+   },
+   {
+    "id": "vid-event-webinar-p2",
+    "name": "Details",
+    "bg": {
+     "t": "solid",
+     "c": "#eff6ff"
+    },
+    "objects": [
+     {
+      "id": "vid-event-webinar-1",
+      "type": "shape",
+      "name": "Date block",
+      "shape": "rect",
+      "x": 378,
+      "y": 230.4,
+      "w": 324,
+      "h": 324,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "radius": 32.400000000000006,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vid-event-webinar-2",
+      "type": "text",
+      "name": "Day",
+      "x": 378,
+      "y": 269.28,
+      "w": 324,
+      "h": 132.19,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "05"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 129.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 350
+       }
+      }
+     },
+     {
+      "id": "vid-event-webinar-3",
+      "type": "text",
+      "name": "Month",
+      "x": 378,
+      "y": 444.24,
+      "w": 324,
+      "h": 48.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "DEC"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 38.9,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 450
+       }
+      }
+     },
+     {
+      "id": "vid-event-webinar-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 869.39,
+      "w": 907.2,
+      "h": 198.29,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Selling online without a website"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 97.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vid-event-webinar-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 86.4,
+      "y": 1100.08,
+      "w": 907.2,
+      "h": 61.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Practical tips for Facebook and WhatsApp shops"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 41,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "vid-event-webinar-6",
+      "type": "text",
+      "name": "Time and place",
+      "x": 86.4,
+      "y": 1193.98,
+      "w": 907.2,
+      "h": 48.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8 PM  ·  Online · Zoom"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 38.9,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "vid-event-webinar-8",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 343.45,
+      "y": 1536,
+      "w": 393.1,
+      "h": 82.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "radius": 41.3,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1400
+       }
+      }
+     },
+     {
+      "id": "vid-event-webinar-7",
+      "type": "text",
+      "name": "Call to action",
+      "x": 376.5,
+      "y": 1554.36,
+      "w": 327,
+      "h": 45.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Register free"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.7,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#eff6ff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1400
+       }
+      }
+     }
+    ],
+    "durationMs": 5500,
+    "transition": {
+     "type": "push",
+     "ms": 500
+    }
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-event-webinar",
+   "locale": "en",
+   "tags": [
+    "event",
+    "webinar",
+    "business",
+    "animated",
+    "english"
+   ]
+  }
+ }
+}

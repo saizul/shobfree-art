@@ -13,6 +13,20 @@ import { OCCASIONS3_PACKS } from './occasions3.ts'; // WP13-A
 import { MARKETING3_PACKS } from './marketing3.ts'; // WP13-B
 import { PRINT3_PACKS } from './print3.ts'; // WP13-C
 import { DOCS3_PACKS } from './docs3.ts'; // WP13-C
+import { W4A_PACKS } from './w4a.ts'; // W4-A
+import { W4B_PACKS } from './w4b.ts'; // W4-B
+import { W4F_PACKS } from './w4f.ts'; // W4-F
+import { VIDEO } from './video.ts'; // WP17
+import { W4E_PACKS } from './w4e.ts'; // W4-E
+import { W4D_PACKS } from './w4d.ts'; // W4-D
+import { W4C_PACKS } from './w4c.ts'; // W4-C
+import { W4I_PACKS } from './w4i.ts'; // W4-I
+import { W4G_PACKS } from './w4g.ts'; // W4-G
+import { W4H_PACKS } from './w4h.ts'; // W4-H
+import { W4K_PACKS } from './w4k.ts'; // W4-K
+import { W4J_PACKS } from './w4j.ts'; // W4-J
+import { W4L_PACKS } from './w4l.ts'; // W4-L
+import { W4M_PACKS } from './w4m.ts'; // W4-M
 
 export const PACKS: Entry[][] = [
   FACEBOOK, INSTAGRAM, ANNOUNCEMENT, SALE,
@@ -28,4 +42,18 @@ export const PACKS: Entry[][] = [
   ...MARKETING3_PACKS, // WP13-B
   ...PRINT3_PACKS, // WP13-C
   ...DOCS3_PACKS, // WP13-C
+  ...W4A_PACKS, // W4-A
+  ...W4B_PACKS, // W4-B
+  ...W4F_PACKS, // W4-F
+  VIDEO, // WP17
+  ...W4E_PACKS, // W4-E
+  ...W4D_PACKS, // W4-D
+  ...W4C_PACKS, // W4-C
+  ...W4I_PACKS, // W4-I
+  ...W4G_PACKS, // W4-G
+  ...W4H_PACKS, // W4-H
+  ...W4K_PACKS, // W4-K
+  ...W4J_PACKS, // W4-J
+  ...W4L_PACKS, // W4-L
+  ...W4M_PACKS, // W4-M
 ];

@@ -8,3 +8,6 @@ export { createExporter, exportDoc, exportPages, zipFiles, pageScene, FORMATS, t
 export { extensionFor, fileNameFor, sanitizeName, isZip, safeScale, printBoxes, cropMarkLines, ptPerPx, docDpi, mmToPx, MIME, MAX_SIDE, MAX_PIXELS, DEFAULT_BLEED_MM } from './units';
 export { manifestResolver } from './fonts';
 export { extendEdgeObjects } from './bleed';
+// WP17: animated GIF / MP4 / WebM (encoders are lazy chunks)
+export { exportVideo, videoSupport, sampleGifBytesPerFrame, estimateVideoBytes, defaultBitrate, outputSize, frameCount, inspectGif, VIDEO_FORMATS, VIDEO_MIME, FPS_RANGE, DEFAULT_FPS, RESOLUTIONS, GIF_LONG } from './video';
+export type { VideoFormat, VideoExportOptions, VideoResult, VideoSupport, SizeEstimate } from './video';

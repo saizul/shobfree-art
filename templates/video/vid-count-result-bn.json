@@ -1,0 +1,524 @@
+{
+ "id": "vid-count-result-bn",
+ "title": {
+  "en": "Result announcement countdown",
+  "bn": "ফলাফল ঘোষণার কাউন্টডাউন"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "countdown",
+  "education",
+  "result",
+  "animated",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri"
+ ],
+ "pages": 4,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vid-count-result-bn",
+  "name": "Result announcement countdown",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vid-count-result-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#e6f4f1"
+    },
+    "objects": [
+     {
+      "id": "vid-count-result-bn-0",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 625.2,
+      "y": 205.2,
+      "w": 669.6,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "d": "M0 334.8a334.8 334.8 0 1 0 669.6 0a334.8 334.8 0 1 0 -669.6 0ZM17.3 334.8a317.5 317.5 0 1 1 635 0a317.5 317.5 0 1 1 -635 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "spin",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-result-bn-1",
+      "type": "text",
+      "name": "Number",
+      "x": 75.6,
+      "y": 367.2,
+      "w": 1768.8,
+      "h": 405,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৩"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 324,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 350,
+        "delayMs": 50
+       }
+      }
+     },
+     {
+      "id": "vid-count-result-bn-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 907.2,
+      "w": 1768.8,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ফলাফল আসছে"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 100
+       }
+      }
+     }
+    ],
+    "name": "Count ৩",
+    "durationMs": 1000
+   },
+   {
+    "id": "vid-count-result-bn-p2",
+    "name": "Count ২",
+    "bg": {
+     "t": "solid",
+     "c": "#d3ebe6"
+    },
+    "objects": [
+     {
+      "id": "vid-count-result-bn-3",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 625.2,
+      "y": 205.2,
+      "w": 669.6,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "d": "M0 334.8a334.8 334.8 0 1 0 669.6 0a334.8 334.8 0 1 0 -669.6 0ZM17.3 334.8a317.5 317.5 0 1 1 635 0a317.5 317.5 0 1 1 -635 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "spin",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-result-bn-4",
+      "type": "text",
+      "name": "Number",
+      "x": 75.6,
+      "y": 367.2,
+      "w": 1768.8,
+      "h": 405,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "২"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 324,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 350,
+        "delayMs": 50
+       }
+      }
+     },
+     {
+      "id": "vid-count-result-bn-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 907.2,
+      "w": 1768.8,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ফলাফল আসছে"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 100
+       }
+      }
+     }
+    ],
+    "durationMs": 1000,
+    "transition": {
+     "type": "zoom",
+     "ms": 250
+    }
+   },
+   {
+    "id": "vid-count-result-bn-p3",
+    "name": "Count ১",
+    "bg": {
+     "t": "solid",
+     "c": "#e6f4f1"
+    },
+    "objects": [
+     {
+      "id": "vid-count-result-bn-6",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 625.2,
+      "y": 205.2,
+      "w": 669.6,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "d": "M0 334.8a334.8 334.8 0 1 0 669.6 0a334.8 334.8 0 1 0 -669.6 0ZM17.3 334.8a317.5 317.5 0 1 1 635 0a317.5 317.5 0 1 1 -635 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "spin",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-result-bn-7",
+      "type": "text",
+      "name": "Number",
+      "x": 75.6,
+      "y": 367.2,
+      "w": 1768.8,
+      "h": 405,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "১"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 324,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 350,
+        "delayMs": 50
+       }
+      }
+     },
+     {
+      "id": "vid-count-result-bn-8",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 907.2,
+      "w": 1768.8,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ফলাফল আসছে"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 100
+       }
+      }
+     }
+    ],
+    "durationMs": 1000,
+    "transition": {
+     "type": "zoom",
+     "ms": 250
+    }
+   },
+   {
+    "id": "vid-count-result-bn-p4",
+    "name": "Reveal",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0b6e6d"
+      },
+      {
+       "o": 1,
+       "c": "#f4a259"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vid-count-result-bn-9",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 363.98,
+      "w": 1768.8,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "অভিনন্দন বিজয়ীদের!"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 129.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 100
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1500,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vid-count-result-bn-a",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 569.17,
+      "w": 1768.8,
+      "h": 71.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "রচনা প্রতিযোগিতা ২০২৬ এর ফলাফল"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 47.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vid-count-result-bn-b",
+      "type": "text",
+      "name": "Date",
+      "x": 75.6,
+      "y": 672.83,
+      "w": 1768.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বিস্তারিত পেজে"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "durationMs": 4000,
+    "transition": {
+     "type": "dissolve",
+     "ms": 400
+    }
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vid-count-result-bn",
+   "locale": "bn",
+   "tags": [
+    "countdown",
+    "education",
+    "result",
+    "animated",
+    "bangla"
+   ]
+  }
+ }
+}

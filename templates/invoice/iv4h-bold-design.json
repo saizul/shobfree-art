@@ -1,0 +1,1434 @@
+{
+ "id": "iv4h-bold-design",
+ "title": {
+  "en": "Design studio invoice (bold, computed totals)"
+ },
+ "category": "invoice",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "topic:business",
+  "invoice",
+  "freelance invoice",
+  "design invoice",
+  "billing",
+  "amount due",
+  "bill",
+  "receipt",
+  "billing template",
+  "coral",
+  "peach",
+  "warm",
+  "bold",
+  "modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "montserrat",
+  "open-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "iv4h-bold-design",
+  "name": "Design studio invoice (bold, computed totals)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "iv4h-bold-design-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "iv4h-bold-design-0",
+      "type": "shape",
+      "name": "Header band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 644.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "iv4h-bold-design-1",
+      "type": "text",
+      "name": "Document title",
+      "x": 198.4,
+      "y": 198.4,
+      "w": 1240,
+      "h": 158.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "INVOICE"
+       }
+      ],
+      "font": "montserrat",
+      "size": 158.7,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-2",
+      "type": "text",
+      "name": "Company",
+      "x": 198.4,
+      "y": 406.72,
+      "w": 1240,
+      "h": 49.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brightside Studio"
+       }
+      ],
+      "font": "montserrat",
+      "size": 49.6,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-3",
+      "type": "text",
+      "name": "Company details",
+      "x": 198.4,
+      "y": 481.12,
+      "w": 1364,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9 Canal Yard, Eastbank  ·  studio@brightside.example"
+       }
+      ],
+      "font": "open-sans",
+      "size": 32.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-4",
+      "type": "shape",
+      "name": "Amount tile",
+      "shape": "rect",
+      "x": 1289.6,
+      "y": 148.8,
+      "w": 992,
+      "h": 595.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 39.68000000000001,
+      "shadow": {
+       "c": "#00000026",
+       "x": 0,
+       "y": 14.879999999999999,
+       "blur": 49.6
+      }
+     },
+     {
+      "id": "iv4h-bold-design-5",
+      "type": "text",
+      "name": "Amount label",
+      "x": 1349.12,
+      "y": 208.32,
+      "w": 872.96,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Amount due"
+       }
+      ],
+      "font": "open-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-6",
+      "type": "text",
+      "name": "Amount due",
+      "x": 1349.12,
+      "y": 282.72,
+      "w": 872.96,
+      "h": 109.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$6,083.00"
+       }
+      ],
+      "font": "montserrat",
+      "size": 109.1,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-7",
+      "type": "text",
+      "name": "Meta label",
+      "x": 1349.12,
+      "y": 456.32,
+      "w": 446.4,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Invoice no."
+       }
+      ],
+      "font": "open-sans",
+      "size": 32.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-8",
+      "type": "text",
+      "name": "Meta value",
+      "x": 1736,
+      "y": 456.32,
+      "w": 486.08,
+      "h": 32.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "INV-2027-061"
+       }
+      ],
+      "font": "montserrat",
+      "size": 32.2,
+      "weight": 900,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-9",
+      "type": "text",
+      "name": "Meta label",
+      "x": 1349.12,
+      "y": 530.72,
+      "w": 446.4,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "open-sans",
+      "size": 32.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-a",
+      "type": "text",
+      "name": "Meta value",
+      "x": 1736,
+      "y": 530.72,
+      "w": 486.08,
+      "h": 32.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 June 2027"
+       }
+      ],
+      "font": "montserrat",
+      "size": 32.2,
+      "weight": 900,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-b",
+      "type": "text",
+      "name": "Meta label",
+      "x": 1349.12,
+      "y": 605.12,
+      "w": 446.4,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Due date"
+       }
+      ],
+      "font": "open-sans",
+      "size": 32.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-c",
+      "type": "text",
+      "name": "Meta value",
+      "x": 1736,
+      "y": 605.12,
+      "w": 486.08,
+      "h": 32.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "15 June 2027"
+       }
+      ],
+      "font": "montserrat",
+      "size": 32.2,
+      "weight": 900,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-d",
+      "type": "text",
+      "name": "Bill to label",
+      "x": 198.4,
+      "y": 843.2,
+      "w": 1240,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bill to"
+       }
+      ],
+      "font": "open-sans",
+      "size": 33.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-e",
+      "type": "text",
+      "name": "Client",
+      "x": 198.4,
+      "y": 912.64,
+      "w": 1240,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mossy Mug Ceramics"
+       }
+      ],
+      "font": "montserrat",
+      "size": 37.2,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-f",
+      "type": "text",
+      "name": "Client detail",
+      "x": 198.4,
+      "y": 972.16,
+      "w": 1240,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sam Patel"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-g",
+      "type": "text",
+      "name": "Client detail",
+      "x": 198.4,
+      "y": 1031.68,
+      "w": 1240,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3 Kiln Lane, Eastbank"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-h",
+      "type": "shape",
+      "name": "Table header",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1215.2,
+      "w": 2083.2,
+      "h": 114.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "radius": 19.840000000000003
+     },
+     {
+      "id": "iv4h-bold-design-i",
+      "type": "text",
+      "name": "Table heading",
+      "x": 228.16,
+      "y": 1246.59,
+      "w": 982.08,
+      "h": 51.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Description"
+       }
+      ],
+      "font": "open-sans",
+      "size": 34.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-j",
+      "type": "text",
+      "name": "Table heading",
+      "x": 1269.76,
+      "y": 1246.59,
+      "w": 190.46,
+      "h": 51.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Qty"
+       }
+      ],
+      "font": "open-sans",
+      "size": 34.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-k",
+      "type": "text",
+      "name": "Table heading",
+      "x": 1519.74,
+      "y": 1246.59,
+      "w": 315.46,
+      "h": 51.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rate"
+       }
+      ],
+      "font": "open-sans",
+      "size": 34.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-l",
+      "type": "text",
+      "name": "Table heading",
+      "x": 1894.72,
+      "y": 1246.59,
+      "w": 357.12,
+      "h": 51.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Amount"
+       }
+      ],
+      "font": "open-sans",
+      "size": 34.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-m",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 228.16,
+      "y": 1363.38,
+      "w": 982.08,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brand identity design"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-n",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1269.76,
+      "y": 1363.38,
+      "w": 190.46,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-o",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1519.74,
+      "y": 1363.38,
+      "w": 315.46,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$2,400.00"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-p",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1894.72,
+      "y": 1363.38,
+      "w": 357.12,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$2,400.00"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-q",
+      "type": "shape",
+      "name": "Table row band",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1453.28,
+      "w": 2083.2,
+      "h": 124,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#faf0ed"
+      }
+     },
+     {
+      "id": "iv4h-bold-design-r",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 228.16,
+      "y": 1487.38,
+      "w": 982.08,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Packaging labels (set of 6)"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-s",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1269.76,
+      "y": 1487.38,
+      "w": 190.46,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-t",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1519.74,
+      "y": 1487.38,
+      "w": 315.46,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$180.00"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-u",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1894.72,
+      "y": 1487.38,
+      "w": 357.12,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1,080.00"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-v",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 228.16,
+      "y": 1611.38,
+      "w": 982.08,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Website design (5 pages)"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-w",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1269.76,
+      "y": 1611.38,
+      "w": 190.46,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-x",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1519.74,
+      "y": 1611.38,
+      "w": 315.46,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$320.00"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-y",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1894.72,
+      "y": 1611.38,
+      "w": 357.12,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1,600.00"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-z",
+      "type": "shape",
+      "name": "Table row band",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1701.28,
+      "w": 2083.2,
+      "h": 124,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#faf0ed"
+      }
+     },
+     {
+      "id": "iv4h-bold-design-10",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 228.16,
+      "y": 1735.38,
+      "w": 982.08,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Photography art direction"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-11",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1269.76,
+      "y": 1735.38,
+      "w": 190.46,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-12",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1519.74,
+      "y": 1735.38,
+      "w": 315.46,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$450.00"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-13",
+      "type": "text",
+      "name": "Table cell text",
+      "x": 1894.72,
+      "y": 1735.38,
+      "w": 357.12,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$450.00"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-14",
+      "type": "text",
+      "name": "Total label",
+      "x": 1041.6,
+      "y": 1924.48,
+      "w": 682,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Subtotal"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-15",
+      "type": "text",
+      "name": "Total value",
+      "x": 1599.6,
+      "y": 1924.48,
+      "w": 682,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$5,530.00"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-16",
+      "type": "text",
+      "name": "Total label",
+      "x": 1041.6,
+      "y": 2008.8,
+      "w": 682,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tax (10%)"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-17",
+      "type": "text",
+      "name": "Total value",
+      "x": 1599.6,
+      "y": 2008.8,
+      "w": 682,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$553.00"
+       }
+      ],
+      "font": "open-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-18",
+      "type": "shape",
+      "name": "Amount due band",
+      "shape": "rect",
+      "x": 1041.6,
+      "y": 2117.92,
+      "w": 1240,
+      "h": 133.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "radius": 24.8
+     },
+     {
+      "id": "iv4h-bold-design-19",
+      "type": "text",
+      "name": "Total due label",
+      "x": 1081.28,
+      "y": 2155.11,
+      "w": 620,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Total due"
+       }
+      ],
+      "font": "open-sans",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-1a",
+      "type": "text",
+      "name": "Total due",
+      "x": 1537.6,
+      "y": 2157.58,
+      "w": 704.32,
+      "h": 54.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$6,083.00"
+       }
+      ],
+      "font": "montserrat",
+      "size": 54.6,
+      "weight": 900,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-1b",
+      "type": "shape",
+      "name": "Payment box",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 2664.8,
+      "w": 1041.6,
+      "h": 496,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#faf0ed"
+      },
+      "radius": 34.72
+     },
+     {
+      "id": "iv4h-bold-design-1c",
+      "type": "text",
+      "name": "Payment title",
+      "x": 248,
+      "y": 2714.4,
+      "w": 992,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Payment details"
+       }
+      ],
+      "font": "open-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-1d",
+      "type": "text",
+      "name": "Payment details",
+      "x": 248,
+      "y": 2788.8,
+      "w": 942.4,
+      "h": 208.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bank: Harbour Bank\nAccount: Brightside Studio Ltd\nAccount no.: 0001 2345 6789\nReference: INV-2027-061"
+       }
+      ],
+      "font": "open-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-1e",
+      "type": "text",
+      "name": "Terms",
+      "x": 198.4,
+      "y": 3260,
+      "w": 2083.2,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Payment due within 14 days. Late payments may incur a 2% monthly charge."
+       }
+      ],
+      "font": "open-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv4h-bold-design-1f",
+      "type": "text",
+      "name": "Thank you",
+      "x": 198.4,
+      "y": 3359.2,
+      "w": 2083.2,
+      "h": 39.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thank you for your business!"
+       }
+      ],
+      "font": "montserrat",
+      "size": 39.7,
+      "weight": 900,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "iv4h-bold-design",
+   "locale": "en",
+   "tags": [
+    "topic:business",
+    "invoice",
+    "freelance invoice",
+    "design invoice",
+    "billing",
+    "amount due",
+    "bill",
+    "receipt",
+    "billing template",
+    "coral",
+    "peach",
+    "warm",
+    "bold",
+    "modern",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "id": "pc4e-photo-books",
+ "title": {
+  "en": "Book club podcast cover"
+ },
+ "category": "podcast-cover",
+ "size": {
+  "w": 3000,
+  "h": 3000,
+  "presetId": "podcast-cover"
+ },
+ "tags": [
+  "podcast cover",
+  "podcast art",
+  "podcast",
+  "show artwork",
+  "topic:education",
+  "topic:music",
+  "book podcast",
+  "book club",
+  "reading",
+  "authors",
+  "ivory",
+  "navy",
+  "gold",
+  "elegant",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lora",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pc4e-photo-books",
+  "name": "Book club podcast cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3000,
+   "h": 3000,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "podcast-cover"
+  },
+  "pages": [
+   {
+    "id": "pc4e-photo-books-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fffdf7"
+    },
+    "objects": [
+     {
+      "id": "pc4e-photo-books-0",
+      "type": "image",
+      "name": "Photo: books",
+      "asset": "books-09",
+      "x": 180,
+      "y": 180,
+      "w": 2640,
+      "h": 1680,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 62,
+       "y": 0,
+       "w": 1157,
+       "h": 736
+      },
+      "mask": {
+       "d": "M0 .08Q0 0 .08 0H.92Q1 0 1 .08V1H0Z"
+      }
+     },
+     {
+      "id": "pc4e-photo-books-2",
+      "type": "shape",
+      "name": "Podcast label shape",
+      "shape": "rect",
+      "x": 300,
+      "y": 300,
+      "w": 680,
+      "h": 225,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "radius": 112.5
+     },
+     {
+      "id": "pc4e-photo-books-1",
+      "type": "text",
+      "name": "Podcast label",
+      "x": 381,
+      "y": 345,
+      "w": 518,
+      "h": 135,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Podcast"
+       }
+      ],
+      "font": "lora",
+      "size": 90,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc4e-photo-books-3",
+      "type": "text",
+      "name": "Title",
+      "x": 180,
+      "y": 2068.5,
+      "w": 2640,
+      "h": 315,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Margins & Mugs"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 315,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc4e-photo-books-4",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 180,
+      "y": 2455.5,
+      "w": 480,
+      "h": 24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      }
+     },
+     {
+      "id": "pc4e-photo-books-5",
+      "type": "text",
+      "name": "Host",
+      "x": 180,
+      "y": 2551.5,
+      "w": 2640,
+      "h": 180,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A book club for busy people"
+       }
+      ],
+      "font": "lora",
+      "size": 120,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "books-09": {
+    "id": "books-09",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 736,
+    "url": "/templates/assets/books-09.webp",
+    "name": "books-09"
+   }
+  },
+  "meta": {
+   "templateId": "pc4e-photo-books",
+   "locale": "en",
+   "tags": [
+    "podcast cover",
+    "podcast art",
+    "podcast",
+    "show artwork",
+    "topic:education",
+    "topic:music",
+    "book podcast",
+    "book club",
+    "reading",
+    "authors",
+    "ivory",
+    "navy",
+    "gold",
+    "elegant",
+    "english"
+   ]
+  }
+ }
+}

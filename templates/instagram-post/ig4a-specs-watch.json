@@ -1,0 +1,667 @@
+{
+ "id": "ig4a-specs-watch",
+ "title": {
+  "en": "Smartwatch features post",
+  "bn": "স্মার্টওয়াচ ফিচার পোস্ট"
+ },
+ "category": "instagram-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "topic:technology",
+  "tech",
+  "english",
+  "wearable",
+  "specs",
+  "topic:fitness"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f3f0ff",
+  "#2e1065",
+  "#6d28d9",
+  "#f0abfc",
+  "#5b21b6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ig4a-specs-watch",
+  "name": "Smartwatch features post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "ig4a-specs-watch-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f3f0ff"
+      },
+      {
+       "o": 1,
+       "c": "#e9e3ff"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ig4a-specs-watch-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 70.2,
+      "y": 70.2,
+      "w": 939.6,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pulse Band 2"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-specs-watch-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 70.2,
+      "y": 130.65,
+      "w": 939.6,
+      "h": 173.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Everything on your wrist"
+       }
+      ],
+      "font": "poppins",
+      "size": 80.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-specs-watch-2",
+      "type": "shape",
+      "name": "Glow",
+      "shape": "ellipse",
+      "x": -58.59,
+      "y": 416.32,
+      "w": 729.23,
+      "h": 729.23,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d924"
+      }
+     },
+     {
+      "id": "ig4a-specs-watch-3",
+      "type": "shape",
+      "name": "Phone body",
+      "shape": "path",
+      "x": 88.99,
+      "y": 346.87,
+      "w": 434.06,
+      "h": 868.13,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181f"
+      },
+      "d": "M373.3 0L389 2.1L403.7 8.1L416.3 17.8L425.9 30.4L432 45L434.1 60.8L434.1 807.4L432 823.1L425.9 837.7L416.3 850.3L403.7 860L389 866.1L373.3 868.1L60.8 868.1L45 866.1L30.4 860L17.8 850.3L8.1 837.7L2.1 823.1L0 807.4L0 60.8L2.1 45L8.1 30.4L17.8 17.8L30.4 8.1L45 2.1L60.8 0Z",
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 10.8,
+       "blur": 43.2
+      }
+     },
+     {
+      "id": "ig4a-specs-watch-4",
+      "type": "shape",
+      "name": "Phone screen",
+      "shape": "rect",
+      "x": 110.7,
+      "y": 370.74,
+      "w": 390.66,
+      "h": 820.38,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 165,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#3c1677"
+        },
+        {
+         "o": 1,
+         "c": "#6c4d71"
+        }
+       ]
+      },
+      "radius": 43.406499999999994
+     },
+     {
+      "id": "ig4a-specs-watch-5",
+      "type": "shape",
+      "name": "Phone notch",
+      "shape": "path",
+      "x": 88.99,
+      "y": 346.87,
+      "w": 434.06,
+      "h": 868.13,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181f"
+      },
+      "d": "M268 34.7L270.6 35.1L272.9 36L274.9 37.6L276.5 39.6L277.5 42L277.8 44.5L277.8 44.5L277.5 47L276.5 49.4L274.9 51.4L272.9 52.9L270.6 53.9L268 54.3L166 54.3L163.5 53.9L161.1 52.9L159.1 51.4L157.6 49.4L156.6 47L156.3 44.5L156.3 44.5L156.6 42L157.6 39.6L159.1 37.6L161.1 36L163.5 35.1L166 34.7Z"
+     },
+     {
+      "id": "ig4a-specs-watch-6",
+      "type": "text",
+      "name": "Lock clock",
+      "x": 110.7,
+      "y": 518.41,
+      "w": 390.66,
+      "h": 93.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "07:30"
+       }
+      ],
+      "font": "poppins",
+      "size": 86.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-specs-watch-7",
+      "type": "shape",
+      "name": "Spec icon tile",
+      "shape": "rect",
+      "x": 587.86,
+      "y": 406.79,
+      "w": 97.2,
+      "h": 97.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 27.216000000000005
+     },
+     {
+      "id": "ig4a-specs-watch-8",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:battery-full",
+      "x": 607.3,
+      "y": 426.23,
+      "w": 58.32,
+      "h": 58.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      }
+     },
+     {
+      "id": "ig4a-specs-watch-9",
+      "type": "text",
+      "name": "Spec value",
+      "x": 717.46,
+      "y": 399.98625,
+      "w": 292.34,
+      "h": 61.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10 days"
+       }
+      ],
+      "font": "poppins",
+      "size": 57.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-specs-watch-a",
+      "type": "text",
+      "name": "Spec label",
+      "x": 717.46,
+      "y": 466.08625,
+      "w": 292.34,
+      "h": 44.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Battery life"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 29.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-specs-watch-b",
+      "type": "shape",
+      "name": "Spec icon tile",
+      "shape": "rect",
+      "x": 587.86,
+      "y": 623.82,
+      "w": 97.2,
+      "h": 97.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 27.216000000000005
+     },
+     {
+      "id": "ig4a-specs-watch-c",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:droplets",
+      "x": 607.3,
+      "y": 643.26,
+      "w": 58.32,
+      "h": 58.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      }
+     },
+     {
+      "id": "ig4a-specs-watch-d",
+      "type": "text",
+      "name": "Spec value",
+      "x": 717.46,
+      "y": 617.01875,
+      "w": 292.34,
+      "h": 61.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "50 m"
+       }
+      ],
+      "font": "poppins",
+      "size": 57.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-specs-watch-e",
+      "type": "text",
+      "name": "Spec label",
+      "x": 717.46,
+      "y": 683.11875,
+      "w": 292.34,
+      "h": 44.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Water resistant"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 29.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-specs-watch-f",
+      "type": "shape",
+      "name": "Spec icon tile",
+      "shape": "rect",
+      "x": 587.86,
+      "y": 840.85,
+      "w": 97.2,
+      "h": 97.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 27.216000000000005
+     },
+     {
+      "id": "ig4a-specs-watch-g",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:heart-pulse",
+      "x": 607.3,
+      "y": 860.29,
+      "w": 58.32,
+      "h": 58.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      }
+     },
+     {
+      "id": "ig4a-specs-watch-h",
+      "type": "text",
+      "name": "Spec value",
+      "x": 717.46,
+      "y": 834.05125,
+      "w": 292.34,
+      "h": 61.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "24/7"
+       }
+      ],
+      "font": "poppins",
+      "size": 57.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-specs-watch-i",
+      "type": "text",
+      "name": "Spec label",
+      "x": 717.46,
+      "y": 900.15125,
+      "w": 292.34,
+      "h": 44.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Heart-rate tracking"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 29.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-specs-watch-j",
+      "type": "shape",
+      "name": "Spec icon tile",
+      "shape": "rect",
+      "x": 587.86,
+      "y": 1057.88,
+      "w": 97.2,
+      "h": 97.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 27.216000000000005
+     },
+     {
+      "id": "ig4a-specs-watch-k",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:dumbbell",
+      "x": 607.3,
+      "y": 1077.32,
+      "w": 58.32,
+      "h": 58.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      }
+     },
+     {
+      "id": "ig4a-specs-watch-l",
+      "type": "text",
+      "name": "Spec value",
+      "x": 717.46,
+      "y": 1051.0837499999998,
+      "w": 292.34,
+      "h": 61.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "100+"
+       }
+      ],
+      "font": "poppins",
+      "size": 57.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-specs-watch-m",
+      "type": "text",
+      "name": "Spec label",
+      "x": 717.46,
+      "y": 1117.1837499999997,
+      "w": 292.34,
+      "h": 44.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Workout modes"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 29.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-specs-watch-n",
+      "type": "text",
+      "name": "Brand",
+      "x": 121.50000000000001,
+      "y": 1272.24,
+      "w": 207,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pulse Wear"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig4a-specs-watch-o",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 70.2,
+      "y": 1274.94,
+      "w": 35.1,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "d": "M17.6 0L22.8 12.3L35.1 17.6L22.8 22.8L17.6 35.1L12.3 22.8L0 17.6L12.3 12.3Z"
+     },
+     {
+      "id": "ig4a-specs-watch-p",
+      "type": "text",
+      "name": "Handle",
+      "x": 558.79,
+      "y": 1272.24,
+      "w": 451.01,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "pulsewear.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ig4a-specs-watch",
+   "locale": "en",
+   "tags": [
+    "topic:technology",
+    "tech",
+    "english",
+    "wearable",
+    "specs",
+    "topic:fitness"
+   ]
+  }
+ }
+}

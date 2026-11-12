@@ -1,0 +1,400 @@
+{
+ "id": "st4a-factcheck-health",
+ "title": {
+  "en": "Health claim fact check story",
+  "bn": "স্বাস্থ্য দাবির ফ্যাক্ট চেক"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:news",
+  "news",
+  "english",
+  "fact-check",
+  "health",
+  "topic:health"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4a-factcheck-health",
+  "name": "Health claim fact check story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4a-factcheck-health-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.5,
+     "cy": 0,
+     "r": 1.1,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#d1fae5"
+      },
+      {
+       "o": 1,
+       "c": "#ecfdf5"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "st4a-factcheck-health-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 70.2,
+      "y": 70.2,
+      "w": 540,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Health check"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-factcheck-health-1",
+      "type": "shape",
+      "name": "Claim card",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 145.8,
+      "w": 939.6,
+      "h": 393.31,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 21.6,
+      "shadow": {
+       "c": "#00000029",
+       "x": 0,
+       "y": 8.64,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "st4a-factcheck-health-2",
+      "type": "text",
+      "name": "Claim label",
+      "x": 124.2,
+      "y": 199.8,
+      "w": 540,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "THE CLAIM"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-factcheck-health-4",
+      "type": "text",
+      "name": "Claim",
+      "x": 124.2,
+      "y": 260.25,
+      "w": 831.6,
+      "h": 224.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "“Drinking eight glasses of water is the only way to stay hydrated.”"
+       }
+      ],
+      "font": "poppins",
+      "size": 69.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-factcheck-health-5",
+      "type": "shape",
+      "name": "Gauge sector",
+      "shape": "path",
+      "x": 151.2,
+      "y": 593.11,
+      "w": 777.6,
+      "h": 777.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f9d55"
+      },
+      "d": "M0 388.8A388.8 388.8 0 0 1 182.8 59.1L232.2 138.2A295.5 295.5 0 0 0 93.3 388.8Z"
+     },
+     {
+      "id": "st4a-factcheck-health-6",
+      "type": "shape",
+      "name": "Gauge sector",
+      "shape": "path",
+      "x": 151.2,
+      "y": 593.11,
+      "w": 777.6,
+      "h": 777.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d98a0b"
+      },
+      "d": "M206.3 45.5A388.8 388.8 0 0 1 571.3 45.5L527.5 127.9A295.5 295.5 0 0 0 250.1 127.9Z"
+     },
+     {
+      "id": "st4a-factcheck-health-7",
+      "type": "shape",
+      "name": "Gauge sector",
+      "shape": "path",
+      "x": 151.2,
+      "y": 593.11,
+      "w": 777.6,
+      "h": 777.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d1332e"
+      },
+      "d": "M594.8 59.1A388.8 388.8 0 0 1 777.6 388.8L684.3 388.8A295.5 295.5 0 0 0 545.4 138.2Z"
+     },
+     {
+      "id": "st4a-factcheck-health-8",
+      "type": "shape",
+      "name": "Gauge needle",
+      "shape": "path",
+      "x": 151.2,
+      "y": 593.11,
+      "w": 777.6,
+      "h": 777.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "d": "M358.9 388.8L388.8 121.3L418.7 388.8ZM439.6 388.8L438.3 400.1L434.5 410.8L428.5 420.4L420.4 428.5L410.8 434.5L400.1 438.3L388.8 439.6L377.5 438.3L366.8 434.5L357.2 428.5L349.1 420.4L343.1 410.8L339.3 400.1L338 388.8L339.3 377.5L343.1 366.8L349.1 357.2L357.2 349.1L366.8 343.1L377.5 339.3L388.8 338L400.1 339.3L410.8 343.1L420.4 349.1L428.5 357.2L434.5 366.8L438.3 377.5Z"
+     },
+     {
+      "id": "st4a-factcheck-health-9",
+      "type": "text",
+      "name": "Verdict",
+      "x": 70.2,
+      "y": 1025.11,
+      "w": 939.6,
+      "h": 93.31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "HALF TRUE"
+       }
+      ],
+      "font": "poppins",
+      "size": 86.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-factcheck-health-a",
+      "type": "shape",
+      "name": "Verdict rule",
+      "shape": "rect",
+      "x": 453.6,
+      "y": 1129.22,
+      "w": 172.8,
+      "h": 8.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d98a0b"
+      }
+     },
+     {
+      "id": "st4a-factcheck-health-b",
+      "type": "text",
+      "name": "Explanation",
+      "x": 70.2,
+      "y": 1161.62,
+      "w": 939.6,
+      "h": 195.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fluid needs vary by body, weather and activity. Food and other drinks count too. Drink when thirsty and more in the heat."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 43.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-factcheck-health-c",
+      "type": "text",
+      "name": "Brand",
+      "x": 121.50000000000001,
+      "y": 1828.2,
+      "w": 202,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Truth Desk"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4a-factcheck-health-d",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 70.2,
+      "y": 1830.9,
+      "w": 35.1,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "d": "M17.6 0L22.8 12.3L35.1 17.6L22.8 22.8L17.6 35.1L12.3 22.8L0 17.6L12.3 12.3Z"
+     },
+     {
+      "id": "st4a-factcheck-health-e",
+      "type": "text",
+      "name": "Handle",
+      "x": 558.79,
+      "y": 1828.2,
+      "w": 451.01,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "truthdesk.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "st4a-factcheck-health",
+   "locale": "en",
+   "tags": [
+    "topic:news",
+    "news",
+    "english",
+    "fact-check",
+    "health",
+    "topic:health"
+   ]
+  }
+ }
+}

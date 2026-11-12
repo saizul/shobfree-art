@@ -1,0 +1,357 @@
+{
+ "id": "st4b-countdown-app",
+ "title": {
+  "en": "App launch countdown story",
+  "bn": "অ্যাপ লঞ্চ কাউন্টডাউন"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:finance",
+  "story",
+  "app",
+  "launch",
+  "topic:technology"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-countdown-app",
+  "name": "App launch countdown story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-countdown-app-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1e1b4b"
+    },
+    "objects": [
+     {
+      "id": "st4b-countdown-app-0",
+      "type": "image",
+      "name": "Photo: tech",
+      "asset": "tech-03",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 864,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 50,
+       "y": 0,
+       "w": 1500,
+       "h": 1200
+      }
+     },
+     {
+      "id": "st4b-countdown-app-1",
+      "type": "shape",
+      "name": "Count ring",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 980.1,
+      "w": 384,
+      "h": 384,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#fbbf24",
+       "w": 19.200000000000003
+      }
+     },
+     {
+      "id": "st4b-countdown-app-2",
+      "type": "shape",
+      "name": "Count arc",
+      "shape": "path",
+      "x": 64.8,
+      "y": 980.1,
+      "w": 384,
+      "h": 384,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M192 0A192 192 0 1 1 9.4 251.3L27.7 245.4A172.8 172.8 0 1 0 192 19.2Z"
+     },
+     {
+      "id": "st4b-countdown-app-3",
+      "type": "text",
+      "name": "Days",
+      "x": 64.8,
+      "y": 1056.91,
+      "w": 384,
+      "h": 184.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 184.3,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-app-4",
+      "type": "text",
+      "name": "Days label",
+      "x": 481.2,
+      "y": 1152.83,
+      "w": 534,
+      "h": 38.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "days to go"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.7,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-app-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 918,
+      "w": 950.4,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Coming soon"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-app-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 1396.5,
+      "w": 950.4,
+      "h": 145.11,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brightpath 2.0 lands next week"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 69.1,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-app-7",
+      "type": "text",
+      "name": "Date",
+      "x": 64.8,
+      "y": 1561.05,
+      "w": 950.4,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shared pots, smarter insights"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 29.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-app-9",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1637.25,
+      "w": 289.6,
+      "h": 67.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 33.75
+     },
+     {
+      "id": "st4b-countdown-app-8",
+      "type": "text",
+      "name": "Call to action",
+      "x": 89.10000000000001,
+      "y": 1650.75,
+      "w": 241,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Join the beta"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-app-a",
+      "type": "text",
+      "name": "Brand",
+      "x": 102.38,
+      "y": 1844.4,
+      "w": 200,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brightpath"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-countdown-app-b",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 1852.16,
+      "w": 23.33,
+      "h": 23.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "tech-03": {
+    "id": "tech-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/tech-03.webp",
+    "name": "tech-03"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-countdown-app",
+   "locale": "en",
+   "tags": [
+    "topic:finance",
+    "story",
+    "app",
+    "launch",
+    "topic:technology"
+   ]
+  }
+ }
+}

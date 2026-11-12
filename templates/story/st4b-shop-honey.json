@@ -1,0 +1,412 @@
+{
+ "id": "st4b-shop-honey",
+ "title": {
+  "en": "Honey shop story",
+  "bn": "মধুর শপ স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "topic:food",
+  "story",
+  "grocery",
+  "honey"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffd23f",
+  "#1a1a1a",
+  "#c81e4a",
+  "#3a3424"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st4b-shop-honey",
+  "name": "Honey shop story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st4b-shop-honey-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffd23f"
+    },
+    "objects": [
+     {
+      "id": "st4b-shop-honey-0",
+      "type": "image",
+      "name": "Photo: produce",
+      "asset": "food-22",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1216.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 261,
+       "y": 0,
+       "w": 757,
+       "h": 853
+      }
+     },
+     {
+      "id": "st4b-shop-honey-1",
+      "type": "shape",
+      "name": "Top scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 280.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#000000b3"
+        },
+        {
+         "o": 0.6,
+         "c": "#00000059"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      }
+     },
+     {
+      "id": "st4b-shop-honey-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 122.58,
+      "y": 75.6,
+      "w": 316,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hive & Hollow"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-shop-honey-3",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 75.6,
+      "y": 85.32,
+      "w": 29.16,
+      "h": 29.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "st4b-shop-honey-5",
+      "type": "shape",
+      "name": "Kicker shape",
+      "shape": "rect",
+      "x": 686.97,
+      "y": 64.8,
+      "w": 317.43,
+      "h": 75.54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "radius": 37.769999999999996
+     },
+     {
+      "id": "st4b-shop-honey-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 714.184,
+      "y": 79.92000000000002,
+      "w": 263,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New harvest"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-shop-honey-6",
+      "type": "shape",
+      "name": "Sheet",
+      "shape": "rect",
+      "x": 0,
+      "y": 1152,
+      "w": 1080,
+      "h": 768,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "radius": 64.80000000000001,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": -6.48,
+       "blur": 43.2
+      }
+     },
+     {
+      "id": "st4b-shop-honey-7",
+      "type": "shape",
+      "name": "Sheet handle",
+      "shape": "rect",
+      "x": 475.2,
+      "y": 1177.92,
+      "w": 129.6,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffe58a"
+      },
+      "radius": 5.4
+     },
+     {
+      "id": "st4b-shop-honey-8",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 1227.6,
+      "w": 928.8,
+      "h": 83.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Raw wildflower honey"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-shop-honey-9",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 1328.78,
+      "w": 928.8,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Unfiltered, from our own hives, 500 g jar"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-shop-honey-a",
+      "type": "shape",
+      "name": "Rating stars",
+      "shape": "path",
+      "x": 75.6,
+      "y": 1397.96,
+      "w": 241.06,
+      "h": 38.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "d": "M19.4 0L24.6 12.4L37.9 13.4L27.8 22.1L30.9 35.2L19.4 28.2L8 35.2L11.1 22.1L1 13.4L14.3 12.4ZM69.9 0L75.1 12.4L88.4 13.4L78.3 22.1L81.4 35.2L69.9 28.2L58.5 35.2L61.6 22.1L51.5 13.4L64.8 12.4ZM120.5 0L125.7 12.4L139 13.4L128.9 22.1L132 35.2L120.5 28.2L109.1 35.2L112.2 22.1L102.1 13.4L115.4 12.4ZM171 0L176.2 12.4L189.5 13.4L179.4 22.1L182.5 35.2L171 28.2L159.6 35.2L162.7 22.1L152.6 13.4L165.9 12.4ZM221.6 0L226.8 12.4L240.1 13.4L230 22.1L233.1 35.2L221.6 28.2L210.2 35.2L213.3 22.1L203.2 13.4L216.5 12.4Z"
+     },
+     {
+      "id": "st4b-shop-honey-b",
+      "type": "text",
+      "name": "Price",
+      "x": 75.6,
+      "y": 1469.24,
+      "w": 125,
+      "h": 90.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$12"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 86.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st4b-shop-honey-c",
+      "type": "icon",
+      "name": "Swipe cue",
+      "icon": "lucide:chevrons-up",
+      "x": 507.6,
+      "y": 1714.8,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "st4b-shop-honey-e",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 357.4,
+      "y": 1790.4,
+      "w": 365.21,
+      "h": 86.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "radius": 43.230000000000004
+     },
+     {
+      "id": "st4b-shop-honey-d",
+      "type": "text",
+      "name": "Call to action",
+      "x": 388.49999999999994,
+      "y": 1807.68,
+      "w": 303,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tap to order"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-22": {
+    "id": "food-22",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 853,
+    "url": "/templates/assets/food-22.webp",
+    "name": "food-22"
+   }
+  },
+  "meta": {
+   "templateId": "st4b-shop-honey",
+   "locale": "en",
+   "tags": [
+    "topic:food",
+    "story",
+    "grocery",
+    "honey"
+   ]
+  }
+ }
+}
