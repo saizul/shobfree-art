@@ -1,0 +1,355 @@
+{
+ "id": "em3-welcome-shop",
+ "title": {
+  "en": "Welcome email header",
+  "bn": "ওয়েলকাম ইমেইল হেডার"
+ },
+ "category": "email-header",
+ "size": {
+  "w": 1200,
+  "h": 400,
+  "presetId": "email-header"
+ },
+ "tags": [
+  "email header",
+  "welcome",
+  "onboarding",
+  "shop"
+ ],
+ "locale": "en",
+ "fonts": [
+  "nunito",
+  "fredoka",
+  "baloo-da-2"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f3f0ff",
+  "#2e1065",
+  "#6d28d9",
+  "#f0abfc",
+  "#5b21b6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "em3-welcome-shop",
+  "name": "Welcome email header",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 400,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "email-header"
+  },
+  "pages": [
+   {
+    "id": "em3-welcome-shop-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 120,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f3f0ff"
+      },
+      {
+       "o": 1,
+       "c": "#e9e3ff"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "em3-welcome-shop-0",
+      "type": "shape",
+      "name": "Wave back",
+      "shape": "path",
+      "x": 0,
+      "y": 248,
+      "w": 1200,
+      "h": 152,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d91f"
+      },
+      "d": "M0 152L0 37.6L30 41.8L60 45.1L90 47.2L120 48L150 47.5L180 45.7L210 42.7L240 38.7L270 33.8L300 28.4L330 22.8L360 17.2L390 12L420 7.5L450 3.9L480 1.4L510 0.1L540 0.2L570 1.6L600 4.2L630 7.9L660 12.5L690 17.7L720 23.3L750 28.9L780 34.3L810 39.1L840 43L870 45.9L900 47.6L930 48L960 47L990 44.8L1020 41.4L1050 37.1L1080 32.1L1110 26.6L1140 20.9L1170 15.4L1200 10.4L1200 152Z"
+     },
+     {
+      "id": "em3-welcome-shop-1",
+      "type": "shape",
+      "name": "Wave front",
+      "shape": "path",
+      "x": 0,
+      "y": 288,
+      "w": 1200,
+      "h": 112,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d938"
+      },
+      "d": "M0 112L0 38.2L30 36.3L60 33.8L90 30.9L120 27.6L150 24L180 20.2L210 16.5L240 12.8L270 9.5L300 6.5L330 3.9L360 2L390 0.7L420 0.1L450 0.1L480 0.9L510 2.4L540 4.5L570 7.1L600 10.2L630 13.6L660 17.3L690 21L720 24.8L750 28.3L780 31.6L810 34.4L840 36.8L870 38.5L900 39.6L930 40L960 39.7L990 38.7L1020 37L1050 34.7L1080 31.9L1110 28.7L1140 25.2L1170 21.5L1200 17.7L1200 112Z"
+     },
+     {
+      "id": "em3-welcome-shop-2",
+      "type": "shape",
+      "name": "Bubble",
+      "shape": "ellipse",
+      "x": 40,
+      "y": 64,
+      "w": 112,
+      "h": 112,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      }
+     },
+     {
+      "id": "em3-welcome-shop-3",
+      "type": "icon",
+      "name": "Bubble icon",
+      "icon": "lucide:gift",
+      "x": 65.2,
+      "y": 89.2,
+      "w": 61.6,
+      "h": 61.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "em3-welcome-shop-4",
+      "type": "shape",
+      "name": "Bubble",
+      "shape": "ellipse",
+      "x": 164,
+      "y": 248,
+      "w": 80,
+      "h": 80,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0abfc"
+      }
+     },
+     {
+      "id": "em3-welcome-shop-5",
+      "type": "icon",
+      "name": "Bubble icon",
+      "icon": "lucide:heart",
+      "x": 182,
+      "y": 266,
+      "w": 44,
+      "h": 44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      }
+     },
+     {
+      "id": "em3-welcome-shop-6",
+      "type": "shape",
+      "name": "Bubble",
+      "shape": "ellipse",
+      "x": 1004,
+      "y": 60,
+      "w": 104,
+      "h": 104,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      }
+     },
+     {
+      "id": "em3-welcome-shop-7",
+      "type": "icon",
+      "name": "Bubble icon",
+      "icon": "lucide:shopping-bag",
+      "x": 1027.4,
+      "y": 83.4,
+      "w": 57.2,
+      "h": 57.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "em3-welcome-shop-8",
+      "type": "shape",
+      "name": "Bubble",
+      "shape": "ellipse",
+      "x": 1092,
+      "y": 244,
+      "w": 72,
+      "h": 72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0abfc"
+      }
+     },
+     {
+      "id": "em3-welcome-shop-9",
+      "type": "icon",
+      "name": "Bubble icon",
+      "icon": "lucide:star",
+      "x": 1108.2,
+      "y": 260.2,
+      "w": 39.6,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      }
+     },
+     {
+      "id": "em3-welcome-shop-a",
+      "type": "shape",
+      "name": "Bubble",
+      "shape": "ellipse",
+      "x": 932,
+      "y": 220,
+      "w": 56,
+      "h": 56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      }
+     },
+     {
+      "id": "em3-welcome-shop-b",
+      "type": "icon",
+      "name": "Bubble icon",
+      "icon": "lucide:sparkles",
+      "x": 944.6,
+      "y": 232.6,
+      "w": 30.8,
+      "h": 30.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "em3-welcome-shop-c",
+      "type": "text",
+      "name": "Kicker",
+      "x": 264,
+      "y": 134.52,
+      "w": 672,
+      "h": 24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nakshi Bazar"
+       }
+      ],
+      "font": "nunito",
+      "size": 16,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "em3-welcome-shop-d",
+      "type": "text",
+      "name": "Headline",
+      "x": 240,
+      "y": 168.52,
+      "w": 720,
+      "h": 54.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Welcome to the family!"
+       }
+      ],
+      "font": "fredoka",
+      "size": 52,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "em3-welcome-shop-e",
+      "type": "text",
+      "name": "Subheading",
+      "x": 264,
+      "y": 233.12,
+      "w": 672,
+      "h": 24.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Here is ৳200 off your first handmade order."
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 16.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "em3-welcome-shop",
+   "locale": "en",
+   "tags": [
+    "email header",
+    "welcome",
+    "onboarding",
+    "shop"
+   ]
+  }
+ }
+}

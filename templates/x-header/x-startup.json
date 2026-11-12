@@ -1,0 +1,263 @@
+{
+ "id": "x-startup",
+ "title": {
+  "en": "Startup header",
+  "bn": "স্টার্টআপ হেডার"
+ },
+ "category": "x-header",
+ "size": {
+  "w": 1500,
+  "h": 500,
+  "presetId": "x-header"
+ },
+ "tags": [
+  "x",
+  "startup",
+  "tech"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-sans",
+  "ibm-plex-mono"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "x-startup",
+  "name": "Startup header",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1500,
+   "h": 500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-header"
+  },
+  "pages": [
+   {
+    "id": "x-startup-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#18181b"
+      },
+      {
+       "o": 1,
+       "c": "#27272a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "x-startup-0",
+      "type": "image",
+      "name": "Photo: tech",
+      "asset": "tech-07",
+      "x": 0,
+      "y": 0,
+      "w": 750,
+      "h": 500,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 0,
+       "w": 1280,
+       "h": 853
+      }
+     },
+     {
+      "id": "x-startup-1",
+      "type": "shape",
+      "name": "Photo fade",
+      "shape": "rect",
+      "x": 412.5,
+      "y": 0,
+      "w": 338.5,
+      "h": 500,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#18181b00"
+        },
+        {
+         "o": 1,
+         "c": "#18181be6"
+        }
+       ]
+      }
+     },
+     {
+      "id": "x-startup-2",
+      "type": "shape",
+      "name": "Slash",
+      "shape": "path",
+      "x": 710,
+      "y": -25,
+      "w": 90,
+      "h": 550,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "d": "M60 0L90 0L30 550L0 550Z"
+     },
+     {
+      "id": "x-startup-3",
+      "type": "shape",
+      "name": "Slash thin",
+      "shape": "path",
+      "x": 780,
+      "y": -25,
+      "w": 50,
+      "h": 550,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#22d3ee"
+      },
+      "d": "M40 0L50 0L10 550L0 550Z"
+     },
+     {
+      "id": "x-startup-4",
+      "type": "shape",
+      "name": "Dot grid",
+      "shape": "path",
+      "x": 1350,
+      "y": 40,
+      "w": 120,
+      "h": 70,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa40"
+      },
+      "d": "M0 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM0 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM0 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM0 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM0 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+     },
+     {
+      "id": "x-startup-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 830,
+      "y": 47.31,
+      "w": 635,
+      "h": 231,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Build in public"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 110,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "x-startup-6",
+      "type": "text",
+      "name": "Tagline",
+      "x": 830,
+      "y": 290.81,
+      "w": 635,
+      "h": 112.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shipping a Bangla keyboard app, one week at a time."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 37.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "x-startup-7",
+      "type": "text",
+      "name": "Contact",
+      "x": 830,
+      "y": 418.31,
+      "w": 635,
+      "h": 34.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "lipi.example"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27.5,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "tech-07": {
+    "id": "tech-07",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 853,
+    "url": "/templates/assets/tech-07.webp",
+    "name": "tech-07"
+   }
+  },
+  "meta": {
+   "templateId": "x-startup",
+   "locale": "en",
+   "tags": [
+    "x",
+    "startup",
+    "tech"
+   ]
+  }
+ }
+}

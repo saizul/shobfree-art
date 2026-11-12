@@ -1,0 +1,467 @@
+{
+ "id": "id3-band-hospital-bn",
+ "title": {
+  "en": "Hospital staff ID (Bangla)",
+  "bn": "হাসপাতাল কর্মী পরিচয়পত্র"
+ },
+ "category": "id-card",
+ "size": {
+  "w": 638,
+  "h": 1016,
+  "presetId": "id-card"
+ },
+ "tags": [
+  "id card",
+  "hospital",
+  "staff",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "id3-band-hospital-bn",
+  "name": "Hospital staff ID (Bangla)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 638,
+   "h": 1016,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "id-card"
+  },
+  "pages": [
+   {
+    "id": "id3-band-hospital-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "id3-band-hospital-bn-0",
+      "type": "shape",
+      "name": "Header band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 638,
+      "h": 304.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 150,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#047857"
+        },
+        {
+         "o": 1,
+         "c": "#035a41"
+        }
+       ]
+      }
+     },
+     {
+      "id": "id3-band-hospital-bn-1",
+      "type": "shape",
+      "name": "Header wave",
+      "shape": "path",
+      "x": 0,
+      "y": 253.76,
+      "w": 638,
+      "h": 102.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M0 102.1L0 19.1C39.9 19.1 39.9 32.7 79.8 32.7C119.6 32.7 119.6 38.3 159.5 38.3C199.4 38.3 199.4 32.7 239.3 32.7C279.1 32.7 279.1 19.1 319 19.1C358.9 19.1 358.9 5.6 398.8 5.6C438.6 5.6 438.6 0 478.5 0C518.4 0 518.4 5.6 558.3 5.6C598.1 5.6 598.1 19.1 638 19.1L638 102.1Z"
+     },
+     {
+      "id": "id3-band-hospital-bn-2",
+      "type": "icon",
+      "name": "Logo",
+      "icon": "lucide:hospital",
+      "x": 51.04,
+      "y": 44.66,
+      "w": 63.8,
+      "h": 63.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "id3-band-hospital-bn-3",
+      "type": "text",
+      "name": "Organisation",
+      "x": 133.98,
+      "y": 47.85,
+      "w": 459.36,
+      "h": 44.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শান্তি জেনারেল হাসপাতাল"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 35.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-hospital-bn-4",
+      "type": "shape",
+      "name": "Photo ring",
+      "shape": "ellipse",
+      "x": 172.26,
+      "y": 221.86,
+      "w": 293.48,
+      "h": 293.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      }
+     },
+     {
+      "id": "id3-band-hospital-bn-5",
+      "type": "shape",
+      "name": "Photo placeholder",
+      "shape": "rect",
+      "x": 185.02,
+      "y": 234.62,
+      "w": 267.96,
+      "h": 267.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 160,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#c6f3df"
+        },
+        {
+         "o": 1,
+         "c": "#eaeba8"
+        }
+       ]
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "id3-band-hospital-bn-6",
+      "type": "shape",
+      "name": "Photo placeholder art",
+      "shape": "path",
+      "x": 185.02,
+      "y": 234.62,
+      "w": 267.96,
+      "h": 267.96,
+      "rot": 0,
+      "opacity": 0.22,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "d": "M113.6 112.5H154.3Q160.8 112.5 160.8 119V149Q160.8 155.4 154.3 155.4H113.6Q107.2 155.4 107.2 149V119Q107.2 112.5 113.6 112.5ZM114.8 116.3Q110.9 116.3 110.9 120.2V147.8Q110.9 151.7 114.8 151.7H153.2Q157 151.7 157 147.8V120.2Q157 116.3 153.2 116.3ZM139.9 126.3a4.8 4.8 0 1 0 9.6 0a4.8 4.8 0 1 0 -9.6 0ZM110.9 147.7L126.5 134L138.3 142.6L145.8 137.4L157 146.8L157 151.7L110.9 151.7Z",
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "id3-band-hospital-bn-7",
+      "type": "text",
+      "name": "Name",
+      "x": 38.28,
+      "y": 528.1,
+      "w": 561.44,
+      "h": 63.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ডা. নাসরিন সুলতানা"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 51,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-hospital-bn-8",
+      "type": "text",
+      "name": "Role",
+      "x": 38.28,
+      "y": 601.42,
+      "w": 561.44,
+      "h": 49.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শিশু বিশেষজ্ঞ"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 33.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-hospital-bn-9",
+      "type": "text",
+      "name": "Field label",
+      "x": 51.04,
+      "y": 676.74,
+      "w": 192.93,
+      "h": 47.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আইডি"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 31.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-hospital-bn-a",
+      "type": "text",
+      "name": "Field value",
+      "x": 254.69,
+      "y": 676.74,
+      "w": 332.27,
+      "h": 47.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "এসজিএইচ-০৪২"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 31.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-hospital-bn-b",
+      "type": "text",
+      "name": "Field label",
+      "x": 51.04,
+      "y": 732.57,
+      "w": 192.93,
+      "h": 47.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "রক্ত"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 31.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-hospital-bn-c",
+      "type": "text",
+      "name": "Field value",
+      "x": 254.69,
+      "y": 732.57,
+      "w": 332.27,
+      "h": 47.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ও+"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 31.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-hospital-bn-d",
+      "type": "text",
+      "name": "Field label",
+      "x": 51.04,
+      "y": 788.39,
+      "w": 192.93,
+      "h": 47.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ফোন"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 31.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-hospital-bn-e",
+      "type": "text",
+      "name": "Field value",
+      "x": 254.69,
+      "y": 788.39,
+      "w": 332.27,
+      "h": 47.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "০১৭০০-০০০০০০"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 31.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-hospital-bn-f",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 121.22,
+      "y": 920.3,
+      "w": 395.56,
+      "h": 57.42,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "d": "M0 0L4.2 0L4.2 57.4L0 57.4ZM11.8 0L17.3 0L17.3 57.4L11.8 57.4ZM25.2 0L33.5 0L33.5 57.4L25.2 57.4ZM36.2 0L44.1 0L44.1 57.4L36.2 57.4ZM49.4 0L56.6 0L56.6 57.4L49.4 57.4ZM61 0L65.6 0L65.6 57.4L61 57.4ZM68.9 0L73.7 0L73.7 57.4L68.9 57.4ZM76 0L80.2 0L80.2 57.4L76 57.4ZM86 0L92.7 0L92.7 57.4L86 57.4ZM100.7 0L102.9 0L102.9 57.4L100.7 57.4ZM105.5 0L109.1 0L109.1 57.4L105.5 57.4ZM116.9 0L122.4 0L122.4 57.4L116.9 57.4ZM126.3 0L131.9 0L131.9 57.4L126.3 57.4ZM139.5 0L141.8 0L141.8 57.4L139.5 57.4ZM144.6 0L150.3 0L150.3 57.4L144.6 57.4ZM156.4 0L163.4 0L163.4 57.4L156.4 57.4ZM168.6 0L172.3 0L172.3 57.4L168.6 57.4ZM175.5 0L183.3 0L183.3 57.4L175.5 57.4ZM186.6 0L194.4 0L194.4 57.4L186.6 57.4ZM197.1 0L202.6 0L202.6 57.4L197.1 57.4ZM210.7 0L217.5 0L217.5 57.4L210.7 57.4ZM225 0L229.3 0L229.3 57.4L225 57.4ZM232.3 0L238.3 0L238.3 57.4L232.3 57.4ZM240.6 0L246.5 0L246.5 57.4L240.6 57.4ZM251.2 0L253.4 0L253.4 57.4L251.2 57.4ZM256 0L263.2 0L263.2 57.4L256 57.4ZM268 0L274.6 0L274.6 57.4L268 57.4ZM281.8 0L284.6 0L284.6 57.4L281.8 57.4ZM292.9 0L299.6 0L299.6 57.4L292.9 57.4ZM303.1 0L309.2 0L309.2 57.4L303.1 57.4ZM315.3 0L322.7 0L322.7 57.4L315.3 57.4ZM330.4 0L335 0L335 57.4L330.4 57.4ZM339.3 0L342.4 0L342.4 57.4L339.3 57.4ZM346.8 0L351 0L351 57.4L346.8 57.4ZM358.5 0L366.8 0L366.8 57.4L358.5 57.4ZM374.4 0L381 0L381 57.4L374.4 57.4ZM389 0L392.4 0L392.4 57.4L389 57.4Z"
+     },
+     {
+      "id": "id3-band-hospital-bn-g",
+      "type": "shape",
+      "name": "Bottom bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 996.86,
+      "w": 638,
+      "h": 19.14,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "id3-band-hospital-bn",
+   "locale": "bn",
+   "tags": [
+    "id card",
+    "hospital",
+    "staff",
+    "bangla"
+   ]
+  }
+ }
+}

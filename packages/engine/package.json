@@ -1,0 +1,22 @@
+{
+  "name": "@art/engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts", "./core": "./src/core/index.ts", "./filters": "./src/view/filters.ts" },
+  "scripts": {
+    "playground": "vite --config playground/vite.config.ts",
+    "e2e": "playwright test -c playground/playwright.config.ts"
+  },
+  "dependencies": {
+    "@art/schema": "*",
+    "fabric": "7.4.0",
+    "qrcode-generator": "2.0.4"
+  },
+  "devDependencies": {
+    "vite": "8.3.8",
+    "@fontsource/noto-sans-bengali": "5.3.0",
+    "@fontsource/hind-siliguri": "5.3.0",
+    "@fontsource/inter": "5.3.0"
+  }
+}

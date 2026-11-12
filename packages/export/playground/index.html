@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@art/export playground</title>
+    <style>
+      body { margin: 0; font: 14px/1.4 system-ui, sans-serif; background: #fff; color: #111827; }
+      header { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 10px 14px; border-bottom: 1px solid #e5e7eb; }
+      header button, header select { font: inherit; padding: 6px 10px; border: 1px solid #d1d5db; border-radius: 8px; background: #fff; cursor: pointer; }
+      header label { display: flex; gap: 4px; align-items: center; }
+      #status { color: #4b5563; margin-left: auto; }
+      #stage { position: absolute; left: -10000px; top: 0; width: 600px; height: 600px; }
+      #out { display: flex; flex-wrap: wrap; gap: 14px; padding: 14px; }
+      figure { margin: 0; border: 1px solid #e5e7eb; border-radius: 12px; padding: 8px; background: #f9fafb; }
+      figure canvas, figure img { display: block; max-width: min(420px, 90vw); height: auto; background: repeating-conic-gradient(#f3f4f6 0 25%, #fff 0 50%) 0 0 / 16px 16px; }
+      figcaption { font-size: 12px; color: #374151; margin-top: 6px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <select id="doc">
+        <option value="sample">sample-doc.json</option>
+        <option value="bangla">Bangla conjuncts</option>
+        <option value="features">all features</option>
+        <option value="print">A5 print</option>
+      </select>
+      <button data-f="png">PNG</button><button data-f="jpg">JPG</button><button data-f="webp">WebP</button>
+      <button data-f="svg">SVG</button><button data-f="pdf">PDF</button><button data-f="pdf-print">Print PDF</button>
+      <button id="compare">Compare PNG / SVG / PDF</button>
+      <label><input type="checkbox" id="transparent" /> transparent</label>
+      <span id="status">loading…</span>
+    </header>
+    <div id="stage"></div>
+    <div id="out"></div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

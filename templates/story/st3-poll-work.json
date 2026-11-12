@@ -1,0 +1,457 @@
+{
+ "id": "st3-poll-work",
+ "title": {
+  "en": "Work poll story",
+  "bn": "কাজের পোল স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "poll",
+  "work",
+  "story",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st3-poll-work",
+  "name": "Work poll story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st3-poll-work-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 165,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fbbf24"
+      },
+      {
+       "o": 1,
+       "c": "#bc8f1b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "st3-poll-work-0",
+      "type": "shape",
+      "name": "Sparkles",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b33"
+      },
+      "d": "M67.3 364.3Q72.1 372.8 80.6 377.6Q72.1 382.4 67.3 390.9Q62.5 382.4 54 377.6Q62.5 372.8 67.3 364.3ZM982.6 1623.8Q990.3 1637.5 1004 1645.3Q990.3 1653 982.6 1666.7Q974.8 1653 961.1 1645.3Q974.8 1637.5 982.6 1623.8ZM917.5 1016.4Q924.8 1029.3 937.7 1036.6Q924.8 1043.9 917.5 1056.8Q910.2 1043.9 897.3 1036.6Q910.2 1029.3 917.5 1016.4ZM1024.2 541.2Q1030 551.7 1040.5 557.6Q1030 563.4 1024.2 573.9Q1018.3 563.4 1007.8 557.6Q1018.3 551.7 1024.2 541.2ZM609.1 1026.1Q616.1 1038.6 628.6 1045.7Q616.1 1052.7 609.1 1065.2Q602 1052.7 589.5 1045.7Q602 1038.6 609.1 1026.1ZM434.2 539.1Q441.7 552.4 455 559.9Q441.7 567.4 434.2 580.7Q426.7 567.4 413.4 559.9Q426.7 552.4 434.2 539.1ZM863.9 1465.1Q868.7 1473.6 877.2 1478.5Q868.7 1483.3 863.9 1491.8Q859 1483.3 850.5 1478.5Q859 1473.6 863.9 1465.1ZM672.6 1600.2Q678.3 1610.2 688.3 1615.8Q678.3 1621.5 672.6 1631.5Q667 1621.5 657 1615.8Q667 1610.2 672.6 1600.2ZM80.1 1627.4Q85.6 1637.1 95.4 1642.6Q85.6 1648.1 80.1 1657.9Q74.6 1648.1 64.9 1642.6Q74.6 1637.1 80.1 1627.4ZM81.2 75.2Q87.9 87.1 99.8 93.8Q87.9 100.5 81.2 112.4Q74.5 100.5 62.6 93.8Q74.5 87.1 81.2 75.2Z"
+     },
+     {
+      "id": "st3-poll-work-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 256.64,
+      "w": 907.2,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Quick poll"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-poll-work-2",
+      "type": "text",
+      "name": "Question",
+      "x": 86.4,
+      "y": 338.69,
+      "w": 907.2,
+      "h": 249.48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Office or home this week?"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 118.8,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-poll-work-3",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 652.96,
+      "w": 907.2,
+      "h": 452.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e2a6b"
+      },
+      "radius": 43.2,
+      "shadow": {
+       "c": "#00000029",
+       "x": 0,
+       "y": 8.64,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "st3-poll-work-4",
+      "type": "image",
+      "name": "Photo: workspace",
+      "asset": "workspace-06",
+      "x": 129.6,
+      "y": 696.17,
+      "w": 366.52,
+      "h": 366.52,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 214,
+       "y": 0,
+       "w": 853,
+       "h": 853
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st3-poll-work-5",
+      "type": "text",
+      "name": "Option 1",
+      "x": 539.32,
+      "y": 706.96,
+      "w": 411.08,
+      "h": 79.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Office"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 75.6,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-poll-work-6",
+      "type": "shape",
+      "name": "Vote track",
+      "shape": "rect",
+      "x": 539.32,
+      "y": 976.28,
+      "w": 411.08,
+      "h": 32.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3730a3"
+      },
+      "radius": 16.200000000000003
+     },
+     {
+      "id": "st3-poll-work-7",
+      "type": "shape",
+      "name": "Vote bar",
+      "shape": "rect",
+      "x": 539.32,
+      "y": 976.28,
+      "w": 168.54,
+      "h": 32.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "radius": 16.200000000000003
+     },
+     {
+      "id": "st3-poll-work-8",
+      "type": "text",
+      "name": "Vote share",
+      "x": 539.32,
+      "y": 895.28,
+      "w": 411.08,
+      "h": 56.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "41%"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54,
+      "weight": 800,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-poll-work-9",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 1159.88,
+      "w": 907.2,
+      "h": 452.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e2a6b"
+      },
+      "radius": 43.2,
+      "shadow": {
+       "c": "#00000029",
+       "x": 0,
+       "y": 8.64,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "st3-poll-work-a",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-05",
+      "x": 129.6,
+      "y": 1203.08,
+      "w": 366.52,
+      "h": 366.52,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 267,
+       "y": 0,
+       "w": 1067,
+       "h": 1067
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st3-poll-work-b",
+      "type": "text",
+      "name": "Option 2",
+      "x": 539.32,
+      "y": 1213.88,
+      "w": 411.08,
+      "h": 79.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Home"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 75.6,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-poll-work-c",
+      "type": "shape",
+      "name": "Vote track",
+      "shape": "rect",
+      "x": 539.32,
+      "y": 1483.2,
+      "w": 411.08,
+      "h": 32.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3730a3"
+      },
+      "radius": 16.200000000000003
+     },
+     {
+      "id": "st3-poll-work-d",
+      "type": "shape",
+      "name": "Vote bar",
+      "shape": "rect",
+      "x": 539.32,
+      "y": 1483.2,
+      "w": 242.54,
+      "h": 32.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#818cf8"
+      },
+      "radius": 16.200000000000003
+     },
+     {
+      "id": "st3-poll-work-e",
+      "type": "text",
+      "name": "Vote share",
+      "x": 539.32,
+      "y": 1402.2,
+      "w": 411.08,
+      "h": 56.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "59%"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54,
+      "weight": 800,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-poll-work-f",
+      "type": "text",
+      "name": "Footer",
+      "x": 86.4,
+      "y": 1660.8,
+      "w": 907.2,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tap to vote. Results Friday."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "workspace-06": {
+    "id": "workspace-06",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 853,
+    "url": "/templates/assets/workspace-06.webp",
+    "name": "workspace-06"
+   },
+   "interior-05": {
+    "id": "interior-05",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/interior-05.webp",
+    "name": "interior-05"
+   }
+  },
+  "meta": {
+   "templateId": "st3-poll-work",
+   "locale": "en",
+   "tags": [
+    "poll",
+    "work",
+    "story",
+    "english"
+   ]
+  }
+ }
+}

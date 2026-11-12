@@ -1,0 +1,462 @@
+{
+ "id": "bn3-strip-shop",
+ "title": {
+  "en": "Online shop sale web banner",
+  "bn": "অনলাইন শপের সেল ওয়েব ব্যানার"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "banner",
+  "sale",
+  "e-commerce",
+  "web"
+ ],
+ "locale": "en",
+ "fonts": [
+  "open-sans",
+  "montserrat",
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn3-strip-shop",
+  "name": "Online shop sale web banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bn3-strip-shop-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fff1ec"
+    },
+    "objects": [
+     {
+      "id": "bn3-strip-shop-0",
+      "type": "shape",
+      "name": "Chevrons",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1200,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c0a"
+      },
+      "d": "M0 0L7.5 0L50.4 314L7.5 628L0 628L42.9 314ZM85.7 0L93.3 0L136.1 314L93.3 628L85.7 628L128.6 314ZM171.4 0L179 0L221.8 314L179 628L171.4 628L214.3 314ZM257.1 0L264.7 0L307.5 314L264.7 628L257.1 628L300 314ZM342.9 0L350.4 0L393.3 314L350.4 628L342.9 628L385.7 314ZM428.6 0L436.1 0L479 314L436.1 628L428.6 628L471.4 314ZM514.3 0L521.8 0L564.7 314L521.8 628L514.3 628L557.1 314ZM600 0L607.5 0L650.4 314L607.5 628L600 628L642.9 314ZM685.7 0L693.3 0L736.1 314L693.3 628L685.7 628L728.6 314ZM771.4 0L779 0L821.8 314L779 628L771.4 628L814.3 314ZM857.1 0L864.7 0L907.5 314L864.7 628L857.1 628L900 314ZM942.9 0L950.4 0L993.3 314L950.4 628L942.9 628L985.7 314ZM1028.6 0L1036.1 0L1079 314L1036.1 628L1028.6 628L1071.4 314ZM1114.3 0L1121.8 0L1164.7 314L1121.8 628L1114.3 628L1157.1 314Z"
+     },
+     {
+      "id": "bn3-strip-shop-1",
+      "type": "shape",
+      "name": "Offer block",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 458.24,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "d": "M0 0L458.24000000000007 0L408.00000000000006 628L0 628Z"
+     },
+     {
+      "id": "bn3-strip-shop-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 50.24,
+      "y": 210.08,
+      "w": 332.64,
+      "h": 30.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weekend only"
+       }
+      ],
+      "font": "open-sans",
+      "size": 20.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn3-strip-shop-3",
+      "type": "text",
+      "name": "Offer",
+      "x": 50.24,
+      "y": 252.79,
+      "w": 332.64,
+      "h": 124.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "40%"
+       }
+      ],
+      "font": "montserrat",
+      "size": 138.2,
+      "weight": 900,
+      "align": "left",
+      "lineH": 0.9,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn3-strip-shop-4",
+      "type": "text",
+      "name": "Validity",
+      "x": 50.24,
+      "y": 389.73,
+      "w": 332.64,
+      "h": 28.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ends Sunday 11:59 PM"
+       }
+      ],
+      "font": "open-sans",
+      "size": 18.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn3-strip-shop-5",
+      "type": "text",
+      "name": "Brand",
+      "x": 495.92,
+      "y": 202.33,
+      "w": 328.16,
+      "h": 30.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nakshi Bazar"
+       }
+      ],
+      "font": "open-sans",
+      "size": 20.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn3-strip-shop-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 495.92,
+      "y": 241.9,
+      "w": 328.16,
+      "h": 108.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Handmade gifts sale"
+       }
+      ],
+      "font": "montserrat",
+      "size": 54.2,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn3-strip-shop-7",
+      "type": "text",
+      "name": "Features",
+      "x": 495.92,
+      "y": 372.28,
+      "w": 328.16,
+      "h": 53.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free delivery over ৳1,500  ·  Easy 7-day returns  ·  Cash on delivery  ·  Gift wrapping"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 17.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn3-strip-shop-8",
+      "type": "shape",
+      "name": "Code ticket",
+      "shape": "rect",
+      "x": 861.76,
+      "y": 138.16,
+      "w": 288,
+      "h": 351.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "radius": 12.56
+     },
+     {
+      "id": "bn3-strip-shop-9",
+      "type": "shape",
+      "name": "Ticket notch",
+      "shape": "ellipse",
+      "x": 854.22,
+      "y": 159.93,
+      "w": 15.07,
+      "h": 15.07,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff1ec"
+      }
+     },
+     {
+      "id": "bn3-strip-shop-a",
+      "type": "shape",
+      "name": "Ticket notch",
+      "shape": "ellipse",
+      "x": 854.22,
+      "y": 218.54,
+      "w": 15.07,
+      "h": 15.07,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff1ec"
+      }
+     },
+     {
+      "id": "bn3-strip-shop-b",
+      "type": "shape",
+      "name": "Ticket notch",
+      "shape": "ellipse",
+      "x": 854.22,
+      "y": 277.16,
+      "w": 15.07,
+      "h": 15.07,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff1ec"
+      }
+     },
+     {
+      "id": "bn3-strip-shop-c",
+      "type": "shape",
+      "name": "Ticket notch",
+      "shape": "ellipse",
+      "x": 854.22,
+      "y": 335.77,
+      "w": 15.07,
+      "h": 15.07,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff1ec"
+      }
+     },
+     {
+      "id": "bn3-strip-shop-d",
+      "type": "shape",
+      "name": "Ticket notch",
+      "shape": "ellipse",
+      "x": 854.22,
+      "y": 394.38,
+      "w": 15.07,
+      "h": 15.07,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff1ec"
+      }
+     },
+     {
+      "id": "bn3-strip-shop-e",
+      "type": "shape",
+      "name": "Ticket notch",
+      "shape": "ellipse",
+      "x": 854.22,
+      "y": 453,
+      "w": 15.07,
+      "h": 15.07,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff1ec"
+      }
+     },
+     {
+      "id": "bn3-strip-shop-f",
+      "type": "text",
+      "name": "Code label",
+      "x": 886.88,
+      "y": 258.43,
+      "w": 237.76,
+      "h": 28.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Use code"
+       }
+      ],
+      "font": "open-sans",
+      "size": 18.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fff1ec"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn3-strip-shop-g",
+      "type": "text",
+      "name": "Code",
+      "x": 880.6,
+      "y": 296.05,
+      "w": 250.32,
+      "h": 37.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "GIFT40"
+       }
+      ],
+      "font": "montserrat",
+      "size": 37.7,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a2"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn3-strip-shop-h",
+      "type": "text",
+      "name": "Website",
+      "x": 886.88,
+      "y": 343.17,
+      "w": 237.76,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "nakshibazar.example"
+       }
+      ],
+      "font": "open-sans",
+      "size": 17.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff1ec"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "bn3-strip-shop",
+   "locale": "en",
+   "tags": [
+    "banner",
+    "sale",
+    "e-commerce",
+    "web"
+   ]
+  }
+ }
+}

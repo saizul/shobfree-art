@@ -1,0 +1,279 @@
+{
+ "id": "iv-aqiqah-bn",
+ "title": {
+  "en": "Aqiqah invitation",
+  "bn": "আকিকার দাওয়াত"
+ },
+ "category": "invitation",
+ "size": {
+  "w": 1500,
+  "h": 2100,
+  "presetId": "invitation-5x7"
+ },
+ "tags": [
+  "invitation",
+  "aqiqah",
+  "family"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri",
+  "noto-serif-bengali"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "iv-aqiqah-bn",
+  "name": "Aqiqah invitation",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1500,
+   "h": 2100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "invitation-5x7"
+  },
+  "pages": [
+   {
+    "id": "iv-aqiqah-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ecfdf5"
+      },
+      {
+       "o": 1,
+       "c": "#d1fae5"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "iv-aqiqah-bn-0",
+      "type": "shape",
+      "name": "Arch line",
+      "shape": "path",
+      "x": 270,
+      "y": 75,
+      "w": 960,
+      "h": 786,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "d": "M0 786L0 480A480 480 0 0 1 960 480L960 786ZM7.5 786L952.5 786L952.5 480A472.5 472.5 0 0 0 7.5 480Z"
+     },
+     {
+      "id": "iv-aqiqah-bn-1",
+      "type": "image",
+      "name": "Photo: flowers",
+      "asset": "flowers-01",
+      "x": 300,
+      "y": 105,
+      "w": 900,
+      "h": 756,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 86,
+       "y": 0,
+       "w": 1429,
+       "h": 1200
+      },
+      "mask": {
+       "frame": "arch"
+      }
+     },
+     {
+      "id": "iv-aqiqah-bn-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 150,
+      "y": 1000.89,
+      "w": 1200,
+      "h": 67.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আকিকা অনুষ্ঠানের দাওয়াত"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 45,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv-aqiqah-bn-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 150,
+      "y": 1105.89,
+      "w": 1200,
+      "h": 345.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আমাদের ছোট্ট আয়ানের আকিকা"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 135,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv-aqiqah-bn-4",
+      "type": "text",
+      "name": "Message",
+      "x": 150,
+      "y": 1496.49,
+      "w": 1200,
+      "h": 148.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আল্লাহর রহমতে আমাদের ঘর আলো করে এসেছে আয়ান। দোয়া ও শুভকামনায় আপনার উপস্থিতি কামনা করি।"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 49.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv-aqiqah-bn-5",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "line",
+      "x": 600,
+      "y": 1697.49,
+      "w": 300,
+      "h": 6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "stroke": {
+       "c": "#047857",
+       "w": 3,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "iv-aqiqah-bn-6",
+      "type": "text",
+      "name": "Date",
+      "x": 150,
+      "y": 1755.99,
+      "w": 1200,
+      "h": 69.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শুক্রবার, ১২ জুন · দুপুর ১টা"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 54,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv-aqiqah-bn-7",
+      "type": "text",
+      "name": "Venue",
+      "x": 150,
+      "y": 1847.61,
+      "w": 1200,
+      "h": 67.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বাসা ৭, রোড ৩, ধানমন্ডি"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 45,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "flowers-01": {
+    "id": "flowers-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/flowers-01.webp",
+    "name": "flowers-01"
+   }
+  },
+  "meta": {
+   "templateId": "iv-aqiqah-bn",
+   "locale": "bn",
+   "tags": [
+    "invitation",
+    "aqiqah",
+    "family"
+   ]
+  }
+ }
+}

@@ -1,0 +1,114 @@
+---
+/**
+ * Site header with a mega menu (Templates / Create / Help). Pure HTML <details> + CSS (hover on desktop, click/Enter
+ * everywhere); /site-js/menu.js only closes other open menus, closes on Escape / outside click. Mobile: accordion drawer.
+ */
+import { UI, editorHref, localePath, num, switchPath, type Lang } from '../lib/i18n';
+import { createColumns, helpLinks, templateColumns, templateTotal } from '../lib/nav';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = UI[lang];
+const bn = lang === 'bn';
+const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
+const other: Lang = lang === 'en' ? 'bn' : 'en';
+const switchHref = switchPath(path, other);
+const tplCols = templateColumns(lang);
+const total = templateTotal();
+const createCols = createColumns(lang);
+const help = helpLinks(lang);
+const L = bn
+  ? { templates: 'টেমপ্লেট', create: 'তৈরি করুন', help: 'সাহায্য', all: `সব টেমপ্লেট দেখুন (${num('bn', total)})`, custom: 'নিজের মাপে খালি পেজ', open: 'প্রজেক্ট ফাইল খুলুন', yours: 'আপনার ডিজাইন', start: 'ডিজাইন শুরু করুন', blankH: 'খালি পেজ, সঠিক মাপে', tplH: 'ধরন অনুযায়ী টেমপ্লেট' }
+  : { templates: 'Templates', create: 'Create', help: 'Help', all: `See all templates (${total})`, custom: 'Custom size', open: 'Open a project file', yours: 'Your designs', start: 'Start designing', blankH: 'Blank designs at the right size', tplH: 'Templates by type' };
+const inTemplates = path.startsWith(localePath(lang, '/templates/'));
+const box = (ar = 1) => {
+  const w = ar >= 1 ? 16 : Math.max(7, Math.round(16 * ar));
+  const h = ar >= 1 ? Math.max(6, Math.round(16 / ar)) : 16;
+  return `width:${w}px;height:${h}px`;
+};
+---
+<a class="skip" href="#main">{t.skip}</a>
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="brand" href={localePath(lang, '/')} aria-label={`${t.site} — ${t.home}`}>
+      <img src="/brand/shobfree-art-logo.svg" alt="ShobFree Art" width="184" height="42" />
+    </a>
+    <nav class="mnav" aria-label={t.menu}>
+      <details class="mm mm--wide" data-mm>
+        <summary class:list={['mm__t', { 'is-cur': inTemplates }]}>{L.templates}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg></summary>
+        <div class="mm__panel">
+          <p class="mm__h">{L.tplH}</p>
+          <div class="mm__cols" style={`--cols:${tplCols.length}`}>
+            {tplCols.map((col) => (
+              <div class="mm__col">
+                <p class="mm__ct">{col.title}</p>
+                <ul>{col.links.map((l) => <li><a href={l.href}><span class="mm__ic" aria-hidden="true"><span style={box(l.ar)}></span></span><span class="mm__l">{l.label}</span><span class="mm__m">{l.meta}</span></a></li>)}</ul>
+              </div>
+            ))}
+          </div>
+          <div class="mm__foot"><a class="mm__all" href={localePath(lang, '/templates/')}>{L.all} →</a></div>
+        </div>
+      </details>
+      <details class="mm mm--wide" data-mm>
+        <summary class="mm__t">{L.create}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg></summary>
+        <div class="mm__panel">
+          <p class="mm__h">{L.blankH}</p>
+          <div class="mm__cols" style={`--cols:${createCols.length + 1}`}>
+            {createCols.map((col) => (
+              <div class="mm__col">
+                <p class="mm__ct">{col.title}</p>
+                <ul>{col.links.map((l) => <li><a href={l.href}><span class="mm__ic" aria-hidden="true"><span style={box(l.ar)}></span></span><span class="mm__l">{l.label}</span></a></li>)}</ul>
+              </div>
+            ))}
+            <div class="mm__col mm__col--cta">
+              <a class="mm__card" href={editorHref(lang)}><strong>{L.custom}</strong><span>{bn ? 'পিক্সেল, মিমি বা ইঞ্চিতে নিজের মাপ' : 'Any size in px, mm or inches'}</span></a>
+              <a class="mm__card" href={editorHref(lang)}><strong>{L.open}</strong><span>{bn ? '.shobfree.json ফাইল থেকে কাজ চালিয়ে যান' : 'Continue from a .shobfree.json file'}</span></a>
+              <a class="mm__card" href={editorHref(lang)}><strong>{L.yours}</strong><span>{bn ? 'এই ব্রাউজারে সেভ থাকা ডিজাইন' : 'Designs saved in this browser'}</span></a>
+            </div>
+          </div>
+        </div>
+      </details>
+      <details class="mm" data-mm>
+        <summary class="mm__t">{L.help}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg></summary>
+        <div class="mm__panel mm__panel--list">
+          <ul>{help.map((l) => <li><a class="mm__row" href={l.href}><span class="mm__l">{l.label}</span><span class="mm__m">{l.meta}</span></a></li>)}</ul>
+        </div>
+      </details>
+    </nav>
+    <div class="hdr__end">
+      <a class="lang" href={switchHref} hreflang={other} lang={other} title={t.langLabel}>{t.langName}</a>
+      <a class="btn btn-primary hdr__cta" href={editorHref(lang, { size: 'fb-post' })}>{L.start}</a>
+    </div>
+    <details class="menu" data-mm>
+      <summary aria-label={t.menu}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg></summary>
+      <div class="menu-panel">
+        <a class="btn btn-primary" href={editorHref(lang, { size: 'fb-post' })}>{L.start}</a>
+        <details class="acc">
+          <summary>{L.templates}</summary>
+          {tplCols.map((col) => (
+            <details class="acc acc--sub">
+              <summary>{col.title}</summary>
+              <ul>{col.links.map((l) => <li><a href={l.href}>{l.label} <span>{l.meta}</span></a></li>)}</ul>
+            </details>
+          ))}
+          <a class="acc__all" href={localePath(lang, '/templates/')}>{L.all} →</a>
+        </details>
+        <details class="acc">
+          <summary>{L.create}</summary>
+          {createCols.map((col) => (
+            <details class="acc acc--sub">
+              <summary>{col.title}</summary>
+              <ul>{col.links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+            </details>
+          ))}
+          <a class="acc__all" href={editorHref(lang)}>{L.custom} · {L.open}</a>
+        </details>
+        <details class="acc">
+          <summary>{L.help}</summary>
+          <ul>{help.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+        </details>
+        <a class="acc__lang" href={switchHref} hreflang={other} lang={other}>{t.langName}</a>
+      </div>
+    </details>
+  </div>
+</header>
+<script is:inline src="/site-js/menu.js" defer></script>

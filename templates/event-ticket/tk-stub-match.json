@@ -1,0 +1,440 @@
+{
+ "id": "tk-stub-match",
+ "title": {
+  "en": "Match ticket",
+  "bn": "খেলার টিকিট"
+ },
+ "category": "event-ticket",
+ "size": {
+  "w": 2362,
+  "h": 827,
+  "presetId": "ticket"
+ },
+ "tags": [
+  "ticket",
+  "sport",
+  "football"
+ ],
+ "locale": "en",
+ "fonts": [
+  "roboto",
+  "anton",
+  "baloo-da-2"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "tk-stub-match",
+  "name": "Match ticket",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2362,
+   "h": 827,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "ticket"
+  },
+  "pages": [
+   {
+    "id": "tk-stub-match-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#18181b"
+    },
+    "objects": [
+     {
+      "id": "tk-stub-match-0",
+      "type": "shape",
+      "name": "Stub",
+      "shape": "rect",
+      "x": 1747.88,
+      "y": 0,
+      "w": 614.12,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "tk-stub-match-1",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "line",
+      "x": 1350.92,
+      "y": 409.37,
+      "w": 793.92,
+      "h": 8.27,
+      "rot": 90,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa80"
+      },
+      "stroke": {
+       "c": "#fafafa80",
+       "w": 4.135,
+       "dash": [
+        12.405,
+        10.337499999999999
+       ],
+       "cap": "round"
+      }
+     },
+     {
+      "id": "tk-stub-match-2",
+      "type": "shape",
+      "name": "Notch top",
+      "shape": "ellipse",
+      "x": 1714.8,
+      "y": -33.08,
+      "w": 66.16,
+      "h": 66.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk-stub-match-3",
+      "type": "shape",
+      "name": "Notch bottom",
+      "shape": "ellipse",
+      "x": 1714.8,
+      "y": 793.92,
+      "w": 66.16,
+      "h": 66.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk-stub-match-4",
+      "type": "shape",
+      "name": "Edge",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 24.81,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "d": "M0 0L24.8 0L24.8 827L0 827Z"
+     },
+     {
+      "id": "tk-stub-match-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 74.43,
+      "y": 104.27,
+      "w": 1599.02,
+      "h": 71.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Club league final"
+       }
+      ],
+      "font": "roboto",
+      "size": 49.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-stub-match-6",
+      "type": "text",
+      "name": "Event name",
+      "x": 74.43,
+      "y": 201,
+      "w": 1599.02,
+      "h": 400.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dhaka FC vs Port City"
+       }
+      ],
+      "font": "anton",
+      "size": 200.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-stub-match-7",
+      "type": "icon",
+      "name": "Icon Sat 28 Nov",
+      "icon": "lucide:calendar",
+      "x": 74.43,
+      "y": 658.24,
+      "w": 57.06,
+      "h": 57.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "tk-stub-match-8",
+      "type": "text",
+      "name": "Detail",
+      "x": 151.34,
+      "y": 650.82,
+      "w": 243,
+      "h": 71.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sat 28 Nov"
+       }
+      ],
+      "font": "roboto",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-stub-match-9",
+      "type": "icon",
+      "name": "Icon 4 PM",
+      "icon": "lucide:clock",
+      "x": 443.96,
+      "y": 658.24,
+      "w": 57.06,
+      "h": 57.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "tk-stub-match-a",
+      "type": "text",
+      "name": "Detail",
+      "x": 520.87,
+      "y": 650.82,
+      "w": 117,
+      "h": 71.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4 PM"
+       }
+      ],
+      "font": "roboto",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-stub-match-b",
+      "type": "icon",
+      "name": "Icon City Stadium",
+      "icon": "lucide:map-pin",
+      "x": 687.49,
+      "y": 658.24,
+      "w": 57.06,
+      "h": 57.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "tk-stub-match-c",
+      "type": "text",
+      "name": "Detail",
+      "x": 764.4,
+      "y": 650.82,
+      "w": 282,
+      "h": 71.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "City Stadium"
+       }
+      ],
+      "font": "roboto",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-stub-match-d",
+      "type": "text",
+      "name": "Ticket type",
+      "x": 1805.77,
+      "y": 165.24,
+      "w": 498.34,
+      "h": 71.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "GATE 3"
+       }
+      ],
+      "font": "roboto",
+      "size": 49.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-stub-match-e",
+      "type": "text",
+      "name": "Price",
+      "x": 1805.77,
+      "y": 270.24,
+      "w": 498.34,
+      "h": 133.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳500"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 115.8,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-stub-match-f",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 1855.6,
+      "y": 436.49,
+      "w": 398.67,
+      "h": 132.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "d": "M0 0L8.5 0L8.5 132.3L0 132.3ZM14.4 0L20.6 0L20.6 132.3L14.4 132.3ZM23.8 0L29.8 0L29.8 132.3L23.8 132.3ZM36.8 0L41.3 0L41.3 132.3L36.8 132.3ZM44 0L49.2 0L49.2 132.3L44 132.3ZM57.8 0L65.6 0L65.6 132.3L57.8 132.3ZM74.4 0L76.9 0L76.9 132.3L74.4 132.3ZM79.4 0L83.8 0L83.8 132.3L79.4 132.3ZM90.1 0L93.4 0L93.4 132.3L90.1 132.3ZM99 0L105 0L105 132.3L99 132.3ZM110.1 0L116.3 0L116.3 132.3L110.1 132.3ZM120.6 0L122.9 0L122.9 132.3L120.6 132.3ZM127.5 0L130.7 0L130.7 132.3L127.5 132.3ZM137.5 0L141 0L141 132.3L137.5 132.3ZM148.9 0L156.5 0L156.5 132.3L148.9 132.3ZM163.5 0L171.1 0L171.1 132.3L163.5 132.3ZM178.8 0L184.8 0L184.8 132.3L178.8 132.3ZM187.9 0L196.1 0L196.1 132.3L187.9 132.3ZM201.4 0L204.8 0L204.8 132.3L201.4 132.3ZM210 0L217.9 0L217.9 132.3L210 132.3ZM225.4 0L232 0L232 132.3L225.4 132.3ZM235.9 0L243.1 0L243.1 132.3L235.9 132.3ZM245.7 0L250.2 0L250.2 132.3L245.7 132.3ZM257.3 0L263.6 0L263.6 132.3L257.3 132.3ZM267.7 0L272.7 0L272.7 132.3L267.7 132.3ZM279.4 0L286.6 0L286.6 132.3L279.4 132.3ZM289.4 0L296.2 0L296.2 132.3L289.4 132.3ZM303.7 0L310.6 0L310.6 132.3L303.7 132.3ZM312.8 0L321.5 0L321.5 132.3L312.8 132.3ZM328.2 0L331.4 0L331.4 132.3L328.2 132.3ZM336.8 0L343 0L343 132.3L336.8 132.3ZM346.9 0L353.5 0L353.5 132.3L346.9 132.3ZM355.9 0L360.3 0L360.3 132.3L355.9 132.3ZM368.4 0L377.2 0L377.2 132.3L368.4 132.3ZM380.5 0L383.8 0L383.8 132.3L380.5 132.3ZM389.3 0L392.9 0L392.9 132.3L389.3 132.3Z"
+     },
+     {
+      "id": "tk-stub-match-g",
+      "type": "text",
+      "name": "Seat",
+      "x": 1805.77,
+      "y": 601.89,
+      "w": 498.34,
+      "h": 59.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Block C · Seat 18"
+       }
+      ],
+      "font": "roboto",
+      "size": 41.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "tk-stub-match",
+   "locale": "en",
+   "tags": [
+    "ticket",
+    "sport",
+    "football"
+   ]
+  }
+ }
+}

@@ -1,0 +1,448 @@
+{
+ "id": "ig3-product-candle",
+ "title": {
+  "en": "Candle product post",
+  "bn": "মোমবাতি পণ্যের পোস্ট"
+ },
+ "category": "instagram-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "candle",
+  "home",
+  "product",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond",
+  "tiro-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f3f0ff",
+  "#2e1065",
+  "#6d28d9",
+  "#f0abfc",
+  "#5b21b6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ig3-product-candle",
+  "name": "Candle product post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ig3-product-candle-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f3f0ff"
+      },
+      {
+       "o": 1,
+       "c": "#e9e3ff"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ig3-product-candle-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 928.8,
+      "h": 37.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Small batch"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-product-candle-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 134.95,
+      "w": 928.8,
+      "h": 83.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hand-poured soy candles"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 79.9,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-product-candle-2",
+      "type": "shape",
+      "name": "Circle shadow",
+      "shape": "ellipse",
+      "x": 464.4,
+      "y": 406.42,
+      "w": 518.4,
+      "h": 518.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      }
+     },
+     {
+      "id": "ig3-product-candle-3",
+      "type": "shape",
+      "name": "Outline ring",
+      "shape": "path",
+      "x": 442.8,
+      "y": 320.02,
+      "w": 626.4,
+      "h": 626.4,
+      "rot": 0,
+      "opacity": 0.35,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "d": "M0 313.2a313.2 313.2 0 1 0 626.4 0a313.2 313.2 0 1 0 -626.4 0ZM3.8 313.2a309.4 309.4 0 1 1 618.8 0a309.4 309.4 0 1 1 -618.8 0Z"
+     },
+     {
+      "id": "ig3-product-candle-4",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-01",
+      "x": 496.8,
+      "y": 374.03,
+      "w": 518.4,
+      "h": 518.4,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 160,
+       "w": 1280,
+       "h": 1280
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "ig3-product-candle-5",
+      "type": "shape",
+      "name": "Price sticker",
+      "shape": "path",
+      "x": 445.82,
+      "y": 338.6,
+      "w": 216,
+      "h": 216,
+      "rot": -10,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0abfc"
+      },
+      "d": "M216 108C216 113.6 204.8 118.7 203.7 124.9C202.6 131 211.4 139.7 209.5 144.9C207.6 150.2 195.3 151.2 192.2 156.6C189.1 162 194.3 173.1 190.7 177.4C187.1 181.7 175.3 178.4 170.5 182.5C165.7 186.5 166.9 198.7 162 201.5C157.1 204.3 147.1 197.2 141.2 199.3C135.4 201.5 132.3 213.4 126.8 214.4C121.2 215.3 114.3 205.2 108 205.2C101.7 205.2 94.8 215.3 89.2 214.4C83.7 213.4 80.6 201.5 74.8 199.3C68.9 197.2 58.9 204.3 54 201.5C49.1 198.7 50.3 186.5 45.5 182.5C40.7 178.4 28.9 181.7 25.3 177.4C21.7 173.1 26.9 162 23.8 156.6C20.7 151.2 8.4 150.2 6.5 144.9C4.6 139.7 13.4 131 12.3 124.9C11.2 118.7 0 113.6 0 108C0 102.4 11.2 97.3 12.3 91.1C13.4 85 4.6 76.3 6.5 71.1C8.4 65.8 20.7 64.8 23.8 59.4C26.9 54 21.7 42.9 25.3 38.6C28.9 34.3 40.7 37.6 45.5 33.5C50.3 29.5 49.1 17.3 54 14.5C58.9 11.7 68.9 18.8 74.8 16.7C80.6 14.5 83.7 2.6 89.2 1.6C94.8 0.7 101.7 10.8 108 10.8C114.3 10.8 121.2 0.7 126.8 1.6C132.3 2.6 135.4 14.5 141.2 16.7C147.1 18.8 157.1 11.7 162 14.5C166.9 17.3 165.7 29.5 170.5 33.5C175.3 37.6 187.1 34.3 190.7 38.6C194.3 42.9 189.1 54 192.2 59.4C195.3 64.8 207.6 65.8 209.5 71.1C211.4 76.3 202.6 85 203.7 91.1C204.8 97.3 216 102.4 216 108Z",
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 8.64,
+       "blur": 21.6
+      }
+     },
+     {
+      "id": "ig3-product-candle-6",
+      "type": "text",
+      "name": "Price",
+      "x": 469.58,
+      "y": 421.75,
+      "w": 168.48,
+      "h": 49.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳890"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 49.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-product-candle-7",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:circle-check",
+      "x": 75.6,
+      "y": 482.89,
+      "w": 40.5,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      }
+     },
+     {
+      "id": "ig3-product-candle-8",
+      "type": "text",
+      "name": "List item",
+      "x": 140.4,
+      "y": 482.89,
+      "w": 270,
+      "h": 50.82,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "40-hour burn"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 36.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-product-candle-9",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:circle-check",
+      "x": 75.6,
+      "y": 550.99,
+      "w": 40.5,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      }
+     },
+     {
+      "id": "ig3-product-candle-a",
+      "type": "text",
+      "name": "List item",
+      "x": 140.4,
+      "y": 550.99,
+      "w": 270,
+      "h": 50.82,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cotton wick"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 36.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-product-candle-b",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:circle-check",
+      "x": 75.6,
+      "y": 619.09,
+      "w": 40.5,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      }
+     },
+     {
+      "id": "ig3-product-candle-c",
+      "type": "text",
+      "name": "List item",
+      "x": 140.4,
+      "y": 619.09,
+      "w": 270,
+      "h": 50.82,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Jasmine & vetiver"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 36.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-product-candle-e",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 702.31,
+      "w": 352.38,
+      "h": 70.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "radius": 35.225
+     },
+     {
+      "id": "ig3-product-candle-d",
+      "type": "text",
+      "name": "Call to action",
+      "x": 103.78800000000001,
+      "y": 717.97,
+      "w": 296,
+      "h": 39.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Order on DM"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 31.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-product-candle-f",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 993.6,
+      "w": 540,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mombati Studio"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "interior-01": {
+    "id": "interior-01",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1600,
+    "url": "/templates/assets/interior-01.webp",
+    "name": "interior-01"
+   }
+  },
+  "meta": {
+   "templateId": "ig3-product-candle",
+   "locale": "en",
+   "tags": [
+    "candle",
+    "home",
+    "product",
+    "english"
+   ]
+  }
+ }
+}

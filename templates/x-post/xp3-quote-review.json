@@ -1,0 +1,263 @@
+{
+ "id": "xp3-quote-review",
+ "title": {
+  "en": "Customer quote for X",
+  "bn": "এক্সের জন্য গ্রাহকের উক্তি"
+ },
+ "category": "x-post",
+ "size": {
+  "w": 1600,
+  "h": 900,
+  "presetId": "x-post"
+ },
+ "tags": [
+  "x",
+  "review",
+  "customer",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "poppins",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "xp3-quote-review",
+  "name": "Customer quote for X",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1600,
+   "h": 900,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post"
+  },
+  "pages": [
+   {
+    "id": "xp3-quote-review-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 120,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fff1ec"
+      },
+      {
+       "o": 1,
+       "c": "#ffe2d6"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "xp3-quote-review-0",
+      "type": "shape",
+      "name": "Accent bar",
+      "shape": "rect",
+      "x": 1573,
+      "y": 0,
+      "w": 27,
+      "h": 900,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "xp3-quote-review-1",
+      "type": "shape",
+      "name": "Quote marks",
+      "shape": "path",
+      "x": 81,
+      "y": 81,
+      "w": 144,
+      "h": 126,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "d": "M0 98.2a27.8 27.8 0 1 0 55.6 0a27.8 27.8 0 1 0 -55.6 0ZM0 98.2C0 44.1 19.9 7.6 59.6 0L60.9 15.1C33.1 25.2 23.2 50.4 27.8 92.6ZM77.8 98.2a27.8 27.8 0 1 0 55.6 0a27.8 27.8 0 1 0 -55.6 0ZM77.8 98.2C77.8 44.1 97.6 7.6 137.4 0L138.7 15.1C110.9 25.2 100.9 50.4 105.6 92.6Z"
+     },
+     {
+      "id": "xp3-quote-review-2",
+      "type": "text",
+      "name": "Quote",
+      "x": 279,
+      "y": 267.19,
+      "w": 1204,
+      "h": 221.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ordered at 10, delivered by lunch, and the packaging was plastic-free. Ten out of ten."
+       }
+      ],
+      "font": "poppins",
+      "size": 68.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-quote-review-3",
+      "type": "shape",
+      "name": "Avatar",
+      "shape": "ellipse",
+      "x": 283.5,
+      "y": 715.5,
+      "w": 99,
+      "h": 99,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "xp3-quote-review-4",
+      "type": "text",
+      "name": "Initials",
+      "x": 283.5,
+      "y": 743.615,
+      "w": 99,
+      "h": 42.77,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "RH"
+       }
+      ],
+      "font": "poppins",
+      "size": 39.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-quote-review-5",
+      "type": "text",
+      "name": "Author",
+      "x": 414,
+      "y": 729,
+      "w": 800,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rafi Hasan"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-quote-review-6",
+      "type": "text",
+      "name": "Role",
+      "x": 414,
+      "y": 780.3,
+      "w": 800,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Customer since 2023"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-quote-review-7",
+      "type": "text",
+      "name": "Handle",
+      "x": 960,
+      "y": 748.8,
+      "w": 559,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@haat.online"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "xp3-quote-review",
+   "locale": "en",
+   "tags": [
+    "x",
+    "review",
+    "customer",
+    "english"
+   ]
+  }
+ }
+}

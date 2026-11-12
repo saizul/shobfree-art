@@ -1,0 +1,369 @@
+{
+ "id": "bn2-event-conference",
+ "title": {
+  "en": "Tech meetup banner",
+  "bn": "টেক মিটআপ"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "banner",
+  "event",
+  "tech"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-mono",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn2-event-conference",
+  "name": "Tech meetup banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bn2-event-conference-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 100,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0f172a"
+      },
+      {
+       "o": 1,
+       "c": "#1e293b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bn2-event-conference-0",
+      "type": "shape",
+      "name": "Mosaic",
+      "shape": "path",
+      "x": 864,
+      "y": 0,
+      "w": 336,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf88c"
+      },
+      "d": "M56 0L112 0L56 104.7ZM112 523.3L112 628L56 628ZM168 104.7L168 209.3L112 209.3ZM112 418.7L168 418.7L112 523.3ZM112 523.3L168 523.3L112 628ZM168 104.7L224 104.7L168 209.3ZM224 314L224 418.7L168 418.7ZM168 418.7L224 418.7L168 523.3ZM280 0L280 104.7L224 104.7ZM280 418.7L280 523.3L224 523.3ZM280 523.3L280 628L224 628ZM336 0L336 104.7L280 104.7ZM336 104.7L336 209.3L280 209.3ZM336 209.3L336 314L280 314ZM280 418.7L336 418.7L280 523.3ZM336 523.3L336 628L280 628Z"
+     },
+     {
+      "id": "bn2-event-conference-1",
+      "type": "shape",
+      "name": "Mosaic 2",
+      "shape": "path",
+      "x": 864,
+      "y": 0,
+      "w": 336,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b680"
+      },
+      "d": "M112 0L112 104.7L56 104.7ZM56 418.7L112 418.7L56 523.3ZM168 209.3L224 209.3L168 314ZM224 314L224 418.7L168 418.7ZM280 0L280 104.7L224 104.7ZM280 209.3L280 314L224 314ZM224 523.3L280 523.3L224 628ZM336 418.7L336 523.3L280 523.3Z"
+     },
+     {
+      "id": "bn2-event-conference-2",
+      "type": "shape",
+      "name": "Date block",
+      "shape": "rect",
+      "x": 50.24,
+      "y": 50.24,
+      "w": 163.28,
+      "h": 527.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 18.84
+     },
+     {
+      "id": "bn2-event-conference-3",
+      "type": "text",
+      "name": "Day",
+      "x": 62.8,
+      "y": 237.46,
+      "w": 138.16,
+      "h": 107.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "24"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 113.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 0.95,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-event-conference-4",
+      "type": "text",
+      "name": "Month",
+      "x": 62.8,
+      "y": 351.29,
+      "w": 138.16,
+      "h": 39.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "AUG"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 31.4,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-event-conference-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 251.2,
+      "y": 116.63,
+      "w": 588.8,
+      "h": 33,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dhaka Dev Meetup #18"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 26.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-event-conference-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 251.2,
+      "y": 162.19,
+      "w": 588.8,
+      "h": 153.82,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shipping faster with small teams"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 75.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-event-conference-7",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:clock",
+      "x": 251.2,
+      "y": 341.13,
+      "w": 32.97,
+      "h": 32.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "bn2-event-conference-8",
+      "type": "text",
+      "name": "List item",
+      "x": 303.95,
+      "y": 341.13,
+      "w": 536.05,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturday · 4 PM"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 26.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-event-conference-9",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:map-pin",
+      "x": 251.2,
+      "y": 390.15,
+      "w": 32.97,
+      "h": 32.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "bn2-event-conference-a",
+      "type": "text",
+      "name": "List item",
+      "x": 303.95,
+      "y": 390.15,
+      "w": 536.05,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Innovation Hub, Karwan Bazar"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 26.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-event-conference-c",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 251.2,
+      "y": 454.87,
+      "w": 389.22,
+      "h": 56.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "radius": 28.25
+     },
+     {
+      "id": "bn2-event-conference-b",
+      "type": "text",
+      "name": "Call to action",
+      "x": 273.808,
+      "y": 467.43,
+      "w": 344,
+      "h": 31.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free entry, register"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 25.1,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "bn2-event-conference",
+   "locale": "en",
+   "tags": [
+    "banner",
+    "event",
+    "tech"
+   ]
+  }
+ }
+}

@@ -1,0 +1,775 @@
+{
+ "id": "ru3-event-techconf",
+ "title": {
+  "en": "Tech conference roll-up banner",
+  "bn": "টেক কনফারেন্সের রোল-আপ ব্যানার"
+ },
+ "category": "rollup-banner",
+ "size": {
+  "w": 2409,
+  "h": 5669,
+  "presetId": "rollup-banner"
+ },
+ "tags": [
+  "rollup",
+  "conference",
+  "tech",
+  "event"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#2b1055",
+  "#ffffff",
+  "#ff8a65",
+  "#feb47b",
+  "#e9d5ff"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ru3-event-techconf",
+  "name": "Tech conference roll-up banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2409,
+   "h": 5669,
+   "unit": "mm",
+   "dpi": 72,
+   "presetId": "rollup-banner"
+  },
+  "pages": [
+   {
+    "id": "ru3-event-techconf-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#2b1055"
+      },
+      {
+       "o": 1,
+       "c": "#4a1a6b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ru3-event-techconf-0",
+      "type": "shape",
+      "name": "Glow 1",
+      "shape": "ellipse",
+      "x": 843.15,
+      "y": -750.98,
+      "w": 2409,
+      "h": 2409,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.5,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#ff8a6580"
+        },
+        {
+         "o": 1,
+         "c": "#ff8a6500"
+        }
+       ]
+      }
+     },
+     {
+      "id": "ru3-event-techconf-1",
+      "type": "shape",
+      "name": "Glow 2",
+      "shape": "ellipse",
+      "x": -843.15,
+      "y": 1467,
+      "w": 2168.1,
+      "h": 2168.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.5,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#feb47b59"
+        },
+        {
+         "o": 1,
+         "c": "#feb47b00"
+        }
+       ]
+      }
+     },
+     {
+      "id": "ru3-event-techconf-2",
+      "type": "shape",
+      "name": "Rings",
+      "shape": "path",
+      "x": 1084.05,
+      "y": 144.54,
+      "w": 1204.5,
+      "h": 1204.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff40"
+      },
+      "d": "M0 602.3a602.3 602.3 0 1 0 1204.5 0a602.3 602.3 0 1 0 -1204.5 0ZM7.2 602.3a595 595 0 1 1 1190 0a595 595 0 1 1 -1190 0ZM120.5 602.3a481.8 481.8 0 1 0 963.6 0a481.8 481.8 0 1 0 -963.6 0ZM127.7 602.3a474.6 474.6 0 1 1 949.1 0a474.6 474.6 0 1 1 -949.1 0ZM240.9 602.3a361.4 361.4 0 1 0 722.7 0a361.4 361.4 0 1 0 -722.7 0ZM248.1 602.3a354.1 354.1 0 1 1 708.2 0a354.1 354.1 0 1 1 -708.2 0ZM361.4 602.3a240.9 240.9 0 1 0 481.8 0a240.9 240.9 0 1 0 -481.8 0ZM368.6 602.3a233.7 233.7 0 1 1 467.3 0a233.7 233.7 0 1 1 -467.3 0ZM481.8 602.3a120.5 120.5 0 1 0 240.9 0a120.5 120.5 0 1 0 -240.9 0ZM489 602.3a113.2 113.2 0 1 1 226.4 0a113.2 113.2 0 1 1 -226.4 0Z"
+     },
+     {
+      "id": "ru3-event-techconf-3",
+      "type": "text",
+      "name": "Organiser",
+      "x": 192.72,
+      "y": 192.72,
+      "w": 1445.4,
+      "h": 120.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dhaka Dev Summit"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 96.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-techconf-4",
+      "type": "shape",
+      "name": "Date block",
+      "shape": "rect",
+      "x": 192.72,
+      "y": 529.98,
+      "w": 722.7,
+      "h": 819.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "radius": 48.18
+     },
+     {
+      "id": "ru3-event-techconf-5",
+      "type": "text",
+      "name": "Day",
+      "x": 192.72,
+      "y": 622.5,
+      "w": 722.7,
+      "h": 393.11,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "24"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 385.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-techconf-6",
+      "type": "text",
+      "name": "Month",
+      "x": 240.9,
+      "y": 1108.14,
+      "w": 626.34,
+      "h": 120.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "JAN 2027"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 96.4,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-techconf-b",
+      "type": "text",
+      "name": "Headline",
+      "x": 192.72,
+      "y": 1541.76,
+      "w": 2023.56,
+      "h": 596,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Build for the next billion"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 298,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-techconf-c",
+      "type": "text",
+      "name": "Subheading",
+      "x": 192.72,
+      "y": 2210.03,
+      "w": 2023.56,
+      "h": 318,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A day of talks and workshops for developers, designers and founders."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 106,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-techconf-d",
+      "type": "text",
+      "name": "Agenda title",
+      "x": 192.72,
+      "y": 2696.66,
+      "w": 2023.56,
+      "h": 114.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Agenda"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 91.5,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-techconf-e",
+      "type": "shape",
+      "name": "Agenda mark",
+      "shape": "rect",
+      "x": 192.72,
+      "y": 2865.29,
+      "w": 48.18,
+      "h": 216.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "ru3-event-techconf-f",
+      "type": "text",
+      "name": "Agenda time",
+      "x": 313.17,
+      "y": 2865.29,
+      "w": 578.16,
+      "h": 98.33,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "09:30"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 96.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-techconf-g",
+      "type": "text",
+      "name": "Agenda item",
+      "x": 313.17,
+      "y": 2985.74,
+      "w": 1903.11,
+      "h": 137.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Opening keynote"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 91.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-techconf-h",
+      "type": "shape",
+      "name": "Agenda mark",
+      "shape": "rect",
+      "x": 192.72,
+      "y": 3219.35,
+      "w": 48.18,
+      "h": 216.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#feb47b"
+      }
+     },
+     {
+      "id": "ru3-event-techconf-i",
+      "type": "text",
+      "name": "Agenda time",
+      "x": 313.17,
+      "y": 3219.35,
+      "w": 578.16,
+      "h": 98.33,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10:30"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 96.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-techconf-j",
+      "type": "text",
+      "name": "Agenda item",
+      "x": 313.17,
+      "y": 3339.8,
+      "w": 1903.11,
+      "h": 137.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bangla-first product design"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 91.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-techconf-k",
+      "type": "shape",
+      "name": "Agenda mark",
+      "shape": "rect",
+      "x": 192.72,
+      "y": 3573.41,
+      "w": 48.18,
+      "h": 216.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "ru3-event-techconf-l",
+      "type": "text",
+      "name": "Agenda time",
+      "x": 313.17,
+      "y": 3573.41,
+      "w": 578.16,
+      "h": 98.33,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 96.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-techconf-m",
+      "type": "text",
+      "name": "Agenda item",
+      "x": 313.17,
+      "y": 3693.86,
+      "w": 1903.11,
+      "h": 137.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Payments and fintech APIs"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 91.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-techconf-n",
+      "type": "shape",
+      "name": "Agenda mark",
+      "shape": "rect",
+      "x": 192.72,
+      "y": 3927.47,
+      "w": 48.18,
+      "h": 216.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#feb47b"
+      }
+     },
+     {
+      "id": "ru3-event-techconf-o",
+      "type": "text",
+      "name": "Agenda time",
+      "x": 313.17,
+      "y": 3927.47,
+      "w": 578.16,
+      "h": 98.33,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 96.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-techconf-p",
+      "type": "text",
+      "name": "Agenda item",
+      "x": 313.17,
+      "y": 4047.92,
+      "w": 1903.11,
+      "h": 137.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Workshops: AI, web, mobile"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 91.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-techconf-q",
+      "type": "shape",
+      "name": "Agenda mark",
+      "shape": "rect",
+      "x": 192.72,
+      "y": 4281.53,
+      "w": 48.18,
+      "h": 216.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "ru3-event-techconf-r",
+      "type": "text",
+      "name": "Agenda time",
+      "x": 313.17,
+      "y": 4281.53,
+      "w": 578.16,
+      "h": 98.33,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "16:30"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 96.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-techconf-s",
+      "type": "text",
+      "name": "Agenda item",
+      "x": 313.17,
+      "y": 4401.98,
+      "w": 1903.11,
+      "h": 137.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Startup pitch final"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 91.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-techconf-t",
+      "type": "shape",
+      "name": "Venue card",
+      "shape": "rect",
+      "x": 192.72,
+      "y": 4875.34,
+      "w": 2023.56,
+      "h": 529.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff14"
+      },
+      "radius": 48.18,
+      "stroke": {
+       "c": "#ffffff4d",
+       "w": 4.8180000000000005
+      }
+     },
+     {
+      "id": "ru3-event-techconf-u",
+      "type": "icon",
+      "name": "Venue icon",
+      "icon": "lucide:map-pin",
+      "x": 289.08,
+      "y": 4995.79,
+      "w": 168.63,
+      "h": 168.63,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "ru3-event-techconf-v",
+      "type": "text",
+      "name": "Venue",
+      "x": 529.98,
+      "y": 4966.12,
+      "w": 1589.94,
+      "h": 196.66,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "International Convention Hall, Dhaka"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 96.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-techconf-w",
+      "type": "text",
+      "name": "Event details",
+      "x": 529.98,
+      "y": 5191.69,
+      "w": 1589.94,
+      "h": 122.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9 AM – 6 PM  ·  devsummit.example"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 81.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ru3-event-techconf",
+   "locale": "en",
+   "tags": [
+    "rollup",
+    "conference",
+    "tech",
+    "event"
+   ]
+  }
+ }
+}

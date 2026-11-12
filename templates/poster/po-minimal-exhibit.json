@@ -1,0 +1,271 @@
+{
+ "id": "po-minimal-exhibit",
+ "title": {
+  "en": "Exhibition poster",
+  "bn": "প্রদর্শনীর পোস্টার"
+ },
+ "category": "poster",
+ "size": {
+  "w": 3508,
+  "h": 4961,
+  "presetId": "a3"
+ },
+ "tags": [
+  "poster",
+  "art",
+  "exhibition"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "po-minimal-exhibit",
+  "name": "Exhibition poster",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3508,
+   "h": 4961,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a3"
+  },
+  "pages": [
+   {
+    "id": "po-minimal-exhibit-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fffdf7"
+    },
+    "objects": [
+     {
+      "id": "po-minimal-exhibit-0",
+      "type": "shape",
+      "name": "Arch sky",
+      "shape": "rect",
+      "x": 631.44,
+      "y": 347.27,
+      "w": 2245.12,
+      "h": 2480.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#ffffff"
+        },
+        {
+         "o": 1,
+         "c": "#efe4cc"
+        }
+       ]
+      },
+      "mask": {
+       "frame": "arch"
+      }
+     },
+     {
+      "id": "po-minimal-exhibit-1",
+      "type": "shape",
+      "name": "Sun",
+      "shape": "ellipse",
+      "x": 1709.1,
+      "y": 975.54,
+      "w": 628.63,
+      "h": 628.63,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      }
+     },
+     {
+      "id": "po-minimal-exhibit-2",
+      "type": "shape",
+      "name": "Hills far",
+      "shape": "path",
+      "x": 631.44,
+      "y": 1339.47,
+      "w": 2245.12,
+      "h": 1488.3,
+      "rot": 0,
+      "opacity": 0.85,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      },
+      "d": "M0 818.6C449 446.5 898 520.9 1234.8 744.2C1571.6 922.7 1908.4 595.3 2245.1 669.7L2245.1 1488.3L0 1488.3Z"
+     },
+     {
+      "id": "po-minimal-exhibit-3",
+      "type": "shape",
+      "name": "Hills near",
+      "shape": "path",
+      "x": 631.44,
+      "y": 1339.47,
+      "w": 2245.12,
+      "h": 1488.3,
+      "rot": 0,
+      "opacity": 0.9,
+      "fill": {
+       "t": "solid",
+       "c": "#685026"
+      },
+      "d": "M0 1160.9C561.3 893 1122.6 1041.8 1571.6 1220.4C1908.4 1339.5 2132.9 1041.8 2245.1 1071.6L2245.1 1488.3L0 1488.3Z"
+     },
+     {
+      "id": "po-minimal-exhibit-4",
+      "type": "shape",
+      "name": "Arch line",
+      "shape": "path",
+      "x": 561.28,
+      "y": 277.11,
+      "w": 2385.44,
+      "h": 2550.66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "d": "M0 2550.7L0 1192.7A1192.7 1192.7 0 0 1 2385.4 1192.7L2385.4 2550.7ZM17.5 2550.7L2367.9 2550.7L2367.9 1192.7A1175.2 1175.2 0 0 0 17.5 1192.7Z"
+     },
+     {
+      "id": "po-minimal-exhibit-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 350.8,
+      "y": 3269.28,
+      "w": 2806.4,
+      "h": 122.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Solo exhibition"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 98.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po-minimal-exhibit-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 350.8,
+      "y": 3462.19,
+      "w": 2806.4,
+      "h": 368.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Quiet rivers"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 350.8,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po-minimal-exhibit-7",
+      "type": "text",
+      "name": "Subheading",
+      "x": 456.04,
+      "y": 3935.77,
+      "w": 2595.92,
+      "h": 154,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Watercolours of the Padma and the Jamuna by Shirin Akter."
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 110,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po-minimal-exhibit-8",
+      "type": "text",
+      "name": "Details",
+      "x": 350.8,
+      "y": 4230.09,
+      "w": 2806.4,
+      "h": 114,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2 – 20 May  ·  Gallery Chitrak"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 91.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "po-minimal-exhibit",
+   "locale": "en",
+   "tags": [
+    "poster",
+    "art",
+    "exhibition"
+   ]
+  }
+ }
+}

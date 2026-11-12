@@ -1,0 +1,240 @@
+{
+ "id": "yt3-num-gadgets",
+ "title": {
+  "en": "Top list thumbnail",
+  "bn": "টপ লিস্ট থাম্বনেইল"
+ },
+ "category": "youtube-thumbnail",
+ "size": {
+  "w": 1280,
+  "h": 720,
+  "presetId": "yt-thumb"
+ },
+ "tags": [
+  "youtube",
+  "tech",
+  "list",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "bebas-neue",
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "yt3-num-gadgets",
+  "name": "Top list thumbnail",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1280,
+   "h": 720,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "yt-thumb"
+  },
+  "pages": [
+   {
+    "id": "yt3-num-gadgets-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.25,
+     "cy": 0.5,
+     "r": 0.9,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#1e293b"
+      },
+      {
+       "o": 1,
+       "c": "#0f172a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "yt3-num-gadgets-0",
+      "type": "text",
+      "name": "Ghost number",
+      "x": 14.4,
+      "y": 105.3,
+      "w": 537.6,
+      "h": 567,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 630,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.9,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true,
+      "hollow": true,
+      "stroke": {
+       "c": "#38bdf859",
+       "w": 3.6
+      }
+     },
+     {
+      "id": "yt3-num-gadgets-1",
+      "type": "text",
+      "name": "Number",
+      "x": 14.4,
+      "y": 36,
+      "w": 512,
+      "h": 648,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 720,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.9,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt3-num-gadgets-2",
+      "type": "shape",
+      "name": "Photo shadow",
+      "shape": "rect",
+      "x": 552,
+      "y": 388.8,
+      "w": 699.2,
+      "h": 302.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      },
+      "radius": 14.4
+     },
+     {
+      "id": "yt3-num-gadgets-3",
+      "type": "image",
+      "name": "Photo: tech",
+      "asset": "tech-02",
+      "x": 537.6,
+      "y": 374.4,
+      "w": 699.2,
+      "h": 302.4,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 186,
+       "w": 1600,
+       "h": 692
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "yt3-num-gadgets-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 537.6,
+      "y": 46.43,
+      "w": 699.2,
+      "h": 47.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Under ৳5,000"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 31.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt3-num-gadgets-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 537.6,
+      "y": 108.38,
+      "w": 699.2,
+      "h": 234,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gadgets worth buying"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 117,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "tech-02": {
+    "id": "tech-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1064,
+    "url": "/templates/assets/tech-02.webp",
+    "name": "tech-02"
+   }
+  },
+  "meta": {
+   "templateId": "yt3-num-gadgets",
+   "locale": "en",
+   "tags": [
+    "youtube",
+    "tech",
+    "list",
+    "english"
+   ]
+  }
+ }
+}

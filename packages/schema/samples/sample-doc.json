@@ -1,0 +1,22 @@
+{
+  "v": 1, "id": "sample0000001", "name": "Sample — Eid greeting", "createdAt": 1794441600000, "updatedAt": 1794441600000,
+  "size": { "w": 1080, "h": 1080, "unit": "px", "dpi": 96, "presetId": "fb-post" },
+  "assets": {},
+  "meta": { "locale": "bn", "tags": ["eid", "sample"] },
+  "pages": [{
+    "id": "page000000001",
+    "bg": { "t": "linear", "angle": 135, "stops": [{ "o": 0, "c": "#0f766e" }, { "o": 1, "c": "#134e4a" }] },
+    "objects": [
+      { "id": "shp0000000001", "type": "shape", "shape": "ellipse", "x": 690, "y": 90, "w": 300, "h": 300, "rot": 0, "opacity": 0.15, "fill": { "t": "solid", "c": "#fde68a" } },
+      { "id": "ico0000000001", "type": "icon", "icon": "tabler:moon-stars", "x": 780, "y": 140, "w": 160, "h": 160, "rot": 0, "opacity": 1, "fill": { "t": "solid", "c": "#fde68a" } },
+      { "id": "txt0000000001", "type": "text", "x": 90, "y": 420, "w": 900, "h": 180, "rot": 0, "opacity": 1,
+        "runs": [{ "text": "ঈদ মোবারক" }], "font": "hind-siliguri", "size": 140, "weight": 700, "align": "left", "lineH": 1.2, "letterSp": 0,
+        "fill": { "t": "solid", "c": "#ffffff" }, "shadow": { "c": "rgba(0,0,0,0.25)", "x": 0, "y": 6, "blur": 18 }, "autoH": true },
+      { "id": "txt0000000002", "type": "text", "x": 90, "y": 620, "w": 900, "h": 120, "rot": 0, "opacity": 1,
+        "runs": [{ "text": "আপনার পরিবারের সবার জন্য রইল শুভেচ্ছা ও শুভকামনা।\n" }, { "text": "Eid Mubarak to you and your family.", "font": "inter", "weight": 400 }],
+        "font": "noto-sans-bengali", "size": 40, "weight": 400, "align": "left", "lineH": 1.4, "letterSp": 0,
+        "fill": { "t": "solid", "c": "#ccfbf1" }, "autoH": true },
+      { "id": "qr00000000001", "type": "qr", "text": "https://art.shobfree.com", "x": 870, "y": 870, "w": 140, "h": 140, "rot": 0, "opacity": 1, "fg": "#134e4a", "bg": "#ffffff" }
+    ]
+  }]
+}

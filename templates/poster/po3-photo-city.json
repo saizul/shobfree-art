@@ -1,0 +1,456 @@
+{
+ "id": "po3-photo-city",
+ "title": {
+  "en": "Photography walk poster",
+  "bn": "ফটোওয়াকের পোস্টার"
+ },
+ "category": "poster",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "poster",
+  "photography",
+  "walk",
+  "city"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "po3-photo-city",
+  "name": "Photography walk poster",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "po3-photo-city-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#141414"
+    },
+    "objects": [
+     {
+      "id": "po3-photo-city-0",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-08",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 3508,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 484,
+       "y": 0,
+       "w": 632,
+       "h": 894
+      }
+     },
+     {
+      "id": "po3-photo-city-1",
+      "type": "shape",
+      "name": "Scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 1227.8,
+      "w": 2480,
+      "h": 2280.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#0b0b0b00"
+        },
+        {
+         "o": 0.35,
+         "c": "#0b0b0bbf"
+        },
+        {
+         "o": 1,
+         "c": "#0b0b0bf5"
+        }
+       ]
+      }
+     },
+     {
+      "id": "po3-photo-city-2",
+      "type": "shape",
+      "name": "Top shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 545.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#0b0b0bd9"
+        },
+        {
+         "o": 1,
+         "c": "#0b0b0b00"
+        }
+       ]
+      }
+     },
+     {
+      "id": "po3-photo-city-3",
+      "type": "text",
+      "name": "Organiser",
+      "x": 173.6,
+      "y": 173.6,
+      "w": 2132.8,
+      "h": 86.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Click Kotha Photography"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 69.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-photo-city-h",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1775.57,
+      "w": 557.06,
+      "h": 145.11,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 72.555
+     },
+     {
+      "id": "po3-photo-city-g",
+      "type": "text",
+      "name": "Tag",
+      "x": 231.632,
+      "y": 1807.81,
+      "w": 441,
+      "h": 80.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Photo walk"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 64.5,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-photo-city-i",
+      "type": "text",
+      "name": "Headline",
+      "x": 173.6,
+      "y": 1995.08,
+      "w": 2132.8,
+      "h": 559.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Old Dhaka at blue hour"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 279.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-photo-city-j",
+      "type": "text",
+      "name": "Subheading",
+      "x": 173.6,
+      "y": 2624.42,
+      "w": 1984,
+      "h": 209.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A guided walk through Shankhari Bazar and the river ghats. Phones welcome."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 69.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e8e8e8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-photo-city-k",
+      "type": "icon",
+      "name": "Detail icon",
+      "icon": "lucide:calendar",
+      "x": 173.6,
+      "y": 2950.68,
+      "w": 99.2,
+      "h": 99.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      }
+     },
+     {
+      "id": "po3-photo-city-l",
+      "type": "text",
+      "name": "Detail",
+      "x": 310,
+      "y": 2950.68,
+      "w": 537.33,
+      "h": 66.61,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sat 25 Jan"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 65.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-photo-city-m",
+      "type": "icon",
+      "name": "Detail icon",
+      "icon": "lucide:clock",
+      "x": 884.53,
+      "y": 2950.68,
+      "w": 99.2,
+      "h": 99.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      }
+     },
+     {
+      "id": "po3-photo-city-n",
+      "type": "text",
+      "name": "Detail",
+      "x": 1020.93,
+      "y": 2950.68,
+      "w": 537.33,
+      "h": 66.61,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4:30 PM"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 65.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-photo-city-o",
+      "type": "icon",
+      "name": "Detail icon",
+      "icon": "lucide:map-pin",
+      "x": 1595.47,
+      "y": 2950.68,
+      "w": 99.2,
+      "h": 99.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      }
+     },
+     {
+      "id": "po3-photo-city-p",
+      "type": "text",
+      "name": "Detail",
+      "x": 1731.87,
+      "y": 2950.68,
+      "w": 537.33,
+      "h": 133.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Meet at Sadarghat gate"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 65.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-photo-city-q",
+      "type": "shape",
+      "name": "Footer rule",
+      "shape": "line",
+      "x": 173.6,
+      "y": 3183.09,
+      "w": 2132.8,
+      "h": 4.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff59"
+      },
+      "stroke": {
+       "c": "#ffffff59",
+       "w": 2.4800000000000004,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "po3-photo-city-r",
+      "type": "text",
+      "name": "Footer",
+      "x": 173.6,
+      "y": 3237.65,
+      "w": 2132.8,
+      "h": 96.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Register free   ·   clickkotha.example"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 64.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e8e8e8"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-08": {
+    "id": "city-08",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 894,
+    "url": "/templates/assets/city-08.webp",
+    "name": "city-08"
+   }
+  },
+  "meta": {
+   "templateId": "po3-photo-city",
+   "locale": "en",
+   "tags": [
+    "poster",
+    "photography",
+    "walk",
+    "city"
+   ]
+  }
+ }
+}

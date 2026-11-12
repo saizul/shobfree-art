@@ -1,0 +1,661 @@
+{
+ "id": "fb2-cafe-menu",
+ "title": {
+  "en": "Cafe menu board",
+  "bn": "ক্যাফে মেনু"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "coffee",
+  "cafe",
+  "menu"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-serif-display",
+  "noto-serif-bengali",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb2-cafe-menu",
+  "name": "Cafe menu board",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "fb2-cafe-menu-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 170,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f4e9dc"
+      },
+      {
+       "o": 1,
+       "c": "#ecdcc8"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "fb2-cafe-menu-0",
+      "type": "shape",
+      "name": "Frame",
+      "shape": "path",
+      "x": 32.4,
+      "y": 32.4,
+      "w": 1015.2,
+      "h": 1015.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a2299"
+      },
+      "d": "M0 0L1015.2 0L1015.2 1015.2L0 1015.2ZM3.2 3.2L3.2 1012L1012 1012L1012 3.2Z"
+     },
+     {
+      "id": "fb2-cafe-menu-1",
+      "type": "shape",
+      "name": "Photo ring",
+      "shape": "ellipse",
+      "x": 656.64,
+      "y": -34.56,
+      "w": 436.32,
+      "h": 436.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fb2-cafe-menu-2",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-10",
+      "x": 680.4,
+      "y": -10.8,
+      "w": 388.8,
+      "h": 388.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 0,
+       "w": 1280,
+       "h": 1280
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "fb2-cafe-menu-3",
+      "type": "shape",
+      "name": "Sparkle",
+      "shape": "path",
+      "x": 583.2,
+      "y": 345.6,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5e6e42"
+      },
+      "d": "M64.8 0Q88.1 41.5 129.6 64.8Q88.1 88.1 64.8 129.6Q41.5 88.1 0 64.8Q41.5 41.5 64.8 0Z"
+     },
+     {
+      "id": "fb2-cafe-menu-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 106.92,
+      "w": 540,
+      "h": 68.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brewed today"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 64.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-cafe-menu-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 185.76,
+      "w": 540,
+      "h": 204.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Morning menu"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 97.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-cafe-menu-6",
+      "type": "text",
+      "name": "Dish",
+      "x": 86.4,
+      "y": 433.08,
+      "w": 239,
+      "h": 56.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Flat white"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 54,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-cafe-menu-7",
+      "type": "text",
+      "name": "Dish price",
+      "x": 866.6,
+      "y": 433.08,
+      "w": 127,
+      "h": 70.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳260"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 54,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-cafe-menu-8",
+      "type": "shape",
+      "name": "Leader",
+      "shape": "line",
+      "x": 341.6,
+      "y": 472.77,
+      "w": 508.8,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "stroke": {
+       "c": "#5f3b2899",
+       "w": 3.78,
+       "dash": [
+        4.32,
+        11.880000000000003
+       ],
+       "cap": "round"
+      }
+     },
+     {
+      "id": "fb2-cafe-menu-9",
+      "type": "text",
+      "name": "Dish note",
+      "x": 86.4,
+      "y": 494.1,
+      "w": 756,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Double shot, steamed milk"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 29.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-cafe-menu-a",
+      "type": "text",
+      "name": "Dish",
+      "x": 86.4,
+      "y": 576.78,
+      "w": 388,
+      "h": 56.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cardamom latte"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 54,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-cafe-menu-b",
+      "type": "text",
+      "name": "Dish price",
+      "x": 866.6,
+      "y": 576.78,
+      "w": 127,
+      "h": 70.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳280"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 54,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-cafe-menu-c",
+      "type": "shape",
+      "name": "Leader",
+      "shape": "line",
+      "x": 490.6,
+      "y": 616.47,
+      "w": 359.8,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "stroke": {
+       "c": "#5f3b2899",
+       "w": 3.78,
+       "dash": [
+        4.32,
+        11.880000000000003
+       ],
+       "cap": "round"
+      }
+     },
+     {
+      "id": "fb2-cafe-menu-d",
+      "type": "text",
+      "name": "Dish",
+      "x": 86.4,
+      "y": 685.86,
+      "w": 386,
+      "h": 56.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Butter croissant"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 54,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-cafe-menu-e",
+      "type": "text",
+      "name": "Dish price",
+      "x": 866.6,
+      "y": 685.86,
+      "w": 127,
+      "h": 70.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳180"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 54,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-cafe-menu-f",
+      "type": "shape",
+      "name": "Leader",
+      "shape": "line",
+      "x": 488.6,
+      "y": 725.55,
+      "w": 361.8,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "stroke": {
+       "c": "#5f3b2899",
+       "w": 3.78,
+       "dash": [
+        4.32,
+        11.880000000000003
+       ],
+       "cap": "round"
+      }
+     },
+     {
+      "id": "fb2-cafe-menu-g",
+      "type": "text",
+      "name": "Dish",
+      "x": 86.4,
+      "y": 794.94,
+      "w": 332,
+      "h": 56.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Banana bread"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 54,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-cafe-menu-h",
+      "type": "text",
+      "name": "Dish price",
+      "x": 866.6,
+      "y": 794.94,
+      "w": 127,
+      "h": 70.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳150"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 54,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-cafe-menu-i",
+      "type": "shape",
+      "name": "Leader",
+      "shape": "line",
+      "x": 434.6,
+      "y": 834.63,
+      "w": 415.8,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "stroke": {
+       "c": "#5f3b2899",
+       "w": 3.78,
+       "dash": [
+        4.32,
+        11.880000000000003
+       ],
+       "cap": "round"
+      }
+     },
+     {
+      "id": "fb2-cafe-menu-j",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "line",
+      "x": 86.4,
+      "y": 916.7,
+      "w": 907.2,
+      "h": 2.59,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d231440"
+      },
+      "stroke": {
+       "c": "#3d231440",
+       "w": 1.296,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "fb2-cafe-menu-k",
+      "type": "icon",
+      "name": "Icon 01700-000245",
+      "icon": "lucide:phone",
+      "x": 255.43,
+      "y": 945,
+      "w": 34.78,
+      "h": 34.78,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fb2-cafe-menu-l",
+      "type": "text",
+      "name": "Detail",
+      "x": 302.3,
+      "y": 939.738,
+      "w": 221,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "01700-000245"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-cafe-menu-m",
+      "type": "icon",
+      "name": "Icon Road 11, Ban",
+      "icon": "lucide:map-pin",
+      "x": 571.68,
+      "y": 945,
+      "w": 34.78,
+      "h": 34.78,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fb2-cafe-menu-n",
+      "type": "text",
+      "name": "Detail",
+      "x": 618.56,
+      "y": 939.738,
+      "w": 206,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Road 11, Banani"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-10": {
+    "id": "food-10",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1280,
+    "url": "/templates/assets/food-10.webp",
+    "name": "food-10"
+   }
+  },
+  "meta": {
+   "templateId": "fb2-cafe-menu",
+   "locale": "en",
+   "tags": [
+    "coffee",
+    "cafe",
+    "menu"
+   ]
+  }
+ }
+}

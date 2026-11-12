@@ -1,0 +1,389 @@
+{
+ "id": "tk-glow-film",
+ "title": {
+  "en": "Film screening ticket",
+  "bn": "চলচ্চিত্র প্রদর্শনীর টিকিট"
+ },
+ "category": "event-ticket",
+ "size": {
+  "w": 2362,
+  "h": 827,
+  "presetId": "ticket"
+ },
+ "tags": [
+  "ticket",
+  "film",
+  "cinema"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "tk-glow-film",
+  "name": "Film screening ticket",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2362,
+   "h": 827,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "ticket"
+  },
+  "pages": [
+   {
+    "id": "tk-glow-film-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0f172a"
+      },
+      {
+       "o": 1,
+       "c": "#1e293b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "tk-glow-film-0",
+      "type": "shape",
+      "name": "Glow",
+      "shape": "ellipse",
+      "x": -236.2,
+      "y": -330.8,
+      "w": 1417.2,
+      "h": 1323.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.5,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#38bdf88c"
+        },
+        {
+         "o": 1,
+         "c": "#38bdf800"
+        }
+       ]
+      }
+     },
+     {
+      "id": "tk-glow-film-1",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "line",
+      "x": 1398.16,
+      "y": 409.37,
+      "w": 793.92,
+      "h": 8.27,
+      "rot": 90,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc8c"
+      },
+      "stroke": {
+       "c": "#f8fafc8c",
+       "w": 4.135,
+       "dash": [
+        12.405,
+        10.337499999999999
+       ],
+       "cap": "round"
+      }
+     },
+     {
+      "id": "tk-glow-film-2",
+      "type": "shape",
+      "name": "Notch top",
+      "shape": "ellipse",
+      "x": 1762.04,
+      "y": -33.08,
+      "w": 66.16,
+      "h": 66.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk-glow-film-3",
+      "type": "shape",
+      "name": "Notch bottom",
+      "shape": "ellipse",
+      "x": 1762.04,
+      "y": 793.92,
+      "w": 66.16,
+      "h": 66.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk-glow-film-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 74.43,
+      "y": 153.63,
+      "w": 1646.26,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rooftop cinema"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 49.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-glow-film-5",
+      "type": "text",
+      "name": "Event name",
+      "x": 74.43,
+      "y": 252.84,
+      "w": 1646.26,
+      "h": 191,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Short Film Night"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 181.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-glow-film-6",
+      "type": "text",
+      "name": "Line-up",
+      "x": 74.43,
+      "y": 468.65,
+      "w": 1646.26,
+      "h": 80.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Seven new films from Bangladeshi directors"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 53.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-glow-film-7",
+      "type": "icon",
+      "name": "Icon Sun 6 Dec · ",
+      "icon": "lucide:calendar",
+      "x": 74.43,
+      "y": 607.64,
+      "w": 57.06,
+      "h": 57.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "tk-glow-film-8",
+      "type": "text",
+      "name": "Detail",
+      "x": 151.34,
+      "y": 598.97,
+      "w": 386,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sun 6 Dec · 8 PM"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-glow-film-9",
+      "type": "icon",
+      "name": "Icon Garden Terra",
+      "icon": "lucide:map-pin",
+      "x": 586.96,
+      "y": 607.64,
+      "w": 57.06,
+      "h": 57.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "tk-glow-film-a",
+      "type": "text",
+      "name": "Detail",
+      "x": 663.87,
+      "y": 598.97,
+      "w": 643,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Garden Terrace, Dhanmondi"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-glow-film-b",
+      "type": "shape",
+      "name": "QR background",
+      "shape": "rect",
+      "x": 1921.43,
+      "y": 115.78,
+      "w": 314.26,
+      "h": 314.26,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 16.54
+     },
+     {
+      "id": "tk-glow-film-c",
+      "type": "qr",
+      "name": "QR code",
+      "x": 1937.97,
+      "y": 132.32,
+      "w": 281.18,
+      "h": 281.18,
+      "rot": 0,
+      "opacity": 1,
+      "text": "TICKET-0001",
+      "fg": "#111111",
+      "bg": "#ffffff",
+      "ecc": "M"
+     },
+     {
+      "id": "tk-glow-film-d",
+      "type": "text",
+      "name": "Ticket number",
+      "x": 1828.2,
+      "y": 463.12,
+      "w": 500.72,
+      "h": 61.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No. 0112"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 41.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "tk-glow-film",
+   "locale": "en",
+   "tags": [
+    "ticket",
+    "film",
+    "cinema"
+   ]
+  }
+ }
+}

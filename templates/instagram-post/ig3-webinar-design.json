@@ -1,0 +1,473 @@
+{
+ "id": "ig3-webinar-design",
+ "title": {
+  "en": "Design live session post",
+  "bn": "ডিজাইন লাইভ সেশন"
+ },
+ "category": "instagram-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "webinar",
+  "design",
+  "live",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ig3-webinar-design",
+  "name": "Design live session post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "ig3-webinar-design-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#eff6ff"
+    },
+    "objects": [
+     {
+      "id": "ig3-webinar-design-0",
+      "type": "shape",
+      "name": "Lower panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 837,
+      "w": 1080,
+      "h": 513,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#dbeafe"
+      }
+     },
+     {
+      "id": "ig3-webinar-design-1",
+      "type": "shape",
+      "name": "Arch shadow",
+      "shape": "path",
+      "x": 540,
+      "y": 108,
+      "w": 432,
+      "h": 675,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "d": "M0 675V216A216 216 0 0 1 432 216V675Z"
+     },
+     {
+      "id": "ig3-webinar-design-2",
+      "type": "image",
+      "name": "Photo: workspace",
+      "asset": "workspace-05",
+      "x": 572.4,
+      "y": 75.6,
+      "w": 432,
+      "h": 675,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 459,
+       "y": 0,
+       "w": 683,
+       "h": 1067
+      },
+      "mask": {
+       "d": "M0 1V.42C0 .19 .22 0 .5 0C.78 0 1 .19 1 .42V1Z"
+      }
+     },
+     {
+      "id": "ig3-webinar-design-4",
+      "type": "shape",
+      "name": "Live tag shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 133.49,
+      "h": 72.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "radius": 36.480000000000004
+     },
+     {
+      "id": "ig3-webinar-design-3",
+      "type": "text",
+      "name": "Live tag",
+      "x": 101.84400000000001,
+      "y": 90.18,
+      "w": 81,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "LIVE"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 29.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-webinar-design-5",
+      "type": "shape",
+      "name": "Live dot",
+      "shape": "ellipse",
+      "x": 228.53,
+      "y": 99.12,
+      "w": 25.92,
+      "h": 25.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "ig3-webinar-design-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 242.4,
+      "w": 453.6,
+      "h": 326.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Portfolio review: what gets you hired"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 77.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-webinar-design-7",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 596.16,
+      "w": 453.6,
+      "h": 103.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bring your portfolio link. We review five live on stream."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-webinar-design-8",
+      "type": "shape",
+      "name": "Avatar",
+      "shape": "ellipse",
+      "x": 75.6,
+      "y": 815.4,
+      "w": 118.8,
+      "h": 118.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      }
+     },
+     {
+      "id": "ig3-webinar-design-9",
+      "type": "text",
+      "name": "Initials",
+      "x": 75.6,
+      "y": 849.86,
+      "w": 118.8,
+      "h": 49.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "AC"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 47.5,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#eff6ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-webinar-design-a",
+      "type": "text",
+      "name": "Host",
+      "x": 226.8,
+      "y": 821.88,
+      "w": 540,
+      "h": 37.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Arif Chowdhury"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 35.6,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-webinar-design-b",
+      "type": "text",
+      "name": "Host role",
+      "x": 226.8,
+      "y": 863.58,
+      "w": 540,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Design lead, Pixel Ghat"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-webinar-design-c",
+      "type": "icon",
+      "name": "Icon Thu, 14 Nov",
+      "icon": "lucide:calendar",
+      "x": 75.6,
+      "y": 977.4,
+      "w": 36.02,
+      "h": 36.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "ig3-webinar-design-d",
+      "type": "text",
+      "name": "Detail",
+      "x": 124.15,
+      "y": 971.9340000000001,
+      "w": 164,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thu, 14 Nov"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-webinar-design-e",
+      "type": "icon",
+      "name": "Icon 8 PM",
+      "icon": "lucide:clock",
+      "x": 338.26,
+      "y": 977.4,
+      "w": 36.02,
+      "h": 36.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "ig3-webinar-design-f",
+      "type": "text",
+      "name": "Detail",
+      "x": 386.81,
+      "y": 971.9340000000001,
+      "w": 74,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8 PM"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-webinar-design-h",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 630.97,
+      "y": 1204.2,
+      "w": 373.43,
+      "h": 75.54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "radius": 37.769999999999996
+     },
+     {
+      "id": "ig3-webinar-design-g",
+      "type": "text",
+      "name": "Call to action",
+      "x": 658.184,
+      "y": 1219.32,
+      "w": 319,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Save your spot"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#eff6ff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "workspace-05": {
+    "id": "workspace-05",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/workspace-05.webp",
+    "name": "workspace-05"
+   }
+  },
+  "meta": {
+   "templateId": "ig3-webinar-design",
+   "locale": "en",
+   "tags": [
+    "webinar",
+    "design",
+    "live",
+    "english"
+   ]
+  }
+ }
+}

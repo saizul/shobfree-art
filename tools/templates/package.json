@@ -1,0 +1,21 @@
+{
+  "name": "@art/tool-templates",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gen": "node src/run-generate.ts",
+    "build": "node src/run-build.ts",
+    "qa": "node src/run-qa.ts",
+    "test": "vitest run --root ../.. tools/templates"
+  },
+  "dependencies": {
+    "@art/schema": "*",
+    "@art/assets-client": "*",
+    "@art/engine": "*",
+    "@art/ui": "*"
+  },
+  "devDependencies": {
+    "vite": "8.3.8"
+  }
+}

@@ -1,0 +1,656 @@
+{
+ "id": "fl-cleaning",
+ "title": {
+  "en": "Cleaning service flyer",
+  "bn": "ক্লিনিং সার্ভিস ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 1748,
+  "h": 2480,
+  "presetId": "a5"
+ },
+ "tags": [
+  "flyer",
+  "service",
+  "home"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl-cleaning",
+  "name": "Cleaning service flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1748,
+   "h": 2480,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a5"
+  },
+  "pages": [
+   {
+    "id": "fl-cleaning-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#e6f4f1"
+    },
+    "objects": [
+     {
+      "id": "fl-cleaning-0",
+      "type": "shape",
+      "name": "Header",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1748,
+      "h": 744,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 150,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#0b6e6d"
+        },
+        {
+         "o": 1,
+         "c": "#085352"
+        }
+       ]
+      }
+     },
+     {
+      "id": "fl-cleaning-1",
+      "type": "shape",
+      "name": "Wave",
+      "shape": "path",
+      "x": 0,
+      "y": 674.08,
+      "w": 1748,
+      "h": 139.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "d": "M0 139.8L0 26.2C54.6 26.2 54.6 44.8 109.3 44.8C163.9 44.8 163.9 52.4 218.5 52.4C273.1 52.4 273.1 44.8 327.8 44.8C382.4 44.8 382.4 26.2 437 26.2C491.6 26.2 491.6 7.7 546.3 7.7C600.9 7.7 600.9 0 655.5 0C710.1 0 710.1 7.7 764.8 7.7C819.4 7.7 819.4 26.2 874 26.2C928.6 26.2 928.6 44.8 983.3 44.8C1037.9 44.8 1037.9 52.4 1092.5 52.4C1147.1 52.4 1147.1 44.8 1201.8 44.8C1256.4 44.8 1256.4 26.2 1311 26.2C1365.6 26.2 1365.6 7.7 1420.3 7.7C1474.9 7.7 1474.9 0 1529.5 0C1584.1 0 1584.1 7.7 1638.8 7.7C1693.4 7.7 1693.4 26.2 1748 26.2L1748 139.8Z"
+     },
+     {
+      "id": "fl-cleaning-a",
+      "type": "text",
+      "name": "Kicker",
+      "x": 122.36,
+      "y": 194.18,
+      "w": 1503.28,
+      "h": 78.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Home & office"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 52.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-cleaning-b",
+      "type": "text",
+      "name": "Headline",
+      "x": 122.36,
+      "y": 307.74,
+      "w": 1048.8,
+      "h": 265.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sparkling clean, every time"
+       }
+      ],
+      "font": "poppins",
+      "size": 122.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-cleaning-c",
+      "type": "shape",
+      "name": "Photo ring",
+      "shape": "ellipse",
+      "x": 1010.34,
+      "y": 351.46,
+      "w": 636.27,
+      "h": 636.27,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      }
+     },
+     {
+      "id": "fl-cleaning-d",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-01",
+      "x": 1031.32,
+      "y": 372.44,
+      "w": 594.32,
+      "h": 594.32,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 160,
+       "w": 1280,
+       "h": 1280
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "fl-cleaning-e",
+      "type": "text",
+      "name": "Intro",
+      "x": 122.36,
+      "y": 942.4,
+      "w": 961.4,
+      "h": 157.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Trained, verified staff. Eco-friendly products. Book in two minutes."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-cleaning-f",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:house",
+      "x": 122.36,
+      "y": 1140.8,
+      "w": 65.55,
+      "h": 65.55,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl-cleaning-g",
+      "type": "text",
+      "name": "List item",
+      "x": 227.24,
+      "y": 1140.8,
+      "w": 611.8,
+      "h": 78.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Deep home cleaning"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-cleaning-h",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:sparkles",
+      "x": 122.36,
+      "y": 1263.1,
+      "w": 65.55,
+      "h": 65.55,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl-cleaning-i",
+      "type": "text",
+      "name": "List item",
+      "x": 227.24,
+      "y": 1263.1,
+      "w": 611.8,
+      "h": 78.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kitchen & bathroom"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-cleaning-j",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:brush",
+      "x": 122.36,
+      "y": 1385.4,
+      "w": 65.55,
+      "h": 65.55,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl-cleaning-k",
+      "type": "text",
+      "name": "List item",
+      "x": 227.24,
+      "y": 1385.3999999999999,
+      "w": 611.8,
+      "h": 78.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sofa & carpet wash"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-cleaning-l",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:briefcase",
+      "x": 908.96,
+      "y": 1140.8,
+      "w": 65.55,
+      "h": 65.55,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl-cleaning-m",
+      "type": "text",
+      "name": "List item",
+      "x": 1013.84,
+      "y": 1140.8,
+      "w": 611.8,
+      "h": 78.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Office cleaning"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-cleaning-n",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:truck",
+      "x": 908.96,
+      "y": 1263.1,
+      "w": 65.55,
+      "h": 65.55,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl-cleaning-o",
+      "type": "text",
+      "name": "List item",
+      "x": 1013.84,
+      "y": 1263.1,
+      "w": 611.8,
+      "h": 78.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Move-in / move-out"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-cleaning-p",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:shield-check",
+      "x": 908.96,
+      "y": 1385.4,
+      "w": 65.55,
+      "h": 65.55,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl-cleaning-q",
+      "type": "text",
+      "name": "List item",
+      "x": 1013.84,
+      "y": 1385.3999999999999,
+      "w": 611.8,
+      "h": 78.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pest control"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-cleaning-r",
+      "type": "shape",
+      "name": "Contact panel",
+      "shape": "rect",
+      "x": 73.42,
+      "y": 2095.44,
+      "w": 1601.17,
+      "h": 297.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 34.96
+     },
+     {
+      "id": "fl-cleaning-s",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:phone",
+      "x": 157.32,
+      "y": 2130.4,
+      "w": 54.63,
+      "h": 54.63,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl-cleaning-t",
+      "type": "text",
+      "name": "List item",
+      "x": 244.72,
+      "y": 2130.4,
+      "w": 1066.28,
+      "h": 65.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+880 1700 000000"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 43.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-cleaning-u",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:globe",
+      "x": 157.32,
+      "y": 2220.42,
+      "w": 54.63,
+      "h": 54.63,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl-cleaning-v",
+      "type": "text",
+      "name": "List item",
+      "x": 244.72,
+      "y": 2220.422,
+      "w": 1066.28,
+      "h": 65.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "jhakjhake.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 43.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-cleaning-w",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:map-pin",
+      "x": 157.32,
+      "y": 2310.44,
+      "w": 54.63,
+      "h": 54.63,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl-cleaning-x",
+      "type": "text",
+      "name": "List item",
+      "x": 244.72,
+      "y": 2310.444,
+      "w": 1066.28,
+      "h": 65.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dhaka & Chattogram"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 43.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-cleaning-y",
+      "type": "qr",
+      "name": "QR code",
+      "x": 1363.44,
+      "y": 2121.66,
+      "w": 244.72,
+      "h": 244.72,
+      "rot": 0,
+      "opacity": 1,
+      "text": "https://jhakjhake.example",
+      "fg": "#06373a",
+      "bg": "transparent",
+      "ecc": "M"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "interior-01": {
+    "id": "interior-01",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1600,
+    "url": "/templates/assets/interior-01.webp",
+    "name": "interior-01"
+   }
+  },
+  "meta": {
+   "templateId": "fl-cleaning",
+   "locale": "en",
+   "tags": [
+    "flyer",
+    "service",
+    "home"
+   ]
+  }
+ }
+}

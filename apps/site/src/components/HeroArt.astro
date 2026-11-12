@@ -1,0 +1,14 @@
+---
+// Decorative CSS-only "canvas" with a page at the given aspect ratio (no image request, no JS).
+interface Props { w: number; h: number; label: string }
+const { w, h, label } = Astro.props;
+const s = Math.min(260 / w, 230 / h);
+const pw = Math.round(w * s);
+const ph = Math.round(h * s);
+---
+<div class="hero-art" aria-hidden="true">
+  <div class="canvas"></div>
+  <div class="page" style={`width:${pw}px;height:${ph}px`}></div>
+  <div class="dot"></div>
+  <div class="chip">{label}</div>
+</div>

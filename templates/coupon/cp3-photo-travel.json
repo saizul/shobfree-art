@@ -1,0 +1,361 @@
+{
+ "id": "cp3-photo-travel",
+ "title": {
+  "en": "Travel agency voucher",
+  "bn": "ট্রাভেল এজেন্সির ভাউচার"
+ },
+ "category": "coupon",
+ "size": {
+  "w": 1800,
+  "h": 1200,
+  "presetId": "postcard"
+ },
+ "tags": [
+  "coupon",
+  "travel",
+  "tour",
+  "voucher"
+ ],
+ "locale": "en",
+ "fonts": [
+  "open-sans",
+  "anek-bangla",
+  "montserrat"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "cp3-photo-travel",
+  "name": "Travel agency voucher",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1800,
+   "h": 1200,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "postcard"
+  },
+  "pages": [
+   {
+    "id": "cp3-photo-travel-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#eff6ff"
+    },
+    "objects": [
+     {
+      "id": "cp3-photo-travel-0",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 756,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfe1fb"
+      }
+     },
+     {
+      "id": "cp3-photo-travel-1",
+      "type": "image",
+      "name": "Photo: beach",
+      "asset": "beach-04",
+      "x": 0,
+      "y": 0,
+      "w": 756,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 464,
+       "y": 0,
+       "w": 672,
+       "h": 1067
+      }
+     },
+     {
+      "id": "cp3-photo-travel-2",
+      "type": "shape",
+      "name": "Wave edge",
+      "shape": "path",
+      "x": 708,
+      "y": 0,
+      "w": 96,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#eff6ff"
+      },
+      "d": "M96 0L48.0 0.0L58.9 30.0L67.4 60.0L71.7 90.0L70.8 120.0L65.0 150.0L55.4 180.0L44.2 210.0L33.9 240.0L26.6 270.0L24.0 300.0L26.6 330.0L33.9 360.0L44.2 390.0L55.4 420.0L65.0 450.0L70.8 480.0L71.7 510.0L67.4 540.0L58.9 570.0L48.0 600.0L37.1 630.0L28.6 660.0L24.3 690.0L25.2 720.0L31.0 750.0L40.6 780.0L51.8 810.0L62.1 840.0L69.4 870.0L72.0 900.0L69.4 930.0L62.1 960.0L51.8 990.0L40.6 1020.0L31.0 1050.0L25.2 1080.0L24.3 1110.0L28.6 1140.0L37.1 1170.0L48.0 1200.0L96 1200Z"
+     },
+     {
+      "id": "cp3-photo-travel-4",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 60,
+      "y": 60,
+      "w": 303.48,
+      "h": 84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "radius": 42
+     },
+     {
+      "id": "cp3-photo-travel-3",
+      "type": "text",
+      "name": "Tag",
+      "x": 90.24,
+      "y": 76.8,
+      "w": 243,
+      "h": 50.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Early bird"
+       }
+      ],
+      "font": "open-sans",
+      "size": 33.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-photo-travel-5",
+      "type": "text",
+      "name": "Brand",
+      "x": 852,
+      "y": 317.71,
+      "w": 864,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Blue Horizon Tours"
+       }
+      ],
+      "font": "open-sans",
+      "size": 36,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-photo-travel-6",
+      "type": "text",
+      "name": "Offer",
+      "x": 852,
+      "y": 389.71,
+      "w": 864,
+      "h": 158.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳3,000 OFF"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 166.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-photo-travel-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 852,
+      "y": 565.79,
+      "w": 864,
+      "h": 120,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cox’s Bazar & Saint Martin package"
+       }
+      ],
+      "font": "montserrat",
+      "size": 60,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-photo-travel-9",
+      "type": "shape",
+      "name": "Code box",
+      "shape": "rect",
+      "x": 852,
+      "y": 727.79,
+      "w": 432,
+      "h": 72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 12,
+      "stroke": {
+       "c": "#0b2545",
+       "w": 3.5999999999999996,
+       "dash": [
+        14.399999999999999,
+        9.600000000000001
+       ]
+      }
+     },
+     {
+      "id": "cp3-photo-travel-8",
+      "type": "text",
+      "name": "Code",
+      "x": 876,
+      "y": 742.19,
+      "w": 384,
+      "h": 43.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "HORIZON3K"
+       }
+      ],
+      "font": "montserrat",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.08,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-photo-travel-a",
+      "type": "text",
+      "name": "Validity",
+      "x": 1318.56,
+      "y": 737.39,
+      "w": 397.44,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book by 20 Dec"
+       }
+      ],
+      "font": "open-sans",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-photo-travel-b",
+      "type": "text",
+      "name": "Terms",
+      "x": 852,
+      "y": 835.79,
+      "w": 864,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Per couple. Subject to seat availability."
+       }
+      ],
+      "font": "open-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "beach-04": {
+    "id": "beach-04",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/beach-04.webp",
+    "name": "beach-04"
+   }
+  },
+  "meta": {
+   "templateId": "cp3-photo-travel",
+   "locale": "en",
+   "tags": [
+    "coupon",
+    "travel",
+    "tour",
+    "voucher"
+   ]
+  }
+ }
+}

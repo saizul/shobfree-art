@@ -1,0 +1,259 @@
+{
+ "id": "pc3-band-music",
+ "title": {
+  "en": "Music podcast cover",
+  "bn": "মিউজিক পডকাস্ট কভার"
+ },
+ "category": "podcast-cover",
+ "size": {
+  "w": 3000,
+  "h": 3000,
+  "presetId": "podcast-cover"
+ },
+ "tags": [
+  "podcast",
+  "music",
+  "cover",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "bebas-neue"
+ ],
+ "pages": 1,
+ "palette": [
+  "#2b1055",
+  "#ffffff",
+  "#ff8a65",
+  "#feb47b",
+  "#e9d5ff"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pc3-band-music",
+  "name": "Music podcast cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3000,
+   "h": 3000,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "podcast-cover"
+  },
+  "pages": [
+   {
+    "id": "pc3-band-music-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ff8a65"
+    },
+    "objects": [
+     {
+      "id": "pc3-band-music-0",
+      "type": "image",
+      "name": "Photo: music",
+      "asset": "music-04",
+      "x": 0,
+      "y": 0,
+      "w": 3000,
+      "h": 1680,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 152,
+       "w": 1600,
+       "h": 896
+      }
+     },
+     {
+      "id": "pc3-band-music-1",
+      "type": "shape",
+      "name": "Seam",
+      "shape": "rect",
+      "x": 0,
+      "y": 1680,
+      "w": 3000,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#feb47b"
+      }
+     },
+     {
+      "id": "pc3-band-music-3",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 210,
+      "y": 210,
+      "w": 647.2,
+      "h": 205.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "radius": 102.9
+     },
+     {
+      "id": "pc3-band-music-2",
+      "type": "text",
+      "name": "Tag",
+      "x": 285.6,
+      "y": 252,
+      "w": 496,
+      "h": 121.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Podcast"
+       }
+      ],
+      "font": "inter",
+      "size": 84,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-band-music-4",
+      "type": "shape",
+      "name": "Episode badge",
+      "shape": "ellipse",
+      "x": 2250,
+      "y": 1410,
+      "w": 540,
+      "h": 540,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 30,
+       "blur": 90
+      }
+     },
+     {
+      "id": "pc3-band-music-5",
+      "type": "text",
+      "name": "Episode",
+      "x": 2317.5,
+      "y": 1612.5,
+      "w": 405,
+      "h": 135,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "EP 24"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 135,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-band-music-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 210,
+      "y": 2044.2,
+      "w": 2160,
+      "h": 345,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Side B Sessions"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 375,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-band-music-7",
+      "type": "text",
+      "name": "Subheading",
+      "x": 210,
+      "y": 2449.2,
+      "w": 2160,
+      "h": 156.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Songs that never made the album"
+       }
+      ],
+      "font": "inter",
+      "size": 108,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "music-04": {
+    "id": "music-04",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/music-04.webp",
+    "name": "music-04"
+   }
+  },
+  "meta": {
+   "templateId": "pc3-band-music",
+   "locale": "en",
+   "tags": [
+    "podcast",
+    "music",
+    "cover",
+    "english"
+   ]
+  }
+ }
+}

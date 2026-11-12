@@ -1,0 +1,387 @@
+{
+ "id": "tk-glow-party-bn",
+ "title": {
+  "en": "Party pass (Bangla)",
+  "bn": "পার্টি পাস"
+ },
+ "category": "event-ticket",
+ "size": {
+  "w": 2362,
+  "h": 827,
+  "presetId": "ticket"
+ },
+ "tags": [
+  "ticket",
+  "party",
+  "night"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri",
+  "baloo-da-2"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "tk-glow-party-bn",
+  "name": "Party pass (Bangla)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2362,
+   "h": 827,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "ticket"
+  },
+  "pages": [
+   {
+    "id": "tk-glow-party-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#1e1b4b"
+      },
+      {
+       "o": 1,
+       "c": "#312e81"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "tk-glow-party-bn-0",
+      "type": "shape",
+      "name": "Glow",
+      "shape": "ellipse",
+      "x": -236.2,
+      "y": -330.8,
+      "w": 1417.2,
+      "h": 1323.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.5,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#fbbf248c"
+        },
+        {
+         "o": 1,
+         "c": "#fbbf2400"
+        }
+       ]
+      }
+     },
+     {
+      "id": "tk-glow-party-bn-1",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "line",
+      "x": 1398.16,
+      "y": 409.37,
+      "w": 793.92,
+      "h": 8.27,
+      "rot": 90,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff8c"
+      },
+      "stroke": {
+       "c": "#ffffff8c",
+       "w": 4.135,
+       "dash": [
+        12.405,
+        10.337499999999999
+       ],
+       "cap": "round"
+      }
+     },
+     {
+      "id": "tk-glow-party-bn-2",
+      "type": "shape",
+      "name": "Notch top",
+      "shape": "ellipse",
+      "x": 1762.04,
+      "y": -33.08,
+      "w": 66.16,
+      "h": 66.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk-glow-party-bn-3",
+      "type": "shape",
+      "name": "Notch bottom",
+      "shape": "ellipse",
+      "x": 1762.04,
+      "y": 793.92,
+      "w": 66.16,
+      "h": 66.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk-glow-party-bn-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 74.43,
+      "y": 144.54,
+      "w": 1646.26,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "চাঁদরাতের আড্ডা"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 49.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-glow-party-bn-5",
+      "type": "text",
+      "name": "Event name",
+      "x": 74.43,
+      "y": 243.75,
+      "w": 1646.26,
+      "h": 209.19,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মেহেদি নাইট"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 181.9,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-glow-party-bn-6",
+      "type": "text",
+      "name": "Line-up",
+      "x": 74.43,
+      "y": 477.75,
+      "w": 1646.26,
+      "h": 80.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "গান, মেহেদি আর ফুচকা"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 53.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-glow-party-bn-7",
+      "type": "icon",
+      "name": "Icon চাঁদরাত · রা",
+      "icon": "lucide:calendar",
+      "x": 74.43,
+      "y": 616.73,
+      "w": 57.06,
+      "h": 57.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "tk-glow-party-bn-8",
+      "type": "text",
+      "name": "Detail",
+      "x": 151.34,
+      "y": 608.07,
+      "w": 332,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "চাঁদরাত · রাত ৮টা"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-glow-party-bn-9",
+      "type": "icon",
+      "name": "Icon লেকসাইড ক্লা",
+      "icon": "lucide:map-pin",
+      "x": 532.96,
+      "y": 616.73,
+      "w": 57.06,
+      "h": 57.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "tk-glow-party-bn-a",
+      "type": "text",
+      "name": "Detail",
+      "x": 609.87,
+      "y": 608.07,
+      "w": 278,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "লেকসাইড ক্লাব"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-glow-party-bn-b",
+      "type": "shape",
+      "name": "QR background",
+      "shape": "rect",
+      "x": 1921.43,
+      "y": 115.78,
+      "w": 314.26,
+      "h": 314.26,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 16.54
+     },
+     {
+      "id": "tk-glow-party-bn-c",
+      "type": "qr",
+      "name": "QR code",
+      "x": 1937.97,
+      "y": 132.32,
+      "w": 281.18,
+      "h": 281.18,
+      "rot": 0,
+      "opacity": 1,
+      "text": "TICKET-0001",
+      "fg": "#111111",
+      "bg": "#ffffff",
+      "ecc": "M"
+     },
+     {
+      "id": "tk-glow-party-bn-d",
+      "type": "text",
+      "name": "Ticket number",
+      "x": 1828.2,
+      "y": 463.12,
+      "w": 500.72,
+      "h": 61.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নং ০০৮৮"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 41.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "tk-glow-party-bn",
+   "locale": "bn",
+   "tags": [
+    "ticket",
+    "party",
+    "night"
+   ]
+  }
+ }
+}

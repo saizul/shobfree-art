@@ -1,0 +1,210 @@
+{
+ "id": "bn-webinar",
+ "title": {
+  "en": "Webinar banner",
+  "bn": "ওয়েবিনার ব্যানার"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "banner",
+  "webinar",
+  "event"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn-webinar",
+  "name": "Webinar banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bn-webinar-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#1e1b4b"
+      },
+      {
+       "o": 1,
+       "c": "#312e81"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bn-webinar-0",
+      "type": "shape",
+      "name": "Blob left",
+      "shape": "path",
+      "x": -66,
+      "y": -62.8,
+      "w": 264,
+      "h": 753.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M240.9 376.8C239 475.5 214.4 596.1 186.3 645.2C158.2 694.4 99.1 716.4 72.4 671.7C45.6 626.9 25.9 476 25.7 376.8C25.6 277.6 42.6 130.3 71.2 76.4C99.9 22.4 169.2 3 197.5 53.1C225.7 103.2 242.7 278.1 240.9 376.8Z"
+     },
+     {
+      "id": "bn-webinar-1",
+      "type": "shape",
+      "name": "Blob right",
+      "shape": "path",
+      "x": 1002,
+      "y": -62.8,
+      "w": 264,
+      "h": 753.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#818cf8"
+      },
+      "d": "M237.7 376.8C237.2 467.7 212.8 595.9 185.7 642.5C158.7 689.1 105.8 700.6 75.5 656.4C45.1 612.1 3.3 467.6 3.8 376.8C4.3 286 47.6 158.2 78.3 111.5C109.1 64.9 162 52.8 188.6 97C215.1 141.2 238.1 285.9 237.7 376.8Z"
+     },
+     {
+      "id": "bn-webinar-2",
+      "type": "shape",
+      "name": "Sparkles",
+      "shape": "path",
+      "x": 144,
+      "y": 94.2,
+      "w": 912,
+      "h": 439.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf2480"
+      },
+      "d": "M607.4 115.3Q610.2 120.2 615 122.9Q610.2 125.7 607.4 130.5Q604.7 125.7 599.8 122.9Q604.7 120.2 607.4 115.3ZM532.4 143.1Q534.6 147.1 538.6 149.3Q534.6 151.5 532.4 155.5Q530.2 151.5 526.2 149.3Q530.2 147.1 532.4 143.1ZM537.3 376.1Q541.4 383.4 548.8 387.5Q541.4 391.6 537.3 399Q533.2 391.6 525.9 387.5Q533.2 383.4 537.3 376.1ZM358.7 198.1Q362.9 205.6 370.4 209.8Q362.9 214 358.7 221.5Q354.5 214 347 209.8Q354.5 205.6 358.7 198.1ZM36.1 385.2Q40 392 46.8 395.8Q40 399.7 36.1 406.5Q32.3 399.7 25.5 395.8Q32.3 392 36.1 385.2ZM310.8 371.3Q314.2 377.3 320.3 380.7Q314.2 384.1 310.8 390.2Q307.4 384.1 301.4 380.7Q307.4 377.3 310.8 371.3ZM794.3 347.5Q796.1 350.8 799.4 352.7Q796.1 354.5 794.3 357.8Q792.4 354.5 789.1 352.7Q792.4 350.8 794.3 347.5ZM379.7 240.5Q383 246.4 388.9 249.6Q383 252.9 379.7 258.8Q376.5 252.9 370.6 249.6Q376.5 246.4 379.7 240.5Z"
+     },
+     {
+      "id": "bn-webinar-9",
+      "type": "text",
+      "name": "Kicker",
+      "x": 223.12,
+      "y": 59.63,
+      "w": 753.76,
+      "h": 37.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free webinar · 12 April"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 30.1,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn-webinar-a",
+      "type": "text",
+      "name": "Headline",
+      "x": 223.12,
+      "y": 112.96,
+      "w": 753.76,
+      "h": 390.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Selling online in Bangladesh"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 127.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn-webinar-b",
+      "type": "text",
+      "name": "Subheading",
+      "x": 223.12,
+      "y": 520.07,
+      "w": 753.76,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Payments, delivery and pricing that works."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 32.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "bn-webinar",
+   "locale": "en",
+   "tags": [
+    "banner",
+    "webinar",
+    "event"
+   ]
+  }
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "id": "st3-fade-jummah-bn",
+ "title": {
+  "en": "Jummah Mubarak status",
+  "bn": "জুম্মা মোবারক স্ট্যাটাস"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "whatsapp-status"
+ },
+ "tags": [
+  "jummah",
+  "greeting",
+  "status",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "tiro-bangla",
+  "noto-sans-bengali"
+ ],
+ "pages": 1,
+ "palette": [
+  "#064e3b",
+  "#fffbeb",
+  "#f5c451",
+  "#34d399",
+  "#bfe9d6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st3-fade-jummah-bn",
+  "name": "Jummah Mubarak status",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "whatsapp-status"
+  },
+  "pages": [
+   {
+    "id": "st3-fade-jummah-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#064e3b"
+    },
+    "objects": [
+     {
+      "id": "st3-fade-jummah-bn-0",
+      "type": "image",
+      "name": "Photo: mountain",
+      "asset": "mountain-12",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1382.4,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 383,
+       "y": 0,
+       "w": 834,
+       "h": 1067
+      }
+     },
+     {
+      "id": "st3-fade-jummah-bn-1",
+      "type": "shape",
+      "name": "Photo fade",
+      "shape": "rect",
+      "x": 0,
+      "y": 576,
+      "w": 1080,
+      "h": 807.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#064e3b00"
+        },
+        {
+         "o": 0.5,
+         "c": "#064e3b8c"
+        },
+        {
+         "o": 1,
+         "c": "#064e3beb"
+        }
+       ]
+      }
+     },
+     {
+      "id": "st3-fade-jummah-bn-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 1268.93,
+      "w": 907.2,
+      "h": 215.87,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "জুম্মা মোবারক"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 159.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-fade-jummah-bn-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 86.4,
+      "y": 1505.1,
+      "w": 907.2,
+      "h": 146.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আল্লাহ আমাদের সবাইকে হেফাজত করুন এবং পরিবারকে শান্তিতে রাখুন।"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 48.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-fade-jummah-bn-6",
+      "type": "text",
+      "name": "Handle",
+      "x": 86.4,
+      "y": 1728,
+      "w": 907.2,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আমিনুল ও পরিবার"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "mountain-12": {
+    "id": "mountain-12",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/mountain-12.webp",
+    "name": "mountain-12"
+   }
+  },
+  "meta": {
+   "templateId": "st3-fade-jummah-bn",
+   "locale": "bn",
+   "tags": [
+    "jummah",
+    "greeting",
+    "status",
+    "bangla"
+   ]
+  }
+ }
+}

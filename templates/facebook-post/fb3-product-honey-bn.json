@@ -1,0 +1,444 @@
+{
+ "id": "fb3-product-honey-bn",
+ "title": {
+  "en": "Product spotlight post",
+  "bn": "পণ্য পরিচিতি পোস্ট"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "grocery",
+  "honey",
+  "product",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri",
+  "baloo-da-2"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffd23f",
+  "#1a1a1a",
+  "#c81e4a",
+  "#3a3424"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb3-product-honey-bn",
+  "name": "Product spotlight post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "fb3-product-honey-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ffd23f"
+      },
+      {
+       "o": 1,
+       "c": "#ffc61a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "fb3-product-honey-bn-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 928.8,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সুন্দরবনের খাঁটি মধু"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-product-honey-bn-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 142.5,
+      "w": 928.8,
+      "h": 172.73,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "চাক ভাঙা মধু, সরাসরি মৌয়ালদের কাছ থেকে"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 75.1,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-product-honey-bn-4",
+      "type": "shape",
+      "name": "Circle shadow",
+      "shape": "ellipse",
+      "x": 464.4,
+      "y": 454.62,
+      "w": 518.4,
+      "h": 518.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "fb3-product-honey-bn-5",
+      "type": "shape",
+      "name": "Outline ring",
+      "shape": "path",
+      "x": 442.8,
+      "y": 368.22,
+      "w": 626.4,
+      "h": 626.4,
+      "rot": 0,
+      "opacity": 0.35,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "d": "M0 313.2a313.2 313.2 0 1 0 626.4 0a313.2 313.2 0 1 0 -626.4 0ZM3.8 313.2a309.4 309.4 0 1 1 618.8 0a309.4 309.4 0 1 1 -618.8 0Z"
+     },
+     {
+      "id": "fb3-product-honey-bn-6",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-10",
+      "x": 496.8,
+      "y": 422.22,
+      "w": 518.4,
+      "h": 518.4,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 0,
+       "w": 1280,
+       "h": 1280
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "fb3-product-honey-bn-7",
+      "type": "shape",
+      "name": "Price sticker",
+      "shape": "path",
+      "x": 445.82,
+      "y": 386.79,
+      "w": 216,
+      "h": 216,
+      "rot": -10,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e4a"
+      },
+      "d": "M216 108C216 113.6 204.8 118.7 203.7 124.9C202.6 131 211.4 139.7 209.5 144.9C207.6 150.2 195.3 151.2 192.2 156.6C189.1 162 194.3 173.1 190.7 177.4C187.1 181.7 175.3 178.4 170.5 182.5C165.7 186.5 166.9 198.7 162 201.5C157.1 204.3 147.1 197.2 141.2 199.3C135.4 201.5 132.3 213.4 126.8 214.4C121.2 215.3 114.3 205.2 108 205.2C101.7 205.2 94.8 215.3 89.2 214.4C83.7 213.4 80.6 201.5 74.8 199.3C68.9 197.2 58.9 204.3 54 201.5C49.1 198.7 50.3 186.5 45.5 182.5C40.7 178.4 28.9 181.7 25.3 177.4C21.7 173.1 26.9 162 23.8 156.6C20.7 151.2 8.4 150.2 6.5 144.9C4.6 139.7 13.4 131 12.3 124.9C11.2 118.7 0 113.6 0 108C0 102.4 11.2 97.3 12.3 91.1C13.4 85 4.6 76.3 6.5 71.1C8.4 65.8 20.7 64.8 23.8 59.4C26.9 54 21.7 42.9 25.3 38.6C28.9 34.3 40.7 37.6 45.5 33.5C50.3 29.5 49.1 17.3 54 14.5C58.9 11.7 68.9 18.8 74.8 16.7C80.6 14.5 83.7 2.6 89.2 1.6C94.8 0.7 101.7 10.8 108 10.8C114.3 10.8 121.2 0.7 126.8 1.6C132.3 2.6 135.4 14.5 141.2 16.7C147.1 18.8 157.1 11.7 162 14.5C166.9 17.3 165.7 29.5 170.5 33.5C175.3 37.6 187.1 34.3 190.7 38.6C194.3 42.9 189.1 54 192.2 59.4C195.3 64.8 207.6 65.8 209.5 71.1C211.4 76.3 202.6 85 203.7 91.1C204.8 97.3 216 102.4 216 108Z",
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 8.64,
+       "blur": 21.6
+      }
+     },
+     {
+      "id": "fb3-product-honey-bn-8",
+      "type": "text",
+      "name": "Price",
+      "x": 469.58,
+      "y": 469.94,
+      "w": 168.48,
+      "h": 49.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳৬৫০"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 49.7,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-product-honey-bn-9",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:circle-check",
+      "x": 75.6,
+      "y": 481.9,
+      "w": 40.5,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "fb3-product-honey-bn-a",
+      "type": "text",
+      "name": "List item",
+      "x": 140.4,
+      "y": 481.9,
+      "w": 270,
+      "h": 97.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "কোনো চিনি বা প্রিজারভেটিভ নেই"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-product-honey-bn-b",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:circle-check",
+      "x": 75.6,
+      "y": 596.38,
+      "w": 40.5,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "fb3-product-honey-bn-c",
+      "type": "text",
+      "name": "List item",
+      "x": 140.4,
+      "y": 596.38,
+      "w": 270,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ল্যাব টেস্ট রিপোর্টসহ"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-product-honey-bn-d",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:circle-check",
+      "x": 75.6,
+      "y": 662.26,
+      "w": 40.5,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "fb3-product-honey-bn-e",
+      "type": "text",
+      "name": "List item",
+      "x": 140.4,
+      "y": 662.26,
+      "w": 270,
+      "h": 97.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সারা দেশে হোম ডেলিভারি"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-product-honey-bn-g",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 791.86,
+      "w": 209.38,
+      "h": 78.27,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "radius": 39.135000000000005
+     },
+     {
+      "id": "fb3-product-honey-bn-f",
+      "type": "text",
+      "name": "Call to action",
+      "x": 103.78800000000001,
+      "y": 807.52,
+      "w": 153,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "অর্ডার করুন"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 31.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-product-honey-bn-h",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 993.6,
+      "w": 540,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মৌচাক ফুডস"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-10": {
+    "id": "food-10",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1280,
+    "url": "/templates/assets/food-10.webp",
+    "name": "food-10"
+   }
+  },
+  "meta": {
+   "templateId": "fb3-product-honey-bn",
+   "locale": "bn",
+   "tags": [
+    "grocery",
+    "honey",
+    "product",
+    "bangla"
+   ]
+  }
+ }
+}

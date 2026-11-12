@@ -1,0 +1,329 @@
+{
+ "id": "cd-candle-bn",
+ "title": {
+  "en": "Condolence notice",
+  "bn": "শোক সংবাদ"
+ },
+ "category": "condolence",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "condolence",
+  "notice"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri",
+  "noto-serif-bengali"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f5f5f4",
+  "#1c1917",
+  "#292524",
+  "#a8a29e",
+  "#44403c"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "cd-candle-bn",
+  "name": "Condolence notice",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "cd-candle-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f5f5f4"
+      },
+      {
+       "o": 1,
+       "c": "#e7e5e4"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "cd-candle-bn-0",
+      "type": "shape",
+      "name": "Mourning ribbon",
+      "shape": "path",
+      "x": 853.2,
+      "y": 64.8,
+      "w": 151.2,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M27.2 216L96.8 90.7C130 30.2 108.9 8.6 75.6 8.6C42.3 8.6 21.2 30.2 54.4 90.7L124 216",
+      "stroke": {
+       "c": "#1c1917",
+       "w": 25.704000000000004,
+       "cap": "butt",
+       "join": "round"
+      }
+     },
+     {
+      "id": "cd-candle-bn-1",
+      "type": "shape",
+      "name": "Glow",
+      "shape": "ellipse",
+      "x": 399.6,
+      "y": 10.8,
+      "w": 280.8,
+      "h": 280.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.5,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#f2c14e8c"
+        },
+        {
+         "o": 1,
+         "c": "#f2c14e00"
+        }
+       ]
+      }
+     },
+     {
+      "id": "cd-candle-bn-2",
+      "type": "shape",
+      "name": "Flame",
+      "shape": "path",
+      "x": 514.08,
+      "y": 108,
+      "w": 51.84,
+      "h": 97.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e0a526"
+      },
+      "d": "M25.9 0C49.2 43.7 51.8 68 25.9 97.2C0 68 2.6 43.7 25.9 0Z"
+     },
+     {
+      "id": "cd-candle-bn-3",
+      "type": "shape",
+      "name": "Flame core",
+      "shape": "path",
+      "x": 528.12,
+      "y": 151.2,
+      "w": 23.76,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff3c4"
+      },
+      "d": "M11.9 0C22.6 21.9 23.8 34 11.9 48.6C0 34 1.2 21.9 11.9 0Z"
+     },
+     {
+      "id": "cd-candle-bn-4",
+      "type": "shape",
+      "name": "Wick",
+      "shape": "rect",
+      "x": 537.84,
+      "y": 200.88,
+      "w": 4.32,
+      "h": 17.28,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3f3f46"
+      }
+     },
+     {
+      "id": "cd-candle-bn-5",
+      "type": "shape",
+      "name": "Candle",
+      "shape": "rect",
+      "x": 491.4,
+      "y": 216,
+      "w": 97.2,
+      "h": 280.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#f5f0e6"
+        },
+        {
+         "o": 0.5,
+         "c": "#ffffff"
+        },
+        {
+         "o": 1,
+         "c": "#e8e1d3"
+        }
+       ]
+      },
+      "radius": 8.64
+     },
+     {
+      "id": "cd-candle-bn-6",
+      "type": "shape",
+      "name": "Candle base",
+      "shape": "ellipse",
+      "x": 459,
+      "y": 486,
+      "w": 162,
+      "h": 32.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c191726"
+      }
+     },
+     {
+      "id": "cd-candle-bn-j",
+      "type": "text",
+      "name": "Kicker",
+      "x": 97.2,
+      "y": 592.43,
+      "w": 885.6,
+      "h": 45.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শোক সংবাদ"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 30.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cd-candle-bn-k",
+      "type": "text",
+      "name": "Headline",
+      "x": 97.2,
+      "y": 660.6,
+      "w": 885.6,
+      "h": 99.07,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আমরা গভীরভাবে শোকাহত"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 77.4,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cd-candle-bn-l",
+      "type": "text",
+      "name": "Message",
+      "x": 118.8,
+      "y": 777.61,
+      "w": 842.4,
+      "h": 113.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আমাদের প্রিয় সহকর্মী জনাব কামাল হোসেন আর নেই। তাঁর পরিবারের প্রতি আন্তরিক সমবেদনা।"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 37.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cd-candle-bn-m",
+      "type": "text",
+      "name": "Sender",
+      "x": 97.2,
+      "y": 917.62,
+      "w": 885.6,
+      "h": 45.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মেঘনা ট্রেডার্স পরিবার"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 30.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "cd-candle-bn",
+   "locale": "bn",
+   "tags": [
+    "condolence",
+    "notice"
+   ]
+  }
+ }
+}

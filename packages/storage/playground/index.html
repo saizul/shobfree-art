@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@art/storage playground</title>
+    <style>
+      :root { font: 14px/1.45 system-ui, 'Noto Sans Bengali', sans-serif; color: #111827; background: #fff; }
+      body { margin: 0; padding: 16px; max-width: 1100px; }
+      h1 { font-size: 18px; margin: 0 0 12px; }
+      h2 { font-size: 14px; margin: 16px 0 8px; color: #374151; }
+      button, input, select { font: inherit; padding: 6px 10px; border: 1px solid #e5e7eb; border-radius: 8px; background: #fff; min-height: 36px; }
+      button { cursor: pointer; }
+      button.primary { background: #4f46e5; color: #fff; border-color: #4f46e5; }
+      .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+      .card { border: 1px solid #e5e7eb; border-radius: 12px; padding: 8px; }
+      .card.active { outline: 2px solid #4f46e5; }
+      .card img { width: 100%; aspect-ratio: 1; object-fit: contain; background: #f9fafb; border-radius: 8px; display: block; }
+      .card .name { font-weight: 600; margin: 6px 0 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .card .meta { color: #6b7280; font-size: 12px; }
+      .card .row button { padding: 2px 8px; min-height: 28px; font-size: 12px; }
+      .status { padding: 2px 8px; border-radius: 999px; background: #f3f4f6; font-size: 12px; }
+      .status[data-s='saved'] { background: #dcfce7; }
+      .status[data-s='error'] { background: #fee2e2; }
+      .notice { border: 1px solid #e5e7eb; border-radius: 12px; padding: 10px 12px; margin-top: 12px; }
+      .notice[data-level='warn'] { border-color: #f59e0b; }
+      .notice p { margin: 4px 0; }
+      #versions li { margin: 2px 0; }
+      .cols { display: grid; grid-template-columns: 1fr; gap: 16px; }
+      @media (min-width: 900px) { .cols { grid-template-columns: 2fr 1fr; } }
+    </style>
+  </head>
+  <body>
+    <h1>@art/storage playground <span class="status" id="status" data-s="idle">idle</span></h1>
+    <div class="row">
+      <button class="primary" id="new">New design</button>
+      <input id="name" placeholder="Design name" aria-label="Design name" />
+      <button id="recolor">Change colour</button>
+      <button id="snapshot">Save version</button>
+      <button id="export">Save to device</button>
+      <label class="row"><input type="checkbox" id="gz" /> gzip</label>
+      <input type="file" id="import" accept=".json,.gz,application/json" aria-label="Open project file" />
+      <select id="locale" aria-label="Notice language"><option value="en">English</option><option value="bn">বাংলা</option></select>
+    </div>
+    <div class="cols">
+      <div>
+        <h2>Designs <span id="count"></span></h2>
+        <div class="grid" id="list"></div>
+        <h2>Trash</h2>
+        <div class="grid" id="trash"></div>
+        <div class="row" style="margin-top: 8px"><button id="empty">Empty trash</button><button id="gc">Run gc()</button></div>
+      </div>
+      <div>
+        <h2>Versions of current design</h2>
+        <ol id="versions"></ol>
+        <h2>Storage</h2>
+        <div id="estimate" class="meta"></div>
+        <div class="notice" id="notice"></div>
+        <pre id="log" style="font-size: 12px; color: #6b7280; white-space: pre-wrap"></pre>
+      </div>
+    </div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,268 @@
+{
+ "id": "x2-type-podcast",
+ "title": {
+  "en": "Podcast header, outlined word",
+  "bn": "পডকাস্ট হেডার"
+ },
+ "category": "x-header",
+ "size": {
+  "w": 1500,
+  "h": 500,
+  "presetId": "x-header"
+ },
+ "tags": [
+  "x",
+  "podcast",
+  "audio"
+ ],
+ "locale": "en",
+ "fonts": [
+  "bebas-neue",
+  "inter"
+ ],
+ "pages": 1,
+ "palette": [
+  "#2b1055",
+  "#ffffff",
+  "#ff8a65",
+  "#feb47b",
+  "#e9d5ff"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "x2-type-podcast",
+  "name": "Podcast header, outlined word",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1500,
+   "h": 500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-header"
+  },
+  "pages": [
+   {
+    "id": "x2-type-podcast-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#2b1055"
+      },
+      {
+       "o": 1,
+       "c": "#4a1a6b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "x2-type-podcast-0",
+      "type": "text",
+      "name": "Texture word",
+      "x": 30,
+      "y": -30,
+      "w": 1440,
+      "h": 450,
+      "rot": -2,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "LISTEN"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 500,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.9,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "hollow": true,
+      "stroke": {
+       "c": "#ff8a6547",
+       "w": 2.5
+      }
+     },
+     {
+      "id": "x2-type-podcast-1",
+      "type": "shape",
+      "name": "Accent bar",
+      "shape": "rect",
+      "x": 450,
+      "y": 60,
+      "w": 5,
+      "h": 380,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "x2-type-podcast-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 495,
+      "y": 107.88,
+      "w": 930,
+      "h": 115,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Late Night Adda"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 125,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "x2-type-podcast-3",
+      "type": "text",
+      "name": "Tagline",
+      "x": 495,
+      "y": 237.88,
+      "w": 930,
+      "h": 50.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weekly conversations about books and cities"
+       }
+      ],
+      "font": "inter",
+      "size": 35,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "x2-type-podcast-5",
+      "type": "shape",
+      "name": "Chip",
+      "shape": "rect",
+      "x": 495,
+      "y": 318.63,
+      "w": 479,
+      "h": 73.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "radius": 36.75
+     },
+     {
+      "id": "x2-type-podcast-4",
+      "type": "text",
+      "name": "Chip text",
+      "x": 522,
+      "y": 333.63,
+      "w": 425,
+      "h": 43.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New episode Fridays"
+       }
+      ],
+      "font": "inter",
+      "size": 30,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "x2-type-podcast-7",
+      "type": "shape",
+      "name": "Chip",
+      "shape": "rect",
+      "x": 995,
+      "y": 318.63,
+      "w": 416,
+      "h": 73.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "radius": 36.75
+     },
+     {
+      "id": "x2-type-podcast-6",
+      "type": "text",
+      "name": "Chip text",
+      "x": 1022,
+      "y": 333.63,
+      "w": 362,
+      "h": 43.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bangla & English"
+       }
+      ],
+      "font": "inter",
+      "size": 30,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "x2-type-podcast",
+   "locale": "en",
+   "tags": [
+    "x",
+    "podcast",
+    "audio"
+   ]
+  }
+ }
+}

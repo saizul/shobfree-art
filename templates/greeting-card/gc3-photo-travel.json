@@ -1,0 +1,252 @@
+{
+ "id": "gc3-photo-travel",
+ "title": {
+  "en": "Bon voyage card",
+  "bn": "যাত্রা শুভ হোক কার্ড"
+ },
+ "category": "greeting-card",
+ "size": {
+  "w": 1500,
+  "h": 2100,
+  "presetId": "invitation-5x7"
+ },
+ "tags": [
+  "greeting card",
+  "travel",
+  "farewell"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "gc3-photo-travel",
+  "name": "Bon voyage card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1500,
+   "h": 2100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "invitation-5x7"
+  },
+  "pages": [
+   {
+    "id": "gc3-photo-travel-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#e6f4f1"
+    },
+    "objects": [
+     {
+      "id": "gc3-photo-travel-0",
+      "type": "image",
+      "name": "Photo: beach",
+      "asset": "beach-02",
+      "x": 0,
+      "y": 0,
+      "w": 1500,
+      "h": 1176,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 117,
+       "y": 0,
+       "w": 1046,
+       "h": 820
+      }
+     },
+     {
+      "id": "gc3-photo-travel-1",
+      "type": "shape",
+      "name": "Wave edge",
+      "shape": "path",
+      "x": 0,
+      "y": 1056,
+      "w": 1500,
+      "h": 135,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "d": "M0 135L0 37.5C46.9 37.5 46.9 64 93.8 64C140.6 64 140.6 75 187.5 75C234.4 75 234.4 64 281.3 64C328.1 64 328.1 37.5 375 37.5C421.9 37.5 421.9 11 468.8 11C515.6 11 515.6 0 562.5 0C609.4 0 609.4 11 656.3 11C703.1 11 703.1 37.5 750 37.5C796.9 37.5 796.9 64 843.8 64C890.6 64 890.6 75 937.5 75C984.4 75 984.4 64 1031.3 64C1078.1 64 1078.1 37.5 1125 37.5C1171.9 37.5 1171.9 11 1218.8 11C1265.6 11 1265.6 0 1312.5 0C1359.4 0 1359.4 11 1406.3 11C1453.1 11 1453.1 37.5 1500 37.5L1500 135Z"
+     },
+     {
+      "id": "gc3-photo-travel-2",
+      "type": "shape",
+      "name": "Badge",
+      "shape": "ellipse",
+      "x": 615,
+      "y": 1011,
+      "w": 270,
+      "h": 270,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "gc3-photo-travel-3",
+      "type": "icon",
+      "name": "Badge icon",
+      "icon": "lucide:plane",
+      "x": 687,
+      "y": 1083,
+      "w": 126,
+      "h": 126,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "gc3-photo-travel-8",
+      "type": "text",
+      "name": "Kicker",
+      "x": 150,
+      "y": 1313.18,
+      "w": 1200,
+      "h": 67.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bon voyage"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 45,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc3-photo-travel-9",
+      "type": "text",
+      "name": "Headline",
+      "x": 150,
+      "y": 1414.52,
+      "w": 1200,
+      "h": 304.56,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Safe travels, Tushar"
+       }
+      ],
+      "font": "poppins",
+      "size": 141,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc3-photo-travel-a",
+      "type": "text",
+      "name": "Message",
+      "x": 150,
+      "y": 1747.28,
+      "w": 1200,
+      "h": 131.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Go see the world, eat everything and send us photos. Your desk will be waiting."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 43.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc3-photo-travel-b",
+      "type": "text",
+      "name": "Host",
+      "x": 150,
+      "y": 1920.67,
+      "w": 1200,
+      "h": 57.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Team Bluewave"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 38.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "beach-02": {
+    "id": "beach-02",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 820,
+    "url": "/templates/assets/beach-02.webp",
+    "name": "beach-02"
+   }
+  },
+  "meta": {
+   "templateId": "gc3-photo-travel",
+   "locale": "en",
+   "tags": [
+    "greeting card",
+    "travel",
+    "farewell"
+   ]
+  }
+ }
+}

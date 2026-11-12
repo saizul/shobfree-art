@@ -1,0 +1,533 @@
+{
+ "id": "sa2-price-watch",
+ "title": {
+  "en": "Smart watch deal",
+  "bn": "স্মার্ট ঘড়ির অফার"
+ },
+ "category": "sale",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "sale",
+  "tech",
+  "gadget"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans",
+  "anek-bangla",
+  "noto-sans-bengali"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "sa2-price-watch",
+  "name": "Smart watch deal",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "sa2-price-watch-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 140,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0f172a"
+      },
+      {
+       "o": 1,
+       "c": "#1e293b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "sa2-price-watch-6",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 80.82,
+      "w": 928.8,
+      "h": 39.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Deal of the day"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 31.3,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa2-price-watch-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 136.15,
+      "w": 928.8,
+      "h": 155.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fitness watch, 10-day battery"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 76.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa2-price-watch-8",
+      "type": "shape",
+      "name": "Blob",
+      "shape": "path",
+      "x": 32.4,
+      "y": 313.2,
+      "w": 626.4,
+      "h": 594,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b699"
+      },
+      "d": "M611.7 297C612.5 370.1 561.2 471.9 500 519.2C438.9 566.4 316.9 598.9 245 580.5C173 562.1 99.1 475.1 68.5 408.7C38 342.3 31.6 245.7 61.6 182.1C91.6 118.5 176 44.4 248.3 27.4C320.6 10.4 434.9 35.3 495.5 80.3C556 125.2 611 223.9 611.7 297Z"
+     },
+     {
+      "id": "sa2-price-watch-9",
+      "type": "shape",
+      "name": "Photo placeholder: tech",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 334.8,
+      "w": 540,
+      "h": 529.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 160,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#334155"
+        },
+        {
+         "o": 1,
+         "c": "#b06194"
+        }
+       ]
+      },
+      "mask": {
+       "frame": "squircle"
+      },
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 12.96,
+       "blur": 43.2
+      }
+     },
+     {
+      "id": "sa2-price-watch-a",
+      "type": "shape",
+      "name": "Photo placeholder art: tech",
+      "shape": "path",
+      "x": 75.6,
+      "y": 334.8,
+      "w": 540,
+      "h": 529.2,
+      "rot": 0,
+      "opacity": 0.22,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M229.8 222.3H310.2Q322.9 222.3 322.9 235V294.2Q322.9 306.9 310.2 306.9H229.8Q217.1 306.9 217.1 294.2V235Q217.1 222.3 229.8 222.3ZM232.1 229.7Q224.5 229.7 224.5 237.3V291.9Q224.5 299.5 232.1 299.5H307.9Q315.5 299.5 315.5 291.9V237.3Q315.5 229.7 307.9 229.7ZM281.6 249.4a9.5 9.5 0 1 0 19.1 0a9.5 9.5 0 1 0 -19.1 0ZM224.5 291.7L255.2 264.6L278.5 281.5L293.3 271.4L315.5 290L315.5 299.5L224.5 299.5Z",
+      "mask": {
+       "frame": "squircle"
+      }
+     },
+     {
+      "id": "sa2-price-watch-b",
+      "type": "shape",
+      "name": "Tag",
+      "shape": "path",
+      "x": 461.16,
+      "y": 367.2,
+      "w": 280.8,
+      "h": 118.8,
+      "rot": -10,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "d": "M0 59.4L49.9 0L264.6 0Q280.8 0 280.8 16.2L280.8 102.6Q280.8 118.8 264.6 118.8L49.9 118.8ZM29.1 59.4A8.3 8.3 0 1 1 45.7 59.4A8.3 8.3 0 1 1 29.1 59.4Z",
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 6.48,
+       "blur": 16.200000000000003
+      }
+     },
+     {
+      "id": "sa2-price-watch-c",
+      "type": "text",
+      "name": "Discount",
+      "x": 524.718,
+      "y": 396.305,
+      "w": 203.58,
+      "h": 60.59,
+      "rot": -10,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "-25%"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 59.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa2-price-watch-d",
+      "type": "shape",
+      "name": "Icon background",
+      "shape": "ellipse",
+      "x": 680.4,
+      "y": 408.33,
+      "w": 73.44,
+      "h": 73.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "sa2-price-watch-e",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:check",
+      "x": 696.47,
+      "y": 424.39,
+      "w": 41.31,
+      "h": 41.31,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "sa2-price-watch-f",
+      "type": "text",
+      "name": "List item",
+      "x": 776.79,
+      "y": 408.33,
+      "w": 227.61,
+      "h": 110.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Heart rate & sleep"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa2-price-watch-g",
+      "type": "shape",
+      "name": "Icon background",
+      "shape": "ellipse",
+      "x": 680.4,
+      "y": 544.35,
+      "w": 73.44,
+      "h": 73.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "sa2-price-watch-h",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:check",
+      "x": 696.47,
+      "y": 560.41,
+      "w": 41.31,
+      "h": 41.31,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "sa2-price-watch-i",
+      "type": "text",
+      "name": "List item",
+      "x": 776.79,
+      "y": 544.35,
+      "w": 227.61,
+      "h": 110.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bangla notifications"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa2-price-watch-j",
+      "type": "shape",
+      "name": "Icon background",
+      "shape": "ellipse",
+      "x": 680.4,
+      "y": 680.37,
+      "w": 73.44,
+      "h": 73.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "sa2-price-watch-k",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:check",
+      "x": 696.47,
+      "y": 696.43,
+      "w": 41.31,
+      "h": 41.31,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "sa2-price-watch-l",
+      "type": "text",
+      "name": "List item",
+      "x": 776.79,
+      "y": 680.37,
+      "w": 227.61,
+      "h": 110.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1-year warranty"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa2-price-watch-m",
+      "type": "text",
+      "name": "Price",
+      "x": 75.6,
+      "y": 918,
+      "w": 255,
+      "h": 85.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳4,490"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 81,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa2-price-watch-n",
+      "type": "text",
+      "name": "Old price",
+      "x": 357.6,
+      "y": 938.2199999999999,
+      "w": 125,
+      "h": 58.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳5,990"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 38.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true,
+      "strike": true
+     },
+     {
+      "id": "sa2-price-watch-p",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 789.08,
+      "y": 924.08,
+      "w": 215.32,
+      "h": 72.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 36.45
+     },
+     {
+      "id": "sa2-price-watch-o",
+      "type": "text",
+      "name": "Call to action",
+      "x": 818.2399999999999,
+      "y": 940.28,
+      "w": 157,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Grab it"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 32.4,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "sa2-price-watch",
+   "locale": "en",
+   "tags": [
+    "sale",
+    "tech",
+    "gadget"
+   ]
+  }
+ }
+}

@@ -1,0 +1,402 @@
+{
+ "id": "an2-coupon-members",
+ "title": {
+  "en": "Member reward",
+  "bn": "সদস্য পুরস্কার"
+ },
+ "category": "announcement",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "announcement",
+  "loyalty",
+  "shop"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans",
+  "anek-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "an2-coupon-members",
+  "name": "Member reward",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "an2-coupon-members-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0b6e6d"
+      },
+      {
+       "o": 1,
+       "c": "#085352"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "an2-coupon-members-0",
+      "type": "shape",
+      "name": "Hatch texture",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "d": "M0 0L0 0L5.4 0L0 5.4ZM0 83.1L83.1 0L88.5 0L0 88.5ZM0 166.2L166.2 0L171.6 0L0 171.6ZM0 249.2L249.2 0L254.6 0L0 254.6ZM0 332.3L332.3 0L337.7 0L0 337.7ZM0 415.4L415.4 0L420.8 0L0 420.8ZM0 498.5L498.5 0L503.9 0L0 503.9ZM0 581.5L581.5 0L586.9 0L0 586.9ZM0 664.6L664.6 0L670 0L0 670ZM0 747.7L747.7 0L753.1 0L0 753.1ZM0 830.8L830.8 0L836.2 0L0 836.2ZM0 913.8L913.8 0L919.2 0L0 919.2ZM0 996.9L996.9 0L1002.3 0L0 1002.3ZM0 1080L1080 0L1080 0L1080 5.4L5.4 1080ZM83.1 1080L1080 83.1L1080 88.5L88.5 1080ZM166.2 1080L1080 166.2L1080 171.6L171.6 1080ZM249.2 1080L1080 249.2L1080 254.6L254.6 1080ZM332.3 1080L1080 332.3L1080 337.7L337.7 1080ZM415.4 1080L1080 415.4L1080 420.8L420.8 1080ZM498.5 1080L1080 498.5L1080 503.9L503.9 1080ZM581.5 1080L1080 581.5L1080 586.9L586.9 1080ZM664.6 1080L1080 664.6L1080 670L670 1080ZM747.7 1080L1080 747.7L1080 753.1L753.1 1080ZM830.8 1080L1080 830.8L1080 836.2L836.2 1080ZM913.8 1080L1080 913.8L1080 919.2L919.2 1080ZM996.9 1080L1080 996.9L1080 1002.3L1002.3 1080Z"
+     },
+     {
+      "id": "an2-coupon-members-9",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 78.61,
+      "w": 928.8,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Loyalty club"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-coupon-members-a",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 148.82,
+      "w": 928.8,
+      "h": 150.57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A thank-you for 1,000 members"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 71.7,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-coupon-members-b",
+      "type": "shape",
+      "name": "Coupon",
+      "shape": "path",
+      "x": 75.6,
+      "y": 334.8,
+      "w": 928.8,
+      "h": 475.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M32.4 0L896.4 0Q928.8 0 928.8 32.4L928.8 189A48.6 48.6 0 0 0 928.8 286.2L928.8 442.8Q928.8 475.2 896.4 475.2L32.4 475.2Q0 475.2 0 442.8L0 286.2A48.6 48.6 0 0 0 0 189L0 32.4Q0 0 32.4 0Z",
+      "shadow": {
+       "c": "#00000040",
+       "x": 0,
+       "y": 16.200000000000003,
+       "blur": 43.2
+      }
+     },
+     {
+      "id": "an2-coupon-members-k",
+      "type": "text",
+      "name": "Discount",
+      "x": 140.4,
+      "y": 369.48,
+      "w": 799.2,
+      "h": 176.23,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳200"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 185.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 0.95,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-coupon-members-l",
+      "type": "text",
+      "name": "Discount label",
+      "x": 140.4,
+      "y": 554.35,
+      "w": 799.2,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "store credit"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-coupon-members-m",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "line",
+      "x": 172.8,
+      "y": 646.27,
+      "w": 788.4,
+      "h": 4.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "stroke": {
+       "c": "#2f5d62b3",
+       "w": 3.24,
+       "dash": [
+        12.96,
+        10.8
+       ],
+       "cap": "round"
+      }
+     },
+     {
+      "id": "an2-coupon-members-n",
+      "type": "icon",
+      "name": "Scissors",
+      "icon": "lucide:scissors",
+      "x": 113.4,
+      "y": 624.67,
+      "w": 47.52,
+      "h": 47.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      }
+     },
+     {
+      "id": "an2-coupon-members-o",
+      "type": "text",
+      "name": "Code label",
+      "x": 238.39999999999998,
+      "y": 704.916,
+      "w": 205,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Use code"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-coupon-members-q",
+      "type": "shape",
+      "name": "Code box",
+      "shape": "rect",
+      "x": 475.8,
+      "y": 687.91,
+      "w": 365.8,
+      "h": 82.62,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d14"
+      },
+      "radius": 12.96,
+      "stroke": {
+       "c": "#0b6e6d",
+       "w": 3.78,
+       "dash": [
+        12.96,
+        8.64
+       ]
+      }
+     },
+     {
+      "id": "an2-coupon-members-p",
+      "type": "text",
+      "name": "Code",
+      "x": 508.2,
+      "y": 700.866,
+      "w": 301,
+      "h": 56.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "THANKYOU"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-coupon-members-r",
+      "type": "text",
+      "name": "Details",
+      "x": 97.2,
+      "y": 867.21,
+      "w": 885.6,
+      "h": 58.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Use it on any order this month."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 38.9,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-coupon-members-s",
+      "type": "text",
+      "name": "Footer",
+      "x": 75.6,
+      "y": 952.56,
+      "w": 928.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ends 31 Aug  ·  greenbasket.example"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "an2-coupon-members",
+   "locale": "en",
+   "tags": [
+    "announcement",
+    "loyalty",
+    "shop"
+   ]
+  }
+ }
+}

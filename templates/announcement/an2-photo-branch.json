@@ -1,0 +1,358 @@
+{
+ "id": "an2-photo-branch",
+ "title": {
+  "en": "New branch photo post",
+  "bn": "নতুন শাখা"
+ },
+ "category": "announcement",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "opening",
+  "restaurant",
+  "branch"
+ ],
+ "locale": "en",
+ "fonts": [
+  "poppins",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "an2-photo-branch",
+  "name": "New branch photo post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "an2-photo-branch-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#e6f4f1"
+    },
+    "objects": [
+     {
+      "id": "an2-photo-branch-0",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-11",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 648,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 96,
+       "w": 1280,
+       "h": 768
+      },
+      "mask": {
+       "d": "M0 0H1V1H0Z"
+      }
+     },
+     {
+      "id": "an2-photo-branch-1",
+      "type": "shape",
+      "name": "Band shadow",
+      "shape": "rect",
+      "x": -108,
+      "y": 549.72,
+      "w": 1296,
+      "h": 205.2,
+      "rot": -4,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f4a259"
+      }
+     },
+     {
+      "id": "an2-photo-branch-2",
+      "type": "shape",
+      "name": "Band",
+      "shape": "rect",
+      "x": -108,
+      "y": 523.8,
+      "w": 1296,
+      "h": 205.2,
+      "rot": -4,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "an2-photo-branch-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 547.235,
+      "w": 928.8,
+      "h": 158.33,
+      "rot": -4,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Now serving in Chattogram"
+       }
+      ],
+      "font": "poppins",
+      "size": 73.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-photo-branch-5",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 302.43,
+      "h": 75.54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "radius": 37.769999999999996
+     },
+     {
+      "id": "an2-photo-branch-4",
+      "type": "text",
+      "name": "Tag",
+      "x": 102.816,
+      "y": 90.72000000000001,
+      "w": 248,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New branch"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-photo-branch-15",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 795.17,
+      "w": 928.8,
+      "h": 45.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Same recipes, bigger kitchen, rooftop seating."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-photo-branch-16",
+      "type": "icon",
+      "name": "Icon GEC Circle",
+      "icon": "lucide:map-pin",
+      "x": 301.94,
+      "y": 869.37,
+      "w": 34.78,
+      "h": 34.78,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "an2-photo-branch-17",
+      "type": "text",
+      "name": "Detail",
+      "x": 348.81,
+      "y": 864.1,
+      "w": 153,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "GEC Circle"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-photo-branch-18",
+      "type": "icon",
+      "name": "Icon 11 AM – 11 P",
+      "icon": "lucide:clock",
+      "x": 550.19,
+      "y": 869.37,
+      "w": 34.78,
+      "h": 34.78,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "an2-photo-branch-19",
+      "type": "text",
+      "name": "Detail",
+      "x": 597.07,
+      "y": 864.1,
+      "w": 181,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11 AM – 11 PM"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-photo-branch-1b",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 337.84,
+      "y": 937.15,
+      "w": 404.32,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "radius": 40.5
+     },
+     {
+      "id": "an2-photo-branch-1a",
+      "type": "text",
+      "name": "Call to action",
+      "x": 367.00000000000006,
+      "y": 953.35,
+      "w": 346,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Reserve a table"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-11": {
+    "id": "food-11",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/food-11.webp",
+    "name": "food-11"
+   }
+  },
+  "meta": {
+   "templateId": "an2-photo-branch",
+   "locale": "en",
+   "tags": [
+    "opening",
+    "restaurant",
+    "branch"
+   ]
+  }
+ }
+}

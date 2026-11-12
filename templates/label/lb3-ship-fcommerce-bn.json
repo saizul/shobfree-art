@@ -1,0 +1,486 @@
+{
+ "id": "lb3-ship-fcommerce-bn",
+ "title": {
+  "en": "Online shop shipping label (Bangla)",
+  "bn": "অনলাইন শপের শিপিং লেবেল"
+ },
+ "category": "label",
+ "size": {
+  "w": 1200,
+  "h": 1200,
+  "presetId": "label"
+ },
+ "tags": [
+  "label",
+  "shipping",
+  "f-commerce",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "lb3-ship-fcommerce-bn",
+  "name": "Online shop shipping label (Bangla)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 1200,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "label"
+  },
+  "pages": [
+   {
+    "id": "lb3-ship-fcommerce-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "lb3-ship-fcommerce-bn-0",
+      "type": "shape",
+      "name": "Border",
+      "shape": "rect",
+      "x": 48,
+      "y": 48,
+      "w": 1104,
+      "h": 1104,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#111111",
+       "w": 6
+      }
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-1",
+      "type": "shape",
+      "name": "Header",
+      "shape": "rect",
+      "x": 48,
+      "y": 48,
+      "w": 1104,
+      "h": 168,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-2",
+      "type": "icon",
+      "name": "Header icon",
+      "icon": "lucide:package",
+      "x": 84,
+      "y": 78,
+      "w": 108,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-3",
+      "type": "text",
+      "name": "Shop",
+      "x": 228,
+      "y": 84,
+      "w": 480,
+      "h": 79.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শাড়িবাড়ি অনলাইন"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 63.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-4",
+      "type": "text",
+      "name": "Service",
+      "x": 744,
+      "y": 96,
+      "w": 360,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "হোম ডেলিভারি"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 43.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-5",
+      "type": "text",
+      "name": "Box label",
+      "x": 96,
+      "y": 252,
+      "w": 480,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "প্রেরক"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 36,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#52525b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-6",
+      "type": "text",
+      "name": "Sender",
+      "x": 96,
+      "y": 312,
+      "w": 1008,
+      "h": 58.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শাড়িবাড়ি, বাড়ি ৪, রোড ২, মিরপুর ১১, ঢাকা · ০১৭০০-০০০০০০"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 43.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-7",
+      "type": "shape",
+      "name": "Box rule",
+      "shape": "line",
+      "x": 48,
+      "y": 453,
+      "w": 1104,
+      "h": 6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "stroke": {
+       "c": "#111111",
+       "w": 3,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-8",
+      "type": "text",
+      "name": "Box label",
+      "x": 96,
+      "y": 492,
+      "w": 480,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "প্রাপক"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 36,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#52525b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-9",
+      "type": "text",
+      "name": "Receiver",
+      "x": 96,
+      "y": 552,
+      "w": 1008,
+      "h": 243,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নাসরিন আক্তার\nবাসা ১২, খাদিম পাড়া, সিলেট ৩১০০\n০১৮০০-০০০০০০"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 60,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-a",
+      "type": "shape",
+      "name": "Box rule",
+      "shape": "line",
+      "x": 48,
+      "y": 813,
+      "w": 1104,
+      "h": 6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "stroke": {
+       "c": "#111111",
+       "w": 3,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-b",
+      "type": "text",
+      "name": "Order label",
+      "x": 96,
+      "y": 852,
+      "w": 360,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "অর্ডার নং"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 36,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#52525b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-c",
+      "type": "text",
+      "name": "Order number",
+      "x": 96,
+      "y": 900,
+      "w": 480,
+      "h": 59.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "#SB-27-1043"
+       }
+      ],
+      "font": "poppins",
+      "size": 55.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-d",
+      "type": "shape",
+      "name": "COD box",
+      "shape": "rect",
+      "x": 720,
+      "y": 852,
+      "w": 384,
+      "h": 132,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "radius": 12
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-e",
+      "type": "text",
+      "name": "COD amount",
+      "x": 732,
+      "y": 898.25,
+      "w": 360,
+      "h": 39.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ক্যাশ অন ডেলিভারি ৳২,৪৫০"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 31.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-f",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 96,
+      "y": 1008,
+      "w": 720,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "d": "M0 0L13.1 0L13.1 108L0 108ZM22.8 0L33.2 0L33.2 108L22.8 108ZM42 0L54.9 0L54.9 108L42 108ZM68.9 0L80.3 0L80.3 108L68.9 108ZM85.3 0L93.8 0L93.8 108L85.3 108ZM98.7 0L113.6 0L113.6 108L98.7 108ZM127.8 0L143.3 0L143.3 108L127.8 108ZM158.4 0L174.2 0L174.2 108L158.4 108ZM179.6 0L186.1 0L186.1 108L179.6 108ZM200.8 0L216.5 0L216.5 108L200.8 108ZM220.5 0L234.8 0L234.8 108L220.5 108ZM245.7 0L252.9 0L252.9 108L245.7 108ZM258.6 0L266.1 0L266.1 108L258.6 108ZM272.4 0L287 0L287 108L272.4 108ZM291.8 0L304.4 0L304.4 108L291.8 108ZM312.4 0L324.3 0L324.3 108L312.4 108ZM340.3 0L349.3 0L349.3 108L340.3 108ZM358.7 0L369.9 0L369.9 108L358.7 108ZM380.2 0L385.9 0L385.9 108L380.2 108ZM401 0L412.3 0L412.3 108L401 108ZM427 0L433.3 0L433.3 108L427 108ZM443.5 0L459.3 0L459.3 108L443.5 108ZM466.3 0L469.9 0L469.9 108L466.3 108ZM481.6 0L492 0L492 108L481.6 108ZM498.7 0L508.5 0L508.5 108L498.7 108ZM523.9 0L529.2 0L529.2 108L523.9 108ZM538.3 0L549.1 0L549.1 108L538.3 108ZM563.7 0L577.3 0L577.3 108L563.7 108ZM592.4 0L601.9 0L601.9 108L592.4 108ZM611.9 0L624.3 0L624.3 108L611.9 108ZM632.9 0L639.2 0L639.2 108L632.9 108ZM645.7 0L657.6 0L657.6 108L645.7 108ZM668.3 0L673.3 0L673.3 108L668.3 108ZM685.5 0L689.4 0L689.4 108L685.5 108ZM703.7 0L711.1 0L711.1 108L703.7 108Z"
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-g",
+      "type": "icon",
+      "name": "Handling icon",
+      "icon": "lucide:wine",
+      "x": 804,
+      "y": 1020,
+      "w": 84,
+      "h": 84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-h",
+      "type": "icon",
+      "name": "Handling icon",
+      "icon": "lucide:umbrella",
+      "x": 918,
+      "y": 1020,
+      "w": 84,
+      "h": 84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "lb3-ship-fcommerce-bn-i",
+      "type": "icon",
+      "name": "Handling icon",
+      "icon": "lucide:arrow-up",
+      "x": 1032,
+      "y": 1020,
+      "w": 84,
+      "h": 84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "lb3-ship-fcommerce-bn",
+   "locale": "bn",
+   "tags": [
+    "label",
+    "shipping",
+    "f-commerce",
+    "bangla"
+   ]
+  }
+ }
+}

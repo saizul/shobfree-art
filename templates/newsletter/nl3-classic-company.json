@@ -1,0 +1,941 @@
+{
+ "id": "nl3-classic-company",
+ "title": {
+  "en": "Company newsletter",
+  "bn": "প্রতিষ্ঠানের নিউজলেটার"
+ },
+ "category": "newsletter",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "newsletter",
+  "company",
+  "office"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-mono",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "nl3-classic-company",
+  "name": "Company newsletter",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "nl3-classic-company-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "nl3-classic-company-0",
+      "type": "text",
+      "name": "Masthead",
+      "x": 173.6,
+      "y": 148.8,
+      "w": 2132.8,
+      "h": 215.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Inside Padma"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 210.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-1",
+      "type": "shape",
+      "name": "Masthead rule",
+      "shape": "line",
+      "x": 173.6,
+      "y": 427.8,
+      "w": 2132.8,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "stroke": {
+       "c": "#1c1917",
+       "w": 6.2,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "nl3-classic-company-2",
+      "type": "text",
+      "name": "Issue",
+      "x": 173.6,
+      "y": 461.28,
+      "w": 1066.4,
+      "h": 52.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Staff newsletter · Q1"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-3",
+      "type": "text",
+      "name": "Date",
+      "x": 1240,
+      "y": 461.28,
+      "w": 1066.4,
+      "h": 52.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "March 2027"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.2,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-4",
+      "type": "shape",
+      "name": "Issue rule",
+      "shape": "line",
+      "x": 173.6,
+      "y": 553.54,
+      "w": 2132.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "stroke": {
+       "c": "#1c1917",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "nl3-classic-company-5",
+      "type": "image",
+      "name": "Photo: workspace",
+      "asset": "workspace-06",
+      "x": 173.6,
+      "y": 644.8,
+      "w": 1240,
+      "h": 1140.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 176,
+       "y": 0,
+       "w": 927,
+       "h": 853
+      }
+     },
+     {
+      "id": "nl3-classic-company-6",
+      "type": "text",
+      "name": "Lead tag",
+      "x": 1488,
+      "y": 644.8,
+      "w": 818.4,
+      "h": 52.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Big news"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-7",
+      "type": "text",
+      "name": "Lead headline",
+      "x": 1488,
+      "y": 734.75,
+      "w": 818.4,
+      "h": 465.53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Chattogram Hub Opens Its Doors"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 114.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-8",
+      "type": "text",
+      "name": "Lead text",
+      "x": 1488,
+      "y": 1237.48,
+      "w": 818.4,
+      "h": 344.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Our new 60,000 sq ft sorting hub went live on 1 March. It doubles our capacity in the south-east and brings next-day delivery to Cox’s Bazar and Rangamati for the first time."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 45.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-9",
+      "type": "shape",
+      "name": "Section rule",
+      "shape": "line",
+      "x": 173.6,
+      "y": 1833.22,
+      "w": 2132.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c19174d"
+      },
+      "stroke": {
+       "c": "#1c19174d",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "nl3-classic-company-a",
+      "type": "text",
+      "name": "Story tag",
+      "x": 173.6,
+      "y": 1884.8,
+      "w": 661.33,
+      "h": 49.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Team spotlight"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 39.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-b",
+      "type": "text",
+      "name": "Story headline",
+      "x": 173.6,
+      "y": 1949.31,
+      "w": 661.33,
+      "h": 68.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Meet the night shift"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 67,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-c",
+      "type": "text",
+      "name": "Story text",
+      "x": 173.6,
+      "y": 2037.49,
+      "w": 661.33,
+      "h": 297.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thirty-eight colleagues keep parcels moving between 10 PM and 6 AM. We spent a night with them, with tea."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-d",
+      "type": "text",
+      "name": "Story tag",
+      "x": 909.33,
+      "y": 1884.8,
+      "w": 661.33,
+      "h": 49.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wellbeing"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 39.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-e",
+      "type": "text",
+      "name": "Story headline",
+      "x": 909.33,
+      "y": 1949.31,
+      "w": 661.33,
+      "h": 136.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Your health, our priority"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 67,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-f",
+      "type": "text",
+      "name": "Story text",
+      "x": 909.33,
+      "y": 2105.83,
+      "w": 661.33,
+      "h": 297.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free health check-ups every Thursday this month at all hubs, plus a new counselling helpline for staff and families."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-g",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 870.89,
+      "y": 1884.8,
+      "w": 1.98,
+      "h": 780,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c191740"
+      }
+     },
+     {
+      "id": "nl3-classic-company-h",
+      "type": "shape",
+      "name": "Quote box",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2764,
+      "w": 1397.07,
+      "h": 545.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e14"
+      },
+      "radius": 29.759999999999998
+     },
+     {
+      "id": "nl3-classic-company-i",
+      "type": "shape",
+      "name": "Quote bar",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2764,
+      "w": 19.84,
+      "h": 545.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "nl3-classic-company-j",
+      "type": "shape",
+      "name": "Quote marks",
+      "shape": "path",
+      "x": 248,
+      "y": 2838.4,
+      "w": 173.6,
+      "h": 124,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "d": "M0 90.5a33.5 33.5 0 1 0 67.1 0a33.5 33.5 0 1 0 -67.1 0ZM0 90.5C0 43.4 24 7.4 71.9 0L73.5 14.9C39.9 24.8 27.9 49.6 33.5 83.8ZM93.7 90.5a33.5 33.5 0 1 0 67.1 0a33.5 33.5 0 1 0 -67.1 0ZM93.7 90.5C93.7 43.4 117.7 7.4 165.6 0L167.2 14.9C133.7 24.8 121.7 49.6 127.3 83.8Z"
+     },
+     {
+      "id": "nl3-classic-company-k",
+      "type": "text",
+      "name": "Pull quote",
+      "x": 471.2,
+      "y": 2887.87,
+      "w": 1025.07,
+      "h": 212.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The hub was built by people who believed next-day delivery to the hills was possible."
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 69.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-l",
+      "type": "text",
+      "name": "Quote author",
+      "x": 471.2,
+      "y": 3129.98,
+      "w": 1025.07,
+      "h": 55.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Operations director"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 44.6,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-m",
+      "type": "shape",
+      "name": "Events box",
+      "shape": "rect",
+      "x": 1645.07,
+      "y": 1884.8,
+      "w": 661.33,
+      "h": 1424.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e1a"
+      },
+      "radius": 24.8
+     },
+     {
+      "id": "nl3-classic-company-n",
+      "type": "shape",
+      "name": "Events head",
+      "shape": "rect",
+      "x": 1645.07,
+      "y": 1884.8,
+      "w": 661.33,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "radius": 24.8
+     },
+     {
+      "id": "nl3-classic-company-o",
+      "type": "text",
+      "name": "Events title",
+      "x": 1694.67,
+      "y": 1931.36,
+      "w": 562.13,
+      "h": 55.69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Diary"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 54.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-p",
+      "type": "text",
+      "name": "Event date",
+      "x": 1694.67,
+      "y": 2108,
+      "w": 562.13,
+      "h": 49.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thu 18 Mar"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 39.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-q",
+      "type": "text",
+      "name": "Event",
+      "x": 1694.67,
+      "y": 2165.07,
+      "w": 562.13,
+      "h": 48.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Town hall with the CEO"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-r",
+      "type": "text",
+      "name": "Event place",
+      "x": 1694.67,
+      "y": 2218.07,
+      "w": 562.13,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Head office + online"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-s",
+      "type": "text",
+      "name": "Event date",
+      "x": 1694.67,
+      "y": 2333.98,
+      "w": 562.13,
+      "h": 49.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fri 26 Mar"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 39.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-t",
+      "type": "text",
+      "name": "Event",
+      "x": 1694.67,
+      "y": 2391.05,
+      "w": 562.13,
+      "h": 96.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Independence Day holiday"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-u",
+      "type": "text",
+      "name": "Event place",
+      "x": 1694.67,
+      "y": 2492.09,
+      "w": 562.13,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "All offices closed"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-v",
+      "type": "text",
+      "name": "Event date",
+      "x": 1694.67,
+      "y": 2608,
+      "w": 562.13,
+      "h": 49.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sat 3 Apr"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 39.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-w",
+      "type": "text",
+      "name": "Event",
+      "x": 1694.67,
+      "y": 2665.07,
+      "w": 562.13,
+      "h": 48.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cricket tournament final"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-x",
+      "type": "text",
+      "name": "Event place",
+      "x": 1694.67,
+      "y": 2718.07,
+      "w": 562.13,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tongi ground"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 40.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-company-y",
+      "type": "text",
+      "name": "Footer",
+      "x": 173.6,
+      "y": 3371.6,
+      "w": 2132.8,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Got a story? Write to inside@padma.example"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 39.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "workspace-06": {
+    "id": "workspace-06",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 853,
+    "url": "/templates/assets/workspace-06.webp",
+    "name": "workspace-06"
+   }
+  },
+  "meta": {
+   "templateId": "nl3-classic-company",
+   "locale": "en",
+   "tags": [
+    "newsletter",
+    "company",
+    "office"
+   ]
+  }
+ }
+}

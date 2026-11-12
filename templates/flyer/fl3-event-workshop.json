@@ -1,0 +1,981 @@
+{
+ "id": "fl3-event-workshop",
+ "title": {
+  "en": "Workshop event flyer",
+  "bn": "ওয়ার্কশপ ইভেন্ট ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 1748,
+  "h": 2480,
+  "presetId": "a5"
+ },
+ "tags": [
+  "flyer",
+  "workshop",
+  "event",
+  "tech"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-mono",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl3-event-workshop",
+  "name": "Workshop event flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1748,
+   "h": 2480,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a5"
+  },
+  "pages": [
+   {
+    "id": "fl3-event-workshop-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 170,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0f172a"
+      },
+      {
+       "o": 1,
+       "c": "#1e293b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "fl3-event-workshop-0",
+      "type": "shape",
+      "name": "Rings",
+      "shape": "path",
+      "x": 786.6,
+      "y": -174.8,
+      "w": 1223.6,
+      "h": 1223.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf840"
+      },
+      "d": "M0 611.8a611.8 611.8 0 1 0 1223.6 0a611.8 611.8 0 1 0 -1223.6 0ZM4.4 611.8a607.4 607.4 0 1 1 1214.9 0a607.4 607.4 0 1 1 -1214.9 0ZM87.4 611.8a524.4 524.4 0 1 0 1048.8 0a524.4 524.4 0 1 0 -1048.8 0ZM91.8 611.8a520 520 0 1 1 1040.1 0a520 520 0 1 1 -1040.1 0ZM174.8 611.8a437 437 0 1 0 874 0a437 437 0 1 0 -874 0ZM179.2 611.8a432.6 432.6 0 1 1 865.3 0a432.6 432.6 0 1 1 -865.3 0ZM262.2 611.8a349.6 349.6 0 1 0 699.2 0a349.6 349.6 0 1 0 -699.2 0ZM266.6 611.8a345.2 345.2 0 1 1 690.5 0a345.2 345.2 0 1 1 -690.5 0ZM349.6 611.8a262.2 262.2 0 1 0 524.4 0a262.2 262.2 0 1 0 -524.4 0ZM354 611.8a257.8 257.8 0 1 1 515.7 0a257.8 257.8 0 1 1 -515.7 0ZM437 611.8a174.8 174.8 0 1 0 349.6 0a174.8 174.8 0 1 0 -349.6 0ZM441.4 611.8a170.4 170.4 0 1 1 340.9 0a170.4 170.4 0 1 1 -340.9 0ZM524.4 611.8a87.4 87.4 0 1 0 174.8 0a87.4 87.4 0 1 0 -174.8 0ZM528.8 611.8a83 83 0 1 1 166.1 0a83 83 0 1 1 -166.1 0Z"
+     },
+     {
+      "id": "fl3-event-workshop-1",
+      "type": "shape",
+      "name": "Date tile",
+      "shape": "rect",
+      "x": 122.36,
+      "y": 122.36,
+      "w": 419.52,
+      "h": 489.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 34.96
+     },
+     {
+      "id": "fl3-event-workshop-2",
+      "type": "text",
+      "name": "Day",
+      "x": 122.36,
+      "y": 198.77,
+      "w": 419.52,
+      "h": 231.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 227.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-3",
+      "type": "text",
+      "name": "Month",
+      "x": 139.84,
+      "y": 471.96,
+      "w": 384.56,
+      "h": 61.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "DEC"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 48.9,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-4",
+      "type": "text",
+      "name": "Organiser",
+      "x": 646.76,
+      "y": 139.84,
+      "w": 978.88,
+      "h": 61.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kodelab Academy"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 48.9,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-5",
+      "type": "text",
+      "name": "When and where",
+      "x": 646.76,
+      "y": 332.12,
+      "w": 978.88,
+      "h": 160.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturday, 10 AM – 5 PM\nLevel 4, Software Technology Park, Jashore"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 52.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-r",
+      "type": "text",
+      "name": "Kicker",
+      "x": 122.36,
+      "y": 716.68,
+      "w": 1503.28,
+      "h": 61.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hands-on workshop"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 48.9,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-s",
+      "type": "text",
+      "name": "Headline",
+      "x": 122.36,
+      "y": 812.77,
+      "w": 1503.28,
+      "h": 231.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Build your first web app in a day"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 113.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-t",
+      "type": "text",
+      "name": "Subheading",
+      "x": 122.36,
+      "y": 1079.07,
+      "w": 1503.28,
+      "h": 51,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bring a laptop. Leave with a working app and a certificate."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 34,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-3h",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 132.85,
+      "y": 1218.66,
+      "w": 48.94,
+      "h": 48.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "stroke": {
+       "c": "#38bdf8",
+       "w": 6.992000000000001
+      }
+     },
+     {
+      "id": "fl3-event-workshop-3i",
+      "type": "shape",
+      "name": "Timeline line",
+      "shape": "rect",
+      "x": 154.7,
+      "y": 1263.65,
+      "w": 5.24,
+      "h": 89.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf866"
+      }
+     },
+     {
+      "id": "fl3-event-workshop-3j",
+      "type": "text",
+      "name": "Time",
+      "x": 227.24,
+      "y": 1217.47,
+      "w": 349.6,
+      "h": 39.27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 38.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-3k",
+      "type": "text",
+      "name": "Session",
+      "x": 611.8,
+      "y": 1217.47,
+      "w": 1013.84,
+      "h": 57.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "HTML and CSS basics"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 38.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-3l",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 132.85,
+      "y": 1393.13,
+      "w": 48.94,
+      "h": 48.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "stroke": {
+       "c": "#38bdf8",
+       "w": 6.992000000000001
+      }
+     },
+     {
+      "id": "fl3-event-workshop-3m",
+      "type": "shape",
+      "name": "Timeline line",
+      "shape": "rect",
+      "x": 154.7,
+      "y": 1438.12,
+      "w": 5.24,
+      "h": 89.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf866"
+      }
+     },
+     {
+      "id": "fl3-event-workshop-3n",
+      "type": "text",
+      "name": "Time",
+      "x": 227.24,
+      "y": 1391.94,
+      "w": 349.6,
+      "h": 39.27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11:30"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 38.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-3o",
+      "type": "text",
+      "name": "Session",
+      "x": 611.8,
+      "y": 1391.94,
+      "w": 1013.84,
+      "h": 57.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "JavaScript you actually need"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 38.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-3p",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 132.85,
+      "y": 1567.59,
+      "w": 48.94,
+      "h": 48.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "stroke": {
+       "c": "#38bdf8",
+       "w": 6.992000000000001
+      }
+     },
+     {
+      "id": "fl3-event-workshop-3q",
+      "type": "shape",
+      "name": "Timeline line",
+      "shape": "rect",
+      "x": 154.7,
+      "y": 1612.58,
+      "w": 5.24,
+      "h": 89.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf866"
+      }
+     },
+     {
+      "id": "fl3-event-workshop-3r",
+      "type": "text",
+      "name": "Time",
+      "x": 227.24,
+      "y": 1566.4,
+      "w": 349.6,
+      "h": 39.27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "13:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 38.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-3s",
+      "type": "text",
+      "name": "Session",
+      "x": 611.8,
+      "y": 1566.4,
+      "w": 1013.84,
+      "h": 57.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lunch and networking"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 38.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-3t",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 132.85,
+      "y": 1742.06,
+      "w": 48.94,
+      "h": 48.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "stroke": {
+       "c": "#38bdf8",
+       "w": 6.992000000000001
+      }
+     },
+     {
+      "id": "fl3-event-workshop-3u",
+      "type": "shape",
+      "name": "Timeline line",
+      "shape": "rect",
+      "x": 154.7,
+      "y": 1787.05,
+      "w": 5.24,
+      "h": 89.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf866"
+      }
+     },
+     {
+      "id": "fl3-event-workshop-3v",
+      "type": "text",
+      "name": "Time",
+      "x": 227.24,
+      "y": 1740.87,
+      "w": 349.6,
+      "h": 39.27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 38.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-3w",
+      "type": "text",
+      "name": "Session",
+      "x": 611.8,
+      "y": 1740.87,
+      "w": 1013.84,
+      "h": 57.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Build a to-do app together"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 38.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-3x",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 132.85,
+      "y": 1916.52,
+      "w": 48.94,
+      "h": 48.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "stroke": {
+       "c": "#38bdf8",
+       "w": 6.992000000000001
+      }
+     },
+     {
+      "id": "fl3-event-workshop-3y",
+      "type": "text",
+      "name": "Time",
+      "x": 227.24,
+      "y": 1915.33,
+      "w": 349.6,
+      "h": 39.27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "16:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 38.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-3z",
+      "type": "text",
+      "name": "Session",
+      "x": 611.8,
+      "y": 1915.33,
+      "w": 1013.84,
+      "h": 57.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Deploy and show your work"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 38.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-40",
+      "type": "shape",
+      "name": "Speaker disc",
+      "shape": "ellipse",
+      "x": 122.36,
+      "y": 2025.52,
+      "w": 122.36,
+      "h": 122.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      }
+     },
+     {
+      "id": "fl3-event-workshop-41",
+      "type": "text",
+      "name": "Speaker initials",
+      "x": 122.36,
+      "y": 2065.28,
+      "w": 122.36,
+      "h": 42.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SR"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 42,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-42",
+      "type": "text",
+      "name": "Speaker",
+      "x": 270.94,
+      "y": 2055.2,
+      "w": 290,
+      "h": 63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sabbir Rahman"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-43",
+      "type": "shape",
+      "name": "Speaker disc",
+      "shape": "ellipse",
+      "x": 613.38,
+      "y": 2025.52,
+      "w": 122.36,
+      "h": 122.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      }
+     },
+     {
+      "id": "fl3-event-workshop-44",
+      "type": "text",
+      "name": "Speaker initials",
+      "x": 613.38,
+      "y": 2065.28,
+      "w": 122.36,
+      "h": 42.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "NI"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 42,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-45",
+      "type": "text",
+      "name": "Speaker",
+      "x": 761.96,
+      "y": 2055.2,
+      "w": 230,
+      "h": 63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nadia Islam"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-46",
+      "type": "shape",
+      "name": "Register bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 2217.8,
+      "w": 1748,
+      "h": 262.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "fl3-event-workshop-47",
+      "type": "shape",
+      "name": "QR backing",
+      "shape": "rect",
+      "x": 1415.88,
+      "y": 2235.28,
+      "w": 227.24,
+      "h": 227.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 13.984000000000002
+     },
+     {
+      "id": "fl3-event-workshop-48",
+      "type": "qr",
+      "name": "QR code",
+      "x": 1433.3600000000001,
+      "y": 2252.76,
+      "w": 192.27999999999997,
+      "h": 192.27999999999997,
+      "rot": 0,
+      "opacity": 1,
+      "text": "https://kodelab.example",
+      "fg": "#111111",
+      "bg": "#ffffff",
+      "ecc": "M"
+     },
+     {
+      "id": "fl3-event-workshop-49",
+      "type": "text",
+      "name": "Call to action",
+      "x": 122.36,
+      "y": 2272.25,
+      "w": 1188.64,
+      "h": 67.73,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Register — 40 seats only"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 66.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-workshop-4a",
+      "type": "text",
+      "name": "Contact",
+      "x": 122.36,
+      "y": 2357.46,
+      "w": 1188.64,
+      "h": 68.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "kodelab.example  ·  +880 1700 000000"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 45.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "fl3-event-workshop",
+   "locale": "en",
+   "tags": [
+    "flyer",
+    "workshop",
+    "event",
+    "tech"
+   ]
+  }
+ }
+}

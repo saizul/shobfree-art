@@ -1,0 +1,440 @@
+{
+ "id": "tk-stub-conference",
+ "title": {
+  "en": "Conference pass",
+  "bn": "কনফারেন্স পাস"
+ },
+ "category": "event-ticket",
+ "size": {
+  "w": 2362,
+  "h": 827,
+  "presetId": "ticket"
+ },
+ "tags": [
+  "ticket",
+  "conference",
+  "pass"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "tk-stub-conference",
+  "name": "Conference pass",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2362,
+   "h": 827,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "ticket"
+  },
+  "pages": [
+   {
+    "id": "tk-stub-conference-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#eff6ff"
+    },
+    "objects": [
+     {
+      "id": "tk-stub-conference-0",
+      "type": "shape",
+      "name": "Stub",
+      "shape": "rect",
+      "x": 1747.88,
+      "y": 0,
+      "w": 614.12,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "tk-stub-conference-1",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "line",
+      "x": 1350.92,
+      "y": 409.37,
+      "w": 793.92,
+      "h": 8.27,
+      "rot": 90,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b254580"
+      },
+      "stroke": {
+       "c": "#0b254580",
+       "w": 4.135,
+       "dash": [
+        12.405,
+        10.337499999999999
+       ],
+       "cap": "round"
+      }
+     },
+     {
+      "id": "tk-stub-conference-2",
+      "type": "shape",
+      "name": "Notch top",
+      "shape": "ellipse",
+      "x": 1714.8,
+      "y": -33.08,
+      "w": 66.16,
+      "h": 66.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk-stub-conference-3",
+      "type": "shape",
+      "name": "Notch bottom",
+      "shape": "ellipse",
+      "x": 1714.8,
+      "y": 793.92,
+      "w": 66.16,
+      "h": 66.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk-stub-conference-4",
+      "type": "shape",
+      "name": "Edge",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 24.81,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "d": "M0 0L24.8 0L24.8 827L0 827Z"
+     },
+     {
+      "id": "tk-stub-conference-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 74.43,
+      "y": 122.55,
+      "w": 1599.02,
+      "h": 62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Delegate pass"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 49.6,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-stub-conference-6",
+      "type": "text",
+      "name": "Event name",
+      "x": 74.43,
+      "y": 209.36,
+      "w": 1599.02,
+      "h": 371.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bangla Tech Summit 2026"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 181.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-stub-conference-7",
+      "type": "icon",
+      "name": "Icon 22–23 Oct",
+      "icon": "lucide:calendar",
+      "x": 74.43,
+      "y": 638.72,
+      "w": 57.06,
+      "h": 57.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "tk-stub-conference-8",
+      "type": "text",
+      "name": "Detail",
+      "x": 151.34,
+      "y": 630.06,
+      "w": 240,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "22–23 Oct"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-stub-conference-9",
+      "type": "icon",
+      "name": "Icon 9 AM",
+      "icon": "lucide:clock",
+      "x": 440.96,
+      "y": 638.72,
+      "w": 57.06,
+      "h": 57.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "tk-stub-conference-a",
+      "type": "text",
+      "name": "Detail",
+      "x": 517.87,
+      "y": 630.06,
+      "w": 116,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9 AM"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-stub-conference-b",
+      "type": "icon",
+      "name": "Icon City Convent",
+      "icon": "lucide:map-pin",
+      "x": 683.49,
+      "y": 638.72,
+      "w": 57.06,
+      "h": 57.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "tk-stub-conference-c",
+      "type": "text",
+      "name": "Detail",
+      "x": 760.4,
+      "y": 630.06,
+      "w": 512,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "City Convention Centre"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-stub-conference-d",
+      "type": "text",
+      "name": "Ticket type",
+      "x": 1805.77,
+      "y": 176.69,
+      "w": 498.34,
+      "h": 62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "DELEGATE"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 49.6,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-stub-conference-e",
+      "type": "text",
+      "name": "Price",
+      "x": 1805.77,
+      "y": 271.77,
+      "w": 498.34,
+      "h": 118.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Day 1+2"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 115.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-stub-conference-f",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 1855.6,
+      "y": 422.97,
+      "w": 398.67,
+      "h": 132.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M0 0L4.9 0L4.9 132.3L0 132.3ZM12 0L15.7 0L15.7 132.3L12 132.3ZM23.2 0L25.3 0L25.3 132.3L23.2 132.3ZM28.4 0L36.9 0L36.9 132.3L28.4 132.3ZM42.8 0L47.3 0L47.3 132.3L42.8 132.3ZM51.6 0L57.1 0L57.1 132.3L51.6 132.3ZM60.4 0L64 0L64 132.3L60.4 132.3ZM72.5 0L77.4 0L77.4 132.3L72.5 132.3ZM85.3 0L89.6 0L89.6 132.3L85.3 132.3ZM95.9 0L99.5 0L99.5 132.3L95.9 132.3ZM106.4 0L110.1 0L110.1 132.3L106.4 132.3ZM115.9 0L120.3 0L120.3 132.3L115.9 132.3ZM124 0L131.2 0L131.2 132.3L124 132.3ZM135.5 0L139.3 0L139.3 132.3L135.5 132.3ZM148 0L151.8 0L151.8 132.3L148 132.3ZM154.6 0L161.4 0L161.4 132.3L154.6 132.3ZM163.9 0L167.5 0L167.5 132.3L163.9 132.3ZM170.1 0L177 0L177 132.3L170.1 132.3ZM180.5 0L188.6 0L188.6 132.3L180.5 132.3ZM192.9 0L197.7 0L197.7 132.3L192.9 132.3ZM202.4 0L210.9 0L210.9 132.3L202.4 132.3ZM218.7 0L225.6 0L225.6 132.3L218.7 132.3ZM230.4 0L233.2 0L233.2 132.3L230.4 132.3ZM235.5 0L243.7 0L243.7 132.3L235.5 132.3ZM246.2 0L250.4 0L250.4 132.3L246.2 132.3ZM258.2 0L261.4 0L261.4 132.3L258.2 132.3ZM268.3 0L276.2 0L276.2 132.3L268.3 132.3ZM282.9 0L286.8 0L286.8 132.3L282.9 132.3ZM295.4 0L302.8 0L302.8 132.3L295.4 132.3ZM306.1 0L312.5 0L312.5 132.3L306.1 132.3ZM318.2 0L323.1 0L323.1 132.3L318.2 132.3ZM329.4 0L331.6 0L331.6 132.3L329.4 132.3ZM334.4 0L337.7 0L337.7 132.3L334.4 132.3ZM344.1 0L352.3 0L352.3 132.3L344.1 132.3ZM356.6 0L359.4 0L359.4 132.3L356.6 132.3ZM364.3 0L370.3 0L370.3 132.3L364.3 132.3ZM377.2 0L385.8 0L385.8 132.3L377.2 132.3ZM392.2 0L396 0L396 132.3L392.2 132.3Z"
+     },
+     {
+      "id": "tk-stub-conference-g",
+      "type": "text",
+      "name": "Seat",
+      "x": 1805.77,
+      "y": 588.37,
+      "w": 498.34,
+      "h": 61.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hall A · Row 4"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 41.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "tk-stub-conference",
+   "locale": "en",
+   "tags": [
+    "ticket",
+    "conference",
+    "pass"
+   ]
+  }
+ }
+}

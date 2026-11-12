@@ -1,0 +1,235 @@
+{
+ "id": "bn-cover-cafe",
+ "title": {
+  "en": "Cafe page cover",
+  "bn": "ক্যাফে কভার"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1640,
+  "h": 624,
+  "presetId": "fb-cover"
+ },
+ "tags": [
+  "banner",
+  "cover",
+  "cafe"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn-cover-cafe",
+  "name": "Cafe page cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1640,
+   "h": 624,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-cover"
+  },
+  "pages": [
+   {
+    "id": "bn-cover-cafe-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 100,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#28170d"
+      },
+      {
+       "o": 1,
+       "c": "#622c14"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bn-cover-cafe-0",
+      "type": "image",
+      "name": "Photo: coffee",
+      "asset": "coffee-08",
+      "x": 0,
+      "y": 0,
+      "w": 1640,
+      "h": 624,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 230,
+       "w": 1600,
+       "h": 609
+      }
+     },
+     {
+      "id": "bn-cover-cafe-1",
+      "type": "shape",
+      "name": "Photo scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1640,
+      "h": 624,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#28170df2"
+        },
+        {
+         "o": 0.38,
+         "c": "#28170ddb"
+        },
+        {
+         "o": 0.62,
+         "c": "#28170d40"
+        },
+        {
+         "o": 1,
+         "c": "#28170d00"
+        }
+       ]
+      }
+     },
+     {
+      "id": "bn-cover-cafe-2",
+      "type": "shape",
+      "name": "Accent rule",
+      "shape": "rect",
+      "x": 49.92,
+      "y": 49.92,
+      "w": 6.24,
+      "h": 524.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "bn-cover-cafe-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 81.12,
+      "y": 193.24,
+      "w": 820,
+      "h": 41.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Open daily 8 AM – 10 PM"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cc9b85"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn-cover-cafe-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 81.12,
+      "y": 250.09,
+      "w": 820,
+      "h": 111.41,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kettle & Co. Cafe"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 106.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn-cover-cafe-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 81.12,
+      "y": 380.22,
+      "w": 754.4,
+      "h": 50.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Coffee, cakes and a quiet corner to work."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#eeeeee"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "coffee-08": {
+    "id": "coffee-08",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1068,
+    "url": "/templates/assets/coffee-08.webp",
+    "name": "coffee-08"
+   }
+  },
+  "meta": {
+   "templateId": "bn-cover-cafe",
+   "locale": "en",
+   "tags": [
+    "banner",
+    "cover",
+    "cafe"
+   ]
+  }
+ }
+}

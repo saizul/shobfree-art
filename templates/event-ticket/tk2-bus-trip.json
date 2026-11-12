@@ -1,0 +1,620 @@
+{
+ "id": "tk2-bus-trip",
+ "title": {
+  "en": "Bus trip ticket",
+  "bn": "বাস ভ্রমণের টিকিট"
+ },
+ "category": "event-ticket",
+ "size": {
+  "w": 2362,
+  "h": 827,
+  "presetId": "ticket"
+ },
+ "tags": [
+  "ticket",
+  "bus",
+  "trip",
+  "travel"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans",
+  "anek-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "tk2-bus-trip",
+  "name": "Bus trip ticket",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2362,
+   "h": 827,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "ticket"
+  },
+  "pages": [
+   {
+    "id": "tk2-bus-trip-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "tk2-bus-trip-0",
+      "type": "shape",
+      "name": "Header",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2362,
+      "h": 181.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "tk2-bus-trip-1",
+      "type": "icon",
+      "name": "Header icon",
+      "icon": "lucide:bus",
+      "x": 49.62,
+      "y": 41.35,
+      "w": 99.24,
+      "h": 99.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk2-bus-trip-2",
+      "type": "text",
+      "name": "Operator",
+      "x": 173.67,
+      "y": 60.57,
+      "w": 1499.78,
+      "h": 60.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Green Line Tours"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 57.9,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-bus-trip-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 1780.96,
+      "y": 62.47,
+      "w": 547.96,
+      "h": 57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "BOARDING PASS"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 38,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-bus-trip-4",
+      "type": "text",
+      "name": "From code",
+      "x": 49.62,
+      "y": 231.56,
+      "w": 549.55,
+      "h": 198.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "DHK"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 198.5,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-bus-trip-5",
+      "type": "text",
+      "name": "From",
+      "x": 49.62,
+      "y": 438.31,
+      "w": 549.55,
+      "h": 54.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dhaka"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-bus-trip-6",
+      "type": "shape",
+      "name": "Route chevrons",
+      "shape": "path",
+      "x": 615.71,
+      "y": 322.53,
+      "w": 516.47,
+      "h": 24.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b80"
+      },
+      "d": "M0 0L6.6 0L49.7 12.4L6.6 24.8L0 24.8L43 12.4ZM86.1 0L92.7 0L135.7 12.4L92.7 24.8L86.1 24.8L129.1 12.4ZM172.2 0L178.8 0L221.8 12.4L178.8 24.8L172.2 24.8L215.2 12.4ZM258.2 0L264.8 0L307.9 12.4L264.8 24.8L258.2 24.8L301.3 12.4ZM344.3 0L350.9 0L394 12.4L350.9 24.8L344.3 24.8L387.3 12.4ZM430.4 0L437 0L480 12.4L437 24.8L430.4 24.8L473.4 12.4Z"
+     },
+     {
+      "id": "tk2-bus-trip-7",
+      "type": "shape",
+      "name": "Route disc",
+      "shape": "ellipse",
+      "x": 807.78,
+      "y": 268.77,
+      "w": 132.32,
+      "h": 132.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "tk2-bus-trip-8",
+      "type": "icon",
+      "name": "Route icon",
+      "icon": "lucide:bus-front",
+      "x": 832.59,
+      "y": 293.58,
+      "w": 82.7,
+      "h": 82.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk2-bus-trip-9",
+      "type": "text",
+      "name": "To code",
+      "x": 1148.71,
+      "y": 231.56,
+      "w": 549.55,
+      "h": 198.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "CXB"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 198.5,
+      "weight": 800,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-bus-trip-a",
+      "type": "text",
+      "name": "To",
+      "x": 1148.71,
+      "y": 438.31,
+      "w": 549.55,
+      "h": 54.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cox’s Bazar"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-bus-trip-b",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "line",
+      "x": 49.62,
+      "y": 626.87,
+      "w": 1648.64,
+      "h": 3.31,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c33"
+      },
+      "stroke": {
+       "c": "#3b0d0c33",
+       "w": 1.654,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "tk2-bus-trip-c",
+      "type": "text",
+      "name": "Field label",
+      "x": 49.62,
+      "y": 653.33,
+      "w": 387.35,
+      "h": 47.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Passenger"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-bus-trip-d",
+      "type": "text",
+      "name": "Field value",
+      "x": 49.62,
+      "y": 702.95,
+      "w": 387.35,
+      "h": 52.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nafisa Rahman"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 49.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-bus-trip-e",
+      "type": "text",
+      "name": "Field label",
+      "x": 461.78,
+      "y": 653.33,
+      "w": 387.35,
+      "h": 47.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Coach"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-bus-trip-f",
+      "type": "text",
+      "name": "Field value",
+      "x": 461.78,
+      "y": 702.95,
+      "w": 387.35,
+      "h": 52.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B-12"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 49.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-bus-trip-g",
+      "type": "text",
+      "name": "Field label",
+      "x": 873.94,
+      "y": 653.33,
+      "w": 387.35,
+      "h": 47.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Seat"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-bus-trip-h",
+      "type": "text",
+      "name": "Field value",
+      "x": 873.94,
+      "y": 702.95,
+      "w": 387.35,
+      "h": 52.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "C3"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 49.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-bus-trip-i",
+      "type": "text",
+      "name": "Field label",
+      "x": 1286.1,
+      "y": 653.33,
+      "w": 387.35,
+      "h": 47.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fare"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-bus-trip-j",
+      "type": "text",
+      "name": "Field value",
+      "x": 1286.1,
+      "y": 702.95,
+      "w": 387.35,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳2,500"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 49.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-bus-trip-k",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "line",
+      "x": 1450.16,
+      "y": 499.51,
+      "w": 595.44,
+      "h": 9.92,
+      "rot": 90,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c66"
+      },
+      "stroke": {
+       "c": "#3b0d0c66",
+       "w": 4.962,
+       "dash": [
+        14.886,
+        12.405
+       ],
+       "cap": "round"
+      }
+     },
+     {
+      "id": "tk2-bus-trip-l",
+      "type": "qr",
+      "name": "QR code",
+      "x": 1914.35,
+      "y": 239.82999999999998,
+      "w": 281.18,
+      "h": 281.18,
+      "rot": 0,
+      "opacity": 1,
+      "text": "PASS-0001",
+      "fg": "#3b0d0c",
+      "bg": "#ffffff",
+      "ecc": "M"
+     },
+     {
+      "id": "tk2-bus-trip-m",
+      "type": "text",
+      "name": "Stub date",
+      "x": 1780.96,
+      "y": 545.82,
+      "w": 547.96,
+      "h": 36.44,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thu 18 Dec · 10:30 PM"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "tk2-bus-trip",
+   "locale": "en",
+   "tags": [
+    "ticket",
+    "bus",
+    "trip",
+    "travel"
+   ]
+  }
+ }
+}

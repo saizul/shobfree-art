@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <title>@art/engine playground</title>
+    <style>
+      html, body { margin: 0; height: 100%; font: 14px/1.4 system-ui, sans-serif; color: #111827; background: #fff; }
+      body { display: flex; flex-direction: column; }
+      #bar { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; padding: 8px; border-bottom: 1px solid #e5e7eb; }
+      #bar button, #bar select { height: 32px; padding: 0 10px; border: 1px solid #e5e7eb; border-radius: 8px; background: #fff; cursor: pointer; font: inherit; }
+      #bar button:hover { background: #f5f3ff; border-color: #c4b5fd; }
+      #bar .info { margin-left: auto; color: #6b7280; font-variant-numeric: tabular-nums; }
+      #stage { flex: 1; min-height: 0; background: #eef0f4; position: relative; }
+      #ta { position: absolute; z-index: 5; margin: 0; padding: 0; border: 0; outline: none; resize: none; overflow: hidden;
+        background: transparent; color: transparent; caret-color: transparent; transform-origin: 0 0; display: none; white-space: pre-wrap; }
+      #ref { position: fixed; left: -10000px; top: 0; }
+    </style>
+  </head>
+  <body>
+    <div id="bar">
+      <select id="docSel" aria-label="Document">
+        <option value="sample">Sample (Eid)</option>
+        <option value="features">All features</option>
+        <option value="bangla">Bangla conjuncts</option>
+        <option value="perf">500 objects</option>
+        <option value="polish">Polish (crop, groups, spacing)</option>
+      </select>
+      <button id="undo">Undo</button>
+      <button id="redo">Redo</button>
+      <button id="fit">Fit</button>
+      <button id="addText">+ Text</button>
+      <button id="addRect">+ Shape</button>
+      <button id="group">Group</button>
+      <button id="ungroup">Ungroup</button>
+      <button id="dup">Duplicate</button>
+      <button id="del">Delete</button>
+      <button id="png">Render PNG</button>
+      <span class="info" id="info"></span>
+    </div>
+    <div id="stage"></div>
+    <textarea id="ta" spellcheck="false" aria-label="Edit text"></textarea>
+    <div id="ref"></div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

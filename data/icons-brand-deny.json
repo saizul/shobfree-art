@@ -1,0 +1,26 @@
+{
+  "$comment": "Brand / logo exclusion for the icon pipeline (no brand logos may ship). An icon is dropped when: its set category is in 'categories', its name starts with a 'prefixes' entry, its '-'-separated name tokens contain a 'tokens' entry (entries with '-' match a contiguous run of tokens), or its full ref is in 'refs'. 'allow' refs override token matches. Ambiguous words (zoom, office, python, steam, visa, medium, ...) are NOT tokens; their brand icons are listed in 'refs' instead.",
+  "categories": ["Brand / Logo", "Logos", "Brand", "Brands", "Social Media"],
+  "prefixes": ["brand-", "logo-"],
+  "tokens": [
+    "logo", "claude", "nvidia", "amd", "opencollective", "perplexity", "sourceforge", "strava", "substack", "peerlist", "asana", "facetime", "shareplay", "mickey", "disney", "marvel", "pokeball", "pokemon", "pacman", "lego", "olympics", "iconoir", "mcp", "apple-music", "apple-imac", "apple-shortcuts", "apple-pay", "apple-watch", "android2", "imac", "macbook", "iphone", "ipad", "airpods", "homepod", "logos", "facebook", "fb", "messenger", "instagram", "whatsapp", "youtube", "twitter", "tiktok", "snapchat", "linkedin", "pinterest", "reddit", "tumblr", "telegram", "discord", "slack", "skype", "viber", "wechat", "weibo", "qq", "line-app", "signal-app", "mastodon", "bluesky", "x-twitter",
+    "google", "gmail", "chrome", "chromecast", "chromium", "android", "gemini", "bard", "firebase", "kotlin", "flutter", "golang",
+    "microsoft", "windows", "xbox", "outlook", "onedrive", "bing", "edge-browser", "azure", "visual-studio", "vscode",
+    "apple-logo", "ios", "macos", "appstore", "app-store", "itunes", "safari", "icloud", "airplay",
+    "amazon", "aws", "alexa", "netflix", "spotify", "soundcloud", "deezer", "twitch", "vimeo", "dailymotion", "playstation", "nintendo", "switch-console",
+    "github", "gitlab", "bitbucket", "npm", "yarn", "docker", "kubernetes", "jira", "trello", "figma", "framer", "sketch-app", "adobe", "photoshop", "illustrator", "dribbble", "behance", "codepen", "codesandbox", "stackoverflow", "stack-overflow", "dev-to", "hashnode", "notion", "evernote", "dropbox", "wordpress", "wix", "shopify", "magento", "drupal", "joomla", "blogger",
+    "paypal", "stripe", "mastercard", "amex", "bitcoin", "btc", "ethereum", "litecoin", "dogecoin", "binance", "bkash", "nagad", "venmo", "alipay", "wepay", "cashapp",
+    "firefox", "vivaldi", "ubuntu", "debian", "fedora", "linux", "tux", "redhat", "centos", "raspberry-pi", "arduino",
+    "react", "angular", "vuejs", "svelte", "nodejs", "deno", "php", "javascript", "typescript", "html5", "css3", "sass", "bootstrap", "tailwind", "jquery", "laravel", "django", "graphql", "mongodb", "mysql", "postgresql", "redis", "nginx", "heroku", "netlify", "vercel", "cloudflare", "digitalocean",
+    "uber", "lyft", "airbnb", "tripadvisor", "yelp", "foursquare", "ebay", "etsy", "aliexpress", "alibaba", "daraz", "pathao", "foodpanda", "starbucks", "mcdonalds", "cocacola", "pepsi", "nike", "adidas", "tesla", "bmw", "audi", "mercedes", "toyota", "honda", "volkswagen", "ferrari", "porsche",
+    "openai", "chatgpt", "anthropic", "huggingface", "kaggle", "unsplash", "pexels", "pixabay", "canva", "patreon", "kickstarter", "gofundme", "producthunt", "hackernews", "ycombinator", "quora", "goodreads", "imdb", "wikipedia", "duolingo", "coursera", "udemy",
+    "creative-commons", "openid", "mailchimp", "hubspot", "salesforce", "zapier", "ifttt", "tinder", "bumble", "vk", "naver", "kakao", "baidu", "yandex", "duckduckgo", "yahoo"
+  ],
+  "refs": [
+    "bi:apple", "bi:windows", "bi:ubuntu", "mdi:apple", "mdi:git", "mdi:language-python", "mdi:language-java", "mdi:language-ruby", "mdi:language-ruby-on-rails", "mdi:language-swift", "mdi:language-rust", "mdi:unity", "mdi:steam", "mdi:blender-software", "mdi:microsoft-office", "mdi:microsoft-teams", "mdi:credit-card-visa",
+    "bi:git", "bi:medium", "bi:meta", "bi:steam", "bi:threads", "bi:threads-fill", "bi:unity", "bi:signal",
+    "iconoir:medium", "iconoir:pocket", "iconoir:pocket-solid", "iconoir:threads", "iconoir:x", "iconoir:finder", "iconoir:git", "iconoir:git-solid", "iconoir:unity",
+    "lucide:pocket", "lucide:rail-symbol", "iconoir:apple-mac", "iconoir:apple-swift", "iconoir:apple-wallet", "iconoir:app-store"
+  ],
+  "allow": ["lucide:apple", "noto:red-apple", "noto:green-apple"]
+}

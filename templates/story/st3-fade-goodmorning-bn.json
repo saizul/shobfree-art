@@ -1,0 +1,206 @@
+{
+ "id": "st3-fade-goodmorning-bn",
+ "title": {
+  "en": "Good morning status",
+  "bn": "শুভ সকাল স্ট্যাটাস"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "whatsapp-status"
+ },
+ "tags": [
+  "good morning",
+  "greeting",
+  "status",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "galada",
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st3-fade-goodmorning-bn",
+  "name": "Good morning status",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "whatsapp-status"
+  },
+  "pages": [
+   {
+    "id": "st3-fade-goodmorning-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b3b2e"
+    },
+    "objects": [
+     {
+      "id": "st3-fade-goodmorning-bn-0",
+      "type": "image",
+      "name": "Photo: nature",
+      "asset": "nature-11",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1382.4,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 331,
+       "y": 0,
+       "w": 938,
+       "h": 1200
+      }
+     },
+     {
+      "id": "st3-fade-goodmorning-bn-1",
+      "type": "shape",
+      "name": "Photo fade",
+      "shape": "rect",
+      "x": 0,
+      "y": 576,
+      "w": 1080,
+      "h": 807.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#0b3b2e00"
+        },
+        {
+         "o": 0.5,
+         "c": "#0b3b2e8c"
+        },
+        {
+         "o": 1,
+         "c": "#0b3b2eeb"
+        }
+       ]
+      }
+     },
+     {
+      "id": "st3-fade-goodmorning-bn-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 1268.93,
+      "w": 907.2,
+      "h": 215.87,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শুভ সকাল"
+       }
+      ],
+      "font": "galada",
+      "size": 159.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-fade-goodmorning-bn-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 86.4,
+      "y": 1505.1,
+      "w": 907.2,
+      "h": 146.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নতুন দিন, নতুন সম্ভাবনা। হাসিমুখে শুরু হোক আজকের দিনটা।"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 48.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-fade-goodmorning-bn-6",
+      "type": "text",
+      "name": "Handle",
+      "x": 86.4,
+      "y": 1728,
+      "w": 907.2,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "রুমানা"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "nature-11": {
+    "id": "nature-11",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/nature-11.webp",
+    "name": "nature-11"
+   }
+  },
+  "meta": {
+   "templateId": "st3-fade-goodmorning-bn",
+   "locale": "bn",
+   "tags": [
+    "good morning",
+    "greeting",
+    "status",
+    "bangla"
+   ]
+  }
+ }
+}

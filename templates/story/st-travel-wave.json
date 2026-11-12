@@ -1,0 +1,273 @@
+{
+ "id": "st-travel-wave",
+ "title": {
+  "en": "Travel story",
+  "bn": "ভ্রমণ স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "travel",
+  "story",
+  "photo"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st-travel-wave",
+  "name": "Travel story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st-travel-wave-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#e6f4f1"
+    },
+    "objects": [
+     {
+      "id": "st-travel-wave-0",
+      "type": "image",
+      "name": "Photo: tea",
+      "asset": "tea-05",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1152,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 190,
+       "y": 0,
+       "w": 900,
+       "h": 960
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st-travel-wave-1",
+      "type": "shape",
+      "name": "Wave",
+      "shape": "path",
+      "x": 0,
+      "y": 960,
+      "w": 1080,
+      "h": 960,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "d": "M0 960L0 59.7C45 59.7 45 64.1 90 64.1C135 64.1 135 49.9 180 49.9C225 49.9 225 25.5 270 25.5C315 25.5 315 5.1 360 5.1C405 5.1 405 0.7 450 0.7C495 0.7 495 14.9 540 14.9C585 14.9 585 39.3 630 39.3C675 39.3 675 59.7 720 59.7C765 59.7 765 64.1 810 64.1C855 64.1 855 49.9 900 49.9C945 49.9 945 25.5 990 25.5C1035 25.5 1035 5.1 1080 5.1L1080 960Z"
+     },
+     {
+      "id": "st-travel-wave-3",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 97.2,
+      "y": 230.4,
+      "w": 411.32,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "radius": 40.5
+     },
+     {
+      "id": "st-travel-wave-2",
+      "type": "text",
+      "name": "Tag",
+      "x": 126.36000000000001,
+      "y": 246.59999999999997,
+      "w": 353,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weekend escape"
+       }
+      ],
+      "font": "lato",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st-travel-wave-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 97.2,
+      "y": 1094.4,
+      "w": 885.6,
+      "h": 256.61,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Two quiet days in Sreemangal"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 118.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st-travel-wave-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 97.2,
+      "y": 1383.41,
+      "w": 885.6,
+      "h": 136.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tea gardens at sunrise, rain on the roof, and the best seven-layer tea."
+       }
+      ],
+      "font": "lato",
+      "size": 45.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st-travel-wave-6",
+      "type": "icon",
+      "name": "Swipe arrow",
+      "icon": "lucide:chevrons-up",
+      "x": 502.2,
+      "y": 1593.6,
+      "w": 75.6,
+      "h": 75.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "st-travel-wave-8",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 321.45,
+      "y": 1680,
+      "w": 437.1,
+      "h": 91.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "radius": 45.885
+     },
+     {
+      "id": "st-travel-wave-7",
+      "type": "text",
+      "name": "Call to action",
+      "x": 354.5,
+      "y": 1698.36,
+      "w": 371,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Read the guide"
+       }
+      ],
+      "font": "lato",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "tea-05": {
+    "id": "tea-05",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/tea-05.webp",
+    "name": "tea-05"
+   }
+  },
+  "meta": {
+   "templateId": "st-travel-wave",
+   "locale": "en",
+   "tags": [
+    "travel",
+    "story",
+    "photo"
+   ]
+  }
+ }
+}

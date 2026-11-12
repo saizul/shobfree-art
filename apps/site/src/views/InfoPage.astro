@@ -1,0 +1,29 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { INFO, type InfoKind } from '../data/info';
+import { editorHref, localePath, type Lang } from '../lib/i18n';
+interface Props { lang: Lang; kind: InfoKind }
+const { lang, kind } = Astro.props;
+const c = INFO[kind][lang];
+---
+<SiteLayout lang={lang} title={c.title} description={c.description} crumbs={[{ name: c.crumb, path: localePath(lang, `/${kind}/`) }]}>
+  <section class="hero">
+    <div class="wrap prose">
+      <h1>{c.h1}</h1>
+      <p class="lead">{c.lead}</p>
+      {c.updated && <p class="muted" style="font-size:.92rem">{c.updated}</p>}
+    </div>
+  </section>
+  {c.sections.map((s) => (
+    <section class="section">
+      <div class="wrap prose">
+        <h2>{s.h}</h2>
+        {s.p?.map((p) => <p>{p}</p>)}
+        {s.list && <ul class="ticks">{s.list.map((li) => <li>{li}</li>)}</ul>}
+      </div>
+    </section>
+  ))}
+  {kind === 'about' && (
+    <section class="section"><div class="wrap"><a class="btn btn-primary btn-lg" href={editorHref(lang)}>{lang === 'bn' ? 'এডিটর খুলুন' : 'Open the editor'}</a></div></section>
+  )}
+</SiteLayout>

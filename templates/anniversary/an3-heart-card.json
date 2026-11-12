@@ -1,0 +1,225 @@
+{
+ "id": "an3-heart-card",
+ "title": {
+  "en": "Anniversary heart card",
+  "bn": "বিবাহবার্ষিকীর কার্ড"
+ },
+ "category": "anniversary",
+ "size": {
+  "w": 1500,
+  "h": 2100,
+  "presetId": "invitation-5x7"
+ },
+ "tags": [
+  "anniversary",
+  "card",
+  "bilingual"
+ ],
+ "locale": "both",
+ "fonts": [
+  "great-vibes",
+  "tiro-bangla",
+  "cormorant-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f3f0ff",
+  "#2e1065",
+  "#6d28d9",
+  "#f0abfc",
+  "#5b21b6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "an3-heart-card",
+  "name": "Anniversary heart card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1500,
+   "h": 2100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "invitation-5x7"
+  },
+  "pages": [
+   {
+    "id": "an3-heart-card-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f3f0ff"
+      },
+      {
+       "o": 1,
+       "c": "#e9e3ff"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "an3-heart-card-0",
+      "type": "shape",
+      "name": "Heart back",
+      "shape": "path",
+      "x": 420,
+      "y": 150,
+      "w": 750,
+      "h": 690,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "d": "M375 690C75 483 -37.5 262.2 60 110.4C150 -13.8 330 13.8 375 138C420 13.8 600 -13.8 690 110.4C787.5 262.2 675 483 375 690Z"
+     },
+     {
+      "id": "an3-heart-card-1",
+      "type": "image",
+      "name": "Photo: flowers",
+      "asset": "flowers-01",
+      "x": 375,
+      "y": 120,
+      "w": 750,
+      "h": 690,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 148,
+       "y": 0,
+       "w": 1304,
+       "h": 1200
+      },
+      "mask": {
+       "d": "M.5 1C.1 .7 -.05 .38 .08 .16C.2 -.02 .44 .02 .5 .2C.56 .02 .8 -.02 .92 .16C1.05 .38 .9 .7 .5 1Z"
+      }
+     },
+     {
+      "id": "an3-heart-card-2",
+      "type": "shape",
+      "name": "Heart outline",
+      "shape": "path",
+      "x": 337.5,
+      "y": 90,
+      "w": 825,
+      "h": 765,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M412.5 765C82.5 535.5 -41.2 290.7 66 122.4C165 -15.3 363 15.3 412.5 153C462 15.3 660 -15.3 759 122.4C866.3 290.7 742.5 535.5 412.5 765Z",
+      "stroke": {
+       "c": "#f0abfc",
+       "w": 6
+      }
+     },
+     {
+      "id": "an3-heart-card-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 120,
+      "y": 1081.22,
+      "w": 1260,
+      "h": 443.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Happy Anniversary"
+       }
+      ],
+      "font": "great-vibes",
+      "size": 201.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an3-heart-card-4",
+      "type": "text",
+      "name": "Headline 2",
+      "x": 120,
+      "y": 1555.18,
+      "w": 1260,
+      "h": 115.29,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শুভ বিবাহবার্ষিকী"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 85.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an3-heart-card-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 120,
+      "y": 1709.47,
+      "w": 1260,
+      "h": 89.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Still choosing you, every single day."
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 63.8,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "flowers-01": {
+    "id": "flowers-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/flowers-01.webp",
+    "name": "flowers-01"
+   }
+  },
+  "meta": {
+   "templateId": "an3-heart-card",
+   "locale": "en",
+   "tags": [
+    "anniversary",
+    "card",
+    "bilingual"
+   ]
+  }
+ }
+}

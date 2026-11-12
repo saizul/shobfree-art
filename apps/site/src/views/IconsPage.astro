@@ -1,0 +1,87 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { iconCredits, iconsIndex } from '../lib/data';
+import { editorHref, localePath, num, type Lang } from '../lib/i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const idx = iconsIndex();
+const credits = iconCredits() ?? [];
+const total = idx?.total ?? credits.reduce((a, s) => a + s.count, 0);
+const fmt = (n: number) => num(lang, n.toLocaleString('en-US'));
+const c = {
+  en: {
+    title: 'Free Icons for Your Designs — Open Licence | ShobFree Art',
+    description: `${total ? 'Thousands of' : 'A growing library of'} free, open-licence icons (MIT, ISC, Apache) for posters, posts and cards. Recolour and resize in the editor. No brand logos.`,
+    h1: 'Free icon library for your designs',
+    lead: total
+      ? `${fmt(total)} icons from ${credits.length} open-licence sets, searchable in English and Bangla inside the editor.`
+      : 'A large library of open-licence icons is being prepared. Inside the editor you will search, recolour and resize them like any other shape.',
+    how: [
+      'Icons load in small groups only when you open a category or search, so the editor stays light.',
+      'Each icon is a vector: it stays sharp at any size and can take any colour or gradient.',
+      'Only sets under MIT, ISC, Apache-2.0 or CC0 licences are included. Brand and company logos are deliberately left out.',
+      'Exported SVG files include the icons you used, so they keep working outside ShobFree Art.',
+    ],
+    setsH: 'Icon sets and licences', set: 'Set', count: 'Icons', license: 'Licence', author: 'Author',
+    catsH: 'Categories',
+    use: 'Can I use them commercially? Yes — the licences allow it. Credits are listed on the licences page.',
+    cta: 'Browse icons in the editor', lic: 'Full licences and credits',
+  },
+  bn: {
+    title: 'ডিজাইনের জন্য ফ্রি আইকন — ওপেন লাইসেন্স | ShobFree Art',
+    description: `পোস্টার, পোস্ট আর কার্ডে ব্যবহারের জন্য ${total ? 'হাজারো' : 'ক্রমশ বাড়তে থাকা'} ফ্রি, ওপেন-লাইসেন্স আইকন (MIT, ISC, Apache)। এডিটরে রং ও মাপ বদলান। কোনো ব্র্যান্ড লোগো নেই।`,
+    h1: 'আপনার ডিজাইনের জন্য ফ্রি আইকন লাইব্রেরি',
+    lead: total
+      ? `${credits.length > 0 ? num('bn', credits.length) + 'টি' : ''} ওপেন-লাইসেন্স সেট থেকে ${fmt(total)}টি আইকন, এডিটরের ভেতরে বাংলা ও ইংরেজিতে খোঁজা যায়।`
+      : 'ওপেন-লাইসেন্স আইকনের একটা বড় লাইব্রেরি তৈরি হচ্ছে। এডিটরের ভেতরে অন্য যেকোনো আকৃতির মতোই এগুলো খুঁজে, রং ও মাপ বদলাতে পারবেন।',
+    how: [
+      'কোনো ক্যাটাগরি খুললে বা খুঁজলে তবেই আইকন ছোট ছোট দলে লোড হয়, তাই এডিটর হালকা থাকে।',
+      'প্রতিটা আইকন ভেক্টর: যেকোনো মাপে ঝকঝকে থাকে, যেকোনো রং বা গ্রেডিয়েন্ট নিতে পারে।',
+      'শুধু MIT, ISC, Apache-2.0 বা CC0 লাইসেন্সের সেট রাখা হয়েছে। ব্র্যান্ড ও কোম্পানির লোগো ইচ্ছা করেই বাদ দেওয়া হয়েছে।',
+      'এক্সপোর্ট করা SVG ফাইলে ব্যবহৃত আইকনগুলো থাকে, তাই ShobFree Art-এর বাইরেও কাজ করে।',
+    ],
+    setsH: 'আইকন সেট ও লাইসেন্স', set: 'সেট', count: 'আইকন', license: 'লাইসেন্স', author: 'নির্মাতা',
+    catsH: 'ক্যাটাগরি',
+    use: 'বাণিজ্যিকভাবে ব্যবহার করা যাবে? হ্যাঁ — লাইসেন্সগুলো অনুমতি দেয়। কৃতজ্ঞতা লাইসেন্স পেজে দেওয়া আছে।',
+    cta: 'এডিটরে আইকন দেখুন', lic: 'সম্পূর্ণ লাইসেন্স ও কৃতজ্ঞতা',
+  },
+}[lang];
+---
+<SiteLayout lang={lang} title={c.title} description={c.description} crumbs={[{ name: lang === 'bn' ? 'আইকন' : 'Icons', path: localePath(lang, '/icons/') }]}>
+  <section class="hero">
+    <div class="wrap">
+      <h1>{c.h1}</h1>
+      <p class="lead">{c.lead}</p>
+      <div class="ctas"><a class="btn btn-primary btn-lg" href={editorHref(lang, { panel: 'icons' })}>{c.cta}</a></div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap prose">
+      <ul class="ticks">{c.how.map((s) => <li>{s}</li>)}</ul>
+      <p style="margin-top:1em">{c.use}</p>
+    </div>
+  </section>
+  {credits.length > 0 && (
+    <section class="section" aria-labelledby="sets-h">
+      <div class="wrap">
+        <h2 id="sets-h">{c.setsH}</h2>
+        <div class="table-scroll">
+          <table class="sizes">
+            <thead><tr><th scope="col">{c.set}</th><th scope="col">{c.count}</th><th scope="col">{c.license}</th><th scope="col">{c.author}</th></tr></thead>
+            <tbody>{credits.map((s) => <tr><td>{s.name}</td><td>{fmt(s.count)}</td><td>{s.license}</td><td>{s.author}</td></tr>)}</tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  )}
+  {idx && idx.categories.length > 0 && (
+    <section class="section" aria-labelledby="cats-h">
+      <div class="wrap">
+        <h2 id="cats-h">{c.catsH}</h2>
+        <ul class="badges">{idx.categories.map((k) => <li>{k.name[lang]} · {fmt(k.count)}</li>)}</ul>
+      </div>
+    </section>
+  )}
+  <section class="section"><div class="wrap"><a href={localePath(lang, '/licenses/')}>{c.lic} →</a></div></section>
+</SiteLayout>

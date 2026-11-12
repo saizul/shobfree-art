@@ -1,0 +1,828 @@
+{
+ "id": "sa3-grid-cafe",
+ "title": {
+  "en": "Bakery deals grid post",
+  "bn": "বেকারির অফার গ্রিড পোস্ট"
+ },
+ "category": "sale",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "sale",
+  "bakery",
+  "cafe",
+  "food"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display",
+  "noto-serif-bengali",
+  "noto-sans-bengali"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "sa3-grid-cafe",
+  "name": "Bakery deals grid post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "sa3-grid-cafe-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f4e9dc"
+      },
+      {
+       "o": 1,
+       "c": "#ecdcc8"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "sa3-grid-cafe-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 54,
+      "y": 80.42,
+      "w": 734.4,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "After 7 PM"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-cafe-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 54,
+      "y": 136.52,
+      "w": 686.88,
+      "h": 74.66,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Evening bakery deals"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 71.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-cafe-4",
+      "type": "shape",
+      "name": "Offer badge",
+      "shape": "path",
+      "x": 776.52,
+      "y": 42.12,
+      "w": 261.36,
+      "h": 261.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "d": "M130.7 0L144.2 19.1L162 3.8L170.5 25.6L191.4 15L194.5 38.2L217.3 32.9L214.8 56.2L238.2 56.4L230.2 78.5L252.9 84.3L239.8 103.8L260.4 114.9L243.1 130.7L260.4 146.4L239.8 157.6L252.9 177L230.2 182.9L238.2 204.9L214.8 205.2L217.3 228.5L194.5 223.2L191.4 246.4L170.5 235.8L162 257.6L144.2 242.2L130.7 261.4L117.1 242.2L99.4 257.6L90.8 235.8L69.9 246.4L66.8 223.2L44 228.5L46.6 205.2L23.1 204.9L31.2 182.9L8.5 177L21.6 157.6L1 146.4L18.3 130.7L1 114.9L21.6 103.8L8.5 84.3L31.2 78.5L23.1 56.4L46.6 56.2L44 32.9L66.8 38.2L69.9 15L90.8 25.6L99.4 3.8L117.1 19.1Z"
+     },
+     {
+      "id": "sa3-grid-cafe-5",
+      "type": "text",
+      "name": "Offer",
+      "x": 812.16,
+      "y": 116.37,
+      "w": 190.08,
+      "h": 112.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Half price"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 59.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.95,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-cafe-6",
+      "type": "shape",
+      "name": "Tile",
+      "shape": "rect",
+      "x": 54,
+      "y": 334.8,
+      "w": 469.8,
+      "h": 291.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 27,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 4.32,
+       "blur": 15.12
+      }
+     },
+     {
+      "id": "sa3-grid-cafe-7",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 351,
+      "w": 437.4,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6d2bb"
+      },
+      "radius": 19.44
+     },
+     {
+      "id": "sa3-grid-cafe-8",
+      "type": "image",
+      "name": "Photo: bakery",
+      "asset": "bakery-06",
+      "x": 70.2,
+      "y": 351,
+      "w": 437.4,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 217,
+       "w": 1600,
+       "h": 632
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "sa3-grid-cafe-9",
+      "type": "text",
+      "name": "Product",
+      "x": 81,
+      "y": 535.68,
+      "w": 258.39,
+      "h": 31.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Butter croissant"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-cafe-a",
+      "type": "text",
+      "name": "Price",
+      "x": 312.39,
+      "y": 529.2,
+      "w": 184.41,
+      "h": 50.57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳90"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 38.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-cafe-b",
+      "type": "text",
+      "name": "Old price",
+      "x": 312.39,
+      "y": 581.93,
+      "w": 184.41,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳180"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 24.8,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true,
+      "strike": true
+     },
+     {
+      "id": "sa3-grid-cafe-c",
+      "type": "shape",
+      "name": "Tile",
+      "shape": "rect",
+      "x": 556.2,
+      "y": 334.8,
+      "w": 469.8,
+      "h": 291.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 27,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 4.32,
+       "blur": 15.12
+      }
+     },
+     {
+      "id": "sa3-grid-cafe-d",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 572.4,
+      "y": 351,
+      "w": 437.4,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6d2bb"
+      },
+      "radius": 19.44
+     },
+     {
+      "id": "sa3-grid-cafe-e",
+      "type": "image",
+      "name": "Photo: bakery",
+      "asset": "bakery-11",
+      "x": 572.4,
+      "y": 351,
+      "w": 437.4,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 590,
+       "w": 1064,
+       "h": 420
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "sa3-grid-cafe-f",
+      "type": "text",
+      "name": "Product",
+      "x": 583.2,
+      "y": 535.68,
+      "w": 258.39,
+      "h": 31.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Banana bread slice"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-cafe-g",
+      "type": "text",
+      "name": "Price",
+      "x": 814.59,
+      "y": 529.2,
+      "w": 184.41,
+      "h": 50.57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳70"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 38.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-cafe-h",
+      "type": "text",
+      "name": "Old price",
+      "x": 814.59,
+      "y": 581.93,
+      "w": 184.41,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳140"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 24.8,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true,
+      "strike": true
+     },
+     {
+      "id": "sa3-grid-cafe-i",
+      "type": "shape",
+      "name": "Tile",
+      "shape": "rect",
+      "x": 54,
+      "y": 658.8,
+      "w": 469.8,
+      "h": 291.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 27,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 4.32,
+       "blur": 15.12
+      }
+     },
+     {
+      "id": "sa3-grid-cafe-j",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 675,
+      "w": 437.4,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6d2bb"
+      },
+      "radius": 19.44
+     },
+     {
+      "id": "sa3-grid-cafe-k",
+      "type": "image",
+      "name": "Photo: bakery",
+      "asset": "bakery-12",
+      "x": 70.2,
+      "y": 675,
+      "w": 437.4,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 217,
+       "w": 1600,
+       "h": 632
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "sa3-grid-cafe-l",
+      "type": "text",
+      "name": "Product",
+      "x": 81,
+      "y": 859.68,
+      "w": 258.39,
+      "h": 31.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cinnamon roll"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-cafe-m",
+      "type": "text",
+      "name": "Price",
+      "x": 312.39,
+      "y": 853.2,
+      "w": 184.41,
+      "h": 50.57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳110"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 38.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-cafe-n",
+      "type": "text",
+      "name": "Old price",
+      "x": 312.39,
+      "y": 905.93,
+      "w": 184.41,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳220"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 24.8,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true,
+      "strike": true
+     },
+     {
+      "id": "sa3-grid-cafe-o",
+      "type": "shape",
+      "name": "Tile",
+      "shape": "rect",
+      "x": 556.2,
+      "y": 658.8,
+      "w": 469.8,
+      "h": 291.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 27,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 4.32,
+       "blur": 15.12
+      }
+     },
+     {
+      "id": "sa3-grid-cafe-p",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 572.4,
+      "y": 675,
+      "w": 437.4,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6d2bb"
+      },
+      "radius": 19.44
+     },
+     {
+      "id": "sa3-grid-cafe-q",
+      "type": "image",
+      "name": "Photo: bakery",
+      "asset": "bakery-09",
+      "x": 572.4,
+      "y": 675,
+      "w": 437.4,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 217,
+       "w": 1600,
+       "h": 632
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "sa3-grid-cafe-r",
+      "type": "text",
+      "name": "Product",
+      "x": 583.2,
+      "y": 859.68,
+      "w": 258.39,
+      "h": 31.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sourdough loaf"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-cafe-s",
+      "type": "text",
+      "name": "Price",
+      "x": 814.59,
+      "y": 853.2,
+      "w": 184.41,
+      "h": 50.57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳190"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 38.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-cafe-t",
+      "type": "text",
+      "name": "Old price",
+      "x": 814.59,
+      "y": 905.93,
+      "w": 184.41,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳380"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 24.8,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true,
+      "strike": true
+     },
+     {
+      "id": "sa3-grid-cafe-u",
+      "type": "shape",
+      "name": "Deadline bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 982.8,
+      "w": 1080,
+      "h": 97.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      }
+     },
+     {
+      "id": "sa3-grid-cafe-v",
+      "type": "text",
+      "name": "Deadline",
+      "x": 54,
+      "y": 1010.33,
+      "w": 972,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Every day after 7 PM   ·   littleoven.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "bakery-06": {
+    "id": "bakery-06",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/bakery-06.webp",
+    "name": "bakery-06"
+   },
+   "bakery-11": {
+    "id": "bakery-11",
+    "mime": "image/webp",
+    "w": 1064,
+    "h": 1600,
+    "url": "/templates/assets/bakery-11.webp",
+    "name": "bakery-11"
+   },
+   "bakery-12": {
+    "id": "bakery-12",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/bakery-12.webp",
+    "name": "bakery-12"
+   },
+   "bakery-09": {
+    "id": "bakery-09",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/bakery-09.webp",
+    "name": "bakery-09"
+   }
+  },
+  "meta": {
+   "templateId": "sa3-grid-cafe",
+   "locale": "en",
+   "tags": [
+    "sale",
+    "bakery",
+    "cafe",
+    "food"
+   ]
+  }
+ }
+}

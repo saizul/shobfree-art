@@ -1,0 +1,365 @@
+{
+ "id": "bn2-event-fair-bn",
+ "title": {
+  "en": "Book fair banner",
+  "bn": "বইমেলা ব্যানার"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "banner",
+  "event",
+  "books"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "noto-serif-bengali",
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff4e0",
+  "#5c0a0a",
+  "#b4161e",
+  "#f2a900",
+  "#7c2d12"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn2-event-fair-bn",
+  "name": "Book fair banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bn2-event-fair-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 100,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fff4e0"
+      },
+      {
+       "o": 1,
+       "c": "#ffe8bf"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bn2-event-fair-bn-0",
+      "type": "shape",
+      "name": "Mosaic",
+      "shape": "path",
+      "x": 864,
+      "y": 0,
+      "w": 336,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b4161e8c"
+      },
+      "d": "M56 523.3L56 628L0 628ZM112 209.3L112 314L56 314ZM112 314L112 418.7L56 418.7ZM56 523.3L112 523.3L56 628ZM112 104.7L168 104.7L112 209.3ZM112 209.3L168 209.3L112 314ZM168 523.3L168 628L112 628ZM224 209.3L224 314L168 314ZM168 314L224 314L168 418.7ZM224 0L280 0L224 104.7ZM224 418.7L280 418.7L224 523.3ZM280 523.3L280 628L224 628ZM336 0L336 104.7L280 104.7ZM280 104.7L336 104.7L280 209.3ZM280 209.3L336 209.3L280 314ZM336 418.7L336 523.3L280 523.3Z"
+     },
+     {
+      "id": "bn2-event-fair-bn-1",
+      "type": "shape",
+      "name": "Mosaic 2",
+      "shape": "path",
+      "x": 864,
+      "y": 0,
+      "w": 336,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f2a90080"
+      },
+      "d": "M56 104.7L56 209.3L0 209.3ZM168 209.3L224 209.3L168 314ZM224 0L280 0L224 104.7ZM280 314L280 418.7L224 418.7ZM224 523.3L280 523.3L224 628ZM336 104.7L336 209.3L280 209.3ZM280 209.3L336 209.3L280 314ZM280 523.3L336 523.3L280 628Z"
+     },
+     {
+      "id": "bn2-event-fair-bn-2",
+      "type": "shape",
+      "name": "Date block",
+      "shape": "rect",
+      "x": 50.24,
+      "y": 50.24,
+      "w": 163.28,
+      "h": 527.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b4161e"
+      },
+      "radius": 18.84
+     },
+     {
+      "id": "bn2-event-fair-bn-3",
+      "type": "text",
+      "name": "Day",
+      "x": 62.8,
+      "y": 233.54,
+      "w": 138.16,
+      "h": 107.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "১০"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 113.2,
+      "weight": 900,
+      "align": "center",
+      "lineH": 0.95,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-event-fair-bn-4",
+      "type": "text",
+      "name": "Month",
+      "x": 62.8,
+      "y": 347.36,
+      "w": 138.16,
+      "h": 47.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ফেব্রুয়ারি"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 31.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-event-fair-bn-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 251.2,
+      "y": 90.6,
+      "w": 588.8,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "জেলা বইমেলা"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 26.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#b4161e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-event-fair-bn-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 251.2,
+      "y": 142.76,
+      "w": 588.8,
+      "h": 193.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "দশ দিনের বই উৎসব"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 75.4,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5c0a0a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-event-fair-bn-7",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:clock",
+      "x": 251.2,
+      "y": 360.9,
+      "w": 32.97,
+      "h": 32.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b4161e"
+      }
+     },
+     {
+      "id": "bn2-event-fair-bn-8",
+      "type": "text",
+      "name": "List item",
+      "x": 303.95,
+      "y": 360.9,
+      "w": 536.05,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "প্রতিদিন বিকেল ৩টা – রাত ৯টা"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 26.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5c0a0a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-event-fair-bn-9",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:map-pin",
+      "x": 251.2,
+      "y": 409.92,
+      "w": 32.97,
+      "h": 32.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b4161e"
+      }
+     },
+     {
+      "id": "bn2-event-fair-bn-a",
+      "type": "text",
+      "name": "List item",
+      "x": 303.95,
+      "y": 409.92,
+      "w": 536.05,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শিল্পকলা মাঠ, বগুড়া"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 26.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5c0a0a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-event-fair-bn-c",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 251.2,
+      "y": 474.64,
+      "w": 214.22,
+      "h": 62.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5c0a0a"
+      },
+      "radius": 31.384999999999998
+     },
+     {
+      "id": "bn2-event-fair-bn-b",
+      "type": "text",
+      "name": "Call to action",
+      "x": 273.808,
+      "y": 487.2,
+      "w": 169,
+      "h": 37.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সবার জন্য উন্মুক্ত"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 25.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff4e0"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "bn2-event-fair-bn",
+   "locale": "bn",
+   "tags": [
+    "banner",
+    "event",
+    "books"
+   ]
+  }
+ }
+}

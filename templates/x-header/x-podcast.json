@@ -1,0 +1,207 @@
+{
+ "id": "x-podcast",
+ "title": {
+  "en": "Podcast header",
+  "bn": "পডকাস্ট হেডার"
+ },
+ "category": "x-header",
+ "size": {
+  "w": 1500,
+  "h": 500,
+  "presetId": "x-header"
+ },
+ "tags": [
+  "x",
+  "podcast",
+  "audio"
+ ],
+ "locale": "en",
+ "fonts": [
+  "oswald",
+  "source-sans-3"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "x-podcast",
+  "name": "Podcast header",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1500,
+   "h": 500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-header"
+  },
+  "pages": [
+   {
+    "id": "x-podcast-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 100,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0a0f1b"
+      },
+      {
+       "o": 1,
+       "c": "#227195"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "x-podcast-0",
+      "type": "image",
+      "name": "Photo: music",
+      "asset": "music-01",
+      "x": 0,
+      "y": 0,
+      "w": 1500,
+      "h": 500,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 333,
+       "w": 1600,
+       "h": 533
+      }
+     },
+     {
+      "id": "x-podcast-1",
+      "type": "shape",
+      "name": "Photo scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1500,
+      "h": 500,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#0a0f1bf2"
+        },
+        {
+         "o": 0.38,
+         "c": "#0a0f1bdb"
+        },
+        {
+         "o": 0.62,
+         "c": "#0a0f1b40"
+        },
+        {
+         "o": 1,
+         "c": "#0a0f1b00"
+        }
+       ]
+      }
+     },
+     {
+      "id": "x-podcast-2",
+      "type": "shape",
+      "name": "Accent rule",
+      "shape": "rect",
+      "x": 40,
+      "y": 40,
+      "w": 5,
+      "h": 420,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "x-podcast-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 65,
+      "y": 174.41,
+      "w": 750,
+      "h": 98.18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cha Break Podcast"
+       }
+      ],
+      "font": "oswald",
+      "size": 93.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "x-podcast-4",
+      "type": "text",
+      "name": "Subheading",
+      "x": 65,
+      "y": 285.09,
+      "w": 690,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Conversations with makers from Bangladesh."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 27,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#eeeeee"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "music-01": {
+    "id": "music-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/music-01.webp",
+    "name": "music-01"
+   }
+  },
+  "meta": {
+   "templateId": "x-podcast",
+   "locale": "en",
+   "tags": [
+    "x",
+    "podcast",
+    "audio"
+   ]
+  }
+ }
+}

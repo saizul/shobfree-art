@@ -1,0 +1,526 @@
+{
+ "id": "fl-tailor-bn",
+ "title": {
+  "en": "Tailoring flyer",
+  "bn": "দর্জির দোকানের ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 1748,
+  "h": 2480,
+  "presetId": "a5"
+ },
+ "tags": [
+  "flyer",
+  "tailor",
+  "fashion"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri",
+  "baloo-da-2"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl-tailor-bn",
+  "name": "Tailoring flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1748,
+   "h": 2480,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a5"
+  },
+  "pages": [
+   {
+    "id": "fl-tailor-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fbf5f3"
+    },
+    "objects": [
+     {
+      "id": "fl-tailor-bn-0",
+      "type": "shape",
+      "name": "Header",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1748,
+      "h": 744,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 150,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#9e4f5c"
+        },
+        {
+         "o": 1,
+         "c": "#773b45"
+        }
+       ]
+      }
+     },
+     {
+      "id": "fl-tailor-bn-1",
+      "type": "shape",
+      "name": "Wave",
+      "shape": "path",
+      "x": 0,
+      "y": 674.08,
+      "w": 1748,
+      "h": 139.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf5f3"
+      },
+      "d": "M0 139.8L0 26.2C54.6 26.2 54.6 44.8 109.3 44.8C163.9 44.8 163.9 52.4 218.5 52.4C273.1 52.4 273.1 44.8 327.8 44.8C382.4 44.8 382.4 26.2 437 26.2C491.6 26.2 491.6 7.7 546.3 7.7C600.9 7.7 600.9 0 655.5 0C710.1 0 710.1 7.7 764.8 7.7C819.4 7.7 819.4 26.2 874 26.2C928.6 26.2 928.6 44.8 983.3 44.8C1037.9 44.8 1037.9 52.4 1092.5 52.4C1147.1 52.4 1147.1 44.8 1201.8 44.8C1256.4 44.8 1256.4 26.2 1311 26.2C1365.6 26.2 1365.6 7.7 1420.3 7.7C1474.9 7.7 1474.9 0 1529.5 0C1584.1 0 1584.1 7.7 1638.8 7.7C1693.4 7.7 1693.4 26.2 1748 26.2L1748 139.8Z"
+     },
+     {
+      "id": "fl-tailor-bn-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 122.36,
+      "y": 236.35,
+      "w": 1503.28,
+      "h": 78.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নিখুঁত মাপে"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 52.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-tailor-bn-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 122.36,
+      "y": 349.91,
+      "w": 1048.8,
+      "h": 180.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সেলাই ঘর"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 157.3,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-tailor-bn-4",
+      "type": "shape",
+      "name": "Photo ring",
+      "shape": "ellipse",
+      "x": 1010.34,
+      "y": 351.46,
+      "w": 636.27,
+      "h": 636.27,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf5f3"
+      }
+     },
+     {
+      "id": "fl-tailor-bn-5",
+      "type": "image",
+      "name": "Photo: fashion",
+      "asset": "fashion-01",
+      "x": 1031.32,
+      "y": 372.44,
+      "w": 594.32,
+      "h": 594.32,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 115,
+       "y": 0,
+       "w": 1051,
+       "h": 1051
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "fl-tailor-bn-6",
+      "type": "text",
+      "name": "Intro",
+      "x": 122.36,
+      "y": 942.4,
+      "w": 961.4,
+      "h": 78.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ঈদের অর্ডার নেওয়া চলছে, ৭ দিনে ডেলিভারি।"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-tailor-bn-7",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:scissors",
+      "x": 122.36,
+      "y": 1140.8,
+      "w": 65.55,
+      "h": 65.55,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "fl-tailor-bn-8",
+      "type": "text",
+      "name": "List item",
+      "x": 227.24,
+      "y": 1140.8,
+      "w": 611.8,
+      "h": 78.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ব্লাউজ ও কামিজ"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-tailor-bn-9",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:shirt",
+      "x": 122.36,
+      "y": 1263.1,
+      "w": 65.55,
+      "h": 65.55,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "fl-tailor-bn-a",
+      "type": "text",
+      "name": "List item",
+      "x": 227.24,
+      "y": 1263.1,
+      "w": 611.8,
+      "h": 78.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "পাঞ্জাবি"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-tailor-bn-b",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:baby",
+      "x": 908.96,
+      "y": 1140.8,
+      "w": 65.55,
+      "h": 65.55,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "fl-tailor-bn-c",
+      "type": "text",
+      "name": "List item",
+      "x": 1013.84,
+      "y": 1140.8,
+      "w": 611.8,
+      "h": 78.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বাচ্চাদের পোশাক"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-tailor-bn-d",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:wrench",
+      "x": 908.96,
+      "y": 1263.1,
+      "w": 65.55,
+      "h": 65.55,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "fl-tailor-bn-e",
+      "type": "text",
+      "name": "List item",
+      "x": 1013.84,
+      "y": 1263.1,
+      "w": 611.8,
+      "h": 78.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "অল্টারেশন"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-tailor-bn-f",
+      "type": "shape",
+      "name": "Contact panel",
+      "shape": "rect",
+      "x": 73.42,
+      "y": 2095.44,
+      "w": 1601.17,
+      "h": 297.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 34.96
+     },
+     {
+      "id": "fl-tailor-bn-g",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:phone",
+      "x": 157.32,
+      "y": 2130.4,
+      "w": 54.63,
+      "h": 54.63,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "fl-tailor-bn-h",
+      "type": "text",
+      "name": "List item",
+      "x": 244.72,
+      "y": 2130.4,
+      "w": 1066.28,
+      "h": 65.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "০১৬০০-০০০০০০"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 43.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-tailor-bn-i",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:map-pin",
+      "x": 157.32,
+      "y": 2220.42,
+      "w": 54.63,
+      "h": 54.63,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "fl-tailor-bn-j",
+      "type": "text",
+      "name": "List item",
+      "x": 244.72,
+      "y": 2220.422,
+      "w": 1066.28,
+      "h": 65.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নিউ মার্কেট, ঢাকা"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 43.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-tailor-bn-k",
+      "type": "qr",
+      "name": "QR code",
+      "x": 1363.44,
+      "y": 2121.66,
+      "w": 244.72,
+      "h": 244.72,
+      "rot": 0,
+      "opacity": 1,
+      "text": "https://example.com",
+      "fg": "#4a2c2a",
+      "bg": "transparent",
+      "ecc": "M"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fashion-01": {
+    "id": "fashion-01",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1051,
+    "url": "/templates/assets/fashion-01.webp",
+    "name": "fashion-01"
+   }
+  },
+  "meta": {
+   "templateId": "fl-tailor-bn",
+   "locale": "bn",
+   "tags": [
+    "flyer",
+    "tailor",
+    "fashion"
+   ]
+  }
+ }
+}

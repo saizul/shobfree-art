@@ -1,0 +1,228 @@
+{
+ "id": "qu3-frame-story",
+ "title": {
+  "en": "Framed quote story",
+  "bn": "ফ্রেমে উক্তির স্টোরি"
+ },
+ "category": "quote",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "quote",
+  "story",
+  "self care",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "qu3-frame-story",
+  "name": "Framed quote story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "qu3-frame-story-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#c4401b"
+    },
+    "objects": [
+     {
+      "id": "qu3-frame-story-0",
+      "type": "shape",
+      "name": "Inner panel",
+      "shape": "rect",
+      "x": 48.6,
+      "y": 48.6,
+      "w": 982.8,
+      "h": 1822.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff1ec"
+      }
+     },
+     {
+      "id": "qu3-frame-story-1",
+      "type": "shape",
+      "name": "Ghost quote",
+      "shape": "path",
+      "x": 642.6,
+      "y": 91.8,
+      "w": 345.6,
+      "h": 302.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b1f"
+      },
+      "d": "M0 235.6a66.8 66.8 0 1 0 133.5 0a66.8 66.8 0 1 0 -133.5 0ZM0 235.6C0 105.8 47.7 18.1 143.1 0L146.3 36.3C79.5 60.5 55.6 121 66.8 222.3ZM186.6 235.6a66.8 66.8 0 1 0 133.5 0a66.8 66.8 0 1 0 -133.5 0ZM186.6 235.6C186.6 105.8 234.3 18.1 329.7 0L332.9 36.3C266.1 60.5 242.3 121 253.4 222.3Z"
+     },
+     {
+      "id": "qu3-frame-story-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 189,
+      "y": 574.68,
+      "w": 745.2,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Reminder"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 29.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "qu3-frame-story-3",
+      "type": "text",
+      "name": "Quote",
+      "x": 189,
+      "y": 645.48,
+      "w": 745.2,
+      "h": 629.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rest is part of the work, not a reward for finishing it."
+       }
+      ],
+      "font": "poppins",
+      "size": 116.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "qu3-frame-story-4",
+      "type": "text",
+      "name": "Author",
+      "x": 189,
+      "y": 1318.32,
+      "w": 745.2,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "— Notes to self"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "qu3-frame-story-5",
+      "type": "shape",
+      "name": "Quote rule",
+      "shape": "rect",
+      "x": 145.8,
+      "y": 574.68,
+      "w": 11.88,
+      "h": 792.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "qu3-frame-story-6",
+      "type": "text",
+      "name": "Handle",
+      "x": 540,
+      "y": 1795.8,
+      "w": 437.4,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@softdays"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "qu3-frame-story",
+   "locale": "en",
+   "tags": [
+    "quote",
+    "story",
+    "self care",
+    "english"
+   ]
+  }
+ }
+}

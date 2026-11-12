@@ -1,0 +1,1443 @@
+{
+ "id": "mn3-leaders-bistro",
+ "title": {
+  "en": "Bistro dinner menu",
+  "bn": "বিস্ট্রো ডিনার মেনু"
+ },
+ "category": "menu",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "menu",
+  "restaurant",
+  "bistro",
+  "dinner"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display",
+  "noto-serif-bengali"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "mn3-leaders-bistro",
+  "name": "Bistro dinner menu",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "mn3-leaders-bistro-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fffdf7"
+    },
+    "objects": [
+     {
+      "id": "mn3-leaders-bistro-0",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 877,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe4cc"
+      }
+     },
+     {
+      "id": "mn3-leaders-bistro-1",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-10",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 877,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 414,
+       "w": 1280,
+       "h": 453
+      }
+     },
+     {
+      "id": "mn3-leaders-bistro-2",
+      "type": "shape",
+      "name": "Photo shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 394.65,
+      "w": 2480,
+      "h": 482.35,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 1,
+         "c": "#00000059"
+        }
+       ]
+      }
+     },
+     {
+      "id": "mn3-leaders-bistro-3",
+      "type": "shape",
+      "name": "Title plate",
+      "shape": "rect",
+      "x": 347.2,
+      "y": 653.8,
+      "w": 1785.6,
+      "h": 520.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 29.759999999999998,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 14.879999999999999,
+       "blur": 62
+      }
+     },
+     {
+      "id": "mn3-leaders-bistro-4",
+      "type": "shape",
+      "name": "Plate rule",
+      "shape": "rect",
+      "x": 376.96,
+      "y": 683.56,
+      "w": 1726.08,
+      "h": 461.28,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 19.840000000000003,
+      "stroke": {
+       "c": "#8a6a32",
+       "w": 4.960000000000001
+      }
+     },
+     {
+      "id": "mn3-leaders-bistro-n",
+      "type": "text",
+      "name": "Kicker",
+      "x": 446.4,
+      "y": 731.77,
+      "w": 1587.2,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dinner · Tuesday to Sunday"
+       }
+      ],
+      "font": "lato",
+      "size": 54.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-o",
+      "type": "text",
+      "name": "Headline",
+      "x": 446.4,
+      "y": 838.47,
+      "w": 1587.2,
+      "h": 147.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Olive & Thyme"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 136.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-p",
+      "type": "text",
+      "name": "Tagline",
+      "x": 446.4,
+      "y": 1011.12,
+      "w": 1587.2,
+      "h": 85.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Seasonal plates, made from scratch every evening"
+       }
+      ],
+      "font": "lato",
+      "size": 57,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-46",
+      "type": "text",
+      "name": "Section",
+      "x": 173.6,
+      "y": 1323.4,
+      "w": 830.8,
+      "h": 112.97,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Starters"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 104.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-47",
+      "type": "shape",
+      "name": "Section rule",
+      "shape": "line",
+      "x": 173.6,
+      "y": 1463.48,
+      "w": 979.6,
+      "h": 4.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a3280"
+      },
+      "stroke": {
+       "c": "#8a6a3280",
+       "w": 2.4800000000000004,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "mn3-leaders-bistro-48",
+      "type": "text",
+      "name": "Price",
+      "x": 986.2,
+      "y": 1518.78,
+      "w": 167,
+      "h": 93.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳380"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 71.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-49",
+      "type": "text",
+      "name": "Item",
+      "x": 173.6,
+      "y": 1534.53,
+      "w": 738.2,
+      "h": 77.33,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Roasted tomato soup"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 71.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-4b",
+      "type": "text",
+      "name": "Item note",
+      "x": 173.6,
+      "y": 1621.78,
+      "w": 713.4,
+      "h": 77.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Basil oil, garlic croutons"
+       }
+      ],
+      "font": "lato",
+      "size": 51.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-4c",
+      "type": "text",
+      "name": "Price",
+      "x": 986.2,
+      "y": 1753.4,
+      "w": 167,
+      "h": 93.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳620"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 71.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-4d",
+      "type": "text",
+      "name": "Item",
+      "x": 173.6,
+      "y": 1769.15,
+      "w": 738.2,
+      "h": 77.33,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Crispy calamari"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 71.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-4f",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 731.36,
+      "y": 1816.41,
+      "w": 225.08,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a4373"
+      },
+      "d": "M0 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM23.8 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM47.6 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM71.4 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM95.2 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM119 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM142.8 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM166.7 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM190.5 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM214.3 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0Z"
+     },
+     {
+      "id": "mn3-leaders-bistro-4g",
+      "type": "text",
+      "name": "Item note",
+      "x": 173.6,
+      "y": 1856.4,
+      "w": 713.4,
+      "h": 77.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lemon aioli"
+       }
+      ],
+      "font": "lato",
+      "size": 51.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-4h",
+      "type": "text",
+      "name": "Price",
+      "x": 986.2,
+      "y": 1988.01,
+      "w": 167,
+      "h": 93.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳790"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 71.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-4i",
+      "type": "text",
+      "name": "Item",
+      "x": 173.6,
+      "y": 2003.76,
+      "w": 738.2,
+      "h": 77.33,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Burrata salad"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 71.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-4k",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 652.36,
+      "y": 2051.02,
+      "w": 304.08,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a4373"
+      },
+      "d": "M0 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM23.8 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM47.6 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM71.4 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM95.2 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM119 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM142.8 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM166.7 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM190.5 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM214.3 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM238.1 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM261.9 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM285.7 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0Z"
+     },
+     {
+      "id": "mn3-leaders-bistro-4l",
+      "type": "text",
+      "name": "Item note",
+      "x": 173.6,
+      "y": 2091.01,
+      "w": 713.4,
+      "h": 77.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Peach, mint, toasted seeds"
+       }
+      ],
+      "font": "lato",
+      "size": 51.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-4m",
+      "type": "text",
+      "name": "Section",
+      "x": 173.6,
+      "y": 2294.27,
+      "w": 830.8,
+      "h": 112.97,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pasta"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 104.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-4n",
+      "type": "shape",
+      "name": "Section rule",
+      "shape": "line",
+      "x": 173.6,
+      "y": 2434.35,
+      "w": 979.6,
+      "h": 4.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a3280"
+      },
+      "stroke": {
+       "c": "#8a6a3280",
+       "w": 2.4800000000000004,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "mn3-leaders-bistro-4o",
+      "type": "text",
+      "name": "Price",
+      "x": 986.2,
+      "y": 2489.65,
+      "w": 167,
+      "h": 93.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳890"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 71.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-4p",
+      "type": "text",
+      "name": "Item",
+      "x": 173.6,
+      "y": 2505.4,
+      "w": 738.2,
+      "h": 77.33,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tagliatelle ragù"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 71.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-4r",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 722.36,
+      "y": 2552.66,
+      "w": 234.08,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a4373"
+      },
+      "d": "M0 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM23.8 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM47.6 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM71.4 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM95.2 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM119 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM142.8 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM166.7 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM190.5 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM214.3 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0Z"
+     },
+     {
+      "id": "mn3-leaders-bistro-4s",
+      "type": "text",
+      "name": "Item note",
+      "x": 173.6,
+      "y": 2592.65,
+      "w": 713.4,
+      "h": 77.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Slow-cooked beef, parmesan"
+       }
+      ],
+      "font": "lato",
+      "size": 51.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-4t",
+      "type": "text",
+      "name": "Price",
+      "x": 986.2,
+      "y": 2724.26,
+      "w": 167,
+      "h": 93.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳760"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 71.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-4u",
+      "type": "text",
+      "name": "Item",
+      "x": 173.6,
+      "y": 2740.01,
+      "w": 738.2,
+      "h": 77.33,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pesto gnocchi"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 71.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-4w",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 663.36,
+      "y": 2787.27,
+      "w": 293.08,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a4373"
+      },
+      "d": "M0 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM23.8 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM47.6 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM71.4 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM95.2 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM119 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM142.8 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM166.7 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM190.5 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM214.3 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM238.1 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM261.9 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0Z"
+     },
+     {
+      "id": "mn3-leaders-bistro-4x",
+      "type": "text",
+      "name": "Price",
+      "x": 921.2,
+      "y": 2871.56,
+      "w": 232,
+      "h": 93.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,050"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 71.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-4y",
+      "type": "text",
+      "name": "Item",
+      "x": 173.6,
+      "y": 2887.31,
+      "w": 673.2,
+      "h": 77.33,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Prawn linguine"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 71.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-50",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 712.36,
+      "y": 2934.57,
+      "w": 179.08,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a4373"
+      },
+      "d": "M0 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM23.8 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM47.6 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM71.4 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM95.2 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM119 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM142.8 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM166.7 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0Z"
+     },
+     {
+      "id": "mn3-leaders-bistro-51",
+      "type": "text",
+      "name": "Item note",
+      "x": 173.6,
+      "y": 2974.56,
+      "w": 648.4,
+      "h": 77.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Chilli, garlic, white wine"
+       }
+      ],
+      "font": "lato",
+      "size": 51.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-6c",
+      "type": "text",
+      "name": "Section",
+      "x": 1326.8,
+      "y": 1323.4,
+      "w": 830.8,
+      "h": 127.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mains"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 118.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-6d",
+      "type": "shape",
+      "name": "Section rule",
+      "shape": "line",
+      "x": 1326.8,
+      "y": 1481.84,
+      "w": 979.6,
+      "h": 4.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a3280"
+      },
+      "stroke": {
+       "c": "#8a6a3280",
+       "w": 2.4800000000000004,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "mn3-leaders-bistro-6e",
+      "type": "text",
+      "name": "Price",
+      "x": 2117.4,
+      "y": 1543.77,
+      "w": 189,
+      "h": 105.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳980"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 81.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-6f",
+      "type": "text",
+      "name": "Item",
+      "x": 1326.8,
+      "y": 1561.61,
+      "w": 716.2,
+      "h": 87.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Herb roast chicken"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 81.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-6h",
+      "type": "text",
+      "name": "Item note",
+      "x": 1326.8,
+      "y": 1659.12,
+      "w": 691.4,
+      "h": 87.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Charred greens, jus"
+       }
+      ],
+      "font": "lato",
+      "size": 58.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-6i",
+      "type": "text",
+      "name": "Price",
+      "x": 2044.4,
+      "y": 1877.83,
+      "w": 262,
+      "h": 105.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,150"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 81.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-6j",
+      "type": "text",
+      "name": "Item",
+      "x": 1326.8,
+      "y": 1808.08,
+      "w": 643.2,
+      "h": 175.18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pan-seared bhetki"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 81.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-6l",
+      "type": "text",
+      "name": "Item note",
+      "x": 1326.8,
+      "y": 1993.18,
+      "w": 618.4,
+      "h": 87.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lemon butter, capers"
+       }
+      ],
+      "font": "lato",
+      "size": 58.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-6m",
+      "type": "text",
+      "name": "Price",
+      "x": 2117.4,
+      "y": 2142.14,
+      "w": 189,
+      "h": 105.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳820"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 81.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-6n",
+      "type": "text",
+      "name": "Item",
+      "x": 1326.8,
+      "y": 2159.98,
+      "w": 716.2,
+      "h": 87.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mushroom risotto"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 81.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-6p",
+      "type": "text",
+      "name": "Section",
+      "x": 1326.8,
+      "y": 2390,
+      "w": 830.8,
+      "h": 127.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Desserts"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 118.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-6q",
+      "type": "shape",
+      "name": "Section rule",
+      "shape": "line",
+      "x": 1326.8,
+      "y": 2548.44,
+      "w": 979.6,
+      "h": 4.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a3280"
+      },
+      "stroke": {
+       "c": "#8a6a3280",
+       "w": 2.4800000000000004,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "mn3-leaders-bistro-6r",
+      "type": "text",
+      "name": "Price",
+      "x": 2117.4,
+      "y": 2680.13,
+      "w": 189,
+      "h": 105.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳450"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 81.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-6s",
+      "type": "text",
+      "name": "Item",
+      "x": 1326.8,
+      "y": 2610.38,
+      "w": 716.2,
+      "h": 175.18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dark chocolate tart"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 81.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-6u",
+      "type": "text",
+      "name": "Price",
+      "x": 2117.4,
+      "y": 2846.91,
+      "w": 189,
+      "h": 105.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳390"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 81.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-6v",
+      "type": "text",
+      "name": "Item",
+      "x": 1326.8,
+      "y": 2864.75,
+      "w": 716.2,
+      "h": 87.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lemon posset"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 81.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-6x",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 1875.56,
+      "y": 2918.28,
+      "w": 212.08,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a4373"
+      },
+      "d": "M0 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM23.8 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM47.6 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM71.4 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM95.2 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM119 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM142.8 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM166.7 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0ZM190.5 4.5a4.5 4.5 0 1 0 8.9 0a4.5 4.5 0 1 0 -8.9 0Z"
+     },
+     {
+      "id": "mn3-leaders-bistro-6y",
+      "type": "text",
+      "name": "Item note",
+      "x": 1326.8,
+      "y": 2962.26,
+      "w": 691.4,
+      "h": 87.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shortbread crumb"
+       }
+      ],
+      "font": "lato",
+      "size": 58.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mn3-leaders-bistro-6z",
+      "type": "shape",
+      "name": "Footer bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 3210.4,
+      "w": 2480,
+      "h": 297.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      }
+     },
+     {
+      "id": "mn3-leaders-bistro-70",
+      "type": "shape",
+      "name": "QR backing",
+      "shape": "rect",
+      "x": 2068.32,
+      "y": 3232.72,
+      "w": 252.96,
+      "h": 252.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "mn3-leaders-bistro-71",
+      "type": "qr",
+      "name": "QR code",
+      "x": 2083.2000000000003,
+      "y": 3247.6,
+      "w": 223.20000000000002,
+      "h": 223.20000000000002,
+      "rot": 0,
+      "opacity": 1,
+      "text": "https://olivethyme.example",
+      "fg": "#111111",
+      "bg": "#ffffff",
+      "ecc": "M"
+     },
+     {
+      "id": "mn3-leaders-bistro-72",
+      "type": "text",
+      "name": "Footer",
+      "x": 173.6,
+      "y": 3269.95,
+      "w": 1810.4,
+      "h": 178.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Open 6 PM – 11 PM   ·   +880 1700 000000   ·   Road 11, Banani"
+       }
+      ],
+      "font": "lato",
+      "size": 59.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-10": {
+    "id": "food-10",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1280,
+    "url": "/templates/assets/food-10.webp",
+    "name": "food-10"
+   }
+  },
+  "meta": {
+   "templateId": "mn3-leaders-bistro",
+   "locale": "en",
+   "tags": [
+    "menu",
+    "restaurant",
+    "bistro",
+    "dinner"
+   ]
+  }
+ }
+}

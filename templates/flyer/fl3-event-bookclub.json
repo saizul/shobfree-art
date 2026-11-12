@@ -1,0 +1,960 @@
+{
+ "id": "fl3-event-bookclub",
+ "title": {
+  "en": "Book reading evening flyer",
+  "bn": "বই পাঠ সন্ধ্যার ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "flyer",
+  "books",
+  "reading",
+  "event"
+ ],
+ "locale": "en",
+ "fonts": [
+  "playfair-display",
+  "lato"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl3-event-bookclub",
+  "name": "Book reading evening flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "fl3-event-bookclub-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 170,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f7f3ec"
+      },
+      {
+       "o": 1,
+       "c": "#efe7da"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "fl3-event-bookclub-0",
+      "type": "shape",
+      "name": "Rings",
+      "shape": "path",
+      "x": 1116,
+      "y": -248,
+      "w": 1736,
+      "h": 1736,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c40"
+      },
+      "d": "M0 868a868 868 0 1 0 1736 0a868 868 0 1 0 -1736 0ZM6.2 868a861.8 861.8 0 1 1 1723.6 0a861.8 861.8 0 1 1 -1723.6 0ZM124 868a744 744 0 1 0 1488 0a744 744 0 1 0 -1488 0ZM130.2 868a737.8 737.8 0 1 1 1475.6 0a737.8 737.8 0 1 1 -1475.6 0ZM248 868a620 620 0 1 0 1240 0a620 620 0 1 0 -1240 0ZM254.2 868a613.8 613.8 0 1 1 1227.6 0a613.8 613.8 0 1 1 -1227.6 0ZM372 868a496 496 0 1 0 992 0a496 496 0 1 0 -992 0ZM378.2 868a489.8 489.8 0 1 1 979.6 0a489.8 489.8 0 1 1 -979.6 0ZM496 868a372 372 0 1 0 744 0a372 372 0 1 0 -744 0ZM502.2 868a365.8 365.8 0 1 1 731.6 0a365.8 365.8 0 1 1 -731.6 0ZM620 868a248 248 0 1 0 496 0a248 248 0 1 0 -496 0ZM626.2 868a241.8 241.8 0 1 1 483.6 0a241.8 241.8 0 1 1 -483.6 0ZM744 868a124 124 0 1 0 248 0a124 124 0 1 0 -248 0ZM750.2 868a117.8 117.8 0 1 1 235.6 0a117.8 117.8 0 1 1 -235.6 0Z"
+     },
+     {
+      "id": "fl3-event-bookclub-1",
+      "type": "shape",
+      "name": "Date tile",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 173.6,
+      "w": 595.2,
+      "h": 694.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl3-event-bookclub-2",
+      "type": "text",
+      "name": "Day",
+      "x": 173.6,
+      "y": 272.3,
+      "w": 595.2,
+      "h": 348.19,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "06"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 322.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-3",
+      "type": "text",
+      "name": "Month",
+      "x": 198.4,
+      "y": 669.6,
+      "w": 545.6,
+      "h": 104.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "FEB"
+       }
+      ],
+      "font": "lato",
+      "size": 69.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-4",
+      "type": "text",
+      "name": "Organiser",
+      "x": 917.6,
+      "y": 198.4,
+      "w": 1388.8,
+      "h": 104.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Patabahar Books"
+       }
+      ],
+      "font": "lato",
+      "size": 69.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-5",
+      "type": "text",
+      "name": "When and where",
+      "x": 917.6,
+      "y": 471.2,
+      "w": 1388.8,
+      "h": 160.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Friday, 5 PM\nPatabahar Books, Road 7, Dhanmondi"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-o",
+      "type": "text",
+      "name": "Kicker",
+      "x": 173.6,
+      "y": 1016.8,
+      "w": 2132.8,
+      "h": 104.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book club evening"
+       }
+      ],
+      "font": "lato",
+      "size": 69.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-p",
+      "type": "text",
+      "name": "Headline",
+      "x": 173.6,
+      "y": 1170.5,
+      "w": 2132.8,
+      "h": 184.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stories from the river delta"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 171.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-q",
+      "type": "text",
+      "name": "Subheading",
+      "x": 173.6,
+      "y": 1404.89,
+      "w": 2132.8,
+      "h": 76.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "An evening of readings, tea and conversation with three new Bangladeshi writers."
+       }
+      ],
+      "font": "lato",
+      "size": 51.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-r",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 188.48,
+      "y": 1620.72,
+      "w": 69.44,
+      "h": 69.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "stroke": {
+       "c": "#b8410c",
+       "w": 9.920000000000002
+      }
+     },
+     {
+      "id": "fl3-event-bookclub-s",
+      "type": "shape",
+      "name": "Timeline line",
+      "shape": "rect",
+      "x": 219.48,
+      "y": 1695.12,
+      "w": 7.44,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c66"
+      }
+     },
+     {
+      "id": "fl3-event-bookclub-t",
+      "type": "text",
+      "name": "Time",
+      "x": 322.4,
+      "y": 1605.84,
+      "w": 496,
+      "h": 80.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "17:00"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-u",
+      "type": "text",
+      "name": "Session",
+      "x": 868,
+      "y": 1605.84,
+      "w": 1438.4,
+      "h": 111.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tea and welcome"
+       }
+      ],
+      "font": "lato",
+      "size": 74.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-v",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 188.48,
+      "y": 1958,
+      "w": 69.44,
+      "h": 69.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f7f3ec"
+      },
+      "stroke": {
+       "c": "#b8410c",
+       "w": 9.920000000000002
+      }
+     },
+     {
+      "id": "fl3-event-bookclub-w",
+      "type": "shape",
+      "name": "Timeline line",
+      "shape": "rect",
+      "x": 219.48,
+      "y": 2032.4,
+      "w": 7.44,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c66"
+      }
+     },
+     {
+      "id": "fl3-event-bookclub-x",
+      "type": "text",
+      "name": "Time",
+      "x": 322.4,
+      "y": 1943.12,
+      "w": 496,
+      "h": 80.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "17:30"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-y",
+      "type": "text",
+      "name": "Session",
+      "x": 868,
+      "y": 1943.12,
+      "w": 1438.4,
+      "h": 111.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Readings"
+       }
+      ],
+      "font": "lato",
+      "size": 74.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-z",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 188.48,
+      "y": 2295.28,
+      "w": 69.44,
+      "h": 69.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f7f3ec"
+      },
+      "stroke": {
+       "c": "#b8410c",
+       "w": 9.920000000000002
+      }
+     },
+     {
+      "id": "fl3-event-bookclub-10",
+      "type": "shape",
+      "name": "Timeline line",
+      "shape": "rect",
+      "x": 219.48,
+      "y": 2369.68,
+      "w": 7.44,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c66"
+      }
+     },
+     {
+      "id": "fl3-event-bookclub-11",
+      "type": "text",
+      "name": "Time",
+      "x": 322.4,
+      "y": 2280.4,
+      "w": 496,
+      "h": 80.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "18:30"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-12",
+      "type": "text",
+      "name": "Session",
+      "x": 868,
+      "y": 2280.4,
+      "w": 1438.4,
+      "h": 111.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Open conversation"
+       }
+      ],
+      "font": "lato",
+      "size": 74.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-13",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 188.48,
+      "y": 2632.56,
+      "w": 69.44,
+      "h": 69.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f7f3ec"
+      },
+      "stroke": {
+       "c": "#b8410c",
+       "w": 9.920000000000002
+      }
+     },
+     {
+      "id": "fl3-event-bookclub-14",
+      "type": "text",
+      "name": "Time",
+      "x": 322.4,
+      "y": 2617.68,
+      "w": 496,
+      "h": 80.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "19:15"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-15",
+      "type": "text",
+      "name": "Session",
+      "x": 868,
+      "y": 2617.68,
+      "w": 1438.4,
+      "h": 111.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book signing"
+       }
+      ],
+      "font": "lato",
+      "size": 74.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-16",
+      "type": "shape",
+      "name": "Speaker disc",
+      "shape": "ellipse",
+      "x": 173.6,
+      "y": 2863.2,
+      "w": 173.6,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f2c14e"
+      }
+     },
+     {
+      "id": "fl3-event-bookclub-17",
+      "type": "text",
+      "name": "Speaker initials",
+      "x": 173.6,
+      "y": 2917.87,
+      "w": 173.6,
+      "h": 64.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "RA"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 59.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-18",
+      "type": "text",
+      "name": "Speaker",
+      "x": 384.4,
+      "y": 2905.38,
+      "w": 313,
+      "h": 89.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ruma Akter"
+       }
+      ],
+      "font": "lato",
+      "size": 59.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-19",
+      "type": "shape",
+      "name": "Speaker disc",
+      "shape": "ellipse",
+      "x": 771.8,
+      "y": 2863.2,
+      "w": 173.6,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f2c14e"
+      }
+     },
+     {
+      "id": "fl3-event-bookclub-1a",
+      "type": "text",
+      "name": "Speaker initials",
+      "x": 771.8,
+      "y": 2917.87,
+      "w": 173.6,
+      "h": 64.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "FK"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 59.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-1b",
+      "type": "text",
+      "name": "Speaker",
+      "x": 982.6,
+      "y": 2905.38,
+      "w": 341,
+      "h": 89.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Farhan Kabir"
+       }
+      ],
+      "font": "lato",
+      "size": 59.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-1c",
+      "type": "shape",
+      "name": "Speaker disc",
+      "shape": "ellipse",
+      "x": 1398,
+      "y": 2863.2,
+      "w": 173.6,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f2c14e"
+      }
+     },
+     {
+      "id": "fl3-event-bookclub-1d",
+      "type": "text",
+      "name": "Speaker initials",
+      "x": 1398,
+      "y": 2917.87,
+      "w": 173.6,
+      "h": 64.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "TA"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 59.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-1e",
+      "type": "text",
+      "name": "Speaker",
+      "x": 1608.8,
+      "y": 2905.38,
+      "w": 382,
+      "h": 89.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tasnim Ahmed"
+       }
+      ],
+      "font": "lato",
+      "size": 59.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-1f",
+      "type": "shape",
+      "name": "Register bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 3136,
+      "w": 2480,
+      "h": 372,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "fl3-event-bookclub-1g",
+      "type": "shape",
+      "name": "QR backing",
+      "shape": "rect",
+      "x": 2008.8,
+      "y": 3160.8,
+      "w": 322.4,
+      "h": 322.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 19.840000000000003
+     },
+     {
+      "id": "fl3-event-bookclub-1h",
+      "type": "qr",
+      "name": "QR code",
+      "x": 2033.6000000000001,
+      "y": 3185.6,
+      "w": 272.8,
+      "h": 272.8,
+      "rot": 0,
+      "opacity": 1,
+      "text": "https://patabahar.example",
+      "fg": "#111111",
+      "bg": "#ffffff",
+      "ecc": "M"
+     },
+     {
+      "id": "fl3-event-bookclub-1i",
+      "type": "text",
+      "name": "Call to action",
+      "x": 173.6,
+      "y": 3210.36,
+      "w": 1686.4,
+      "h": 101.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free entry — reserve a seat"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 94.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-bookclub-1j",
+      "type": "text",
+      "name": "Contact",
+      "x": 173.6,
+      "y": 3336.9,
+      "w": 1686.4,
+      "h": 96.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "patabahar.example  ·  +880 1700 000000"
+       }
+      ],
+      "font": "lato",
+      "size": 64.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "fl3-event-bookclub",
+   "locale": "en",
+   "tags": [
+    "flyer",
+    "books",
+    "reading",
+    "event"
+   ]
+  }
+ }
+}

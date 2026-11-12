@@ -1,0 +1,469 @@
+{
+ "id": "fc3-event-reunion-bn",
+ "title": {
+  "en": "Reunion event cover",
+  "bn": "পুনর্মিলনী ইভেন্ট কভার"
+ },
+ "category": "facebook-cover",
+ "size": {
+  "w": 1920,
+  "h": 1005,
+  "presetId": "fb-event"
+ },
+ "tags": [
+  "event cover",
+  "reunion",
+  "school",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri",
+  "noto-serif-bengali"
+ ],
+ "pages": 1,
+ "palette": [
+  "#064e3b",
+  "#fffbeb",
+  "#f5c451",
+  "#34d399",
+  "#bfe9d6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fc3-event-reunion-bn",
+  "name": "Reunion event cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1005,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-event"
+  },
+  "pages": [
+   {
+    "id": "fc3-event-reunion-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#064e3b"
+    },
+    "objects": [
+     {
+      "id": "fc3-event-reunion-bn-0",
+      "type": "image",
+      "name": "Photo: school",
+      "asset": "school-01",
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 1005,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 312,
+       "y": 0,
+       "w": 976,
+       "h": 1022
+      }
+     },
+     {
+      "id": "fc3-event-reunion-bn-1",
+      "type": "shape",
+      "name": "Photo fade",
+      "shape": "rect",
+      "x": 759,
+      "y": 0,
+      "w": 202,
+      "h": 1005,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#064e3b00"
+        },
+        {
+         "o": 1,
+         "c": "#064e3b"
+        }
+       ]
+      }
+     },
+     {
+      "id": "fc3-event-reunion-bn-2",
+      "type": "shape",
+      "name": "Date tile",
+      "shape": "rect",
+      "x": 859.5,
+      "y": 70.35,
+      "w": 201,
+      "h": 225.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b5c47"
+      },
+      "radius": 16.080000000000002,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 8.040000000000001,
+       "blur": 25.125
+      }
+     },
+     {
+      "id": "fc3-event-reunion-bn-3",
+      "type": "shape",
+      "name": "Date band",
+      "shape": "rect",
+      "x": 859.5,
+      "y": 70.35,
+      "w": 201,
+      "h": 60.3,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      },
+      "radius": 16.080000000000002
+     },
+     {
+      "id": "fc3-event-reunion-bn-4",
+      "type": "shape",
+      "name": "Date band base",
+      "shape": "rect",
+      "x": 859.5,
+      "y": 106.53,
+      "w": 201,
+      "h": 24.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      }
+     },
+     {
+      "id": "fc3-event-reunion-bn-5",
+      "type": "text",
+      "name": "Month",
+      "x": 875.58,
+      "y": 81.525,
+      "w": 168.84,
+      "h": 37.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "জানুয়ারি"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 25.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-reunion-bn-6",
+      "type": "text",
+      "name": "Day",
+      "x": 871.56,
+      "y": 144.22500000000002,
+      "w": 176.88,
+      "h": 100.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "১০"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 100.5,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-reunion-bn-7",
+      "type": "text",
+      "name": "Weekday",
+      "x": 875.58,
+      "y": 248.74500000000003,
+      "w": 168.84,
+      "h": 33.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শুক্রবার"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 22.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-reunion-bn-8",
+      "type": "text",
+      "name": "Kicker",
+      "x": 1120.8,
+      "y": 179.09,
+      "w": 728.85,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "প্রাক্তন শিক্ষার্থী পুনর্মিলনী"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-reunion-bn-9",
+      "type": "text",
+      "name": "Headline",
+      "x": 1120.8,
+      "y": 244.49,
+      "w": 728.85,
+      "h": 257.28,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আবার দেখা হবে স্কুলের মাঠে"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 100.5,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-reunion-bn-a",
+      "type": "text",
+      "name": "Subheading",
+      "x": 1120.8,
+      "y": 527.9,
+      "w": 728.85,
+      "h": 54.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "২০০৫–২০১৫ ব্যাচের সবাইকে আমন্ত্রণ।"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 36.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#bfe9d6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-reunion-bn-b",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:clock",
+      "x": 1120.8,
+      "y": 612.35,
+      "w": 37.08,
+      "h": 37.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      }
+     },
+     {
+      "id": "fc3-event-reunion-bn-c",
+      "type": "text",
+      "name": "List item",
+      "x": 1180.14,
+      "y": 612.35,
+      "w": 669.51,
+      "h": 44.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সকাল ১০টা"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 29.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-reunion-bn-d",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:map-pin",
+      "x": 1120.8,
+      "y": 671.73,
+      "w": 37.08,
+      "h": 37.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      }
+     },
+     {
+      "id": "fc3-event-reunion-bn-e",
+      "type": "text",
+      "name": "List item",
+      "x": 1180.14,
+      "y": 671.74,
+      "w": 669.51,
+      "h": 44.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নবারুণ উচ্চ বিদ্যালয় মাঠ"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 29.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-reunion-bn-g",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 1120.8,
+      "y": 750.46,
+      "w": 260.27,
+      "h": 75.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "radius": 37.724999999999994
+     },
+     {
+      "id": "fc3-event-reunion-bn-f",
+      "type": "text",
+      "name": "Call to action",
+      "x": 1147.935,
+      "y": 765.53,
+      "w": 206,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "রেজিস্ট্রেশন চলছে"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "school-01": {
+    "id": "school-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1022,
+    "url": "/templates/assets/school-01.webp",
+    "name": "school-01"
+   }
+  },
+  "meta": {
+   "templateId": "fc3-event-reunion-bn",
+   "locale": "bn",
+   "tags": [
+    "event cover",
+    "reunion",
+    "school",
+    "bangla"
+   ]
+  }
+ }
+}

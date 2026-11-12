@@ -1,0 +1,17 @@
+---
+import { UI, type Lang } from '../lib/i18n';
+import type { FaqItem } from '../lib/seo';
+interface Props { lang: Lang; items: FaqItem[]; title?: string }
+const { lang, items, title } = Astro.props;
+---
+<section class="section faq" aria-labelledby="faq-h">
+  <div class="wrap prose">
+    <h2 id="faq-h">{title ?? UI[lang].faq}</h2>
+    {items.map((f, i) => (
+      <details open={i === 0}>
+        <summary>{f.q}</summary>
+        <p>{f.a}</p>
+      </details>
+    ))}
+  </div>
+</section>

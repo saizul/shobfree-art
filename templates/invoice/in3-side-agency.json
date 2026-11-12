@@ -1,0 +1,1336 @@
+{
+ "id": "in3-side-agency",
+ "title": {
+  "en": "Agency invoice with sidebar",
+  "bn": "সাইডবারসহ এজেন্সির ইনভয়েস"
+ },
+ "category": "invoice",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "invoice",
+  "agency",
+  "marketing",
+  "business"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans",
+  "anek-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "in3-side-agency",
+  "name": "Agency invoice with sidebar",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "in3-side-agency-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "in3-side-agency-0",
+      "type": "shape",
+      "name": "Sidebar",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 744,
+      "h": 3508,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "in3-side-agency-1",
+      "type": "shape",
+      "name": "Sidebar wave",
+      "shape": "path",
+      "x": 0,
+      "y": 2104.8,
+      "w": 744,
+      "h": 1403.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0000001f"
+      },
+      "d": "M0 1403.2L0 37.2L18.6 43L37.2 48.7L55.8 54.1L74.4 59.1L93 63.5L111.6 67.3L130.2 70.3L148.8 72.6L167.4 73.9L186 74.4L204.6 73.9L223.2 72.6L241.8 70.3L260.4 67.3L279 63.5L297.6 59.1L316.2 54.1L334.8 48.7L353.4 43L372 37.2L390.6 31.4L409.2 25.7L427.8 20.3L446.4 15.3L465 10.9L483.6 7.1L502.2 4.1L520.8 1.8L539.4 0.5L558 0L576.6 0.5L595.2 1.8L613.8 4.1L632.4 7.1L651 10.9L669.6 15.3L688.2 20.3L706.8 25.7L725.4 31.4L744 37.2L744 1403.2Z"
+     },
+     {
+      "id": "in3-side-agency-2",
+      "type": "shape",
+      "name": "Logo shape",
+      "shape": "path",
+      "x": 124,
+      "y": 173.6,
+      "w": 248,
+      "h": 248,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "d": "M0 248L0 124A124 124 0 0 1 248 124L248 248Z"
+     },
+     {
+      "id": "in3-side-agency-3",
+      "type": "icon",
+      "name": "Logo icon",
+      "icon": "lucide:megaphone",
+      "x": 188.48,
+      "y": 257.92,
+      "w": 119.04,
+      "h": 119.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "in3-side-agency-4",
+      "type": "text",
+      "name": "Brand",
+      "x": 124,
+      "y": 496,
+      "w": 496,
+      "h": 156.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brightside Media"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 74.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-5",
+      "type": "text",
+      "name": "Seller details",
+      "x": 124,
+      "y": 689.44,
+      "w": 496,
+      "h": 260.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Plot 5, Agrabad C/A, Chattogram\n+880 1700 000000\nbilling@brightside.example\nbrightside.example"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-6",
+      "type": "shape",
+      "name": "Side rule",
+      "shape": "line",
+      "x": 124,
+      "y": 1048.89,
+      "w": 248,
+      "h": 4.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc99"
+      },
+      "stroke": {
+       "c": "#f8fafc99",
+       "w": 2.4800000000000004,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "in3-side-agency-7",
+      "type": "text",
+      "name": "Amount due label",
+      "x": 124,
+      "y": 1153.05,
+      "w": 496,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Amount due"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 37.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-8",
+      "type": "text",
+      "name": "Amount due",
+      "x": 124,
+      "y": 1223.73,
+      "w": 496,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,51,410"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 124,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-9",
+      "type": "text",
+      "name": "Due date",
+      "x": 124,
+      "y": 1387.41,
+      "w": 496,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Due date: 27 Nov 2026"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-a",
+      "type": "shape",
+      "name": "Side rule 2",
+      "shape": "line",
+      "x": 124,
+      "y": 1542.41,
+      "w": 248,
+      "h": 4.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc99"
+      },
+      "stroke": {
+       "c": "#f8fafc99",
+       "w": 2.4800000000000004,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "in3-side-agency-b",
+      "type": "text",
+      "name": "Payment label",
+      "x": 124,
+      "y": 1646.57,
+      "w": 496,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Payment details"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-c",
+      "type": "text",
+      "name": "Payment details",
+      "x": 124,
+      "y": 1713.5,
+      "w": 496,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mutual Trust Bank\nA/C 0000 0000 0000\nRouting 145150000"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-d",
+      "type": "text",
+      "name": "Title",
+      "x": 892.8,
+      "y": 173.6,
+      "w": 1438.4,
+      "h": 143.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "INVOICE"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 136.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-e",
+      "type": "text",
+      "name": "Invoice number",
+      "x": 892.8,
+      "y": 347.2,
+      "w": 1438.4,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "BSM-0932   ·   12 Nov 2026"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 42.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5058"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-f",
+      "type": "text",
+      "name": "Bill to label",
+      "x": 892.8,
+      "y": 520.8,
+      "w": 863.04,
+      "h": 56.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bill to"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 37.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5058"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-g",
+      "type": "text",
+      "name": "Bill to",
+      "x": 892.8,
+      "y": 592.53,
+      "w": 863.04,
+      "h": 133.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nakshi Bazar Ltd.\nGEC Circle, Chattogram"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-h",
+      "type": "shape",
+      "name": "Table head",
+      "shape": "rect",
+      "x": 892.8,
+      "y": 850.33,
+      "w": 1438.4,
+      "h": 116.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#dddfe1"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "in3-side-agency-i",
+      "type": "text",
+      "name": "Column 1",
+      "x": 930,
+      "y": 879.94,
+      "w": 673.57,
+      "h": 56.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Description"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 37.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-j",
+      "type": "text",
+      "name": "Column 2",
+      "x": 1677.97,
+      "y": 879.94,
+      "w": 98.21,
+      "h": 56.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Qty"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 37.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-k",
+      "type": "text",
+      "name": "Column 3",
+      "x": 1850.58,
+      "y": 879.94,
+      "w": 170.13,
+      "h": 56.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rate"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 37.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-l",
+      "type": "text",
+      "name": "Column 4",
+      "x": 2095.1,
+      "y": 881.06,
+      "w": 198.9,
+      "h": 54.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Amount"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-m",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 892.8,
+      "y": 1125.86,
+      "w": 1438.4,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d1a"
+      }
+     },
+     {
+      "id": "in3-side-agency-n",
+      "type": "text",
+      "name": "Item",
+      "x": 930,
+      "y": 1013.3,
+      "w": 673.57,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Eid campaign strategy"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-o",
+      "type": "text",
+      "name": "Cell 2",
+      "x": 1677.97,
+      "y": 1013.3,
+      "w": 98.21,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-p",
+      "type": "text",
+      "name": "Cell 3",
+      "x": 1850.58,
+      "y": 1013.3,
+      "w": 170.13,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "30,000"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-q",
+      "type": "text",
+      "name": "Cell 4",
+      "x": 2095.1,
+      "y": 1023.33,
+      "w": 198.9,
+      "h": 46.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "30,000"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-r",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 892.8,
+      "y": 1286.56,
+      "w": 1438.4,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d1a"
+      }
+     },
+     {
+      "id": "in3-side-agency-s",
+      "type": "text",
+      "name": "Item",
+      "x": 930,
+      "y": 1174,
+      "w": 673.57,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Content production (posts)"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-t",
+      "type": "text",
+      "name": "Cell 2",
+      "x": 1677.97,
+      "y": 1174,
+      "w": 98.21,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "24"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-u",
+      "type": "text",
+      "name": "Cell 3",
+      "x": 1850.58,
+      "y": 1174,
+      "w": 170.13,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1,800"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-v",
+      "type": "text",
+      "name": "Cell 4",
+      "x": 2095.1,
+      "y": 1184.04,
+      "w": 198.9,
+      "h": 46.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "43,200"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-w",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 892.8,
+      "y": 1447.27,
+      "w": 1438.4,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d1a"
+      }
+     },
+     {
+      "id": "in3-side-agency-x",
+      "type": "text",
+      "name": "Item",
+      "x": 930,
+      "y": 1334.7,
+      "w": 673.57,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Short videos"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-y",
+      "type": "text",
+      "name": "Cell 2",
+      "x": 1677.97,
+      "y": 1334.7,
+      "w": 98.21,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-z",
+      "type": "text",
+      "name": "Cell 3",
+      "x": 1850.58,
+      "y": 1334.7,
+      "w": 170.13,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6,500"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-10",
+      "type": "text",
+      "name": "Cell 4",
+      "x": 2095.1,
+      "y": 1344.74,
+      "w": 198.9,
+      "h": 46.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "39,000"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-11",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 892.8,
+      "y": 1607.97,
+      "w": 1438.4,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d1a"
+      }
+     },
+     {
+      "id": "in3-side-agency-12",
+      "type": "text",
+      "name": "Item",
+      "x": 930,
+      "y": 1495.41,
+      "w": 673.57,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ad management (4 weeks)"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-13",
+      "type": "text",
+      "name": "Cell 2",
+      "x": 1677.97,
+      "y": 1495.41,
+      "w": 98.21,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-14",
+      "type": "text",
+      "name": "Cell 3",
+      "x": 1850.58,
+      "y": 1495.41,
+      "w": 170.13,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8,000"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-15",
+      "type": "text",
+      "name": "Cell 4",
+      "x": 2095.1,
+      "y": 1505.44,
+      "w": 198.9,
+      "h": 46.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "32,000"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-16",
+      "type": "text",
+      "name": "Total label",
+      "x": 1496.93,
+      "y": 1683.61,
+      "w": 458.85,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Subtotal"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5058"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-17",
+      "type": "text",
+      "name": "Total value",
+      "x": 1872.35,
+      "y": 1683.61,
+      "w": 421.65,
+      "h": 53.52,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,44,200"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 44.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-18",
+      "type": "text",
+      "name": "Total label",
+      "x": 1496.93,
+      "y": 1772.89,
+      "w": 458.85,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "VAT 5%"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5058"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-19",
+      "type": "text",
+      "name": "Total value",
+      "x": 1872.35,
+      "y": 1772.89,
+      "w": 421.65,
+      "h": 53.52,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳7,210"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 44.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-1a",
+      "type": "shape",
+      "name": "Total bar",
+      "shape": "rect",
+      "x": 1459.73,
+      "y": 1862.17,
+      "w": 871.47,
+      "h": 133.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "in3-side-agency-1b",
+      "type": "text",
+      "name": "Grand total label",
+      "x": 1496.93,
+      "y": 1892.3,
+      "w": 417.14,
+      "h": 73.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Total"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 49.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-1c",
+      "type": "text",
+      "name": "Grand total",
+      "x": 1830.64,
+      "y": 1894.33,
+      "w": 463.36,
+      "h": 69.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,51,410"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 58,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-1d",
+      "type": "text",
+      "name": "Terms",
+      "x": 892.8,
+      "y": 2144.89,
+      "w": 1438.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ad spend is billed separately at actual cost."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5058"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-agency-1e",
+      "type": "text",
+      "name": "Thanks",
+      "x": 892.8,
+      "y": 3260,
+      "w": 1438.4,
+      "h": 52.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thank you for your business"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 49.6,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "in3-side-agency",
+   "locale": "en",
+   "tags": [
+    "invoice",
+    "agency",
+    "marketing",
+    "business"
+   ]
+  }
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "id": "x-food-bn",
+ "title": {
+  "en": "Food blogger header",
+  "bn": "ফুড ব্লগারের হেডার"
+ },
+ "category": "x-header",
+ "size": {
+  "w": 1500,
+  "h": 500,
+  "presetId": "x-header"
+ },
+ "tags": [
+  "x",
+  "food",
+  "blog"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri",
+  "baloo-da-2"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "x-food-bn",
+  "name": "Food blogger header",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1500,
+   "h": 500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-header"
+  },
+  "pages": [
+   {
+    "id": "x-food-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f4e9dc"
+      },
+      {
+       "o": 1,
+       "c": "#ecdcc8"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "x-food-bn-0",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-02",
+      "x": 0,
+      "y": 0,
+      "w": 750,
+      "h": 500,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 67,
+       "w": 1600,
+       "h": 1067
+      }
+     },
+     {
+      "id": "x-food-bn-1",
+      "type": "shape",
+      "name": "Photo fade",
+      "shape": "rect",
+      "x": 412.5,
+      "y": 0,
+      "w": 338.5,
+      "h": 500,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#f4e9dc00"
+        },
+        {
+         "o": 1,
+         "c": "#f4e9dce6"
+        }
+       ]
+      }
+     },
+     {
+      "id": "x-food-bn-2",
+      "type": "shape",
+      "name": "Slash",
+      "shape": "path",
+      "x": 710,
+      "y": -25,
+      "w": 90,
+      "h": 550,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "d": "M60 0L90 0L30 550L0 550Z"
+     },
+     {
+      "id": "x-food-bn-3",
+      "type": "shape",
+      "name": "Slash thin",
+      "shape": "path",
+      "x": 780,
+      "y": -25,
+      "w": 50,
+      "h": 550,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5e6e42"
+      },
+      "d": "M40 0L50 0L10 550L0 550Z"
+     },
+     {
+      "id": "x-food-bn-4",
+      "type": "shape",
+      "name": "Dot grid",
+      "shape": "path",
+      "x": 1350,
+      "y": 40,
+      "w": 120,
+      "h": 70,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d231440"
+      },
+      "d": "M0 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM0 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM0 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM0 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM0 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+     },
+     {
+      "id": "x-food-bn-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 830,
+      "y": 81.03,
+      "w": 635,
+      "h": 41.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "খাদ্যপ্রেমী"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 27.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "x-food-bn-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 830,
+      "y": 134.78,
+      "w": 635,
+      "h": 212.94,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ঢাকার অলিগলির স্বাদ"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 101.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "x-food-bn-7",
+      "type": "text",
+      "name": "Tagline",
+      "x": 830,
+      "y": 362.72,
+      "w": 635,
+      "h": 56.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "প্রতি শুক্রবার নতুন রিভিউ"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 37.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-02": {
+    "id": "food-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/food-02.webp",
+    "name": "food-02"
+   }
+  },
+  "meta": {
+   "templateId": "x-food-bn",
+   "locale": "bn",
+   "tags": [
+    "x",
+    "food",
+    "blog"
+   ]
+  }
+ }
+}

@@ -1,0 +1,396 @@
+{
+ "id": "bn2-cut-salon",
+ "title": {
+  "en": "Salon web banner",
+  "bn": "পার্লারের ব্যানার"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "banner",
+  "beauty",
+  "salon"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn2-cut-salon",
+  "name": "Salon web banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bn2-cut-salon-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fbf5f3"
+      },
+      {
+       "o": 1,
+       "c": "#f6e7e2"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bn2-cut-salon-0",
+      "type": "shape",
+      "name": "Edge stripe",
+      "shape": "path",
+      "x": 568.6,
+      "y": 0,
+      "w": 631.4,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "d": "M96 0L631.4 0L631.4 628L0 628Z"
+     },
+     {
+      "id": "bn2-cut-salon-1",
+      "type": "image",
+      "name": "Photo: beauty",
+      "asset": "beauty-03",
+      "x": 600,
+      "y": 0,
+      "w": 600,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 294,
+       "y": 0,
+       "w": 1013,
+       "h": 1060
+      },
+      "mask": {
+       "d": "M.16 0H1V1H0Z"
+      }
+     },
+     {
+      "id": "bn2-cut-salon-2",
+      "type": "shape",
+      "name": "Dot grid",
+      "shape": "path",
+      "x": 50.24,
+      "y": 540.08,
+      "w": 113.04,
+      "h": 62.8,
+      "rot": 0,
+      "opacity": 0.45,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "d": "M0 3.8a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM0 22.2a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM0 40.6a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM0 59a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM17.6 3.8a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM17.6 22.2a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM17.6 40.6a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM17.6 59a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM35.2 3.8a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM35.2 22.2a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM35.2 40.6a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM35.2 59a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM52.8 3.8a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM52.8 22.2a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM52.8 40.6a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM52.8 59a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM70.3 3.8a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM70.3 22.2a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM70.3 40.6a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM70.3 59a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM87.9 3.8a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM87.9 22.2a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM87.9 40.6a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM87.9 59a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM105.5 3.8a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM105.5 22.2a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM105.5 40.6a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0ZM105.5 59a3.8 3.8 0 1 0 7.5 0a3.8 3.8 0 1 0 -7.5 0Z"
+     },
+     {
+      "id": "bn2-cut-salon-p",
+      "type": "text",
+      "name": "Kicker",
+      "x": 50.24,
+      "y": 68.38,
+      "w": 499.52,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shimul Beauty Lounge"
+       }
+      ],
+      "font": "lato",
+      "size": 26.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-cut-salon-q",
+      "type": "text",
+      "name": "Headline",
+      "x": 50.24,
+      "y": 123.68,
+      "w": 524.64,
+      "h": 233.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bridal packages for the season"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 72.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-cut-salon-r",
+      "type": "text",
+      "name": "Subheading",
+      "x": 50.24,
+      "y": 373.93,
+      "w": 499.52,
+      "h": 39.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Trial session included with every booking."
+       }
+      ],
+      "font": "lato",
+      "size": 26.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-cut-salon-s",
+      "type": "icon",
+      "name": "Icon Makeup",
+      "icon": "lucide:sparkles",
+      "x": 50.24,
+      "y": 440.23,
+      "w": 27.44,
+      "h": 27.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "bn2-cut-salon-t",
+      "type": "text",
+      "name": "Detail",
+      "x": 87.23,
+      "y": 436.03,
+      "w": 87,
+      "h": 35.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Makeup"
+       }
+      ],
+      "font": "lato",
+      "size": 23.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-cut-salon-u",
+      "type": "icon",
+      "name": "Icon Hair",
+      "icon": "lucide:scissors",
+      "x": 212.41,
+      "y": 440.23,
+      "w": 27.44,
+      "h": 27.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "bn2-cut-salon-v",
+      "type": "text",
+      "name": "Detail",
+      "x": 249.4,
+      "y": 436.03,
+      "w": 48,
+      "h": 35.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hair"
+       }
+      ],
+      "font": "lato",
+      "size": 23.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-cut-salon-w",
+      "type": "icon",
+      "name": "Icon Mehendi",
+      "icon": "lucide:flower-2",
+      "x": 335.58,
+      "y": 440.23,
+      "w": 27.44,
+      "h": 27.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "bn2-cut-salon-x",
+      "type": "text",
+      "name": "Detail",
+      "x": 372.57,
+      "y": 436.03,
+      "w": 96,
+      "h": 35.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mehendi"
+       }
+      ],
+      "font": "lato",
+      "size": 23.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn2-cut-salon-z",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 50.24,
+      "y": 496.85,
+      "w": 261.22,
+      "h": 62.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "radius": 31.384999999999998
+     },
+     {
+      "id": "bn2-cut-salon-y",
+      "type": "text",
+      "name": "Call to action",
+      "x": 72.848,
+      "y": 509.41,
+      "w": 216,
+      "h": 37.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book a trial"
+       }
+      ],
+      "font": "lato",
+      "size": 25.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "beauty-03": {
+    "id": "beauty-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1060,
+    "url": "/templates/assets/beauty-03.webp",
+    "name": "beauty-03"
+   }
+  },
+  "meta": {
+   "templateId": "bn2-cut-salon",
+   "locale": "en",
+   "tags": [
+    "banner",
+    "beauty",
+    "salon"
+   ]
+  }
+ }
+}

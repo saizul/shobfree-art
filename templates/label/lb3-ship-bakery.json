@@ -1,0 +1,489 @@
+{
+ "id": "lb3-ship-bakery",
+ "title": {
+  "en": "Cake delivery label",
+  "bn": "কেক ডেলিভারি লেবেল"
+ },
+ "category": "label",
+ "size": {
+  "w": 1200,
+  "h": 1200,
+  "presetId": "label"
+ },
+ "tags": [
+  "label",
+  "delivery",
+  "bakery"
+ ],
+ "locale": "en",
+ "fonts": [
+  "poppins",
+  "dm-sans",
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "lb3-ship-bakery",
+  "name": "Cake delivery label",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 1200,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "label"
+  },
+  "pages": [
+   {
+    "id": "lb3-ship-bakery-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "lb3-ship-bakery-0",
+      "type": "shape",
+      "name": "Border",
+      "shape": "rect",
+      "x": 48,
+      "y": 48,
+      "w": 1104,
+      "h": 1104,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#111111",
+       "w": 6
+      }
+     },
+     {
+      "id": "lb3-ship-bakery-1",
+      "type": "shape",
+      "name": "Header",
+      "shape": "rect",
+      "x": 48,
+      "y": 48,
+      "w": 1104,
+      "h": 168,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "lb3-ship-bakery-2",
+      "type": "icon",
+      "name": "Header icon",
+      "icon": "lucide:package",
+      "x": 84,
+      "y": 78,
+      "w": 108,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "lb3-ship-bakery-3",
+      "type": "text",
+      "name": "Shop",
+      "x": 228,
+      "y": 84,
+      "w": 480,
+      "h": 68.47,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sugar & Spoon"
+       }
+      ],
+      "font": "poppins",
+      "size": 63.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-bakery-4",
+      "type": "text",
+      "name": "Service",
+      "x": 744,
+      "y": 96,
+      "w": 360,
+      "h": 62.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Keep upright"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 41.5,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-bakery-5",
+      "type": "text",
+      "name": "Box label",
+      "x": 96,
+      "y": 252,
+      "w": 480,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "FROM"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#52525b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-bakery-6",
+      "type": "text",
+      "name": "Sender",
+      "x": 96,
+      "y": 312,
+      "w": 1008,
+      "h": 116.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sugar & Spoon Bakery, Lake Circus, Kalabagan, Dhaka"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 43.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-bakery-7",
+      "type": "shape",
+      "name": "Box rule",
+      "shape": "line",
+      "x": 48,
+      "y": 453,
+      "w": 1104,
+      "h": 6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "stroke": {
+       "c": "#111111",
+       "w": 3,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "lb3-ship-bakery-8",
+      "type": "text",
+      "name": "Box label",
+      "x": 96,
+      "y": 492,
+      "w": 480,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "DELIVER TO"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#52525b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-bakery-9",
+      "type": "text",
+      "name": "Receiver",
+      "x": 96,
+      "y": 552,
+      "w": 1008,
+      "h": 243,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mitu Rahman\nHouse 22, Road 3, Banani\nDhaka 1213 · 01900-000000"
+       }
+      ],
+      "font": "poppins",
+      "size": 60,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-bakery-a",
+      "type": "shape",
+      "name": "Box rule",
+      "shape": "line",
+      "x": 48,
+      "y": 813,
+      "w": 1104,
+      "h": 6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "stroke": {
+       "c": "#111111",
+       "w": 3,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "lb3-ship-bakery-b",
+      "type": "text",
+      "name": "Order label",
+      "x": 96,
+      "y": 852,
+      "w": 360,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ORDER"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#52525b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-bakery-c",
+      "type": "text",
+      "name": "Order number",
+      "x": 96,
+      "y": 900,
+      "w": 480,
+      "h": 59.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "#CAKE-0214"
+       }
+      ],
+      "font": "poppins",
+      "size": 55.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-bakery-d",
+      "type": "shape",
+      "name": "COD box",
+      "shape": "rect",
+      "x": 720,
+      "y": 852,
+      "w": 384,
+      "h": 132,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "radius": 12
+     },
+     {
+      "id": "lb3-ship-bakery-e",
+      "type": "text",
+      "name": "COD amount",
+      "x": 732,
+      "y": 889.5,
+      "w": 360,
+      "h": 57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "COD ৳1,850"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 45.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lb3-ship-bakery-f",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 96,
+      "y": 1008,
+      "w": 720,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "d": "M0 0L6.4 0L6.4 108L0 108ZM20.4 0L24.3 0L24.3 108L20.4 108ZM32.8 0L47.7 0L47.7 108L32.8 108ZM61.2 0L68.2 0L68.2 108L61.2 108ZM73.6 0L79.5 0L79.5 108L73.6 108ZM89 0L101.3 0L101.3 108L89 108ZM113.9 0L124.4 0L124.4 108L113.9 108ZM137.4 0L152.6 0L152.6 108L137.4 108ZM160.1 0L170.5 0L170.5 108L160.1 108ZM180.6 0L185.5 0L185.5 108L180.6 108ZM194.3 0L207.2 0L207.2 108L194.3 108ZM219.3 0L230.3 0L230.3 108L219.3 108ZM236.7 0L242.4 0L242.4 108L236.7 108ZM253.6 0L261.1 0L261.1 108L253.6 108ZM272.7 0L279.2 0L279.2 108L272.7 108ZM287.2 0L291.4 0L291.4 108L287.2 108ZM299.6 0L304.8 0L304.8 108L299.6 108ZM314.2 0L329 0L329 108L314.2 108ZM339 0L346.9 0L346.9 108L339 108ZM359.4 0L364.5 0L364.5 108L359.4 108ZM373.5 0L385.2 0L385.2 108L373.5 108ZM393.9 0L402.6 0L402.6 108L393.9 108ZM415.8 0L428.9 0L428.9 108L415.8 108ZM443.4 0L447.6 0L447.6 108L443.4 108ZM455.1 0L460.1 0L460.1 108L455.1 108ZM475.2 0L486.1 0L486.1 108L475.2 108ZM492.3 0L504.1 0L504.1 108L492.3 108ZM512.3 0L522.8 0L522.8 108L512.3 108ZM536 0L546.5 0L546.5 108L536 108ZM557.8 0L567.9 0L567.9 108L557.8 108ZM576.3 0L588.4 0L588.4 108L576.3 108ZM599 0L605.8 0L605.8 108L599 108ZM620.2 0L633.8 0L633.8 108L620.2 108ZM641.3 0L654.7 0L654.7 108L641.3 108ZM662.6 0L675.6 0L675.6 108L662.6 108ZM687.9 0L699.6 0L699.6 108L687.9 108Z"
+     },
+     {
+      "id": "lb3-ship-bakery-g",
+      "type": "icon",
+      "name": "Handling icon",
+      "icon": "lucide:wine",
+      "x": 804,
+      "y": 1020,
+      "w": 84,
+      "h": 84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "lb3-ship-bakery-h",
+      "type": "icon",
+      "name": "Handling icon",
+      "icon": "lucide:umbrella",
+      "x": 918,
+      "y": 1020,
+      "w": 84,
+      "h": 84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "lb3-ship-bakery-i",
+      "type": "icon",
+      "name": "Handling icon",
+      "icon": "lucide:arrow-up",
+      "x": 1032,
+      "y": 1020,
+      "w": 84,
+      "h": 84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "lb3-ship-bakery",
+   "locale": "en",
+   "tags": [
+    "label",
+    "delivery",
+    "bakery"
+   ]
+  }
+ }
+}

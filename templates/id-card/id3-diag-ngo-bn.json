@@ -1,0 +1,394 @@
+{
+ "id": "id3-diag-ngo-bn",
+ "title": {
+  "en": "NGO field staff ID (Bangla)",
+  "bn": "এনজিও মাঠকর্মী পরিচয়পত্র"
+ },
+ "category": "id-card",
+ "size": {
+  "w": 638,
+  "h": 1016,
+  "presetId": "id-card"
+ },
+ "tags": [
+  "id card",
+  "ngo",
+  "field staff",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#064e3b",
+  "#fffbeb",
+  "#f5c451",
+  "#34d399",
+  "#bfe9d6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "id3-diag-ngo-bn",
+  "name": "NGO field staff ID (Bangla)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 638,
+   "h": 1016,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "id-card"
+  },
+  "pages": [
+   {
+    "id": "id3-diag-ngo-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b5c47"
+    },
+    "objects": [
+     {
+      "id": "id3-diag-ngo-bn-0",
+      "type": "shape",
+      "name": "Angled shape",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 638,
+      "h": 365.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      },
+      "d": "M0 0H638V223.52L0 365.76Z"
+     },
+     {
+      "id": "id3-diag-ngo-bn-1",
+      "type": "shape",
+      "name": "Angle stripe",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 638,
+      "h": 406.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#34d399"
+      },
+      "d": "M0 365.76L638 223.52V264.16L0 406.40000000000003Z"
+     },
+     {
+      "id": "id3-diag-ngo-bn-2",
+      "type": "text",
+      "name": "Organisation",
+      "x": 44.66,
+      "y": 38.28,
+      "w": 548.68,
+      "h": 47.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "উত্তরণ ফাউন্ডেশন"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 38.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-diag-ngo-bn-3",
+      "type": "shape",
+      "name": "Photo mat",
+      "shape": "rect",
+      "x": 169.07,
+      "y": 105.27,
+      "w": 299.86,
+      "h": 299.86,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b5c47"
+      },
+      "radius": 25.52,
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 5.104,
+       "blur": 12.76
+      }
+     },
+     {
+      "id": "id3-diag-ngo-bn-4",
+      "type": "shape",
+      "name": "Photo placeholder",
+      "shape": "rect",
+      "x": 178.64,
+      "y": 114.84,
+      "w": 280.72,
+      "h": 280.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 160,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#0d6b52"
+        },
+        {
+         "o": 1,
+         "c": "#26af80"
+        }
+       ]
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "id3-diag-ngo-bn-5",
+      "type": "shape",
+      "name": "Photo placeholder art",
+      "shape": "path",
+      "x": 178.64,
+      "y": 114.84,
+      "w": 280.72,
+      "h": 280.72,
+      "rot": 0,
+      "opacity": 0.22,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M119 117.9H161.7Q168.4 117.9 168.4 124.6V156.1Q168.4 162.8 161.7 162.8H119Q112.3 162.8 112.3 156.1V124.6Q112.3 117.9 119 117.9ZM120.3 121.8Q116.2 121.8 116.2 125.9V154.8Q116.2 158.9 120.3 158.9H160.5Q164.5 158.9 164.5 154.8V125.9Q164.5 121.8 160.5 121.8ZM146.5 132.3a5.1 5.1 0 1 0 10.1 0a5.1 5.1 0 1 0 -10.1 0ZM116.2 154.7L132.5 140.4L144.9 149.3L152.7 144L164.5 153.8L164.5 158.9L116.2 158.9Z",
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "id3-diag-ngo-bn-6",
+      "type": "text",
+      "name": "Name",
+      "x": 38.28,
+      "y": 433.84,
+      "w": 561.44,
+      "h": 63.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মোঃ জাহিদ হাসান"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 51,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-diag-ngo-bn-8",
+      "type": "shape",
+      "name": "Role pill",
+      "shape": "rect",
+      "x": 221.36,
+      "y": 510.35,
+      "w": 195.28,
+      "h": 60.61,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      },
+      "radius": 30.305
+     },
+     {
+      "id": "id3-diag-ngo-bn-7",
+      "type": "text",
+      "name": "Role",
+      "x": 240.5,
+      "y": 516.73,
+      "w": 157,
+      "h": 47.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মাঠ সংগঠক"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 31.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-diag-ngo-bn-9",
+      "type": "text",
+      "name": "Field label",
+      "x": 44.66,
+      "y": 596.48,
+      "w": 151.59,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আইডি"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 31.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#bfe9d6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-diag-ngo-bn-a",
+      "type": "text",
+      "name": "Field value",
+      "x": 204.67,
+      "y": 596.48,
+      "w": 261.07,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ইউএফ-২১৩"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 31.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-diag-ngo-bn-b",
+      "type": "text",
+      "name": "Field label",
+      "x": 44.66,
+      "y": 651.25,
+      "w": 151.59,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "এলাকা"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 31.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#bfe9d6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-diag-ngo-bn-c",
+      "type": "text",
+      "name": "Field value",
+      "x": 204.67,
+      "y": 651.25,
+      "w": 261.07,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "কুড়িগ্রাম"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 31.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-diag-ngo-bn-d",
+      "type": "qr",
+      "name": "QR code",
+      "x": 478.5,
+      "y": 856.5,
+      "w": 121.22,
+      "h": 121.22,
+      "rot": 0,
+      "opacity": 1,
+      "text": "https://uttoron.example/staff/213",
+      "fg": "#fffbeb",
+      "bg": "transparent",
+      "ecc": "M"
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "id3-diag-ngo-bn",
+   "locale": "bn",
+   "tags": [
+    "id card",
+    "ngo",
+    "field staff",
+    "bangla"
+   ]
+  }
+ }
+}

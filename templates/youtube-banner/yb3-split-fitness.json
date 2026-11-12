@@ -1,0 +1,214 @@
+{
+ "id": "yb3-split-fitness",
+ "title": {
+  "en": "Fitness channel art",
+  "bn": "ফিটনেস চ্যানেল আর্ট"
+ },
+ "category": "youtube-banner",
+ "size": {
+  "w": 2560,
+  "h": 1440,
+  "presetId": "yt-banner"
+ },
+ "tags": [
+  "youtube",
+  "channel art",
+  "fitness",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "roboto",
+  "anton"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "yb3-split-fitness",
+  "name": "Fitness channel art",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2560,
+   "h": 1440,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "yt-banner"
+  },
+  "pages": [
+   {
+    "id": "yb3-split-fitness-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#c4401b"
+    },
+    "objects": [
+     {
+      "id": "yb3-split-fitness-0",
+      "type": "image",
+      "name": "Photo: fitness",
+      "asset": "fitness-06",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 1440,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 260,
+       "y": 0,
+       "w": 760,
+       "h": 855
+      },
+      "mask": {
+       "d": "M0 0H.94C1.04 .25 .86 .5 .96 .75C1.02 .88 1 .95 .98 1H0Z"
+      }
+     },
+     {
+      "id": "yb3-split-fitness-1",
+      "type": "shape",
+      "name": "Wave edge",
+      "shape": "path",
+      "x": 1190.4,
+      "y": 0,
+      "w": 153.6,
+      "h": 1440,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a2"
+      },
+      "d": "M38.4 0C166.4 360 -64 720 64 1080C140.8 1267.2 115.19999999999999 1368 89.60000000000001 1440L128 1440C153.6 1368 179.20000000000002 1267.2 102.4 1080C-25.6 720 204.8 360 76.8 0Z"
+     },
+     {
+      "id": "yb3-split-fitness-2",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 2150.4,
+      "y": 115.2,
+      "w": 374.4,
+      "h": 374.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff4d"
+      },
+      "d": "M0 187.2a187.2 187.2 0 1 0 374.4 0a187.2 187.2 0 1 0 -374.4 0ZM14.4 187.2a172.8 172.8 0 1 1 345.6 0a172.8 172.8 0 1 1 -345.6 0Z"
+     },
+     {
+      "id": "yb3-split-fitness-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 1366.4,
+      "y": 550.59,
+      "w": 681.6,
+      "h": 59.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Home workouts"
+       }
+      ],
+      "font": "roboto",
+      "size": 41,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yb3-split-fitness-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 1366.4,
+      "y": 638.84,
+      "w": 681.6,
+      "h": 150.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fit at Forty"
+       }
+      ],
+      "font": "anton",
+      "size": 150.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yb3-split-fitness-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 1366.4,
+      "y": 826.78,
+      "w": 681.6,
+      "h": 62.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Short routines for busy people"
+       }
+      ],
+      "font": "roboto",
+      "size": 43.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fitness-06": {
+    "id": "fitness-06",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 855,
+    "url": "/templates/assets/fitness-06.webp",
+    "name": "fitness-06"
+   }
+  },
+  "meta": {
+   "templateId": "yb3-split-fitness",
+   "locale": "en",
+   "tags": [
+    "youtube",
+    "channel art",
+    "fitness",
+    "english"
+   ]
+  }
+ }
+}

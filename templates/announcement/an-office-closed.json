@@ -1,0 +1,282 @@
+{
+ "id": "an-office-closed",
+ "title": {
+  "en": "Office closed notice",
+  "bn": "অফিস বন্ধের নোটিশ"
+ },
+ "category": "announcement",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "notice",
+  "office",
+  "holiday"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "an-office-closed",
+  "name": "Office closed notice",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "an-office-closed-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ffffff"
+      },
+      {
+       "o": 1,
+       "c": "#f1f5f9"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "an-office-closed-0",
+      "type": "shape",
+      "name": "Frame",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "d": "M43.2 43.2L1036.8 43.2L1036.8 1036.8L43.2 1036.8ZM46.980000000000004 46.980000000000004L46.980000000000004 1033.02L1033.02 1033.02L1033.02 46.980000000000004ZM67 67L1013 67L1013 1013L67 1013ZM68.85000000000001 68.85000000000001L68.85000000000001 1011.15L1011.15 1011.15L1011.15 68.85000000000001Z"
+     },
+     {
+      "id": "an-office-closed-1",
+      "type": "shape",
+      "name": "Medallion",
+      "shape": "ellipse",
+      "x": 459,
+      "y": 102.6,
+      "w": 162,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "an-office-closed-2",
+      "type": "icon",
+      "name": "Medallion icon",
+      "icon": "lucide:bell",
+      "x": 494.64,
+      "y": 138.24,
+      "w": 90.72,
+      "h": 90.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "an-office-closed-i",
+      "type": "text",
+      "name": "Kicker",
+      "x": 140.4,
+      "y": 307.87,
+      "w": 799.2,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Notice"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an-office-closed-j",
+      "type": "text",
+      "name": "Headline",
+      "x": 140.4,
+      "y": 377.25,
+      "w": 799.2,
+      "h": 305.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Our office is closed on Thursday"
+       }
+      ],
+      "font": "poppins",
+      "size": 94.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an-office-closed-k",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "line",
+      "x": 453.6,
+      "y": 713.85,
+      "w": 172.8,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "stroke": {
+       "c": "#0f766e",
+       "w": 4.32
+      }
+     },
+     {
+      "id": "an-office-closed-l",
+      "type": "text",
+      "name": "Message",
+      "x": 140.4,
+      "y": 756.05,
+      "w": 799.2,
+      "h": 110.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "We will reply to every message on Friday morning. Thank you for your patience."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an-office-closed-m",
+      "type": "text",
+      "name": "Date",
+      "x": 140.4,
+      "y": 902.33,
+      "w": 799.2,
+      "h": 53.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thursday, 26 March"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 35.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an-office-closed-n",
+      "type": "text",
+      "name": "Signature",
+      "x": 140.4,
+      "y": 972,
+      "w": 799.2,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nodi Consulting"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "an-office-closed",
+   "locale": "en",
+   "tags": [
+    "notice",
+    "office",
+    "holiday"
+   ]
+  }
+ }
+}

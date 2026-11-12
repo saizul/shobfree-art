@@ -1,0 +1,271 @@
+{
+ "id": "st-recipe-bn",
+ "title": {
+  "en": "Recipe story",
+  "bn": "রেসিপি স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "food",
+  "recipe",
+  "story"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri",
+  "baloo-da-2"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st-recipe-bn",
+  "name": "Recipe story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st-recipe-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fff1ec"
+    },
+    "objects": [
+     {
+      "id": "st-recipe-bn-0",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-09",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1152,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 300,
+       "y": 0,
+       "w": 1000,
+       "h": 1067
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st-recipe-bn-1",
+      "type": "shape",
+      "name": "Wave",
+      "shape": "path",
+      "x": 0,
+      "y": 960,
+      "w": 1080,
+      "h": 960,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff1ec"
+      },
+      "d": "M0 960L0 59.7C45 59.7 45 64.1 90 64.1C135 64.1 135 49.9 180 49.9C225 49.9 225 25.5 270 25.5C315 25.5 315 5.1 360 5.1C405 5.1 405 0.7 450 0.7C495 0.7 495 14.9 540 14.9C585 14.9 585 39.3 630 39.3C675 39.3 675 59.7 720 59.7C765 59.7 765 64.1 810 64.1C855 64.1 855 49.9 900 49.9C945 49.9 945 25.5 990 25.5C1035 25.5 1035 5.1 1080 5.1L1080 960Z"
+     },
+     {
+      "id": "st-recipe-bn-3",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 97.2,
+      "y": 230.4,
+      "w": 274.32,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "radius": 40.5
+     },
+     {
+      "id": "st-recipe-bn-2",
+      "type": "text",
+      "name": "Tag",
+      "x": 126.36000000000001,
+      "y": 246.59999999999997,
+      "w": 216,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আজকের রেসিপি"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st-recipe-bn-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 97.2,
+      "y": 1094.4,
+      "w": 885.6,
+      "h": 273.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "দশ মিনিটে ডিম ভুনা"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 118.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st-recipe-bn-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 97.2,
+      "y": 1400.04,
+      "w": 885.6,
+      "h": 136.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "পেঁয়াজ, কাঁচা মরিচ আর একটু হলুদ — গরম ভাতের সাথে অসাধারণ।"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 45.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st-recipe-bn-6",
+      "type": "icon",
+      "name": "Swipe arrow",
+      "icon": "lucide:chevrons-up",
+      "x": 502.2,
+      "y": 1593.6,
+      "w": 75.6,
+      "h": 75.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "st-recipe-bn-8",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 377.45,
+      "y": 1680,
+      "w": 325.1,
+      "h": 91.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "radius": 45.885
+     },
+     {
+      "id": "st-recipe-bn-7",
+      "type": "text",
+      "name": "Call to action",
+      "x": 410.5,
+      "y": 1698.36,
+      "w": 259,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "পুরো রেসিপি দেখুন"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff1ec"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-09": {
+    "id": "food-09",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/food-09.webp",
+    "name": "food-09"
+   }
+  },
+  "meta": {
+   "templateId": "st-recipe-bn",
+   "locale": "bn",
+   "tags": [
+    "food",
+    "recipe",
+    "story"
+   ]
+  }
+ }
+}

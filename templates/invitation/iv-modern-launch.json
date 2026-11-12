@@ -1,0 +1,338 @@
+{
+ "id": "iv-modern-launch",
+ "title": {
+  "en": "Launch party invitation",
+  "bn": "লঞ্চ পার্টির আমন্ত্রণ"
+ },
+ "category": "invitation",
+ "size": {
+  "w": 1500,
+  "h": 2100,
+  "presetId": "invitation-5x7"
+ },
+ "tags": [
+  "invitation",
+  "launch",
+  "party"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "iv-modern-launch",
+  "name": "Launch party invitation",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1500,
+   "h": 2100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "invitation-5x7"
+  },
+  "pages": [
+   {
+    "id": "iv-modern-launch-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "iv-modern-launch-0",
+      "type": "shape",
+      "name": "Colour block",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1500,
+      "h": 1155,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "iv-modern-launch-1",
+      "type": "shape",
+      "name": "Circle",
+      "shape": "ellipse",
+      "x": 945,
+      "y": 720,
+      "w": 660,
+      "h": 660,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      }
+     },
+     {
+      "id": "iv-modern-launch-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 135,
+      "y": 765.15,
+      "w": 1230,
+      "h": 56.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "You are invited"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 45,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv-modern-launch-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 135,
+      "y": 866.4,
+      "w": 1200,
+      "h": 183.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Launch night"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 180,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv-modern-launch-4",
+      "type": "text",
+      "name": "Message",
+      "x": 135,
+      "y": 1260,
+      "w": 930,
+      "h": 153,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Be the first to try our new app. Snacks, music and a short demo."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 51,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv-modern-launch-5",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:calendar",
+      "x": 135,
+      "y": 1473,
+      "w": 61.88,
+      "h": 61.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "iv-modern-launch-6",
+      "type": "text",
+      "name": "List item",
+      "x": 234,
+      "y": 1473,
+      "w": 1131,
+      "h": 74.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thursday 9 April"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 49.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv-modern-launch-7",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:clock",
+      "x": 135,
+      "y": 1577.25,
+      "w": 61.88,
+      "h": 61.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "iv-modern-launch-8",
+      "type": "text",
+      "name": "List item",
+      "x": 234,
+      "y": 1577.25,
+      "w": 1131,
+      "h": 74.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7 PM onwards"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 49.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv-modern-launch-9",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:map-pin",
+      "x": 135,
+      "y": 1681.5,
+      "w": 61.88,
+      "h": 61.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "iv-modern-launch-a",
+      "type": "text",
+      "name": "List item",
+      "x": 234,
+      "y": 1681.5,
+      "w": 1131,
+      "h": 74.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Level 12, Skyline Tower"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 49.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv-modern-launch-b",
+      "type": "text",
+      "name": "RSVP",
+      "x": 135,
+      "y": 1815.75,
+      "w": 1230,
+      "h": 52.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "RSVP: hello@lipi.example"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "iv-modern-launch",
+   "locale": "en",
+   "tags": [
+    "invitation",
+    "launch",
+    "party"
+   ]
+  }
+ }
+}

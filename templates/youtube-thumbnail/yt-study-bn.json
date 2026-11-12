@@ -1,0 +1,209 @@
+{
+ "id": "yt-study-bn",
+ "title": {
+  "en": "Study tips thumbnail",
+  "bn": "পড়াশোনার টিপস থাম্বনেইল"
+ },
+ "category": "youtube-thumbnail",
+ "size": {
+  "w": 1280,
+  "h": 720,
+  "presetId": "yt-thumb"
+ },
+ "tags": [
+  "youtube",
+  "education",
+  "study"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "anek-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "yt-study-bn",
+  "name": "Study tips thumbnail",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1280,
+   "h": 720,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "yt-thumb"
+  },
+  "pages": [
+   {
+    "id": "yt-study-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#eff6ff"
+    },
+    "objects": [
+     {
+      "id": "yt-study-bn-0",
+      "type": "shape",
+      "name": "Side panel",
+      "shape": "rect",
+      "x": 793.6,
+      "y": 0,
+      "w": 486.4,
+      "h": 720,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "yt-study-bn-1",
+      "type": "image",
+      "name": "Photo: books",
+      "asset": "books-02",
+      "x": 844.8,
+      "y": 86.4,
+      "w": 384,
+      "h": 547.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 302,
+       "y": 0,
+       "w": 676,
+       "h": 964
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "yt-study-bn-2",
+      "type": "text",
+      "name": "Number",
+      "x": 43.2,
+      "y": 21.6,
+      "w": 243,
+      "h": 360,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৫"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 360,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt-study-bn-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 43.2,
+      "y": 388.8,
+      "w": 691.2,
+      "h": 186.91,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "টিপসে পরীক্ষার প্রস্তুতি"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 79.2,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt-study-bn-4",
+      "type": "text",
+      "name": "Subheading",
+      "x": 43.2,
+      "y": 590.11,
+      "w": 691.2,
+      "h": 52.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "এসএসসি ও এইচএসসির জন্য"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 36,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt-study-bn-5",
+      "type": "shape",
+      "name": "Sparkle",
+      "shape": "path",
+      "x": 300.6,
+      "y": 86.4,
+      "w": 115.2,
+      "h": 115.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#93c5fd"
+      },
+      "d": "M57.6 0Q78.3 36.9 115.2 57.6Q78.3 78.3 57.6 115.2Q36.9 78.3 0 57.6Q36.9 36.9 57.6 0Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "books-02": {
+    "id": "books-02",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 964,
+    "url": "/templates/assets/books-02.webp",
+    "name": "books-02"
+   }
+  },
+  "meta": {
+   "templateId": "yt-study-bn",
+   "locale": "bn",
+   "tags": [
+    "youtube",
+    "education",
+    "study"
+   ]
+  }
+ }
+}

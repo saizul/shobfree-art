@@ -1,0 +1,704 @@
+{
+ "id": "tk2-concert",
+ "title": {
+  "en": "Concert ticket",
+  "bn": "কনসার্টের টিকিট"
+ },
+ "category": "event-ticket",
+ "size": {
+  "w": 2362,
+  "h": 827,
+  "presetId": "ticket"
+ },
+ "tags": [
+  "ticket",
+  "concert",
+  "music"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "bebas-neue",
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#2b1055",
+  "#ffffff",
+  "#ff8a65",
+  "#feb47b",
+  "#e9d5ff"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "tk2-concert",
+  "name": "Concert ticket",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2362,
+   "h": 827,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "ticket"
+  },
+  "pages": [
+   {
+    "id": "tk2-concert-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#2b1055"
+    },
+    "objects": [
+     {
+      "id": "tk2-concert-0",
+      "type": "shape",
+      "name": "Colour field",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 744.03,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "d": "M0 0L744.03 0L531.4499999999999 827L0 827Z"
+     },
+     {
+      "id": "tk2-concert-1",
+      "type": "shape",
+      "name": "Field texture",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 744.03,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2b105514"
+      },
+      "d": "M0 0L0 0L8.3 0L0 8.3ZM0 49.6L49.6 0L57.9 0L0 57.9ZM0 99.2L99.2 0L107.5 0L0 107.5ZM0 148.9L148.9 0L157.1 0L0 157.1ZM0 198.5L198.5 0L206.8 0L0 206.8ZM0 248.1L248.1 0L256.4 0L0 256.4ZM0 297.7L297.7 0L306 0L0 306ZM0 347.3L347.3 0L355.6 0L0 355.6ZM0 397L397 0L405.2 0L0 405.2ZM0 446.6L446.6 0L454.9 0L0 454.9ZM0 496.2L496.2 0L504.5 0L0 504.5ZM0 545.8L545.8 0L554.1 0L0 554.1ZM0 595.4L595.4 0L603.7 0L0 603.7ZM0 645.1L645.1 0L653.3 0L0 653.3ZM0 694.7L694.7 0L703 0L0 703ZM0 744.3L744 0.3L744 8.5L0 752.6ZM0 793.9L744 49.9L744 58.2L0 802.2ZM16.5 827L744 99.5L744 107.8L24.8 827ZM66.2 827L744 149.1L744 157.4L74.4 827ZM115.8 827L744 198.8L744 207L124.1 827ZM165.4 827L744 248.4L744 256.6L173.7 827ZM215 827L744 298L744 306.3L223.3 827ZM264.6 827L744 347.6L744 355.9L272.9 827ZM314.3 827L744 397.2L744 405.5L322.5 827ZM363.9 827L744 446.9L744 455.1L372.2 827ZM413.5 827L744 496.5L744 504.7L421.8 827ZM463.1 827L744 546.1L744 554.4L471.4 827ZM512.7 827L744 595.7L744 604L521 827ZM562.4 827L744 645.3L744 653.6L570.6 827ZM612 827L744 695L744 703.2L620.3 827ZM661.6 827L744 744.6L744 752.8L669.9 827ZM711.2 827L744 794.2L744 802.5L719.5 827Z"
+     },
+     {
+      "id": "tk2-concert-2",
+      "type": "shape",
+      "name": "Stumps",
+      "shape": "path",
+      "x": 49.62,
+      "y": 496.2,
+      "w": 248.1,
+      "h": 281.18,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055d9"
+      },
+      "d": "M12.4 33.7L29.8 33.7L29.8 281.2L12.4 281.2ZM78.2 33.7L95.5 33.7L95.5 281.2L78.2 281.2ZM143.9 33.7L161.3 33.7L161.3 281.2L143.9 281.2ZM7.4 16.9L81.9 16.9L81.9 26.7L7.4 26.7ZM84.4 16.9L158.8 16.9L158.8 26.7L84.4 26.7Z"
+     },
+     {
+      "id": "tk2-concert-3",
+      "type": "shape",
+      "name": "Ball",
+      "shape": "path",
+      "x": 49.62,
+      "y": 496.2,
+      "w": 248.1,
+      "h": 281.18,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#feb47b"
+      },
+      "d": "M156.3 219.3a42.2 42.2 0 1 0 84.4 0a42.2 42.2 0 1 0 -84.4 0Z"
+     },
+     {
+      "id": "tk2-concert-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 49.62,
+      "y": 57.89,
+      "w": 531.45,
+      "h": 119.77,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Winter open-air concert"
+       }
+      ],
+      "font": "inter",
+      "size": 41.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-concert-5",
+      "type": "text",
+      "name": "Event",
+      "x": 49.62,
+      "y": 194.2,
+      "w": 531.45,
+      "h": 209.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Night of Strings"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 113.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-concert-6",
+      "type": "text",
+      "name": "Teams",
+      "x": 797.18,
+      "y": 126.81,
+      "w": 924.71,
+      "h": 182.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ektara Collective · Dotara Duo · The River Room"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 99.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-concert-7",
+      "type": "text",
+      "name": "Details",
+      "x": 797.18,
+      "y": 334.33,
+      "w": 924.71,
+      "h": 59.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sat 17 Jan  ·  6 PM  ·  Lake Park Stage"
+       }
+      ],
+      "font": "inter",
+      "size": 41.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-concert-8",
+      "type": "shape",
+      "name": "Seat cell",
+      "shape": "rect",
+      "x": 797.18,
+      "y": 496.2,
+      "w": 218.77,
+      "h": 248.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3a1763"
+      },
+      "radius": 16.54
+     },
+     {
+      "id": "tk2-concert-9",
+      "type": "text",
+      "name": "Seat label",
+      "x": 813.72,
+      "y": 521.01,
+      "w": 185.69,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gate"
+       }
+      ],
+      "font": "inter",
+      "size": 33.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-concert-a",
+      "type": "text",
+      "name": "Seat value",
+      "x": 813.72,
+      "y": 578.9,
+      "w": 185.69,
+      "h": 85.56,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 93,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-concert-b",
+      "type": "shape",
+      "name": "Seat cell",
+      "shape": "rect",
+      "x": 1032.49,
+      "y": 496.2,
+      "w": 218.77,
+      "h": 248.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3a1763"
+      },
+      "radius": 16.54
+     },
+     {
+      "id": "tk2-concert-c",
+      "type": "text",
+      "name": "Seat label",
+      "x": 1049.03,
+      "y": 521.01,
+      "w": 185.69,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Zone"
+       }
+      ],
+      "font": "inter",
+      "size": 33.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-concert-d",
+      "type": "text",
+      "name": "Seat value",
+      "x": 1049.03,
+      "y": 578.9,
+      "w": 185.69,
+      "h": 85.56,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lawn"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 93,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-concert-e",
+      "type": "shape",
+      "name": "Seat cell",
+      "shape": "rect",
+      "x": 1267.8,
+      "y": 496.2,
+      "w": 218.77,
+      "h": 248.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3a1763"
+      },
+      "radius": 16.54
+     },
+     {
+      "id": "tk2-concert-f",
+      "type": "text",
+      "name": "Seat label",
+      "x": 1284.34,
+      "y": 521.01,
+      "w": 185.69,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Row"
+       }
+      ],
+      "font": "inter",
+      "size": 33.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-concert-g",
+      "type": "text",
+      "name": "Seat value",
+      "x": 1284.34,
+      "y": 578.9,
+      "w": 185.69,
+      "h": 85.56,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "—"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 93,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-concert-h",
+      "type": "shape",
+      "name": "Seat cell",
+      "shape": "rect",
+      "x": 1503.11,
+      "y": 496.2,
+      "w": 218.77,
+      "h": 248.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "radius": 16.54
+     },
+     {
+      "id": "tk2-concert-i",
+      "type": "text",
+      "name": "Seat label",
+      "x": 1519.65,
+      "y": 521.01,
+      "w": 185.69,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pass"
+       }
+      ],
+      "font": "inter",
+      "size": 33.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-concert-j",
+      "type": "text",
+      "name": "Seat value",
+      "x": 1519.65,
+      "y": 578.9,
+      "w": 185.69,
+      "h": 85.56,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "GA"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 93,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-concert-k",
+      "type": "shape",
+      "name": "Stub",
+      "shape": "rect",
+      "x": 1771.5,
+      "y": 0,
+      "w": 590.5,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk2-concert-l",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "line",
+      "x": 1382.81,
+      "y": 408.54,
+      "w": 777.38,
+      "h": 9.92,
+      "rot": 90,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2b105599"
+      },
+      "stroke": {
+       "c": "#2b105599",
+       "w": 4.962,
+       "dash": [
+        14.886,
+        12.405
+       ],
+       "cap": "round"
+      }
+     },
+     {
+      "id": "tk2-concert-m",
+      "type": "shape",
+      "name": "Notch top",
+      "shape": "ellipse",
+      "x": 1730.15,
+      "y": -41.35,
+      "w": 82.7,
+      "h": 82.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk2-concert-n",
+      "type": "shape",
+      "name": "Notch bottom",
+      "shape": "ellipse",
+      "x": 1730.15,
+      "y": 785.65,
+      "w": 82.7,
+      "h": 82.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk2-concert-o",
+      "type": "text",
+      "name": "Ticket type",
+      "x": 1829.39,
+      "y": 186.93,
+      "w": 474.72,
+      "h": 59.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "GENERAL"
+       }
+      ],
+      "font": "inter",
+      "size": 41.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-concert-p",
+      "type": "text",
+      "name": "Price",
+      "x": 1829.39,
+      "y": 275.75,
+      "w": 474.72,
+      "h": 134.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳800"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 107.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-concert-q",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 1876.86,
+      "y": 439.08,
+      "w": 379.78,
+      "h": 124.05,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "d": "M0 0L4 0L4 124.1L0 124.1ZM6.8 0L8.9 0L8.9 124.1L6.8 124.1ZM16.1 0L20.6 0L20.6 124.1L16.1 124.1ZM24.7 0L27.2 0L27.2 124.1L24.7 124.1ZM33.5 0L36.3 0L36.3 124.1L33.5 124.1ZM43.1 0L50 0L50 124.1L43.1 124.1ZM52.8 0L56.8 0L56.8 124.1L52.8 124.1ZM63.1 0L71 0L71 124.1L63.1 124.1ZM78.3 0L86.6 0L86.6 124.1L78.3 124.1ZM92 0L98.2 0L98.2 124.1L92 124.1ZM106.1 0L110.5 0L110.5 124.1L106.1 124.1ZM113.3 0L116.1 0L116.1 124.1L113.3 124.1ZM120.2 0L126.6 0L126.6 124.1L120.2 124.1ZM132.9 0L136.4 0L136.4 124.1L132.9 124.1ZM141.5 0L146 0L146 124.1L141.5 124.1ZM150.1 0L153.5 0L153.5 124.1L150.1 124.1ZM159.3 0L165 0L165 124.1L159.3 124.1ZM167.7 0L169.8 0L169.8 124.1L167.7 124.1ZM177.7 0L181.5 0L181.5 124.1L177.7 124.1ZM187.2 0L194.5 0L194.5 124.1L187.2 124.1ZM199 0L202.7 0L202.7 124.1L199 124.1ZM209.5 0L212 0L212 124.1L209.5 124.1ZM219.5 0L222.4 0L222.4 124.1L219.5 124.1ZM229.5 0L231.6 0L231.6 124.1L229.5 124.1ZM236.9 0L243.6 0L243.6 124.1L236.9 124.1ZM248.2 0L256.1 0L256.1 124.1L248.2 124.1ZM259.2 0L267 0L267 124.1L259.2 124.1ZM274.4 0L282.5 0L282.5 124.1L274.4 124.1ZM285.4 0L290.8 0L290.8 124.1L285.4 124.1ZM298.4 0L302.1 0L302.1 124.1L298.4 124.1ZM308.2 0L312.6 0L312.6 124.1L308.2 124.1ZM315.5 0L322.7 0L322.7 124.1L315.5 124.1ZM331.1 0L338.7 0L338.7 124.1L331.1 124.1ZM341.6 0L347.9 0L347.9 124.1L341.6 124.1ZM352 0L355 0L355 124.1L352 124.1ZM363.3 0L368.1 0L368.1 124.1L363.3 124.1ZM371.8 0L377.2 0L377.2 124.1L371.8 124.1Z"
+     },
+     {
+      "id": "tk2-concert-r",
+      "type": "text",
+      "name": "Ticket number",
+      "x": 1829.39,
+      "y": 592.07,
+      "w": 474.72,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No. 003117"
+       }
+      ],
+      "font": "inter",
+      "size": 33.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "tk2-concert",
+   "locale": "en",
+   "tags": [
+    "ticket",
+    "concert",
+    "music"
+   ]
+  }
+ }
+}

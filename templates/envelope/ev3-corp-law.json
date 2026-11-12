@@ -1,0 +1,325 @@
+{
+ "id": "ev3-corp-law",
+ "title": {
+  "en": "Law firm envelope",
+  "bn": "আইন প্রতিষ্ঠানের খাম"
+ },
+ "category": "envelope",
+ "size": {
+  "w": 2598,
+  "h": 1299,
+  "presetId": "envelope-dl"
+ },
+ "tags": [
+  "envelope",
+  "corporate",
+  "law"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-serif-display",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ev3-corp-law",
+  "name": "Law firm envelope",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2598,
+   "h": 1299,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "envelope-dl"
+  },
+  "pages": [
+   {
+    "id": "ev3-corp-law-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "ev3-corp-law-0",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "rect",
+      "x": 103.92,
+      "y": 103.92,
+      "w": 129.9,
+      "h": 129.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "radius": 25.98
+     },
+     {
+      "id": "ev3-corp-law-1",
+      "type": "icon",
+      "name": "Logo icon",
+      "icon": "lucide:scale",
+      "x": 129.9,
+      "y": 129.9,
+      "w": 77.94,
+      "h": 77.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "ev3-corp-law-2",
+      "type": "text",
+      "name": "Company",
+      "x": 272.79,
+      "y": 97.43,
+      "w": 1039.2,
+      "h": 62.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Haque & Associates"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 59.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ev3-corp-law-3",
+      "type": "text",
+      "name": "Return address",
+      "x": 272.79,
+      "y": 188.36,
+      "w": 1039.2,
+      "h": 147.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Suite 7B, Paltan Tower, Dhaka 1000\n+880 1700 000000\nhaquelaw.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ev3-corp-law-4",
+      "type": "shape",
+      "name": "Bottom strip",
+      "shape": "rect",
+      "x": 0,
+      "y": 1182.09,
+      "w": 2598,
+      "h": 116.91,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      }
+     },
+     {
+      "id": "ev3-corp-law-5",
+      "type": "shape",
+      "name": "Accent strip",
+      "shape": "rect",
+      "x": 0,
+      "y": 1156.11,
+      "w": 909.3,
+      "h": 25.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      }
+     },
+     {
+      "id": "ev3-corp-law-6",
+      "type": "text",
+      "name": "Tagline",
+      "x": 103.92,
+      "y": 1215.2,
+      "w": 1558.8,
+      "h": 50.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Advocates · Supreme Court of Bangladesh"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ev3-corp-law-7",
+      "type": "text",
+      "name": "Address label",
+      "x": 1299,
+      "y": 480.63,
+      "w": 1091.16,
+      "h": 58.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "To"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 39,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ev3-corp-law-8",
+      "type": "shape",
+      "name": "Address line 1",
+      "shape": "line",
+      "x": 1299,
+      "y": 647.55,
+      "w": 1091.16,
+      "h": 3.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a4366"
+      },
+      "stroke": {
+       "c": "#102a4366",
+       "w": 1.9485,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "ev3-corp-law-9",
+      "type": "shape",
+      "name": "Address line 2",
+      "shape": "line",
+      "x": 1299,
+      "y": 777.45,
+      "w": 1091.16,
+      "h": 3.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a4366"
+      },
+      "stroke": {
+       "c": "#102a4366",
+       "w": 1.9485,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "ev3-corp-law-a",
+      "type": "shape",
+      "name": "Address line 3",
+      "shape": "line",
+      "x": 1299,
+      "y": 907.35,
+      "w": 1091.16,
+      "h": 3.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a4366"
+      },
+      "stroke": {
+       "c": "#102a4366",
+       "w": 1.9485,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "ev3-corp-law-b",
+      "type": "shape",
+      "name": "Address line 4",
+      "shape": "line",
+      "x": 1299,
+      "y": 1037.25,
+      "w": 1091.16,
+      "h": 3.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a4366"
+      },
+      "stroke": {
+       "c": "#102a4366",
+       "w": 1.9485,
+       "cap": "butt"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ev3-corp-law",
+   "locale": "en",
+   "tags": [
+    "envelope",
+    "corporate",
+    "law"
+   ]
+  }
+ }
+}

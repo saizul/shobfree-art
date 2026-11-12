@@ -1,0 +1,828 @@
+{
+ "id": "sa3-grid-florist",
+ "title": {
+  "en": "Florist deals grid post",
+  "bn": "ফুলের দোকানের অফার গ্রিড পোস্ট"
+ },
+ "category": "sale",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "fb-portrait"
+ },
+ "tags": [
+  "sale",
+  "florist",
+  "flowers",
+  "gift"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display",
+  "noto-serif-bengali",
+  "noto-sans-bengali"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "sa3-grid-florist",
+  "name": "Florist deals grid post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-portrait"
+  },
+  "pages": [
+   {
+    "id": "sa3-grid-florist-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fbf5f3"
+      },
+      {
+       "o": 1,
+       "c": "#f6e7e2"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "sa3-grid-florist-a",
+      "type": "text",
+      "name": "Kicker",
+      "x": 54,
+      "y": 53.76,
+      "w": 734.4,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Valentine week"
+       }
+      ],
+      "font": "lato",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-florist-b",
+      "type": "text",
+      "name": "Headline",
+      "x": 54,
+      "y": 109.86,
+      "w": 686.88,
+      "h": 119.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fresh bouquets, sweeter prices"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 55.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-florist-c",
+      "type": "shape",
+      "name": "Offer badge",
+      "shape": "path",
+      "x": 776.52,
+      "y": 42.12,
+      "w": 261.36,
+      "h": 261.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "d": "M130.7 0L144.2 19.1L162 3.8L170.5 25.6L191.4 15L194.5 38.2L217.3 32.9L214.8 56.2L238.2 56.4L230.2 78.5L252.9 84.3L239.8 103.8L260.4 114.9L243.1 130.7L260.4 146.4L239.8 157.6L252.9 177L230.2 182.9L238.2 204.9L214.8 205.2L217.3 228.5L194.5 223.2L191.4 246.4L170.5 235.8L162 257.6L144.2 242.2L130.7 261.4L117.1 242.2L99.4 257.6L90.8 235.8L69.9 246.4L66.8 223.2L44 228.5L46.6 205.2L23.1 204.9L31.2 182.9L8.5 177L21.6 157.6L1 146.4L18.3 130.7L1 114.9L21.6 103.8L8.5 84.3L31.2 78.5L23.1 56.4L46.6 56.2L44 32.9L66.8 38.2L69.9 15L90.8 25.6L99.4 3.8L117.1 19.1Z"
+     },
+     {
+      "id": "sa3-grid-florist-d",
+      "type": "text",
+      "name": "Offer",
+      "x": 812.16,
+      "y": 116.37,
+      "w": 190.08,
+      "h": 112.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "30% OFF"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 59.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 0.95,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-florist-e",
+      "type": "shape",
+      "name": "Tile",
+      "shape": "rect",
+      "x": 54,
+      "y": 334.8,
+      "w": 469.8,
+      "h": 426.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 27,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 4.32,
+       "blur": 15.12
+      }
+     },
+     {
+      "id": "sa3-grid-florist-f",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 351,
+      "w": 437.4,
+      "h": 307.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0dcd5"
+      },
+      "radius": 19.44
+     },
+     {
+      "id": "sa3-grid-florist-g",
+      "type": "image",
+      "name": "Photo: flowers",
+      "asset": "flowers-16",
+      "x": 70.2,
+      "y": 351,
+      "w": 437.4,
+      "h": 307.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 34,
+       "y": 0,
+       "w": 1212,
+       "h": 853
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "sa3-grid-florist-h",
+      "type": "text",
+      "name": "Product",
+      "x": 81,
+      "y": 670.68,
+      "w": 258.39,
+      "h": 32.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Red rose bouquet"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-florist-i",
+      "type": "text",
+      "name": "Price",
+      "x": 312.39,
+      "y": 664.2,
+      "w": 184.41,
+      "h": 50.57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,890"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 38.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-florist-j",
+      "type": "text",
+      "name": "Old price",
+      "x": 312.39,
+      "y": 716.93,
+      "w": 184.41,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳2,700"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 24.8,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true,
+      "strike": true
+     },
+     {
+      "id": "sa3-grid-florist-k",
+      "type": "shape",
+      "name": "Tile",
+      "shape": "rect",
+      "x": 556.2,
+      "y": 334.8,
+      "w": 469.8,
+      "h": 426.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 27,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 4.32,
+       "blur": 15.12
+      }
+     },
+     {
+      "id": "sa3-grid-florist-l",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 572.4,
+      "y": 351,
+      "w": 437.4,
+      "h": 307.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0dcd5"
+      },
+      "radius": 19.44
+     },
+     {
+      "id": "sa3-grid-florist-m",
+      "type": "image",
+      "name": "Photo: flowers",
+      "asset": "flowers-05",
+      "x": 572.4,
+      "y": 351,
+      "w": 437.4,
+      "h": 307.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 42,
+       "y": 0,
+       "w": 1516,
+       "h": 1067
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "sa3-grid-florist-n",
+      "type": "text",
+      "name": "Product",
+      "x": 583.2,
+      "y": 670.68,
+      "w": 258.39,
+      "h": 32.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tulip mix"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-florist-o",
+      "type": "text",
+      "name": "Price",
+      "x": 814.59,
+      "y": 664.2,
+      "w": 184.41,
+      "h": 50.57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳2,240"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 38.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-florist-p",
+      "type": "text",
+      "name": "Old price",
+      "x": 814.59,
+      "y": 716.93,
+      "w": 184.41,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳3,200"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 24.8,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true,
+      "strike": true
+     },
+     {
+      "id": "sa3-grid-florist-q",
+      "type": "shape",
+      "name": "Tile",
+      "shape": "rect",
+      "x": 54,
+      "y": 793.8,
+      "w": 469.8,
+      "h": 426.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 27,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 4.32,
+       "blur": 15.12
+      }
+     },
+     {
+      "id": "sa3-grid-florist-r",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 70.2,
+      "y": 810,
+      "w": 437.4,
+      "h": 307.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0dcd5"
+      },
+      "radius": 19.44
+     },
+     {
+      "id": "sa3-grid-florist-s",
+      "type": "image",
+      "name": "Photo: flowers",
+      "asset": "flowers-17",
+      "x": 70.2,
+      "y": 810,
+      "w": 437.4,
+      "h": 307.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 30,
+       "w": 1280,
+       "h": 901
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "sa3-grid-florist-t",
+      "type": "text",
+      "name": "Product",
+      "x": 81,
+      "y": 1129.68,
+      "w": 258.39,
+      "h": 65.23,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rajanigandha bunch"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-florist-u",
+      "type": "text",
+      "name": "Price",
+      "x": 312.39,
+      "y": 1123.2,
+      "w": 184.41,
+      "h": 50.57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳450"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 38.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-florist-v",
+      "type": "text",
+      "name": "Old price",
+      "x": 312.39,
+      "y": 1175.93,
+      "w": 184.41,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳650"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 24.8,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true,
+      "strike": true
+     },
+     {
+      "id": "sa3-grid-florist-w",
+      "type": "shape",
+      "name": "Tile",
+      "shape": "rect",
+      "x": 556.2,
+      "y": 793.8,
+      "w": 469.8,
+      "h": 426.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 27,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 4.32,
+       "blur": 15.12
+      }
+     },
+     {
+      "id": "sa3-grid-florist-x",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 572.4,
+      "y": 810,
+      "w": 437.4,
+      "h": 307.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0dcd5"
+      },
+      "radius": 19.44
+     },
+     {
+      "id": "sa3-grid-florist-y",
+      "type": "image",
+      "name": "Photo: flowers",
+      "asset": "flowers-10",
+      "x": 572.4,
+      "y": 810,
+      "w": 437.4,
+      "h": 307.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 37,
+       "w": 1600,
+       "h": 1126
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "sa3-grid-florist-z",
+      "type": "text",
+      "name": "Product",
+      "x": 583.2,
+      "y": 1129.68,
+      "w": 258.39,
+      "h": 32.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Orchid in a pot"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-florist-10",
+      "type": "text",
+      "name": "Price",
+      "x": 814.59,
+      "y": 1123.2,
+      "w": 184.41,
+      "h": 50.57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,690"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 38.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-grid-florist-11",
+      "type": "text",
+      "name": "Old price",
+      "x": 814.59,
+      "y": 1175.93,
+      "w": 184.41,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳2,400"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 24.8,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true,
+      "strike": true
+     },
+     {
+      "id": "sa3-grid-florist-12",
+      "type": "shape",
+      "name": "Deadline bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 1252.8,
+      "w": 1080,
+      "h": 97.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      }
+     },
+     {
+      "id": "sa3-grid-florist-13",
+      "type": "text",
+      "name": "Deadline",
+      "x": 54,
+      "y": 1280.33,
+      "w": 972,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Order by 13 February   ·   petalpost.example"
+       }
+      ],
+      "font": "lato",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbf5f3"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "flowers-16": {
+    "id": "flowers-16",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 853,
+    "url": "/templates/assets/flowers-16.webp",
+    "name": "flowers-16"
+   },
+   "flowers-05": {
+    "id": "flowers-05",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/flowers-05.webp",
+    "name": "flowers-05"
+   },
+   "flowers-17": {
+    "id": "flowers-17",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/flowers-17.webp",
+    "name": "flowers-17"
+   },
+   "flowers-10": {
+    "id": "flowers-10",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/flowers-10.webp",
+    "name": "flowers-10"
+   }
+  },
+  "meta": {
+   "templateId": "sa3-grid-florist",
+   "locale": "en",
+   "tags": [
+    "sale",
+    "florist",
+    "flowers",
+    "gift"
+   ]
+  }
+ }
+}

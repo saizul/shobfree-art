@@ -1,0 +1,8 @@
+---
+import View from '../../../../views/GalleryPage.astro';
+import { galleryCategories, pagedParams } from '../../../../lib/gallery';
+export function getStaticPaths() {
+  return galleryCategories().flatMap((c) => pagedParams(c.id).map((p) => ({ params: { cat: c.id, n: p.params.n } })));
+}
+---
+<View lang="en" cat={Astro.params.cat} page={Number(Astro.params.n)} />

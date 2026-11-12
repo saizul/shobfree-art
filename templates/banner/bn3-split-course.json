@@ -1,0 +1,310 @@
+{
+ "id": "bn3-split-course",
+ "title": {
+  "en": "Online course web banner",
+  "bn": "অনলাইন কোর্সের ওয়েব ব্যানার"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "banner",
+  "course",
+  "education",
+  "web"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn3-split-course",
+  "name": "Online course web banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bn3-split-course-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#eff6ff"
+      },
+      {
+       "o": 1,
+       "c": "#dbeafe"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bn3-split-course-0",
+      "type": "shape",
+      "name": "Rings",
+      "shape": "path",
+      "x": 559.44,
+      "y": 0,
+      "w": 628,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed84d"
+      },
+      "d": "M0 314a314 314 0 1 0 628 0a314 314 0 1 0 -628 0ZM1.9 314a312.1 312.1 0 1 1 624.2 0a312.1 312.1 0 1 1 -624.2 0ZM78.5 314a235.5 235.5 0 1 0 471 0a235.5 235.5 0 1 0 -471 0ZM80.4 314a233.6 233.6 0 1 1 467.2 0a233.6 233.6 0 1 1 -467.2 0ZM157 314a157 157 0 1 0 314 0a157 157 0 1 0 -314 0ZM158.9 314a155.1 155.1 0 1 1 310.2 0a155.1 155.1 0 1 1 -310.2 0ZM235.5 314a78.5 78.5 0 1 0 157 0a78.5 78.5 0 1 0 -157 0ZM237.4 314a76.6 76.6 0 1 1 153.2 0a76.6 76.6 0 1 1 -153.2 0Z"
+     },
+     {
+      "id": "bn3-split-course-1",
+      "type": "shape",
+      "name": "Disc",
+      "shape": "ellipse",
+      "x": 667.46,
+      "y": 82.9,
+      "w": 512.45,
+      "h": 512.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "bn3-split-course-2",
+      "type": "image",
+      "name": "Photo: workspace",
+      "asset": "workspace-02",
+      "x": 634.8,
+      "y": 62.8,
+      "w": 502.4,
+      "h": 502.4,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 267,
+       "y": 0,
+       "w": 1067,
+       "h": 1067
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "bn3-split-course-3",
+      "type": "shape",
+      "name": "Sticker",
+      "shape": "ellipse",
+      "x": 577.02,
+      "y": 67.82,
+      "w": 190.91,
+      "h": 190.91,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#93c5fd"
+      }
+     },
+     {
+      "id": "bn3-split-course-4",
+      "type": "text",
+      "name": "Sticker text",
+      "x": 596.12,
+      "y": 148.37,
+      "w": 152.73,
+      "h": 29.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "20% off"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31.4,
+      "weight": 800,
+      "align": "center",
+      "lineH": 0.95,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn3-split-course-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 62.8,
+      "y": 85.87,
+      "w": 471.52,
+      "h": 30.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New batch · 12 weeks"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 20.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn3-split-course-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 62.8,
+      "y": 128.58,
+      "w": 471.52,
+      "h": 255.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Learn UI design from scratch"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 81,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn3-split-course-7",
+      "type": "text",
+      "name": "Subheading",
+      "x": 62.8,
+      "y": 402.57,
+      "w": 424.37,
+      "h": 64.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Live classes, mentor reviews and a real portfolio."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 21.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn3-split-course-9",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 62.8,
+      "y": 491.89,
+      "w": 189.17,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "radius": 25.123
+     },
+     {
+      "id": "bn3-split-course-8",
+      "type": "text",
+      "name": "Call to action",
+      "x": 80.88640000000001,
+      "y": 501.93,
+      "w": 153,
+      "h": 30.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Enrol now"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 20.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "workspace-02": {
+    "id": "workspace-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/workspace-02.webp",
+    "name": "workspace-02"
+   }
+  },
+  "meta": {
+   "templateId": "bn3-split-course",
+   "locale": "en",
+   "tags": [
+    "banner",
+    "course",
+    "education",
+    "web"
+   ]
+  }
+ }
+}

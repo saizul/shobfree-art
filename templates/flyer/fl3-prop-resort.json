@@ -1,0 +1,929 @@
+{
+ "id": "fl3-prop-resort",
+ "title": {
+  "en": "Holiday cottage flyer",
+  "bn": "হলিডে কটেজের ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "flyer",
+  "resort",
+  "travel",
+  "stay"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display",
+  "noto-serif-bengali"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl3-prop-resort",
+  "name": "Holiday cottage flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "fl3-prop-resort-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#e6f4f1"
+    },
+    "objects": [
+     {
+      "id": "fl3-prop-resort-6",
+      "type": "text",
+      "name": "Kicker",
+      "x": 148.8,
+      "y": 169.45,
+      "w": 2182.4,
+      "h": 104.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weekend getaway"
+       }
+      ],
+      "font": "lato",
+      "size": 69.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 148.8,
+      "y": 303.31,
+      "w": 2182.4,
+      "h": 201.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lake cottage for families"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 186.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-8",
+      "type": "text",
+      "name": "Location",
+      "x": 148.8,
+      "y": 534.27,
+      "w": 2182.4,
+      "h": 111.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mayurpankhi Resort, Gazipur"
+       }
+      ],
+      "font": "lato",
+      "size": 74.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-9",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 720.27,
+      "w": 2182.4,
+      "h": 1192.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#bfe0da"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl3-prop-resort-a",
+      "type": "image",
+      "name": "Photo: bangladesh",
+      "asset": "bangladesh-03",
+      "x": 148.8,
+      "y": 720.27,
+      "w": 2182.4,
+      "h": 1192.72,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 554,
+       "w": 900,
+       "h": 492
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "fl3-prop-resort-c",
+      "type": "shape",
+      "name": "Price ribbon",
+      "shape": "path",
+      "x": 1304.8,
+      "y": 1739.39,
+      "w": 1175.2,
+      "h": 272.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "d": "M74.4 0L1175.2 0L1175.2 272.8L74.4 272.8L0 136.4Z",
+      "shadow": {
+       "c": "#00000040",
+       "x": 0,
+       "y": 9.920000000000002,
+       "blur": 29.759999999999998
+      }
+     },
+     {
+      "id": "fl3-prop-resort-b",
+      "type": "text",
+      "name": "Price",
+      "x": 1428.7999999999997,
+      "y": 1795.19,
+      "w": 828,
+      "h": 161.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳8,500 / night"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 124,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-d",
+      "type": "shape",
+      "name": "Spec tile",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2086.59,
+      "w": 508.4,
+      "h": 396.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 37.2,
+      "stroke": {
+       "c": "#06373a1a",
+       "w": 3.7199999999999998
+      }
+     },
+     {
+      "id": "fl3-prop-resort-e",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:bed-double",
+      "x": 343.48,
+      "y": 2136.19,
+      "w": 119.04,
+      "h": 119.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl3-prop-resort-f",
+      "type": "text",
+      "name": "Spec value",
+      "x": 173.6,
+      "y": 2272.59,
+      "w": 458.8,
+      "h": 91.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 84.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-g",
+      "type": "text",
+      "name": "Spec label",
+      "x": 173.6,
+      "y": 2374.27,
+      "w": 458.8,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "bedrooms"
+       }
+      ],
+      "font": "lato",
+      "size": 54.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-h",
+      "type": "shape",
+      "name": "Spec tile",
+      "shape": "rect",
+      "x": 706.8,
+      "y": 2086.59,
+      "w": 508.4,
+      "h": 396.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 37.2,
+      "stroke": {
+       "c": "#06373a1a",
+       "w": 3.7199999999999998
+      }
+     },
+     {
+      "id": "fl3-prop-resort-i",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:users",
+      "x": 901.48,
+      "y": 2136.19,
+      "w": 119.04,
+      "h": 119.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl3-prop-resort-j",
+      "type": "text",
+      "name": "Spec value",
+      "x": 731.6,
+      "y": 2272.59,
+      "w": 458.8,
+      "h": 91.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 84.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-k",
+      "type": "text",
+      "name": "Spec label",
+      "x": 731.6,
+      "y": 2374.27,
+      "w": 458.8,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "guests"
+       }
+      ],
+      "font": "lato",
+      "size": 54.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-l",
+      "type": "shape",
+      "name": "Spec tile",
+      "shape": "rect",
+      "x": 1264.8,
+      "y": 2086.59,
+      "w": 508.4,
+      "h": 396.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 37.2,
+      "stroke": {
+       "c": "#06373a1a",
+       "w": 3.7199999999999998
+      }
+     },
+     {
+      "id": "fl3-prop-resort-m",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:sailboat",
+      "x": 1459.48,
+      "y": 2136.19,
+      "w": 119.04,
+      "h": 119.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl3-prop-resort-n",
+      "type": "text",
+      "name": "Spec value",
+      "x": 1289.6,
+      "y": 2272.59,
+      "w": 458.8,
+      "h": 91.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 84.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-o",
+      "type": "text",
+      "name": "Spec label",
+      "x": 1289.6,
+      "y": 2374.27,
+      "w": 458.8,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "boat"
+       }
+      ],
+      "font": "lato",
+      "size": 54.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-p",
+      "type": "shape",
+      "name": "Spec tile",
+      "shape": "rect",
+      "x": 1822.8,
+      "y": 2086.59,
+      "w": 508.4,
+      "h": 396.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 37.2,
+      "stroke": {
+       "c": "#06373a1a",
+       "w": 3.7199999999999998
+      }
+     },
+     {
+      "id": "fl3-prop-resort-q",
+      "type": "icon",
+      "name": "Spec icon",
+      "icon": "lucide:car",
+      "x": 2017.48,
+      "y": 2136.19,
+      "w": 119.04,
+      "h": 119.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl3-prop-resort-r",
+      "type": "text",
+      "name": "Spec value",
+      "x": 1847.6,
+      "y": 2272.59,
+      "w": 458.8,
+      "h": 91.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2h"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 84.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-s",
+      "type": "text",
+      "name": "Spec label",
+      "x": 1847.6,
+      "y": 2374.27,
+      "w": 458.8,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "from Dhaka"
+       }
+      ],
+      "font": "lato",
+      "size": 54.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-2d",
+      "type": "icon",
+      "name": "Tick",
+      "icon": "lucide:circle-check",
+      "x": 148.8,
+      "y": 2612.35,
+      "w": 51.46,
+      "h": 51.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl3-prop-resort-2e",
+      "type": "text",
+      "name": "Highlight",
+      "x": 272.8,
+      "y": 2607.39,
+      "w": 2058.4,
+      "h": 72.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Breakfast and dinner included"
+       }
+      ],
+      "font": "lato",
+      "size": 48.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-2f",
+      "type": "icon",
+      "name": "Tick",
+      "icon": "lucide:circle-check",
+      "x": 148.8,
+      "y": 2716.81,
+      "w": 51.46,
+      "h": 51.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl3-prop-resort-2g",
+      "type": "text",
+      "name": "Highlight",
+      "x": 272.8,
+      "y": 2711.85,
+      "w": 2058.4,
+      "h": 72.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Private veranda over the pond"
+       }
+      ],
+      "font": "lato",
+      "size": 48.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-2h",
+      "type": "icon",
+      "name": "Tick",
+      "icon": "lucide:circle-check",
+      "x": 148.8,
+      "y": 2821.28,
+      "w": 51.46,
+      "h": 51.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl3-prop-resort-2i",
+      "type": "text",
+      "name": "Highlight",
+      "x": 272.8,
+      "y": 2816.32,
+      "w": 2058.4,
+      "h": 72.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kids’ play area"
+       }
+      ],
+      "font": "lato",
+      "size": 48.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-2j",
+      "type": "icon",
+      "name": "Tick",
+      "icon": "lucide:circle-check",
+      "x": 148.8,
+      "y": 2925.74,
+      "w": 51.46,
+      "h": 51.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl3-prop-resort-2k",
+      "type": "text",
+      "name": "Highlight",
+      "x": 272.8,
+      "y": 2920.78,
+      "w": 2058.4,
+      "h": 72.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free cancellation 3 days before"
+       }
+      ],
+      "font": "lato",
+      "size": 48.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-2l",
+      "type": "shape",
+      "name": "Agent strip",
+      "shape": "rect",
+      "x": 0,
+      "y": 3111.2,
+      "w": 2480,
+      "h": 396.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      }
+     },
+     {
+      "id": "fl3-prop-resort-2m",
+      "type": "shape",
+      "name": "Logo shape",
+      "shape": "ellipse",
+      "x": 148.8,
+      "y": 3185.6,
+      "w": 248,
+      "h": 248,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "fl3-prop-resort-2n",
+      "type": "text",
+      "name": "Logo initials",
+      "x": 173.6,
+      "y": 3258.73,
+      "w": 198.4,
+      "h": 101.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "RD"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 94.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-2o",
+      "type": "shape",
+      "name": "QR backing",
+      "shape": "rect",
+      "x": 2008.8,
+      "y": 3136,
+      "w": 347.2,
+      "h": 347.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 19.840000000000003
+     },
+     {
+      "id": "fl3-prop-resort-2p",
+      "type": "qr",
+      "name": "QR code",
+      "x": 2033.6,
+      "y": 3160.7999999999997,
+      "w": 297.6,
+      "h": 297.6,
+      "rot": 0,
+      "opacity": 1,
+      "text": "https://mayurpankhi.example",
+      "fg": "#111111",
+      "bg": "#ffffff",
+      "ecc": "M"
+     },
+     {
+      "id": "fl3-prop-resort-2q",
+      "type": "text",
+      "name": "Agent",
+      "x": 471.2,
+      "y": 3213.01,
+      "w": 1413.6,
+      "h": 80.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Reservations desk · Mayurpankhi"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-prop-resort-2r",
+      "type": "text",
+      "name": "Agent contact",
+      "x": 471.2,
+      "y": 3313.2,
+      "w": 1413.6,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+880 1700 000000  ·  Mayurpankhi Resort"
+       }
+      ],
+      "font": "lato",
+      "size": 62,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "bangladesh-03": {
+    "id": "bangladesh-03",
+    "mime": "image/webp",
+    "w": 900,
+    "h": 1600,
+    "url": "/templates/assets/bangladesh-03.webp",
+    "name": "bangladesh-03"
+   }
+  },
+  "meta": {
+   "templateId": "fl3-prop-resort",
+   "locale": "en",
+   "tags": [
+    "flyer",
+    "resort",
+    "travel",
+    "stay"
+   ]
+  }
+ }
+}

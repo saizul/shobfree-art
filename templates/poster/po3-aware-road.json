@@ -1,0 +1,945 @@
+{
+ "id": "po3-aware-road",
+ "title": {
+  "en": "Road safety poster",
+  "bn": "সড়ক নিরাপত্তা পোস্টার"
+ },
+ "category": "poster",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "poster",
+  "road safety",
+  "awareness",
+  "public"
+ ],
+ "locale": "en",
+ "fonts": [
+  "source-sans-3",
+  "oswald"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffd23f",
+  "#1a1a1a",
+  "#c81e4a",
+  "#3a3424"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "po3-aware-road",
+  "name": "Road safety poster",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "po3-aware-road-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ffd23f"
+      },
+      {
+       "o": 1,
+       "c": "#ffc61a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "po3-aware-road-0",
+      "type": "shape",
+      "name": "Target",
+      "shape": "path",
+      "x": 1557.44,
+      "y": 19.84,
+      "w": 902.72,
+      "h": 902.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a4d"
+      },
+      "d": "M0 451.4a451.4 451.4 0 1 0 902.7 0a451.4 451.4 0 1 0 -902.7 0ZM19.8 451.4a431.5 431.5 0 1 1 863 0a431.5 431.5 0 1 1 -863 0ZM112.8 451.4a338.5 338.5 0 1 0 677 0a338.5 338.5 0 1 0 -677 0ZM132.7 451.4a318.7 318.7 0 1 1 637.4 0a318.7 318.7 0 1 1 -637.4 0ZM225.7 451.4a225.7 225.7 0 1 0 451.4 0a225.7 225.7 0 1 0 -451.4 0ZM245.5 451.4a205.8 205.8 0 1 1 411.7 0a205.8 205.8 0 1 1 -411.7 0ZM338.5 451.4a112.8 112.8 0 1 0 225.7 0a112.8 112.8 0 1 0 -225.7 0ZM358.4 451.4a93 93 0 1 1 186 0a93 93 0 1 1 -186 0Z"
+     },
+     {
+      "id": "po3-aware-road-1",
+      "type": "shape",
+      "name": "Icon disc",
+      "shape": "ellipse",
+      "x": 1686.4,
+      "y": 148.8,
+      "w": 644.8,
+      "h": 644.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "po3-aware-road-2",
+      "type": "icon",
+      "name": "Main icon",
+      "icon": "lucide:car",
+      "x": 1831.48,
+      "y": 293.88,
+      "w": 354.64,
+      "h": 354.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      }
+     },
+     {
+      "id": "po3-aware-road-k",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 148.8,
+      "w": 759.14,
+      "h": 148.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "radius": 74.38499999999999
+     },
+     {
+      "id": "po3-aware-road-j",
+      "type": "text",
+      "name": "Tag",
+      "x": 202.368,
+      "y": 178.56,
+      "w": 652,
+      "h": 89.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Road safety week"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 59.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-road-l",
+      "type": "text",
+      "name": "Headline",
+      "x": 148.8,
+      "y": 347.17,
+      "w": 1344.16,
+      "h": 369.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Arrive alive. Every trip."
+       }
+      ],
+      "font": "oswald",
+      "size": 181,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-road-m",
+      "type": "text",
+      "name": "Subheading",
+      "x": 148.8,
+      "y": 766.01,
+      "w": 1344.16,
+      "h": 162.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Most crashes are preventable. Six habits that save lives on our roads."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 54.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-road-n",
+      "type": "shape",
+      "name": "Tip card",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1052.61,
+      "w": 1054,
+      "h": 628.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff4c2"
+      },
+      "radius": 49.6,
+      "shadow": {
+       "c": "#0000000f",
+       "x": 0,
+       "y": 7.4399999999999995,
+       "blur": 24.8
+      }
+     },
+     {
+      "id": "po3-aware-road-o",
+      "type": "shape",
+      "name": "Card edge",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1052.61,
+      "w": 29.76,
+      "h": 628.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "po3-aware-road-p",
+      "type": "icon",
+      "name": "Tip icon",
+      "icon": "lucide:hard-hat",
+      "x": 248,
+      "y": 1127.01,
+      "w": 173.6,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "po3-aware-road-q",
+      "type": "text",
+      "name": "Tip",
+      "x": 248,
+      "y": 1350.21,
+      "w": 880.4,
+      "h": 100.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wear a helmet"
+       }
+      ],
+      "font": "oswald",
+      "size": 98.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-road-r",
+      "type": "text",
+      "name": "Tip text",
+      "x": 248,
+      "y": 1475.17,
+      "w": 880.4,
+      "h": 96.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Driver and passenger, always"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 64.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-road-s",
+      "type": "shape",
+      "name": "Tip card",
+      "shape": "rect",
+      "x": 1277.2,
+      "y": 1052.61,
+      "w": 1054,
+      "h": 628.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff4c2"
+      },
+      "radius": 49.6,
+      "shadow": {
+       "c": "#0000000f",
+       "x": 0,
+       "y": 7.4399999999999995,
+       "blur": 24.8
+      }
+     },
+     {
+      "id": "po3-aware-road-t",
+      "type": "shape",
+      "name": "Card edge",
+      "shape": "rect",
+      "x": 1277.2,
+      "y": 1052.61,
+      "w": 29.76,
+      "h": 628.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e4a"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "po3-aware-road-u",
+      "type": "icon",
+      "name": "Tip icon",
+      "icon": "lucide:footprints",
+      "x": 1376.4,
+      "y": 1127.01,
+      "w": 173.6,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "po3-aware-road-z",
+      "type": "text",
+      "name": "Tip",
+      "x": 1376.4,
+      "y": 1350.21,
+      "w": 880.4,
+      "h": 88.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Use the foot-over bridge"
+       }
+      ],
+      "font": "oswald",
+      "size": 86.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-road-10",
+      "type": "text",
+      "name": "Tip text",
+      "x": 1376.4,
+      "y": 1463.55,
+      "w": 880.4,
+      "h": 85.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Never cross on a highway"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 57,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-road-11",
+      "type": "shape",
+      "name": "Tip card",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1755.34,
+      "w": 1054,
+      "h": 628.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff4c2"
+      },
+      "radius": 49.6,
+      "shadow": {
+       "c": "#0000000f",
+       "x": 0,
+       "y": 7.4399999999999995,
+       "blur": 24.8
+      }
+     },
+     {
+      "id": "po3-aware-road-12",
+      "type": "shape",
+      "name": "Card edge",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1755.34,
+      "w": 29.76,
+      "h": 628.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "po3-aware-road-13",
+      "type": "icon",
+      "name": "Tip icon",
+      "icon": "lucide:phone-off",
+      "x": 248,
+      "y": 1829.74,
+      "w": 173.6,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "po3-aware-road-16",
+      "type": "text",
+      "name": "Tip",
+      "x": 248,
+      "y": 2052.94,
+      "w": 880.4,
+      "h": 94.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No phone while driving"
+       }
+      ],
+      "font": "oswald",
+      "size": 92.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-road-17",
+      "type": "text",
+      "name": "Tip text",
+      "x": 248,
+      "y": 2171.89,
+      "w": 880.4,
+      "h": 90.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Not even a quick look"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 60.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-road-18",
+      "type": "shape",
+      "name": "Tip card",
+      "shape": "rect",
+      "x": 1277.2,
+      "y": 1755.34,
+      "w": 1054,
+      "h": 628.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff4c2"
+      },
+      "radius": 49.6,
+      "shadow": {
+       "c": "#0000000f",
+       "x": 0,
+       "y": 7.4399999999999995,
+       "blur": 24.8
+      }
+     },
+     {
+      "id": "po3-aware-road-19",
+      "type": "shape",
+      "name": "Card edge",
+      "shape": "rect",
+      "x": 1277.2,
+      "y": 1755.34,
+      "w": 29.76,
+      "h": 628.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e4a"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "po3-aware-road-1a",
+      "type": "icon",
+      "name": "Tip icon",
+      "icon": "lucide:gauge",
+      "x": 1376.4,
+      "y": 1829.74,
+      "w": 173.6,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "po3-aware-road-1d",
+      "type": "text",
+      "name": "Tip",
+      "x": 1376.4,
+      "y": 2052.94,
+      "w": 880.4,
+      "h": 94.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Keep to the speed limit"
+       }
+      ],
+      "font": "oswald",
+      "size": 92.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-road-1e",
+      "type": "text",
+      "name": "Tip text",
+      "x": 1376.4,
+      "y": 2171.89,
+      "w": 880.4,
+      "h": 90.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Slow down near schools"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 60.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-road-1f",
+      "type": "shape",
+      "name": "Tip card",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2458.07,
+      "w": 1054,
+      "h": 628.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff4c2"
+      },
+      "radius": 49.6,
+      "shadow": {
+       "c": "#0000000f",
+       "x": 0,
+       "y": 7.4399999999999995,
+       "blur": 24.8
+      }
+     },
+     {
+      "id": "po3-aware-road-1g",
+      "type": "shape",
+      "name": "Card edge",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2458.07,
+      "w": 29.76,
+      "h": 628.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "po3-aware-road-1h",
+      "type": "icon",
+      "name": "Tip icon",
+      "icon": "lucide:coffee",
+      "x": 248,
+      "y": 2532.47,
+      "w": 173.6,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "po3-aware-road-1i",
+      "type": "text",
+      "name": "Tip",
+      "x": 248,
+      "y": 2755.67,
+      "w": 880.4,
+      "h": 100.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rest on long trips"
+       }
+      ],
+      "font": "oswald",
+      "size": 98.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-road-1j",
+      "type": "text",
+      "name": "Tip text",
+      "x": 248,
+      "y": 2880.63,
+      "w": 880.4,
+      "h": 96.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stop every two hours"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 64.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-road-1k",
+      "type": "shape",
+      "name": "Tip card",
+      "shape": "rect",
+      "x": 1277.2,
+      "y": 2458.07,
+      "w": 1054,
+      "h": 628.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff4c2"
+      },
+      "radius": 49.6,
+      "shadow": {
+       "c": "#0000000f",
+       "x": 0,
+       "y": 7.4399999999999995,
+       "blur": 24.8
+      }
+     },
+     {
+      "id": "po3-aware-road-1l",
+      "type": "shape",
+      "name": "Card edge",
+      "shape": "rect",
+      "x": 1277.2,
+      "y": 2458.07,
+      "w": 29.76,
+      "h": 628.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e4a"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "po3-aware-road-1m",
+      "type": "icon",
+      "name": "Tip icon",
+      "icon": "lucide:shield-check",
+      "x": 1376.4,
+      "y": 2532.47,
+      "w": 173.6,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "po3-aware-road-1n",
+      "type": "text",
+      "name": "Tip",
+      "x": 1376.4,
+      "y": 2755.67,
+      "w": 880.4,
+      "h": 100.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Buckle up"
+       }
+      ],
+      "font": "oswald",
+      "size": 98.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-road-1o",
+      "type": "text",
+      "name": "Tip text",
+      "x": 1376.4,
+      "y": 2880.63,
+      "w": 880.4,
+      "h": 96.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Front and back seats"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 64.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-road-1p",
+      "type": "shape",
+      "name": "Hotline bar",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 3160.8,
+      "w": 2182.4,
+      "h": 248,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "radius": 124
+     },
+     {
+      "id": "po3-aware-road-1q",
+      "type": "icon",
+      "name": "Hotline icon",
+      "icon": "lucide:phone-call",
+      "x": 223.2,
+      "y": 3210.4,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      }
+     },
+     {
+      "id": "po3-aware-road-1r",
+      "type": "text",
+      "name": "Hotline",
+      "x": 421.6,
+      "y": 3237.47,
+      "w": 1835.2,
+      "h": 94.66,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Emergency  ·  999"
+       }
+      ],
+      "font": "oswald",
+      "size": 92.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "po3-aware-road",
+   "locale": "en",
+   "tags": [
+    "poster",
+    "road safety",
+    "awareness",
+    "public"
+   ]
+  }
+ }
+}

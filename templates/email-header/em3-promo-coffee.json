@@ -1,0 +1,298 @@
+{
+ "id": "em3-promo-coffee",
+ "title": {
+  "en": "Coffee shop promo email header",
+  "bn": "কফি শপের প্রোমো ইমেইল হেডার"
+ },
+ "category": "email-header",
+ "size": {
+  "w": 1200,
+  "h": 400,
+  "presetId": "email-header"
+ },
+ "tags": [
+  "email header",
+  "promo",
+  "coffee",
+  "cafe"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "em3-promo-coffee",
+  "name": "Coffee shop promo email header",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 400,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "email-header"
+  },
+  "pages": [
+   {
+    "id": "em3-promo-coffee-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f4e9dc"
+      },
+      {
+       "o": 1,
+       "c": "#ecdcc8"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "em3-promo-coffee-0",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 696,
+      "y": 0,
+      "w": 504,
+      "h": 400,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6d2bb"
+      },
+      "mask": {
+       "d": "M.18 0H1V1H0Z"
+      }
+     },
+     {
+      "id": "em3-promo-coffee-1",
+      "type": "image",
+      "name": "Photo: coffee",
+      "asset": "coffee-02",
+      "x": 696,
+      "y": 0,
+      "w": 504,
+      "h": 400,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 128,
+       "y": 0,
+       "w": 1290,
+       "h": 1024
+      },
+      "mask": {
+       "d": "M.18 0H1V1H0Z"
+      }
+     },
+     {
+      "id": "em3-promo-coffee-2",
+      "type": "shape",
+      "name": "Slant stripe",
+      "shape": "path",
+      "x": 680,
+      "y": 0,
+      "w": 106.72,
+      "h": 400,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "d": "M90.72 0L106.72 0L16 400L0 400Z"
+     },
+     {
+      "id": "em3-promo-coffee-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 48,
+      "y": 102.88,
+      "w": 600,
+      "h": 24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brew Lane"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 16,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "em3-promo-coffee-4",
+      "type": "text",
+      "name": "Offer",
+      "x": 48,
+      "y": 130.88,
+      "w": 624,
+      "h": 76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2 for 1"
+       }
+      ],
+      "font": "poppins",
+      "size": 80,
+      "weight": 700,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "em3-promo-coffee-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 48,
+      "y": 210.88,
+      "w": 600,
+      "h": 30.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cold brew Thursdays"
+       }
+      ],
+      "font": "poppins",
+      "size": 28,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "em3-promo-coffee-7",
+      "type": "shape",
+      "name": "Code shape",
+      "shape": "rect",
+      "x": 48,
+      "y": 257.12,
+      "w": 204.8,
+      "h": 40,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "radius": 20
+     },
+     {
+      "id": "em3-promo-coffee-6",
+      "type": "text",
+      "name": "Code",
+      "x": 62.4,
+      "y": 265.12,
+      "w": 176,
+      "h": 24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Show this email"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 16,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "em3-promo-coffee-8",
+      "type": "text",
+      "name": "Validity",
+      "x": 312,
+      "y": 265.12,
+      "w": 360,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Every Thursday in December"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 14.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "coffee-02": {
+    "id": "coffee-02",
+    "mime": "image/webp",
+    "w": 1547,
+    "h": 1024,
+    "url": "/templates/assets/coffee-02.webp",
+    "name": "coffee-02"
+   }
+  },
+  "meta": {
+   "templateId": "em3-promo-coffee",
+   "locale": "en",
+   "tags": [
+    "email header",
+    "promo",
+    "coffee",
+    "cafe"
+   ]
+  }
+ }
+}

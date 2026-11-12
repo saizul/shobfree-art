@@ -1,0 +1,1887 @@
+{
+ "id": "pl3-budget-bn",
+ "title": {
+  "en": "Monthly budget planner (Bangla)",
+  "bn": "মাসিক বাজেট (বাংলা)"
+ },
+ "category": "planner",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "planner",
+  "budget",
+  "finance",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "anek-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pl3-budget-bn",
+  "name": "Monthly budget planner (Bangla)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "pl3-budget-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b3b2e"
+    },
+    "objects": [
+     {
+      "id": "pl3-budget-bn-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 173.6,
+      "y": 173.6,
+      "w": 1488,
+      "h": 79.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সংসারের হিসাব"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 54.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-1",
+      "type": "text",
+      "name": "Title",
+      "x": 173.6,
+      "y": 260.4,
+      "w": 1537.6,
+      "h": 190.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মাসিক বাজেট"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 161.2,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-2",
+      "type": "text",
+      "name": "Field label",
+      "x": 1636.8,
+      "y": 223.2,
+      "w": 78,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মাস"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-3",
+      "type": "shape",
+      "name": "Field line",
+      "shape": "line",
+      "x": 1739.6,
+      "y": 289.02,
+      "w": 566.8,
+      "h": 4.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e766"
+      },
+      "stroke": {
+       "c": "#f6f3e766",
+       "w": 2.4800000000000004,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-4",
+      "type": "text",
+      "name": "Field label",
+      "x": 1636.8,
+      "y": 372,
+      "w": 93,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বছর"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-5",
+      "type": "shape",
+      "name": "Field line",
+      "shape": "line",
+      "x": 1754.6,
+      "y": 437.82,
+      "w": 551.8,
+      "h": 4.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e766"
+      },
+      "stroke": {
+       "c": "#f6f3e766",
+       "w": 2.4800000000000004,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-6",
+      "type": "shape",
+      "name": "Summary card",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 549.82,
+      "w": 661.33,
+      "h": 347.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "pl3-budget-bn-7",
+      "type": "text",
+      "name": "Summary label",
+      "x": 248,
+      "y": 599.42,
+      "w": 512.53,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মোট আয়"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-8",
+      "type": "text",
+      "name": "Summary value",
+      "x": 248,
+      "y": 698.62,
+      "w": 512.53,
+      "h": 117.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 99.2,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-9",
+      "type": "shape",
+      "name": "Summary card",
+      "shape": "rect",
+      "x": 909.33,
+      "y": 549.82,
+      "w": 661.33,
+      "h": 347.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "pl3-budget-bn-a",
+      "type": "text",
+      "name": "Summary label",
+      "x": 983.73,
+      "y": 599.42,
+      "w": 512.53,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মোট খরচ"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-b",
+      "type": "text",
+      "name": "Summary value",
+      "x": 983.73,
+      "y": 698.62,
+      "w": 512.53,
+      "h": 117.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 99.2,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-c",
+      "type": "shape",
+      "name": "Summary card",
+      "shape": "rect",
+      "x": 1645.07,
+      "y": 549.82,
+      "w": 661.33,
+      "h": 347.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "pl3-budget-bn-d",
+      "type": "text",
+      "name": "Summary label",
+      "x": 1719.47,
+      "y": 599.42,
+      "w": 512.53,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সঞ্চয়"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-e",
+      "type": "text",
+      "name": "Summary value",
+      "x": 1719.47,
+      "y": 698.62,
+      "w": 512.53,
+      "h": 117.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 99.2,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-f",
+      "type": "shape",
+      "name": "Table header",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1021.02,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "radius": 24.8
+     },
+     {
+      "id": "pl3-budget-bn-g",
+      "type": "text",
+      "name": "Column head",
+      "x": 223.2,
+      "y": 1062.67,
+      "w": 744,
+      "h": 55.58,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "খাত"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-h",
+      "type": "text",
+      "name": "Column head",
+      "x": 1066.4,
+      "y": 1062.67,
+      "w": 347.2,
+      "h": 55.58,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বাজেট"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-i",
+      "type": "text",
+      "name": "Column head",
+      "x": 1512.8,
+      "y": 1062.67,
+      "w": 347.2,
+      "h": 55.58,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "প্রকৃত খরচ"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-j",
+      "type": "text",
+      "name": "Column head",
+      "x": 1959.2,
+      "y": 1062.67,
+      "w": 297.6,
+      "h": 55.58,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "পার্থক্য"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-k",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1159.9,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "stroke": {
+       "c": "#f6f3e714",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-bn-l",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 1195.19,
+      "w": 744,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বাসা ভাড়া"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-m",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 1195.19,
+      "w": 347.2,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳১৫,০০০"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-n",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 1262.08,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-o",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 1262.08,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-p",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1298.78,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "stroke": {
+       "c": "#f6f3e714",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-bn-q",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 1334.07,
+      "w": 744,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বাজার"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-r",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 1334.07,
+      "w": 347.2,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳১০,০০০"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-s",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 1400.96,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-t",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 1400.96,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-u",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1437.66,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "stroke": {
+       "c": "#f6f3e714",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-bn-v",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 1472.95,
+      "w": 744,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বিদ্যুৎ, গ্যাস, পানি"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-w",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 1472.95,
+      "w": 347.2,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳৩,০০০"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-x",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 1539.84,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-y",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 1539.84,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-z",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1576.54,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "stroke": {
+       "c": "#f6f3e714",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-bn-10",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 1611.83,
+      "w": 744,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মোবাইল ও ইন্টারনেট"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-11",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 1611.83,
+      "w": 347.2,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳১,২০০"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-12",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 1678.72,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-13",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 1678.72,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-14",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1715.42,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "stroke": {
+       "c": "#f6f3e714",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-bn-15",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 1750.71,
+      "w": 744,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বাচ্চাদের পড়াশোনা"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-16",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 1750.71,
+      "w": 347.2,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳৫,০০০"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-17",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 1817.6,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-18",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 1817.6,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-19",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1854.3,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "stroke": {
+       "c": "#f6f3e714",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-bn-1a",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 1889.59,
+      "w": 744,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "যাতায়াত"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-1b",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 1889.59,
+      "w": 347.2,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳২,৫০০"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-1c",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 1956.48,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-1d",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 1956.48,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-1e",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1993.18,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "stroke": {
+       "c": "#f6f3e714",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-bn-1f",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 2028.47,
+      "w": 744,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "চিকিৎসা"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-1g",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 2028.47,
+      "w": 347.2,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳১,৫০০"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-1h",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 2095.36,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-1i",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 2095.36,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-1j",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2132.06,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "stroke": {
+       "c": "#f6f3e714",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-bn-1k",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 2167.35,
+      "w": 744,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আত্মীয়স্বজন"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-1l",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 2167.35,
+      "w": 347.2,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳২,০০০"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-1m",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 2234.24,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-1n",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 2234.24,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-1o",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2270.94,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "stroke": {
+       "c": "#f6f3e714",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-bn-1p",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 2306.23,
+      "w": 744,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সঞ্চয় (ডিপিএস)"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-1q",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 2306.23,
+      "w": 347.2,
+      "h": 68.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳৩,০০০"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-1r",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 2373.12,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-1s",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 2373.12,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-1t",
+      "type": "text",
+      "name": "Goal title",
+      "x": 173.6,
+      "y": 2558.62,
+      "w": 1240,
+      "h": 70.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সঞ্চয়ের লক্ষ্য: ঈদের কেনাকাটা"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 59.5,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-1u",
+      "type": "text",
+      "name": "Goal amount",
+      "x": 1240,
+      "y": 2558.62,
+      "w": 1066.4,
+      "h": 70.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳২৫,০০০"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 59.5,
+      "weight": 800,
+      "align": "right",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-1v",
+      "type": "shape",
+      "name": "Progress track",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2682.62,
+      "w": 2132.8,
+      "h": 99.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "radius": 49.6,
+      "stroke": {
+       "c": "#f6f3e71a",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-bn-1w",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 385.64,
+      "y": 2702.46,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e733"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-1x",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 598.92,
+      "y": 2702.46,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e733"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-1y",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 812.2,
+      "y": 2702.46,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e733"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-1z",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 1025.48,
+      "y": 2702.46,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e733"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-20",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 1238.76,
+      "y": 2702.46,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e733"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-21",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 1452.04,
+      "y": 2702.46,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e733"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-22",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 1665.32,
+      "y": 2702.46,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e733"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-23",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 1878.6,
+      "y": 2702.46,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e733"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-24",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 2091.88,
+      "y": 2702.46,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e733"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-25",
+      "type": "text",
+      "name": "Notes title",
+      "x": 173.6,
+      "y": 2905.82,
+      "w": 992,
+      "h": 64.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নোট"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 54.6,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-bn-26",
+      "type": "shape",
+      "name": "Note line 1",
+      "shape": "line",
+      "x": 173.6,
+      "y": 3102.24,
+      "w": 2132.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e726"
+      },
+      "stroke": {
+       "c": "#f6f3e726",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-bn-27",
+      "type": "shape",
+      "name": "Note line 2",
+      "shape": "line",
+      "x": 173.6,
+      "y": 3226.24,
+      "w": 2132.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e726"
+      },
+      "stroke": {
+       "c": "#f6f3e726",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "pl3-budget-bn",
+   "locale": "bn",
+   "tags": [
+    "planner",
+    "budget",
+    "finance",
+    "bangla"
+   ]
+  }
+ }
+}

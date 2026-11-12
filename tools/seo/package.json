@@ -1,0 +1,13 @@
+{
+  "name": "@art/tool-seo",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node check.mjs",
+    "og": "node og.mjs",
+    "icons": "node icons.mjs",
+    "fonts": "node copy-site-fonts.mjs",
+    "lighthouse": "node lighthouse.mjs"
+  }
+}

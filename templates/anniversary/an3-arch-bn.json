@@ -1,0 +1,257 @@
+{
+ "id": "an3-arch-bn",
+ "title": {
+  "en": "Anniversary photo arch (Bangla)",
+  "bn": "খিলান ছবিতে বিবাহবার্ষিকী"
+ },
+ "category": "anniversary",
+ "size": {
+  "w": 1500,
+  "h": 2100,
+  "presetId": "invitation-5x7"
+ },
+ "tags": [
+  "anniversary",
+  "photo",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri",
+  "galada"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "an3-arch-bn",
+  "name": "Anniversary photo arch (Bangla)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1500,
+   "h": 2100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "invitation-5x7"
+  },
+  "pages": [
+   {
+    "id": "an3-arch-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fbf5f3"
+    },
+    "objects": [
+     {
+      "id": "an3-arch-bn-0",
+      "type": "shape",
+      "name": "Panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1500,
+      "h": 2100,
+      "rot": 0,
+      "opacity": 0.6,
+      "fill": {
+       "t": "solid",
+       "c": "#f6e7e2"
+      }
+     },
+     {
+      "id": "an3-arch-bn-1",
+      "type": "shape",
+      "name": "Arch outline",
+      "shape": "path",
+      "x": 165,
+      "y": 90,
+      "w": 1170,
+      "h": 1225.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M0 1225.5V585A585 585 0 0 1 1170 585V1225.5Z",
+      "stroke": {
+       "c": "#9e4f5c",
+       "w": 6
+      }
+     },
+     {
+      "id": "an3-arch-bn-2",
+      "type": "image",
+      "name": "Photo: flowers",
+      "asset": "flowers-05",
+      "x": 195,
+      "y": 120,
+      "w": 1110,
+      "h": 1165.5,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 292,
+       "y": 0,
+       "w": 1016,
+       "h": 1067
+      },
+      "mask": {
+       "d": "M0 1V.42C0 .19 .22 0 .5 0C.78 0 1 .19 1 .42V1Z"
+      }
+     },
+     {
+      "id": "an3-arch-bn-3",
+      "type": "shape",
+      "name": "Sprig",
+      "shape": "path",
+      "x": 120,
+      "y": 1135.5,
+      "w": 150,
+      "h": 300,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e8c4b8"
+      },
+      "d": "M0 145.5Q75 90 150 145.5L150 154.5Q75 99 0 154.5ZM16.4 129.8Q89.6 118.4 132.5 178.9Q59.2 190.2 16.4 129.8ZM39.8 105.5Q12.1 36.8 61.3 -18.6Q89 50.1 39.8 105.5ZM63.3 91.8Q136.5 80.4 179.3 140.9Q106.1 152.3 63.3 91.8ZM86.7 91.8Q59 23.1 108.1 -32.4Q135.9 36.3 86.7 91.8ZM110.2 105.5Q183.4 94.2 226.2 154.6Q153 166 110.2 105.5ZM133.6 129.8Q105.9 61.1 155 5.6Q182.7 74.3 133.6 129.8Z"
+     },
+     {
+      "id": "an3-arch-bn-w",
+      "type": "text",
+      "name": "Kicker",
+      "x": 120,
+      "y": 1451.94,
+      "w": 1260,
+      "h": 73.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বিবাহবার্ষিকী"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 49.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an3-arch-bn-x",
+      "type": "text",
+      "name": "Headline",
+      "x": 120,
+      "y": 1545.19,
+      "w": 1260,
+      "h": 150.66,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ভালোবাসার আরও একটি বছর"
+       }
+      ],
+      "font": "galada",
+      "size": 111.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an3-arch-bn-y",
+      "type": "text",
+      "name": "Headline 2",
+      "x": 120,
+      "y": 1721.14,
+      "w": 1260,
+      "h": 82.89,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "তানভীর ও নুসরাত"
+       }
+      ],
+      "font": "galada",
+      "size": 61.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an3-arch-bn-z",
+      "type": "text",
+      "name": "Subheading",
+      "x": 120,
+      "y": 1833.21,
+      "w": 1260,
+      "h": 55.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "দোয়া করবেন আমাদের জন্য।"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 36.9,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "flowers-05": {
+    "id": "flowers-05",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/flowers-05.webp",
+    "name": "flowers-05"
+   }
+  },
+  "meta": {
+   "templateId": "an3-arch-bn",
+   "locale": "bn",
+   "tags": [
+    "anniversary",
+    "photo",
+    "bangla"
+   ]
+  }
+ }
+}

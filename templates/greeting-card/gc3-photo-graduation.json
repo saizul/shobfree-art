@@ -1,0 +1,252 @@
+{
+ "id": "gc3-photo-graduation",
+ "title": {
+  "en": "Graduation congratulations card",
+  "bn": "স্নাতক অভিনন্দন কার্ড"
+ },
+ "category": "greeting-card",
+ "size": {
+  "w": 1500,
+  "h": 2100,
+  "presetId": "invitation-5x7"
+ },
+ "tags": [
+  "greeting card",
+  "graduation",
+  "congratulations"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "gc3-photo-graduation",
+  "name": "Graduation congratulations card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1500,
+   "h": 2100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "invitation-5x7"
+  },
+  "pages": [
+   {
+    "id": "gc3-photo-graduation-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1e1b4b"
+    },
+    "objects": [
+     {
+      "id": "gc3-photo-graduation-0",
+      "type": "image",
+      "name": "Photo: books",
+      "asset": "books-13",
+      "x": 0,
+      "y": 0,
+      "w": 1500,
+      "h": 1176,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 264,
+       "w": 960,
+       "h": 753
+      }
+     },
+     {
+      "id": "gc3-photo-graduation-1",
+      "type": "shape",
+      "name": "Wave edge",
+      "shape": "path",
+      "x": 0,
+      "y": 1056,
+      "w": 1500,
+      "h": 135,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "d": "M0 135L0 37.5C46.9 37.5 46.9 64 93.8 64C140.6 64 140.6 75 187.5 75C234.4 75 234.4 64 281.3 64C328.1 64 328.1 37.5 375 37.5C421.9 37.5 421.9 11 468.8 11C515.6 11 515.6 0 562.5 0C609.4 0 609.4 11 656.3 11C703.1 11 703.1 37.5 750 37.5C796.9 37.5 796.9 64 843.8 64C890.6 64 890.6 75 937.5 75C984.4 75 984.4 64 1031.3 64C1078.1 64 1078.1 37.5 1125 37.5C1171.9 37.5 1171.9 11 1218.8 11C1265.6 11 1265.6 0 1312.5 0C1359.4 0 1359.4 11 1406.3 11C1453.1 11 1453.1 37.5 1500 37.5L1500 135Z"
+     },
+     {
+      "id": "gc3-photo-graduation-2",
+      "type": "shape",
+      "name": "Badge",
+      "shape": "ellipse",
+      "x": 615,
+      "y": 1011,
+      "w": 270,
+      "h": 270,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "gc3-photo-graduation-3",
+      "type": "icon",
+      "name": "Badge icon",
+      "icon": "lucide:graduation-cap",
+      "x": 687,
+      "y": 1083,
+      "w": 126,
+      "h": 126,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      }
+     },
+     {
+      "id": "gc3-photo-graduation-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 150,
+      "y": 1375.13,
+      "w": 1200,
+      "h": 67.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Congratulations, graduate"
+       }
+      ],
+      "font": "lato",
+      "size": 45,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc3-photo-graduation-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 150,
+      "y": 1478.63,
+      "w": 1200,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "You did it, Ishrat!"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 150,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc3-photo-graduation-6",
+      "type": "text",
+      "name": "Message",
+      "x": 150,
+      "y": 1670.63,
+      "w": 1200,
+      "h": 139.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "So proud of every late night that brought you here. The world is lucky to have you."
+       }
+      ],
+      "font": "lato",
+      "size": 46.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc3-photo-graduation-7",
+      "type": "text",
+      "name": "Host",
+      "x": 150,
+      "y": 1855.13,
+      "w": 1200,
+      "h": 60.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Abbu & Ammu"
+       }
+      ],
+      "font": "lato",
+      "size": 40.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "books-13": {
+    "id": "books-13",
+    "mime": "image/webp",
+    "w": 960,
+    "h": 1280,
+    "url": "/templates/assets/books-13.webp",
+    "name": "books-13"
+   }
+  },
+  "meta": {
+   "templateId": "gc3-photo-graduation",
+   "locale": "en",
+   "tags": [
+    "greeting card",
+    "graduation",
+    "congratulations"
+   ]
+  }
+ }
+}

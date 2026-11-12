@@ -1,0 +1,356 @@
+{
+ "id": "xp3-news-sq-bn",
+ "title": {
+  "en": "Square news post for X",
+  "bn": "এক্সের জন্য স্কয়ার সংবাদ"
+ },
+ "category": "x-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "x-post-sq"
+ },
+ "tags": [
+  "x",
+  "news",
+  "card",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "noto-serif-bengali",
+  "hind-siliguri",
+  "source-sans-3"
+ ],
+ "pages": 1,
+ "palette": [
+  "#006a4e",
+  "#ffffff",
+  "#f7d046",
+  "#e8283c",
+  "#d7f5e8"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "xp3-news-sq-bn",
+  "name": "Square news post for X",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post-sq"
+  },
+  "pages": [
+   {
+    "id": "xp3-news-sq-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0a7a5c"
+    },
+    "objects": [
+     {
+      "id": "xp3-news-sq-bn-0",
+      "type": "shape",
+      "name": "Brand bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "xp3-news-sq-bn-1",
+      "type": "text",
+      "name": "Outlet",
+      "x": 64.8,
+      "y": 30.51,
+      "w": 648,
+      "h": 46.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নগর বার্তা"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 36.7,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0a7a5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-news-sq-bn-2",
+      "type": "text",
+      "name": "Date",
+      "x": 540,
+      "y": 33.75,
+      "w": 475.2,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নভেম্বর ২০২৬"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 27,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0a7a5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-news-sq-bn-3",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-14",
+      "x": 0,
+      "y": 108,
+      "w": 1080,
+      "h": 475.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 98,
+       "w": 1600,
+       "h": 704
+      }
+     },
+     {
+      "id": "xp3-news-sq-bn-4",
+      "type": "shape",
+      "name": "Accent rule",
+      "shape": "rect",
+      "x": 0,
+      "y": 583.2,
+      "w": 1080,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f7d046"
+      }
+     },
+     {
+      "id": "xp3-news-sq-bn-6",
+      "type": "shape",
+      "name": "Label shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 548.64,
+      "w": 158.43,
+      "h": 75.54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f7d046"
+      },
+      "radius": 6.48
+     },
+     {
+      "id": "xp3-news-sq-bn-5",
+      "type": "text",
+      "name": "Label",
+      "x": 92.016,
+      "y": 563.7600000000001,
+      "w": 104,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আপডেট"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#00382a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-news-sq-bn-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 668.35,
+      "w": 950.4,
+      "h": 176.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মেট্রোরেলে চালু হলো নতুন দুটি স্টেশন"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 69.1,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-news-sq-bn-8",
+      "type": "text",
+      "name": "Summary",
+      "x": 64.8,
+      "y": 869.01,
+      "w": 950.4,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সকাল ৭টা থেকে রাত ৯টা পর্যন্ত চলবে ট্রেন।"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 33.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#d7f5e8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-news-sq-bn-9",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "line",
+      "x": 64.8,
+      "y": 965.3,
+      "w": 950.4,
+      "h": 2.59,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b7d5d"
+      },
+      "stroke": {
+       "c": "#0b7d5d",
+       "w": 1.296,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "xp3-news-sq-bn-a",
+      "type": "text",
+      "name": "Source",
+      "x": 64.8,
+      "y": 982.8,
+      "w": 648,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "nagarbarta.example"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#d7f5e8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-news-sq-bn-b",
+      "type": "text",
+      "name": "Note",
+      "x": 540,
+      "y": 982.8,
+      "w": 475.2,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বিস্তারিত লিংকে"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 25.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-14": {
+    "id": "city-14",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 900,
+    "url": "/templates/assets/city-14.webp",
+    "name": "city-14"
+   }
+  },
+  "meta": {
+   "templateId": "xp3-news-sq-bn",
+   "locale": "bn",
+   "tags": [
+    "x",
+    "news",
+    "card",
+    "bangla"
+   ]
+  }
+ }
+}

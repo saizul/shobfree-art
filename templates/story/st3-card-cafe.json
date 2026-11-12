@@ -1,0 +1,328 @@
+{
+ "id": "st3-card-cafe",
+ "title": {
+  "en": "Cafe story card",
+  "bn": "ক্যাফের স্টোরি কার্ড"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "cafe",
+  "coffee",
+  "story",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st3-card-cafe",
+  "name": "Cafe story card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st3-card-cafe-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f7f3ec"
+    },
+    "objects": [
+     {
+      "id": "st3-card-cafe-0",
+      "type": "image",
+      "name": "Photo: coffee",
+      "asset": "coffee-01",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1075.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 4,
+       "w": 1600,
+       "h": 1593
+      }
+     },
+     {
+      "id": "st3-card-cafe-2",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 211.2,
+      "w": 431.32,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 40.5
+     },
+     {
+      "id": "st3-card-cafe-1",
+      "type": "text",
+      "name": "Tag",
+      "x": 104.76000000000002,
+      "y": 227.39999999999998,
+      "w": 373,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New on the menu"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-card-cafe-3",
+      "type": "shape",
+      "name": "Content card",
+      "shape": "rect",
+      "x": 52.92,
+      "y": 967.2,
+      "w": 974.16,
+      "h": 703.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 43.2,
+      "shadow": {
+       "c": "#00000029",
+       "x": 0,
+       "y": 8.64,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "st3-card-cafe-4",
+      "type": "shape",
+      "name": "Card accent",
+      "shape": "rect",
+      "x": 464.4,
+      "y": 999.6,
+      "w": 151.2,
+      "h": 9.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "radius": 4.86
+     },
+     {
+      "id": "st3-card-cafe-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 128.52,
+      "y": 1088.3,
+      "w": 822.96,
+      "h": 136.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Iced "
+       },
+       {
+        "text": "gur",
+        "fill": "#b8410c"
+       },
+       {
+        "text": " latte"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 129.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-card-cafe-6",
+      "type": "text",
+      "name": "Subheading",
+      "x": 128.52,
+      "y": 1245.98,
+      "w": 822.96,
+      "h": 233.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date-palm jaggery, double shot, cold milk. Only till the end of winter."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 51.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-card-cafe-7",
+      "type": "icon",
+      "name": "Icon Corner Cup, ",
+      "icon": "lucide:map-pin",
+      "x": 269.55,
+      "y": 1514.59,
+      "w": 48.89,
+      "h": 48.89,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "st3-card-cafe-8",
+      "type": "text",
+      "name": "Detail",
+      "x": 335.44,
+      "y": 1507.16,
+      "w": 475,
+      "h": 63.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Corner Cup, Dhanmondi"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-card-cafe-9",
+      "type": "icon",
+      "name": "Swipe arrow",
+      "icon": "lucide:chevron-up",
+      "x": 507.6,
+      "y": 1728,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "st3-card-cafe-a",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 1798.2,
+      "w": 928.8,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@cornercup"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "coffee-01": {
+    "id": "coffee-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1600,
+    "url": "/templates/assets/coffee-01.webp",
+    "name": "coffee-01"
+   }
+  },
+  "meta": {
+   "templateId": "st3-card-cafe",
+   "locale": "en",
+   "tags": [
+    "cafe",
+    "coffee",
+    "story",
+    "english"
+   ]
+  }
+ }
+}

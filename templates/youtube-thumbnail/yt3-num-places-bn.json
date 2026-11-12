@@ -1,0 +1,239 @@
+{
+ "id": "yt3-num-places-bn",
+ "title": {
+  "en": "Places list thumbnail",
+  "bn": "জায়গার তালিকা থাম্বনেইল"
+ },
+ "category": "youtube-thumbnail",
+ "size": {
+  "w": 1280,
+  "h": 720,
+  "presetId": "yt-thumb"
+ },
+ "tags": [
+  "youtube",
+  "travel",
+  "list",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "anek-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "yt3-num-places-bn",
+  "name": "Places list thumbnail",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1280,
+   "h": 720,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "yt-thumb"
+  },
+  "pages": [
+   {
+    "id": "yt3-num-places-bn-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.25,
+     "cy": 0.5,
+     "r": 0.9,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0f4d3c"
+      },
+      {
+       "o": 1,
+       "c": "#0b3b2e"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "yt3-num-places-bn-0",
+      "type": "text",
+      "name": "Ghost number",
+      "x": 14.4,
+      "y": 162,
+      "w": 537.6,
+      "h": 453.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৭"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 504,
+      "weight": 800,
+      "align": "center",
+      "lineH": 0.9,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true,
+      "hollow": true,
+      "stroke": {
+       "c": "#e9c46a59",
+       "w": 3.6
+      }
+     },
+     {
+      "id": "yt3-num-places-bn-1",
+      "type": "text",
+      "name": "Number",
+      "x": 14.4,
+      "y": 100.8,
+      "w": 512,
+      "h": 518.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৭"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 576,
+      "weight": 800,
+      "align": "center",
+      "lineH": 0.9,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt3-num-places-bn-2",
+      "type": "shape",
+      "name": "Photo shadow",
+      "shape": "rect",
+      "x": 552,
+      "y": 388.8,
+      "w": 699.2,
+      "h": 302.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2a9d8f"
+      },
+      "radius": 14.4
+     },
+     {
+      "id": "yt3-num-places-bn-3",
+      "type": "image",
+      "name": "Photo: mountain",
+      "asset": "mountain-11",
+      "x": 537.6,
+      "y": 374.4,
+      "w": 699.2,
+      "h": 302.4,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 203,
+       "w": 1280,
+       "h": 554
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "yt3-num-places-bn-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 537.6,
+      "y": 70.61,
+      "w": 699.2,
+      "h": 45.97,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শীতের ভ্রমণ"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 31.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt3-num-places-bn-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 537.6,
+      "y": 130.98,
+      "w": 699.2,
+      "h": 187.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "জায়গা যা না দেখলেই নয়"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 93.6,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "mountain-11": {
+    "id": "mountain-11",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/mountain-11.webp",
+    "name": "mountain-11"
+   }
+  },
+  "meta": {
+   "templateId": "yt3-num-places-bn",
+   "locale": "bn",
+   "tags": [
+    "youtube",
+    "travel",
+    "list",
+    "bangla"
+   ]
+  }
+ }
+}

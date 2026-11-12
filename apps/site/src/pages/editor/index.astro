@@ -1,0 +1,8 @@
+---
+// Thin mount file, owned by WP2 (UI). Editor route is noindex.
+import Base from '../../layouts/Base.astro';
+import { EditorApp } from '@art/ui';
+---
+<Base title="Editor — ShobFree Art" description="Free in-browser design editor. No sign-up, works in your browser, Bangla ready." noindex>
+  <EditorApp client:only="preact" locale="en" />
+</Base>

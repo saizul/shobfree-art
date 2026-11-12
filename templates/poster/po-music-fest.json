@@ -1,0 +1,432 @@
+{
+ "id": "po-music-fest",
+ "title": {
+  "en": "Music festival poster",
+  "bn": "সংগীত উৎসবের পোস্টার"
+ },
+ "category": "poster",
+ "size": {
+  "w": 3508,
+  "h": 4961,
+  "presetId": "a3"
+ },
+ "tags": [
+  "poster",
+  "music",
+  "festival"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "bebas-neue"
+ ],
+ "pages": 1,
+ "palette": [
+  "#2b1055",
+  "#ffffff",
+  "#ff8a65",
+  "#feb47b",
+  "#e9d5ff"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "po-music-fest",
+  "name": "Music festival poster",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3508,
+   "h": 4961,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a3"
+  },
+  "pages": [
+   {
+    "id": "po-music-fest-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#2b1055"
+      },
+      {
+       "o": 1,
+       "c": "#4a1a6b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "po-music-fest-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 280.64,
+      "y": 280.64,
+      "w": 2946.72,
+      "h": 152.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dhaka Indie Nights · Vol. 3"
+       }
+      ],
+      "font": "inter",
+      "size": 105.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po-music-fest-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 280.64,
+      "y": 503.34,
+      "w": 2946.72,
+      "h": 926.81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sound of the city"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 503.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po-music-fest-6",
+      "type": "image",
+      "name": "Photo: music",
+      "asset": "music-02",
+      "x": 280.64,
+      "y": 1587.52,
+      "w": 1826.97,
+      "h": 1785.96,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 254,
+       "y": 0,
+       "w": 1091,
+       "h": 1067
+      },
+      "mask": {
+       "frame": "arch"
+      }
+     },
+     {
+      "id": "po-music-fest-7",
+      "type": "shape",
+      "name": "Badge",
+      "shape": "ellipse",
+      "x": 1826.97,
+      "y": 1521.2,
+      "w": 561.28,
+      "h": 561.28,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "po-music-fest-8",
+      "type": "text",
+      "name": "Badge text",
+      "x": 1862.05,
+      "y": 1639.0002,
+      "w": 491.12,
+      "h": 325.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free entry"
+       }
+      ],
+      "font": "inter",
+      "size": 112.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po-music-fest-g",
+      "type": "text",
+      "name": "Description",
+      "x": 2493.49,
+      "y": 1587.52,
+      "w": 733.87,
+      "h": 477.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Six bands, one open-air stage and food stalls all evening."
+       }
+      ],
+      "font": "inter",
+      "size": 82.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po-music-fest-h",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:calendar",
+      "x": 2493.49,
+      "y": 2170.68,
+      "w": 119.27,
+      "h": 119.27,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "po-music-fest-i",
+      "type": "text",
+      "name": "Detail",
+      "x": 2493.49,
+      "y": 2325.03,
+      "w": 733.87,
+      "h": 98.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturday 14 March"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 107.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po-music-fest-j",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:clock",
+      "x": 2493.49,
+      "y": 2528.89,
+      "w": 119.27,
+      "h": 119.27,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "po-music-fest-k",
+      "type": "text",
+      "name": "Detail",
+      "x": 2493.49,
+      "y": 2683.24,
+      "w": 733.87,
+      "h": 98.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gates open 4 PM"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 107.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po-music-fest-l",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:map-pin",
+      "x": 2493.49,
+      "y": 2887.1,
+      "w": 119.27,
+      "h": 119.27,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "po-music-fest-m",
+      "type": "text",
+      "name": "Detail",
+      "x": 2493.49,
+      "y": 3041.45,
+      "w": 733.87,
+      "h": 197.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rabindra Sarobar, Dhanmondi"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 107.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po-music-fest-n",
+      "type": "text",
+      "name": "Line-up",
+      "x": 280.64,
+      "y": 3513.8,
+      "w": 2946.72,
+      "h": 120.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Megh Mallar  ·  Nodir Gaan  ·  Kite Runners  ·  Sohor"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 131.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po-music-fest-o",
+      "type": "shape",
+      "name": "Footer bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 4610.2,
+      "w": 3508,
+      "h": 350.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "po-music-fest-p",
+      "type": "text",
+      "name": "Footer",
+      "x": 280.64,
+      "y": 4724.555,
+      "w": 2946.72,
+      "h": 122.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dhaka Indie Nights   |   indienights.example"
+       }
+      ],
+      "font": "inter",
+      "size": 84.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "music-02": {
+    "id": "music-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/music-02.webp",
+    "name": "music-02"
+   }
+  },
+  "meta": {
+   "templateId": "po-music-fest",
+   "locale": "en",
+   "tags": [
+    "poster",
+    "music",
+    "festival"
+   ]
+  }
+ }
+}

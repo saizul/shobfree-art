@@ -1,0 +1,329 @@
+{
+ "id": "xp3-fact-sq",
+ "title": {
+  "en": "Square fact post for X",
+  "bn": "এক্সের জন্য স্কয়ার তথ্য"
+ },
+ "category": "x-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "x-post-sq"
+ },
+ "tags": [
+  "x",
+  "fact",
+  "tech",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-mono",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "xp3-fact-sq",
+  "name": "Square fact post for X",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post-sq"
+  },
+  "pages": [
+   {
+    "id": "xp3-fact-sq-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "xp3-fact-sq-0",
+      "type": "text",
+      "name": "Ghost mark",
+      "x": 453.6,
+      "y": 21.6,
+      "w": 604.8,
+      "h": 777.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "?"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 864,
+      "weight": 700,
+      "align": "left",
+      "lineH": 0.9,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true,
+      "hollow": true,
+      "stroke": {
+       "c": "#38bdf840",
+       "w": 4.32
+      }
+     },
+     {
+      "id": "xp3-fact-sq-1",
+      "type": "shape",
+      "name": "Icon disc",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 86.4,
+      "w": 194.4,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "xp3-fact-sq-2",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:timer",
+      "x": 124.2,
+      "y": 124.2,
+      "w": 118.8,
+      "h": 118.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "xp3-fact-sq-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 324,
+      "y": 163.35,
+      "w": 540,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fun fact"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 32.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-fact-sq-4",
+      "type": "text",
+      "name": "Fact number",
+      "x": 86.4,
+      "y": 407.38,
+      "w": 907.2,
+      "h": 174.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3 sec"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 183.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-fact-sq-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 603.4,
+      "w": 907.2,
+      "h": 149.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "is how long people wait before leaving a slow page"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 73.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-fact-sq-6",
+      "type": "text",
+      "name": "Subheading",
+      "x": 86.4,
+      "y": 781.22,
+      "w": 842.4,
+      "h": 53.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Compress images and ship less JavaScript."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 35.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-fact-sq-7",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 928.8,
+      "w": 907.2,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 0.3,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      }
+     },
+     {
+      "id": "xp3-fact-sq-8",
+      "type": "text",
+      "name": "Source",
+      "x": 86.4,
+      "y": 950.4,
+      "w": 648,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Web performance notes"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 24.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-fact-sq-9",
+      "type": "text",
+      "name": "Swipe",
+      "x": 540,
+      "y": 950.4,
+      "w": 388.8,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Read thread"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-fact-sq-a",
+      "type": "icon",
+      "name": "Arrow",
+      "icon": "lucide:arrow-right",
+      "x": 945,
+      "y": 945.68,
+      "w": 43.2,
+      "h": 43.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "xp3-fact-sq",
+   "locale": "en",
+   "tags": [
+    "x",
+    "fact",
+    "tech",
+    "english"
+   ]
+  }
+ }
+}

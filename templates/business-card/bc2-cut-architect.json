@@ -1,0 +1,426 @@
+{
+ "id": "bc2-cut-architect",
+ "title": {
+  "en": "Architect business card",
+  "bn": "স্থপতির ভিজিটিং কার্ড"
+ },
+ "category": "business-card",
+ "size": {
+  "w": 1004,
+  "h": 650,
+  "presetId": "business-card-eu"
+ },
+ "tags": [
+  "business card",
+  "architect",
+  "modern"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-mono",
+  "ibm-plex-sans"
+ ],
+ "pages": 2,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bc2-cut-architect",
+  "name": "Architect business card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1004,
+   "h": 650,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "business-card-eu"
+  },
+  "pages": [
+   {
+    "id": "bc2-cut-architect-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "bc2-cut-architect-0",
+      "type": "shape",
+      "name": "Colour field",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 562.24,
+      "h": 650,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "d": "M0 0L562.24 0L441.76 650L0 650Z"
+     },
+     {
+      "id": "bc2-cut-architect-1",
+      "type": "shape",
+      "name": "Cut line",
+      "shape": "path",
+      "x": 441.76,
+      "y": 0,
+      "w": 160.64,
+      "h": 650,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "d": "M120.47999999999999 0L160.64000000000001 0L40.160000000000004 650L0 650Z"
+     },
+     {
+      "id": "bc2-cut-architect-2",
+      "type": "text",
+      "name": "Name",
+      "x": 52,
+      "y": 216.58,
+      "w": 381.52,
+      "h": 119.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rumana Haque"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 58.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc2-cut-architect-3",
+      "type": "text",
+      "name": "Role",
+      "x": 52,
+      "y": 355.42,
+      "w": 361.44,
+      "h": 78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Principal architect"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 31.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc2-cut-architect-4",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:phone",
+      "x": 602.4,
+      "y": 209.95,
+      "w": 39,
+      "h": 39,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "bc2-cut-architect-5",
+      "type": "text",
+      "name": "List item",
+      "x": 664.8,
+      "y": 209.95,
+      "w": 309.08,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+880 1700 000000"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc2-cut-architect-6",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:mail",
+      "x": 602.4,
+      "y": 271.05,
+      "w": 39,
+      "h": 39,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "bc2-cut-architect-7",
+      "type": "text",
+      "name": "List item",
+      "x": 664.8,
+      "y": 271.05,
+      "w": 309.08,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "hi@linelight.example"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc2-cut-architect-8",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:globe",
+      "x": 602.4,
+      "y": 332.15,
+      "w": 39,
+      "h": 39,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "bc2-cut-architect-9",
+      "type": "text",
+      "name": "List item",
+      "x": 664.8,
+      "y": 332.15,
+      "w": 309.08,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "linelight.example"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc2-cut-architect-a",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:map-pin",
+      "x": 602.4,
+      "y": 393.25,
+      "w": 39,
+      "h": 39,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "bc2-cut-architect-b",
+      "type": "text",
+      "name": "List item",
+      "x": 664.8,
+      "y": 393.25,
+      "w": 309.08,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Road 8, Gulshan 1"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     }
+    ]
+   },
+   {
+    "id": "bc2-cut-architect-p2",
+    "name": "Back",
+    "bg": {
+     "t": "solid",
+     "c": "#1f2937"
+    },
+    "objects": [
+     {
+      "id": "bc2-cut-architect-c",
+      "type": "shape",
+      "name": "Texture",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1004,
+      "h": 650,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "d": "M0 0L0 0L3.9 0L0 3.9ZM0 26L26 0L29.9 0L0 29.9ZM0 52L52 0L55.9 0L0 55.9ZM0 78L78 0L81.9 0L0 81.9ZM0 104L104 0L107.9 0L0 107.9ZM0 130L130 0L133.9 0L0 133.9ZM0 156L156 0L159.9 0L0 159.9ZM0 182L182 0L185.9 0L0 185.9ZM0 208L208 0L211.9 0L0 211.9ZM0 234L234 0L237.9 0L0 237.9ZM0 260L260 0L263.9 0L0 263.9ZM0 286L286 0L289.9 0L0 289.9ZM0 312L312 0L315.9 0L0 315.9ZM0 338L338 0L341.9 0L0 341.9ZM0 364L364 0L367.9 0L0 367.9ZM0 390L390 0L393.9 0L0 393.9ZM0 416L416 0L419.9 0L0 419.9ZM0 442L442 0L445.9 0L0 445.9ZM0 468L468 0L471.9 0L0 471.9ZM0 494L494 0L497.9 0L0 497.9ZM0 520L520 0L523.9 0L0 523.9ZM0 546L546 0L549.9 0L0 549.9ZM0 572L572 0L575.9 0L0 575.9ZM0 598L598 0L601.9 0L0 601.9ZM0 624L624 0L627.9 0L0 627.9ZM0 650L650 0L653.9 0L3.9 650ZM26 650L676 0L679.9 0L29.9 650ZM52 650L702 0L705.9 0L55.9 650ZM78 650L728 0L731.9 0L81.9 650ZM104 650L754 0L757.9 0L107.9 650ZM130 650L780 0L783.9 0L133.9 650ZM156 650L806 0L809.9 0L159.9 650ZM182 650L832 0L835.9 0L185.9 650ZM208 650L858 0L861.9 0L211.9 650ZM234 650L884 0L887.9 0L237.9 650ZM260 650L910 0L913.9 0L263.9 650ZM286 650L936 0L939.9 0L289.9 650ZM312 650L962 0L965.9 0L315.9 650ZM338 650L988 0L991.9 0L341.9 650ZM364 650L1004 10L1004 13.9L367.9 650ZM390 650L1004 36L1004 39.9L393.9 650ZM416 650L1004 62L1004 65.9L419.9 650ZM442 650L1004 88L1004 91.9L445.9 650ZM468 650L1004 114L1004 117.9L471.9 650ZM494 650L1004 140L1004 143.9L497.9 650ZM520 650L1004 166L1004 169.9L523.9 650ZM546 650L1004 192L1004 195.9L549.9 650ZM572 650L1004 218L1004 221.9L575.9 650ZM598 650L1004 244L1004 247.9L601.9 650ZM624 650L1004 270L1004 273.9L627.9 650ZM650 650L1004 296L1004 299.9L653.9 650ZM676 650L1004 322L1004 325.9L679.9 650ZM702 650L1004 348L1004 351.9L705.9 650ZM728 650L1004 374L1004 377.9L731.9 650ZM754 650L1004 400L1004 403.9L757.9 650ZM780 650L1004 426L1004 429.9L783.9 650ZM806 650L1004 452L1004 455.9L809.9 650ZM832 650L1004 478L1004 481.9L835.9 650ZM858 650L1004 504L1004 507.9L861.9 650ZM884 650L1004 530L1004 533.9L887.9 650ZM910 650L1004 556L1004 559.9L913.9 650ZM936 650L1004 582L1004 585.9L939.9 650ZM962 650L1004 608L1004 611.9L965.9 650ZM988 650L1004 634L1004 637.9L991.9 650Z"
+     },
+     {
+      "id": "bc2-cut-architect-d",
+      "type": "shape",
+      "name": "Bottom bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 624,
+      "w": 1004,
+      "h": 26,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "bc2-cut-architect-e",
+      "type": "text",
+      "name": "Brand",
+      "x": 65,
+      "y": 246.16,
+      "w": 874,
+      "h": 86.19,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Line & Light"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 84.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc2-cut-architect-f",
+      "type": "text",
+      "name": "Tagline",
+      "x": 65,
+      "y": 351.85,
+      "w": 874,
+      "h": 39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Homes · Interiors · Renovation"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 31.2,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "bc2-cut-architect",
+   "locale": "en",
+   "tags": [
+    "business card",
+    "architect",
+    "modern"
+   ]
+  }
+ }
+}

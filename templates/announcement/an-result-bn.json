@@ -1,0 +1,280 @@
+{
+ "id": "an-result-bn",
+ "title": {
+  "en": "Exam results",
+  "bn": "পরীক্ষার ফলাফল"
+ },
+ "category": "announcement",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "education",
+  "result",
+  "school"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri",
+  "galada"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "an-result-bn",
+  "name": "Exam results",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "an-result-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#1e1b4b"
+      },
+      {
+       "o": 1,
+       "c": "#312e81"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "an-result-bn-0",
+      "type": "shape",
+      "name": "Frame",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M43.2 43.2L1036.8 43.2L1036.8 1036.8L43.2 1036.8ZM46.980000000000004 46.980000000000004L46.980000000000004 1033.02L1033.02 1033.02L1033.02 46.980000000000004ZM67 67L1013 67L1013 1013L67 1013ZM68.85000000000001 68.85000000000001L68.85000000000001 1011.15L1011.15 1011.15L1011.15 68.85000000000001Z"
+     },
+     {
+      "id": "an-result-bn-1",
+      "type": "shape",
+      "name": "Medallion",
+      "shape": "ellipse",
+      "x": 459,
+      "y": 102.6,
+      "w": 162,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "an-result-bn-2",
+      "type": "icon",
+      "name": "Medallion icon",
+      "icon": "lucide:graduation-cap",
+      "x": 494.64,
+      "y": 138.24,
+      "w": 90.72,
+      "h": 90.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      }
+     },
+     {
+      "id": "an-result-bn-d",
+      "type": "text",
+      "name": "Kicker",
+      "x": 140.4,
+      "y": 311.14,
+      "w": 799.2,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "অভিনন্দন"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 31.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an-result-bn-e",
+      "type": "text",
+      "name": "Headline",
+      "x": 140.4,
+      "y": 381.95,
+      "w": 799.2,
+      "h": 284.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বার্ষিক পরীক্ষার ফল প্রকাশিত"
+       }
+      ],
+      "font": "galada",
+      "size": 105.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an-result-bn-f",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "line",
+      "x": 453.6,
+      "y": 699.39,
+      "w": 172.8,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "stroke": {
+       "c": "#fbbf24",
+       "w": 4.32
+      }
+     },
+     {
+      "id": "an-result-bn-g",
+      "type": "text",
+      "name": "Message",
+      "x": 140.4,
+      "y": 743.59,
+      "w": 799.2,
+      "h": 117.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ফলাফল স্কুলের নোটিশ বোর্ডে ও ওয়েবসাইটে পাওয়া যাচ্ছে।"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 39.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an-result-bn-h",
+      "type": "text",
+      "name": "Date",
+      "x": 140.4,
+      "y": 899.06,
+      "w": 799.2,
+      "h": 53.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "রবিবার থেকে"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 35.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an-result-bn-i",
+      "type": "text",
+      "name": "Signature",
+      "x": 140.4,
+      "y": 972,
+      "w": 799.2,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আলোর পথ উচ্চ বিদ্যালয়"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 28.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "an-result-bn",
+   "locale": "bn",
+   "tags": [
+    "education",
+    "result",
+    "school"
+   ]
+  }
+ }
+}

@@ -1,0 +1,286 @@
+{
+ "id": "st2-photo-travel",
+ "title": {
+  "en": "Travel photo story",
+  "bn": "ভ্রমণ স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "travel",
+  "story",
+  "mountain"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st2-photo-travel",
+  "name": "Travel photo story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st2-photo-travel-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "st2-photo-travel-0",
+      "type": "image",
+      "name": "Photo: mountain",
+      "asset": "mountain-04",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 501,
+       "y": 0,
+       "w": 599,
+       "h": 1064
+      },
+      "mask": {
+       "d": "M0 0H1V1H0Z"
+      }
+     },
+     {
+      "id": "st2-photo-travel-1",
+      "type": "shape",
+      "name": "Scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 729.6,
+      "w": 1080,
+      "h": 1190.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#0f172a00"
+        },
+        {
+         "o": 0.55,
+         "c": "#0f172ad1"
+        },
+        {
+         "o": 1,
+         "c": "#0f172af5"
+        }
+       ]
+      }
+     },
+     {
+      "id": "st2-photo-travel-b",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 97.2,
+      "y": 1098.36,
+      "w": 505.21,
+      "h": 86.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 43.230000000000004
+     },
+     {
+      "id": "st2-photo-travel-a",
+      "type": "text",
+      "name": "Tag",
+      "x": 128.304,
+      "y": 1115.64,
+      "w": 443,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bandarban diaries"
+       }
+      ],
+      "font": "lato",
+      "size": 34.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-photo-travel-c",
+      "type": "text",
+      "name": "Headline",
+      "x": 97.2,
+      "y": 1218.22,
+      "w": 885.6,
+      "h": 229,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Clouds below, tea in hand"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 114.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-photo-travel-d",
+      "type": "text",
+      "name": "Subheading",
+      "x": 97.2,
+      "y": 1475.85,
+      "w": 885.6,
+      "h": 60.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Our three-day hill route, costs and where to stay."
+       }
+      ],
+      "font": "lato",
+      "size": 40.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-photo-travel-e",
+      "type": "icon",
+      "name": "Swipe arrow",
+      "icon": "lucide:chevrons-up",
+      "x": 502.2,
+      "y": 1603.2,
+      "w": 75.6,
+      "h": 75.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      }
+     },
+     {
+      "id": "st2-photo-travel-g",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 321.45,
+      "y": 1695,
+      "w": 437.1,
+      "h": 91.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "radius": 45.885
+     },
+     {
+      "id": "st2-photo-travel-f",
+      "type": "text",
+      "name": "Call to action",
+      "x": 354.5,
+      "y": 1713.3599999999997,
+      "w": 371,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Read the guide"
+       }
+      ],
+      "font": "lato",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "mountain-04": {
+    "id": "mountain-04",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1064,
+    "url": "/templates/assets/mountain-04.webp",
+    "name": "mountain-04"
+   }
+  },
+  "meta": {
+   "templateId": "st2-photo-travel",
+   "locale": "en",
+   "tags": [
+    "travel",
+    "story",
+    "mountain"
+   ]
+  }
+ }
+}

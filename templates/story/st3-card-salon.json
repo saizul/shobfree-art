@@ -1,0 +1,320 @@
+{
+ "id": "st3-card-salon",
+ "title": {
+  "en": "Salon booking story",
+  "bn": "স্যালন বুকিং স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "whatsapp-status"
+ },
+ "tags": [
+  "salon",
+  "beauty",
+  "story",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st3-card-salon",
+  "name": "Salon booking story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "whatsapp-status"
+  },
+  "pages": [
+   {
+    "id": "st3-card-salon-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fbf5f3"
+    },
+    "objects": [
+     {
+      "id": "st3-card-salon-0",
+      "type": "image",
+      "name": "Photo: beauty",
+      "asset": "beauty-03",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1075.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 268,
+       "y": 0,
+       "w": 1065,
+       "h": 1060
+      }
+     },
+     {
+      "id": "st3-card-salon-2",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 211.2,
+      "w": 400.32,
+      "h": 72.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 36.45
+     },
+     {
+      "id": "st3-card-salon-1",
+      "type": "text",
+      "name": "Tag",
+      "x": 104.76000000000002,
+      "y": 227.39999999999998,
+      "w": 342,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bridal season"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-card-salon-3",
+      "type": "shape",
+      "name": "Content card",
+      "shape": "rect",
+      "x": 52.92,
+      "y": 967.2,
+      "w": 974.16,
+      "h": 703.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 43.2,
+      "shadow": {
+       "c": "#00000029",
+       "x": 0,
+       "y": 8.64,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "st3-card-salon-4",
+      "type": "shape",
+      "name": "Card accent",
+      "shape": "rect",
+      "x": 464.4,
+      "y": 999.6,
+      "w": 151.2,
+      "h": 9.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "radius": 4.86
+     },
+     {
+      "id": "st3-card-salon-9",
+      "type": "text",
+      "name": "Headline",
+      "x": 128.52,
+      "y": 1070.56,
+      "w": 822.96,
+      "h": 255.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book your trial look"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 121.8,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-card-salon-a",
+      "type": "text",
+      "name": "Subheading",
+      "x": 128.52,
+      "y": 1346.64,
+      "w": 822.96,
+      "h": 152.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hair, makeup and draping by our senior artists. Limited weekend slots."
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 54.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-card-salon-b",
+      "type": "icon",
+      "name": "Icon 01700-000318",
+      "icon": "lucide:phone",
+      "x": 392.53,
+      "y": 1534.3,
+      "w": 45.95,
+      "h": 45.95,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "st3-card-salon-c",
+      "type": "text",
+      "name": "Detail",
+      "x": 454.47,
+      "y": 1525.92,
+      "w": 233,
+      "h": 62.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "01700-000318"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 44.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-card-salon-d",
+      "type": "icon",
+      "name": "Swipe arrow",
+      "icon": "lucide:chevron-up",
+      "x": 507.6,
+      "y": 1728,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "st3-card-salon-e",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 1798.2,
+      "w": 928.8,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@roseandthread"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "beauty-03": {
+    "id": "beauty-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1060,
+    "url": "/templates/assets/beauty-03.webp",
+    "name": "beauty-03"
+   }
+  },
+  "meta": {
+   "templateId": "st3-card-salon",
+   "locale": "en",
+   "tags": [
+    "salon",
+    "beauty",
+    "story",
+    "english"
+   ]
+  }
+ }
+}

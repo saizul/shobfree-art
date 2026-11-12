@@ -1,0 +1,6 @@
+---
+import View from '../../../views/GalleryPage.astro';
+import { galleryCategories } from '../../../lib/gallery';
+export function getStaticPaths() { return galleryCategories().map((c) => ({ params: { cat: c.id } })); }
+---
+<View lang="en" cat={Astro.params.cat} />

@@ -1,0 +1,176 @@
+#!/usr/bin/env node
+// SEO + budget checker for the built site. Usage (from art/): node tools/seo/check.mjs [distDir] [--json]
+// Exit code 1 on any error. Warnings do not fail.
+import { existsSync, readFileSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { LIMITS, SITE, gz, jsClosure, parsePage, resolves, sitemapLocs, urlPathOf, validJsonLd, walk } from './lib.mjs';
+
+const here = dirname(fileURLToPath(import.meta.url));
+const args = process.argv.slice(2);
+const dist = resolve(args.find((a) => !a.startsWith('--')) ?? join(here, '../../dist'));
+const asJson = args.includes('--json');
+
+/** Routes owned by other work packages that may legitimately not exist yet (reported as warnings). */
+const PENDING_ROUTES = ['/bn/editor/'];
+
+export function check(distDir) {
+  const errors = [];
+  const warnings = [];
+  const err = (page, msg) => errors.push(`${page}: ${msg}`);
+  if (!existsSync(join(distDir, 'index.html'))) return { errors: [`no index.html in ${distDir}`], warnings, pages: [] };
+
+  const files = walk(distDir, '.html');
+  const pages = files.map((f) => {
+    const html = readFileSync(f, 'utf8');
+    return { file: f, path: urlPathOf(distDir, f), html, ...parsePage(html) };
+  });
+  const byPath = new Map(pages.map((p) => [p.path, p]));
+  const isEditor = (p) => /^\/(bn\/)?editor\//.test(p);
+  const indexable = pages.filter((p) => !(p.robots ?? '').includes('noindex'));
+
+  // 1. Per-page meta
+  const seenTitle = new Map();
+  const seenDesc = new Map();
+  for (const p of pages) {
+    if (!p.title) err(p.path, 'missing <title>');
+    if (!p.description) err(p.path, 'missing meta description');
+    if (!p.lang) err(p.path, 'missing <html lang>');
+    if (isEditor(p.path) && !(p.robots ?? '').includes('noindex')) err(p.path, 'editor route must be noindex');
+  }
+  for (const p of indexable) {
+    if (p.title.length > LIMITS.title) err(p.path, `title ${p.title.length} chars > ${LIMITS.title}: "${p.title}"`);
+    if ((p.description ?? '').length > LIMITS.description) err(p.path, `description ${p.description.length} chars > ${LIMITS.description}`);
+    if (p.h1s.length !== 1) err(p.path, `expected exactly one <h1>, found ${p.h1s.length}`);
+    if (seenTitle.has(p.title)) err(p.path, `duplicate title with ${seenTitle.get(p.title)}`);
+    else seenTitle.set(p.title, p.path);
+    if (seenDesc.has(p.description)) err(p.path, `duplicate description with ${seenDesc.get(p.description)}`);
+    else seenDesc.set(p.description, p.path);
+    if (p.canonical !== `${SITE}${p.path}`) err(p.path, `canonical "${p.canonical}" should be ${SITE}${p.path}`);
+    for (const l of ['en', 'bn', 'x-default']) if (!p.hreflang[l]) err(p.path, `missing hreflang ${l}`);
+    // reciprocal: the alternate page exists and points back at this page
+    for (const l of ['en', 'bn']) {
+      const href = p.hreflang[l];
+      if (!href) continue;
+      const altPath = href.replace(SITE, '');
+      const alt = byPath.get(altPath);
+      if (!alt) { err(p.path, `hreflang ${l} target ${altPath} not built`); continue; }
+      const back = alt.hreflang[p.lang === 'bn' ? 'bn' : 'en'];
+      if (back !== `${SITE}${p.path}`) err(p.path, `hreflang ${l} -> ${altPath} is not reciprocal`);
+      if (alt.lang !== l) err(altPath, `lang="${alt.lang}" but listed as hreflang ${l}`);
+    }
+    if (!p.ogImage) err(p.path, 'missing og:image');
+    else if (!resolves(distDir, p.ogImage.replace(SITE, ''))) err(p.path, `og:image file missing: ${p.ogImage} (run tools/seo/og.mjs)`);
+    if (p.jsonld.length === 0) err(p.path, 'no JSON-LD');
+  }
+  for (const p of pages) for (const e of validJsonLd(p.jsonld)) err(p.path, e);
+
+  // 1b. Templates gallery pagination: 30 cards per page (last page 1..30), reciprocal rel=prev/next
+  const PER_PAGE = 30;
+  const gallery = pages.filter((p) => /^\/(bn\/)?templates\//.test(p.path));
+  for (const p of gallery) {
+    if (p.cards === 0) { err(p.path, 'gallery page without template cards'); continue; }
+    if (p.next ? p.cards !== PER_PAGE : p.cards > PER_PAGE) err(p.path, `gallery page has ${p.cards} cards (expected ${p.next ? PER_PAGE : `1-${PER_PAGE}`})`);
+    for (const [rel, back] of [['next', 'prev'], ['prev', 'next']]) {
+      const href = p[rel];
+      if (!href) continue;
+      const target = byPath.get(href.replace(SITE, ''));
+      if (!target) err(p.path, `rel=${rel} target ${href} not built`);
+      else if (target[back] !== `${SITE}${p.path}`) err(p.path, `rel=${rel} -> ${target.path} is not reciprocal`);
+    }
+    if (/\/page\/\d+\/$/.test(p.path) && !p.prev) err(p.path, 'paginated page without rel=prev');
+  }
+
+  // 2. Internal links and third-party resources
+  const missing = new Map();
+  for (const p of pages) {
+    for (const h of p.hrefs) {
+      if (/^(mailto:|tel:|#|data:|javascript:)/.test(h)) continue;
+      let path = null;
+      if (h.startsWith(SITE)) path = h.slice(SITE.length) || '/';
+      else if (h.startsWith('/') && !h.startsWith('//')) path = h;
+      if (path === null) continue;
+      if (!resolves(distDir, path)) {
+        const key = path.split('?')[0].split('#')[0];
+        if (!missing.has(key)) missing.set(key, new Set());
+        missing.get(key).add(p.path);
+      }
+    }
+    for (const r of p.resources) {
+      if (/^(https?:)?\/\//.test(r) && !r.startsWith(SITE)) err(p.path, `third-party resource loaded: ${r}`);
+    }
+  }
+  for (const [path, from] of missing) {
+    const msg = `broken internal link ${path} (from ${[...from].slice(0, 3).join(', ')}${from.size > 3 ? ` +${from.size - 3}` : ''})`;
+    if (PENDING_ROUTES.includes(path)) warnings.push(`${msg} — owned by another work package, pending`);
+    else errors.push(msg);
+  }
+
+  // 3. Sitemaps
+  const idxFile = join(distDir, 'sitemap-index.xml');
+  const sitemapPaths = new Set();
+  if (!existsSync(idxFile)) errors.push('sitemap-index.xml missing');
+  else {
+    for (const loc of sitemapLocs(readFileSync(idxFile, 'utf8'))) {
+      const f = join(distDir, loc.replace(SITE, ''));
+      if (!existsSync(f)) { errors.push(`sitemap index lists missing file ${loc}`); continue; }
+      const xml = readFileSync(f, 'utf8');
+      if (!xml.startsWith('<?xml') || !/<urlset[\s>]/.test(xml)) errors.push(`${loc} is not a urlset`);
+      for (const u of sitemapLocs(xml)) {
+        const path = u.replace(SITE, '');
+        if (sitemapPaths.has(path)) errors.push(`sitemap lists ${path} twice`);
+        sitemapPaths.add(path);
+        const pg = byPath.get(path);
+        if (!pg) errors.push(`sitemap URL not in dist: ${u}`);
+        else if ((pg.robots ?? '').includes('noindex')) errors.push(`sitemap lists noindex page ${path}`);
+        if (isEditor(path)) errors.push(`editor route in sitemap: ${path}`);
+      }
+    }
+    for (const p of indexable) if (!sitemapPaths.has(p.path)) warnings.push(`${p.path} indexable but not in any sitemap`);
+  }
+  const robots = join(distDir, 'robots.txt');
+  if (!existsSync(robots) || !readFileSync(robots, 'utf8').includes(`Sitemap: ${SITE}/sitemap-index.xml`)) errors.push('robots.txt missing or has no sitemap line');
+
+  // 4. Budgets (gzipped JS per page)
+  const jsCache = new Map();
+  const jsGz = (src) => {
+    if (!jsCache.has(src)) {
+      const f = join(distDir, src.replace(SITE, ''));
+      jsCache.set(src, existsSync(f) ? gz(readFileSync(f)) : 0);
+    }
+    return jsCache.get(src);
+  };
+  const budgets = [];
+  for (const p of pages) {
+    const local = p.scripts.filter((s) => s.startsWith('/') || s.startsWith(SITE)).map((s) => s.replace(SITE, ''));
+    const all = new Set();
+    for (const s of local) jsClosure(distDir, s, all);
+    const total = [...all].reduce((a, s) => a + jsGz(s), 0);
+    const limit = isEditor(p.path) ? LIMITS.editorJsGz : LIMITS.landingJsGz;
+    budgets.push({ path: p.path, jsGz: total, htmlGz: gz(Buffer.from(p.html)) });
+    if (total > limit) err(p.path, `JS ${Math.round(total / 1024)} KB gz > ${limit / 1024} KB budget`);
+  }
+
+  // 5. No local paths or private data leaked into the output
+  for (const f of walk(distDir).filter((f) => /\.(html|js|css|json|xml|txt|webmanifest|svg)$/.test(f))) {
+    const s = readFileSync(f, 'utf8');
+    if (/\/Users\/|\/home\/[a-z]/.test(s)) errors.push(`local filesystem path leaked in ${f.replace(distDir, '')}`);
+  }
+
+  return { errors, warnings, galleryPages: gallery.length, pages: pages.map((p) => p.path), indexable: indexable.length, sitemapUrls: sitemapPaths.size, budgets };
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const r = check(dist);
+  if (asJson) console.log(JSON.stringify(r, null, 2));
+  else {
+    const maxLanding = Math.max(0, ...r.budgets.filter((b) => !/editor/.test(b.path)).map((b) => b.jsGz));
+    const editor = r.budgets.filter((b) => /editor/.test(b.path)).map((b) => `${b.path} ${Math.round(b.jsGz / 1024)} KB`);
+    console.log(`pages: ${r.pages.length} (indexable ${r.indexable}), sitemap URLs: ${r.sitemapUrls}, gallery pages: ${r.galleryPages}`);
+    console.log(`max landing JS: ${(maxLanding / 1024).toFixed(1)} KB gz; editor JS: ${editor.join(', ') || 'n/a'}`);
+    for (const w of r.warnings) console.log(`WARN  ${w}`);
+    for (const e of r.errors) console.log(`ERROR ${e}`);
+    console.log(r.errors.length ? `FAILED with ${r.errors.length} error(s)` : 'OK');
+  }
+  process.exit(r.errors.length ? 1 : 0);
+}

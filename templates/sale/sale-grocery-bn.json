@@ -1,0 +1,370 @@
+{
+ "id": "sale-grocery-bn",
+ "title": {
+  "en": "Grocery offer",
+  "bn": "মুদি পণ্যে অফার"
+ },
+ "category": "sale",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "sale",
+  "grocery",
+  "food"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "sale-grocery-bn",
+  "name": "Grocery offer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "sale-grocery-bn-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.7,
+     "cy": 0.55,
+     "r": 0.8,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#d1fae5"
+      },
+      {
+       "o": 1,
+       "c": "#ecfdf5"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "sale-grocery-bn-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 928.8,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সাপ্তাহিক অফার"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-grocery-bn-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 149.1,
+      "w": 928.8,
+      "h": 135,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "তাজা ফল ও সবজি"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 108,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-grocery-bn-2",
+      "type": "shape",
+      "name": "Halo",
+      "shape": "ellipse",
+      "x": 397.44,
+      "y": 321.84,
+      "w": 501.12,
+      "h": 501.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a80"
+      }
+     },
+     {
+      "id": "sale-grocery-bn-3",
+      "type": "shape",
+      "name": "Sparkles",
+      "shape": "path",
+      "x": 324,
+      "y": 248.4,
+      "w": 648,
+      "h": 648,
+      "rot": 0,
+      "opacity": 0.7,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "d": "M172 10.9Q178.4 22.2 189.7 28.5Q178.4 34.9 172 46.2Q165.7 34.9 154.4 28.5Q165.7 22.2 172 10.9ZM164.4 444.8Q170.2 455.2 180.6 461.1Q170.2 466.9 164.4 477.3Q158.5 466.9 148.1 461.1Q158.5 455.2 164.4 444.8ZM182.1 328.6Q187.6 338.3 197.3 343.8Q187.6 349.3 182.1 359Q176.6 349.3 166.9 343.8Q176.6 338.3 182.1 328.6ZM22.9 587.2Q28 596.3 37.1 601.4Q28 606.5 22.9 615.6Q17.8 606.5 8.7 601.4Q17.8 596.3 22.9 587.2ZM582.4 296.2Q588.8 307.6 600.1 314Q588.8 320.4 582.4 331.7Q576 320.4 564.6 314Q576 307.6 582.4 296.2ZM473.9 420.6Q479.6 430.6 489.6 436.2Q479.6 441.9 473.9 451.9Q468.3 441.9 458.3 436.2Q468.3 430.6 473.9 420.6Z"
+     },
+     {
+      "id": "sale-grocery-bn-4",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-12",
+      "x": 432,
+      "y": 356.4,
+      "w": 432,
+      "h": 432,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 200,
+       "y": 0,
+       "w": 1200,
+       "h": 1200
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "sale-grocery-bn-5",
+      "type": "shape",
+      "name": "Discount badge",
+      "shape": "path",
+      "x": 295.38,
+      "y": 367.2,
+      "w": 248.4,
+      "h": 248.4,
+      "rot": -8,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "d": "M248.4 124.2C248.4 129.5 235.7 134.3 234.8 140.1C234 145.9 244.9 154.1 243.4 159.2C241.9 164.3 228.3 165.3 225.9 170.6C223.4 176 231.6 186.9 228.7 191.3C225.8 195.8 212.5 192.9 208.7 197.4C204.8 201.9 209.5 214.6 205.5 218.1C201.5 221.5 189.6 215 184.6 218.2C179.7 221.4 180.6 235 175.8 237.2C171 239.4 161.3 229.8 155.7 231.5C150 233.1 147.1 246.4 141.9 247.1C136.6 247.9 130.1 236 124.2 236C118.3 236 111.8 247.9 106.5 247.1C101.3 246.4 98.4 233.1 92.7 231.5C87.1 229.8 77.4 239.4 72.6 237.2C67.8 235 68.7 221.4 63.8 218.2C58.8 215 46.9 221.5 42.9 218.1C38.9 214.6 43.6 201.9 39.7 197.4C35.9 192.9 22.6 195.8 19.7 191.3C16.8 186.9 25 176 22.5 170.6C20.1 165.3 6.5 164.3 5 159.2C3.5 154.1 14.4 145.9 13.6 140.1C12.7 134.3 0 129.5 0 124.2C0 118.9 12.7 114.1 13.6 108.3C14.4 102.5 3.5 94.3 5 89.2C6.5 84.1 20.1 83.1 22.5 77.8C25 72.4 16.8 61.5 19.7 57.1C22.6 52.6 35.9 55.5 39.7 51C43.6 46.5 38.9 33.8 42.9 30.3C46.9 26.9 58.8 33.4 63.8 30.2C68.7 27 67.8 13.4 72.6 11.2C77.4 9 87.1 18.6 92.7 16.9C98.4 15.3 101.3 2 106.5 1.3C111.8 0.5 118.3 12.4 124.2 12.4C130.1 12.4 136.6 0.5 141.9 1.3C147.1 2 150 15.3 155.7 16.9C161.3 18.6 171 9 175.8 11.2C180.6 13.4 179.7 27 184.6 30.2C189.6 33.4 201.5 26.9 205.5 30.3C209.5 33.8 204.8 46.5 208.7 51C212.5 55.5 225.8 52.6 228.7 57.1C231.6 61.5 223.4 72.4 225.9 77.8C228.3 83.1 241.9 84.1 243.4 89.2C244.9 94.3 234 102.5 234.8 108.3C235.7 114.1 248.4 118.9 248.4 124.2Z",
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 8.64,
+       "blur": 21.6
+      }
+     },
+     {
+      "id": "sale-grocery-bn-6",
+      "type": "text",
+      "name": "Discount",
+      "x": 325.19,
+      "y": 428.23,
+      "w": 188.78,
+      "h": 74.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "২০%"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 74.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-grocery-bn-7",
+      "type": "text",
+      "name": "Discount label",
+      "x": 332.64,
+      "y": 505.97,
+      "w": 173.88,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ছাড়"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-grocery-bn-8",
+      "type": "text",
+      "name": "Price",
+      "x": 75.6,
+      "y": 855.3599999999999,
+      "w": 323,
+      "h": 83.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳৯৯ থেকে"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 75.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-grocery-bn-a",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 742.19,
+      "y": 855.3599999999999,
+      "w": 262.21,
+      "h": 86.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "radius": 43.230000000000004
+     },
+     {
+      "id": "sale-grocery-bn-9",
+      "type": "text",
+      "name": "Call to action",
+      "x": 773.296,
+      "y": 872.6399999999998,
+      "w": 200,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "হোম ডেলিভারি"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 34.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ecfdf5"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-grocery-bn-b",
+      "type": "text",
+      "name": "Contact",
+      "x": 75.6,
+      "y": 982.8,
+      "w": 928.8,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "bazar.example"
+       }
+      ],
+      "font": "poppins",
+      "size": 29.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-12": {
+    "id": "food-12",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/food-12.webp",
+    "name": "food-12"
+   }
+  },
+  "meta": {
+   "templateId": "sale-grocery-bn",
+   "locale": "bn",
+   "tags": [
+    "sale",
+    "grocery",
+    "food"
+   ]
+  }
+ }
+}

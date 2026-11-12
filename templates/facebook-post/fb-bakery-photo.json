@@ -1,0 +1,273 @@
+{
+ "id": "fb-bakery-photo",
+ "title": {
+  "en": "Bakery special",
+  "bn": "বেকারির বিশেষ"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "food",
+  "bakery",
+  "cafe"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb-bakery-photo",
+  "name": "Bakery special",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "fb-bakery-photo-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fff1ec"
+      },
+      {
+       "o": 1,
+       "c": "#ffe2d6"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "fb-bakery-photo-0",
+      "type": "image",
+      "name": "Photo: bakery",
+      "asset": "bakery-12",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 950.4,
+      "h": 604.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 24,
+       "w": 1600,
+       "h": 1018
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "fb-bakery-photo-2",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 97.2,
+      "y": 97.2,
+      "w": 281.54,
+      "h": 70.23,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "radius": 35.115
+     },
+     {
+      "id": "fb-bakery-photo-1",
+      "type": "text",
+      "name": "Tag",
+      "x": 122.47200000000002,
+      "y": 111.24000000000002,
+      "w": 231,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fresh today"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb-bakery-photo-3",
+      "type": "shape",
+      "name": "Card",
+      "shape": "rect",
+      "x": 118.8,
+      "y": 561.6,
+      "w": 842.4,
+      "h": 453.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 32.400000000000006,
+      "shadow": {
+       "c": "#00000024",
+       "x": 0,
+       "y": 12.96,
+       "blur": 43.2
+      }
+     },
+     {
+      "id": "fb-bakery-photo-o",
+      "type": "text",
+      "name": "Headline",
+      "x": 172.8,
+      "y": 620.14,
+      "w": 734.4,
+      "h": 136.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Warm cinnamon buns, straight from the oven"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 65,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb-bakery-photo-p",
+      "type": "text",
+      "name": "Subheading",
+      "x": 172.8,
+      "y": 776.46,
+      "w": 734.4,
+      "h": 90.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pre-order before 10 AM and pick up on your way home."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb-bakery-photo-r",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 172.8,
+      "y": 894.5,
+      "w": 355.49,
+      "h": 72.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "radius": 36.480000000000004
+     },
+     {
+      "id": "fb-bakery-photo-q",
+      "type": "text",
+      "name": "Call to action",
+      "x": 199.044,
+      "y": 909.08,
+      "w": 303,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pre-order now"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 29.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "bakery-12": {
+    "id": "bakery-12",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/bakery-12.webp",
+    "name": "bakery-12"
+   }
+  },
+  "meta": {
+   "templateId": "fb-bakery-photo",
+   "locale": "en",
+   "tags": [
+    "food",
+    "bakery",
+    "cafe"
+   ]
+  }
+ }
+}

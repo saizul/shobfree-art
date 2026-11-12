@@ -1,0 +1,777 @@
+{
+ "id": "fl3-top-gym",
+ "title": {
+  "en": "Gym membership flyer",
+  "bn": "জিম মেম্বারশিপ ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 1748,
+  "h": 2480,
+  "presetId": "a5"
+ },
+ "tags": [
+  "flyer",
+  "gym",
+  "fitness",
+  "offer"
+ ],
+ "locale": "en",
+ "fonts": [
+  "roboto",
+  "anton",
+  "baloo-da-2"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl3-top-gym",
+  "name": "Gym membership flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1748,
+   "h": 2480,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a5"
+  },
+  "pages": [
+   {
+    "id": "fl3-top-gym-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#18181b"
+    },
+    "objects": [
+     {
+      "id": "fl3-top-gym-0",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1748,
+      "h": 1041.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3f3f46"
+      }
+     },
+     {
+      "id": "fl3-top-gym-1",
+      "type": "image",
+      "name": "Photo: fitness",
+      "asset": "fitness-03",
+      "x": 0,
+      "y": 0,
+      "w": 1748,
+      "h": 1041.6,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 99,
+       "w": 1280,
+       "h": 763
+      }
+     },
+     {
+      "id": "fl3-top-gym-2",
+      "type": "shape",
+      "name": "Photo curve",
+      "shape": "path",
+      "x": 0,
+      "y": 884.28,
+      "w": 1748,
+      "h": 174.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "d": "M0 174.8L0 104.88Q874 -104.88 1748 104.88L1748 174.8Z"
+     },
+     {
+      "id": "fl3-top-gym-3",
+      "type": "shape",
+      "name": "Brand chip",
+      "shape": "rect",
+      "x": 122.36,
+      "y": 122.36,
+      "w": 874,
+      "h": 157.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 78.66,
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 6.992000000000001,
+       "blur": 26.22
+      }
+     },
+     {
+      "id": "fl3-top-gym-4",
+      "type": "text",
+      "name": "Brand",
+      "x": 174.8,
+      "y": 165.57,
+      "w": 769.12,
+      "h": 70.91,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Iron Yard Gym"
+       }
+      ],
+      "font": "roboto",
+      "size": 48.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-top-gym-5",
+      "type": "shape",
+      "name": "Badge ring",
+      "shape": "ellipse",
+      "x": 1188.64,
+      "y": 744.44,
+      "w": 454.48,
+      "h": 454.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "fl3-top-gym-6",
+      "type": "shape",
+      "name": "Badge",
+      "shape": "ellipse",
+      "x": 1206.12,
+      "y": 761.92,
+      "w": 419.52,
+      "h": 419.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fl3-top-gym-7",
+      "type": "text",
+      "name": "Badge text",
+      "x": 1248.07,
+      "y": 840.16,
+      "w": 335.62,
+      "h": 263.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free 7-day trial"
+       }
+      ],
+      "font": "anton",
+      "size": 92.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.95,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-top-gym-q",
+      "type": "text",
+      "name": "Kicker",
+      "x": 122.36,
+      "y": 1094.04,
+      "w": 1153.68,
+      "h": 65.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New year, new routine"
+       }
+      ],
+      "font": "roboto",
+      "size": 45.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-top-gym-r",
+      "type": "text",
+      "name": "Headline",
+      "x": 122.36,
+      "y": 1194.83,
+      "w": 1083.76,
+      "h": 252,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Train smarter with a coach in your corner"
+       }
+      ],
+      "font": "anton",
+      "size": 126,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-top-gym-s",
+      "type": "text",
+      "name": "Subheading",
+      "x": 122.36,
+      "y": 1481.79,
+      "w": 1503.28,
+      "h": 52.49,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Modern machines, certified trainers and a separate ladies’ section."
+       }
+      ],
+      "font": "roboto",
+      "size": 36.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-top-gym-t",
+      "type": "shape",
+      "name": "Feature disc",
+      "shape": "ellipse",
+      "x": 122.36,
+      "y": 1621.68,
+      "w": 125.86,
+      "h": 125.86,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e63524"
+      }
+     },
+     {
+      "id": "fl3-top-gym-u",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:dumbbell",
+      "x": 150.68,
+      "y": 1650,
+      "w": 69.22,
+      "h": 69.22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fl3-top-gym-v",
+      "type": "text",
+      "name": "Feature",
+      "x": 283.18,
+      "y": 1628.67,
+      "w": 555.86,
+      "h": 75.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "50+ machines"
+       }
+      ],
+      "font": "roboto",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-top-gym-w",
+      "type": "shape",
+      "name": "Feature disc",
+      "shape": "ellipse",
+      "x": 908.96,
+      "y": 1621.68,
+      "w": 125.86,
+      "h": 125.86,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e63524"
+      }
+     },
+     {
+      "id": "fl3-top-gym-x",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:user-check",
+      "x": 937.28,
+      "y": 1650,
+      "w": 69.22,
+      "h": 69.22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fl3-top-gym-y",
+      "type": "text",
+      "name": "Feature",
+      "x": 1069.78,
+      "y": 1628.67,
+      "w": 555.86,
+      "h": 75.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Personal training"
+       }
+      ],
+      "font": "roboto",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-top-gym-z",
+      "type": "shape",
+      "name": "Feature disc",
+      "shape": "ellipse",
+      "x": 122.36,
+      "y": 1799.98,
+      "w": 125.86,
+      "h": 125.86,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e63524"
+      }
+     },
+     {
+      "id": "fl3-top-gym-10",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:flame",
+      "x": 150.68,
+      "y": 1828.3,
+      "w": 69.22,
+      "h": 69.22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fl3-top-gym-11",
+      "type": "text",
+      "name": "Feature",
+      "x": 283.18,
+      "y": 1806.97,
+      "w": 555.86,
+      "h": 75.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Yoga & HIIT classes"
+       }
+      ],
+      "font": "roboto",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-top-gym-12",
+      "type": "shape",
+      "name": "Feature disc",
+      "shape": "ellipse",
+      "x": 908.96,
+      "y": 1799.98,
+      "w": 125.86,
+      "h": 125.86,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e63524"
+      }
+     },
+     {
+      "id": "fl3-top-gym-13",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:thermometer",
+      "x": 937.28,
+      "y": 1828.3,
+      "w": 69.22,
+      "h": 69.22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fl3-top-gym-14",
+      "type": "text",
+      "name": "Feature",
+      "x": 1069.78,
+      "y": 1806.97,
+      "w": 555.86,
+      "h": 75.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Steam room"
+       }
+      ],
+      "font": "roboto",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-top-gym-15",
+      "type": "shape",
+      "name": "Feature disc",
+      "shape": "ellipse",
+      "x": 122.36,
+      "y": 1978.28,
+      "w": 125.86,
+      "h": 125.86,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e63524"
+      }
+     },
+     {
+      "id": "fl3-top-gym-16",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:activity",
+      "x": 150.68,
+      "y": 2006.6,
+      "w": 69.22,
+      "h": 69.22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fl3-top-gym-17",
+      "type": "text",
+      "name": "Feature",
+      "x": 283.18,
+      "y": 1985.27,
+      "w": 555.86,
+      "h": 75.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Body scan every month"
+       }
+      ],
+      "font": "roboto",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-top-gym-18",
+      "type": "shape",
+      "name": "Feature disc",
+      "shape": "ellipse",
+      "x": 908.96,
+      "y": 1978.28,
+      "w": 125.86,
+      "h": 125.86,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e63524"
+      }
+     },
+     {
+      "id": "fl3-top-gym-19",
+      "type": "icon",
+      "name": "Feature icon",
+      "icon": "lucide:clock",
+      "x": 937.28,
+      "y": 2006.6,
+      "w": 69.22,
+      "h": 69.22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fl3-top-gym-1a",
+      "type": "text",
+      "name": "Feature",
+      "x": 1069.78,
+      "y": 1985.27,
+      "w": 555.86,
+      "h": 75.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Open 6 AM – 11 PM"
+       }
+      ],
+      "font": "roboto",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-top-gym-1b",
+      "type": "shape",
+      "name": "Contact bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 2217.8,
+      "w": 1748,
+      "h": 262.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      }
+     },
+     {
+      "id": "fl3-top-gym-1c",
+      "type": "shape",
+      "name": "QR backing",
+      "shape": "rect",
+      "x": 1415.88,
+      "y": 2235.28,
+      "w": 227.24,
+      "h": 227.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 13.984000000000002
+     },
+     {
+      "id": "fl3-top-gym-1d",
+      "type": "qr",
+      "name": "QR code",
+      "x": 1433.3600000000001,
+      "y": 2252.76,
+      "w": 192.27999999999997,
+      "h": 192.27999999999997,
+      "rot": 0,
+      "opacity": 1,
+      "text": "https://ironyard.example",
+      "fg": "#111111",
+      "bg": "#ffffff",
+      "ecc": "M"
+     },
+     {
+      "id": "fl3-top-gym-1e",
+      "type": "text",
+      "name": "Call to action",
+      "x": 122.36,
+      "y": 2273.09,
+      "w": 1188.64,
+      "h": 68.31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Join before 31 Jan · save ৳2,000"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 59.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-top-gym-1f",
+      "type": "text",
+      "name": "Contact",
+      "x": 122.36,
+      "y": 2358.88,
+      "w": 1188.64,
+      "h": 65.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+880 1700 000000  ·  ironyard.example"
+       }
+      ],
+      "font": "roboto",
+      "size": 45.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fitness-03": {
+    "id": "fitness-03",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/fitness-03.webp",
+    "name": "fitness-03"
+   }
+  },
+  "meta": {
+   "templateId": "fl3-top-gym",
+   "locale": "en",
+   "tags": [
+    "flyer",
+    "gym",
+    "fitness",
+    "offer"
+   ]
+  }
+ }
+}

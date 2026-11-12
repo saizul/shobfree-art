@@ -1,0 +1,414 @@
+{
+ "id": "fb-course-enrol",
+ "title": {
+  "en": "Course enrolment",
+  "bn": "কোর্সে ভর্তি"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "education",
+  "course",
+  "admission"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb-course-enrol",
+  "name": "Course enrolment",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "fb-course-enrol-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#eff6ff"
+    },
+    "objects": [
+     {
+      "id": "fb-course-enrol-0",
+      "type": "shape",
+      "name": "Diagonal panel",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 540,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 135,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#1d4ed8"
+        },
+        {
+         "o": 1,
+         "c": "#173ead"
+        }
+       ]
+      },
+      "d": "M0 0L1080 0L1080 324L0 540Z"
+     },
+     {
+      "id": "fb-course-enrol-1",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 712.8,
+      "y": -86.4,
+      "w": 432,
+      "h": 432,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff38"
+      },
+      "d": "M0 216a216 216 0 1 0 432 0a216 216 0 1 0 -432 0ZM13 216a203 203 0 1 1 406.1 0a203 203 0 1 1 -406.1 0Z"
+     },
+     {
+      "id": "fb-course-enrol-c",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 86.4,
+      "w": 648,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Admissions open"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb-course-enrol-d",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 158.7,
+      "w": 691.2,
+      "h": 188.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Spoken English in 12 weeks"
+       }
+      ],
+      "font": "poppins",
+      "size": 87.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb-course-enrol-22",
+      "type": "text",
+      "name": "Subheading",
+      "x": 86.4,
+      "y": 579.07,
+      "w": 907.2,
+      "h": 41.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Small evening batches, friendly teachers."
+       }
+      ],
+      "font": "poppins",
+      "size": 38,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb-course-enrol-23",
+      "type": "shape",
+      "name": "Icon background",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 647.85,
+      "w": 66.58,
+      "h": 66.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "fb-course-enrol-24",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:calendar",
+      "x": 100.96,
+      "y": 662.41,
+      "w": 37.45,
+      "h": 37.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "fb-course-enrol-25",
+      "type": "text",
+      "name": "List item",
+      "x": 173.79,
+      "y": 656.17,
+      "w": 819.81,
+      "h": 49.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Two classes a week"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb-course-enrol-26",
+      "type": "shape",
+      "name": "Icon background",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 731.71,
+      "w": 66.58,
+      "h": 66.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "fb-course-enrol-27",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:message-circle",
+      "x": 100.96,
+      "y": 746.27,
+      "w": 37.45,
+      "h": 37.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "fb-course-enrol-28",
+      "type": "text",
+      "name": "List item",
+      "x": 173.79,
+      "y": 740.03,
+      "w": 819.81,
+      "h": 49.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weekly speaking practice"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb-course-enrol-29",
+      "type": "shape",
+      "name": "Icon background",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 815.57,
+      "w": 66.58,
+      "h": 66.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "fb-course-enrol-2a",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:award",
+      "x": 100.96,
+      "y": 830.13,
+      "w": 37.45,
+      "h": 37.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "fb-course-enrol-2b",
+      "type": "text",
+      "name": "List item",
+      "x": 173.79,
+      "y": 823.89,
+      "w": 819.81,
+      "h": 49.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Certificate at the end"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb-course-enrol-2d",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 905.93,
+      "w": 581.32,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "radius": 40.5
+     },
+     {
+      "id": "fb-course-enrol-2c",
+      "type": "text",
+      "name": "Call to action",
+      "x": 115.56000000000002,
+      "y": 922.13,
+      "w": 523,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book a free trial class"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#eff6ff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "fb-course-enrol",
+   "locale": "en",
+   "tags": [
+    "education",
+    "course",
+    "admission"
+   ]
+  }
+ }
+}

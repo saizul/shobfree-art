@@ -1,0 +1,36 @@
+---
+import Base from './Base.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import '../styles/site.css';
+import type { Lang } from '../lib/i18n';
+import { breadcrumbList, type Crumb } from '../lib/seo';
+
+interface Props {
+  title: string;
+  description: string;
+  lang: Lang;
+  noindex?: boolean;
+  alternates?: boolean;
+  jsonld?: object[];
+  /** Breadcrumb trail after Home; omit on the home page */
+  crumbs?: Crumb[];
+  ogImage?: string | false;
+}
+const { lang, crumbs, jsonld = [], ...rest } = Astro.props;
+const ld = crumbs && crumbs.length ? [...jsonld, breadcrumbList(lang, crumbs)] : jsonld;
+---
+<Base {...rest} lang={lang} jsonld={ld}>
+  <Fragment slot="head">
+    <link rel="preload" href="/site-fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    {lang === 'bn' && <link rel="preload" href="/site-fonts/hind-siliguri-bengali-400-normal.woff2" as="font" type="font/woff2" crossorigin />}
+    <slot name="head" />
+  </Fragment>
+  <Header lang={lang} />
+  {crumbs && crumbs.length > 0 && <Breadcrumbs lang={lang} crumbs={crumbs} />}
+  <main id="main">
+    <slot />
+  </main>
+  <Footer lang={lang} />
+</Base>

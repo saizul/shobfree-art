@@ -1,0 +1,457 @@
+{
+ "id": "st3-poll-food-bn",
+ "title": {
+  "en": "Food poll story",
+  "bn": "খাবারের পোল স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "poll",
+  "food",
+  "story",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri",
+  "baloo-da-2"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st3-poll-food-bn",
+  "name": "Food poll story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st3-poll-food-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 165,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#c4401b"
+      },
+      {
+       "o": 1,
+       "c": "#933014"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "st3-poll-food-bn-0",
+      "type": "shape",
+      "name": "Sparkles",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff33"
+      },
+      "d": "M240.5 562.8Q244.7 570.4 252.3 574.6Q244.7 578.8 240.5 586.4Q236.3 578.8 228.7 574.6Q236.3 570.4 240.5 562.8ZM629.1 1748.1Q635.2 1758.8 645.9 1764.8Q635.2 1770.9 629.1 1781.6Q623.1 1770.9 612.4 1764.8Q623.1 1758.8 629.1 1748.1ZM159.8 1432.1Q167.5 1445.7 181.1 1453.4Q167.5 1461.1 159.8 1474.7Q152.1 1461.1 138.5 1453.4Q152.1 1445.7 159.8 1432.1ZM483.9 1505Q491.2 1518 504.2 1525.3Q491.2 1532.6 483.9 1545.6Q476.6 1532.6 463.6 1525.3Q476.6 1518 483.9 1505ZM919.5 1527.9Q924.6 1536.9 933.6 1542Q924.6 1547.1 919.5 1556.1Q914.4 1547.1 905.4 1542Q914.4 1536.9 919.5 1527.9ZM22.8 1798.3Q29.4 1810 41.1 1816.6Q29.4 1823.2 22.8 1834.9Q16.2 1823.2 4.5 1816.6Q16.2 1810 22.8 1798.3ZM982.3 1287.8Q989.8 1301.2 1003.2 1308.8Q989.8 1316.3 982.3 1329.7Q974.7 1316.3 961.3 1308.8Q974.7 1301.2 982.3 1287.8ZM136.5 355.7Q140.7 363.2 148.2 367.4Q140.7 371.6 136.5 379.1Q132.3 371.6 124.8 367.4Q132.3 363.2 136.5 355.7ZM772.5 871.3Q777 879.4 785.2 884Q777 888.5 772.5 896.7Q767.9 888.5 759.8 884Q767.9 879.4 772.5 871.3ZM113.3 1014.8Q118.9 1024.7 128.7 1030.2Q118.9 1035.8 113.3 1045.6Q107.8 1035.8 97.9 1030.2Q107.8 1024.7 113.3 1014.8Z"
+     },
+     {
+      "id": "st3-poll-food-bn-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 244.75,
+      "w": 907.2,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ভোট দিন"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-poll-food-bn-2",
+      "type": "text",
+      "name": "Question",
+      "x": 86.4,
+      "y": 326.8,
+      "w": 907.2,
+      "h": 273.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আজ রাতে কী খাবেন?"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 118.8,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-poll-food-bn-3",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 664.85,
+      "w": 907.2,
+      "h": 446.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 43.2,
+      "shadow": {
+       "c": "#00000029",
+       "x": 0,
+       "y": 8.64,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "st3-poll-food-bn-4",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-06",
+      "x": 129.6,
+      "y": 708.05,
+      "w": 360.58,
+      "h": 360.58,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 184,
+       "y": 0,
+       "w": 1233,
+       "h": 1233
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st3-poll-food-bn-5",
+      "type": "text",
+      "name": "Option 1",
+      "x": 533.38,
+      "y": 718.85,
+      "w": 417.02,
+      "h": 173.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "কাচ্চি বিরিয়ানি"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 75.6,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-poll-food-bn-6",
+      "type": "shape",
+      "name": "Vote track",
+      "shape": "rect",
+      "x": 533.38,
+      "y": 982.22,
+      "w": 417.02,
+      "h": 32.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd3c4"
+      },
+      "radius": 16.200000000000003
+     },
+     {
+      "id": "st3-poll-food-bn-7",
+      "type": "shape",
+      "name": "Vote bar",
+      "shape": "rect",
+      "x": 533.38,
+      "y": 982.22,
+      "w": 266.89,
+      "h": 32.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "radius": 16.200000000000003
+     },
+     {
+      "id": "st3-poll-food-bn-8",
+      "type": "text",
+      "name": "Vote share",
+      "x": 533.38,
+      "y": 901.22,
+      "w": 417.02,
+      "h": 62.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৬৪%"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 54,
+      "weight": 800,
+      "align": "right",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-poll-food-bn-9",
+      "type": "shape",
+      "name": "Option card",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 1165.82,
+      "w": 907.2,
+      "h": 446.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 43.2,
+      "shadow": {
+       "c": "#00000029",
+       "x": 0,
+       "y": 8.64,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "st3-poll-food-bn-a",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-05",
+      "x": 129.6,
+      "y": 1209.02,
+      "w": 360.58,
+      "h": 360.58,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 160,
+       "y": 0,
+       "w": 960,
+       "h": 960
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st3-poll-food-bn-b",
+      "type": "text",
+      "name": "Option 2",
+      "x": 533.38,
+      "y": 1219.82,
+      "w": 417.02,
+      "h": 86.94,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "তেহারি"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 75.6,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-poll-food-bn-c",
+      "type": "shape",
+      "name": "Vote track",
+      "shape": "rect",
+      "x": 533.38,
+      "y": 1483.2,
+      "w": 417.02,
+      "h": 32.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd3c4"
+      },
+      "radius": 16.200000000000003
+     },
+     {
+      "id": "st3-poll-food-bn-d",
+      "type": "shape",
+      "name": "Vote bar",
+      "shape": "rect",
+      "x": 533.38,
+      "y": 1483.2,
+      "w": 150.13,
+      "h": 32.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a2"
+      },
+      "radius": 16.200000000000003
+     },
+     {
+      "id": "st3-poll-food-bn-e",
+      "type": "text",
+      "name": "Vote share",
+      "x": 533.38,
+      "y": 1402.2,
+      "w": 417.02,
+      "h": 62.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৩৬%"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 54,
+      "weight": 800,
+      "align": "right",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-poll-food-bn-f",
+      "type": "text",
+      "name": "Footer",
+      "x": 86.4,
+      "y": 1660.8,
+      "w": 907.2,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "স্টোরিতে রিয়্যাক্ট দিয়ে জানান"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 36.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-06": {
+    "id": "food-06",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1233,
+    "url": "/templates/assets/food-06.webp",
+    "name": "food-06"
+   },
+   "food-05": {
+    "id": "food-05",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/food-05.webp",
+    "name": "food-05"
+   }
+  },
+  "meta": {
+   "templateId": "st3-poll-food-bn",
+   "locale": "bn",
+   "tags": [
+    "poll",
+    "food",
+    "story",
+    "bangla"
+   ]
+  }
+ }
+}

@@ -1,0 +1,389 @@
+{
+ "id": "tk-concert",
+ "title": {
+  "en": "Concert ticket",
+  "bn": "কনসার্ট টিকিট"
+ },
+ "category": "event-ticket",
+ "size": {
+  "w": 2362,
+  "h": 827,
+  "presetId": "ticket"
+ },
+ "tags": [
+  "ticket",
+  "concert",
+  "music"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "bebas-neue"
+ ],
+ "pages": 1,
+ "palette": [
+  "#2b1055",
+  "#ffffff",
+  "#ff8a65",
+  "#feb47b",
+  "#e9d5ff"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "tk-concert",
+  "name": "Concert ticket",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2362,
+   "h": 827,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "ticket"
+  },
+  "pages": [
+   {
+    "id": "tk-concert-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#2b1055"
+      },
+      {
+       "o": 1,
+       "c": "#4a1a6b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "tk-concert-0",
+      "type": "shape",
+      "name": "Glow",
+      "shape": "ellipse",
+      "x": -236.2,
+      "y": -330.8,
+      "w": 1417.2,
+      "h": 1323.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.5,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#ff8a658c"
+        },
+        {
+         "o": 1,
+         "c": "#ff8a6500"
+        }
+       ]
+      }
+     },
+     {
+      "id": "tk-concert-1",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "line",
+      "x": 1398.16,
+      "y": 409.37,
+      "w": 793.92,
+      "h": 8.27,
+      "rot": 90,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff8c"
+      },
+      "stroke": {
+       "c": "#ffffff8c",
+       "w": 4.135,
+       "dash": [
+        12.405,
+        10.337499999999999
+       ],
+       "cap": "round"
+      }
+     },
+     {
+      "id": "tk-concert-2",
+      "type": "shape",
+      "name": "Notch top",
+      "shape": "ellipse",
+      "x": 1762.04,
+      "y": -33.08,
+      "w": 66.16,
+      "h": 66.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk-concert-3",
+      "type": "shape",
+      "name": "Notch bottom",
+      "shape": "ellipse",
+      "x": 1762.04,
+      "y": 793.92,
+      "w": 66.16,
+      "h": 66.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk-concert-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 74.43,
+      "y": 148.35,
+      "w": 1646.26,
+      "h": 71.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Live in Dhaka"
+       }
+      ],
+      "font": "inter",
+      "size": 49.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-concert-5",
+      "type": "text",
+      "name": "Event name",
+      "x": 74.43,
+      "y": 245.08,
+      "w": 1646.26,
+      "h": 209.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Monsoon Sessions"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 227.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-concert-6",
+      "type": "text",
+      "name": "Line-up",
+      "x": 74.43,
+      "y": 479.1,
+      "w": 1646.26,
+      "h": 78.01,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Megh Mallar · Nodir Gaan · Sohor"
+       }
+      ],
+      "font": "inter",
+      "size": 53.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-concert-7",
+      "type": "icon",
+      "name": "Icon Fri 17 July ",
+      "icon": "lucide:calendar",
+      "x": 74.43,
+      "y": 614.16,
+      "w": 57.06,
+      "h": 57.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "tk-concert-8",
+      "type": "text",
+      "name": "Detail",
+      "x": 151.34,
+      "y": 606.73,
+      "w": 396,
+      "h": 71.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fri 17 July · 7 PM"
+       }
+      ],
+      "font": "inter",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-concert-9",
+      "type": "icon",
+      "name": "Icon Riverside Ha",
+      "icon": "lucide:map-pin",
+      "x": 596.96,
+      "y": 614.16,
+      "w": 57.06,
+      "h": 57.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "tk-concert-a",
+      "type": "text",
+      "name": "Detail",
+      "x": 673.87,
+      "y": 606.73,
+      "w": 367,
+      "h": 71.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverside Hall 4"
+       }
+      ],
+      "font": "inter",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk-concert-b",
+      "type": "shape",
+      "name": "QR background",
+      "shape": "rect",
+      "x": 1921.43,
+      "y": 115.78,
+      "w": 314.26,
+      "h": 314.26,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 16.54
+     },
+     {
+      "id": "tk-concert-c",
+      "type": "qr",
+      "name": "QR code",
+      "x": 1937.97,
+      "y": 132.32,
+      "w": 281.18,
+      "h": 281.18,
+      "rot": 0,
+      "opacity": 1,
+      "text": "https://monsoon.example",
+      "fg": "#111111",
+      "bg": "#ffffff",
+      "ecc": "M"
+     },
+     {
+      "id": "tk-concert-d",
+      "type": "text",
+      "name": "Ticket number",
+      "x": 1828.2,
+      "y": 463.12,
+      "w": 500.72,
+      "h": 59.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No. 0427"
+       }
+      ],
+      "font": "inter",
+      "size": 41.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "tk-concert",
+   "locale": "en",
+   "tags": [
+    "ticket",
+    "concert",
+    "music"
+   ]
+  }
+ }
+}

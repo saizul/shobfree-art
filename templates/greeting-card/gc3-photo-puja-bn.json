@@ -1,0 +1,236 @@
+{
+ "id": "gc3-photo-puja-bn",
+ "title": {
+  "en": "Durga Puja greeting card",
+  "bn": "শারদীয় শুভেচ্ছা কার্ড"
+ },
+ "category": "greeting-card",
+ "size": {
+  "w": 1800,
+  "h": 1200,
+  "presetId": "postcard"
+ },
+ "tags": [
+  "greeting card",
+  "durga puja",
+  "festival",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "noto-sans-bengali",
+  "tiro-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff4e0",
+  "#5c0a0a",
+  "#b4161e",
+  "#f2a900",
+  "#7c2d12"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "gc3-photo-puja-bn",
+  "name": "Durga Puja greeting card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1800,
+   "h": 1200,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "postcard"
+  },
+  "pages": [
+   {
+    "id": "gc3-photo-puja-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fff4e0"
+    },
+    "objects": [
+     {
+      "id": "gc3-photo-puja-bn-0",
+      "type": "image",
+      "name": "Photo: festival",
+      "asset": "festival-04",
+      "x": 864,
+      "y": 0,
+      "w": 936,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 332,
+       "y": 0,
+       "w": 936,
+       "h": 1200
+      }
+     },
+     {
+      "id": "gc3-photo-puja-bn-1",
+      "type": "shape",
+      "name": "Wave edge",
+      "shape": "path",
+      "x": 792,
+      "y": 0,
+      "w": 144,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff4e0"
+      },
+      "d": "M72 0C144 360 0 720 72 1200L0 1200L0 0Z"
+     },
+     {
+      "id": "gc3-photo-puja-bn-2",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:flame",
+      "x": 96,
+      "y": 96,
+      "w": 84,
+      "h": 84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b4161e"
+      }
+     },
+     {
+      "id": "gc3-photo-puja-bn-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 96,
+      "y": 223.95,
+      "w": 672,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শারদীয় শুভেচ্ছা"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 36,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#b4161e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc3-photo-puja-bn-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 96,
+      "y": 306.75,
+      "w": 672,
+      "h": 510.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শুভ শারদীয়া"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 189,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5c0a0a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc3-photo-puja-bn-5",
+      "type": "text",
+      "name": "Message",
+      "x": 96,
+      "y": 841.05,
+      "w": 672,
+      "h": 158.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মায়ের আশীর্বাদে সবার জীবন হোক আনন্দময় ও মঙ্গলময়।"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 52.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7c2d12"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc3-photo-puja-bn-6",
+      "type": "text",
+      "name": "Host",
+      "x": 96,
+      "y": 1035.45,
+      "w": 672,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বসু পরিবার"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#b4161e"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "festival-04": {
+    "id": "festival-04",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/festival-04.webp",
+    "name": "festival-04"
+   }
+  },
+  "meta": {
+   "templateId": "gc3-photo-puja-bn",
+   "locale": "bn",
+   "tags": [
+    "greeting card",
+    "durga puja",
+    "festival",
+    "bangla"
+   ]
+  }
+ }
+}

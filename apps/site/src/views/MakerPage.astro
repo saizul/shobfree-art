@@ -1,0 +1,119 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import Faq from '../components/Faq.astro';
+import TemplateStrip from '../components/TemplateStrip.astro';
+import MakerCards from '../components/MakerCards.astro';
+import HeroArt from '../components/HeroArt.astro';
+import { MAKERS, type Maker } from '../data/makers';
+import { editorHref, localePath, type Lang } from '../lib/i18n';
+import { sizeInfo } from '../lib/sizes';
+import { faqPage, webApplication } from '../lib/seo';
+
+interface Props { lang: Lang; maker: Maker }
+const { lang, maker } = Astro.props;
+const c = maker[lang];
+const sizes = maker.presets.map((id) => sizeInfo(id, lang));
+const primary = editorHref(lang, { size: maker.presets[0]!, cat: maker.cat });
+const idx = MAKERS.indexOf(maker);
+const related = [1, 2, 3].map((k) => MAKERS[(idx + k) % MAKERS.length]!);
+const t = {
+  en: {
+    badges: ['Free', 'No sign-up', 'No watermark', 'Bangla ready'],
+    cta: `Make your ${c.label} now`, sizesH: 'Sizes you can start with', size: 'Size', pixels: 'Pixels', print: 'Print size',
+    ratio: 'Ratio', start: 'Start', templatesH: 'Templates', stepsH: 'How to make it', tipsH: 'Tips that make a difference',
+    band: 'Ready? The editor opens at the right size.', relatedH: 'Other things you can make', screen: 'Screen',
+  },
+  bn: {
+    badges: ['ফ্রি', 'সাইন-আপ নেই', 'ওয়াটারমার্ক নেই', 'বাংলা প্রস্তুত'],
+    cta: `এখনই আপনার ${c.label} বানান`, sizesH: 'যে মাপগুলো দিয়ে শুরু করতে পারেন', size: 'মাপ', pixels: 'পিক্সেল', print: 'ছাপার মাপ',
+    ratio: 'অনুপাত', start: 'শুরু করুন', templatesH: 'টেমপ্লেট', stepsH: 'যেভাবে বানাবেন', tipsH: 'যে পরামর্শগুলো কাজে লাগে',
+    band: 'তৈরি? এডিটর সঠিক মাপেই খুলবে।', relatedH: 'আরও যা বানাতে পারেন', screen: 'স্ক্রিন',
+  },
+}[lang];
+const path = localePath(lang, `/${maker.slug}/`);
+---
+<SiteLayout
+  lang={lang}
+  title={c.title}
+  description={c.description}
+  crumbs={[{ name: c.label, path }]}
+  jsonld={[webApplication(lang, c.description), faqPage(c.faq)]}
+>
+  <section class="hero">
+    <div class="wrap has-art">
+      <div>
+        <h1>{c.h1}</h1>
+        <p class="lead">{c.lead}</p>
+        <div class="ctas">
+          <a class="btn btn-primary btn-lg" href={primary}>{t.cta}</a>
+        </div>
+        <ul class="badges">{t.badges.map((b) => <li>{b}</li>)}</ul>
+      </div>
+      <HeroArt w={sizes[0]!.w} h={sizes[0]!.h} label={`${sizes[0]!.name} · ${sizes[0]!.px}`} />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap prose">
+      {c.intro.map((p) => <p>{p}</p>)}
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="sizes-h">
+    <div class="wrap">
+      <h2 id="sizes-h">{t.sizesH}</h2>
+      <div class="table-scroll">
+        <table class="sizes">
+          <thead><tr><th scope="col">{t.size}</th><th scope="col">{t.pixels}</th><th scope="col">{t.print}</th><th scope="col">{t.ratio}</th><th scope="col"><span class="muted">{t.start}</span></th></tr></thead>
+          <tbody>
+            {sizes.map((s) => (
+              <tr>
+                <td>{s.name}</td>
+                <td>{s.px}</td>
+                <td>{s.real ?? <span class="muted">{t.screen}</span>}</td>
+                <td>{s.ratio}</td>
+                <td><a href={editorHref(lang, { size: s.id, cat: maker.cat })}>{t.start} →</a></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="tpl-h">
+    <div class="wrap">
+      <h2 id="tpl-h">{t.templatesH}</h2>
+      <TemplateStrip lang={lang} cat={maker.cat} presetId={maker.presets[0]!} />
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="steps-h">
+    <div class="wrap">
+      <h2 id="steps-h">{t.stepsH}</h2>
+      <ol class="steps">{c.steps.map((s) => <li>{s}</li>)}</ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="tips-h">
+    <div class="wrap prose">
+      <h2 id="tips-h">{t.tipsH}</h2>
+      <ul class="ticks">{c.tips.map((s) => <li>{s}</li>)}</ul>
+    </div>
+  </section>
+
+  <Faq lang={lang} items={c.faq} />
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band"><p>{t.band}</p><a class="btn btn-primary btn-lg" href={primary}>{t.cta}</a></div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="rel-h">
+    <div class="wrap">
+      <h2 id="rel-h">{t.relatedH}</h2>
+      <MakerCards lang={lang} makers={related} />
+    </div>
+  </section>
+</SiteLayout>

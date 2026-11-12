@@ -1,0 +1,262 @@
+{
+ "id": "x-photographer",
+ "title": {
+  "en": "Photographer header",
+  "bn": "ফটোগ্রাফারের হেডার"
+ },
+ "category": "x-header",
+ "size": {
+  "w": 1500,
+  "h": 500,
+  "presetId": "x-header"
+ },
+ "tags": [
+  "x",
+  "twitter",
+  "photography"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#2b1055",
+  "#ffffff",
+  "#ff8a65",
+  "#feb47b",
+  "#e9d5ff"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "x-photographer",
+  "name": "Photographer header",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1500,
+   "h": 500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-header"
+  },
+  "pages": [
+   {
+    "id": "x-photographer-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#2b1055"
+      },
+      {
+       "o": 1,
+       "c": "#4a1a6b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "x-photographer-0",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-17",
+      "x": 0,
+      "y": 0,
+      "w": 750,
+      "h": 500,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 400,
+       "w": 1200,
+       "h": 800
+      }
+     },
+     {
+      "id": "x-photographer-1",
+      "type": "shape",
+      "name": "Photo fade",
+      "shape": "rect",
+      "x": 412.5,
+      "y": 0,
+      "w": 338.5,
+      "h": 500,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#2b105500"
+        },
+        {
+         "o": 1,
+         "c": "#2b1055e6"
+        }
+       ]
+      }
+     },
+     {
+      "id": "x-photographer-2",
+      "type": "shape",
+      "name": "Slash",
+      "shape": "path",
+      "x": 710,
+      "y": -25,
+      "w": 90,
+      "h": 550,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "d": "M60 0L90 0L30 550L0 550Z"
+     },
+     {
+      "id": "x-photographer-3",
+      "type": "shape",
+      "name": "Slash thin",
+      "shape": "path",
+      "x": 780,
+      "y": -25,
+      "w": 50,
+      "h": 550,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#feb47b"
+      },
+      "d": "M40 0L50 0L10 550L0 550Z"
+     },
+     {
+      "id": "x-photographer-4",
+      "type": "shape",
+      "name": "Dot grid",
+      "shape": "path",
+      "x": 1350,
+      "y": 40,
+      "w": 120,
+      "h": 70,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff40"
+      },
+      "d": "M0 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM0 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM0 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM0 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM0 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+     },
+     {
+      "id": "x-photographer-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 830,
+      "y": 93.32,
+      "w": 635,
+      "h": 41.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Street & people"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "autoH": true
+     },
+     {
+      "id": "x-photographer-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 830,
+      "y": 147.07,
+      "w": 635,
+      "h": 188.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Photographs from Old Dhaka"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 89.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "x-photographer-7",
+      "type": "text",
+      "name": "Tagline",
+      "x": 830,
+      "y": 350.44,
+      "w": 635,
+      "h": 56.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Prints and walks every month"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-17": {
+    "id": "city-17",
+    "mime": "image/webp",
+    "w": 1200,
+    "h": 1600,
+    "url": "/templates/assets/city-17.webp",
+    "name": "city-17"
+   }
+  },
+  "meta": {
+   "templateId": "x-photographer",
+   "locale": "en",
+   "tags": [
+    "x",
+    "twitter",
+    "photography"
+   ]
+  }
+ }
+}

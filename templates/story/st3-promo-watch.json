@@ -1,0 +1,397 @@
+{
+ "id": "st3-promo-watch",
+ "title": {
+  "en": "Product promo story",
+  "bn": "পণ্য প্রোমো স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "gadget",
+  "promo",
+  "story",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anek-bangla",
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st3-promo-watch",
+  "name": "Product promo story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st3-promo-watch-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.5,
+     "cy": 0.45,
+     "r": 0.8,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#1e293b"
+      },
+      {
+       "o": 1,
+       "c": "#0f172a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "st3-promo-watch-0",
+      "type": "shape",
+      "name": "Sunburst",
+      "shape": "path",
+      "x": -216,
+      "y": 146.4,
+      "w": 1512,
+      "h": 1512,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf81a"
+      },
+      "d": "M756 756L1825.1 756L1818.4 875.7ZM756 756L1798.3 993.9L1765.1 1109.1ZM756 756L1719.3 1219.9L1661.3 1324.8ZM756 756L1591.9 1422.6L1512 1512ZM756 756L1422.6 1591.9L1324.8 1661.3ZM756 756L1219.9 1719.3L1109.1 1765.1ZM756 756L993.9 1798.3L875.7 1818.4ZM756 756L756 1825.1L636.3 1818.4ZM756 756L518.1 1798.3L402.9 1765.1ZM756 756L292.1 1719.3L187.2 1661.3ZM756 756L89.4 1591.9L0 1512ZM756 756L-79.9 1422.6L-149.3 1324.8ZM756 756L-207.3 1219.9L-253.1 1109.1ZM756 756L-286.3 993.9L-306.4 875.7ZM756 756L-313.1 756L-306.4 636.3ZM756 756L-286.3 518.1L-253.1 402.9ZM756 756L-207.3 292.1L-149.3 187.2ZM756 756L-79.9 89.4L0 0ZM756 756L89.4 -79.9L187.2 -149.3ZM756 756L292.1 -207.3L402.9 -253.1ZM756 756L518.1 -286.3L636.3 -306.4ZM756 756L756 -313.1L875.7 -306.4ZM756 756L993.9 -286.3L1109.1 -253.1ZM756 756L1219.9 -207.3L1324.8 -149.3ZM756 756L1422.6 -79.9L1512 0ZM756 756L1591.9 89.4L1661.3 187.2ZM756 756L1719.3 292.1L1765.1 402.9ZM756 756L1798.3 518.1L1818.4 636.3Z"
+     },
+     {
+      "id": "st3-promo-watch-1",
+      "type": "shape",
+      "name": "Photo ring",
+      "shape": "ellipse",
+      "x": 162,
+      "y": 524.4,
+      "w": 756,
+      "h": 756,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "st3-promo-watch-2",
+      "type": "image",
+      "name": "Photo: tech",
+      "asset": "tech-03",
+      "x": 194.4,
+      "y": 556.8,
+      "w": 691.2,
+      "h": 691.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 200,
+       "y": 0,
+       "w": 1200,
+       "h": 1200
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "st3-promo-watch-3",
+      "type": "shape",
+      "name": "Price burst",
+      "shape": "path",
+      "x": 637.63,
+      "y": 481.63,
+      "w": 302.4,
+      "h": 302.4,
+      "rot": 8,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      },
+      "d": "M302.4 151.2C302.4 157.7 286.9 163.5 285.9 170.6C284.9 177.7 298.1 187.6 296.3 193.8C294.5 200 278 201.2 275 207.7C272 214.3 281.9 227.5 278.4 232.9C274.9 238.4 258.7 234.9 254 240.3C249.3 245.7 255.1 261.2 250.2 265.5C245.3 269.7 230.8 261.8 224.8 265.7C218.7 269.6 219.9 286.1 214 288.7C208.1 291.4 196.4 279.7 189.5 281.8C182.7 283.8 179.1 299.9 172.7 300.9C166.3 301.8 158.4 287.3 151.2 287.3C144 287.3 136.1 301.8 129.7 300.9C123.3 299.9 119.7 283.8 112.9 281.8C106 279.7 94.3 291.4 88.4 288.7C82.5 286.1 83.7 269.6 77.6 265.7C71.6 261.8 57.1 269.7 52.2 265.5C47.3 261.2 53.1 245.7 48.4 240.3C43.7 234.9 27.5 238.4 24 232.9C20.5 227.5 30.4 214.3 27.4 207.7C24.4 201.2 7.9 200 6.1 193.8C4.3 187.6 17.5 177.7 16.5 170.6C15.5 163.5 0 157.7 0 151.2C0 144.7 15.5 138.9 16.5 131.8C17.5 124.7 4.3 114.8 6.1 108.6C7.9 102.4 24.4 101.2 27.4 94.7C30.4 88.1 20.5 74.9 24 69.5C27.5 64 43.7 67.5 48.4 62.1C53.1 56.7 47.3 41.2 52.2 36.9C57.1 32.7 71.6 40.6 77.6 36.7C83.7 32.8 82.5 16.3 88.4 13.7C94.3 11 106 22.7 112.9 20.6C119.7 18.6 123.3 2.5 129.7 1.5C136.1 0.6 144 15.1 151.2 15.1C158.4 15.1 166.3 0.6 172.7 1.5C179.1 2.5 182.7 18.6 189.5 20.6C196.4 22.7 208.1 11 214 13.7C219.9 16.3 218.7 32.8 224.8 36.7C230.8 40.6 245.3 32.7 250.2 36.9C255.1 41.2 249.3 56.7 254 62.1C258.7 67.5 274.9 64 278.4 69.5C281.9 74.9 272 88.1 275 94.7C278 101.2 294.5 102.4 296.3 108.6C298.1 114.8 284.9 124.7 285.9 131.8C286.9 138.9 302.4 144.7 302.4 151.2Z",
+      "shadow": {
+       "c": "#00000040",
+       "x": 0,
+       "y": 10.8,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "st3-promo-watch-4",
+      "type": "text",
+      "name": "Price",
+      "x": 675.43,
+      "y": 600.43,
+      "w": 226.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳2,990"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 64.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-promo-watch-l",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 389.9,
+      "y": 215.61,
+      "w": 300.21,
+      "h": 77.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "radius": 38.905
+     },
+     {
+      "id": "st3-promo-watch-k",
+      "type": "text",
+      "name": "Tag",
+      "x": 420.99999999999994,
+      "y": 232.89,
+      "w": 238,
+      "h": 43.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Flash deal"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 34.6,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-promo-watch-m",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 325.82,
+      "w": 907.2,
+      "h": 161.77,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Smart band, 14-day battery"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 79.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-promo-watch-n",
+      "type": "text",
+      "name": "Subheading",
+      "x": 86.4,
+      "y": 1322.78,
+      "w": 907.2,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Heart rate, sleep and steps. Bangla notifications supported."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 43.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-promo-watch-o",
+      "type": "icon",
+      "name": "Icon Ends Sunday",
+      "icon": "lucide:calendar",
+      "x": 404.04,
+      "y": 1485.79,
+      "w": 42.23,
+      "h": 42.23,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "st3-promo-watch-p",
+      "type": "text",
+      "name": "Detail",
+      "x": 460.96,
+      "y": 1479.38,
+      "w": 215,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ends Sunday"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-promo-watch-q",
+      "type": "shape",
+      "name": "Arrow disc",
+      "shape": "ellipse",
+      "x": 480.6,
+      "y": 1601.4,
+      "w": 118.8,
+      "h": 118.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "st3-promo-watch-r",
+      "type": "icon",
+      "name": "Arrow",
+      "icon": "lucide:chevron-up",
+      "x": 502.2,
+      "y": 1623,
+      "w": 75.6,
+      "h": 75.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "st3-promo-watch-s",
+      "type": "text",
+      "name": "Call to action",
+      "x": 86.4,
+      "y": 1736.4,
+      "w": 907.2,
+      "h": 45.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Swipe up to shop"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.7,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "tech-03": {
+    "id": "tech-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/tech-03.webp",
+    "name": "tech-03"
+   }
+  },
+  "meta": {
+   "templateId": "st3-promo-watch",
+   "locale": "en",
+   "tags": [
+    "gadget",
+    "promo",
+    "story",
+    "english"
+   ]
+  }
+ }
+}

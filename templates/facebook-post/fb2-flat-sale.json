@@ -1,0 +1,519 @@
+{
+ "id": "fb2-flat-sale",
+ "title": {
+  "en": "Apartment for sale",
+  "bn": "ফ্ল্যাট বিক্রয়"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "fb-portrait"
+ },
+ "tags": [
+  "real estate",
+  "apartment",
+  "interior"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans",
+  "anek-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb2-flat-sale",
+  "name": "Apartment for sale",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-portrait"
+  },
+  "pages": [
+   {
+    "id": "fb2-flat-sale-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "fb2-flat-sale-0",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-04",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 756,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 38,
+       "y": 0,
+       "w": 1524,
+       "h": 1067
+      },
+      "mask": {
+       "d": "M0 0H1V1H0Z"
+      }
+     },
+     {
+      "id": "fb2-flat-sale-2",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 252.32,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "radius": 40.5
+     },
+     {
+      "id": "fb2-flat-sale-1",
+      "type": "text",
+      "name": "Tag",
+      "x": 104.76000000000002,
+      "y": 91.80000000000001,
+      "w": 194,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "For sale"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-flat-sale-4",
+      "type": "shape",
+      "name": "Price chip",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 692.28,
+      "w": 418.4,
+      "h": 127.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "radius": 21.6,
+      "shadow": {
+       "c": "#00000040",
+       "x": 0,
+       "y": 10.8,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "fb2-flat-sale-3",
+      "type": "text",
+      "name": "Price",
+      "x": 118.80000000000001,
+      "y": 713.8800000000001,
+      "w": 332,
+      "h": 84.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1.35 crore"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 70.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-flat-sale-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 823.74,
+      "w": 928.8,
+      "h": 147.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bright 3-bed apartment with south balcony"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 70.2,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-flat-sale-6",
+      "type": "icon",
+      "name": "Icon Sector 7, Ut",
+      "icon": "lucide:map-pin",
+      "x": 75.6,
+      "y": 998.84,
+      "w": 39.74,
+      "h": 39.74,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "fb2-flat-sale-7",
+      "type": "text",
+      "name": "Detail",
+      "x": 129.17,
+      "y": 992.76,
+      "w": 374,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sector 7, Uttara, Dhaka"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-flat-sale-8",
+      "type": "shape",
+      "name": "Spec bar",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 1087.86,
+      "w": 928.8,
+      "h": 118.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f5f9"
+      },
+      "radius": 21.6,
+      "stroke": {
+       "c": "#1f29371a",
+       "w": 1.62
+      }
+     },
+     {
+      "id": "fb2-flat-sale-9",
+      "type": "icon",
+      "name": "Icon 3 beds",
+      "icon": "lucide:bed-double",
+      "x": 148.95,
+      "y": 1126.74,
+      "w": 38.5,
+      "h": 38.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "fb2-flat-sale-a",
+      "type": "text",
+      "name": "Detail",
+      "x": 200.84,
+      "y": 1120.87,
+      "w": 111,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3 beds"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 33.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-flat-sale-b",
+      "type": "icon",
+      "name": "Icon 3 baths",
+      "icon": "lucide:bath",
+      "x": 454.56,
+      "y": 1126.74,
+      "w": 38.5,
+      "h": 38.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "fb2-flat-sale-c",
+      "type": "text",
+      "name": "Detail",
+      "x": 506.45,
+      "y": 1120.87,
+      "w": 119,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3 baths"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 33.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-flat-sale-d",
+      "type": "shape",
+      "name": "Spec divider",
+      "shape": "rect",
+      "x": 385.2,
+      "y": 1114.86,
+      "w": 2.16,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f293726"
+      }
+     },
+     {
+      "id": "fb2-flat-sale-e",
+      "type": "icon",
+      "name": "Icon 1,450 sq ft",
+      "icon": "lucide:ruler",
+      "x": 739.65,
+      "y": 1126.74,
+      "w": 38.5,
+      "h": 38.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "fb2-flat-sale-f",
+      "type": "text",
+      "name": "Detail",
+      "x": 791.55,
+      "y": 1120.87,
+      "w": 168,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1,450 sq ft"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 33.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-flat-sale-g",
+      "type": "shape",
+      "name": "Spec divider",
+      "shape": "rect",
+      "x": 694.8,
+      "y": 1114.86,
+      "w": 2.16,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f293726"
+      }
+     },
+     {
+      "id": "fb2-flat-sale-h",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "line",
+      "x": 75.6,
+      "y": 1229.45,
+      "w": 928.8,
+      "h": 3.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f293726"
+      },
+      "stroke": {
+       "c": "#1f293726",
+       "w": 1.7496000000000003,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "fb2-flat-sale-i",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 1257.44,
+      "w": 435.24,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "01700-000519"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 29.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb2-flat-sale-j",
+      "type": "text",
+      "name": "Contact",
+      "x": 569.16,
+      "y": 1257.44,
+      "w": 435.24,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "nirapodhomes.example"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 29.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "interior-04": {
+    "id": "interior-04",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/interior-04.webp",
+    "name": "interior-04"
+   }
+  },
+  "meta": {
+   "templateId": "fb2-flat-sale",
+   "locale": "en",
+   "tags": [
+    "real estate",
+    "apartment",
+    "interior"
+   ]
+  }
+ }
+}

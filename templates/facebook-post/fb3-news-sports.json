@@ -1,0 +1,356 @@
+{
+ "id": "fb3-news-sports",
+ "title": {
+  "en": "Sports news card",
+  "bn": "খেলার সংবাদ কার্ড"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "fb-portrait"
+ },
+ "tags": [
+  "news",
+  "sports",
+  "card",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "oswald",
+  "source-sans-3"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb3-news-sports",
+  "name": "Sports news card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-portrait"
+  },
+  "pages": [
+   {
+    "id": "fb3-news-sports-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1e293b"
+    },
+    "objects": [
+     {
+      "id": "fb3-news-sports-0",
+      "type": "shape",
+      "name": "Brand bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      }
+     },
+     {
+      "id": "fb3-news-sports-1",
+      "type": "text",
+      "name": "Outlet",
+      "x": 64.8,
+      "y": 33.39,
+      "w": 648,
+      "h": 41.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pitch Report"
+       }
+      ],
+      "font": "oswald",
+      "size": 40.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-news-sports-2",
+      "type": "text",
+      "name": "Date",
+      "x": 540,
+      "y": 33.75,
+      "w": 475.2,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12 Nov 2026"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 27,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-news-sports-3",
+      "type": "image",
+      "name": "Photo: sports",
+      "asset": "sports-03",
+      "x": 0,
+      "y": 108,
+      "w": 1080,
+      "h": 621,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 140,
+       "w": 1600,
+       "h": 920
+      }
+     },
+     {
+      "id": "fb3-news-sports-4",
+      "type": "shape",
+      "name": "Accent rule",
+      "shape": "rect",
+      "x": 0,
+      "y": 729,
+      "w": 1080,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "fb3-news-sports-6",
+      "type": "shape",
+      "name": "Label shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 694.44,
+      "w": 244.43,
+      "h": 75.54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 6.48
+     },
+     {
+      "id": "fb3-news-sports-5",
+      "type": "text",
+      "name": "Label",
+      "x": 92.016,
+      "y": 709.5600000000001,
+      "w": 190,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Match day"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-news-sports-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 862.05,
+      "w": 950.4,
+      "h": 155.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Under-19 side seal the series with a last-over win"
+       }
+      ],
+      "font": "oswald",
+      "size": 76,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-news-sports-8",
+      "type": "text",
+      "name": "Summary",
+      "x": 64.8,
+      "y": 1040.85,
+      "w": 950.4,
+      "h": 100.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A calm 48 from the captain steadied the chase after an early collapse."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 33.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-news-sports-9",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "line",
+      "x": 64.8,
+      "y": 1235.3,
+      "w": 950.4,
+      "h": 2.59,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334155"
+      },
+      "stroke": {
+       "c": "#334155",
+       "w": 1.296,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "fb3-news-sports-a",
+      "type": "text",
+      "name": "Source",
+      "x": 64.8,
+      "y": 1252.8,
+      "w": 648,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "pitchreport.example"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-news-sports-b",
+      "type": "text",
+      "name": "Note",
+      "x": 540,
+      "y": 1252.8,
+      "w": 475.2,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Full scorecard in comments"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 25.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "sports-03": {
+    "id": "sports-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/sports-03.webp",
+    "name": "sports-03"
+   }
+  },
+  "meta": {
+   "templateId": "fb3-news-sports",
+   "locale": "en",
+   "tags": [
+    "news",
+    "sports",
+    "card",
+    "english"
+   ]
+  }
+ }
+}

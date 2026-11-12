@@ -1,0 +1,211 @@
+{
+ "id": "yt-vlog-bn",
+ "title": {
+  "en": "Vlog thumbnail",
+  "bn": "ভ্লগ থাম্বনেইল"
+ },
+ "category": "youtube-thumbnail",
+ "size": {
+  "w": 1280,
+  "h": 720,
+  "presetId": "yt-thumb"
+ },
+ "tags": [
+  "youtube",
+  "vlog",
+  "travel"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "baloo-da-2",
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "yt-vlog-bn",
+  "name": "Vlog thumbnail",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1280,
+   "h": 720,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "yt-thumb"
+  },
+  "pages": [
+   {
+    "id": "yt-vlog-bn-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.3,
+     "cy": 0.4,
+     "r": 0.9,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ffe2d6"
+      },
+      {
+       "o": 1,
+       "c": "#fff1ec"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "yt-vlog-bn-0",
+      "type": "image",
+      "name": "Photo: mountain",
+      "asset": "mountain-02",
+      "x": 704,
+      "y": 0,
+      "w": 576,
+      "h": 720,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 306,
+       "y": 0,
+       "w": 668,
+       "h": 835
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "yt-vlog-bn-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 57.6,
+      "y": 200.16,
+      "w": 704,
+      "h": 248.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সাজেকে প্রথমবার"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 108,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "bgBox": {
+       "c": "#c4401b",
+       "pad": 14.4,
+       "radius": 7.2
+      }
+     },
+     {
+      "id": "yt-vlog-bn-2",
+      "type": "text",
+      "name": "Subheading",
+      "x": 43.2,
+      "y": 491.76,
+      "w": 640,
+      "h": 49.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "খরচ, যাওয়ার পথ ও থাকার জায়গা"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 43.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt-vlog-bn-3",
+      "type": "shape",
+      "name": "Sticker",
+      "shape": "path",
+      "x": 601.6,
+      "y": 57.6,
+      "w": 172.8,
+      "h": 172.8,
+      "rot": 12,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a2"
+      },
+      "d": "M172.8 86.4C172.8 91.5 163.8 96.1 162.7 101.6C161.6 107.1 168.2 114.8 166.2 119.5C164.3 124.1 154.2 124.9 151.1 129.6C147.9 134.3 151.1 143.9 147.5 147.5C143.9 151.1 134.3 147.9 129.6 151.1C124.9 154.2 124.1 164.3 119.5 166.2C114.8 168.2 107.1 161.6 101.6 162.7C96.1 163.8 91.5 172.8 86.4 172.8C81.3 172.8 76.7 163.8 71.2 162.7C65.7 161.6 58 168.2 53.3 166.2C48.7 164.3 47.9 154.2 43.2 151.1C38.5 147.9 28.9 151.1 25.3 147.5C21.7 143.9 24.9 134.3 21.7 129.6C18.6 124.9 8.5 124.1 6.6 119.5C4.6 114.8 11.2 107.1 10.1 101.6C9 96.1 0 91.5 0 86.4C0 81.3 9 76.7 10.1 71.2C11.2 65.7 4.6 58 6.6 53.3C8.5 48.7 18.6 47.9 21.7 43.2C24.9 38.5 21.7 28.9 25.3 25.3C28.9 21.7 38.5 24.9 43.2 21.7C47.9 18.6 48.7 8.5 53.3 6.6C58 4.6 65.7 11.2 71.2 10.1C76.7 9 81.3 0 86.4 0C91.5 0 96.1 9 101.6 10.1C107.1 11.2 114.8 4.6 119.5 6.6C124.1 8.5 124.9 18.6 129.6 21.7C134.3 24.9 143.9 21.7 147.5 25.3C151.1 28.9 147.9 38.5 151.1 43.2C154.2 47.9 164.3 48.7 166.2 53.3C168.2 58 161.6 65.7 162.7 71.2C163.8 76.7 172.8 81.3 172.8 86.4Z"
+     },
+     {
+      "id": "yt-vlog-bn-4",
+      "type": "text",
+      "name": "Sticker text",
+      "x": 623.2,
+      "y": 119.175,
+      "w": 129.6,
+      "h": 49.65,
+      "rot": 12,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নতুন ভ্লগ"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 33.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "mountain-02": {
+    "id": "mountain-02",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 835,
+    "url": "/templates/assets/mountain-02.webp",
+    "name": "mountain-02"
+   }
+  },
+  "meta": {
+   "templateId": "yt-vlog-bn",
+   "locale": "bn",
+   "tags": [
+    "youtube",
+    "vlog",
+    "travel"
+   ]
+  }
+ }
+}

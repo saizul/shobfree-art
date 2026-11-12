@@ -1,0 +1,320 @@
+{
+ "id": "st2-product-cake-bn",
+ "title": {
+  "en": "Cake story",
+  "bn": "কেকের স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "bakery",
+  "cake",
+  "story"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "baloo-da-2"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff0f6",
+  "#3f0d2e",
+  "#be185d",
+  "#60a5fa",
+  "#831843"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st2-product-cake-bn",
+  "name": "Cake story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st2-product-cake-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fff0f6"
+    },
+    "objects": [
+     {
+      "id": "st2-product-cake-bn-0",
+      "type": "shape",
+      "name": "Arch back",
+      "shape": "path",
+      "x": 43.2,
+      "y": 658.8,
+      "w": 993.6,
+      "h": 2816.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      },
+      "d": "M0 2816.4L0 496.8A496.8 496.8 0 0 1 993.6 496.8L993.6 2816.4ZM496.8 2816.4L496.8 2816.4L496.8 496.8A0 0 0 0 0 496.8 496.8Z"
+     },
+     {
+      "id": "st2-product-cake-bn-1",
+      "type": "image",
+      "name": "Photo: bakery",
+      "asset": "bakery-11",
+      "x": 118.8,
+      "y": 734.4,
+      "w": 842.4,
+      "h": 820.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 282,
+       "w": 1064,
+       "h": 1037
+      },
+      "mask": {
+       "frame": "arch"
+      }
+     },
+     {
+      "id": "st2-product-cake-bn-2",
+      "type": "shape",
+      "name": "Sparkle",
+      "shape": "path",
+      "x": 32.4,
+      "y": 777.6,
+      "w": 172.8,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#60a5fa"
+      },
+      "d": "M86.4 0Q117.5 55.3 172.8 86.4Q117.5 117.5 86.4 172.8Q55.3 117.5 0 86.4Q55.3 55.3 86.4 0Z"
+     },
+     {
+      "id": "st2-product-cake-bn-3",
+      "type": "shape",
+      "name": "Plus marks",
+      "shape": "path",
+      "x": 669.6,
+      "y": 249.6,
+      "w": 324,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d80"
+      },
+      "d": "M159.7 153.5L168.4 153.5L168.4 165.4L180.3 165.4L180.3 174L168.4 174L168.4 185.9L159.7 185.9L159.7 174L147.9 174L147.9 165.4L159.7 165.4ZM278.8 95L287.4 95L287.4 106.8L299.3 106.8L299.3 115.5L287.4 115.5L287.4 127.4L278.8 127.4L278.8 115.5L266.9 115.5L266.9 106.8L278.8 106.8ZM232.8 25.3L241.4 25.3L241.4 37.2L253.3 37.2L253.3 45.8L241.4 45.8L241.4 57.7L232.8 57.7L232.8 45.8L220.9 45.8L220.9 37.2L232.8 37.2ZM150.9 62.6L159.5 62.6L159.5 74.4L171.4 74.4L171.4 83.1L159.5 83.1L159.5 95L150.9 95L150.9 83.1L139 83.1L139 74.4L150.9 74.4ZM154.2 153.2L162.8 153.2L162.8 165.1L174.7 165.1L174.7 173.7L162.8 173.7L162.8 185.6L154.2 185.6L154.2 173.7L142.3 173.7L142.3 165.1L154.2 165.1Z"
+     },
+     {
+      "id": "st2-product-cake-bn-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 436.56,
+      "w": 907.2,
+      "h": 53.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "হোমমেড কেক"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-product-cake-bn-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 511.38,
+      "w": 907.2,
+      "h": 136.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "চকলেট ফাজ কেক"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 118.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-product-cake-bn-6",
+      "type": "shape",
+      "name": "Price disc",
+      "shape": "ellipse",
+      "x": 712.8,
+      "y": 1360.8,
+      "w": 302.4,
+      "h": 302.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 10.8,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "st2-product-cake-bn-7",
+      "type": "text",
+      "name": "Price",
+      "x": 743.04,
+      "y": 1476.9,
+      "w": 241.92,
+      "h": 70.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳১,৪০০"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 70.2,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff0f6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-product-cake-bn-8",
+      "type": "text",
+      "name": "Subheading",
+      "x": 86.4,
+      "y": 1628.91,
+      "w": 907.2,
+      "h": 62.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "এক পাউন্ড, অর্ডার দিন একদিন আগে।"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 43.2,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-product-cake-bn-a",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 411.45,
+      "y": 1734.75,
+      "w": 257.1,
+      "h": 89.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 44.97
+     },
+     {
+      "id": "st2-product-cake-bn-9",
+      "type": "text",
+      "name": "Call to action",
+      "x": 444.5,
+      "y": 1753.11,
+      "w": 191,
+      "h": 53.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ইনবক্স করুন"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "bakery-11": {
+    "id": "bakery-11",
+    "mime": "image/webp",
+    "w": 1064,
+    "h": 1600,
+    "url": "/templates/assets/bakery-11.webp",
+    "name": "bakery-11"
+   }
+  },
+  "meta": {
+   "templateId": "st2-product-cake-bn",
+   "locale": "bn",
+   "tags": [
+    "bakery",
+    "cake",
+    "story"
+   ]
+  }
+ }
+}

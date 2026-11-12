@@ -1,0 +1,215 @@
+{
+ "id": "bm3-photo-library",
+ "title": {
+  "en": "Library bookmark with photo",
+  "bn": "লাইব্রেরির ছবিসহ বুকমার্ক"
+ },
+ "category": "bookmark",
+ "size": {
+  "w": 600,
+  "h": 1800,
+  "presetId": "bookmark"
+ },
+ "tags": [
+  "bookmark",
+  "library",
+  "photo"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bm3-photo-library",
+  "name": "Library bookmark with photo",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 600,
+   "h": 1800,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "bookmark"
+  },
+  "pages": [
+   {
+    "id": "bm3-photo-library-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f7f3ec"
+    },
+    "objects": [
+     {
+      "id": "bm3-photo-library-0",
+      "type": "image",
+      "name": "Photo: books",
+      "asset": "books-09",
+      "x": 0,
+      "y": 0,
+      "w": 600,
+      "h": 864,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 384,
+       "y": 0,
+       "w": 511,
+       "h": 736
+      },
+      "mask": {
+       "d": "M0 0H1V.88Q.5 1.04 0 .88Z"
+      }
+     },
+     {
+      "id": "bm3-photo-library-1",
+      "type": "shape",
+      "name": "Tassel hole",
+      "shape": "ellipse",
+      "x": 267,
+      "y": 39,
+      "w": 66,
+      "h": 66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f7f3ec"
+      },
+      "stroke": {
+       "c": "#b8410c",
+       "w": 6
+      }
+     },
+     {
+      "id": "bm3-photo-library-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 60,
+      "y": 1102.89,
+      "w": 480,
+      "h": 49.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "City Library"
+       }
+      ],
+      "font": "lato",
+      "size": 33,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-photo-library-3",
+      "type": "text",
+      "name": "Title",
+      "x": 48,
+      "y": 1176.39,
+      "w": 504,
+      "h": 90.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Return by"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 84,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-photo-library-4",
+      "type": "text",
+      "name": "Text",
+      "x": 60,
+      "y": 1303.11,
+      "w": 480,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Borrow up to 4 books for 14 days. Renew online at citylibrary.example"
+       }
+      ],
+      "font": "lato",
+      "size": 36,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-photo-library-5",
+      "type": "shape",
+      "name": "Ornament",
+      "shape": "path",
+      "x": 120,
+      "y": 1692,
+      "w": 360,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "d": "M36 0.7L40.9 6.2L48.2 5.8L47.8 13.1L53.3 18L47.8 22.9L48.2 30.2L40.9 29.8L36 35.3L31.1 29.8L23.8 30.2L24.2 22.9L18.7 18L24.2 13.1L23.8 5.8L31.1 6.2ZM29.8 18a6.2 6.2 0 1 1 12.4 0a6.2 6.2 0 1 1 -12.4 0ZM72 13.7L76.3 18L72 22.3L67.7 18ZM108 0.7L112.9 6.2L120.2 5.8L119.8 13.1L125.3 18L119.8 22.9L120.2 30.2L112.9 29.8L108 35.3L103.1 29.8L95.8 30.2L96.2 22.9L90.7 18L96.2 13.1L95.8 5.8L103.1 6.2ZM101.8 18a6.2 6.2 0 1 1 12.4 0a6.2 6.2 0 1 1 -12.4 0ZM144 13.7L148.3 18L144 22.3L139.7 18ZM180 0.7L184.9 6.2L192.2 5.8L191.8 13.1L197.3 18L191.8 22.9L192.2 30.2L184.9 29.8L180 35.3L175.1 29.8L167.8 30.2L168.2 22.9L162.7 18L168.2 13.1L167.8 5.8L175.1 6.2ZM173.8 18a6.2 6.2 0 1 1 12.4 0a6.2 6.2 0 1 1 -12.4 0ZM216 13.7L220.3 18L216 22.3L211.7 18ZM252 0.7L256.9 6.2L264.2 5.8L263.8 13.1L269.3 18L263.8 22.9L264.2 30.2L256.9 29.8L252 35.3L247.1 29.8L239.8 30.2L240.2 22.9L234.7 18L240.2 13.1L239.8 5.8L247.1 6.2ZM245.8 18a6.2 6.2 0 1 1 12.4 0a6.2 6.2 0 1 1 -12.4 0ZM288 13.7L292.3 18L288 22.3L283.7 18ZM324 0.7L328.9 6.2L336.2 5.8L335.8 13.1L341.3 18L335.8 22.9L336.2 30.2L328.9 29.8L324 35.3L319.1 29.8L311.8 30.2L312.2 22.9L306.7 18L312.2 13.1L311.8 5.8L319.1 6.2ZM317.8 18a6.2 6.2 0 1 1 12.4 0a6.2 6.2 0 1 1 -12.4 0Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "books-09": {
+    "id": "books-09",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 736,
+    "url": "/templates/assets/books-09.webp",
+    "name": "books-09"
+   }
+  },
+  "meta": {
+   "templateId": "bm3-photo-library",
+   "locale": "en",
+   "tags": [
+    "bookmark",
+    "library",
+    "photo"
+   ]
+  }
+ }
+}

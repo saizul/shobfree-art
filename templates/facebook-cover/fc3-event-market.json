@@ -1,0 +1,472 @@
+{
+ "id": "fc3-event-market",
+ "title": {
+  "en": "Market event cover",
+  "bn": "মার্কেট ইভেন্ট কভার"
+ },
+ "category": "facebook-cover",
+ "size": {
+  "w": 1920,
+  "h": 1005,
+  "presetId": "fb-event"
+ },
+ "tags": [
+  "event cover",
+  "market",
+  "food",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "work-sans",
+  "alfa-slab-one"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fc3-event-market",
+  "name": "Market event cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1005,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-event"
+  },
+  "pages": [
+   {
+    "id": "fc3-event-market-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f4e9dc"
+    },
+    "objects": [
+     {
+      "id": "fc3-event-market-0",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-05",
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 1005,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 181,
+       "y": 0,
+       "w": 917,
+       "h": 960
+      }
+     },
+     {
+      "id": "fc3-event-market-1",
+      "type": "shape",
+      "name": "Photo fade",
+      "shape": "rect",
+      "x": 759,
+      "y": 0,
+      "w": 202,
+      "h": 1005,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#f4e9dc00"
+        },
+        {
+         "o": 1,
+         "c": "#f4e9dc"
+        }
+       ]
+      }
+     },
+     {
+      "id": "fc3-event-market-2",
+      "type": "shape",
+      "name": "Date tile",
+      "shape": "rect",
+      "x": 859.5,
+      "y": 70.35,
+      "w": 201,
+      "h": 225.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 16.080000000000002,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 8.040000000000001,
+       "blur": 25.125
+      }
+     },
+     {
+      "id": "fc3-event-market-3",
+      "type": "shape",
+      "name": "Date band",
+      "shape": "rect",
+      "x": 859.5,
+      "y": 70.35,
+      "w": 201,
+      "h": 60.3,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 16.080000000000002
+     },
+     {
+      "id": "fc3-event-market-4",
+      "type": "shape",
+      "name": "Date band base",
+      "shape": "rect",
+      "x": 859.5,
+      "y": 106.53,
+      "w": 201,
+      "h": 24.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fc3-event-market-5",
+      "type": "text",
+      "name": "Month",
+      "x": 875.58,
+      "y": 81.525,
+      "w": 168.84,
+      "h": 37.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "DEC"
+       }
+      ],
+      "font": "work-sans",
+      "size": 25.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-market-6",
+      "type": "text",
+      "name": "Day",
+      "x": 871.56,
+      "y": 144.22500000000002,
+      "w": 176.88,
+      "h": 100.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "07"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 100.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-market-7",
+      "type": "text",
+      "name": "Weekday",
+      "x": 875.58,
+      "y": 248.74500000000003,
+      "w": 168.84,
+      "h": 33.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturday"
+       }
+      ],
+      "font": "work-sans",
+      "size": 22.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-market-8",
+      "type": "text",
+      "name": "Kicker",
+      "x": 1120.8,
+      "y": 175.06,
+      "w": 728.85,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Makers market"
+       }
+      ],
+      "font": "work-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-market-9",
+      "type": "text",
+      "name": "Headline",
+      "x": 1120.8,
+      "y": 240.46,
+      "w": 728.85,
+      "h": 211.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Handmade Weekend"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 100.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-market-a",
+      "type": "text",
+      "name": "Subheading",
+      "x": 1120.8,
+      "y": 477.64,
+      "w": 728.85,
+      "h": 108.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Local makers, food stalls and a kids corner."
+       }
+      ],
+      "font": "work-sans",
+      "size": 36.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-market-b",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:clock",
+      "x": 1120.8,
+      "y": 616.39,
+      "w": 37.08,
+      "h": 37.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fc3-event-market-c",
+      "type": "text",
+      "name": "List item",
+      "x": 1180.14,
+      "y": 616.39,
+      "w": 669.51,
+      "h": 44.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10 AM – 6 PM"
+       }
+      ],
+      "font": "work-sans",
+      "size": 29.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-market-d",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:map-pin",
+      "x": 1120.8,
+      "y": 675.77,
+      "w": 37.08,
+      "h": 37.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "fc3-event-market-e",
+      "type": "text",
+      "name": "List item",
+      "x": 1180.14,
+      "y": 675.77,
+      "w": 669.51,
+      "h": 44.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Old Fort Grounds"
+       }
+      ],
+      "font": "work-sans",
+      "size": 29.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-market-g",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 1120.8,
+      "y": 754.49,
+      "w": 285.27,
+      "h": 75.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "radius": 37.724999999999994
+     },
+     {
+      "id": "fc3-event-market-f",
+      "type": "text",
+      "name": "Call to action",
+      "x": 1147.935,
+      "y": 769.57,
+      "w": 231,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free entry"
+       }
+      ],
+      "font": "work-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-05": {
+    "id": "food-05",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/food-05.webp",
+    "name": "food-05"
+   }
+  },
+  "meta": {
+   "templateId": "fc3-event-market",
+   "locale": "en",
+   "tags": [
+    "event cover",
+    "market",
+    "food",
+    "english"
+   ]
+  }
+ }
+}

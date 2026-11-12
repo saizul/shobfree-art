@@ -1,0 +1,210 @@
+{
+ "id": "yt-top-ten",
+ "title": {
+  "en": "Top 10 thumbnail",
+  "bn": "সেরা ১০ থাম্বনেইল"
+ },
+ "category": "youtube-thumbnail",
+ "size": {
+  "w": 1280,
+  "h": 720,
+  "presetId": "yt-thumb"
+ },
+ "tags": [
+  "youtube",
+  "list",
+  "tips"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton",
+  "roboto"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "yt-top-ten",
+  "name": "Top 10 thumbnail",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1280,
+   "h": 720,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "yt-thumb"
+  },
+  "pages": [
+   {
+    "id": "yt-top-ten-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#18181b"
+    },
+    "objects": [
+     {
+      "id": "yt-top-ten-0",
+      "type": "shape",
+      "name": "Side panel",
+      "shape": "rect",
+      "x": 793.6,
+      "y": 0,
+      "w": 486.4,
+      "h": 720,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "yt-top-ten-1",
+      "type": "image",
+      "name": "Photo: tech",
+      "asset": "tech-02",
+      "x": 844.8,
+      "y": 86.4,
+      "w": 384,
+      "h": 547.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 427,
+       "y": 0,
+       "w": 747,
+       "h": 1064
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "yt-top-ten-2",
+      "type": "text",
+      "name": "Number",
+      "x": 43.2,
+      "y": 21.6,
+      "w": 337,
+      "h": 396,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10"
+       }
+      ],
+      "font": "anton",
+      "size": 396,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt-top-ten-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 43.2,
+      "y": 424.8,
+      "w": 691.2,
+      "h": 174.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free apps for students"
+       }
+      ],
+      "font": "anton",
+      "size": 87.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt-top-ten-4",
+      "type": "text",
+      "name": "Subheading",
+      "x": 43.2,
+      "y": 613.4,
+      "w": 691.2,
+      "h": 52.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No ads, no sign-up"
+       }
+      ],
+      "font": "roboto",
+      "size": 36,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt-top-ten-5",
+      "type": "shape",
+      "name": "Sparkle",
+      "shape": "path",
+      "x": 394.6,
+      "y": 86.4,
+      "w": 115.2,
+      "h": 115.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#22d3ee"
+      },
+      "d": "M57.6 0Q78.3 36.9 115.2 57.6Q78.3 78.3 57.6 115.2Q36.9 78.3 0 57.6Q36.9 36.9 57.6 0Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "tech-02": {
+    "id": "tech-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1064,
+    "url": "/templates/assets/tech-02.webp",
+    "name": "tech-02"
+   }
+  },
+  "meta": {
+   "templateId": "yt-top-ten",
+   "locale": "en",
+   "tags": [
+    "youtube",
+    "list",
+    "tips"
+   ]
+  }
+ }
+}

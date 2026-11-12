@@ -1,0 +1,454 @@
+{
+ "id": "cp3-gift-book-bn",
+ "title": {
+  "en": "Bookshop gift voucher",
+  "bn": "বইয়ের দোকানের গিফট ভাউচার"
+ },
+ "category": "coupon",
+ "size": {
+  "w": 2598,
+  "h": 1299,
+  "presetId": "envelope-dl"
+ },
+ "tags": [
+  "gift voucher",
+  "books",
+  "gift",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "tiro-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "cp3-gift-book-bn",
+  "name": "Bookshop gift voucher",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2598,
+   "h": 1299,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "envelope-dl"
+  },
+  "pages": [
+   {
+    "id": "cp3-gift-book-bn-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.7,
+     "cy": 0.4,
+     "r": 1,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ffffff"
+      },
+      {
+       "o": 1,
+       "c": "#f7f3ec"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "cp3-gift-book-bn-0",
+      "type": "shape",
+      "name": "Frame",
+      "shape": "rect",
+      "x": 45.47,
+      "y": 45.47,
+      "w": 2507.07,
+      "h": 1208.07,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#b8410c99",
+       "w": 3.2475
+      }
+     },
+     {
+      "id": "cp3-gift-book-bn-1",
+      "type": "shape",
+      "name": "Ribbon vertical",
+      "shape": "rect",
+      "x": 656,
+      "y": 0,
+      "w": 90.93,
+      "h": 1299,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "cp3-gift-book-bn-2",
+      "type": "shape",
+      "name": "Ribbon horizontal",
+      "shape": "rect",
+      "x": 0,
+      "y": 344.24,
+      "w": 746.93,
+      "h": 90.93,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "cp3-gift-book-bn-3",
+      "type": "shape",
+      "name": "Ribbon stitch",
+      "shape": "rect",
+      "x": 671.58,
+      "y": 0,
+      "w": 3.9,
+      "h": 1299,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff66"
+      }
+     },
+     {
+      "id": "cp3-gift-book-bn-4",
+      "type": "shape",
+      "name": "Bow",
+      "shape": "path",
+      "x": 532.59,
+      "y": 247.85,
+      "w": 337.74,
+      "h": 337.74,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9c370a"
+      },
+      "d": "M168.9 141.9C108.1 -27 -6.8 27 20.3 148.6C40.5 229.7 121.6 189.1 168.9 141.9ZM168.9 141.9C216.2 189.1 297.2 229.7 317.5 148.6C344.5 27 229.7 -27 168.9 141.9ZM152 141.9L67.5 337.7L101.3 304L128.3 331L168.9 158.7ZM185.8 141.9L168.9 158.7L209.4 331L236.4 304L270.2 337.7ZM145.2 141.9a23.6 23.6 0 1 0 47.3 0a23.6 23.6 0 1 0 -47.3 0Z",
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 5.196000000000001,
+       "blur": 15.588
+      }
+     },
+     {
+      "id": "cp3-gift-book-bn-5",
+      "type": "text",
+      "name": "Value label",
+      "x": 77.94,
+      "y": 791.21,
+      "w": 539.09,
+      "h": 52.39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মূল্যমান"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 33.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.55,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-book-bn-6",
+      "type": "text",
+      "name": "Amount",
+      "x": 77.94,
+      "y": 856.58,
+      "w": 539.09,
+      "h": 157.82,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳১,০০০"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 116.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-book-bn-7",
+      "type": "text",
+      "name": "Brand",
+      "x": 850.85,
+      "y": 179.58,
+      "w": 1643.24,
+      "h": 60.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "পাতাবাহার বইঘর"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 39,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.55,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-book-bn-8",
+      "type": "text",
+      "name": "Headline",
+      "x": 850.85,
+      "y": 258.22,
+      "w": 1643.24,
+      "h": 228.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "উপহার ভাউচার"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 168.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-book-bn-9",
+      "type": "text",
+      "name": "Subheading",
+      "x": 850.85,
+      "y": 504.43,
+      "w": 1643.24,
+      "h": 56.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "পছন্দের যেকোনো বই বেছে নেওয়ার স্বাধীনতা উপহার দিন"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 36.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.55,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-book-bn-a",
+      "type": "text",
+      "name": "Field 1",
+      "x": 850.85,
+      "y": 625.8,
+      "w": 181.86,
+      "h": 56.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "প্রাপক"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 36.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.55,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-book-bn-b",
+      "type": "shape",
+      "name": "Field line 1",
+      "shape": "line",
+      "x": 1045.7,
+      "y": 676.76,
+      "w": 1448.39,
+      "h": 3.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c191773"
+      },
+      "stroke": {
+       "c": "#1c191773",
+       "w": 1.5588,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "cp3-gift-book-bn-c",
+      "type": "text",
+      "name": "Field 2",
+      "x": 850.85,
+      "y": 734.18,
+      "w": 181.86,
+      "h": 56.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "প্রেরক"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 36.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.55,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-book-bn-d",
+      "type": "shape",
+      "name": "Field line 2",
+      "shape": "line",
+      "x": 1045.7,
+      "y": 785.14,
+      "w": 1448.39,
+      "h": 3.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c191773"
+      },
+      "stroke": {
+       "c": "#1c191773",
+       "w": 1.5588,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "cp3-gift-book-bn-e",
+      "type": "text",
+      "name": "Terms",
+      "x": 850.85,
+      "y": 1169.1,
+      "w": 1117.4,
+      "h": 48.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মেয়াদ ১ বছর · নগদ ফেরতযোগ্য নয়"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.55,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-book-bn-f",
+      "type": "text",
+      "name": "Voucher number",
+      "x": 2001.11,
+      "y": 1169.1,
+      "w": 492.97,
+      "h": 45.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নং ০০৭৮"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 33.8,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "cp3-gift-book-bn",
+   "locale": "bn",
+   "tags": [
+    "gift voucher",
+    "books",
+    "gift",
+    "bangla"
+   ]
+  }
+ }
+}

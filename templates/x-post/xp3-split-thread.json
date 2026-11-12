@@ -1,0 +1,247 @@
+{
+ "id": "xp3-split-thread",
+ "title": {
+  "en": "Thread cover post",
+  "bn": "থ্রেড কভার পোস্ট"
+ },
+ "category": "x-post",
+ "size": {
+  "w": 1600,
+  "h": 900,
+  "presetId": "x-post"
+ },
+ "tags": [
+  "x",
+  "thread",
+  "tips",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "work-sans",
+  "alfa-slab-one"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "xp3-split-thread",
+  "name": "Thread cover post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1600,
+   "h": 900,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post"
+  },
+  "pages": [
+   {
+    "id": "xp3-split-thread-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f7f3ec"
+    },
+    "objects": [
+     {
+      "id": "xp3-split-thread-0",
+      "type": "image",
+      "name": "Photo: workspace",
+      "asset": "workspace-05",
+      "x": 752,
+      "y": 0,
+      "w": 848,
+      "h": 900,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 297,
+       "y": 0,
+       "w": 1005,
+       "h": 1067
+      },
+      "mask": {
+       "d": "M.16 0H1V1H0Z"
+      }
+     },
+     {
+      "id": "xp3-split-thread-1",
+      "type": "shape",
+      "name": "Edge stripe",
+      "shape": "path",
+      "x": 725,
+      "y": 0,
+      "w": 162.68,
+      "h": 900,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "d": "M162.68 0L185.18 0L22.5 900L0 900Z"
+     },
+     {
+      "id": "xp3-split-thread-3",
+      "type": "shape",
+      "name": "Badge shape",
+      "shape": "rect",
+      "x": 54,
+      "y": 54,
+      "w": 245.8,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "radius": 9
+     },
+     {
+      "id": "xp3-split-thread-2",
+      "type": "text",
+      "name": "Badge",
+      "x": 86.4,
+      "y": 72,
+      "w": 181,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "THREAD"
+       }
+      ],
+      "font": "work-sans",
+      "size": 36,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-split-thread-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 54,
+      "y": 183.89,
+      "w": 680,
+      "h": 488.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "How we got our first "
+       },
+       {
+        "text": "100 customers",
+        "fill": "#b8410c"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 122.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-split-thread-7",
+      "type": "text",
+      "name": "Subheading",
+      "x": 54,
+      "y": 697.67,
+      "w": 662,
+      "h": 63.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Seven lessons, no ads"
+       }
+      ],
+      "font": "work-sans",
+      "size": 42.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "xp3-split-thread-8",
+      "type": "text",
+      "name": "Channel",
+      "x": 54,
+      "y": 810,
+      "w": 644,
+      "h": 45.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@ledgerly"
+       }
+      ],
+      "font": "work-sans",
+      "size": 30.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "workspace-05": {
+    "id": "workspace-05",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/workspace-05.webp",
+    "name": "workspace-05"
+   }
+  },
+  "meta": {
+   "templateId": "xp3-split-thread",
+   "locale": "en",
+   "tags": [
+    "x",
+    "thread",
+    "tips",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,45 @@
+---
+import { MAKERS } from '../data/makers';
+import { UI, localePath, switchPath, type Lang } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = UI[lang];
+const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
+const other: Lang = lang === 'en' ? 'bn' : 'en';
+const site = [
+  { href: '/', label: t.home },
+  { href: '/templates/', label: t.templates },
+  { href: '/fonts/', label: t.fonts },
+  { href: '/icons/', label: t.icons },
+  { href: '/free-canva-alternative/', label: t.canva },
+  { href: '/about/', label: t.about },
+];
+const legal = [
+  { href: '/privacy/', label: t.privacy },
+  { href: '/terms/', label: t.terms },
+  { href: '/licenses/', label: t.licenses },
+];
+---
+<footer class="ftr">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h2>ShobFree Art</h2>
+        <p class="muted">{t.footerNote}</p>
+        <ul>{site.map((l) => <li><a href={localePath(lang, l.href)}>{l.label}</a></li>)}</ul>
+      </div>
+      <div class="makers">
+        <h2>{t.makers}</h2>
+        <ul>{MAKERS.map((m) => <li><a href={localePath(lang, `/${m.slug}/`)}>{lang === 'bn' ? `${m.bn.label} মেকার` : `${m.en.label} maker`}</a></li>)}</ul>
+      </div>
+      <div>
+        <h2>{t.legal}</h2>
+        <ul>{legal.map((l) => <li><a href={localePath(lang, l.href)}>{l.label}</a></li>)}</ul>
+      </div>
+    </div>
+    <div class="base">
+      <span>© {new Date().getFullYear()} ShobFree · <a href="https://shobfree.com/">{t.family}</a></span>
+      <a href={switchPath(path, other)} hreflang={other} lang={other}>{t.langLabel}</a>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,940 @@
+{
+ "id": "nl3-classic-community",
+ "title": {
+  "en": "Community newsletter (classic)",
+  "bn": "কমিউনিটি নিউজলেটার (ক্লাসিক)"
+ },
+ "category": "newsletter",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "newsletter",
+  "community",
+  "neighbourhood"
+ ],
+ "locale": "en",
+ "fonts": [
+  "playfair-display",
+  "lora"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "nl3-classic-community",
+  "name": "Community newsletter (classic)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "nl3-classic-community-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "nl3-classic-community-0",
+      "type": "text",
+      "name": "Masthead",
+      "x": 173.6,
+      "y": 148.8,
+      "w": 2132.8,
+      "h": 227.66,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Lake Road Times"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 210.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-1",
+      "type": "shape",
+      "name": "Masthead rule",
+      "shape": "line",
+      "x": 173.6,
+      "y": 427.8,
+      "w": 2132.8,
+      "h": 12.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "stroke": {
+       "c": "#1c1917",
+       "w": 6.2,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "nl3-classic-community-2",
+      "type": "text",
+      "name": "Issue",
+      "x": 173.6,
+      "y": 461.28,
+      "w": 1066.4,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Issue 14 · Neighbourhood news"
+       }
+      ],
+      "font": "lora",
+      "size": 42.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-3",
+      "type": "text",
+      "name": "Date",
+      "x": 1240,
+      "y": 461.28,
+      "w": 1066.4,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "January 2027"
+       }
+      ],
+      "font": "lora",
+      "size": 42.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-4",
+      "type": "shape",
+      "name": "Issue rule",
+      "shape": "line",
+      "x": 173.6,
+      "y": 553.54,
+      "w": 2132.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "stroke": {
+       "c": "#1c1917",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "nl3-classic-community-5",
+      "type": "image",
+      "name": "Photo: plants",
+      "asset": "plants-08",
+      "x": 173.6,
+      "y": 644.8,
+      "w": 1240,
+      "h": 1140.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 176,
+       "y": 0,
+       "w": 927,
+       "h": 853
+      }
+     },
+     {
+      "id": "nl3-classic-community-6",
+      "type": "text",
+      "name": "Lead tag",
+      "x": 1488,
+      "y": 644.8,
+      "w": 818.4,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cover story"
+       }
+      ],
+      "font": "lora",
+      "size": 42.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#816c3a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-7",
+      "type": "text",
+      "name": "Lead headline",
+      "x": 1488,
+      "y": 745.3,
+      "w": 818.4,
+      "h": 246.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Our Lake Gets a Second Life"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 114.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-8",
+      "type": "text",
+      "name": "Lead text",
+      "x": 1488,
+      "y": 1028.96,
+      "w": 818.4,
+      "h": 413.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "After six Saturdays of clean-up, 180 volunteers removed four tonnes of plastic from the lake. The ward office has agreed to install two new bins and lights on the walking path. Fish are back, and so are the evening walkers."
+       }
+      ],
+      "font": "lora",
+      "size": 45.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-9",
+      "type": "shape",
+      "name": "Section rule",
+      "shape": "line",
+      "x": 173.6,
+      "y": 1833.22,
+      "w": 2132.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c19174d"
+      },
+      "stroke": {
+       "c": "#1c19174d",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "nl3-classic-community-a",
+      "type": "text",
+      "name": "Story tag",
+      "x": 173.6,
+      "y": 1884.8,
+      "w": 661.33,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Green corner"
+       }
+      ],
+      "font": "lora",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#816c3a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-b",
+      "type": "text",
+      "name": "Story headline",
+      "x": 173.6,
+      "y": 1959.23,
+      "w": 661.33,
+      "h": 144.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rooftop gardens are spreading"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 67,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-c",
+      "type": "text",
+      "name": "Story text",
+      "x": 173.6,
+      "y": 2123.79,
+      "w": 661.33,
+      "h": 446.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thirty-two homes now grow chillies, spinach and tomatoes on their roofs. The garden club meets every second Friday to swap seeds and tips."
+       }
+      ],
+      "font": "lora",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-d",
+      "type": "text",
+      "name": "Story tag",
+      "x": 909.33,
+      "y": 1884.8,
+      "w": 661.33,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Our people"
+       }
+      ],
+      "font": "lora",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#816c3a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-e",
+      "type": "text",
+      "name": "Story headline",
+      "x": 909.33,
+      "y": 1959.23,
+      "w": 661.33,
+      "h": 144.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Meet Rahim chacha, our night guard"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 67,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-f",
+      "type": "text",
+      "name": "Story text",
+      "x": 909.33,
+      "y": 2123.79,
+      "w": 661.33,
+      "h": 372,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "For 22 years he has known every car, every cat and every late-coming student on Lake Road. This month we say thank you."
+       }
+      ],
+      "font": "lora",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-g",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 870.89,
+      "y": 1884.8,
+      "w": 1.98,
+      "h": 780,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c191740"
+      }
+     },
+     {
+      "id": "nl3-classic-community-h",
+      "type": "shape",
+      "name": "Quote box",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2764,
+      "w": 1397.07,
+      "h": 545.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#816c3a14"
+      },
+      "radius": 29.759999999999998
+     },
+     {
+      "id": "nl3-classic-community-i",
+      "type": "shape",
+      "name": "Quote bar",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2764,
+      "w": 19.84,
+      "h": 545.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#816c3a"
+      }
+     },
+     {
+      "id": "nl3-classic-community-j",
+      "type": "shape",
+      "name": "Quote marks",
+      "shape": "path",
+      "x": 248,
+      "y": 2838.4,
+      "w": 173.6,
+      "h": 124,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#816c3a"
+      },
+      "d": "M0 90.5a33.5 33.5 0 1 0 67.1 0a33.5 33.5 0 1 0 -67.1 0ZM0 90.5C0 43.4 24 7.4 71.9 0L73.5 14.9C39.9 24.8 27.9 49.6 33.5 83.8ZM93.7 90.5a33.5 33.5 0 1 0 67.1 0a33.5 33.5 0 1 0 -67.1 0ZM93.7 90.5C93.7 43.4 117.7 7.4 165.6 0L167.2 14.9C133.7 24.8 121.7 49.6 127.3 83.8Z"
+     },
+     {
+      "id": "nl3-classic-community-k",
+      "type": "text",
+      "name": "Pull quote",
+      "x": 471.2,
+      "y": 2879.87,
+      "w": 1025.07,
+      "h": 224.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "I walk here every evening. This is the first winter I can see the water again."
+       }
+      ],
+      "font": "playfair-display",
+      "size": 69.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-l",
+      "type": "text",
+      "name": "Quote author",
+      "x": 471.2,
+      "y": 3134.48,
+      "w": 1025.07,
+      "h": 59.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shahana Begum, resident since 1994"
+       }
+      ],
+      "font": "lora",
+      "size": 39.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#816c3a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-m",
+      "type": "shape",
+      "name": "Events box",
+      "shape": "rect",
+      "x": 1645.07,
+      "y": 1884.8,
+      "w": 661.33,
+      "h": 1424.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a1a"
+      },
+      "radius": 24.8
+     },
+     {
+      "id": "nl3-classic-community-n",
+      "type": "shape",
+      "name": "Events head",
+      "shape": "rect",
+      "x": 1645.07,
+      "y": 1884.8,
+      "w": 661.33,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "radius": 24.8
+     },
+     {
+      "id": "nl3-classic-community-o",
+      "type": "text",
+      "name": "Events title",
+      "x": 1694.67,
+      "y": 1929.72,
+      "w": 562.13,
+      "h": 58.97,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Coming up"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 54.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-p",
+      "type": "text",
+      "name": "Event date",
+      "x": 1694.67,
+      "y": 2108,
+      "w": 562.13,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sat 9 Jan"
+       }
+      ],
+      "font": "lora",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#816c3a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-q",
+      "type": "text",
+      "name": "Event",
+      "x": 1694.67,
+      "y": 2174.99,
+      "w": 562.13,
+      "h": 50.87,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Winter clothes drive"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 47.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-r",
+      "type": "text",
+      "name": "Event place",
+      "x": 1694.67,
+      "y": 2230.82,
+      "w": 562.13,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Community hall, 10 AM"
+       }
+      ],
+      "font": "lora",
+      "size": 40.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-s",
+      "type": "text",
+      "name": "Event date",
+      "x": 1694.67,
+      "y": 2346.73,
+      "w": 562.13,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fri 22 Jan"
+       }
+      ],
+      "font": "lora",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#816c3a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-t",
+      "type": "text",
+      "name": "Event",
+      "x": 1694.67,
+      "y": 2413.72,
+      "w": 562.13,
+      "h": 50.87,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Children’s art day"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 47.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-u",
+      "type": "text",
+      "name": "Event place",
+      "x": 1694.67,
+      "y": 2469.55,
+      "w": 562.13,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lake Park"
+       }
+      ],
+      "font": "lora",
+      "size": 40.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-v",
+      "type": "text",
+      "name": "Event date",
+      "x": 1694.67,
+      "y": 2585.46,
+      "w": 562.13,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sat 6 Feb"
+       }
+      ],
+      "font": "lora",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#816c3a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-w",
+      "type": "text",
+      "name": "Event",
+      "x": 1694.67,
+      "y": 2652.45,
+      "w": 562.13,
+      "h": 50.87,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free eye camp"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 47.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-x",
+      "type": "text",
+      "name": "Event place",
+      "x": 1694.67,
+      "y": 2708.28,
+      "w": 562.13,
+      "h": 61.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ward office"
+       }
+      ],
+      "font": "lora",
+      "size": 40.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nl3-classic-community-y",
+      "type": "text",
+      "name": "Footer",
+      "x": 173.6,
+      "y": 3371.6,
+      "w": 2132.8,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "lakeroad.example · Send news to news@lakeroad.example"
+       }
+      ],
+      "font": "lora",
+      "size": 39.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "plants-08": {
+    "id": "plants-08",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 853,
+    "url": "/templates/assets/plants-08.webp",
+    "name": "plants-08"
+   }
+  },
+  "meta": {
+   "templateId": "nl3-classic-community",
+   "locale": "en",
+   "tags": [
+    "newsletter",
+    "community",
+    "neighbourhood"
+   ]
+  }
+ }
+}

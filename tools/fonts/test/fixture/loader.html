@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>assets-client loader test</title>
+<style>
+  body { margin: 0; padding: 16px; font: 14px system-ui, sans-serif; background: #fff; color: #1f2328; }
+  h2 { font-size: 15px; margin: 16px 0 6px; }
+  #icons { display: grid; grid-template-columns: repeat(auto-fill, 48px); gap: 8px; }
+  #icons div { width: 48px; height: 48px; display: grid; place-items: center; border: 1px solid #eee; border-radius: 8px; color: #1f2328; }
+  #icons svg { width: 28px; height: 28px; }
+  #fonts p { margin: 4px 0; font-size: 22px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pv { width: 300px; height: 40px; background-repeat: no-repeat; border-bottom: 1px solid #f0f0f0; }
+</style>
+</head>
+<body>
+<h2>Icon search “mosque / মসজিদ / arrow”</h2>
+<div id="icons"></div>
+<h2>Fonts via loadFont()</h2>
+<div id="fonts"></div>
+<h2>Picker preview sprite cells</h2>
+<div id="pv"></div>
+<script type="module" src="./loader.ts"></script>
+</body>
+</html>

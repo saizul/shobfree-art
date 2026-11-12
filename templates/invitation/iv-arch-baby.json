@@ -1,0 +1,280 @@
+{
+ "id": "iv-arch-baby",
+ "title": {
+  "en": "Baby shower invitation",
+  "bn": "বেবি শাওয়ার আমন্ত্রণ"
+ },
+ "category": "invitation",
+ "size": {
+  "w": 1500,
+  "h": 2100,
+  "presetId": "invitation-5x7"
+ },
+ "tags": [
+  "invitation",
+  "baby shower",
+  "party"
+ ],
+ "locale": "en",
+ "fonts": [
+  "nunito",
+  "fredoka"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff0f6",
+  "#3f0d2e",
+  "#be185d",
+  "#60a5fa",
+  "#831843"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "iv-arch-baby",
+  "name": "Baby shower invitation",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1500,
+   "h": 2100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "invitation-5x7"
+  },
+  "pages": [
+   {
+    "id": "iv-arch-baby-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fff0f6"
+      },
+      {
+       "o": 1,
+       "c": "#ffe0ee"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "iv-arch-baby-0",
+      "type": "shape",
+      "name": "Arch line",
+      "shape": "path",
+      "x": 270,
+      "y": 75,
+      "w": 960,
+      "h": 786,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      },
+      "d": "M0 786L0 480A480 480 0 0 1 960 480L960 786ZM7.5 786L952.5 786L952.5 480A472.5 472.5 0 0 0 7.5 480Z"
+     },
+     {
+      "id": "iv-arch-baby-1",
+      "type": "image",
+      "name": "Photo: flowers",
+      "asset": "flowers-08",
+      "x": 300,
+      "y": 105,
+      "w": 900,
+      "h": 756,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 69,
+       "y": 0,
+       "w": 1143,
+       "h": 960
+      },
+      "mask": {
+       "frame": "arch"
+      }
+     },
+     {
+      "id": "iv-arch-baby-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 150,
+      "y": 1038.15,
+      "w": 1200,
+      "h": 67.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Please join us for a"
+       }
+      ],
+      "font": "nunito",
+      "size": 45,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv-arch-baby-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 150,
+      "y": 1143.15,
+      "w": 1200,
+      "h": 283.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Baby shower for Tania"
+       }
+      ],
+      "font": "fredoka",
+      "size": 135,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv-arch-baby-4",
+      "type": "text",
+      "name": "Message",
+      "x": 150,
+      "y": 1471.65,
+      "w": 1200,
+      "h": 148.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tea, sweets and lots of good advice for the new parents."
+       }
+      ],
+      "font": "nunito",
+      "size": 49.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#831843"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv-arch-baby-5",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "line",
+      "x": 600,
+      "y": 1672.65,
+      "w": 300,
+      "h": 6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      },
+      "stroke": {
+       "c": "#be185d",
+       "w": 3,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "iv-arch-baby-6",
+      "type": "text",
+      "name": "Date",
+      "x": 150,
+      "y": 1731.15,
+      "w": 1200,
+      "h": 56.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sunday 17 May · 4 PM"
+       }
+      ],
+      "font": "fredoka",
+      "size": 54,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv-arch-baby-7",
+      "type": "text",
+      "name": "Venue",
+      "x": 150,
+      "y": 1810.35,
+      "w": 1200,
+      "h": 67.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tania’s home, Banani"
+       }
+      ],
+      "font": "nunito",
+      "size": 45,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#831843"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "flowers-08": {
+    "id": "flowers-08",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/flowers-08.webp",
+    "name": "flowers-08"
+   }
+  },
+  "meta": {
+   "templateId": "iv-arch-baby",
+   "locale": "en",
+   "tags": [
+    "invitation",
+    "baby shower",
+    "party"
+   ]
+  }
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "id": "st3-fade-weekend",
+ "title": {
+  "en": "Weekend getaway story",
+  "bn": "উইকেন্ড ট্রিপ স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "travel",
+  "weekend",
+  "story",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st3-fade-weekend",
+  "name": "Weekend getaway story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st3-fade-weekend-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#074847"
+    },
+    "objects": [
+     {
+      "id": "st3-fade-weekend-0",
+      "type": "image",
+      "name": "Photo: bangladesh",
+      "asset": "bangladesh-17",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1382.4,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 331,
+       "y": 0,
+       "w": 938,
+       "h": 1200
+      }
+     },
+     {
+      "id": "st3-fade-weekend-1",
+      "type": "shape",
+      "name": "Photo fade",
+      "shape": "rect",
+      "x": 0,
+      "y": 576,
+      "w": 1080,
+      "h": 807.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#07484700"
+        },
+        {
+         "o": 0.5,
+         "c": "#0748478c"
+        },
+        {
+         "o": 1,
+         "c": "#074847eb"
+        }
+       ]
+      }
+     },
+     {
+      "id": "st3-fade-weekend-3",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 192,
+      "w": 382.21,
+      "h": 86.46,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 43.230000000000004
+     },
+     {
+      "id": "st3-fade-weekend-2",
+      "type": "text",
+      "name": "Tag",
+      "x": 117.504,
+      "y": 209.28,
+      "w": 320,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Out of office"
+       }
+      ],
+      "font": "lato",
+      "size": 34.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-fade-weekend-c",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 1300.35,
+      "w": 907.2,
+      "h": 273.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gone where the river is wide"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 126.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-fade-weekend-d",
+      "type": "text",
+      "name": "Subheading",
+      "x": 86.4,
+      "y": 1590.45,
+      "w": 907.2,
+      "h": 60.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Back on Monday with photos and stories."
+       }
+      ],
+      "font": "lato",
+      "size": 40.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-fade-weekend-e",
+      "type": "text",
+      "name": "Handle",
+      "x": 86.4,
+      "y": 1728,
+      "w": 907.2,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@nadia.travels"
+       }
+      ],
+      "font": "lato",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "bangladesh-17": {
+    "id": "bangladesh-17",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/bangladesh-17.webp",
+    "name": "bangladesh-17"
+   }
+  },
+  "meta": {
+   "templateId": "st3-fade-weekend",
+   "locale": "en",
+   "tags": [
+    "travel",
+    "weekend",
+    "story",
+    "english"
+   ]
+  }
+ }
+}

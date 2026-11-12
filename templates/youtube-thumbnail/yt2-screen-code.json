@@ -1,0 +1,449 @@
+{
+ "id": "yt2-screen-code",
+ "title": {
+  "en": "Coding tutorial",
+  "bn": "কোডিং টিউটোরিয়াল"
+ },
+ "category": "youtube-thumbnail",
+ "size": {
+  "w": 1280,
+  "h": 720,
+  "presetId": "yt-thumb"
+ },
+ "tags": [
+  "youtube",
+  "tutorial",
+  "tech"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "yt2-screen-code",
+  "name": "Coding tutorial",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1280,
+   "h": 720,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "yt-thumb"
+  },
+  "pages": [
+   {
+    "id": "yt2-screen-code-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "yt2-screen-code-0",
+      "type": "shape",
+      "name": "Grid",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "id": "grid",
+       "c1": "#f8fafc12",
+       "c2": "#0f172a",
+       "scale": 0.9
+      }
+     },
+     {
+      "id": "yt2-screen-code-1",
+      "type": "shape",
+      "name": "Window",
+      "shape": "rect",
+      "x": 640,
+      "y": 115.2,
+      "w": 716.8,
+      "h": 532.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 18,
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 14.4,
+       "blur": 43.2
+      },
+      "stroke": {
+       "c": "#f8fafc1f",
+       "w": 1.4400000000000002
+      }
+     },
+     {
+      "id": "yt2-screen-code-2",
+      "type": "shape",
+      "name": "Title bar",
+      "shape": "rect",
+      "x": 640,
+      "y": 115.2,
+      "w": 716.8,
+      "h": 57.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "radius": 18
+     },
+     {
+      "id": "yt2-screen-code-3",
+      "type": "shape",
+      "name": "Title bar base",
+      "shape": "rect",
+      "x": 640,
+      "y": 151.2,
+      "w": 716.8,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      }
+     },
+     {
+      "id": "yt2-screen-code-4",
+      "type": "shape",
+      "name": "Window dot",
+      "shape": "ellipse",
+      "x": 665.92,
+      "y": 133.92,
+      "w": 20.16,
+      "h": 20.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f87171"
+      }
+     },
+     {
+      "id": "yt2-screen-code-5",
+      "type": "shape",
+      "name": "Window dot",
+      "shape": "ellipse",
+      "x": 698.32,
+      "y": 133.92,
+      "w": 20.16,
+      "h": 20.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "yt2-screen-code-6",
+      "type": "shape",
+      "name": "Window dot",
+      "shape": "ellipse",
+      "x": 730.72,
+      "y": 133.92,
+      "w": 20.16,
+      "h": 20.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#34d399"
+      }
+     },
+     {
+      "id": "yt2-screen-code-7",
+      "type": "shape",
+      "name": "Code line",
+      "shape": "rect",
+      "x": 683.2,
+      "y": 216,
+      "w": 412.44,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 10.8
+     },
+     {
+      "id": "yt2-screen-code-8",
+      "type": "shape",
+      "name": "Code line",
+      "shape": "rect",
+      "x": 712,
+      "y": 270,
+      "w": 437.73,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      },
+      "radius": 10.8
+     },
+     {
+      "id": "yt2-screen-code-9",
+      "type": "shape",
+      "name": "Code line",
+      "shape": "rect",
+      "x": 740.8,
+      "y": 324,
+      "w": 243.6,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc40"
+      },
+      "radius": 10.8
+     },
+     {
+      "id": "yt2-screen-code-a",
+      "type": "shape",
+      "name": "Code line",
+      "shape": "rect",
+      "x": 683.2,
+      "y": 378,
+      "w": 305.59,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 10.8
+     },
+     {
+      "id": "yt2-screen-code-b",
+      "type": "shape",
+      "name": "Code line",
+      "shape": "rect",
+      "x": 712,
+      "y": 432,
+      "w": 285.8,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc40"
+      },
+      "radius": 10.8
+     },
+     {
+      "id": "yt2-screen-code-c",
+      "type": "shape",
+      "name": "Code line",
+      "shape": "rect",
+      "x": 740.8,
+      "y": 486,
+      "w": 360.62,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      },
+      "radius": 10.8
+     },
+     {
+      "id": "yt2-screen-code-d",
+      "type": "shape",
+      "name": "Code line",
+      "shape": "rect",
+      "x": 683.2,
+      "y": 540,
+      "w": 395.68,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc40"
+      },
+      "radius": 10.8
+     },
+     {
+      "id": "yt2-screen-code-e",
+      "type": "shape",
+      "name": "Play disc",
+      "shape": "ellipse",
+      "x": 589.6,
+      "y": 554.4,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 7.2,
+       "blur": 21.6
+      }
+     },
+     {
+      "id": "yt2-screen-code-f",
+      "type": "icon",
+      "name": "Play icon",
+      "icon": "lucide:play",
+      "x": 622,
+      "y": 586.8,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "yt2-screen-code-h",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 43.2,
+      "y": 106.31,
+      "w": 213.8,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 40.5
+     },
+     {
+      "id": "yt2-screen-code-g",
+      "type": "text",
+      "name": "Tag",
+      "x": 75.6,
+      "y": 124.31,
+      "w": 149,
+      "h": 45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "PART 3"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt2-screen-code-i",
+      "type": "text",
+      "name": "Headline",
+      "x": 43.2,
+      "y": 208.91,
+      "w": 537.6,
+      "h": 302.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Build a website in one hour"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 100.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt2-screen-code-j",
+      "type": "text",
+      "name": "Subheading",
+      "x": 43.2,
+      "y": 532.91,
+      "w": 512,
+      "h": 80.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "HTML and CSS for beginners"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 39.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "yt2-screen-code",
+   "locale": "en",
+   "tags": [
+    "youtube",
+    "tutorial",
+    "tech"
+   ]
+  }
+ }
+}

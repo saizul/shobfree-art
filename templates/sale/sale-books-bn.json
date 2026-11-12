@@ -1,0 +1,412 @@
+{
+ "id": "sale-books-bn",
+ "title": {
+  "en": "Book fair discount",
+  "bn": "বইমেলার ছাড়"
+ },
+ "category": "sale",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "sale",
+  "books",
+  "fair"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri",
+  "noto-serif-bengali"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "sale-books-bn",
+  "name": "Book fair discount",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "sale-books-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1e1b4b"
+    },
+    "objects": [
+     {
+      "id": "sale-books-bn-0",
+      "type": "shape",
+      "name": "Diagonal panel",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 540,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 135,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#fbbf24"
+        },
+        {
+         "o": 1,
+         "c": "#c9991d"
+        }
+       ]
+      },
+      "d": "M0 0L1080 0L1080 324L0 540Z"
+     },
+     {
+      "id": "sale-books-bn-1",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 712.8,
+      "y": -86.4,
+      "w": 432,
+      "h": 432,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b38"
+      },
+      "d": "M0 216a216 216 0 1 0 432 0a216 216 0 1 0 -432 0ZM13 216a203 203 0 1 1 406.1 0a203 203 0 1 1 -406.1 0Z"
+     },
+     {
+      "id": "sale-books-bn-6",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 86.4,
+      "w": 648,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বইমেলা উপলক্ষে"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-books-bn-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 158.7,
+      "w": 691.2,
+      "h": 268.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সব বইয়ে ২৫% ছাড়"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 105,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-books-bn-1w",
+      "type": "text",
+      "name": "Subheading",
+      "x": 86.4,
+      "y": 575.27,
+      "w": 907.2,
+      "h": 48.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "অনলাইনে অর্ডারে ফ্রি ডেলিভারি।"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 38,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-books-bn-1x",
+      "type": "shape",
+      "name": "Icon background",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 651.65,
+      "w": 66.58,
+      "h": 66.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "sale-books-bn-1y",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:book-open",
+      "x": 100.96,
+      "y": 666.21,
+      "w": 37.45,
+      "h": 37.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      }
+     },
+     {
+      "id": "sale-books-bn-1z",
+      "type": "text",
+      "name": "List item",
+      "x": 173.79,
+      "y": 659.97,
+      "w": 819.81,
+      "h": 49.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নতুন উপন্যাস ও কবিতা"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 33.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-books-bn-20",
+      "type": "shape",
+      "name": "Icon background",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 735.51,
+      "w": 66.58,
+      "h": 66.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "sale-books-bn-21",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:baby",
+      "x": 100.96,
+      "y": 750.07,
+      "w": 37.45,
+      "h": 37.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      }
+     },
+     {
+      "id": "sale-books-bn-22",
+      "type": "text",
+      "name": "List item",
+      "x": 173.79,
+      "y": 743.83,
+      "w": 819.81,
+      "h": 49.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শিশুদের ছবির বই"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 33.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-books-bn-23",
+      "type": "shape",
+      "name": "Icon background",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 819.37,
+      "w": 66.58,
+      "h": 66.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "sale-books-bn-24",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:gift",
+      "x": 100.96,
+      "y": 833.93,
+      "w": 37.45,
+      "h": 37.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      }
+     },
+     {
+      "id": "sale-books-bn-25",
+      "type": "text",
+      "name": "List item",
+      "x": 173.79,
+      "y": 827.69,
+      "w": 819.81,
+      "h": 49.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "প্রতি অর্ডারে বুকমার্ক উপহার"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 33.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-books-bn-27",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 909.73,
+      "w": 216.32,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 40.5
+     },
+     {
+      "id": "sale-books-bn-26",
+      "type": "text",
+      "name": "Call to action",
+      "x": 115.56000000000002,
+      "y": 925.93,
+      "w": 158,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "অর্ডার করুন"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "sale-books-bn",
+   "locale": "bn",
+   "tags": [
+    "sale",
+    "books",
+    "fair"
+   ]
+  }
+ }
+}

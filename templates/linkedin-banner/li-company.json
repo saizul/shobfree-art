@@ -1,0 +1,262 @@
+{
+ "id": "li-company",
+ "title": {
+  "en": "Company LinkedIn banner",
+  "bn": "কোম্পানির ব্যানার"
+ },
+ "category": "linkedin-banner",
+ "size": {
+  "w": 1584,
+  "h": 396,
+  "presetId": "li-banner"
+ },
+ "tags": [
+  "linkedin",
+  "company",
+  "business"
+ ],
+ "locale": "en",
+ "fonts": [
+  "montserrat",
+  "open-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "li-company",
+  "name": "Company LinkedIn banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1584,
+   "h": 396,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "li-banner"
+  },
+  "pages": [
+   {
+    "id": "li-company-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f7f3ec"
+      },
+      {
+       "o": 1,
+       "c": "#efe7da"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "li-company-0",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-14",
+      "x": 0,
+      "y": 0,
+      "w": 792,
+      "h": 396,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 50,
+       "w": 1600,
+       "h": 800
+      }
+     },
+     {
+      "id": "li-company-1",
+      "type": "shape",
+      "name": "Photo fade",
+      "shape": "rect",
+      "x": 435.6,
+      "y": 0,
+      "w": 357.4,
+      "h": 396,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#f7f3ec00"
+        },
+        {
+         "o": 1,
+         "c": "#f7f3ece6"
+        }
+       ]
+      }
+     },
+     {
+      "id": "li-company-2",
+      "type": "shape",
+      "name": "Slash",
+      "shape": "path",
+      "x": 760.32,
+      "y": -19.8,
+      "w": 71.28,
+      "h": 435.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "d": "M47.519999999999996 0L71.28 0L23.759999999999998 435.6L0 435.6Z"
+     },
+     {
+      "id": "li-company-3",
+      "type": "shape",
+      "name": "Slash thin",
+      "shape": "path",
+      "x": 815.76,
+      "y": -19.8,
+      "w": 39.6,
+      "h": 435.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f2c14e"
+      },
+      "d": "M31.68 0L39.6 0L7.92 435.6L0 435.6Z"
+     },
+     {
+      "id": "li-company-4",
+      "type": "shape",
+      "name": "Dot grid",
+      "shape": "path",
+      "x": 1465.2,
+      "y": 31.68,
+      "w": 95.04,
+      "h": 55.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c191740"
+      },
+      "d": "M0 2.4a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM0 15a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM0 27.7a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM0 40.4a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM0 53.1a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM12.9 2.4a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM12.9 15a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM12.9 27.7a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM12.9 40.4a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM12.9 53.1a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM25.8 2.4a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM25.8 15a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM25.8 27.7a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM25.8 40.4a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM25.8 53.1a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM38.7 2.4a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM38.7 15a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM38.7 27.7a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM38.7 40.4a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM38.7 53.1a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM51.6 2.4a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM51.6 15a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM51.6 27.7a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM51.6 40.4a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM51.6 53.1a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM64.5 2.4a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM64.5 15a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM64.5 27.7a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM64.5 40.4a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM64.5 53.1a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM77.4 2.4a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM77.4 15a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM77.4 27.7a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM77.4 40.4a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM77.4 53.1a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM90.3 2.4a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM90.3 15a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM90.3 27.7a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM90.3 40.4a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0ZM90.3 53.1a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+     },
+     {
+      "id": "li-company-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 855.36,
+      "y": 57.03,
+      "w": 700.92,
+      "h": 182.91,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Padma Logistics"
+       }
+      ],
+      "font": "montserrat",
+      "size": 87.1,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li-company-6",
+      "type": "text",
+      "name": "Tagline",
+      "x": 855.36,
+      "y": 249.84,
+      "w": 700.92,
+      "h": 44.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Same-day delivery across 64 districts."
+       }
+      ],
+      "font": "open-sans",
+      "size": 29.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "li-company-7",
+      "type": "text",
+      "name": "Contact",
+      "x": 855.36,
+      "y": 306.27,
+      "w": 700.92,
+      "h": 32.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "padma.example  ·  hi@padma.example"
+       }
+      ],
+      "font": "open-sans",
+      "size": 21.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-14": {
+    "id": "city-14",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 900,
+    "url": "/templates/assets/city-14.webp",
+    "name": "city-14"
+   }
+  },
+  "meta": {
+   "templateId": "li-company",
+   "locale": "en",
+   "tags": [
+    "linkedin",
+    "company",
+    "business"
+   ]
+  }
+ }
+}

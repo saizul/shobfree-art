@@ -1,0 +1,407 @@
+{
+ "id": "fb3-diag-burger-bn",
+ "title": {
+  "en": "Food offer with slanted photo",
+  "bn": "খাবারের অফার (তির্যক ছবি)"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "restaurant",
+  "food",
+  "offer",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "anek-bangla",
+  "montserrat"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb3-diag-burger-bn",
+  "name": "Food offer with slanted photo",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "fb3-diag-burger-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fff1ec"
+      },
+      {
+       "o": 1,
+       "c": "#ffe2d6"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "fb3-diag-burger-bn-0",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-10",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 561.6,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 307,
+       "w": 1280,
+       "h": 666
+      },
+      "mask": {
+       "d": "M0 0H1V.82L0 1Z"
+      }
+     },
+     {
+      "id": "fb3-diag-burger-bn-1",
+      "type": "shape",
+      "name": "Seam stripe",
+      "shape": "path",
+      "x": 0,
+      "y": 449.71,
+      "w": 1080,
+      "h": 144.29,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "d": "M0 111.88799999999999L1080 0L1080 28.080000000000002L0 139.968Z"
+     },
+     {
+      "id": "fb3-diag-burger-bn-3",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 297.49,
+      "h": 71.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 35.75
+     },
+     {
+      "id": "fb3-diag-burger-bn-2",
+      "type": "text",
+      "name": "Tag",
+      "x": 101.84400000000001,
+      "y": 90.18,
+      "w": 245,
+      "h": 42.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "এই সপ্তাহের স্পেশাল"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 29.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-diag-burger-bn-4",
+      "type": "shape",
+      "name": "Price badge",
+      "shape": "path",
+      "x": 766.8,
+      "y": 364.18,
+      "w": 237.6,
+      "h": 237.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a2"
+      },
+      "d": "M237.6 118.8C237.6 124.4 225.4 129.4 224.4 135.5C223.4 141.6 233.5 150.2 231.8 155.5C230.1 160.8 216.9 161.8 214.1 167.3C211.3 172.9 218.2 184.1 214.9 188.6C211.6 193.1 198.8 190 194.4 194.4C190 198.8 193.1 211.6 188.6 214.9C184.1 218.2 172.9 211.3 167.3 214.1C161.8 216.9 160.8 230.1 155.5 231.8C150.2 233.5 141.6 223.4 135.5 224.4C129.4 225.4 124.4 237.6 118.8 237.6C113.2 237.6 108.2 225.4 102.1 224.4C96 223.4 87.4 233.5 82.1 231.8C76.8 230.1 75.8 216.9 70.3 214.1C64.7 211.3 53.5 218.2 49 214.9C44.5 211.6 47.6 198.8 43.2 194.4C38.8 190 26 193.1 22.7 188.6C19.4 184.1 26.3 172.9 23.5 167.3C20.7 161.8 7.5 160.8 5.8 155.5C4.1 150.2 14.2 141.6 13.2 135.5C12.2 129.4 0 124.4 0 118.8C0 113.2 12.2 108.2 13.2 102.1C14.2 96 4.1 87.4 5.8 82.1C7.5 76.8 20.7 75.8 23.5 70.3C26.3 64.7 19.4 53.5 22.7 49C26 44.5 38.8 47.6 43.2 43.2C47.6 38.8 44.5 26 49 22.7C53.5 19.4 64.7 26.3 70.3 23.5C75.8 20.7 76.8 7.5 82.1 5.8C87.4 4.1 96 14.2 102.1 13.2C108.2 12.2 113.2 0 118.8 0C124.4 0 129.4 12.2 135.5 13.2C141.6 14.2 150.2 4.1 155.5 5.8C160.8 7.5 161.8 20.7 167.3 23.5C172.9 26.3 184.1 19.4 188.6 22.7C193.1 26 190 38.8 194.4 43.2C198.8 47.6 211.6 44.5 214.9 49C218.2 53.5 211.3 64.7 214.1 70.3C216.9 75.8 230.1 76.8 231.8 82.1C233.5 87.4 223.4 96 224.4 102.1C225.4 108.2 237.6 113.2 237.6 118.8Z",
+      "shadow": {
+       "c": "#00000040",
+       "x": 0,
+       "y": 8.64,
+       "blur": 27
+      }
+     },
+     {
+      "id": "fb3-diag-burger-bn-5",
+      "type": "text",
+      "name": "Price",
+      "x": 792.94,
+      "y": 454.88,
+      "w": 185.33,
+      "h": 56.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳৩৯০"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 56.2,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-diag-burger-bn-i",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 655.07,
+      "w": 734.4,
+      "h": 90.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "দুইটা অর্ডারে "
+       },
+       {
+        "text": "একটা ফ্রি",
+        "fill": "#c4401b"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 76.3,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-diag-burger-bn-j",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 764.19,
+      "w": 734.4,
+      "h": 48.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "প্রতিদিন দুপুর ১২টা থেকে ৪টা পর্যন্ত, শুধুমাত্র ডাইন-ইনে।"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 33.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-diag-burger-bn-k",
+      "type": "icon",
+      "name": "Icon ধানমন্ডি ২৭",
+      "icon": "lucide:map-pin",
+      "x": 75.6,
+      "y": 842.23,
+      "w": 31.5,
+      "h": 31.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "fb3-diag-burger-bn-l",
+      "type": "text",
+      "name": "Detail",
+      "x": 118.05,
+      "y": 838.11,
+      "w": 126,
+      "h": 39.73,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ধানমন্ডি ২৭"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 27.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-diag-burger-bn-m",
+      "type": "icon",
+      "name": "Icon 01700-000412",
+      "icon": "lucide:phone",
+      "x": 287.87,
+      "y": 842.23,
+      "w": 31.5,
+      "h": 31.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "fb3-diag-burger-bn-n",
+      "type": "text",
+      "name": "Detail",
+      "x": 330.32,
+      "y": 837.43,
+      "w": 191,
+      "h": 41.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "01700-000412"
+       }
+      ],
+      "font": "montserrat",
+      "size": 27.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-diag-burger-bn-o",
+      "type": "text",
+      "name": "Brand",
+      "x": 126.90000000000002,
+      "y": 982.8,
+      "w": 116,
+      "h": 39.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "গ্রিল হাউস"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-diag-burger-bn-p",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 75.6,
+      "y": 984.83,
+      "w": 35.1,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "d": "M17.6 0L22.8 12.3L35.1 17.6L22.8 22.8L17.6 35.1L12.3 22.8L0 17.6L12.3 12.3Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-10": {
+    "id": "food-10",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1280,
+    "url": "/templates/assets/food-10.webp",
+    "name": "food-10"
+   }
+  },
+  "meta": {
+   "templateId": "fb3-diag-burger-bn",
+   "locale": "bn",
+   "tags": [
+    "restaurant",
+    "food",
+    "offer",
+    "bangla"
+   ]
+  }
+ }
+}

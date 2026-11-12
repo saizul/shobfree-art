@@ -1,0 +1,460 @@
+{
+ "id": "cp3-gift-spa",
+ "title": {
+  "en": "Spa gift voucher",
+  "bn": "স্পা গিফট ভাউচার"
+ },
+ "category": "coupon",
+ "size": {
+  "w": 2598,
+  "h": 1299,
+  "presetId": "envelope-dl"
+ },
+ "tags": [
+  "gift voucher",
+  "spa",
+  "beauty",
+  "gift"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond",
+  "tiro-bangla",
+  "great-vibes"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "cp3-gift-spa",
+  "name": "Spa gift voucher",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2598,
+   "h": 1299,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "envelope-dl"
+  },
+  "pages": [
+   {
+    "id": "cp3-gift-spa-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.7,
+     "cy": 0.4,
+     "r": 1,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ffffff"
+      },
+      {
+       "o": 1,
+       "c": "#fbf5f3"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "cp3-gift-spa-0",
+      "type": "shape",
+      "name": "Frame",
+      "shape": "rect",
+      "x": 45.47,
+      "y": 45.47,
+      "w": 2507.07,
+      "h": 1208.07,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#9e4f5c99",
+       "w": 3.2475
+      }
+     },
+     {
+      "id": "cp3-gift-spa-1",
+      "type": "shape",
+      "name": "Ribbon vertical",
+      "shape": "rect",
+      "x": 656,
+      "y": 0,
+      "w": 90.93,
+      "h": 1299,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "cp3-gift-spa-2",
+      "type": "shape",
+      "name": "Ribbon horizontal",
+      "shape": "rect",
+      "x": 0,
+      "y": 344.24,
+      "w": 746.93,
+      "h": 90.93,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "cp3-gift-spa-3",
+      "type": "shape",
+      "name": "Ribbon stitch",
+      "shape": "rect",
+      "x": 671.58,
+      "y": 0,
+      "w": 3.9,
+      "h": 1299,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff66"
+      }
+     },
+     {
+      "id": "cp3-gift-spa-4",
+      "type": "shape",
+      "name": "Bow",
+      "shape": "path",
+      "x": 532.59,
+      "y": 247.85,
+      "w": 337.74,
+      "h": 337.74,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#86434e"
+      },
+      "d": "M168.9 141.9C108.1 -27 -6.8 27 20.3 148.6C40.5 229.7 121.6 189.1 168.9 141.9ZM168.9 141.9C216.2 189.1 297.2 229.7 317.5 148.6C344.5 27 229.7 -27 168.9 141.9ZM152 141.9L67.5 337.7L101.3 304L128.3 331L168.9 158.7ZM185.8 141.9L168.9 158.7L209.4 331L236.4 304L270.2 337.7ZM145.2 141.9a23.6 23.6 0 1 0 47.3 0a23.6 23.6 0 1 0 -47.3 0Z",
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 5.196000000000001,
+       "blur": 15.588
+      }
+     },
+     {
+      "id": "cp3-gift-spa-5",
+      "type": "text",
+      "name": "Value label",
+      "x": 77.94,
+      "y": 796.28,
+      "w": 539.09,
+      "h": 42.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Value"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 33.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-spa-6",
+      "type": "text",
+      "name": "Amount",
+      "x": 77.94,
+      "y": 851.52,
+      "w": 539.09,
+      "h": 157.82,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳5,000"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 116.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-spa-7",
+      "type": "text",
+      "name": "Brand",
+      "x": 850.85,
+      "y": 178.44,
+      "w": 1643.24,
+      "h": 48.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lotus Day Spa"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 39,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-spa-8",
+      "type": "text",
+      "name": "Headline",
+      "x": 850.85,
+      "y": 245.38,
+      "w": 1643.24,
+      "h": 241.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gift Voucher"
+       }
+      ],
+      "font": "great-vibes",
+      "size": 219.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-spa-9",
+      "type": "text",
+      "name": "Subheading",
+      "x": 850.85,
+      "y": 505.01,
+      "w": 1643.24,
+      "h": 56.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A calm afternoon of massage, facial and herbal tea — for someone special."
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 40.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-spa-a",
+      "type": "text",
+      "name": "Field 1",
+      "x": 850.85,
+      "y": 626.94,
+      "w": 181.86,
+      "h": 45.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "To"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 36.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-spa-b",
+      "type": "shape",
+      "name": "Field line 1",
+      "shape": "line",
+      "x": 1045.7,
+      "y": 666.98,
+      "w": 1448.39,
+      "h": 3.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a73"
+      },
+      "stroke": {
+       "c": "#4a2c2a73",
+       "w": 1.5588,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "cp3-gift-spa-c",
+      "type": "text",
+      "name": "Field 2",
+      "x": 850.85,
+      "y": 724.4,
+      "w": 181.86,
+      "h": 45.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 36.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-spa-d",
+      "type": "shape",
+      "name": "Field line 2",
+      "shape": "line",
+      "x": 1045.7,
+      "y": 764.44,
+      "w": 1448.39,
+      "h": 3.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a73"
+      },
+      "stroke": {
+       "c": "#4a2c2a73",
+       "w": 1.5588,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "cp3-gift-spa-e",
+      "type": "text",
+      "name": "Terms",
+      "x": 850.85,
+      "y": 1169.1,
+      "w": 1117.4,
+      "h": 48.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Valid for 6 months · Book 48 hours ahead"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 34.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-spa-f",
+      "type": "text",
+      "name": "Voucher number",
+      "x": 2001.11,
+      "y": 1169.1,
+      "w": 492.97,
+      "h": 35.49,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No. 0412"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 33.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "cp3-gift-spa",
+   "locale": "en",
+   "tags": [
+    "gift voucher",
+    "spa",
+    "beauty",
+    "gift"
+   ]
+  }
+ }
+}

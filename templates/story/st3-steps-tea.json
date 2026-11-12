@@ -1,0 +1,746 @@
+{
+ "id": "st3-steps-tea",
+ "title": {
+  "en": "How-to steps story",
+  "bn": "ধাপে ধাপে স্টোরি"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "how to",
+  "tea",
+  "story",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lora",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st3-steps-tea",
+  "name": "How-to steps story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st3-steps-tea-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0b3b2e"
+      },
+      {
+       "o": 1,
+       "c": "#0f4d3c"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "st3-steps-tea-1",
+      "type": "shape",
+      "name": "Kicker shape",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 211.2,
+      "w": 214.4,
+      "h": 76.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "radius": 38.49
+     },
+     {
+      "id": "st3-steps-tea-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 114.102,
+      "y": 226.59,
+      "w": 159,
+      "h": 46.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "How to"
+       }
+      ],
+      "font": "lora",
+      "size": 30.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-steps-tea-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 309.78,
+      "w": 907.2,
+      "h": 221.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brew the perfect cup of "
+       },
+       {
+        "text": "green tea",
+        "fill": "#e9c46a"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 102.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-steps-tea-3",
+      "type": "shape",
+      "name": "Timeline",
+      "shape": "rect",
+      "x": 157.68,
+      "y": 715.93,
+      "w": 8.64,
+      "h": 815.55,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a66"
+      }
+     },
+     {
+      "id": "st3-steps-tea-4",
+      "type": "shape",
+      "name": "Step node",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 640.33,
+      "w": 151.2,
+      "h": 151.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "st3-steps-tea-5",
+      "type": "icon",
+      "name": "Step icon",
+      "icon": "lucide:flame",
+      "x": 123.12,
+      "y": 677.05,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      }
+     },
+     {
+      "id": "st3-steps-tea-6",
+      "type": "shape",
+      "name": "Step card",
+      "shape": "rect",
+      "x": 280.8,
+      "y": 596.2,
+      "w": 712.8,
+      "h": 239.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "radius": 32.400000000000006,
+      "shadow": {
+       "c": "#00000029",
+       "x": 0,
+       "y": 8.64,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "st3-steps-tea-7",
+      "type": "text",
+      "name": "Step number",
+      "x": 334.8,
+      "y": 616.7350000000001,
+      "w": 604.8,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Step 1"
+       }
+      ],
+      "font": "lora",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-steps-tea-8",
+      "type": "text",
+      "name": "Step title",
+      "x": 334.8,
+      "y": 672.835,
+      "w": 604.8,
+      "h": 69.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Heat water"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-steps-tea-9",
+      "type": "text",
+      "name": "Step text",
+      "x": 334.8,
+      "y": 753.615,
+      "w": 604.8,
+      "h": 61.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stop at 80°C, not boiling"
+       }
+      ],
+      "font": "lora",
+      "size": 41,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-steps-tea-a",
+      "type": "shape",
+      "name": "Step node",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 912.18,
+      "w": 151.2,
+      "h": 151.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "st3-steps-tea-b",
+      "type": "icon",
+      "name": "Step icon",
+      "icon": "lucide:droplets",
+      "x": 123.12,
+      "y": 948.9,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      }
+     },
+     {
+      "id": "st3-steps-tea-c",
+      "type": "shape",
+      "name": "Step card",
+      "shape": "rect",
+      "x": 280.8,
+      "y": 868.05,
+      "w": 712.8,
+      "h": 239.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "radius": 32.400000000000006,
+      "shadow": {
+       "c": "#00000029",
+       "x": 0,
+       "y": 8.64,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "st3-steps-tea-d",
+      "type": "text",
+      "name": "Step number",
+      "x": 334.8,
+      "y": 888.585,
+      "w": 604.8,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Step 2"
+       }
+      ],
+      "font": "lora",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-steps-tea-e",
+      "type": "text",
+      "name": "Step title",
+      "x": 334.8,
+      "y": 944.685,
+      "w": 604.8,
+      "h": 69.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Warm the pot"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-steps-tea-f",
+      "type": "text",
+      "name": "Step text",
+      "x": 334.8,
+      "y": 1025.465,
+      "w": 604.8,
+      "h": 61.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Swirl hot water, pour out"
+       }
+      ],
+      "font": "lora",
+      "size": 41,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-steps-tea-g",
+      "type": "shape",
+      "name": "Step node",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 1184.03,
+      "w": 151.2,
+      "h": 151.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "st3-steps-tea-h",
+      "type": "icon",
+      "name": "Step icon",
+      "icon": "lucide:timer",
+      "x": 123.12,
+      "y": 1220.74,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      }
+     },
+     {
+      "id": "st3-steps-tea-i",
+      "type": "shape",
+      "name": "Step card",
+      "shape": "rect",
+      "x": 280.8,
+      "y": 1139.9,
+      "w": 712.8,
+      "h": 239.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "radius": 32.400000000000006,
+      "shadow": {
+       "c": "#00000029",
+       "x": 0,
+       "y": 8.64,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "st3-steps-tea-j",
+      "type": "text",
+      "name": "Step number",
+      "x": 334.8,
+      "y": 1160.435,
+      "w": 604.8,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Step 3"
+       }
+      ],
+      "font": "lora",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-steps-tea-k",
+      "type": "text",
+      "name": "Step title",
+      "x": 334.8,
+      "y": 1216.5349999999999,
+      "w": 604.8,
+      "h": 69.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Steep 2 minutes"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-steps-tea-l",
+      "type": "text",
+      "name": "Step text",
+      "x": 334.8,
+      "y": 1297.3149999999998,
+      "w": 604.8,
+      "h": 61.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "One spoon per cup"
+       }
+      ],
+      "font": "lora",
+      "size": 41,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-steps-tea-m",
+      "type": "shape",
+      "name": "Step node",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 1455.88,
+      "w": 151.2,
+      "h": 151.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "st3-steps-tea-n",
+      "type": "icon",
+      "name": "Step icon",
+      "icon": "lucide:coffee",
+      "x": 123.12,
+      "y": 1492.59,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      }
+     },
+     {
+      "id": "st3-steps-tea-o",
+      "type": "shape",
+      "name": "Step card",
+      "shape": "rect",
+      "x": 280.8,
+      "y": 1411.75,
+      "w": 712.8,
+      "h": 239.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "radius": 32.400000000000006,
+      "shadow": {
+       "c": "#00000029",
+       "x": 0,
+       "y": 8.64,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "st3-steps-tea-p",
+      "type": "text",
+      "name": "Step number",
+      "x": 334.8,
+      "y": 1432.2849999999999,
+      "w": 604.8,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Step 4"
+       }
+      ],
+      "font": "lora",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-steps-tea-q",
+      "type": "text",
+      "name": "Step title",
+      "x": 334.8,
+      "y": 1488.3849999999998,
+      "w": 604.8,
+      "h": 69.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pour and rest"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-steps-tea-r",
+      "type": "text",
+      "name": "Step text",
+      "x": 334.8,
+      "y": 1569.1649999999997,
+      "w": 604.8,
+      "h": 61.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Let it cool for a minute"
+       }
+      ],
+      "font": "lora",
+      "size": 41,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st3-steps-tea-s",
+      "type": "text",
+      "name": "Handle",
+      "x": 86.4,
+      "y": 1728,
+      "w": 907.2,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@chakotha"
+       }
+      ],
+      "font": "lora",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "st3-steps-tea",
+   "locale": "en",
+   "tags": [
+    "how to",
+    "tea",
+    "story",
+    "english"
+   ]
+  }
+ }
+}

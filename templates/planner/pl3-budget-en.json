@@ -1,0 +1,1992 @@
+{
+ "id": "pl3-budget-en",
+ "title": {
+  "en": "Monthly budget planner",
+  "bn": "মাসিক বাজেট পরিকল্পনা"
+ },
+ "category": "planner",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "planner",
+  "budget",
+  "finance",
+  "family"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "anek-bangla",
+  "ibm-plex-sans",
+  "noto-sans-bengali"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pl3-budget-en",
+  "name": "Monthly budget planner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "pl3-budget-en-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#e6f4f1"
+    },
+    "objects": [
+     {
+      "id": "pl3-budget-en-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 173.6,
+      "y": 173.6,
+      "w": 1488,
+      "h": 68.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Family budget"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 54.6,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-1",
+      "type": "text",
+      "name": "Title",
+      "x": 173.6,
+      "y": 260.4,
+      "w": 1537.6,
+      "h": 164.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Monthly Budget"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 161.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-2",
+      "type": "text",
+      "name": "Field label",
+      "x": 1636.8,
+      "y": 223.2,
+      "w": 163,
+      "h": 58.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Month"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 47.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-3",
+      "type": "shape",
+      "name": "Field line",
+      "shape": "line",
+      "x": 1824.6,
+      "y": 279.6,
+      "w": 481.8,
+      "h": 4.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a66"
+      },
+      "stroke": {
+       "c": "#06373a66",
+       "w": 2.4800000000000004,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-4",
+      "type": "text",
+      "name": "Field label",
+      "x": 1636.8,
+      "y": 372,
+      "w": 131,
+      "h": 58.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Year"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 47.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-5",
+      "type": "shape",
+      "name": "Field line",
+      "shape": "line",
+      "x": 1792.6,
+      "y": 428.4,
+      "w": 513.8,
+      "h": 4.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a66"
+      },
+      "stroke": {
+       "c": "#06373a66",
+       "w": 2.4800000000000004,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-6",
+      "type": "shape",
+      "name": "Summary card",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 524.02,
+      "w": 661.33,
+      "h": 347.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "pl3-budget-en-7",
+      "type": "text",
+      "name": "Summary label",
+      "x": 248,
+      "y": 573.62,
+      "w": 512.53,
+      "h": 58.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Income"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 47.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-8",
+      "type": "text",
+      "name": "Summary value",
+      "x": 248,
+      "y": 672.82,
+      "w": 512.53,
+      "h": 119.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 99.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-9",
+      "type": "shape",
+      "name": "Summary card",
+      "shape": "rect",
+      "x": 909.33,
+      "y": 524.02,
+      "w": 661.33,
+      "h": 347.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "pl3-budget-en-a",
+      "type": "text",
+      "name": "Summary label",
+      "x": 983.73,
+      "y": 573.62,
+      "w": 512.53,
+      "h": 58.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Expenses"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 47.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-b",
+      "type": "text",
+      "name": "Summary value",
+      "x": 983.73,
+      "y": 672.82,
+      "w": 512.53,
+      "h": 119.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 99.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-c",
+      "type": "shape",
+      "name": "Summary card",
+      "shape": "rect",
+      "x": 1645.07,
+      "y": 524.02,
+      "w": 661.33,
+      "h": 347.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "pl3-budget-en-d",
+      "type": "text",
+      "name": "Summary label",
+      "x": 1719.47,
+      "y": 573.62,
+      "w": 512.53,
+      "h": 58.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saved"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 47.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-e",
+      "type": "text",
+      "name": "Summary value",
+      "x": 1719.47,
+      "y": 672.82,
+      "w": 512.53,
+      "h": 119.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 99.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-f",
+      "type": "shape",
+      "name": "Table header",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 995.22,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "radius": 24.8
+     },
+     {
+      "id": "pl3-budget-en-g",
+      "type": "text",
+      "name": "Column head",
+      "x": 223.2,
+      "y": 1040.64,
+      "w": 744,
+      "h": 48.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Category"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-h",
+      "type": "text",
+      "name": "Column head",
+      "x": 1066.4,
+      "y": 1040.64,
+      "w": 347.2,
+      "h": 48.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Budget"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-i",
+      "type": "text",
+      "name": "Column head",
+      "x": 1512.8,
+      "y": 1040.64,
+      "w": 347.2,
+      "h": 48.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Actual"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-j",
+      "type": "text",
+      "name": "Column head",
+      "x": 1959.2,
+      "y": 1040.64,
+      "w": 297.6,
+      "h": 48.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Difference"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-k",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1134.1,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "stroke": {
+       "c": "#06373a14",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-en-l",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 1168.21,
+      "w": 744,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "House rent"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-m",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 1168.21,
+      "w": 347.2,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳18,000"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-n",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 1236.28,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-o",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 1236.28,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-p",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1272.98,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "stroke": {
+       "c": "#06373a14",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-en-q",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 1307.1,
+      "w": 744,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Groceries & bazaar"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-r",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 1307.1,
+      "w": 347.2,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳12,000"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-s",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 1375.16,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-t",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 1375.16,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-u",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1411.86,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "stroke": {
+       "c": "#06373a14",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-en-v",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 1445.98,
+      "w": 744,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Electricity, gas, water"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-w",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 1445.98,
+      "w": 347.2,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳3,500"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-x",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 1514.04,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-y",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 1514.04,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-z",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1550.74,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "stroke": {
+       "c": "#06373a14",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-en-10",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 1584.86,
+      "w": 744,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Internet & mobile"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-11",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 1584.86,
+      "w": 347.2,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,500"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-12",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 1652.92,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-13",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 1652.92,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-14",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1689.62,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "stroke": {
+       "c": "#06373a14",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-en-15",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 1723.74,
+      "w": 744,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "School fees"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-16",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 1723.74,
+      "w": 347.2,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳6,000"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-17",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 1791.8,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-18",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 1791.8,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-19",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1828.5,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "stroke": {
+       "c": "#06373a14",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-en-1a",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 1862.62,
+      "w": 744,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Transport"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-1b",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 1862.62,
+      "w": 347.2,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳3,000"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-1c",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 1930.68,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-1d",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 1930.68,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-1e",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 1967.38,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "stroke": {
+       "c": "#06373a14",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-en-1f",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 2001.5,
+      "w": 744,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Medicine & health"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-1g",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 2001.5,
+      "w": 347.2,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳2,000"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-1h",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 2069.56,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-1i",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 2069.56,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-1j",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2106.26,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "stroke": {
+       "c": "#06373a14",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-en-1k",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 2140.38,
+      "w": 744,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Eating out"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-1l",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 2140.38,
+      "w": 347.2,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳2,000"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-1m",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 2208.44,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-1n",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 2208.44,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-1o",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2245.14,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "stroke": {
+       "c": "#06373a14",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-en-1p",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 2279.26,
+      "w": 744,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gifts & family"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-1q",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 2279.26,
+      "w": 347.2,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳2,500"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-1r",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 2347.32,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-1s",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 2347.32,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-1t",
+      "type": "shape",
+      "name": "Table row",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2384.02,
+      "w": 2132.8,
+      "h": 138.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "stroke": {
+       "c": "#06373a14",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-en-1u",
+      "type": "text",
+      "name": "Category",
+      "x": 223.2,
+      "y": 2418.14,
+      "w": 744,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Savings (DPS)"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-1v",
+      "type": "text",
+      "name": "Budget",
+      "x": 1066.4,
+      "y": 2418.14,
+      "w": 347.2,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳5,000"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-1w",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1537.6,
+      "y": 2486.2,
+      "w": 322.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-1x",
+      "type": "shape",
+      "name": "Write line",
+      "shape": "line",
+      "x": 1984,
+      "y": 2486.2,
+      "w": 272.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a40"
+      },
+      "stroke": {
+       "c": "#06373a40",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pl3-budget-en-1y",
+      "type": "text",
+      "name": "Goal title",
+      "x": 173.6,
+      "y": 2671.7,
+      "w": 1240,
+      "h": 60.69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Savings goal: emergency fund"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 59.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-1z",
+      "type": "text",
+      "name": "Goal amount",
+      "x": 1240,
+      "y": 2671.7,
+      "w": 1066.4,
+      "h": 71.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,00,000"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 59.5,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-20",
+      "type": "shape",
+      "name": "Progress track",
+      "shape": "rect",
+      "x": 173.6,
+      "y": 2795.7,
+      "w": 2132.8,
+      "h": 99.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 49.6,
+      "stroke": {
+       "c": "#06373a1a",
+       "w": 1.9840000000000002
+      }
+     },
+     {
+      "id": "pl3-budget-en-21",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 385.64,
+      "y": 2815.54,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a33"
+      }
+     },
+     {
+      "id": "pl3-budget-en-22",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 598.92,
+      "y": 2815.54,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a33"
+      }
+     },
+     {
+      "id": "pl3-budget-en-23",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 812.2,
+      "y": 2815.54,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a33"
+      }
+     },
+     {
+      "id": "pl3-budget-en-24",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 1025.48,
+      "y": 2815.54,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a33"
+      }
+     },
+     {
+      "id": "pl3-budget-en-25",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 1238.76,
+      "y": 2815.54,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a33"
+      }
+     },
+     {
+      "id": "pl3-budget-en-26",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 1452.04,
+      "y": 2815.54,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a33"
+      }
+     },
+     {
+      "id": "pl3-budget-en-27",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 1665.32,
+      "y": 2815.54,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a33"
+      }
+     },
+     {
+      "id": "pl3-budget-en-28",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 1878.6,
+      "y": 2815.54,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a33"
+      }
+     },
+     {
+      "id": "pl3-budget-en-29",
+      "type": "shape",
+      "name": "Progress tick",
+      "shape": "rect",
+      "x": 2091.88,
+      "y": 2815.54,
+      "w": 2.48,
+      "h": 59.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a33"
+      }
+     },
+     {
+      "id": "pl3-budget-en-2a",
+      "type": "text",
+      "name": "Notes title",
+      "x": 173.6,
+      "y": 3018.9,
+      "w": 992,
+      "h": 55.69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Notes"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 54.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl3-budget-en-2b",
+      "type": "shape",
+      "name": "Note line 1",
+      "shape": "line",
+      "x": 173.6,
+      "y": 3215.32,
+      "w": 2132.8,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a26"
+      },
+      "stroke": {
+       "c": "#06373a26",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "pl3-budget-en",
+   "locale": "en",
+   "tags": [
+    "planner",
+    "budget",
+    "finance",
+    "family"
+   ]
+  }
+ }
+}

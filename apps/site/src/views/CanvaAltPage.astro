@@ -1,0 +1,145 @@
+---
+/**
+ * Honest comparison page. Uses the name "Canva" descriptively only: no logos, no screenshots,
+ * no claims about quality, no implied affiliation. Re-check the facts before each release.
+ */
+import SiteLayout from '../layouts/SiteLayout.astro';
+import Faq from '../components/Faq.astro';
+import { editorHref, localePath, type Lang } from '../lib/i18n';
+import { faqPage, webApplication } from '../lib/seo';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = {
+  en: {
+    title: 'Free Canva Alternative, No Sign-up | ShobFree Art',
+    description: 'An honest comparison: ShobFree Art is free, needs no account and keeps designs in your browser, but has far fewer templates and no team features.',
+    h1: 'A free Canva alternative — and an honest comparison',
+    lead: 'If you need a quick poster, post or card without creating an account, ShobFree Art may be enough. If you need a huge template and stock library or team features, it is not. Here are the facts.',
+    tableH: 'Side by side',
+    us: 'ShobFree Art', them: 'Canva',
+    rows: [
+      ['Price', 'Free. Every feature, no paid tier, no trial.', 'Free plan, plus paid plans that unlock more templates, stock content and features.'],
+      ['Account', 'None. Open the editor and design.', 'Sign-in with an account is needed to design and save.'],
+      ['Where designs are kept', 'Only in your browser on this device. Back up with a project file.', 'In your online account, available on any device where you sign in.'],
+      ['Templates', 'A small, growing set of original templates.', 'A very large template library.'],
+      ['Stock photos, video, music', 'None. Use your own photos.', 'Large stock libraries, many items on paid plans.'],
+      ['Team work', 'No collaboration, comments or shared folders.', 'Real-time collaboration, comments and team spaces.'],
+      ['Video and animation', 'Not yet (planned).', 'Yes.'],
+      ['AI features', 'None.', 'A range of AI tools.'],
+      ['Apps', 'Web browser only (desktop and phone).', 'Web, desktop and mobile apps.'],
+      ['Printing service', 'No. Export a print PDF for any local press.', 'Offers a print-and-deliver service in some countries.'],
+      ['Bangla', 'Bangla interface; every Bangla font checked for correct conjuncts.', 'Not assessed here — try your own Bangla text in both.'],
+      ['Tracking', 'No cookies, no analytics, nothing uploaded.', 'An online service with accounts; see their privacy policy.'],
+    ],
+    asOf: 'Based on publicly available information as of November 2026. Their product changes often; check their website for current plans and features.',
+    pickUsH: 'ShobFree Art may suit you if…',
+    pickUs: [
+      'you do not want to create an account or share an email address;',
+      'you would rather your photos and designs never leave your device;',
+      'you design mostly in Bangla, or in Bangla and English together;',
+      'you need a correct-size post, thumbnail, poster or card, and a clean download, for free.',
+    ],
+    pickThemH: 'Canva is probably the better choice if…',
+    pickThem: [
+      'you want thousands of ready templates and stock photos to choose from;',
+      'you work in a team and need shared folders, comments or live editing;',
+      'you need video editing, animation or AI tools today;',
+      'you want your designs synced across devices automatically.',
+    ],
+    tm: 'Canva is a trademark of its owner. ShobFree Art is an independent project and is not affiliated with, endorsed by or connected to Canva. The name is used here only to describe and compare.',
+    faq: [
+      { q: 'Is ShobFree Art a copy of Canva?', a: 'No. It is an independent editor with its own code, its own original templates and open-licence fonts and icons. The layout follows common design-tool conventions (tools on the left, canvas in the middle).' },
+      { q: 'Can I import my Canva designs?', a: 'No, there is no import from other editors. You can bring your own images, and export finished work as PNG, JPG, SVG or PDF.' },
+      { q: 'Why is it free?', a: 'The editor runs entirely in your browser, so it costs very little to host: there are no servers storing designs or accounts.' },
+    ],
+    cta: 'Try it now — no account',
+  },
+  bn: {
+    title: 'ফ্রি Canva বিকল্প, সাইন-আপ ছাড়া | ShobFree Art',
+    description: 'সৎ তুলনা: ShobFree Art ফ্রি, অ্যাকাউন্ট লাগে না, ডিজাইন থাকে আপনার ব্রাউজারে — তবে টেমপ্লেট অনেক কম, টিম ফিচারও নেই।',
+    h1: 'ফ্রি Canva বিকল্প — আর একটা সৎ তুলনা',
+    lead: 'অ্যাকাউন্ট না খুলে দ্রুত একটা পোস্টার, পোস্ট বা কার্ড দরকার হলে ShobFree Art হয়তো যথেষ্ট। বিশাল টেমপ্লেট আর স্টক লাইব্রেরি বা টিম ফিচার দরকার হলে, যথেষ্ট নয়। নিচে তথ্যগুলো দেওয়া হলো।',
+    tableH: 'পাশাপাশি তুলনা',
+    us: 'ShobFree Art', them: 'Canva',
+    rows: [
+      ['দাম', 'ফ্রি। প্রতিটা ফিচার, কোনো পেইড স্তর বা ট্রায়াল নেই।', 'ফ্রি প্ল্যান আছে, সঙ্গে পেইড প্ল্যান যা আরও টেমপ্লেট, স্টক কনটেন্ট আর ফিচার খুলে দেয়।'],
+      ['অ্যাকাউন্ট', 'নেই। এডিটর খুলুন আর ডিজাইন করুন।', 'ডিজাইন ও সেভ করতে অ্যাকাউন্টে সাইন-ইন করতে হয়।'],
+      ['ডিজাইন কোথায় থাকে', 'শুধু এই ডিভাইসে আপনার ব্রাউজারে। প্রজেক্ট ফাইল দিয়ে ব্যাকআপ রাখুন।', 'আপনার অনলাইন অ্যাকাউন্টে, যে ডিভাইসে সাইন-ইন করবেন সেখানেই পাওয়া যায়।'],
+      ['টেমপ্লেট', 'মৌলিক টেমপ্লেটের ছোট, ক্রমশ বাড়তে থাকা সংগ্রহ।', 'খুব বড় টেমপ্লেট লাইব্রেরি।'],
+      ['স্টক ছবি, ভিডিও, মিউজিক', 'নেই। নিজের ছবি ব্যবহার করুন।', 'বড় স্টক লাইব্রেরি, অনেক কিছু পেইড প্ল্যানে।'],
+      ['টিমের কাজ', 'কোলাবরেশন, কমেন্ট বা শেয়ার্ড ফোল্ডার নেই।', 'রিয়েল-টাইম কোলাবরেশন, কমেন্ট আর টিম স্পেস।'],
+      ['ভিডিও ও অ্যানিমেশন', 'এখনো নেই (পরিকল্পনায় আছে)।', 'আছে।'],
+      ['এআই ফিচার', 'নেই।', 'নানা ধরনের এআই টুল।'],
+      ['অ্যাপ', 'শুধু ওয়েব ব্রাউজার (কম্পিউটার ও ফোন)।', 'ওয়েব, ডেস্কটপ আর মোবাইল অ্যাপ।'],
+      ['প্রিন্ট সেবা', 'নেই। যেকোনো স্থানীয় প্রেসের জন্য প্রিন্ট PDF এক্সপোর্ট করুন।', 'কিছু দেশে ছাপিয়ে পৌঁছে দেওয়ার সেবা দেয়।'],
+      ['বাংলা', 'বাংলা ইন্টারফেস; প্রতিটা বাংলা ফন্ট যুক্তাক্ষরের জন্য যাচাই করা।', 'এখানে যাচাই করা হয়নি — দুটোতেই নিজের বাংলা লেখা দিয়ে দেখে নিন।'],
+      ['ট্র্যাকিং', 'কুকি নেই, অ্যানালিটিক্স নেই, কিছুই আপলোড হয় না।', 'অ্যাকাউন্টভিত্তিক অনলাইন সেবা; তাদের গোপনীয়তা নীতি দেখুন।'],
+    ],
+    asOf: '২০২৬ সালের নভেম্বর পর্যন্ত প্রকাশ্যে পাওয়া তথ্যের ভিত্তিতে। তাদের পণ্য প্রায়ই বদলায়; বর্তমান প্ল্যান ও ফিচারের জন্য তাদের ওয়েবসাইট দেখুন।',
+    pickUsH: 'ShobFree Art আপনার জন্য মানানসই হতে পারে যদি…',
+    pickUs: [
+      'আপনি অ্যাকাউন্ট খুলতে বা ইমেইল ঠিকানা দিতে না চান;',
+      'আপনি চান আপনার ছবি আর ডিজাইন কখনো ডিভাইসের বাইরে না যাক;',
+      'আপনি বেশিরভাগ ডিজাইন বাংলায় করেন, বা বাংলা-ইংরেজি মিলিয়ে;',
+      'আপনার দরকার সঠিক মাপের পোস্ট, থাম্বনেইল, পোস্টার বা কার্ড, আর ফ্রিতে পরিষ্কার ডাউনলোড।',
+    ],
+    pickThemH: 'Canva সম্ভবত ভালো পছন্দ যদি…',
+    pickThem: [
+      'আপনি বেছে নেওয়ার জন্য হাজারো তৈরি টেমপ্লেট আর স্টক ছবি চান;',
+      'আপনি টিমে কাজ করেন এবং শেয়ার্ড ফোল্ডার, কমেন্ট বা লাইভ এডিটিং দরকার;',
+      'আজই আপনার ভিডিও এডিটিং, অ্যানিমেশন বা এআই টুল দরকার;',
+      'আপনি চান ডিজাইন সব ডিভাইসে নিজে থেকে সিঙ্ক হোক।',
+    ],
+    tm: 'Canva তার মালিকের ট্রেডমার্ক। ShobFree Art একটি স্বাধীন উদ্যোগ; Canva-র সঙ্গে এর কোনো সম্পর্ক, অনুমোদন বা সংযোগ নেই। নামটি এখানে শুধু বর্ণনা ও তুলনার জন্য ব্যবহার করা হয়েছে।',
+    faq: [
+      { q: 'ShobFree Art কি Canva-র নকল?', a: 'না। এটা নিজস্ব কোড, নিজস্ব মৌলিক টেমপ্লেট আর ওপেন-লাইসেন্স ফন্ট ও আইকনের একটা স্বাধীন এডিটর। লেআউট ডিজাইন টুলের প্রচলিত ধারা মেনে চলে (বাঁয়ে টুল, মাঝে ক্যানভাস)।' },
+      { q: 'Canva-র ডিজাইন কি ইমপোর্ট করা যাবে?', a: 'না, অন্য এডিটর থেকে ইমপোর্টের ব্যবস্থা নেই। নিজের ছবি আনতে পারবেন, আর শেষ করা কাজ PNG, JPG, SVG বা PDF হিসেবে এক্সপোর্ট করতে পারবেন।' },
+      { q: 'এটা ফ্রি কেন?', a: 'এডিটর পুরোটাই আপনার ব্রাউজারে চলে, তাই হোস্ট করার খরচ খুব কম: ডিজাইন বা অ্যাকাউন্ট জমা রাখার কোনো সার্ভার নেই।' },
+    ],
+    cta: 'এখনই চেষ্টা করুন — অ্যাকাউন্ট লাগবে না',
+  },
+}[lang];
+const head = lang === 'bn' ? 'বিষয়' : 'Topic';
+---
+<SiteLayout
+  lang={lang}
+  title={c.title}
+  description={c.description}
+  crumbs={[{ name: lang === 'bn' ? 'ফ্রি Canva বিকল্প' : 'Free Canva alternative', path: localePath(lang, '/free-canva-alternative/') }]}
+  jsonld={[webApplication(lang, c.description), faqPage(c.faq)]}
+>
+  <section class="hero">
+    <div class="wrap">
+      <h1>{c.h1}</h1>
+      <p class="lead">{c.lead}</p>
+      <div class="ctas"><a class="btn btn-primary btn-lg" href={editorHref(lang)}>{c.cta}</a></div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="cmp-h">
+    <div class="wrap">
+      <h2 id="cmp-h">{c.tableH}</h2>
+      <div class="table-scroll">
+        <table class="sizes compare">
+          <thead><tr><th scope="col">{head}</th><th scope="col">{c.us}</th><th scope="col">{c.them}</th></tr></thead>
+          <tbody>{c.rows.map((r) => <tr><td>{r[0]}</td><td>{r[1]}</td><td>{r[2]}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="muted" style="margin-top:12px;font-size:.92rem">{c.asOf}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap two">
+      <div><h2>{c.pickUsH}</h2><ul class="ticks">{c.pickUs.map((s) => <li>{s}</li>)}</ul></div>
+      <div><h2>{c.pickThemH}</h2><ul class="ticks">{c.pickThem.map((s) => <li>{s}</li>)}</ul></div>
+    </div>
+  </section>
+
+  <Faq lang={lang} items={c.faq} />
+
+  <section class="section">
+    <div class="wrap prose"><p class="note">{c.tm}</p></div>
+  </section>
+</SiteLayout>

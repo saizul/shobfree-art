@@ -1,0 +1,277 @@
+{
+ "id": "bn-shop-bn",
+ "title": {
+  "en": "Shop banner",
+  "bn": "দোকানের ব্যানার"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "banner",
+  "shop",
+  "sale"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn-shop-bn",
+  "name": "Shop banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bn-shop-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 100,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#260808"
+      },
+      {
+       "o": 1,
+       "c": "#762610"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bn-shop-bn-0",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-11",
+      "x": 0,
+      "y": 0,
+      "w": 1200,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 145,
+       "w": 1280,
+       "h": 670
+      }
+     },
+     {
+      "id": "bn-shop-bn-1",
+      "type": "shape",
+      "name": "Photo scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1200,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#260808f2"
+        },
+        {
+         "o": 0.38,
+         "c": "#260808db"
+        },
+        {
+         "o": 0.62,
+         "c": "#26080840"
+        },
+        {
+         "o": 1,
+         "c": "#26080800"
+        }
+       ]
+      }
+     },
+     {
+      "id": "bn-shop-bn-2",
+      "type": "shape",
+      "name": "Accent rule",
+      "shape": "rect",
+      "x": 50.24,
+      "y": 50.24,
+      "w": 6.28,
+      "h": 527.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "bn-shop-bn-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 81.64,
+      "y": 89.78,
+      "w": 600,
+      "h": 41.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ফ্রি হোম ডেলিভারি"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 27.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#df9682"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn-shop-bn-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 81.64,
+      "y": 146.88,
+      "w": 600,
+      "h": 224.28,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ঘরে বসে বাজার করুন"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 106.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn-shop-bn-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 81.64,
+      "y": 390,
+      "w": 552,
+      "h": 50.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ঢাকার ভেতরে ২ ঘণ্টায় ডেলিভারি।"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 33.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#eeeeee"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn-shop-bn-7",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 81.64,
+      "y": 472.25,
+      "w": 176.48,
+      "h": 65.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "radius": 32.988
+     },
+     {
+      "id": "bn-shop-bn-6",
+      "type": "text",
+      "name": "Call to action",
+      "x": 105.3784,
+      "y": 485.43,
+      "w": 129,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "অর্ডার করুন"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 26.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-11": {
+    "id": "food-11",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/food-11.webp",
+    "name": "food-11"
+   }
+  },
+  "meta": {
+   "templateId": "bn-shop-bn",
+   "locale": "bn",
+   "tags": [
+    "banner",
+    "shop",
+    "sale"
+   ]
+  }
+ }
+}

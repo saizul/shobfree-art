@@ -1,0 +1,570 @@
+{
+ "id": "fl-fitness",
+ "title": {
+  "en": "Gym flyer",
+  "bn": "জিম ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "flyer",
+  "fitness",
+  "gym"
+ ],
+ "locale": "en",
+ "fonts": [
+  "source-sans-3",
+  "oswald"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl-fitness",
+  "name": "Gym flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "fl-fitness-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#18181b"
+    },
+    "objects": [
+     {
+      "id": "fl-fitness-0",
+      "type": "shape",
+      "name": "Header",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 1052.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 150,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#a3e635"
+        },
+        {
+         "o": 1,
+         "c": "#7aad28"
+        }
+       ]
+      }
+     },
+     {
+      "id": "fl-fitness-1",
+      "type": "shape",
+      "name": "Wave",
+      "shape": "path",
+      "x": 0,
+      "y": 953.2,
+      "w": 2480,
+      "h": 198.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "d": "M0 198.4L0 37.2C77.5 37.2 77.5 63.5 155 63.5C232.5 63.5 232.5 74.4 310 74.4C387.5 74.4 387.5 63.5 465 63.5C542.5 63.5 542.5 37.2 620 37.2C697.5 37.2 697.5 10.9 775 10.9C852.5 10.9 852.5 0 930 0C1007.5 0 1007.5 10.9 1085 10.9C1162.5 10.9 1162.5 37.2 1240 37.2C1317.5 37.2 1317.5 63.5 1395 63.5C1472.5 63.5 1472.5 74.4 1550 74.4C1627.5 74.4 1627.5 63.5 1705 63.5C1782.5 63.5 1782.5 37.2 1860 37.2C1937.5 37.2 1937.5 10.9 2015 10.9C2092.5 10.9 2092.5 0 2170 0C2247.5 0 2247.5 10.9 2325 10.9C2402.5 10.9 2402.5 37.2 2480 37.2L2480 198.4Z"
+     },
+     {
+      "id": "fl-fitness-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 173.6,
+      "y": 211.83,
+      "w": 2132.8,
+      "h": 111.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Iron Yard Gym"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-fitness-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 173.6,
+      "y": 373.03,
+      "w": 1488,
+      "h": 500.82,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "First month half price"
+       }
+      ],
+      "font": "oswald",
+      "size": 245.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-fitness-4",
+      "type": "shape",
+      "name": "Photo ring",
+      "shape": "ellipse",
+      "x": 1433.44,
+      "y": 495.8,
+      "w": 902.72,
+      "h": 902.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "fl-fitness-5",
+      "type": "image",
+      "name": "Photo: fitness",
+      "asset": "fitness-01",
+      "x": 1463.2,
+      "y": 525.56,
+      "w": 843.2,
+      "h": 843.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 265,
+       "y": 0,
+       "w": 1071,
+       "h": 1071
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "fl-fitness-6",
+      "type": "text",
+      "name": "Intro",
+      "x": 173.6,
+      "y": 1333.04,
+      "w": 1364,
+      "h": 223.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Open 6 AM to 11 PM with separate ladies’ hours."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 74.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-fitness-7",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:dumbbell",
+      "x": 173.6,
+      "y": 1613.68,
+      "w": 93,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fl-fitness-8",
+      "type": "text",
+      "name": "List item",
+      "x": 322.4,
+      "y": 1613.68,
+      "w": 868,
+      "h": 111.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Strength training"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 74.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-fitness-9",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:heart",
+      "x": 173.6,
+      "y": 1787.28,
+      "w": 93,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fl-fitness-a",
+      "type": "text",
+      "name": "List item",
+      "x": 322.4,
+      "y": 1787.28,
+      "w": 868,
+      "h": 111.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Yoga & stretching"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 74.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-fitness-b",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:users",
+      "x": 1289.6,
+      "y": 1613.68,
+      "w": 93,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fl-fitness-c",
+      "type": "text",
+      "name": "List item",
+      "x": 1438.4,
+      "y": 1613.68,
+      "w": 868,
+      "h": 111.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Personal coaching"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 74.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-fitness-d",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:zap",
+      "x": 1289.6,
+      "y": 1787.28,
+      "w": 93,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fl-fitness-e",
+      "type": "text",
+      "name": "List item",
+      "x": 1438.4,
+      "y": 1787.28,
+      "w": 868,
+      "h": 111.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cardio zone"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 74.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-fitness-f",
+      "type": "shape",
+      "name": "Contact panel",
+      "shape": "rect",
+      "x": 104.16,
+      "y": 2962.4,
+      "w": 2271.68,
+      "h": 421.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 49.6
+     },
+     {
+      "id": "fl-fitness-g",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:phone",
+      "x": 223.2,
+      "y": 3012,
+      "w": 77.5,
+      "h": 77.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fl-fitness-h",
+      "type": "text",
+      "name": "List item",
+      "x": 347.2,
+      "y": 3012,
+      "w": 1512.8,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+880 1600 000000"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 62,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-fitness-i",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:globe",
+      "x": 223.2,
+      "y": 3139.72,
+      "w": 77.5,
+      "h": 77.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fl-fitness-j",
+      "type": "text",
+      "name": "List item",
+      "x": 347.2,
+      "y": 3139.72,
+      "w": 1512.8,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ironyard.example"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 62,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-fitness-k",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:map-pin",
+      "x": 223.2,
+      "y": 3267.44,
+      "w": 77.5,
+      "h": 77.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fl-fitness-l",
+      "type": "text",
+      "name": "List item",
+      "x": 347.2,
+      "y": 3267.4399999999996,
+      "w": 1512.8,
+      "h": 93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Uttara Sector 7"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 62,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl-fitness-m",
+      "type": "qr",
+      "name": "QR code",
+      "x": 1934.4,
+      "y": 2999.6,
+      "w": 347.2,
+      "h": 347.2,
+      "rot": 0,
+      "opacity": 1,
+      "text": "https://ironyard.example",
+      "fg": "#fafafa",
+      "bg": "transparent",
+      "ecc": "M"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fitness-01": {
+    "id": "fitness-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1071,
+    "url": "/templates/assets/fitness-01.webp",
+    "name": "fitness-01"
+   }
+  },
+  "meta": {
+   "templateId": "fl-fitness",
+   "locale": "en",
+   "tags": [
+    "flyer",
+    "fitness",
+    "gym"
+   ]
+  }
+ }
+}

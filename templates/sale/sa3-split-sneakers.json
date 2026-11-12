@@ -1,0 +1,384 @@
+{
+ "id": "sa3-split-sneakers",
+ "title": {
+  "en": "Sneaker sale post",
+  "bn": "স্নিকার সেলের পোস্ট"
+ },
+ "category": "sale",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "sale",
+  "shoes",
+  "fashion",
+  "discount"
+ ],
+ "locale": "en",
+ "fonts": [
+  "open-sans",
+  "montserrat",
+  "anek-bangla",
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "sa3-split-sneakers",
+  "name": "Sneaker sale post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "sa3-split-sneakers-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#c4401b"
+    },
+    "objects": [
+     {
+      "id": "sa3-split-sneakers-0",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 518.4,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd3c4"
+      }
+     },
+     {
+      "id": "sa3-split-sneakers-1",
+      "type": "image",
+      "name": "Photo: shoes",
+      "asset": "shoes-01",
+      "x": 0,
+      "y": 0,
+      "w": 518.4,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 216,
+       "y": 0,
+       "w": 768,
+       "h": 1600
+      }
+     },
+     {
+      "id": "sa3-split-sneakers-2",
+      "type": "shape",
+      "name": "Photo curve",
+      "shape": "path",
+      "x": 453.6,
+      "y": 0,
+      "w": 75.6,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "d": "M75.60000000000001 0L32.400000000000006 0Q-10.8 540 32.400000000000006 1080L75.60000000000001 1080Z"
+     },
+     {
+      "id": "sa3-split-sneakers-4",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 54,
+      "y": 54,
+      "w": 339.43,
+      "h": 75.54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 37.769999999999996
+     },
+     {
+      "id": "sa3-split-sneakers-3",
+      "type": "text",
+      "name": "Tag",
+      "x": 81.216,
+      "y": 69.12,
+      "w": 285,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weekend deal"
+       }
+      ],
+      "font": "open-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-split-sneakers-5",
+      "type": "text",
+      "name": "Brand",
+      "x": 583.2,
+      "y": 188.12,
+      "w": 432,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stride Shoes"
+       }
+      ],
+      "font": "open-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-split-sneakers-6",
+      "type": "text",
+      "name": "Offer",
+      "x": 583.2,
+      "y": 244.22,
+      "w": 432,
+      "h": 83.61,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "35% OFF"
+       }
+      ],
+      "font": "montserrat",
+      "size": 92.9,
+      "weight": 900,
+      "align": "left",
+      "lineH": 0.9,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-split-sneakers-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 583.2,
+      "y": 349.43,
+      "w": 432,
+      "h": 202.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Everyday sneakers for city feet"
+       }
+      ],
+      "font": "montserrat",
+      "size": 67.4,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-split-sneakers-8",
+      "type": "text",
+      "name": "Price",
+      "x": 583.2,
+      "y": 584.03,
+      "w": 202,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳2,590"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 64.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-split-sneakers-9",
+      "type": "text",
+      "name": "Old price",
+      "x": 807.84,
+      "y": 599.15,
+      "w": 207.36,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳3,990"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 36.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "strike": true
+     },
+     {
+      "id": "sa3-split-sneakers-b",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 583.2,
+      "y": 699.59,
+      "w": 277.32,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 40.5
+     },
+     {
+      "id": "sa3-split-sneakers-a",
+      "type": "text",
+      "name": "Call to action",
+      "x": 612.36,
+      "y": 715.79,
+      "w": 219,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop now"
+       }
+      ],
+      "font": "open-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-split-sneakers-c",
+      "type": "text",
+      "name": "Validity",
+      "x": 583.2,
+      "y": 807.59,
+      "w": 432,
+      "h": 84.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fri–Sun only · Free delivery in Dhaka"
+       }
+      ],
+      "font": "open-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "shoes-01": {
+    "id": "shoes-01",
+    "mime": "image/webp",
+    "w": 1200,
+    "h": 1600,
+    "url": "/templates/assets/shoes-01.webp",
+    "name": "shoes-01"
+   }
+  },
+  "meta": {
+   "templateId": "sa3-split-sneakers",
+   "locale": "en",
+   "tags": [
+    "sale",
+    "shoes",
+    "fashion",
+    "discount"
+   ]
+  }
+ }
+}

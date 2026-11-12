@@ -1,0 +1,365 @@
+{
+ "id": "ig2-fashion-drop",
+ "title": {
+  "en": "Fashion new drop",
+  "bn": "ফ্যাশন নতুন কালেকশন"
+ },
+ "category": "instagram-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "fashion",
+  "clothing",
+  "new"
+ ],
+ "locale": "en",
+ "fonts": [
+  "bebas-neue",
+  "inter",
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ig2-fashion-drop",
+  "name": "Fashion new drop",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "ig2-fashion-drop-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "ig2-fashion-drop-0",
+      "type": "image",
+      "name": "Photo: fashion",
+      "asset": "fashion-03",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 810,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 89,
+       "y": 0,
+       "w": 1423,
+       "h": 1067
+      },
+      "mask": {
+       "d": "M0 0H1V1H0Z"
+      }
+     },
+     {
+      "id": "ig2-fashion-drop-1",
+      "type": "shape",
+      "name": "Band shadow",
+      "shape": "rect",
+      "x": -108,
+      "y": 711.72,
+      "w": 1296,
+      "h": 205.2,
+      "rot": -4,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e4e4e7"
+      }
+     },
+     {
+      "id": "ig2-fashion-drop-2",
+      "type": "shape",
+      "name": "Band",
+      "shape": "rect",
+      "x": -108,
+      "y": 685.8,
+      "w": 1296,
+      "h": 205.2,
+      "rot": -4,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "ig2-fashion-drop-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 744.425,
+      "w": 928.8,
+      "h": 87.95,
+      "rot": -4,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Linen for long summer days"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 95.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig2-fashion-drop-5",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 219.43,
+      "h": 74.03,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 37.015
+     },
+     {
+      "id": "ig2-fashion-drop-4",
+      "type": "text",
+      "name": "Tag",
+      "x": 102.816,
+      "y": 90.72000000000001,
+      "w": 165,
+      "h": 43.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Drop 04"
+       }
+      ],
+      "font": "inter",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig2-fashion-drop-6",
+      "type": "shape",
+      "name": "Price badge",
+      "shape": "path",
+      "x": 766.8,
+      "y": 75.6,
+      "w": 237.6,
+      "h": 237.6,
+      "rot": 8,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e4e4e7"
+      },
+      "d": "M237.6 118.8C237.6 125 225.3 130.6 224.1 137.4C222.9 144.1 232.6 153.6 230.4 159.4C228.3 165.2 214.8 166.3 211.4 172.3C208 178.2 213.8 190.4 209.8 195.2C205.8 199.9 192.8 196.3 187.5 200.7C182.3 205.1 183.6 218.6 178.2 221.7C172.8 224.8 161.8 216.9 155.4 219.3C148.9 221.6 145.5 234.7 139.4 235.8C133.3 236.9 125.7 225.7 118.8 225.7C111.9 225.7 104.3 236.9 98.2 235.8C92.1 234.7 88.7 221.6 82.2 219.3C75.8 216.9 64.8 224.8 59.4 221.7C54 218.6 55.3 205.1 50.1 200.7C44.8 196.3 31.8 199.9 27.8 195.2C23.8 190.4 29.6 178.2 26.2 172.3C22.8 166.3 9.3 165.2 7.2 159.4C5 153.6 14.7 144.1 13.5 137.4C12.3 130.6 0 125 0 118.8C0 112.6 12.3 107 13.5 100.2C14.7 93.5 5 84 7.2 78.2C9.3 72.4 22.8 71.3 26.2 65.3C29.6 59.4 23.8 47.2 27.8 42.4C31.8 37.7 44.8 41.3 50.1 36.9C55.3 32.5 54 19 59.4 15.9C64.8 12.8 75.8 20.7 82.2 18.3C88.7 16 92.1 2.9 98.2 1.8C104.3 0.7 111.9 11.9 118.8 11.9C125.7 11.9 133.3 0.7 139.4 1.8C145.5 2.9 148.9 16 155.4 18.3C161.8 20.7 172.8 12.8 178.2 15.9C183.6 19 182.3 32.5 187.5 36.9C192.8 41.3 205.8 37.7 209.8 42.4C213.8 47.2 208 59.4 211.4 65.3C214.8 71.3 228.3 72.4 230.4 78.2C232.6 84 222.9 93.5 224.1 100.2C225.3 107 237.6 112.6 237.6 118.8Z",
+      "shadow": {
+       "c": "#00000040",
+       "x": 0,
+       "y": 8.64,
+       "blur": 27
+      }
+     },
+     {
+      "id": "ig2-fashion-drop-7",
+      "type": "text",
+      "name": "Price",
+      "x": 790.56,
+      "y": 167.40000000000003,
+      "w": 190.08,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,450"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 54,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig2-fashion-drop-8",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 966.53,
+      "w": 928.8,
+      "h": 118.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Breathable shirts and kurtas in six earthy colours."
+       }
+      ],
+      "font": "inter",
+      "size": 41,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig2-fashion-drop-9",
+      "type": "icon",
+      "name": "Icon Gulshan 1",
+      "icon": "lucide:map-pin",
+      "x": 446.56,
+      "y": 1122.33,
+      "w": 34.78,
+      "h": 34.78,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "ig2-fashion-drop-a",
+      "type": "text",
+      "name": "Detail",
+      "x": 493.43,
+      "y": 1117.83,
+      "w": 140,
+      "h": 43.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gulshan 1"
+       }
+      ],
+      "font": "inter",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig2-fashion-drop-c",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 348.84,
+      "y": 1199.42,
+      "w": 382.32,
+      "h": 79.38,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "radius": 39.69
+     },
+     {
+      "id": "ig2-fashion-drop-b",
+      "type": "text",
+      "name": "Call to action",
+      "x": 378.00000000000006,
+      "y": 1215.62,
+      "w": 324,
+      "h": 46.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop the drop"
+       }
+      ],
+      "font": "inter",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fashion-03": {
+    "id": "fashion-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/fashion-03.webp",
+    "name": "fashion-03"
+   }
+  },
+  "meta": {
+   "templateId": "ig2-fashion-drop",
+   "locale": "en",
+   "tags": [
+    "fashion",
+    "clothing",
+    "new"
+   ]
+  }
+ }
+}

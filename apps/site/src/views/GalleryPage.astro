@@ -1,0 +1,127 @@
+---
+/**
+ * Templates gallery listing: all templates (`cat = ''`) or one category, page `page` (30 per page).
+ * Routes: /templates/, /templates/page/N/, /templates/<cat>/, /templates/<cat>/page/N/ (+ /bn/ mirrors).
+ */
+import SiteLayout from '../layouts/SiteLayout.astro';
+import TemplateCard from '../components/TemplateCard.astro';
+import Pagination from '../components/Pagination.astro';
+import { categoryCopy, makerForCategory } from '../data/categories';
+import { galleryCategories, listingFor } from '../lib/gallery';
+import { pageHref, pageSlice, PER_PAGE } from '../lib/paging';
+import { abs, ogSlug } from '../lib/seo';
+import { editorHref, localePath, num, type Lang } from '../lib/i18n';
+
+interface Props { lang: Lang; cat?: string; page?: number }
+const { lang, cat = '', page = 1 } = Astro.props;
+const L = listingFor(cat);
+if (!L) throw new Error(`gallery: unknown listing "${cat}"`);
+const total = L.items.length;
+const items = pageSlice(L.items, page);
+const from = (page - 1) * PER_PAGE + 1;
+const to = from + items.length - 1;
+const n = (x: number) => num(lang, x);
+const cats = galleryCategories();
+const allTotal = listingFor('')!.items.length;
+const catCopy = L.category ? categoryCopy(L.category.id, lang, L.category.name) : null;
+const maker = L.category ? makerForCategory(L.category.id) : undefined;
+const titleOf = (m: (typeof items)[number]) => (lang === 'bn' && m.title.bn) || m.title.en;
+
+/** Trim to `max` chars at a sentence or word boundary. */
+function fit(s: string, max = 160): string {
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max);
+  const dot = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('। '));
+  if (dot > max * 0.5) return cut.slice(0, dot + 1);
+  return `${cut.slice(0, cut.lastIndexOf(' '))}…`;
+}
+
+const en = lang === 'en';
+const sample = items.slice(0, 2).map(titleOf).join(en ? ', ' : ', ');
+let title: string, description: string, h1: string, lead: string;
+if (!L.category) {
+  if (page === 1) {
+    title = en ? 'Free Design Templates — Posts, Posters, Cards | ShobFree Art' : 'ফ্রি ডিজাইন টেমপ্লেট — পোস্ট, পোস্টার, কার্ড | ShobFree Art';
+    description = en
+      ? 'Original, editable templates for social posts, posters, invitations, CVs, certificates and Bangla occasions. Free to use, no sign-up, no watermark.'
+      : 'সোশ্যাল পোস্ট, পোস্টার, দাওয়াত কার্ড, সিভি, সার্টিফিকেট আর বাংলা উৎসবের মৌলিক, এডিটযোগ্য টেমপ্লেট। ব্যবহার ফ্রি, সাইন-আপ ও ওয়াটারমার্ক নেই।';
+    h1 = en ? 'Free, editable design templates' : 'ফ্রি, এডিটযোগ্য ডিজাইন টেমপ্লেট';
+    lead = en
+      ? `${n(total)} original templates in English and Bangla. Click any design and it opens in the editor, ready to change.`
+      : `বাংলা ও ইংরেজিতে ${n(total)}টি মৌলিক টেমপ্লেট। যেকোনো ডিজাইনে ক্লিক করুন, এডিটরে খুলে যাবে — বদলানোর জন্য প্রস্তুত।`;
+  } else {
+    title = en ? `Free templates — page ${page} | ShobFree Art` : `ফ্রি টেমপ্লেট — পেজ ${n(page)} | ShobFree Art`;
+    description = fit(en
+      ? `Page ${page} of ${L.pages}: free editable templates ${from}–${to} of ${total}, including ${sample}. No sign-up, no watermark.`
+      : `পেজ ${n(page)} / ${n(L.pages)}: ${n(total)}টির মধ্যে ${n(from)}–${n(to)} নম্বর ফ্রি টেমপ্লেট, যেমন ${sample}। সাইন-আপ ও ওয়াটারমার্ক নেই।`);
+    h1 = en ? `Free design templates — page ${page}` : `ফ্রি ডিজাইন টেমপ্লেট — পেজ ${n(page)}`;
+    lead = en ? `Templates ${from}–${to} of ${total}. Click any design to open it in the editor.` : `${n(total)}টির মধ্যে ${n(from)}–${n(to)} নম্বর টেমপ্লেট। যেকোনো ডিজাইনে ক্লিক করলে এডিটরে খুলবে।`;
+  }
+} else {
+  const h = catCopy!.h;
+  const label = en ? h.charAt(0).toLowerCase() + h.slice(1) : h;
+  title = page === 1 ? (en ? `Free ${label} | ShobFree Art` : `ফ্রি ${h} | ShobFree Art`) : (en ? `Free ${label} — page ${page} | ShobFree Art` : `ফ্রি ${h} — পেজ ${n(page)} | ShobFree Art`);
+  description = page === 1
+    ? fit(`${catCopy!.intro} ${en ? 'Free, no sign-up.' : 'ফ্রি, সাইন-আপ নেই।'}`)
+    : fit(en ? `Page ${page} of ${L.pages} of our free ${label}: ${from}–${to} of ${total}, including ${sample}.` : `ফ্রি ${h}, পেজ ${n(page)} / ${n(L.pages)}: ${n(total)}টির মধ্যে ${n(from)}–${n(to)}, যেমন ${sample}।`);
+  h1 = page === 1 ? (en ? `Free ${label}` : `ফ্রি ${h}`) : (en ? `Free ${label} — page ${page}` : `ফ্রি ${h} — পেজ ${n(page)}`);
+  lead = catCopy!.intro;
+}
+
+const crumbs = [{ name: en ? 'Templates' : 'টেমপ্লেট', path: localePath(lang, '/templates/') }];
+if (L.category) crumbs.push({ name: L.category.name[lang], path: localePath(lang, L.base) });
+const selfPath = localePath(lang, pageHref(L.base, page));
+const prev = page > 1 ? abs(localePath(lang, pageHref(L.base, page - 1))) : null;
+const next = page < L.pages ? abs(localePath(lang, pageHref(L.base, page + 1))) : null;
+// Pages 2+ share the OG card of page 1 of the same listing.
+const ogImage = `/og/${ogSlug(localePath(lang, L.base))}.png`;
+const collection = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: h1,
+  description,
+  url: abs(selfPath),
+  inLanguage: lang,
+  isPartOf: { '@type': 'WebSite', name: 'ShobFree Art', url: abs(localePath(lang, '/')) },
+};
+const t = en
+  ? { all: 'All', chips: 'Template categories', blank: 'Start blank at this size', guide: 'Size guide & tips', count: (x: number) => `${x}`, results: (a: number, b: number, c: number) => `Showing ${a}–${b} of ${c}`, orig: 'Every template layout here is our own original work — not copied or traced from any other service. Photos in templates are CC0 or public domain (see licences). Bangla templates use fonts checked for correct conjuncts.', tag: 'Templates' }
+  : { all: 'সব', chips: 'টেমপ্লেটের ক্যাটাগরি', blank: 'এই মাপে খালি পেজে শুরু', guide: 'মাপ ও পরামর্শ', count: (x: number) => num('bn', x), results: (a: number, b: number, c: number) => `${num('bn', c)}টির মধ্যে ${num('bn', a)}–${num('bn', b)}`, orig: 'এখানকার প্রতিটা টেমপ্লেটের লেআউট আমাদের নিজেদের মৌলিক কাজ — অন্য কোনো সেবা থেকে নকল বা ট্রেস করা নয়। টেমপ্লেটের ছবিগুলো CC0 বা পাবলিক ডোমেইন (লাইসেন্স পেজ দেখুন)। বাংলা টেমপ্লেটে যুক্তাক্ষর যাচাই করা ফন্ট ব্যবহার হয়।', tag: 'টেমপ্লেট' };
+---
+<SiteLayout lang={lang} title={title} description={description} crumbs={crumbs} jsonld={[collection]} ogImage={ogImage}>
+  <Fragment slot="head">
+    {prev && <link rel="prev" href={prev} />}
+    {next && <link rel="next" href={next} />}
+  </Fragment>
+  <section class="ghero">
+    <div class="wrap">
+      <p class="eyebrow">{t.tag} · {L.category ? `${n(total)}` : n(allTotal)}</p>
+      <h1>{h1}</h1>
+      <p class="lead">{lead}</p>
+      {L.category && (
+        <p class="ghero__links">
+          <a class="btn btn-ghost" href={editorHref(lang, { size: L.category.presetId, cat: L.category.id })}>{t.blank}</a>
+          {maker && <a class="ghero__guide" href={localePath(lang, `/${maker.slug}/`)}>{t.guide} →</a>}
+        </p>
+      )}
+    </div>
+  </section>
+
+  <nav class="chips wrap" aria-label={t.chips}>
+    <ul>
+      <li><a href={localePath(lang, '/templates/')} aria-current={!L.category ? 'page' : undefined}>{t.all} <span>{t.count(allTotal)}</span></a></li>
+      {cats.map((c) => (
+        <li><a href={localePath(lang, `/templates/${c.id}/`)} aria-current={c.id === cat ? 'page' : undefined}>{c.name[lang]} <span>{t.count(c.count)}</span></a></li>
+      ))}
+    </ul>
+  </nav>
+
+  <section class="gallery wrap" aria-label={t.results(from, to, total)}>
+    <p class="gallery__count">{t.results(from, to, total)}</p>
+    <div class="tgrid">
+      {items.map((m, i) => <TemplateCard lang={lang} t={m} eager={i < 6} />)}
+    </div>
+    <Pagination lang={lang} base={L.base} page={page} pages={L.pages} />
+    {!L.category && page === 1 && <p class="gallery__note">{t.orig} <a href={localePath(lang, '/licenses/')}>{en ? 'Licences & credits' : 'লাইসেন্স ও কৃতজ্ঞতা'}</a></p>}
+  </section>
+</SiteLayout>

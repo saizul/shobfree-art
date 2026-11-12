@@ -1,0 +1,258 @@
+{
+ "id": "md3-arch-mom",
+ "title": {
+  "en": "Mother's Day photo arch",
+  "bn": "খিলান ছবিতে মা দিবস"
+ },
+ "category": "mothers-day",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "mothers day",
+  "photo",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond",
+  "great-vibes"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "md3-arch-mom",
+  "name": "Mother's Day photo arch",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "md3-arch-mom-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fffdf7"
+    },
+    "objects": [
+     {
+      "id": "md3-arch-mom-0",
+      "type": "shape",
+      "name": "Panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 0.6,
+      "fill": {
+       "t": "solid",
+       "c": "#f8f1e2"
+      }
+     },
+     {
+      "id": "md3-arch-mom-1",
+      "type": "shape",
+      "name": "Arch outline",
+      "shape": "path",
+      "x": 496.8,
+      "y": 64.8,
+      "w": 518.4,
+      "h": 950.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M0 950.4000000000001V259.2A259.2 259.2 0 0 1 518.4 259.2V950.4000000000001Z",
+      "stroke": {
+       "c": "#8a6a32",
+       "w": 4.32
+      }
+     },
+     {
+      "id": "md3-arch-mom-2",
+      "type": "image",
+      "name": "Photo: flowers",
+      "asset": "flowers-02",
+      "x": 518.4,
+      "y": 86.4,
+      "w": 475.2,
+      "h": 907.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 181,
+       "y": 0,
+       "w": 838,
+       "h": 1600
+      },
+      "mask": {
+       "d": "M0 1V.42C0 .19 .22 0 .5 0C.78 0 1 .19 1 .42V1Z"
+      }
+     },
+     {
+      "id": "md3-arch-mom-3",
+      "type": "shape",
+      "name": "Sprig",
+      "shape": "path",
+      "x": 86.4,
+      "y": 777.6,
+      "w": 108,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      },
+      "d": "M0 104.8Q54 64.8 108 104.8L108 111.2Q54 71.3 0 111.2ZM11.8 93.4Q64.5 85.2 95.4 128.8Q42.7 137 11.8 93.4ZM28.7 76Q8.7 26.5 44.1 -13.4Q64.1 36.1 28.7 76ZM45.6 66.1Q98.3 57.9 129.1 101.4Q76.4 109.6 45.6 66.1ZM62.4 66.1Q42.5 16.6 77.9 -23.3Q97.8 26.2 62.4 66.1ZM79.3 76Q132 67.8 162.9 111.3Q110.2 119.5 79.3 76ZM96.2 93.4Q76.2 44 111.6 4Q131.6 53.5 96.2 93.4Z"
+     },
+     {
+      "id": "md3-arch-mom-8",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 111.38,
+      "w": 345.6,
+      "h": 43.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mother's Day"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 30.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "md3-arch-mom-9",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 174.8,
+      "w": 345.6,
+      "h": 370.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Home is wherever you are"
+       }
+      ],
+      "font": "great-vibes",
+      "size": 112.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "md3-arch-mom-a",
+      "type": "text",
+      "name": "Headline 2",
+      "x": 86.4,
+      "y": 571.46,
+      "w": 345.6,
+      "h": 99.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Happy Mother’s Day, Ammu"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 47.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "md3-arch-mom-b",
+      "type": "text",
+      "name": "Subheading",
+      "x": 86.4,
+      "y": 701.66,
+      "w": 345.6,
+      "h": 50.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "With love from all of us."
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 36.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "flowers-02": {
+    "id": "flowers-02",
+    "mime": "image/webp",
+    "w": 1200,
+    "h": 1600,
+    "url": "/templates/assets/flowers-02.webp",
+    "name": "flowers-02"
+   }
+  },
+  "meta": {
+   "templateId": "md3-arch-mom",
+   "locale": "en",
+   "tags": [
+    "mothers day",
+    "photo",
+    "english"
+   ]
+  }
+ }
+}

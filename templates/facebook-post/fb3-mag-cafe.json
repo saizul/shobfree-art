@@ -1,0 +1,306 @@
+{
+ "id": "fb3-mag-cafe",
+ "title": {
+  "en": "Cafe magazine-style post",
+  "bn": "ক্যাফের ম্যাগাজিন স্টাইল পোস্ট"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "cafe",
+  "coffee",
+  "magazine",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-serif-display",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb3-mag-cafe",
+  "name": "Cafe magazine-style post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "fb3-mag-cafe-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f7f3ec"
+    },
+    "objects": [
+     {
+      "id": "fb3-mag-cafe-0",
+      "type": "image",
+      "name": "Photo: coffee",
+      "asset": "coffee-07",
+      "x": 0,
+      "y": 162,
+      "w": 1080,
+      "h": 918,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 271,
+       "y": 0,
+       "w": 1059,
+       "h": 900
+      }
+     },
+     {
+      "id": "fb3-mag-cafe-1",
+      "type": "shape",
+      "name": "Masthead band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f7f3ec"
+      }
+     },
+     {
+      "id": "fb3-mag-cafe-2",
+      "type": "text",
+      "name": "Masthead",
+      "x": 64.8,
+      "y": 36.2,
+      "w": 626.4,
+      "h": 89.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Brew Notes"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 89.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-mag-cafe-3",
+      "type": "text",
+      "name": "Issue",
+      "x": 712.8,
+      "y": 38.85,
+      "w": 302.4,
+      "h": 84.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Issue 12 · Winter"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-mag-cafe-4",
+      "type": "shape",
+      "name": "Masthead rule",
+      "shape": "rect",
+      "x": 0,
+      "y": 155.52,
+      "w": 1080,
+      "h": 6.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "fb3-mag-cafe-5",
+      "type": "shape",
+      "name": "Headline card",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 543.54,
+      "w": 950.4,
+      "h": 471.66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 21.6,
+      "shadow": {
+       "c": "#00000040",
+       "x": 0,
+       "y": 10.8,
+       "blur": 43.2
+      }
+     },
+     {
+      "id": "fb3-mag-cafe-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 118.8,
+      "y": 597.54,
+      "w": 842.4,
+      "h": 163.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Slow mornings, "
+       },
+       {
+        "text": "strong coffee",
+        "fill": "#b8410c"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 77.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-mag-cafe-7",
+      "type": "text",
+      "name": "Subheading",
+      "x": 118.8,
+      "y": 782.52,
+      "w": 842.4,
+      "h": 106.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Our new single-origin from the hills of Bandarban is on the bar from Saturday."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 35.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-mag-cafe-8",
+      "type": "icon",
+      "name": "Icon brewnotes.ex",
+      "icon": "lucide:globe",
+      "x": 118.8,
+      "y": 922.5,
+      "w": 33.61,
+      "h": 33.61,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "fb3-mag-cafe-9",
+      "type": "text",
+      "name": "Detail",
+      "x": 164.1,
+      "y": 917.4,
+      "w": 264,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "brewnotes.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 29.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "coffee-07": {
+    "id": "coffee-07",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 900,
+    "url": "/templates/assets/coffee-07.webp",
+    "name": "coffee-07"
+   }
+  },
+  "meta": {
+   "templateId": "fb3-mag-cafe",
+   "locale": "en",
+   "tags": [
+    "cafe",
+    "coffee",
+    "magazine",
+    "english"
+   ]
+  }
+ }
+}

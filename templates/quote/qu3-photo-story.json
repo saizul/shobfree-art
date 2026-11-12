@@ -1,0 +1,226 @@
+{
+ "id": "qu3-photo-story",
+ "title": {
+  "en": "Coffee quote story",
+  "bn": "কফি উক্তির স্টোরি"
+ },
+ "category": "quote",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "quote",
+  "coffee",
+  "story",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-serif-display",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "qu3-photo-story",
+  "name": "Coffee quote story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "qu3-photo-story-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#a34a22"
+    },
+    "objects": [
+     {
+      "id": "qu3-photo-story-0",
+      "type": "image",
+      "name": "Photo: coffee",
+      "asset": "coffee-06",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 883.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 148,
+       "y": 0,
+       "w": 1305,
+       "h": 1067
+      }
+     },
+     {
+      "id": "qu3-photo-story-1",
+      "type": "shape",
+      "name": "Quote disc ring",
+      "shape": "ellipse",
+      "x": 442.8,
+      "y": 786,
+      "w": 194.4,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "qu3-photo-story-2",
+      "type": "shape",
+      "name": "Quote disc",
+      "shape": "ellipse",
+      "x": 459,
+      "y": 802.2,
+      "w": 162,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "qu3-photo-story-3",
+      "type": "shape",
+      "name": "Quote marks",
+      "shape": "path",
+      "x": 496.8,
+      "y": 845.4,
+      "w": 86.4,
+      "h": 75.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "d": "M0 58.9a16.7 16.7 0 1 0 33.4 0a16.7 16.7 0 1 0 -33.4 0ZM0 58.9C0 26.5 11.9 4.5 35.8 0L36.6 9.1C19.9 15.1 13.9 30.2 16.7 55.6ZM46.7 58.9a16.7 16.7 0 1 0 33.4 0a16.7 16.7 0 1 0 -33.4 0ZM46.7 58.9C46.7 26.5 58.6 4.5 82.4 0L83.2 9.1C66.5 15.1 60.6 30.2 63.3 55.6Z"
+     },
+     {
+      "id": "qu3-photo-story-4",
+      "type": "text",
+      "name": "Quote",
+      "x": 86.4,
+      "y": 1150.21,
+      "w": 907.2,
+      "h": 428.82,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Good ideas arrive somewhere between the first and second cup."
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 102.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "qu3-photo-story-5",
+      "type": "text",
+      "name": "Author",
+      "x": 86.4,
+      "y": 1616.84,
+      "w": 907.2,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "— Corner Cup"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "qu3-photo-story-6",
+      "type": "text",
+      "name": "Handle",
+      "x": 86.4,
+      "y": 1839,
+      "w": 907.2,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@cornercup"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 24.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "coffee-06": {
+    "id": "coffee-06",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/coffee-06.webp",
+    "name": "coffee-06"
+   }
+  },
+  "meta": {
+   "templateId": "qu3-photo-story",
+   "locale": "en",
+   "tags": [
+    "quote",
+    "coffee",
+    "story",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,472 @@
+{
+ "id": "fc3-event-run",
+ "title": {
+  "en": "Fun run event cover",
+  "bn": "দৌড় ইভেন্ট কভার"
+ },
+ "category": "facebook-cover",
+ "size": {
+  "w": 1920,
+  "h": 1005,
+  "presetId": "fb-event"
+ },
+ "tags": [
+  "event cover",
+  "running",
+  "fitness",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "source-sans-3",
+  "oswald"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fc3-event-run",
+  "name": "Fun run event cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1005,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-event"
+  },
+  "pages": [
+   {
+    "id": "fc3-event-run-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#18181b"
+    },
+    "objects": [
+     {
+      "id": "fc3-event-run-0",
+      "type": "image",
+      "name": "Photo: fitness",
+      "asset": "fitness-01",
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 1005,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 288,
+       "y": 0,
+       "w": 1023,
+       "h": 1071
+      }
+     },
+     {
+      "id": "fc3-event-run-1",
+      "type": "shape",
+      "name": "Photo fade",
+      "shape": "rect",
+      "x": 759,
+      "y": 0,
+      "w": 202,
+      "h": 1005,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#18181b00"
+        },
+        {
+         "o": 1,
+         "c": "#18181b"
+        }
+       ]
+      }
+     },
+     {
+      "id": "fc3-event-run-2",
+      "type": "shape",
+      "name": "Date tile",
+      "shape": "rect",
+      "x": 859.5,
+      "y": 70.35,
+      "w": 201,
+      "h": 225.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 16.080000000000002,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 8.040000000000001,
+       "blur": 25.125
+      }
+     },
+     {
+      "id": "fc3-event-run-3",
+      "type": "shape",
+      "name": "Date band",
+      "shape": "rect",
+      "x": 859.5,
+      "y": 70.35,
+      "w": 201,
+      "h": 60.3,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 16.080000000000002
+     },
+     {
+      "id": "fc3-event-run-4",
+      "type": "shape",
+      "name": "Date band base",
+      "shape": "rect",
+      "x": 859.5,
+      "y": 106.53,
+      "w": 201,
+      "h": 24.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fc3-event-run-5",
+      "type": "text",
+      "name": "Month",
+      "x": 875.58,
+      "y": 81.525,
+      "w": 168.84,
+      "h": 37.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "JAN"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 25.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-run-6",
+      "type": "text",
+      "name": "Day",
+      "x": 871.56,
+      "y": 139.17500000000004,
+      "w": 176.88,
+      "h": 110.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "17"
+       }
+      ],
+      "font": "oswald",
+      "size": 110.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-run-7",
+      "type": "text",
+      "name": "Weekday",
+      "x": 875.58,
+      "y": 253.79500000000004,
+      "w": 168.84,
+      "h": 33.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturday"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 22.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-run-8",
+      "type": "text",
+      "name": "Kicker",
+      "x": 1120.8,
+      "y": 194.92,
+      "w": 728.85,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5K & 10K"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-run-9",
+      "type": "text",
+      "name": "Headline",
+      "x": 1120.8,
+      "y": 260.32,
+      "w": 728.85,
+      "h": 225.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dawn Run by the Lake"
+       }
+      ],
+      "font": "oswald",
+      "size": 110.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-run-a",
+      "type": "text",
+      "name": "Subheading",
+      "x": 1120.8,
+      "y": 512.07,
+      "w": 728.85,
+      "h": 54.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Medals for every finisher. Kids 2K at 7 AM."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 36.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-run-b",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:clock",
+      "x": 1120.8,
+      "y": 596.52,
+      "w": 37.08,
+      "h": 37.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fc3-event-run-c",
+      "type": "text",
+      "name": "List item",
+      "x": 1180.14,
+      "y": 596.52,
+      "w": 669.51,
+      "h": 44.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6:30 AM start"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 29.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-run-d",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:map-pin",
+      "x": 1120.8,
+      "y": 655.9,
+      "w": 37.08,
+      "h": 37.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "fc3-event-run-e",
+      "type": "text",
+      "name": "List item",
+      "x": 1180.14,
+      "y": 655.91,
+      "w": 669.51,
+      "h": 44.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hatirjheel East Gate"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 29.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-run-g",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 1120.8,
+      "y": 734.63,
+      "w": 400.27,
+      "h": 75.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "radius": 37.724999999999994
+     },
+     {
+      "id": "fc3-event-run-f",
+      "type": "text",
+      "name": "Call to action",
+      "x": 1147.935,
+      "y": 749.7,
+      "w": 346,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Register by 10 Jan"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fitness-01": {
+    "id": "fitness-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1071,
+    "url": "/templates/assets/fitness-01.webp",
+    "name": "fitness-01"
+   }
+  },
+  "meta": {
+   "templateId": "fc3-event-run",
+   "locale": "en",
+   "tags": [
+    "event cover",
+    "running",
+    "fitness",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,361 @@
+{
+ "id": "cp3-photo-pizza",
+ "title": {
+  "en": "Pizza delivery coupon",
+  "bn": "পিৎজা ডেলিভারি কুপন"
+ },
+ "category": "coupon",
+ "size": {
+  "w": 2598,
+  "h": 1299,
+  "presetId": "envelope-dl"
+ },
+ "tags": [
+  "coupon",
+  "food",
+  "pizza",
+  "delivery"
+ ],
+ "locale": "en",
+ "fonts": [
+  "work-sans",
+  "alfa-slab-one",
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "cp3-photo-pizza",
+  "name": "Pizza delivery coupon",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2598,
+   "h": 1299,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "envelope-dl"
+  },
+  "pages": [
+   {
+    "id": "cp3-photo-pizza-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fff1ec"
+    },
+    "objects": [
+     {
+      "id": "cp3-photo-pizza-0",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1091.16,
+      "h": 1299,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd3c4"
+      }
+     },
+     {
+      "id": "cp3-photo-pizza-1",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-03",
+      "x": 0,
+      "y": 0,
+      "w": 1091.16,
+      "h": 1299,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 102,
+       "y": 0,
+       "w": 1075,
+       "h": 1280
+      }
+     },
+     {
+      "id": "cp3-photo-pizza-2",
+      "type": "shape",
+      "name": "Wave edge",
+      "shape": "path",
+      "x": 1039.2,
+      "y": 0,
+      "w": 103.92,
+      "h": 1299,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff1ec"
+      },
+      "d": "M103.92 0L52.0 0.0L63.8 32.5L73.0 65.0L77.6 97.4L76.7 129.9L70.3 162.4L60.0 194.8L47.9 227.3L36.7 259.8L28.8 292.3L26.0 324.8L28.8 357.2L36.7 389.7L47.9 422.2L60.0 454.6L70.3 487.1L76.7 519.6L77.6 552.1L73.0 584.6L63.8 617.0L52.0 649.5L40.2 682.0L30.9 714.5L26.3 746.9L27.3 779.4L33.6 811.9L43.9 844.4L56.0 876.8L67.2 909.3L75.1 941.8L77.9 974.3L75.1 1006.7L67.2 1039.2L56.0 1071.7L43.9 1104.1L33.6 1136.6L27.3 1169.1L26.3 1201.6L30.9 1234.0L40.2 1266.5L52.0 1299.0L103.92 1299Z"
+     },
+     {
+      "id": "cp3-photo-pizza-4",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 64.95,
+      "y": 64.95,
+      "w": 366.47,
+      "h": 90.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "radius": 45.486000000000004
+     },
+     {
+      "id": "cp3-photo-pizza-3",
+      "type": "text",
+      "name": "Tag",
+      "x": 97.6848,
+      "y": 83.136,
+      "w": 301,
+      "h": 54.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Online only"
+       }
+      ],
+      "font": "work-sans",
+      "size": 36.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-photo-pizza-5",
+      "type": "text",
+      "name": "Brand",
+      "x": 1195.08,
+      "y": 355.98,
+      "w": 1311.99,
+      "h": 58.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pizza Yard"
+       }
+      ],
+      "font": "work-sans",
+      "size": 39,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-photo-pizza-6",
+      "type": "text",
+      "name": "Offer",
+      "x": 1195.08,
+      "y": 433.97,
+      "w": 1311.99,
+      "h": 209.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "30% OFF"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 220.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-photo-pizza-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 1195.08,
+      "y": 663.21,
+      "w": 1311.99,
+      "h": 68.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Your first order on our app"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 65,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-photo-pizza-9",
+      "type": "shape",
+      "name": "Code box",
+      "shape": "rect",
+      "x": 1195.08,
+      "y": 776.93,
+      "w": 656,
+      "h": 80.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 12.99,
+      "stroke": {
+       "c": "#3b0d0c",
+       "w": 3.897,
+       "dash": [
+        15.588,
+        10.392000000000001
+       ]
+      }
+     },
+     {
+      "id": "cp3-photo-pizza-8",
+      "type": "text",
+      "name": "Code",
+      "x": 1221.06,
+      "y": 792.52,
+      "w": 604.04,
+      "h": 49.14,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "YARD30"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 46.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0.08,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-photo-pizza-a",
+      "type": "text",
+      "name": "Validity",
+      "x": 1903.55,
+      "y": 787.32,
+      "w": 603.52,
+      "h": 50.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ends 15 Jan 2027"
+       }
+      ],
+      "font": "work-sans",
+      "size": 33.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-photo-pizza-b",
+      "type": "text",
+      "name": "Terms",
+      "x": 1195.08,
+      "y": 896.22,
+      "w": 1311.99,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Minimum order ৳800. Delivery within 5 km."
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-03": {
+    "id": "food-03",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1280,
+    "url": "/templates/assets/food-03.webp",
+    "name": "food-03"
+   }
+  },
+  "meta": {
+   "templateId": "cp3-photo-pizza",
+   "locale": "en",
+   "tags": [
+    "coupon",
+    "food",
+    "pizza",
+    "delivery"
+   ]
+  }
+ }
+}

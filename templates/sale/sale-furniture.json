@@ -1,0 +1,266 @@
+{
+ "id": "sale-furniture",
+ "title": {
+  "en": "Furniture sale",
+  "bn": "ফার্নিচার সেল"
+ },
+ "category": "sale",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "fb-portrait"
+ },
+ "tags": [
+  "sale",
+  "furniture",
+  "home"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "sale-furniture",
+  "name": "Furniture sale",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-portrait"
+  },
+  "pages": [
+   {
+    "id": "sale-furniture-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f4e9dc"
+    },
+    "objects": [
+     {
+      "id": "sale-furniture-0",
+      "type": "shape",
+      "name": "Colour block",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 453.6,
+      "h": 1350,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "sale-furniture-1",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-08",
+      "x": 64.8,
+      "y": 103.68,
+      "w": 496.8,
+      "h": 1142.64,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 238,
+       "y": 0,
+       "w": 696,
+       "h": 1600
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "sale-furniture-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 572.4,
+      "y": 351.63,
+      "w": 455.76,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "End of season"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-furniture-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 572.4,
+      "y": 415.38,
+      "w": 455.76,
+      "h": 167.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Solid wood, softer prices"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-furniture-4",
+      "type": "text",
+      "name": "Subheading",
+      "x": 572.4,
+      "y": 615.57,
+      "w": 455.76,
+      "h": 180,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Chairs, side tables and bookshelves made in Bangladesh."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 40,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-furniture-5",
+      "type": "text",
+      "name": "Price",
+      "x": 572.4,
+      "y": 827.97,
+      "w": 455.76,
+      "h": 62.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "30% off"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 59.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-furniture-7",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 572.4,
+      "y": 928.14,
+      "w": 417.54,
+      "h": 70.23,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "radius": 35.115
+     },
+     {
+      "id": "sale-furniture-6",
+      "type": "text",
+      "name": "Call to action",
+      "x": 597.672,
+      "y": 942.18,
+      "w": 367,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "See the collection"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "interior-08": {
+    "id": "interior-08",
+    "mime": "image/webp",
+    "w": 1172,
+    "h": 1600,
+    "url": "/templates/assets/interior-08.webp",
+    "name": "interior-08"
+   }
+  },
+  "meta": {
+   "templateId": "sale-furniture",
+   "locale": "en",
+   "tags": [
+    "sale",
+    "furniture",
+    "home"
+   ]
+  }
+ }
+}

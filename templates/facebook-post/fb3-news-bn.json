@@ -1,0 +1,356 @@
+{
+ "id": "fb3-news-bn",
+ "title": {
+  "en": "News card post",
+  "bn": "সংবাদ কার্ড পোস্ট"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "news",
+  "media",
+  "card",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "noto-serif-bengali",
+  "hind-siliguri",
+  "source-sans-3"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb3-news-bn",
+  "name": "News card post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "fb3-news-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#8f2222"
+    },
+    "objects": [
+     {
+      "id": "fb3-news-bn-0",
+      "type": "shape",
+      "name": "Brand bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      }
+     },
+     {
+      "id": "fb3-news-bn-1",
+      "type": "text",
+      "name": "Outlet",
+      "x": 64.8,
+      "y": 30.51,
+      "w": 648,
+      "h": 46.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নগর বার্তা"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 36.7,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8f2222"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-news-bn-2",
+      "type": "text",
+      "name": "Date",
+      "x": 540,
+      "y": 33.75,
+      "w": 475.2,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "১২ নভেম্বর ২০২৬"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 27,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8f2222"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-news-bn-3",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-09",
+      "x": 0,
+      "y": 108,
+      "w": 1080,
+      "h": 475.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 181,
+       "w": 1600,
+       "h": 704
+      }
+     },
+     {
+      "id": "fb3-news-bn-4",
+      "type": "shape",
+      "name": "Accent rule",
+      "shape": "rect",
+      "x": 0,
+      "y": 583.2,
+      "w": 1080,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "fb3-news-bn-6",
+      "type": "shape",
+      "name": "Label shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 548.64,
+      "w": 139.43,
+      "h": 75.54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "radius": 6.48
+     },
+     {
+      "id": "fb3-news-bn-5",
+      "type": "text",
+      "name": "Label",
+      "x": 92.016,
+      "y": 563.7600000000001,
+      "w": 85,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সর্বশেষ"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-news-bn-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 668.35,
+      "w": 950.4,
+      "h": 176.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শহরের ১২টি পার্কে বসছে বিনামূল্যে ওয়াই-ফাই"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 69.1,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-news-bn-8",
+      "type": "text",
+      "name": "Summary",
+      "x": 64.8,
+      "y": 869.01,
+      "w": 950.4,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আগামী মাস থেকে সকাল ৬টা থেকে রাত ১০টা পর্যন্ত এই সেবা পাওয়া যাবে।"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 33.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-news-bn-9",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "line",
+      "x": 64.8,
+      "y": 965.3,
+      "w": 950.4,
+      "h": 2.59,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9b2c2c"
+      },
+      "stroke": {
+       "c": "#9b2c2c",
+       "w": 1.296,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "fb3-news-bn-a",
+      "type": "text",
+      "name": "Source",
+      "x": 64.8,
+      "y": 982.8,
+      "w": 648,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "nagarbarta.example"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-news-bn-b",
+      "type": "text",
+      "name": "Note",
+      "x": 540,
+      "y": 982.8,
+      "w": 475.2,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বিস্তারিত কমেন্টে"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 25.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-09": {
+    "id": "city-09",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1065,
+    "url": "/templates/assets/city-09.webp",
+    "name": "city-09"
+   }
+  },
+  "meta": {
+   "templateId": "fb3-news-bn",
+   "locale": "bn",
+   "tags": [
+    "news",
+    "media",
+    "card",
+    "bangla"
+   ]
+  }
+ }
+}

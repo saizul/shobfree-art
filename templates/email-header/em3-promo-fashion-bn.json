@@ -1,0 +1,295 @@
+{
+ "id": "em3-promo-fashion-bn",
+ "title": {
+  "en": "Fashion sale email header",
+  "bn": "ফ্যাশন সেলের ইমেইল হেডার"
+ },
+ "category": "email-header",
+ "size": {
+  "w": 1200,
+  "h": 400,
+  "presetId": "email-header"
+ },
+ "tags": [
+  "email header",
+  "sale",
+  "fashion",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "anek-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "em3-promo-fashion-bn",
+  "name": "Fashion sale email header",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 400,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "email-header"
+  },
+  "pages": [
+   {
+    "id": "em3-promo-fashion-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#7f1d1d"
+      },
+      {
+       "o": 1,
+       "c": "#991b1b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "em3-promo-fashion-bn-0",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 696,
+      "y": 0,
+      "w": 504,
+      "h": 400,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9b2c2c"
+      },
+      "mask": {
+       "d": "M.18 0H1V1H0Z"
+      }
+     },
+     {
+      "id": "em3-promo-fashion-bn-1",
+      "type": "image",
+      "name": "Photo: fashion",
+      "asset": "fashion-01",
+      "x": 696,
+      "y": 0,
+      "w": 504,
+      "h": 400,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 18,
+       "w": 1280,
+       "h": 1016
+      },
+      "mask": {
+       "d": "M.18 0H1V1H0Z"
+      }
+     },
+     {
+      "id": "em3-promo-fashion-bn-2",
+      "type": "shape",
+      "name": "Slant stripe",
+      "shape": "path",
+      "x": 680,
+      "y": 0,
+      "w": 106.72,
+      "h": 400,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M90.72 0L106.72 0L16 400L0 400Z"
+     },
+     {
+      "id": "em3-promo-fashion-bn-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 48,
+      "y": 102.28,
+      "w": 600,
+      "h": 23.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "রঙবেরঙ ফ্যাশন"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 16,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "em3-promo-fashion-bn-4",
+      "type": "text",
+      "name": "Offer",
+      "x": 48,
+      "y": 129.48,
+      "w": 624,
+      "h": 76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৪০% ছাড়"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 80,
+      "weight": 800,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "em3-promo-fashion-bn-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 48,
+      "y": 209.48,
+      "w": 600,
+      "h": 33.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শীতের নতুন কালেকশনে"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 28,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "em3-promo-fashion-bn-7",
+      "type": "shape",
+      "name": "Code shape",
+      "shape": "rect",
+      "x": 48,
+      "y": 258.52,
+      "w": 147.8,
+      "h": 39.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "radius": 19.6
+     },
+     {
+      "id": "em3-promo-fashion-bn-6",
+      "type": "text",
+      "name": "Code",
+      "x": 62.4,
+      "y": 266.52,
+      "w": 119,
+      "h": 23.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "কোড: WINTER40"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 16,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "em3-promo-fashion-bn-8",
+      "type": "text",
+      "name": "Validity",
+      "x": 312,
+      "y": 266.52,
+      "w": 360,
+      "h": 20.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শুধু এই সপ্তাহে"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 14.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fashion-01": {
+    "id": "fashion-01",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1051,
+    "url": "/templates/assets/fashion-01.webp",
+    "name": "fashion-01"
+   }
+  },
+  "meta": {
+   "templateId": "em3-promo-fashion-bn",
+   "locale": "bn",
+   "tags": [
+    "email header",
+    "sale",
+    "fashion",
+    "bangla"
+   ]
+  }
+ }
+}

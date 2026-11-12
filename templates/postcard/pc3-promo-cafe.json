@@ -1,0 +1,733 @@
+{
+ "id": "pc3-promo-cafe",
+ "title": {
+  "en": "Café promo postcard",
+  "bn": "ক্যাফে প্রচারণা পোস্টকার্ড"
+ },
+ "category": "postcard",
+ "size": {
+  "w": 1800,
+  "h": 1200,
+  "presetId": "postcard"
+ },
+ "tags": [
+  "postcard",
+  "cafe",
+  "promo",
+  "coffee"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 2,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pc3-promo-cafe",
+  "name": "Café promo postcard",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1800,
+   "h": 1200,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "postcard"
+  },
+  "pages": [
+   {
+    "id": "pc3-promo-cafe-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f7f3ec"
+    },
+    "objects": [
+     {
+      "id": "pc3-promo-cafe-0",
+      "type": "image",
+      "name": "Photo: coffee",
+      "asset": "coffee-08",
+      "x": 900,
+      "y": 0,
+      "w": 900,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 400,
+       "y": 0,
+       "w": 801,
+       "h": 1068
+      }
+     },
+     {
+      "id": "pc3-promo-cafe-1",
+      "type": "shape",
+      "name": "Diagonal cut",
+      "shape": "path",
+      "x": 780,
+      "y": 0,
+      "w": 240,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f7f3ec"
+      },
+      "d": "M0 0L240 0L96 1200L0 1200Z"
+     },
+     {
+      "id": "pc3-promo-cafe-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 96,
+      "y": 194.4,
+      "w": 708,
+      "h": 57.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bean & Leaf Café"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 38.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-promo-cafe-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 96,
+      "y": 282,
+      "w": 708,
+      "h": 277.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Your first cup is on us"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 132,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-promo-cafe-4",
+      "type": "text",
+      "name": "Message",
+      "x": 96,
+      "y": 595.2,
+      "w": 660,
+      "h": 122.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bring this card to any branch this month and pick any hot drink, free."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 40.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-promo-cafe-5",
+      "type": "shape",
+      "name": "Offer burst",
+      "shape": "path",
+      "x": 720,
+      "y": 840,
+      "w": 264,
+      "h": 264,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "d": "M132 0L146.8 19.5L166.2 4.5L175.4 27.1L198 17.7L201.1 41.9L225.3 38.7L222.1 62.9L246.3 66L236.9 88.6L259.5 97.8L244.5 117.2L264 132L244.5 146.8L259.5 166.2L236.9 175.4L246.3 198L222.1 201.1L225.3 225.3L201.1 222.1L198 246.3L175.4 236.9L166.2 259.5L146.8 244.5L132 264L117.2 244.5L97.8 259.5L88.6 236.9L66 246.3L62.9 222.1L38.7 225.3L41.9 201.1L17.7 198L27.1 175.4L4.5 166.2L19.5 146.8L0 132L19.5 117.2L4.5 97.8L27.1 88.6L17.7 66L41.9 62.9L38.7 38.7L62.9 41.9L66 17.7L88.6 27.1L97.8 4.5L117.2 19.5Z"
+     },
+     {
+      "id": "pc3-promo-cafe-6",
+      "type": "text",
+      "name": "Offer",
+      "x": 746.4,
+      "y": 926.64,
+      "w": 211.2,
+      "h": 90.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "FREE COFFEE"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 43.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-promo-cafe-8",
+      "type": "shape",
+      "name": "Chip",
+      "shape": "rect",
+      "x": 96,
+      "y": 864,
+      "w": 366.48,
+      "h": 84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c24"
+      },
+      "radius": 42
+     },
+     {
+      "id": "pc3-promo-cafe-7",
+      "type": "text",
+      "name": "Chip text",
+      "x": 126.24000000000001,
+      "y": 880.8,
+      "w": 306,
+      "h": 50.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Single origin"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-promo-cafe-a",
+      "type": "shape",
+      "name": "Chip",
+      "shape": "rect",
+      "x": 96,
+      "y": 971.52,
+      "w": 392.48,
+      "h": 84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c24"
+      },
+      "radius": 42
+     },
+     {
+      "id": "pc3-promo-cafe-9",
+      "type": "text",
+      "name": "Chip text",
+      "x": 126.24000000000001,
+      "y": 988.3199999999999,
+      "w": 332,
+      "h": 50.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fresh pastries"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-promo-cafe-c",
+      "type": "shape",
+      "name": "Chip",
+      "shape": "rect",
+      "x": 96,
+      "y": 1079.04,
+      "w": 287.48,
+      "h": 84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c24"
+      },
+      "radius": 42
+     },
+     {
+      "id": "pc3-promo-cafe-b",
+      "type": "text",
+      "name": "Chip text",
+      "x": 126.24000000000001,
+      "y": 1095.84,
+      "w": 227,
+      "h": 50.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free Wi-Fi"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     }
+    ],
+    "name": "Front"
+   },
+   {
+    "id": "pc3-promo-cafe-p2",
+    "name": "Back",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "pc3-promo-cafe-d",
+      "type": "shape",
+      "name": "Edge bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 36,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "pc3-promo-cafe-e",
+      "type": "text",
+      "name": "Brand",
+      "x": 96,
+      "y": 96,
+      "w": 720,
+      "h": 63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bean & Leaf Café"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 60,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-promo-cafe-f",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:phone",
+      "x": 96,
+      "y": 240,
+      "w": 48,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "pc3-promo-cafe-g",
+      "type": "text",
+      "name": "List item",
+      "x": 172.8,
+      "y": 240,
+      "w": 643.2,
+      "h": 57.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+880 1700 000000"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 38.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-promo-cafe-h",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:globe",
+      "x": 96,
+      "y": 327.6,
+      "w": 48,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "pc3-promo-cafe-i",
+      "type": "text",
+      "name": "List item",
+      "x": 172.8,
+      "y": 327.6,
+      "w": 643.2,
+      "h": 57.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "beanandleaf.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 38.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-promo-cafe-j",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:map-pin",
+      "x": 96,
+      "y": 415.2,
+      "w": 48,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "pc3-promo-cafe-k",
+      "type": "text",
+      "name": "List item",
+      "x": 172.8,
+      "y": 415.20000000000005,
+      "w": 643.2,
+      "h": 57.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Road 27, Dhanmondi"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 38.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-promo-cafe-l",
+      "type": "qr",
+      "name": "QR code",
+      "x": 96,
+      "y": 840,
+      "w": 264,
+      "h": 264,
+      "rot": 0,
+      "opacity": 1,
+      "text": "https://beanandleaf.example",
+      "fg": "#27272a",
+      "bg": "#ffffff",
+      "ecc": "M"
+     },
+     {
+      "id": "pc3-promo-cafe-m",
+      "type": "text",
+      "name": "QR caption",
+      "x": 408,
+      "y": 912,
+      "w": 408,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Scan for the menu and branch map"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#52525b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-promo-cafe-n",
+      "type": "shape",
+      "name": "Stamp box",
+      "shape": "rect",
+      "x": 1488,
+      "y": 96,
+      "w": 216,
+      "h": 264,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#71717a",
+       "w": 3,
+       "dash": [
+        12,
+        8.399999999999999
+       ]
+      }
+     },
+     {
+      "id": "pc3-promo-cafe-o",
+      "type": "text",
+      "name": "Stamp label",
+      "x": 1488,
+      "y": 192,
+      "w": 216,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Postage"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#71717a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-promo-cafe-p",
+      "type": "shape",
+      "name": "Address line 1",
+      "shape": "line",
+      "x": 936,
+      "y": 622.2,
+      "w": 768,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a1a1aa"
+      },
+      "stroke": {
+       "c": "#a1a1aa",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pc3-promo-cafe-q",
+      "type": "shape",
+      "name": "Address line 2",
+      "shape": "line",
+      "x": 936,
+      "y": 730.2,
+      "w": 768,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a1a1aa"
+      },
+      "stroke": {
+       "c": "#a1a1aa",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pc3-promo-cafe-r",
+      "type": "shape",
+      "name": "Address line 3",
+      "shape": "line",
+      "x": 936,
+      "y": 838.2,
+      "w": 768,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a1a1aa"
+      },
+      "stroke": {
+       "c": "#a1a1aa",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pc3-promo-cafe-s",
+      "type": "shape",
+      "name": "Address line 4",
+      "shape": "line",
+      "x": 936,
+      "y": 946.2,
+      "w": 768,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a1a1aa"
+      },
+      "stroke": {
+       "c": "#a1a1aa",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "coffee-08": {
+    "id": "coffee-08",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1068,
+    "url": "/templates/assets/coffee-08.webp",
+    "name": "coffee-08"
+   }
+  },
+  "meta": {
+   "templateId": "pc3-promo-cafe",
+   "locale": "en",
+   "tags": [
+    "postcard",
+    "cafe",
+    "promo",
+    "coffee"
+   ]
+  }
+ }
+}

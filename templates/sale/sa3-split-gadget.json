@@ -1,0 +1,385 @@
+{
+ "id": "sa3-split-gadget",
+ "title": {
+  "en": "Gadget sale post",
+  "bn": "গ্যাজেট সেলের পোস্ট"
+ },
+ "category": "sale",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "fb-portrait"
+ },
+ "tags": [
+  "sale",
+  "tech",
+  "gadget",
+  "electronics"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "anek-bangla",
+  "space-grotesk",
+  "noto-sans-bengali",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "sa3-split-gadget",
+  "name": "Gadget sale post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-portrait"
+  },
+  "pages": [
+   {
+    "id": "sa3-split-gadget-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#38bdf8"
+    },
+    "objects": [
+     {
+      "id": "sa3-split-gadget-0",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 648,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334155"
+      }
+     },
+     {
+      "id": "sa3-split-gadget-1",
+      "type": "image",
+      "name": "Photo: tech",
+      "asset": "tech-01",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 648,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 54,
+       "w": 1600,
+       "h": 960
+      }
+     },
+     {
+      "id": "sa3-split-gadget-2",
+      "type": "shape",
+      "name": "Photo wave",
+      "shape": "path",
+      "x": 0,
+      "y": 583.2,
+      "w": 1080,
+      "h": 75.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "d": "M0 75.6L0 28L27 31.1L54 34L81 36.7L108 38.9L135 40.7L162 42L189 42.9L216 43.2L243 43L270 42.2L297 41L324 39.3L351 37.1L378 34.5L405 31.7L432 28.6L459 25.3L486 21.9L513 18.5L540 15.2L567 12.1L594 9.2L621 6.5L648 4.3L675 2.5L702 1.2L729 0.3L756 0L783 0.2L810 1L837 2.2L864 3.9L891 6.1L918 8.7L945 11.5L972 14.6L999 17.9L1026 21.3L1053 24.7L1080 28L1080 75.6Z"
+     },
+     {
+      "id": "sa3-split-gadget-4",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 54,
+      "y": 54,
+      "w": 282.43,
+      "h": 67.99,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "radius": 33.995
+     },
+     {
+      "id": "sa3-split-gadget-3",
+      "type": "text",
+      "name": "Tag",
+      "x": 81.216,
+      "y": 69.12,
+      "w": 228,
+      "h": 37.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11.11 deals"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 30.2,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-split-gadget-19",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 720.51,
+      "w": 928.8,
+      "h": 37.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kodemart"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 30.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-split-gadget-1a",
+      "type": "text",
+      "name": "Offer",
+      "x": 75.6,
+      "y": 769.06,
+      "w": 928.8,
+      "h": 156.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,500 OFF"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 174.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 0.9,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-split-gadget-1b",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 941.87,
+      "w": 928.8,
+      "h": 52.53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wireless earbuds with 30-hour battery"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 51.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-split-gadget-1c",
+      "type": "text",
+      "name": "Price",
+      "x": 75.6,
+      "y": 1018.18,
+      "w": 148,
+      "h": 57.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳3,490"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-split-gadget-1d",
+      "type": "text",
+      "name": "Old price",
+      "x": 558.58,
+      "y": 1029.28,
+      "w": 445.82,
+      "h": 40.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳4,990"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 26.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true,
+      "strike": true
+     },
+     {
+      "id": "sa3-split-gadget-1f",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 1103.04,
+      "w": 259.32,
+      "h": 72.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "radius": 36.45
+     },
+     {
+      "id": "sa3-split-gadget-1e",
+      "type": "text",
+      "name": "Call to action",
+      "x": 104.76000000000002,
+      "y": 1119.24,
+      "w": 201,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Order now"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 32.4,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sa3-split-gadget-1g",
+      "type": "text",
+      "name": "Validity",
+      "x": 75.6,
+      "y": 1202.94,
+      "w": 928.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11–13 November · Stock limited"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "tech-01": {
+    "id": "tech-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1068,
+    "url": "/templates/assets/tech-01.webp",
+    "name": "tech-01"
+   }
+  },
+  "meta": {
+   "templateId": "sa3-split-gadget",
+   "locale": "en",
+   "tags": [
+    "sale",
+    "tech",
+    "gadget",
+    "electronics"
+   ]
+  }
+ }
+}

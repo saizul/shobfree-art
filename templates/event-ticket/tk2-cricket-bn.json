@@ -1,0 +1,698 @@
+{
+ "id": "tk2-cricket-bn",
+ "title": {
+  "en": "Cricket match ticket",
+  "bn": "ক্রিকেট ম্যাচের টিকিট"
+ },
+ "category": "event-ticket",
+ "size": {
+  "w": 2362,
+  "h": 827,
+  "presetId": "ticket"
+ },
+ "tags": [
+  "ticket",
+  "cricket",
+  "match",
+  "sports"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "anek-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#006a4e",
+  "#ffffff",
+  "#f7d046",
+  "#e8283c",
+  "#d7f5e8"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "tk2-cricket-bn",
+  "name": "Cricket match ticket",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2362,
+   "h": 827,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "ticket"
+  },
+  "pages": [
+   {
+    "id": "tk2-cricket-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#006a4e"
+    },
+    "objects": [
+     {
+      "id": "tk2-cricket-bn-0",
+      "type": "shape",
+      "name": "Colour field",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 744.03,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f7d046"
+      },
+      "d": "M0 0L744.03 0L531.4499999999999 827L0 827Z"
+     },
+     {
+      "id": "tk2-cricket-bn-1",
+      "type": "shape",
+      "name": "Field texture",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 744.03,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#00382a14"
+      },
+      "d": "M0 0L0 0L8.3 0L0 8.3ZM0 49.6L49.6 0L57.9 0L0 57.9ZM0 99.2L99.2 0L107.5 0L0 107.5ZM0 148.9L148.9 0L157.1 0L0 157.1ZM0 198.5L198.5 0L206.8 0L0 206.8ZM0 248.1L248.1 0L256.4 0L0 256.4ZM0 297.7L297.7 0L306 0L0 306ZM0 347.3L347.3 0L355.6 0L0 355.6ZM0 397L397 0L405.2 0L0 405.2ZM0 446.6L446.6 0L454.9 0L0 454.9ZM0 496.2L496.2 0L504.5 0L0 504.5ZM0 545.8L545.8 0L554.1 0L0 554.1ZM0 595.4L595.4 0L603.7 0L0 603.7ZM0 645.1L645.1 0L653.3 0L0 653.3ZM0 694.7L694.7 0L703 0L0 703ZM0 744.3L744 0.3L744 8.5L0 752.6ZM0 793.9L744 49.9L744 58.2L0 802.2ZM16.5 827L744 99.5L744 107.8L24.8 827ZM66.2 827L744 149.1L744 157.4L74.4 827ZM115.8 827L744 198.8L744 207L124.1 827ZM165.4 827L744 248.4L744 256.6L173.7 827ZM215 827L744 298L744 306.3L223.3 827ZM264.6 827L744 347.6L744 355.9L272.9 827ZM314.3 827L744 397.2L744 405.5L322.5 827ZM363.9 827L744 446.9L744 455.1L372.2 827ZM413.5 827L744 496.5L744 504.7L421.8 827ZM463.1 827L744 546.1L744 554.4L471.4 827ZM512.7 827L744 595.7L744 604L521 827ZM562.4 827L744 645.3L744 653.6L570.6 827ZM612 827L744 695L744 703.2L620.3 827ZM661.6 827L744 744.6L744 752.8L669.9 827ZM711.2 827L744 794.2L744 802.5L719.5 827Z"
+     },
+     {
+      "id": "tk2-cricket-bn-2",
+      "type": "shape",
+      "name": "Stumps",
+      "shape": "path",
+      "x": 49.62,
+      "y": 496.2,
+      "w": 248.1,
+      "h": 281.18,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#00382ad9"
+      },
+      "d": "M12.4 33.7L29.8 33.7L29.8 281.2L12.4 281.2ZM78.2 33.7L95.5 33.7L95.5 281.2L78.2 281.2ZM143.9 33.7L161.3 33.7L161.3 281.2L143.9 281.2ZM7.4 16.9L81.9 16.9L81.9 26.7L7.4 26.7ZM84.4 16.9L158.8 16.9L158.8 26.7L84.4 26.7Z"
+     },
+     {
+      "id": "tk2-cricket-bn-3",
+      "type": "shape",
+      "name": "Ball",
+      "shape": "path",
+      "x": 49.62,
+      "y": 496.2,
+      "w": 248.1,
+      "h": 281.18,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e8283c"
+      },
+      "d": "M156.3 219.3a42.2 42.2 0 1 0 84.4 0a42.2 42.2 0 1 0 -84.4 0Z"
+     },
+     {
+      "id": "tk2-cricket-bn-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 49.62,
+      "y": 57.89,
+      "w": 531.45,
+      "h": 59.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শীতকালীন কাপ · ফাইনাল"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 41.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#00382a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-cricket-bn-5",
+      "type": "text",
+      "name": "Event",
+      "x": 49.62,
+      "y": 134.31,
+      "w": 531.45,
+      "h": 107.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ফাইনাল ম্যাচ"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 91,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#00382a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-cricket-bn-6",
+      "type": "text",
+      "name": "Teams",
+      "x": 797.18,
+      "y": 169.37,
+      "w": 924.71,
+      "h": 97.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "দক্ষিণপাড়া  vs  নদীর ধার"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 82.7,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-cricket-bn-7",
+      "type": "text",
+      "name": "Details",
+      "x": 797.18,
+      "y": 291.77,
+      "w": 924.71,
+      "h": 59.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "২০ ডিসেম্বর  ·  দুপুর ২টা  ·  উপজেলা স্টেডিয়াম"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 41.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#d7f5e8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-cricket-bn-8",
+      "type": "shape",
+      "name": "Seat cell",
+      "shape": "rect",
+      "x": 797.18,
+      "y": 496.2,
+      "w": 218.77,
+      "h": 248.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0a7a5c"
+      },
+      "radius": 16.54
+     },
+     {
+      "id": "tk2-cricket-bn-9",
+      "type": "text",
+      "name": "Seat label",
+      "x": 813.72,
+      "y": 521.01,
+      "w": 185.69,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "গেট"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 33.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#d7f5e8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-cricket-bn-a",
+      "type": "text",
+      "name": "Seat value",
+      "x": 813.72,
+      "y": 578.9,
+      "w": 185.69,
+      "h": 87.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৩"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 74.4,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-cricket-bn-b",
+      "type": "shape",
+      "name": "Seat cell",
+      "shape": "rect",
+      "x": 1032.49,
+      "y": 496.2,
+      "w": 218.77,
+      "h": 248.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0a7a5c"
+      },
+      "radius": 16.54
+     },
+     {
+      "id": "tk2-cricket-bn-c",
+      "type": "text",
+      "name": "Seat label",
+      "x": 1049.03,
+      "y": 521.01,
+      "w": 185.69,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ব্লক"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 33.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#d7f5e8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-cricket-bn-d",
+      "type": "text",
+      "name": "Seat value",
+      "x": 1049.03,
+      "y": 578.9,
+      "w": 185.69,
+      "h": 87.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বি"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 74.4,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-cricket-bn-e",
+      "type": "shape",
+      "name": "Seat cell",
+      "shape": "rect",
+      "x": 1267.8,
+      "y": 496.2,
+      "w": 218.77,
+      "h": 248.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0a7a5c"
+      },
+      "radius": 16.54
+     },
+     {
+      "id": "tk2-cricket-bn-f",
+      "type": "text",
+      "name": "Seat label",
+      "x": 1284.34,
+      "y": 521.01,
+      "w": 185.69,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সারি"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 33.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#d7f5e8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-cricket-bn-g",
+      "type": "text",
+      "name": "Seat value",
+      "x": 1284.34,
+      "y": 578.9,
+      "w": 185.69,
+      "h": 87.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "১২"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 74.4,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-cricket-bn-h",
+      "type": "shape",
+      "name": "Seat cell",
+      "shape": "rect",
+      "x": 1503.11,
+      "y": 496.2,
+      "w": 218.77,
+      "h": 248.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f7d046"
+      },
+      "radius": 16.54
+     },
+     {
+      "id": "tk2-cricket-bn-i",
+      "type": "text",
+      "name": "Seat label",
+      "x": 1519.65,
+      "y": 521.01,
+      "w": 185.69,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আসন"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 33.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#00382a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-cricket-bn-j",
+      "type": "text",
+      "name": "Seat value",
+      "x": 1519.65,
+      "y": 578.9,
+      "w": 185.69,
+      "h": 87.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "০৭"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 74.4,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#00382a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-cricket-bn-k",
+      "type": "shape",
+      "name": "Stub",
+      "shape": "rect",
+      "x": 1771.5,
+      "y": 0,
+      "w": 590.5,
+      "h": 827,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk2-cricket-bn-l",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "line",
+      "x": 1382.81,
+      "y": 408.54,
+      "w": 777.38,
+      "h": 9.92,
+      "rot": 90,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#006a4e99"
+      },
+      "stroke": {
+       "c": "#006a4e99",
+       "w": 4.962,
+       "dash": [
+        14.886,
+        12.405
+       ],
+       "cap": "round"
+      }
+     },
+     {
+      "id": "tk2-cricket-bn-m",
+      "type": "shape",
+      "name": "Notch top",
+      "shape": "ellipse",
+      "x": 1730.15,
+      "y": -41.35,
+      "w": 82.7,
+      "h": 82.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk2-cricket-bn-n",
+      "type": "shape",
+      "name": "Notch bottom",
+      "shape": "ellipse",
+      "x": 1730.15,
+      "y": 785.65,
+      "w": 82.7,
+      "h": 82.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "tk2-cricket-bn-o",
+      "type": "text",
+      "name": "Ticket type",
+      "x": 1829.39,
+      "y": 190.69,
+      "w": 474.72,
+      "h": 59.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "প্রবেশপত্র"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 41.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#006a4e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-cricket-bn-p",
+      "type": "text",
+      "name": "Price",
+      "x": 1829.39,
+      "y": 279.52,
+      "w": 474.72,
+      "h": 126.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳১০০"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 107.5,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#006a4e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "tk2-cricket-bn-q",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 1876.86,
+      "y": 435.31,
+      "w": 379.78,
+      "h": 124.05,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#006a4e"
+      },
+      "d": "M0 0L3.5 0L3.5 124.1L0 124.1ZM7.5 0L11.1 0L11.1 124.1L7.5 124.1ZM19 0L22.8 0L22.8 124.1L19 124.1ZM25.7 0L28.7 0L28.7 124.1L25.7 124.1ZM35 0L40.1 0L40.1 124.1L35 124.1ZM44.2 0L52.3 0L52.3 124.1L44.2 124.1ZM60.6 0L65.6 0L65.6 124.1L60.6 124.1ZM72.3 0L76.1 0L76.1 124.1L72.3 124.1ZM81.3 0L87 0L87 124.1L81.3 124.1ZM90.1 0L96.4 0L96.4 124.1L90.1 124.1ZM100.4 0L105.1 0L105.1 124.1L100.4 124.1ZM109 0L113 0L113 124.1L109 124.1ZM118.7 0L122.2 0L122.2 124.1L118.7 124.1ZM129.3 0L133.2 0L133.2 124.1L129.3 124.1ZM140.4 0L146.4 0L146.4 124.1L140.4 124.1ZM153.2 0L155 0L155 124.1L153.2 124.1ZM160.6 0L167 0L167 124.1L160.6 124.1ZM172.6 0L178.5 0L178.5 124.1L172.6 124.1ZM182 0L184.4 0L184.4 124.1L182 124.1ZM190.4 0L196.2 0L196.2 124.1L190.4 124.1ZM200.5 0L204.6 0L204.6 124.1L200.5 124.1ZM208.2 0L212.5 0L212.5 124.1L208.2 124.1ZM217.7 0L220.9 0L220.9 124.1L217.7 124.1ZM226.2 0L232.2 0L232.2 124.1L226.2 124.1ZM239.7 0L242.5 0L242.5 124.1L239.7 124.1ZM245.4 0L253.6 0L253.6 124.1L245.4 124.1ZM260.2 0L266.5 0L266.5 124.1L260.2 124.1ZM271.5 0L278.7 0L278.7 124.1L271.5 124.1ZM286.4 0L290.2 0L290.2 124.1L286.4 124.1ZM297.3 0L304.4 0L304.4 124.1L297.3 124.1ZM308.5 0L311.5 0L311.5 124.1L308.5 124.1ZM314.8 0L322 0L322 124.1L314.8 124.1ZM328.2 0L331.6 0L331.6 124.1L328.2 124.1ZM334 0L337.7 0L337.7 124.1L334 124.1ZM344.5 0L348.9 0L348.9 124.1L344.5 124.1ZM356.2 0L360.1 0L360.1 124.1L356.2 124.1ZM365.9 0L374.1 0L374.1 124.1L365.9 124.1Z"
+     },
+     {
+      "id": "tk2-cricket-bn-r",
+      "type": "text",
+      "name": "Ticket number",
+      "x": 1829.39,
+      "y": 588.31,
+      "w": 474.72,
+      "h": 48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নং ০০০২৪৮"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 33.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#006a4e"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "tk2-cricket-bn",
+   "locale": "bn",
+   "tags": [
+    "ticket",
+    "cricket",
+    "match",
+    "sports"
+   ]
+  }
+ }
+}

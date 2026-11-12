@@ -1,0 +1,241 @@
+{
+ "id": "yt3-num-mistakes",
+ "title": {
+  "en": "Mistakes list thumbnail",
+  "bn": "ভুলের তালিকা থাম্বনেইল"
+ },
+ "category": "youtube-thumbnail",
+ "size": {
+  "w": 1280,
+  "h": 720,
+  "presetId": "yt-thumb"
+ },
+ "tags": [
+  "youtube",
+  "freelancer",
+  "tips",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "oswald",
+  "source-sans-3"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "yt3-num-mistakes",
+  "name": "Mistakes list thumbnail",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1280,
+   "h": 720,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "yt-thumb"
+  },
+  "pages": [
+   {
+    "id": "yt3-num-mistakes-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.25,
+     "cy": 0.5,
+     "r": 0.9,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#991b1b"
+      },
+      {
+       "o": 1,
+       "c": "#7f1d1d"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "yt3-num-mistakes-0",
+      "type": "text",
+      "name": "Ghost number",
+      "x": 14.4,
+      "y": 139.32,
+      "w": 537.6,
+      "h": 498.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3"
+       }
+      ],
+      "font": "oswald",
+      "size": 554.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 0.9,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true,
+      "hollow": true,
+      "stroke": {
+       "c": "#fbbf2459",
+       "w": 3.6
+      }
+     },
+     {
+      "id": "yt3-num-mistakes-1",
+      "type": "text",
+      "name": "Number",
+      "x": 14.4,
+      "y": 74.88,
+      "w": 512,
+      "h": 570.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3"
+       }
+      ],
+      "font": "oswald",
+      "size": 633.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 0.9,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt3-num-mistakes-2",
+      "type": "shape",
+      "name": "Photo shadow",
+      "shape": "rect",
+      "x": 552,
+      "y": 388.8,
+      "w": 699.2,
+      "h": 302.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      },
+      "radius": 14.4
+     },
+     {
+      "id": "yt3-num-mistakes-3",
+      "type": "image",
+      "name": "Photo: workspace",
+      "asset": "workspace-01",
+      "x": 537.6,
+      "y": 374.4,
+      "w": 699.2,
+      "h": 302.4,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 188,
+       "w": 1600,
+       "h": 692
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "yt3-num-mistakes-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 537.6,
+      "y": 60.43,
+      "w": 699.2,
+      "h": 47.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Freelancers"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 31.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt3-num-mistakes-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 537.6,
+      "y": 122.38,
+      "w": 699.2,
+      "h": 206,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mistakes that cost me clients"
+       }
+      ],
+      "font": "oswald",
+      "size": 103,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "workspace-01": {
+    "id": "workspace-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/workspace-01.webp",
+    "name": "workspace-01"
+   }
+  },
+  "meta": {
+   "templateId": "yt3-num-mistakes",
+   "locale": "en",
+   "tags": [
+    "youtube",
+    "freelancer",
+    "tips",
+    "english"
+   ]
+  }
+ }
+}

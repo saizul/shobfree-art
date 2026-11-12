@@ -1,0 +1,122 @@
+---
+/** Auto-generated at build time from the fonts manifest, icon credits and installed packages. */
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { fontsManifest, iconCredits, packageLicense, photoCredits } from '../lib/data';
+import { localePath, num, type Lang } from '../lib/i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const fonts = fontsManifest()?.families ?? [];
+const icons = iconCredits() ?? [];
+const LIBS = ['astro', 'preact', '@preact/signals', 'fabric', 'pdf-lib', 'harfbuzzjs', 'idb', 'minisearch', 'qrcode', 'qrcode-generator', 'fflate'];
+const libs = LIBS.map((n) => ({ name: n, info: packageLicense(n) })).filter((l) => l.info);
+const siteFonts = [
+  { name: 'Inter', license: 'OFL-1.1', source: '@fontsource/inter', file: '/site-fonts/LICENSE-inter.txt' },
+  { name: 'Hind Siliguri', license: 'OFL-1.1', source: '@fontsource/hind-siliguri', file: '/site-fonts/LICENSE-hind-siliguri.txt' },
+];
+const fmt = (n: number) => num(lang, n.toLocaleString('en-US'));
+const photos = photoCredits() ?? [];
+const providerName = (p: string) => (p === 'openverse' ? 'Openverse' : 'Wikimedia Commons');
+const c = {
+  en: {
+    title: 'Licences & Credits — Fonts, Icons, Libraries | ShobFree Art',
+    description: 'Every font, icon set and software library used by ShobFree Art, with its licence and author. Generated automatically at each build.',
+    h1: 'Licences and credits',
+    lead: 'ShobFree Art is built on the generous work of type designers, icon designers and open-source developers. This page is generated automatically each time the site is built.',
+    rules: 'We only use content under open licences: fonts under OFL-1.1 or Apache-2.0, icons under MIT, ISC, Apache-2.0 or CC0, CC0 / public-domain photos, and our own original templates and illustrations. Brand logos are not included.',
+    yours: 'Designs you make are yours. These licences allow you to use the fonts and icons in personal and commercial designs.',
+    siteFontsH: 'Fonts used on this website', fontsH: 'Fonts in the editor', iconsH: 'Icon sets', libsH: 'Software libraries', templatesH: 'Templates and illustrations',
+    templates: 'Template layouts, shapes and illustrations are original work made for ShobFree Art. They are not copied from other services. Photos inside templates are CC0 or public domain (listed above).',
+    photosH: 'Photos in templates', photosLead: 'Template photos are CC0 or public domain, from Wikimedia Commons. No attribution is required; we list them as thanks.', photosShow: (n: string) => `Show all ${n} photos`,
+    name: 'Name', license: 'Licence', source: 'Source', author: 'Author', count: 'Count', version: 'Version', text: 'Licence text',
+    pending: 'The list will appear here once the font and icon pipelines have generated their manifests.',
+  },
+  bn: {
+    title: 'লাইসেন্স ও কৃতজ্ঞতা — ফন্ট, আইকন, লাইব্রেরি | ShobFree Art',
+    description: 'ShobFree Art-এ ব্যবহৃত প্রতিটা ফন্ট, আইকন সেট আর সফটওয়্যার লাইব্রেরির লাইসেন্স ও নির্মাতার তালিকা। প্রতিবার বিল্ডে স্বয়ংক্রিয়ভাবে তৈরি।',
+    h1: 'লাইসেন্স ও কৃতজ্ঞতা',
+    lead: 'টাইপ ডিজাইনার, আইকন ডিজাইনার আর ওপেন-সোর্স ডেভেলপারদের উদার কাজের ওপর ShobFree Art দাঁড়িয়ে আছে। সাইট যতবার বিল্ড হয়, এই পেজটা ততবার স্বয়ংক্রিয়ভাবে তৈরি হয়।',
+    rules: 'আমরা শুধু ওপেন লাইসেন্সের কনটেন্ট ব্যবহার করি: OFL-1.1 বা Apache-2.0 লাইসেন্সের ফন্ট, MIT, ISC, Apache-2.0 বা CC0 লাইসেন্সের আইকন, CC0 / পাবলিক ডোমেইনের ছবি, আর আমাদের নিজেদের মৌলিক টেমপ্লেট ও ইলাস্ট্রেশন। কোনো ব্র্যান্ড লোগো রাখা হয়নি।',
+    yours: 'আপনার বানানো ডিজাইন আপনার। এই লাইসেন্সগুলো ব্যক্তিগত ও বাণিজ্যিক দুই ধরনের ডিজাইনেই ফন্ট আর আইকন ব্যবহারের অনুমতি দেয়।',
+    siteFontsH: 'এই ওয়েবসাইটে ব্যবহৃত ফন্ট', fontsH: 'এডিটরের ফন্ট', iconsH: 'আইকন সেট', libsH: 'সফটওয়্যার লাইব্রেরি', templatesH: 'টেমপ্লেট ও ইলাস্ট্রেশন',
+    templates: 'টেমপ্লেটের লেআউট, আকৃতি আর ইলাস্ট্রেশন ShobFree Art-এর জন্য বানানো মৌলিক কাজ। অন্য কোনো সেবা থেকে নকল করা নয়। টেমপ্লেটের ভেতরের ছবিগুলো CC0 বা পাবলিক ডোমেইন (তালিকা ওপরে)।',
+    photosH: 'টেমপ্লেটের ছবি', photosLead: 'টেমপ্লেটের ছবিগুলো CC0 বা পাবলিক ডোমেইন, উইকিমিডিয়া কমন্স থেকে নেওয়া। কৃতজ্ঞতা জানানো বাধ্যতামূলক নয়, তবু ধন্যবাদ হিসেবে তালিকা দিলাম।', photosShow: (n: string) => `সব ${n}টি ছবি দেখুন`,
+    name: 'নাম', license: 'লাইসেন্স', source: 'উৎস', author: 'নির্মাতা', count: 'সংখ্যা', version: 'সংস্করণ', text: 'লাইসেন্সের লেখা',
+    pending: 'ফন্ট ও আইকন পাইপলাইন তাদের ম্যানিফেস্ট তৈরি করলে তালিকা এখানে দেখা যাবে।',
+  },
+}[lang];
+---
+<SiteLayout lang={lang} title={c.title} description={c.description} crumbs={[{ name: c.h1, path: localePath(lang, '/licenses/') }]}>
+  <section class="hero">
+    <div class="wrap prose">
+      <h1>{c.h1}</h1>
+      <p class="lead">{c.lead}</p>
+      <p class="note">{c.rules}</p>
+      <p>{c.yours}</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="sf-h">
+    <div class="wrap">
+      <h2 id="sf-h">{c.siteFontsH}</h2>
+      <div class="table-scroll"><table class="sizes">
+        <thead><tr><th scope="col">{c.name}</th><th scope="col">{c.license}</th><th scope="col">{c.source}</th><th scope="col">{c.text}</th></tr></thead>
+        <tbody>{siteFonts.map((f) => <tr><td>{f.name}</td><td>{f.license}</td><td>{f.source}</td><td><a href={f.file}>LICENSE</a></td></tr>)}</tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="f-h">
+    <div class="wrap">
+      <h2 id="f-h">{c.fontsH}</h2>
+      {fonts.length === 0 ? <p class="muted">{c.pending}</p> : (
+        <div class="table-scroll"><table class="sizes">
+          <thead><tr><th scope="col">{c.name}</th><th scope="col">{c.license}</th><th scope="col">{c.author}</th><th scope="col">{c.source}</th></tr></thead>
+          <tbody>{fonts.map((f) => <tr><td>{f.name}</td><td>{f.license}</td><td>{f.author ?? ''}</td><td>{f.source}</td></tr>)}</tbody>
+        </table></div>
+      )}
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="i-h">
+    <div class="wrap">
+      <h2 id="i-h">{c.iconsH}</h2>
+      {icons.length === 0 ? <p class="muted">{c.pending}</p> : (
+        <div class="table-scroll"><table class="sizes">
+          <thead><tr><th scope="col">{c.name}</th><th scope="col">{c.license}</th><th scope="col">{c.author}</th><th scope="col">{c.count}</th></tr></thead>
+          <tbody>{icons.map((s) => <tr><td>{s.url ? <a href={s.url} rel="noopener">{s.name}</a> : s.name}</td><td>{s.license}</td><td>{s.author}</td><td>{fmt(s.count)}</td></tr>)}</tbody>
+        </table></div>
+      )}
+    </div>
+  </section>
+
+  {photos.length > 0 && (
+    <section class="section" aria-labelledby="ph-h">
+      <div class="wrap">
+        <h2 id="ph-h">{c.photosH}</h2>
+        <p>{c.photosLead}</p>
+        <details class="credits">
+          <summary>{c.photosShow(fmt(photos.length))}</summary>
+          <div class="table-scroll"><table class="sizes">
+            <thead><tr><th scope="col">{c.name}</th><th scope="col">{c.author}</th><th scope="col">{c.license}</th><th scope="col">{c.source}</th></tr></thead>
+            <tbody>{photos.map((p) => <tr><td>{p.title}</td><td>{p.creator}</td><td>{p.licenseUrl ? <a href={p.licenseUrl} rel="license noopener">{p.license}</a> : p.license}</td><td>{p.source ? <a href={p.source} rel="noopener">{providerName(p.provider)}</a> : providerName(p.provider)}</td></tr>)}</tbody>
+          </table></div>
+        </details>
+      </div>
+    </section>
+  )}
+
+  <section class="section" aria-labelledby="l-h">
+    <div class="wrap">
+      <h2 id="l-h">{c.libsH}</h2>
+      <div class="table-scroll"><table class="sizes">
+        <thead><tr><th scope="col">{c.name}</th><th scope="col">{c.version}</th><th scope="col">{c.license}</th></tr></thead>
+        <tbody>{libs.map((l) => <tr><td>{l.info!.homepage.startsWith('http') ? <a href={l.info!.homepage} rel="noopener">{l.name}</a> : l.name}</td><td>{l.info!.version}</td><td>{l.info!.license}</td></tr>)}</tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="t-h">
+    <div class="wrap prose"><h2 id="t-h">{c.templatesH}</h2><p>{c.templates}</p></div>
+  </section>
+</SiteLayout>

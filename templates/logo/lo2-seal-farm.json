@@ -1,0 +1,262 @@
+{
+ "id": "lo2-seal-farm",
+ "title": {
+  "en": "Organic farm seal",
+  "bn": "অর্গানিক ফার্ম সিল"
+ },
+ "category": "logo",
+ "size": {
+  "w": 500,
+  "h": 500,
+  "presetId": "logo"
+ },
+ "tags": [
+  "logo",
+  "farm",
+  "organic"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cinzel"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "lo2-seal-farm",
+  "name": "Organic farm seal",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 500,
+   "h": 500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "logo"
+  },
+  "pages": [
+   {
+    "id": "lo2-seal-farm-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b3b2e"
+    },
+    "objects": [
+     {
+      "id": "lo2-seal-farm-0",
+      "type": "shape",
+      "name": "Seal",
+      "shape": "ellipse",
+      "x": 25,
+      "y": 25,
+      "w": 450,
+      "h": 450,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "lo2-seal-farm-1",
+      "type": "shape",
+      "name": "Seal centre",
+      "shape": "ellipse",
+      "x": 95,
+      "y": 95,
+      "w": 310,
+      "h": 310,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      }
+     },
+     {
+      "id": "lo2-seal-farm-2",
+      "type": "shape",
+      "name": "Outer line",
+      "shape": "path",
+      "x": 33,
+      "y": 33,
+      "w": 434,
+      "h": 434,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2eb3"
+      },
+      "d": "M0 217a217 217 0 1 0 434 0a217 217 0 1 0 -434 0ZM1.8 217a215.3 215.3 0 1 1 430.5 0a215.3 215.3 0 1 1 -430.5 0Z"
+     },
+     {
+      "id": "lo2-seal-farm-3",
+      "type": "shape",
+      "name": "Inner line",
+      "shape": "path",
+      "x": 105,
+      "y": 105,
+      "w": 290,
+      "h": 290,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "d": "M0 145a145 145 0 1 0 290 0a145 145 0 1 0 -290 0ZM2 145a143 143 0 1 1 286 0a143 143 0 1 1 -286 0Z"
+     },
+     {
+      "id": "lo2-seal-farm-4",
+      "type": "shape",
+      "name": "Dot left",
+      "shape": "ellipse",
+      "x": 53,
+      "y": 243,
+      "w": 14,
+      "h": 14,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      }
+     },
+     {
+      "id": "lo2-seal-farm-5",
+      "type": "shape",
+      "name": "Dot right",
+      "shape": "ellipse",
+      "x": 433,
+      "y": 243,
+      "w": 14,
+      "h": 14,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      }
+     },
+     {
+      "id": "lo2-seal-farm-6",
+      "type": "text",
+      "name": "Curved name",
+      "x": 0,
+      "y": 42,
+      "w": 500,
+      "h": 131.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "GREEN ACRE FARM"
+       }
+      ],
+      "font": "cinzel",
+      "size": 30,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true,
+      "curve": 35.44
+     },
+     {
+      "id": "lo2-seal-farm-7",
+      "type": "text",
+      "name": "Curved tagline",
+      "x": 16,
+      "y": 415.02342747971386,
+      "w": 468,
+      "h": 41.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ORGANIC"
+       }
+      ],
+      "font": "cinzel",
+      "size": 22,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true,
+      "curve": -11.98
+     },
+     {
+      "id": "lo2-seal-farm-8",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:sprout",
+      "x": 190,
+      "y": 165,
+      "w": 120,
+      "h": 120,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "lo2-seal-farm-9",
+      "type": "text",
+      "name": "Since",
+      "x": 125,
+      "y": 300,
+      "w": 250,
+      "h": 25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Since 2019"
+       }
+      ],
+      "font": "cinzel",
+      "size": 20,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "lo2-seal-farm",
+   "locale": "en",
+   "tags": [
+    "logo",
+    "farm",
+    "organic"
+   ]
+  }
+ }
+}

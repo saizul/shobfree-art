@@ -1,0 +1,1149 @@
+{
+ "id": "in3-side-transport-bn",
+ "title": {
+  "en": "Transport company invoice",
+  "bn": "পরিবহন প্রতিষ্ঠানের ইনভয়েস"
+ },
+ "category": "invoice",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "invoice",
+  "transport",
+  "logistics",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "noto-serif-bengali",
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "in3-side-transport-bn",
+  "name": "Transport company invoice",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "in3-side-transport-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "in3-side-transport-bn-0",
+      "type": "shape",
+      "name": "Sidebar",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 744,
+      "h": 3508,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      }
+     },
+     {
+      "id": "in3-side-transport-bn-1",
+      "type": "shape",
+      "name": "Sidebar wave",
+      "shape": "path",
+      "x": 0,
+      "y": 2104.8,
+      "w": 744,
+      "h": 1403.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0000001f"
+      },
+      "d": "M0 1403.2L0 37.2L18.6 43L37.2 48.7L55.8 54.1L74.4 59.1L93 63.5L111.6 67.3L130.2 70.3L148.8 72.6L167.4 73.9L186 74.4L204.6 73.9L223.2 72.6L241.8 70.3L260.4 67.3L279 63.5L297.6 59.1L316.2 54.1L334.8 48.7L353.4 43L372 37.2L390.6 31.4L409.2 25.7L427.8 20.3L446.4 15.3L465 10.9L483.6 7.1L502.2 4.1L520.8 1.8L539.4 0.5L558 0L576.6 0.5L595.2 1.8L613.8 4.1L632.4 7.1L651 10.9L669.6 15.3L688.2 20.3L706.8 25.7L725.4 31.4L744 37.2L744 1403.2Z"
+     },
+     {
+      "id": "in3-side-transport-bn-2",
+      "type": "shape",
+      "name": "Logo shape",
+      "shape": "path",
+      "x": 124,
+      "y": 173.6,
+      "w": 248,
+      "h": 248,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "d": "M0 248L0 124A124 124 0 0 1 248 124L248 248Z"
+     },
+     {
+      "id": "in3-side-transport-bn-3",
+      "type": "icon",
+      "name": "Logo icon",
+      "icon": "lucide:truck",
+      "x": 188.48,
+      "y": 257.92,
+      "w": 119.04,
+      "h": 119.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      }
+     },
+     {
+      "id": "in3-side-transport-bn-4",
+      "type": "text",
+      "name": "Brand",
+      "x": 124,
+      "y": 496,
+      "w": 496,
+      "h": 190.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "দ্রুতগামী ট্রান্সপোর্ট"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 74.4,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-5",
+      "type": "text",
+      "name": "Seller details",
+      "x": 124,
+      "y": 723.66,
+      "w": 496,
+      "h": 208.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "তেজগাঁও শিল্প এলাকা, ঢাকা\n০১৭০০-০০০০০০\nhisab@drutogami.example\ndrutogami.example"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 34.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-6",
+      "type": "shape",
+      "name": "Side rule",
+      "shape": "line",
+      "x": 124,
+      "y": 1031.06,
+      "w": 248,
+      "h": 4.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e799"
+      },
+      "stroke": {
+       "c": "#f6f3e799",
+       "w": 2.4800000000000004,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "in3-side-transport-bn-7",
+      "type": "text",
+      "name": "Amount due label",
+      "x": 124,
+      "y": 1135.22,
+      "w": 496,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বকেয়া পরিমাণ"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 37.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-8",
+      "type": "text",
+      "name": "Amount due",
+      "x": 124,
+      "y": 1205.9,
+      "w": 496,
+      "h": 124.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳২,২৩,৫০০"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 97,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-9",
+      "type": "text",
+      "name": "Due date",
+      "x": 124,
+      "y": 1344.94,
+      "w": 496,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শেষ তারিখ: ২২ নভেম্বর ২০২৬"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-a",
+      "type": "shape",
+      "name": "Side rule 2",
+      "shape": "line",
+      "x": 124,
+      "y": 1499.94,
+      "w": 248,
+      "h": 4.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e799"
+      },
+      "stroke": {
+       "c": "#f6f3e799",
+       "w": 2.4800000000000004,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "in3-side-transport-bn-b",
+      "type": "text",
+      "name": "Payment label",
+      "x": 124,
+      "y": 1604.1,
+      "w": 496,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "পেমেন্টের তথ্য"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-c",
+      "type": "text",
+      "name": "Payment details",
+      "x": 124,
+      "y": 1671.03,
+      "w": 496,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সোনালী ব্যাংক, তেজগাঁও শাখা\nহিসাব নং ০০০০ ০০০০ ০০০০"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 36,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-d",
+      "type": "text",
+      "name": "Title",
+      "x": 892.8,
+      "y": 173.6,
+      "w": 1438.4,
+      "h": 174.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ইনভয়েস"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 136.4,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.28,
+      "letterSp": 0.04,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-e",
+      "type": "text",
+      "name": "Invoice number",
+      "x": 892.8,
+      "y": 347.2,
+      "w": 1438.4,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ডিটি-৭৭০৪   ·   ১২ নভেম্বর ২০২৬"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 42.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5058"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-f",
+      "type": "text",
+      "name": "Bill to label",
+      "x": 892.8,
+      "y": 520.8,
+      "w": 863.04,
+      "h": 56.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "প্রাপক"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 37.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5058"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-g",
+      "type": "text",
+      "name": "Bill to",
+      "x": 892.8,
+      "y": 592.53,
+      "w": 863.04,
+      "h": 133.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "রূপসা টেক্সটাইল মিলস লিমিটেড\nনওয়াপাড়া, যশোর"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-h",
+      "type": "shape",
+      "name": "Table head",
+      "shape": "rect",
+      "x": 892.8,
+      "y": 850.33,
+      "w": 1438.4,
+      "h": 116.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#dde4e2"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "in3-side-transport-bn-i",
+      "type": "text",
+      "name": "Column 1",
+      "x": 930,
+      "y": 879.94,
+      "w": 673.57,
+      "h": 56.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বিবরণ"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 37.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-j",
+      "type": "text",
+      "name": "Column 2",
+      "x": 1677.97,
+      "y": 879.94,
+      "w": 98.21,
+      "h": 56.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ট্রিপ"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 37.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-k",
+      "type": "text",
+      "name": "Column 3",
+      "x": 1850.58,
+      "y": 879.94,
+      "w": 170.13,
+      "h": 56.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ভাড়া"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 37.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-l",
+      "type": "text",
+      "name": "Column 4",
+      "x": 2095.1,
+      "y": 879.94,
+      "w": 198.9,
+      "h": 56.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মোট"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 37.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-m",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 892.8,
+      "y": 1125.86,
+      "w": 1438.4,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d1a"
+      }
+     },
+     {
+      "id": "in3-side-transport-bn-n",
+      "type": "text",
+      "name": "Item",
+      "x": 930,
+      "y": 1013.3,
+      "w": 673.57,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ঢাকা–যশোর কাভার্ড ভ্যান (৭.৫ টন)"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-o",
+      "type": "text",
+      "name": "Cell 2",
+      "x": 1677.97,
+      "y": 1013.3,
+      "w": 98.21,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৬"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 44.6,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-p",
+      "type": "text",
+      "name": "Cell 3",
+      "x": 1850.58,
+      "y": 1013.3,
+      "w": 170.13,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "২২,০০০"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 44.6,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-q",
+      "type": "text",
+      "name": "Cell 4",
+      "x": 2095.1,
+      "y": 1018.2,
+      "w": 198.9,
+      "h": 57.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "১,৩২,০০০"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 44.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-r",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 892.8,
+      "y": 1286.56,
+      "w": 1438.4,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d1a"
+      }
+     },
+     {
+      "id": "in3-side-transport-bn-s",
+      "type": "text",
+      "name": "Item",
+      "x": 930,
+      "y": 1174,
+      "w": 673.57,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ঢাকা–চট্টগ্রাম বন্দর"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-t",
+      "type": "text",
+      "name": "Cell 2",
+      "x": 1677.97,
+      "y": 1174,
+      "w": 98.21,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৩"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 44.6,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-u",
+      "type": "text",
+      "name": "Cell 3",
+      "x": 1850.58,
+      "y": 1174,
+      "w": 170.13,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "২৬,০০০"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 44.6,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-v",
+      "type": "text",
+      "name": "Cell 4",
+      "x": 2095.1,
+      "y": 1178.91,
+      "w": 198.9,
+      "h": 57.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৭৮,০০০"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 44.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-w",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 892.8,
+      "y": 1447.27,
+      "w": 1438.4,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d1a"
+      }
+     },
+     {
+      "id": "in3-side-transport-bn-x",
+      "type": "text",
+      "name": "Item",
+      "x": 930,
+      "y": 1334.7,
+      "w": 673.57,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "লোডিং-আনলোডিং শ্রমিক"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-y",
+      "type": "text",
+      "name": "Cell 2",
+      "x": 1677.97,
+      "y": 1334.7,
+      "w": 98.21,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৯"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 44.6,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-z",
+      "type": "text",
+      "name": "Cell 3",
+      "x": 1850.58,
+      "y": 1334.7,
+      "w": 170.13,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "১,৫০০"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 44.6,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-10",
+      "type": "text",
+      "name": "Cell 4",
+      "x": 2095.1,
+      "y": 1339.61,
+      "w": 198.9,
+      "h": 57.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "১৩,৫০০"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 44.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-11",
+      "type": "text",
+      "name": "Total label",
+      "x": 1496.93,
+      "y": 1522.91,
+      "w": 458.85,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "উপমোট"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5058"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-12",
+      "type": "text",
+      "name": "Total value",
+      "x": 1872.35,
+      "y": 1522.91,
+      "w": 421.65,
+      "h": 57.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳২,২৩,৫০০"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 44.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-13",
+      "type": "shape",
+      "name": "Total bar",
+      "shape": "rect",
+      "x": 1459.73,
+      "y": 1612.19,
+      "w": 871.47,
+      "h": 133.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "in3-side-transport-bn-14",
+      "type": "text",
+      "name": "Grand total label",
+      "x": 1496.93,
+      "y": 1642.32,
+      "w": 417.14,
+      "h": 73.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সর্বমোট"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 49.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-15",
+      "type": "text",
+      "name": "Grand total",
+      "x": 1830.64,
+      "y": 1642.03,
+      "w": 463.36,
+      "h": 74.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳২,২৩,৫০০"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 58,
+      "weight": 900,
+      "align": "right",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-16",
+      "type": "text",
+      "name": "Terms",
+      "x": 892.8,
+      "y": 1894.91,
+      "w": 1438.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মালামালের বিমা প্রেরকের দায়িত্বে।"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 34.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5058"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-side-transport-bn-17",
+      "type": "text",
+      "name": "Thanks",
+      "x": 892.8,
+      "y": 3260,
+      "w": 1438.4,
+      "h": 63.49,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আমাদের সাথে থাকার জন্য ধন্যবাদ"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 49.6,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.28,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16181d"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "in3-side-transport-bn",
+   "locale": "bn",
+   "tags": [
+    "invoice",
+    "transport",
+    "logistics",
+    "bangla"
+   ]
+  }
+ }
+}

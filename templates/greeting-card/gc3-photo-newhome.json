@@ -1,0 +1,236 @@
+{
+ "id": "gc3-photo-newhome",
+ "title": {
+  "en": "New home card",
+  "bn": "নতুন বাড়ির শুভেচ্ছা কার্ড"
+ },
+ "category": "greeting-card",
+ "size": {
+  "w": 1800,
+  "h": 1200,
+  "presetId": "postcard"
+ },
+ "tags": [
+  "greeting card",
+  "new home",
+  "congratulations"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "gc3-photo-newhome",
+  "name": "New home card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1800,
+   "h": 1200,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "postcard"
+  },
+  "pages": [
+   {
+    "id": "gc3-photo-newhome-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#eff6ff"
+    },
+    "objects": [
+     {
+      "id": "gc3-photo-newhome-0",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-02",
+      "x": 864,
+      "y": 0,
+      "w": 936,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 332,
+       "y": 0,
+       "w": 936,
+       "h": 1200
+      }
+     },
+     {
+      "id": "gc3-photo-newhome-1",
+      "type": "shape",
+      "name": "Wave edge",
+      "shape": "path",
+      "x": 792,
+      "y": 0,
+      "w": 144,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#eff6ff"
+      },
+      "d": "M72 0C144 360 0 720 72 1200L0 1200L0 0Z"
+     },
+     {
+      "id": "gc3-photo-newhome-2",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:house",
+      "x": 96,
+      "y": 96,
+      "w": 84,
+      "h": 84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "gc3-photo-newhome-j",
+      "type": "text",
+      "name": "Kicker",
+      "x": 96,
+      "y": 255.09,
+      "w": 672,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Congratulations"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc3-photo-newhome-k",
+      "type": "text",
+      "name": "Headline",
+      "x": 96,
+      "y": 331.58,
+      "w": 672,
+      "h": 442.58,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Home Sweet New Home"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 140.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc3-photo-newhome-l",
+      "type": "text",
+      "name": "Message",
+      "x": 96,
+      "y": 792.9,
+      "w": 672,
+      "h": 185.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "May every room fill up with laughter, good food and friends who stay too late."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 41.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc3-photo-newhome-m",
+      "type": "text",
+      "name": "Host",
+      "x": 96,
+      "y": 1006.41,
+      "w": 672,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Love, Rina & Jamal"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "interior-02": {
+    "id": "interior-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/interior-02.webp",
+    "name": "interior-02"
+   }
+  },
+  "meta": {
+   "templateId": "gc3-photo-newhome",
+   "locale": "en",
+   "tags": [
+    "greeting card",
+    "new home",
+    "congratulations"
+   ]
+  }
+ }
+}

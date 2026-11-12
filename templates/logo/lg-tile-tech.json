@@ -1,0 +1,169 @@
+{
+ "id": "lg-tile-tech",
+ "title": {
+  "en": "Tech logo",
+  "bn": "টেক লোগো"
+ },
+ "category": "logo",
+ "size": {
+  "w": 500,
+  "h": 500,
+  "presetId": "logo"
+ },
+ "tags": [
+  "logo",
+  "tech",
+  "startup"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "lg-tile-tech",
+  "name": "Tech logo",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 500,
+   "h": 500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "logo"
+  },
+  "pages": [
+   {
+    "id": "lg-tile-tech-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "lg-tile-tech-0",
+      "type": "shape",
+      "name": "Icon tile",
+      "shape": "rect",
+      "x": 165,
+      "y": 70,
+      "w": 170,
+      "h": 170,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 135,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#38bdf8"
+        },
+        {
+         "o": 1,
+         "c": "#2a8eba"
+        }
+       ]
+      },
+      "radius": 45,
+      "shadow": {
+       "c": "#38bdf859",
+       "x": 0,
+       "y": 10,
+       "blur": 25
+      }
+     },
+     {
+      "id": "lg-tile-tech-1",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:zap",
+      "x": 199,
+      "y": 104,
+      "w": 102,
+      "h": 102,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "lg-tile-tech-2",
+      "type": "text",
+      "name": "Brand name",
+      "x": 30,
+      "y": 325,
+      "w": 440,
+      "h": 51,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Megh Labs"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 50,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lg-tile-tech-3",
+      "type": "text",
+      "name": "Tagline",
+      "x": 30,
+      "y": 383.5,
+      "w": 440,
+      "h": 31.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cloud tools for small teams"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 21,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "lg-tile-tech",
+   "locale": "en",
+   "tags": [
+    "logo",
+    "tech",
+    "startup"
+   ]
+  }
+ }
+}

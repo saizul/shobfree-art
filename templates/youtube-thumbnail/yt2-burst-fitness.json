@@ -1,0 +1,266 @@
+{
+ "id": "yt2-burst-fitness",
+ "title": {
+  "en": "Workout thumbnail",
+  "bn": "ব্যায়ামের থাম্বনেইল"
+ },
+ "category": "youtube-thumbnail",
+ "size": {
+  "w": 1280,
+  "h": 720,
+  "presetId": "yt-thumb"
+ },
+ "tags": [
+  "youtube",
+  "fitness",
+  "health"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "bebas-neue"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "yt2-burst-fitness",
+  "name": "Workout thumbnail",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1280,
+   "h": 720,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "yt-thumb"
+  },
+  "pages": [
+   {
+    "id": "yt2-burst-fitness-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 120,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#a3e635"
+      },
+      {
+       "o": 1,
+       "c": "#75a626"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "yt2-burst-fitness-0",
+      "type": "shape",
+      "name": "Sunburst",
+      "shape": "path",
+      "x": 371.2,
+      "y": -265.6,
+      "w": 1280,
+      "h": 1280,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b1a"
+      },
+      "d": "M640 640L1545.1 640L1539.4 741.3ZM640 640L1522.4 841.4L1494.3 938.9ZM640 640L1455.5 1032.7L1406.4 1121.5ZM640 640L1347.6 1204.3L1280 1280ZM640 640L1204.3 1347.6L1121.5 1406.4ZM640 640L1032.7 1455.5L938.9 1494.3ZM640 640L841.4 1522.4L741.3 1539.4ZM640 640L640 1545.1L538.7 1539.4ZM640 640L438.6 1522.4L341.1 1494.3ZM640 640L247.3 1455.5L158.5 1406.4ZM640 640L75.7 1347.6L0 1280ZM640 640L-67.6 1204.3L-126.4 1121.5ZM640 640L-175.5 1032.7L-214.3 938.9ZM640 640L-242.4 841.4L-259.4 741.3ZM640 640L-265.1 640L-259.4 538.7ZM640 640L-242.4 438.6L-214.3 341.1ZM640 640L-175.5 247.3L-126.4 158.5ZM640 640L-67.6 75.7L0 0ZM640 640L75.7 -67.6L158.5 -126.4ZM640 640L247.3 -175.5L341.1 -214.3ZM640 640L438.6 -242.4L538.7 -259.4ZM640 640L640 -265.1L741.3 -259.4ZM640 640L841.4 -242.4L938.9 -214.3ZM640 640L1032.7 -175.5L1121.5 -126.4ZM640 640L1204.3 -67.6L1280 0ZM640 640L1347.6 75.7L1406.4 158.5ZM640 640L1455.5 247.3L1494.3 341.1ZM640 640L1522.4 438.6L1539.4 538.7Z"
+     },
+     {
+      "id": "yt2-burst-fitness-1",
+      "type": "shape",
+      "name": "Photo ring",
+      "shape": "ellipse",
+      "x": 726.8,
+      "y": 90,
+      "w": 568.8,
+      "h": 568.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "shadow": {
+       "c": "#00000059",
+       "x": 0,
+       "y": 10.8,
+       "blur": 36
+      }
+     },
+     {
+      "id": "yt2-burst-fitness-2",
+      "type": "image",
+      "name": "Photo: fitness",
+      "asset": "fitness-03",
+      "x": 744.8,
+      "y": 108,
+      "w": 532.8,
+      "h": 532.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 160,
+       "y": 0,
+       "w": 960,
+       "h": 960
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "yt2-burst-fitness-c",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 43.2,
+      "y": 55.14,
+      "w": 191.8,
+      "h": 88.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "radius": 44.1
+     },
+     {
+      "id": "yt2-burst-fitness-b",
+      "type": "text",
+      "name": "Tag",
+      "x": 75.6,
+      "y": 73.14,
+      "w": 127,
+      "h": 52.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "DAY 1"
+       }
+      ],
+      "font": "inter",
+      "size": 36,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt2-burst-fitness-d",
+      "type": "text",
+      "name": "Headline",
+      "x": 43.2,
+      "y": 162.42,
+      "w": 640,
+      "h": 397.49,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "15 minute home workout"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 135.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt2-burst-fitness-e",
+      "type": "text",
+      "name": "Headline 2",
+      "x": 57.6,
+      "y": 591.72,
+      "w": 640,
+      "h": 73.14,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No equipment"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 79.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true,
+      "bgBox": {
+       "c": "#fafafa",
+       "pad": 14.4,
+       "radius": 7.2
+      }
+     },
+     {
+      "id": "yt2-burst-fitness-f",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 640,
+      "y": 57.6,
+      "w": 115.2,
+      "h": 100.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "d": "M0 85.7Q23 15.1 94.5 13.1L94.5 23.2Q23 25.2 0 95.8ZM115.2 8.1L81.6 -10.9L88 43.9Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fitness-03": {
+    "id": "fitness-03",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/fitness-03.webp",
+    "name": "fitness-03"
+   }
+  },
+  "meta": {
+   "templateId": "yt2-burst-fitness",
+   "locale": "en",
+   "tags": [
+    "youtube",
+    "fitness",
+    "health"
+   ]
+  }
+ }
+}

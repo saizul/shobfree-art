@@ -1,0 +1,224 @@
+{
+ "id": "an3-heart-bn",
+ "title": {
+  "en": "Anniversary heart photo (Bangla)",
+  "bn": "হার্ট ফ্রেমে বিবাহবার্ষিকী"
+ },
+ "category": "anniversary",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "anniversary",
+  "heart",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "tiro-bangla",
+  "noto-sans-bengali"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "an3-heart-bn",
+  "name": "Anniversary heart photo (Bangla)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "an3-heart-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#7f1d1d"
+      },
+      {
+       "o": 1,
+       "c": "#991b1b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "an3-heart-bn-0",
+      "type": "shape",
+      "name": "Heart back",
+      "shape": "path",
+      "x": 302.4,
+      "y": 108,
+      "w": 540,
+      "h": 496.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M270 496.8C54 347.8 -27 188.8 43.2 79.5C108 -9.9 237.6 9.9 270 99.4C302.4 9.9 432 -9.9 496.8 79.5C567 188.8 486 347.8 270 496.8Z"
+     },
+     {
+      "id": "an3-heart-bn-1",
+      "type": "image",
+      "name": "Photo: wedding",
+      "asset": "wedding-06",
+      "x": 270,
+      "y": 86.4,
+      "w": 540,
+      "h": 496.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 176,
+       "y": 0,
+       "w": 927,
+       "h": 853
+      },
+      "mask": {
+       "d": "M.5 1C.1 .7 -.05 .38 .08 .16C.2 -.02 .44 .02 .5 .2C.56 .02 .8 -.02 .92 .16C1.05 .38 .9 .7 .5 1Z"
+      }
+     },
+     {
+      "id": "an3-heart-bn-2",
+      "type": "shape",
+      "name": "Heart outline",
+      "shape": "path",
+      "x": 243,
+      "y": 64.8,
+      "w": 594,
+      "h": 550.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M297 550.8C59.4 385.6 -29.7 209.3 47.5 88.1C118.8 -11 261.4 11 297 110.2C332.6 11 475.2 -11 546.5 88.1C623.7 209.3 534.6 385.6 297 550.8Z",
+      "stroke": {
+       "c": "#fde68a",
+       "w": 4.32
+      }
+     },
+     {
+      "id": "an3-heart-bn-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 662.47,
+      "w": 907.2,
+      "h": 137.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শুভ বিবাহবার্ষিকী"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 102.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an3-heart-bn-4",
+      "type": "text",
+      "name": "Headline 2",
+      "x": 86.4,
+      "y": 821.91,
+      "w": 907.2,
+      "h": 75.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "রাশেদ ও মিতু"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 56.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an3-heart-bn-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 86.4,
+      "y": 925.73,
+      "w": 907.2,
+      "h": 53.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "একসাথে পাঁচটি বছর, হাজারো স্মৃতি।"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 35.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "wedding-06": {
+    "id": "wedding-06",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 853,
+    "url": "/templates/assets/wedding-06.webp",
+    "name": "wedding-06"
+   }
+  },
+  "meta": {
+   "templateId": "an3-heart-bn",
+   "locale": "bn",
+   "tags": [
+    "anniversary",
+    "heart",
+    "bangla"
+   ]
+  }
+ }
+}

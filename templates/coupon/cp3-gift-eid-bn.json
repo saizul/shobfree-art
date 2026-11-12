@@ -1,0 +1,455 @@
+{
+ "id": "cp3-gift-eid-bn",
+ "title": {
+  "en": "Eid shopping gift card",
+  "bn": "ঈদ শপিং গিফট কার্ড"
+ },
+ "category": "coupon",
+ "size": {
+  "w": 1800,
+  "h": 1200,
+  "presetId": "postcard"
+ },
+ "tags": [
+  "gift voucher",
+  "eid",
+  "shopping",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "noto-sans-bengali",
+  "tiro-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#064e3b",
+  "#fffbeb",
+  "#f5c451",
+  "#34d399",
+  "#bfe9d6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "cp3-gift-eid-bn",
+  "name": "Eid shopping gift card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1800,
+   "h": 1200,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "postcard"
+  },
+  "pages": [
+   {
+    "id": "cp3-gift-eid-bn-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.7,
+     "cy": 0.4,
+     "r": 1,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0b5c47"
+      },
+      {
+       "o": 1,
+       "c": "#064e3b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "cp3-gift-eid-bn-0",
+      "type": "shape",
+      "name": "Frame",
+      "shape": "rect",
+      "x": 42,
+      "y": 42,
+      "w": 1716,
+      "h": 1116,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#f5c45199",
+       "w": 3
+      }
+     },
+     {
+      "id": "cp3-gift-eid-bn-1",
+      "type": "shape",
+      "name": "Ribbon vertical",
+      "shape": "rect",
+      "x": 444,
+      "y": 0,
+      "w": 84,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      }
+     },
+     {
+      "id": "cp3-gift-eid-bn-2",
+      "type": "shape",
+      "name": "Ribbon horizontal",
+      "shape": "rect",
+      "x": 0,
+      "y": 318,
+      "w": 528,
+      "h": 84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      }
+     },
+     {
+      "id": "cp3-gift-eid-bn-3",
+      "type": "shape",
+      "name": "Ribbon stitch",
+      "shape": "rect",
+      "x": 458.4,
+      "y": 0,
+      "w": 3.6,
+      "h": 1200,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b66"
+      }
+     },
+     {
+      "id": "cp3-gift-eid-bn-4",
+      "type": "shape",
+      "name": "Bow",
+      "shape": "path",
+      "x": 330,
+      "y": 228.96,
+      "w": 312,
+      "h": 312,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d0a745"
+      },
+      "d": "M156 131C99.8 -25 -6.2 25 18.7 137.3C37.4 212.2 112.3 174.7 156 131ZM156 131C199.7 174.7 274.6 212.2 293.3 137.3C318.2 25 212.2 -25 156 131ZM140.4 131L62.4 312L93.6 280.8L118.6 305.8L156 146.6ZM171.6 131L156 146.6L193.4 305.8L218.4 280.8L249.6 312ZM134.2 131a21.8 21.8 0 1 0 43.7 0a21.8 21.8 0 1 0 -43.7 0Z",
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 4.800000000000001,
+       "blur": 14.399999999999999
+      }
+     },
+     {
+      "id": "cp3-gift-eid-bn-5",
+      "type": "text",
+      "name": "Value label",
+      "x": 72,
+      "y": 734.06,
+      "w": 336,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মূল্যমান"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 31.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#bfe9d6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-eid-bn-6",
+      "type": "text",
+      "name": "Amount",
+      "x": 72,
+      "y": 792.86,
+      "w": 336,
+      "h": 141.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳২,০০০"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 104.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-eid-bn-7",
+      "type": "text",
+      "name": "Brand",
+      "x": 624,
+      "y": 162.44,
+      "w": 1080,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নকশি বাজার"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 36,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-eid-bn-8",
+      "type": "text",
+      "name": "Headline",
+      "x": 624,
+      "y": 233.24,
+      "w": 1080,
+      "h": 221.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ঈদ উপহার কার্ড"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 163.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-eid-bn-9",
+      "type": "text",
+      "name": "Subheading",
+      "x": 624,
+      "y": 471.17,
+      "w": 1080,
+      "h": 50.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "প্রিয়জনের ঈদের কেনাকাটা হোক নিজের পছন্দে"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 33.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#bfe9d6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-eid-bn-a",
+      "type": "text",
+      "name": "Field 1",
+      "x": 624,
+      "y": 581.57,
+      "w": 168,
+      "h": 50.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "প্রাপক"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 33.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#bfe9d6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-eid-bn-b",
+      "type": "shape",
+      "name": "Field line 1",
+      "shape": "line",
+      "x": 804,
+      "y": 626.93,
+      "w": 900,
+      "h": 2.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb73"
+      },
+      "stroke": {
+       "c": "#fffbeb73",
+       "w": 1.44,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "cp3-gift-eid-bn-c",
+      "type": "text",
+      "name": "Field 2",
+      "x": 624,
+      "y": 679.97,
+      "w": 168,
+      "h": 50.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শুভেচ্ছান্তে"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 33.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#bfe9d6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-eid-bn-d",
+      "type": "shape",
+      "name": "Field line 2",
+      "shape": "line",
+      "x": 804,
+      "y": 725.33,
+      "w": 900,
+      "h": 2.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb73"
+      },
+      "stroke": {
+       "c": "#fffbeb73",
+       "w": 1.44,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "cp3-gift-eid-bn-e",
+      "type": "text",
+      "name": "Terms",
+      "x": 624,
+      "y": 1080,
+      "w": 734.4,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সকল শাখায় ব্যবহারযোগ্য · মেয়াদ ঈদের পর ৩০ দিন"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#bfe9d6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cp3-gift-eid-bn-f",
+      "type": "text",
+      "name": "Voucher number",
+      "x": 1380,
+      "y": 1080,
+      "w": 324,
+      "h": 44.28,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নং ১২০৫"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 32.8,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "cp3-gift-eid-bn",
+   "locale": "bn",
+   "tags": [
+    "gift voucher",
+    "eid",
+    "shopping",
+    "bangla"
+   ]
+  }
+ }
+}

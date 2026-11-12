@@ -1,0 +1,467 @@
+{
+ "id": "id3-band-office",
+ "title": {
+  "en": "Employee ID card",
+  "bn": "কর্মী পরিচয়পত্র"
+ },
+ "category": "id-card",
+ "size": {
+  "w": 638,
+  "h": 1016,
+  "presetId": "id-card"
+ },
+ "tags": [
+  "id card",
+  "employee",
+  "office"
+ ],
+ "locale": "en",
+ "fonts": [
+  "poppins",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "id3-band-office",
+  "name": "Employee ID card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 638,
+   "h": 1016,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "id-card"
+  },
+  "pages": [
+   {
+    "id": "id3-band-office-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "id3-band-office-0",
+      "type": "shape",
+      "name": "Header band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 638,
+      "h": 304.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 150,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#0b6e6d"
+        },
+        {
+         "o": 1,
+         "c": "#085352"
+        }
+       ]
+      }
+     },
+     {
+      "id": "id3-band-office-1",
+      "type": "shape",
+      "name": "Header wave",
+      "shape": "path",
+      "x": 0,
+      "y": 253.76,
+      "w": 638,
+      "h": 102.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M0 102.1L0 19.1C39.9 19.1 39.9 32.7 79.8 32.7C119.6 32.7 119.6 38.3 159.5 38.3C199.4 38.3 199.4 32.7 239.3 32.7C279.1 32.7 279.1 19.1 319 19.1C358.9 19.1 358.9 5.6 398.8 5.6C438.6 5.6 438.6 0 478.5 0C518.4 0 518.4 5.6 558.3 5.6C598.1 5.6 598.1 19.1 638 19.1L638 102.1Z"
+     },
+     {
+      "id": "id3-band-office-2",
+      "type": "icon",
+      "name": "Logo",
+      "icon": "lucide:truck",
+      "x": 51.04,
+      "y": 44.66,
+      "w": 63.8,
+      "h": 63.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "id3-band-office-3",
+      "type": "text",
+      "name": "Organisation",
+      "x": 133.98,
+      "y": 47.85,
+      "w": 459.36,
+      "h": 38.56,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Meghna Logistics"
+       }
+      ],
+      "font": "poppins",
+      "size": 35.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-office-4",
+      "type": "shape",
+      "name": "Photo ring",
+      "shape": "ellipse",
+      "x": 172.26,
+      "y": 221.86,
+      "w": 293.48,
+      "h": 293.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f4a259"
+      }
+     },
+     {
+      "id": "id3-band-office-5",
+      "type": "shape",
+      "name": "Photo placeholder",
+      "shape": "rect",
+      "x": 185.02,
+      "y": 234.62,
+      "w": 267.96,
+      "h": 267.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 160,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#bfe0da"
+        },
+        {
+         "o": 1,
+         "c": "#e1b886"
+        }
+       ]
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "id3-band-office-6",
+      "type": "shape",
+      "name": "Photo placeholder art",
+      "shape": "path",
+      "x": 185.02,
+      "y": 234.62,
+      "w": 267.96,
+      "h": 267.96,
+      "rot": 0,
+      "opacity": 0.22,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "d": "M113.6 112.5H154.3Q160.8 112.5 160.8 119V149Q160.8 155.4 154.3 155.4H113.6Q107.2 155.4 107.2 149V119Q107.2 112.5 113.6 112.5ZM114.8 116.3Q110.9 116.3 110.9 120.2V147.8Q110.9 151.7 114.8 151.7H153.2Q157 151.7 157 147.8V120.2Q157 116.3 153.2 116.3ZM139.9 126.3a4.8 4.8 0 1 0 9.6 0a4.8 4.8 0 1 0 -9.6 0ZM110.9 147.7L126.5 134L138.3 142.6L145.8 137.4L157 146.8L157 151.7L110.9 151.7Z",
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "id3-band-office-7",
+      "type": "text",
+      "name": "Name",
+      "x": 38.28,
+      "y": 528.1,
+      "w": 561.44,
+      "h": 55.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Farhana Yasmin"
+       }
+      ],
+      "font": "poppins",
+      "size": 51,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-office-8",
+      "type": "text",
+      "name": "Role",
+      "x": 38.28,
+      "y": 592.75,
+      "w": 561.44,
+      "h": 49.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "HR Manager"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-office-9",
+      "type": "text",
+      "name": "Field label",
+      "x": 51.04,
+      "y": 668.07,
+      "w": 192.93,
+      "h": 47.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ID"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-office-a",
+      "type": "text",
+      "name": "Field value",
+      "x": 254.69,
+      "y": 668.07,
+      "w": 332.27,
+      "h": 47.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ML-2027-0148"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-office-b",
+      "type": "text",
+      "name": "Field label",
+      "x": 51.04,
+      "y": 723.9,
+      "w": 192.93,
+      "h": 47.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Blood"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-office-c",
+      "type": "text",
+      "name": "Field value",
+      "x": 254.69,
+      "y": 723.9,
+      "w": 332.27,
+      "h": 47.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B+"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-office-d",
+      "type": "text",
+      "name": "Field label",
+      "x": 51.04,
+      "y": 779.72,
+      "w": 192.93,
+      "h": 47.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Phone"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-office-e",
+      "type": "text",
+      "name": "Field value",
+      "x": 254.69,
+      "y": 779.72,
+      "w": 332.27,
+      "h": 47.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "01700-000000"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-band-office-f",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 121.22,
+      "y": 920.3,
+      "w": 395.56,
+      "h": 57.42,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "d": "M0 0L5.2 0L5.2 57.4L0 57.4ZM8.5 0L10.4 0L10.4 57.4L8.5 57.4ZM12.7 0L18.4 0L18.4 57.4L12.7 57.4ZM22.3 0L27.9 0L27.9 57.4L22.3 57.4ZM34 0L36.2 0L36.2 57.4L34 57.4ZM40.6 0L47.3 0L47.3 57.4L40.6 57.4ZM50.9 0L53 0L53 57.4L50.9 57.4ZM58.1 0L65.8 0L65.8 57.4L58.1 57.4ZM74.4 0L83 0L83 57.4L74.4 57.4ZM85.3 0L87.8 0L87.8 57.4L85.3 57.4ZM92.6 0L96.5 0L96.5 57.4L92.6 57.4ZM102.2 0L105.1 0L105.1 57.4L102.2 57.4ZM111.3 0L114.4 0L114.4 57.4L111.3 57.4ZM121.8 0L127.7 0L127.7 57.4L121.8 57.4ZM134.5 0L139.4 0L139.4 57.4L134.5 57.4ZM141.7 0L146.8 0L146.8 57.4L141.7 57.4ZM150.4 0L159.1 0L159.1 57.4L150.4 57.4ZM162.6 0L169.2 0L169.2 57.4L162.6 57.4ZM174 0L177 0L177 57.4L174 57.4ZM183.3 0L186 0L186 57.4L183.3 57.4ZM190.5 0L198.8 0L198.8 57.4L190.5 57.4ZM203.9 0L212 0L212 57.4L203.9 57.4ZM214.8 0L221.3 0L221.3 57.4L214.8 57.4ZM226.6 0L233 0L233 57.4L226.6 57.4ZM239.1 0L241.6 0L241.6 57.4L239.1 57.4ZM250 0L257 0L257 57.4L250 57.4ZM260.3 0L262.6 0L262.6 57.4L260.3 57.4ZM266.3 0L271.6 0L271.6 57.4L266.3 57.4ZM274.1 0L276.9 0L276.9 57.4L274.1 57.4ZM283.4 0L288.7 0L288.7 57.4L283.4 57.4ZM292.8 0L300.5 0L300.5 57.4L292.8 57.4ZM308.9 0L312.4 0L312.4 57.4L308.9 57.4ZM317 0L323.2 0L323.2 57.4L317 57.4ZM331.8 0L340.4 0L340.4 57.4L331.8 57.4ZM346.2 0L352.4 0L352.4 57.4L346.2 57.4ZM361.1 0L363.9 0L363.9 57.4L361.1 57.4ZM367.2 0L376 0L376 57.4L367.2 57.4ZM378.4 0L386.4 0L386.4 57.4L378.4 57.4Z"
+     },
+     {
+      "id": "id3-band-office-g",
+      "type": "shape",
+      "name": "Bottom bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 996.86,
+      "w": 638,
+      "h": 19.14,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "id3-band-office",
+   "locale": "en",
+   "tags": [
+    "id card",
+    "employee",
+    "office"
+   ]
+  }
+ }
+}

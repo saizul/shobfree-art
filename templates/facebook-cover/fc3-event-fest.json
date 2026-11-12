@@ -1,0 +1,472 @@
+{
+ "id": "fc3-event-fest",
+ "title": {
+  "en": "Music event cover",
+  "bn": "মিউজিক ইভেন্ট কভার"
+ },
+ "category": "facebook-cover",
+ "size": {
+  "w": 1920,
+  "h": 1005,
+  "presetId": "fb-event"
+ },
+ "tags": [
+  "event cover",
+  "music",
+  "festival",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "bebas-neue"
+ ],
+ "pages": 1,
+ "palette": [
+  "#2b1055",
+  "#ffffff",
+  "#ff8a65",
+  "#feb47b",
+  "#e9d5ff"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fc3-event-fest",
+  "name": "Music event cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1005,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-event"
+  },
+  "pages": [
+   {
+    "id": "fc3-event-fest-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#2b1055"
+    },
+    "objects": [
+     {
+      "id": "fc3-event-fest-0",
+      "type": "image",
+      "name": "Photo: music",
+      "asset": "music-02",
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 1005,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 290,
+       "y": 0,
+       "w": 1019,
+       "h": 1067
+      }
+     },
+     {
+      "id": "fc3-event-fest-1",
+      "type": "shape",
+      "name": "Photo fade",
+      "shape": "rect",
+      "x": 759,
+      "y": 0,
+      "w": 202,
+      "h": 1005,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#2b105500"
+        },
+        {
+         "o": 1,
+         "c": "#2b1055"
+        }
+       ]
+      }
+     },
+     {
+      "id": "fc3-event-fest-2",
+      "type": "shape",
+      "name": "Date tile",
+      "shape": "rect",
+      "x": 859.5,
+      "y": 70.35,
+      "w": 201,
+      "h": 225.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3a1763"
+      },
+      "radius": 16.080000000000002,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 8.040000000000001,
+       "blur": 25.125
+      }
+     },
+     {
+      "id": "fc3-event-fest-3",
+      "type": "shape",
+      "name": "Date band",
+      "shape": "rect",
+      "x": 859.5,
+      "y": 70.35,
+      "w": 201,
+      "h": 60.3,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "radius": 16.080000000000002
+     },
+     {
+      "id": "fc3-event-fest-4",
+      "type": "shape",
+      "name": "Date band base",
+      "shape": "rect",
+      "x": 859.5,
+      "y": 106.53,
+      "w": 201,
+      "h": 24.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "fc3-event-fest-5",
+      "type": "text",
+      "name": "Month",
+      "x": 875.58,
+      "y": 82.155,
+      "w": 168.84,
+      "h": 36.69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "DEC"
+       }
+      ],
+      "font": "inter",
+      "size": 25.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-fest-6",
+      "type": "text",
+      "name": "Day",
+      "x": 871.56,
+      "y": 132.22500000000002,
+      "w": 176.88,
+      "h": 125.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "20"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 125.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-fest-7",
+      "type": "text",
+      "name": "Weekday",
+      "x": 875.58,
+      "y": 261.845,
+      "w": 168.84,
+      "h": 32.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Friday"
+       }
+      ],
+      "font": "inter",
+      "size": 22.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-fest-8",
+      "type": "text",
+      "name": "Kicker",
+      "x": 1120.8,
+      "y": 169.83,
+      "w": 728.85,
+      "h": 43.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Live on the lawn"
+       }
+      ],
+      "font": "inter",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-fest-9",
+      "type": "text",
+      "name": "Headline",
+      "x": 1120.8,
+      "y": 233.72,
+      "w": 728.85,
+      "h": 231.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Winter Folk Night"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 125.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-fest-a",
+      "type": "text",
+      "name": "Subheading",
+      "x": 1120.8,
+      "y": 490.95,
+      "w": 728.85,
+      "h": 104.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Five bands, one long evening of baul, folk and fusion."
+       }
+      ],
+      "font": "inter",
+      "size": 36.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-fest-b",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:clock",
+      "x": 1120.8,
+      "y": 626.08,
+      "w": 37.08,
+      "h": 37.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "fc3-event-fest-c",
+      "type": "text",
+      "name": "List item",
+      "x": 1180.14,
+      "y": 626.08,
+      "w": 669.51,
+      "h": 43.07,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5 PM – 11 PM"
+       }
+      ],
+      "font": "inter",
+      "size": 29.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-fest-d",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:map-pin",
+      "x": 1120.8,
+      "y": 683.98,
+      "w": 37.08,
+      "h": 37.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "fc3-event-fest-e",
+      "type": "text",
+      "name": "List item",
+      "x": 1180.14,
+      "y": 683.99,
+      "w": 669.51,
+      "h": 43.07,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lakeview Grounds, Gulshan"
+       }
+      ],
+      "font": "inter",
+      "size": 29.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fc3-event-fest-g",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 1120.8,
+      "y": 761.23,
+      "w": 524.27,
+      "h": 73.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 36.97
+     },
+     {
+      "id": "fc3-event-fest-f",
+      "type": "text",
+      "name": "Call to action",
+      "x": 1147.935,
+      "y": 776.3,
+      "w": 470,
+      "h": 43.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Interested? Tap going"
+       }
+      ],
+      "font": "inter",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "music-02": {
+    "id": "music-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/music-02.webp",
+    "name": "music-02"
+   }
+  },
+  "meta": {
+   "templateId": "fc3-event-fest",
+   "locale": "en",
+   "tags": [
+    "event cover",
+    "music",
+    "festival",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,46 @@
+---
+/** Design-type shortcuts: round tiles that open the editor at the right size in one click. Glyphs drawn for this site. */
+import { editorHref, type Lang } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+interface Item { en: string; bn: string; size?: string; cat?: string; tone: string; g: string }
+const items: Item[] = [
+  { en: 'Facebook post', bn: 'ফেসবুক পোস্ট', size: 'fb-post', cat: 'facebook-post', tone: 'indigo',
+    g: '<rect x="5" y="5" width="22" height="22" rx="4"/><path d="M5 20l6-6 5 5 3-3 8 8"/><circle cx="20.5" cy="11.5" r="2.2"/>' },
+  { en: 'Story', bn: 'স্টোরি', size: 'story', cat: 'story', tone: 'rose',
+    g: '<rect x="9.5" y="3.5" width="13" height="25" rx="3.5"/><circle cx="16" cy="13" r="3.2"/><path d="M12.5 21.5h7M13.5 24.5h5"/>' },
+  { en: 'YouTube thumbnail', bn: 'ইউটিউব থাম্বনেইল', size: 'yt-thumb', cat: 'youtube-thumbnail', tone: 'red',
+    g: '<rect x="3.5" y="7.5" width="25" height="17" rx="4"/><path d="M13.5 12.5v7l6-3.5z" fill="currentColor"/>' },
+  { en: 'Poster', bn: 'পোস্টার', size: 'a3', cat: 'poster', tone: 'amber',
+    g: '<rect x="7" y="3.5" width="18" height="25" rx="2.5"/><path d="M10.5 8h11M10.5 11.5h7"/><rect x="10.5" y="15" width="11" height="9" rx="1.5"/>' },
+  { en: 'Invitation', bn: 'দাওয়াত কার্ড', size: 'invitation-5x7', cat: 'invitation', tone: 'violet',
+    g: '<rect x="4" y="9" width="24" height="17" rx="2.5"/><path d="M4.5 10l11.5 8.5L27.5 10"/><path d="M16 4.5l1.2 2.5 2.7.4-2 1.9.5 2.7L16 10.8 13.6 12l.5-2.7-2-1.9 2.7-.4z"/>' },
+  { en: 'Business card', bn: 'বিজনেস কার্ড', size: 'business-card-eu', cat: 'business-card', tone: 'teal',
+    g: '<rect x="3.5" y="8" width="25" height="16" rx="2.5"/><circle cx="10.5" cy="14.5" r="2.8"/><path d="M6.5 20.5c.8-2 2.3-3 4-3s3.2 1 4 3M18 13h7M18 16.5h5"/>' },
+  { en: 'CV / Resume', bn: 'সিভি', size: 'resume', cat: 'resume', tone: 'sky',
+    g: '<path d="M8 3.5h11l5 5V27a1.5 1.5 0 0 1-1.5 1.5h-14A1.5 1.5 0 0 1 7 27V5A1.5 1.5 0 0 1 8 3.5z"/><circle cx="13" cy="11" r="2.5"/><path d="M11 18h10M11 21.5h10M11 25h6"/>' },
+  { en: 'Certificate', bn: 'সনদপত্র', size: 'certificate', cat: 'certificate', tone: 'gold',
+    g: '<rect x="3.5" y="5.5" width="25" height="18" rx="2"/><path d="M8 10.5h16M10 14h12"/><circle cx="20" cy="20.5" r="3.2"/><path d="M18.3 23.2l-1 5 2.7-1.4 2.7 1.4-1-5"/>' },
+  { en: 'Presentation', bn: 'প্রেজেন্টেশন', size: 'presentation', cat: 'presentation', tone: 'green',
+    g: '<rect x="3.5" y="5" width="25" height="16" rx="2"/><path d="M16 21v4.5M11 28l5-2.5 5 2.5"/><path d="M8.5 16.5l4-4 3 3 6-6"/>' },
+  { en: 'Logo', bn: 'লোগো', size: 'logo', cat: 'logo', tone: 'fuchsia',
+    g: '<circle cx="16" cy="16" r="12"/><path d="M16 8.5l2.3 4.8 5.2.7-3.8 3.6.9 5.2-4.6-2.5-4.6 2.5.9-5.2-3.8-3.6 5.2-.7z"/>' },
+  { en: 'Bangla greeting', bn: 'বাংলা শুভেচ্ছা', size: 'fb-post', cat: 'pohela-boishakh', tone: 'orange',
+    g: '<circle cx="16" cy="16" r="12"/><text x="16" y="21.5" text-anchor="middle" font-size="15" font-weight="600" fill="currentColor" stroke="none" font-family="Hind Siliguri, sans-serif">শু</text>' },
+  { en: 'Custom size', bn: 'নিজের মাপ', tone: 'slate',
+    g: '<rect x="5" y="5" width="22" height="22" rx="3" stroke-dasharray="3.2 2.6"/><path d="M16 11v10M11 16h10"/>' },
+];
+const label = lang === 'bn' ? 'ডিজাইনের ধরন' : 'Design types';
+---
+<ul class="dtypes" aria-label={label}>
+  {items.map((it) => (
+    <li>
+      <a class="dtype" href={it.size ? editorHref(lang, { size: it.size, ...(it.cat ? { cat: it.cat } : {}) }) : editorHref(lang)}>
+        <span class={`dtype__ic tone-${it.tone}`}>
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={it.g} />
+        </span>
+        <span class="dtype__t">{it[lang]}</span>
+      </a>
+    </li>
+  ))}
+</ul>

@@ -1,0 +1,237 @@
+{
+ "id": "yt-cooking-bn",
+ "title": {
+  "en": "Cooking thumbnail",
+  "bn": "রান্নার থাম্বনেইল"
+ },
+ "category": "youtube-thumbnail",
+ "size": {
+  "w": 1280,
+  "h": 720,
+  "presetId": "yt-thumb"
+ },
+ "tags": [
+  "youtube",
+  "food",
+  "recipe"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri",
+  "baloo-da-2"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffd23f",
+  "#1a1a1a",
+  "#c81e4a",
+  "#3a3424"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "yt-cooking-bn",
+  "name": "Cooking thumbnail",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1280,
+   "h": 720,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "yt-thumb"
+  },
+  "pages": [
+   {
+    "id": "yt-cooking-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 120,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ffd23f"
+      },
+      {
+       "o": 1,
+       "c": "#ffc61a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "yt-cooking-bn-0",
+      "type": "shape",
+      "name": "Blob",
+      "shape": "path",
+      "x": 640,
+      "y": -72,
+      "w": 768,
+      "h": 864,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "d": "M760.5 432C761.7 530.8 674 667.1 597.7 733.5C521.5 799.9 390.4 852.7 303.2 830.3C216 808 114.9 695.1 74.6 599.6C34.4 504.1 23.5 350.9 61.8 257.4C100 163.9 216.1 58.1 304.2 38.6C392.3 19.2 514.3 75.3 590.4 140.9C666.4 206.4 759.2 333.2 760.5 432Z"
+     },
+     {
+      "id": "yt-cooking-bn-1",
+      "type": "shape",
+      "name": "Sparkles",
+      "shape": "path",
+      "x": 665.6,
+      "y": 43.2,
+      "w": 512,
+      "h": 360,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e4a"
+      },
+      "d": "M338.7 308.3Q344.3 318.3 354.3 323.9Q344.3 329.5 338.7 339.5Q333.1 329.5 323.1 323.9Q333.1 318.3 338.7 308.3ZM121.5 200.4Q126.2 208.7 134.5 213.4Q126.2 218.1 121.5 226.4Q116.8 218.1 108.5 213.4Q116.8 208.7 121.5 200.4ZM296.4 230.7Q302.3 241 312.6 246.8Q302.3 252.7 296.4 263Q290.6 252.7 280.3 246.8Q290.6 241 296.4 230.7ZM470 173.2Q476.4 184.6 487.8 191.1Q476.4 197.5 470 208.9Q463.5 197.5 452.1 191.1Q463.5 184.6 470 173.2ZM26.2 53.9Q32.2 64.5 42.7 70.4Q32.2 76.4 26.2 86.9Q20.3 76.4 9.7 70.4Q20.3 64.5 26.2 53.9ZM178.7 255.1Q183.7 264.1 192.7 269.1Q183.7 274.1 178.7 283.1Q173.7 274.1 164.7 269.1Q173.7 264.1 178.7 255.1ZM456.5 198.3Q461.7 207.5 470.9 212.7Q461.7 217.9 456.5 227.1Q451.3 217.9 442.1 212.7Q451.3 207.5 456.5 198.3Z"
+     },
+     {
+      "id": "yt-cooking-bn-2",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-05",
+      "x": 742.4,
+      "y": 72,
+      "w": 460.8,
+      "h": 648,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 299,
+       "y": 0,
+       "w": 683,
+       "h": 960
+      },
+      "mask": {
+       "frame": "arch"
+      }
+     },
+     {
+      "id": "yt-cooking-bn-4",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 43.2,
+      "y": 122.58,
+      "w": 241.8,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e4a"
+      },
+      "radius": 45
+     },
+     {
+      "id": "yt-cooking-bn-3",
+      "type": "text",
+      "name": "Tag",
+      "x": 75.6,
+      "y": 140.58,
+      "w": 177,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সহজ রেসিপি"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 36,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt-cooking-bn-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 43.2,
+      "y": 234.18,
+      "w": 665.6,
+      "h": 157.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বিরিয়ানি"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 136.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt-cooking-bn-6",
+      "type": "text",
+      "name": "Headline 2",
+      "x": 43.2,
+      "y": 398.7,
+      "w": 665.6,
+      "h": 198.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "হাঁড়িতে মাত্র ৩০ মিনিটে"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 86.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-05": {
+    "id": "food-05",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/food-05.webp",
+    "name": "food-05"
+   }
+  },
+  "meta": {
+   "templateId": "yt-cooking-bn",
+   "locale": "bn",
+   "tags": [
+    "youtube",
+    "food",
+    "recipe"
+   ]
+  }
+ }
+}

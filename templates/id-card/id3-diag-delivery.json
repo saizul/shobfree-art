@@ -1,0 +1,394 @@
+{
+ "id": "id3-diag-delivery",
+ "title": {
+  "en": "Delivery rider ID",
+  "bn": "ডেলিভারি রাইডার পরিচয়পত্র"
+ },
+ "category": "id-card",
+ "size": {
+  "w": 638,
+  "h": 1016,
+  "presetId": "id-card"
+ },
+ "tags": [
+  "id card",
+  "delivery",
+  "rider"
+ ],
+ "locale": "en",
+ "fonts": [
+  "montserrat",
+  "open-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "id3-diag-delivery",
+  "name": "Delivery rider ID",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 638,
+   "h": 1016,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "id-card"
+  },
+  "pages": [
+   {
+    "id": "id3-diag-delivery-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#27272a"
+    },
+    "objects": [
+     {
+      "id": "id3-diag-delivery-0",
+      "type": "shape",
+      "name": "Angled shape",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 638,
+      "h": 365.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "d": "M0 0H638V223.52L0 365.76Z"
+     },
+     {
+      "id": "id3-diag-delivery-1",
+      "type": "shape",
+      "name": "Angle stripe",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 638,
+      "h": 406.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#22d3ee"
+      },
+      "d": "M0 365.76L638 223.52V264.16L0 406.40000000000003Z"
+     },
+     {
+      "id": "id3-diag-delivery-2",
+      "type": "text",
+      "name": "Organisation",
+      "x": 44.66,
+      "y": 38.28,
+      "w": 548.68,
+      "h": 38.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dhaka Dash"
+       }
+      ],
+      "font": "montserrat",
+      "size": 38.3,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-diag-delivery-3",
+      "type": "shape",
+      "name": "Photo mat",
+      "shape": "rect",
+      "x": 169.07,
+      "y": 105.27,
+      "w": 299.86,
+      "h": 299.86,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 25.52,
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 5.104,
+       "blur": 12.76
+      }
+     },
+     {
+      "id": "id3-diag-delivery-4",
+      "type": "shape",
+      "name": "Photo placeholder",
+      "shape": "rect",
+      "x": 178.64,
+      "y": 114.84,
+      "w": 280.72,
+      "h": 280.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 160,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#3f3f46"
+        },
+        {
+         "o": 1,
+         "c": "#2c9fb3"
+        }
+       ]
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "id3-diag-delivery-5",
+      "type": "shape",
+      "name": "Photo placeholder art",
+      "shape": "path",
+      "x": 178.64,
+      "y": 114.84,
+      "w": 280.72,
+      "h": 280.72,
+      "rot": 0,
+      "opacity": 0.22,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M119 117.9H161.7Q168.4 117.9 168.4 124.6V156.1Q168.4 162.8 161.7 162.8H119Q112.3 162.8 112.3 156.1V124.6Q112.3 117.9 119 117.9ZM120.3 121.8Q116.2 121.8 116.2 125.9V154.8Q116.2 158.9 120.3 158.9H160.5Q164.5 158.9 164.5 154.8V125.9Q164.5 121.8 160.5 121.8ZM146.5 132.3a5.1 5.1 0 1 0 10.1 0a5.1 5.1 0 1 0 -10.1 0ZM116.2 154.7L132.5 140.4L144.9 149.3L152.7 144L164.5 153.8L164.5 158.9L116.2 158.9Z",
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "id3-diag-delivery-6",
+      "type": "text",
+      "name": "Name",
+      "x": 38.28,
+      "y": 433.84,
+      "w": 561.44,
+      "h": 51,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shakil Ahmed"
+       }
+      ],
+      "font": "montserrat",
+      "size": 51,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-diag-delivery-8",
+      "type": "shape",
+      "name": "Role pill",
+      "shape": "rect",
+      "x": 141.36,
+      "y": 497.6,
+      "w": 355.28,
+      "h": 60.61,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 30.305
+     },
+     {
+      "id": "id3-diag-delivery-7",
+      "type": "text",
+      "name": "Role",
+      "x": 160.5,
+      "y": 503.98,
+      "w": 317,
+      "h": 47.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Delivery Rider"
+       }
+      ],
+      "font": "open-sans",
+      "size": 31.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-diag-delivery-9",
+      "type": "text",
+      "name": "Field label",
+      "x": 44.66,
+      "y": 583.73,
+      "w": 151.59,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ID"
+       }
+      ],
+      "font": "open-sans",
+      "size": 31.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-diag-delivery-a",
+      "type": "text",
+      "name": "Field value",
+      "x": 204.67,
+      "y": 583.73,
+      "w": 261.07,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "DD-5530"
+       }
+      ],
+      "font": "open-sans",
+      "size": 31.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-diag-delivery-b",
+      "type": "text",
+      "name": "Field label",
+      "x": 44.66,
+      "y": 638.5,
+      "w": 151.59,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Zone"
+       }
+      ],
+      "font": "open-sans",
+      "size": 31.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-diag-delivery-c",
+      "type": "text",
+      "name": "Field value",
+      "x": 204.67,
+      "y": 638.5,
+      "w": 261.07,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mirpur"
+       }
+      ],
+      "font": "open-sans",
+      "size": 31.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id3-diag-delivery-d",
+      "type": "qr",
+      "name": "QR code",
+      "x": 478.5,
+      "y": 856.5,
+      "w": 121.22,
+      "h": 121.22,
+      "rot": 0,
+      "opacity": 1,
+      "text": "https://dhakadash.example/r/5530",
+      "fg": "#fafafa",
+      "bg": "transparent",
+      "ecc": "M"
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "id3-diag-delivery",
+   "locale": "en",
+   "tags": [
+    "id card",
+    "delivery",
+    "rider"
+   ]
+  }
+ }
+}

@@ -1,0 +1,22 @@
+---
+import { MAKERS, type Maker } from '../data/makers';
+import { localePath, type Lang } from '../lib/i18n';
+import { presetById } from '@art/schema';
+interface Props { lang: Lang; makers?: Maker[] }
+const { lang, makers = MAKERS } = Astro.props;
+function box(id: string) {
+  const p = presetById(id);
+  if (!p) return 'width:56px;height:56px';
+  const s = 64 / Math.max(p.w, p.h);
+  return `width:${Math.max(16, Math.round(p.w * s * (p.w > p.h ? 1.5 : 1)))}px;height:${Math.max(14, Math.round(p.h * s * (p.w > p.h ? 1.5 : 1)))}px`;
+}
+---
+<div class="grid">
+  {makers.map((m) => (
+    <a class="card" href={localePath(lang, `/${m.slug}/`)}>
+      <div class="shape" aria-hidden="true"><span style={box(m.presets[0]!)} /></div>
+      <h3>{m[lang].label}</h3>
+      <p>{m[lang].lead}</p>
+    </a>
+  ))}
+</div>

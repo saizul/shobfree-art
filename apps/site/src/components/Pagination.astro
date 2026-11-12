@@ -1,0 +1,28 @@
+---
+import { localePath, num, type Lang } from '../lib/i18n';
+import { pageHref, pageWindow } from '../lib/paging';
+interface Props { lang: Lang; base: string; page: number; pages: number }
+const { lang, base, page, pages } = Astro.props;
+const href = (n: number) => localePath(lang, pageHref(base, n));
+const t = lang === 'bn'
+  ? { nav: 'পেজ', prev: 'আগের', next: 'পরের', of: (a: number, b: number) => `পেজ ${num('bn', a)} / ${num('bn', b)}`, go: (n: number) => `পেজ ${num('bn', n)}` }
+  : { nav: 'Pages', prev: 'Previous', next: 'Next', of: (a: number, b: number) => `Page ${a} of ${b}`, go: (n: number) => `Page ${n}` };
+---
+{pages > 1 && (
+  <nav class="pager" aria-label={t.nav}>
+    {page > 1
+      ? <a class="pager__step" href={href(page - 1)} rel="prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg><span>{t.prev}</span></a>
+      : <span class="pager__step is-off" aria-disabled="true"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6" /></svg><span>{t.prev}</span></span>}
+    <ol class="pager__nums">
+      {pageWindow(page, pages).map((n) => n === 0
+        ? <li class="pager__gap" aria-hidden="true">…</li>
+        : <li>{n === page
+            ? <span class="pager__n is-on" aria-current="page">{num(lang, n)}</span>
+            : <a class="pager__n" href={href(n)} aria-label={t.go(n)}>{num(lang, n)}</a>}</li>)}
+    </ol>
+    <span class="pager__of">{t.of(page, pages)}</span>
+    {page < pages
+      ? <a class="pager__step" href={href(page + 1)} rel="next"><span>{t.next}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg></a>
+      : <span class="pager__step is-off" aria-disabled="true"><span>{t.next}</span><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" /></svg></span>}
+  </nav>
+)}

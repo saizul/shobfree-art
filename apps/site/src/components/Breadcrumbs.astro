@@ -1,0 +1,14 @@
+---
+import { UI, localePath, type Lang } from '../lib/i18n';
+import type { Crumb } from '../lib/seo';
+interface Props { lang: Lang; crumbs: Crumb[] }
+const { lang, crumbs } = Astro.props;
+const all: Crumb[] = [{ name: UI[lang].home, path: localePath(lang, '/') }, ...crumbs];
+---
+<nav class="crumbs wrap" aria-label={UI[lang].breadcrumb}>
+  <ol>
+    {all.map((c, i) => (
+      <li>{i === all.length - 1 ? <span aria-current="page">{c.name}</span> : <a href={c.path}>{c.name}</a>}</li>
+    ))}
+  </ol>
+</nav>

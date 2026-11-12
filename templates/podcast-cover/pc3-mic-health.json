@@ -1,0 +1,313 @@
+{
+ "id": "pc3-mic-health",
+ "title": {
+  "en": "Health podcast cover",
+  "bn": "স্বাস্থ্য পডকাস্ট কভার"
+ },
+ "category": "podcast-cover",
+ "size": {
+  "w": 3000,
+  "h": 3000,
+  "presetId": "podcast-cover"
+ },
+ "tags": [
+  "podcast",
+  "health",
+  "cover",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "nunito",
+  "fredoka"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pc3-mic-health",
+  "name": "Health podcast cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3000,
+   "h": 3000,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "podcast-cover"
+  },
+  "pages": [
+   {
+    "id": "pc3-mic-health-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.5,
+     "cy": 0.32,
+     "r": 0.9,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#d1fae5"
+      },
+      {
+       "o": 1,
+       "c": "#ecfdf5"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "pc3-mic-health-0",
+      "type": "shape",
+      "name": "Ring 4",
+      "shape": "path",
+      "x": 606,
+      "y": 96,
+      "w": 1788,
+      "h": 1788,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0478572e"
+      },
+      "d": "M0 894a894 894 0 1 0 1788 0a894 894 0 1 0 -1788 0ZM10.5 894a883.5 883.5 0 1 1 1767 0a883.5 883.5 0 1 1 -1767 0Z"
+     },
+     {
+      "id": "pc3-mic-health-1",
+      "type": "shape",
+      "name": "Ring 3",
+      "shape": "path",
+      "x": 762,
+      "y": 252,
+      "w": 1476,
+      "h": 1476,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0478574d"
+      },
+      "d": "M0 738a738 738 0 1 0 1476 0a738 738 0 1 0 -1476 0ZM10.5 738a727.5 727.5 0 1 1 1455 0a727.5 727.5 0 1 1 -1455 0Z"
+     },
+     {
+      "id": "pc3-mic-health-2",
+      "type": "shape",
+      "name": "Ring 2",
+      "shape": "path",
+      "x": 918,
+      "y": 408,
+      "w": 1164,
+      "h": 1164,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0478576b"
+      },
+      "d": "M0 582a582 582 0 1 0 1164 0a582 582 0 1 0 -1164 0ZM10.5 582a571.5 571.5 0 1 1 1143 0a571.5 571.5 0 1 1 -1143 0Z"
+     },
+     {
+      "id": "pc3-mic-health-3",
+      "type": "shape",
+      "name": "Ring 1",
+      "shape": "path",
+      "x": 1074,
+      "y": 564,
+      "w": 852,
+      "h": 852,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0478578a"
+      },
+      "d": "M0 426a426 426 0 1 0 852 0a426 426 0 1 0 -852 0ZM10.5 426a415.5 415.5 0 1 1 831 0a415.5 415.5 0 1 1 -831 0Z"
+     },
+     {
+      "id": "pc3-mic-health-4",
+      "type": "shape",
+      "name": "Mic disc",
+      "shape": "ellipse",
+      "x": 1170,
+      "y": 660,
+      "w": 660,
+      "h": 660,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 30,
+       "blur": 90
+      }
+     },
+     {
+      "id": "pc3-mic-health-5",
+      "type": "icon",
+      "name": "Mic",
+      "icon": "lucide:stethoscope",
+      "x": 1305,
+      "y": 795,
+      "w": 390,
+      "h": 390,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "pc3-mic-health-6",
+      "type": "text",
+      "name": "Kicker",
+      "x": 210,
+      "y": 1830.75,
+      "w": 2580,
+      "h": 128.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Doctor on call"
+       }
+      ],
+      "font": "nunito",
+      "size": 85.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-mic-health-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 210,
+      "y": 2019,
+      "w": 2580,
+      "h": 299.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Healthy Hour"
+       }
+      ],
+      "font": "fredoka",
+      "size": 285,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-mic-health-8",
+      "type": "text",
+      "name": "Subheading",
+      "x": 210,
+      "y": 2396.25,
+      "w": 2580,
+      "h": 153,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Plain answers to everyday health questions"
+       }
+      ],
+      "font": "nunito",
+      "size": 102,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-mic-health-a",
+      "type": "shape",
+      "name": "Episode shape",
+      "shape": "rect",
+      "x": 926.3,
+      "y": 2640,
+      "w": 1147.4,
+      "h": 195,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "radius": 97.5
+     },
+     {
+      "id": "pc3-mic-health-9",
+      "type": "text",
+      "name": "Episode",
+      "x": 996.5,
+      "y": 2679,
+      "w": 1007,
+      "h": 117,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New every Monday"
+       }
+      ],
+      "font": "nunito",
+      "size": 78,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ecfdf5"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "pc3-mic-health",
+   "locale": "en",
+   "tags": [
+    "podcast",
+    "health",
+    "cover",
+    "english"
+   ]
+  }
+ }
+}

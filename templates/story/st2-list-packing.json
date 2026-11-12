@@ -1,0 +1,691 @@
+{
+ "id": "st2-list-packing",
+ "title": {
+  "en": "Packing checklist story",
+  "bn": "প্যাকিং চেকলিস্ট"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "travel",
+  "checklist",
+  "story"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st2-list-packing",
+  "name": "Packing checklist story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st2-list-packing-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 170,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#eff6ff"
+      },
+      {
+       "o": 1,
+       "c": "#dbeafe"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "st2-list-packing-0",
+      "type": "shape",
+      "name": "Blob",
+      "shape": "path",
+      "x": 540,
+      "y": -194.4,
+      "w": 810,
+      "h": 810,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfe1fb"
+      },
+      "d": "M761.7 405C756.4 502.9 696.1 621.5 623.5 679.1C551 736.6 414 771 326.2 750.1C238.5 729.1 143.9 639.8 96.9 553.4C49.9 466.9 5.9 312.6 44.3 231.3C82.7 150 225.7 88.8 327.5 65.5C429.3 42.2 582.6 35 654.9 91.6C727.3 148.2 766.9 307.1 761.7 405Z"
+     },
+     {
+      "id": "st2-list-packing-1",
+      "type": "shape",
+      "name": "Blob bottom",
+      "shape": "path",
+      "x": -216,
+      "y": 1574.4,
+      "w": 648,
+      "h": 648,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#93c5fdb3"
+      },
+      "d": "M626.9 324C624.9 403.7 569.5 511 508.8 555.7C448.1 600.4 334.2 611.1 262.8 592.1C191.4 573 115.9 508.3 80.1 441.4C44.4 374.6 19.3 262.7 48.1 191.1C76.9 119.5 174 30.8 252.7 11.8C331.5 -7.2 458.4 25.2 520.8 77.3C583.1 129.3 628.9 244.3 626.9 324Z"
+     },
+     {
+      "id": "st2-list-packing-3",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 301.26,
+      "w": 387.32,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "radius": 40.5
+     },
+     {
+      "id": "st2-list-packing-2",
+      "type": "text",
+      "name": "Tag",
+      "x": 115.56000000000002,
+      "y": 317.46,
+      "w": 329,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Before you go"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-list-packing-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 414.66,
+      "w": 907.2,
+      "h": 238.14,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weekend trip packing list"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 113.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-list-packing-1t",
+      "type": "shape",
+      "name": "Card",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 706.8,
+      "w": 907.2,
+      "h": 152.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 32.400000000000006,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 8.64,
+       "blur": 27
+      }
+     },
+     {
+      "id": "st2-list-packing-1u",
+      "type": "shape",
+      "name": "Number disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 729.05,
+      "w": 108,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "st2-list-packing-1v",
+      "type": "text",
+      "name": "Number",
+      "x": 129.6,
+      "y": 756.05,
+      "w": 108,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-list-packing-1w",
+      "type": "text",
+      "name": "Item",
+      "x": 280.8,
+      "y": 751.4,
+      "w": 669.6,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Power bank and cables"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 42.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-list-packing-1x",
+      "type": "shape",
+      "name": "Card",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 881.73,
+      "w": 907.2,
+      "h": 152.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 32.400000000000006,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 8.64,
+       "blur": 27
+      }
+     },
+     {
+      "id": "st2-list-packing-1y",
+      "type": "shape",
+      "name": "Number disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 903.98,
+      "w": 108,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      }
+     },
+     {
+      "id": "st2-list-packing-1z",
+      "type": "text",
+      "name": "Number",
+      "x": 129.6,
+      "y": 930.97,
+      "w": 108,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#eff6ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-list-packing-20",
+      "type": "text",
+      "name": "Item",
+      "x": 280.8,
+      "y": 926.32,
+      "w": 669.6,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rain jacket, even in winter"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 42.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-list-packing-21",
+      "type": "shape",
+      "name": "Card",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 1056.65,
+      "w": 907.2,
+      "h": 152.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 32.400000000000006,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 8.64,
+       "blur": 27
+      }
+     },
+     {
+      "id": "st2-list-packing-22",
+      "type": "shape",
+      "name": "Number disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 1078.9,
+      "w": 108,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "st2-list-packing-23",
+      "type": "text",
+      "name": "Number",
+      "x": 129.6,
+      "y": 1105.9,
+      "w": 108,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-list-packing-24",
+      "type": "text",
+      "name": "Item",
+      "x": 280.8,
+      "y": 1101.25,
+      "w": 669.6,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Photocopy of your NID"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 42.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-list-packing-25",
+      "type": "shape",
+      "name": "Card",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 1231.58,
+      "w": 907.2,
+      "h": 152.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 32.400000000000006,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 8.64,
+       "blur": 27
+      }
+     },
+     {
+      "id": "st2-list-packing-26",
+      "type": "shape",
+      "name": "Number disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 1253.83,
+      "w": 108,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      }
+     },
+     {
+      "id": "st2-list-packing-27",
+      "type": "text",
+      "name": "Number",
+      "x": 129.6,
+      "y": 1280.82,
+      "w": 108,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#eff6ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-list-packing-28",
+      "type": "text",
+      "name": "Item",
+      "x": 280.8,
+      "y": 1276.17,
+      "w": 669.6,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Small first-aid pouch"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 42.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-list-packing-29",
+      "type": "shape",
+      "name": "Card",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 1406.5,
+      "w": 907.2,
+      "h": 152.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 32.400000000000006,
+      "shadow": {
+       "c": "#0000001a",
+       "x": 0,
+       "y": 8.64,
+       "blur": 27
+      }
+     },
+     {
+      "id": "st2-list-packing-2a",
+      "type": "shape",
+      "name": "Number disc",
+      "shape": "ellipse",
+      "x": 129.6,
+      "y": 1428.75,
+      "w": 108,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "st2-list-packing-2b",
+      "type": "text",
+      "name": "Number",
+      "x": 129.6,
+      "y": 1455.75,
+      "w": 108,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-list-packing-2c",
+      "type": "text",
+      "name": "Item",
+      "x": 280.8,
+      "y": 1451.1,
+      "w": 669.6,
+      "h": 63.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Reusable water bottle"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 42.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-list-packing-2e",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 321.45,
+      "y": 1651.2,
+      "w": 437.1,
+      "h": 91.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "radius": 45.885
+     },
+     {
+      "id": "st2-list-packing-2d",
+      "type": "text",
+      "name": "Call to action",
+      "x": 354.5,
+      "y": 1669.56,
+      "w": 371,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Save for later"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#eff6ff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "st2-list-packing",
+   "locale": "en",
+   "tags": [
+    "travel",
+    "checklist",
+    "story"
+   ]
+  }
+ }
+}

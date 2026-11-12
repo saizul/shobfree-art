@@ -1,0 +1,945 @@
+{
+ "id": "po3-aware-fire",
+ "title": {
+  "en": "Fire safety poster (Bangla + English)",
+  "bn": "অগ্নি নিরাপত্তা পোস্টার (বাংলা + ইংরেজি)"
+ },
+ "category": "poster",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "poster",
+  "fire safety",
+  "factory",
+  "bilingual"
+ ],
+ "locale": "both",
+ "fonts": [
+  "anek-bangla",
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "po3-aware-fire",
+  "name": "Fire safety poster (Bangla + English)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "po3-aware-fire-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#7f1d1d"
+      },
+      {
+       "o": 1,
+       "c": "#991b1b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "po3-aware-fire-0",
+      "type": "shape",
+      "name": "Target",
+      "shape": "path",
+      "x": 1557.44,
+      "y": 19.84,
+      "w": 902.72,
+      "h": 902.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf244d"
+      },
+      "d": "M0 451.4a451.4 451.4 0 1 0 902.7 0a451.4 451.4 0 1 0 -902.7 0ZM19.8 451.4a431.5 431.5 0 1 1 863 0a431.5 431.5 0 1 1 -863 0ZM112.8 451.4a338.5 338.5 0 1 0 677 0a338.5 338.5 0 1 0 -677 0ZM132.7 451.4a318.7 318.7 0 1 1 637.4 0a318.7 318.7 0 1 1 -637.4 0ZM225.7 451.4a225.7 225.7 0 1 0 451.4 0a225.7 225.7 0 1 0 -451.4 0ZM245.5 451.4a205.8 205.8 0 1 1 411.7 0a205.8 205.8 0 1 1 -411.7 0ZM338.5 451.4a112.8 112.8 0 1 0 225.7 0a112.8 112.8 0 1 0 -225.7 0ZM358.4 451.4a93 93 0 1 1 186 0a93 93 0 1 1 -186 0Z"
+     },
+     {
+      "id": "po3-aware-fire-1",
+      "type": "shape",
+      "name": "Icon disc",
+      "shape": "ellipse",
+      "x": 1686.4,
+      "y": 148.8,
+      "w": 644.8,
+      "h": 644.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "po3-aware-fire-2",
+      "type": "icon",
+      "name": "Main icon",
+      "icon": "lucide:flame",
+      "x": 1831.48,
+      "y": 293.88,
+      "w": 354.64,
+      "h": 354.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      }
+     },
+     {
+      "id": "po3-aware-fire-k",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 148.8,
+      "w": 752.14,
+      "h": 145.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "radius": 72.9
+     },
+     {
+      "id": "po3-aware-fire-j",
+      "type": "text",
+      "name": "Tag",
+      "x": 202.368,
+      "y": 178.56,
+      "w": 645,
+      "h": 86.28,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fire safety · অগ্নি নিরাপত্তা"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 59.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-fire-l",
+      "type": "text",
+      "name": "Headline",
+      "x": 148.8,
+      "y": 344.2,
+      "w": 1344.16,
+      "h": 395.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "In case of fire · আগুন লাগলে"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 164.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-fire-m",
+      "type": "text",
+      "name": "Subheading",
+      "x": 148.8,
+      "y": 788.84,
+      "w": 1344.16,
+      "h": 157.18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stay calm and follow these steps. শান্ত থাকুন, নিয়ম মেনে চলুন।"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 54.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-fire-n",
+      "type": "shape",
+      "name": "Tip card",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1070.02,
+      "w": 1054,
+      "h": 622.53,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8f2222"
+      },
+      "radius": 49.6,
+      "shadow": {
+       "c": "#0000000f",
+       "x": 0,
+       "y": 7.4399999999999995,
+       "blur": 24.8
+      }
+     },
+     {
+      "id": "po3-aware-fire-o",
+      "type": "shape",
+      "name": "Card edge",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1070.02,
+      "w": 29.76,
+      "h": 622.53,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "po3-aware-fire-p",
+      "type": "icon",
+      "name": "Tip icon",
+      "icon": "lucide:bell-ring",
+      "x": 248,
+      "y": 1144.42,
+      "w": 173.6,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "po3-aware-fire-q",
+      "type": "text",
+      "name": "Tip",
+      "x": 248,
+      "y": 1367.62,
+      "w": 880.4,
+      "h": 93.77,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Raise the alarm"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 89.3,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-fire-r",
+      "type": "text",
+      "name": "Tip text",
+      "x": 248,
+      "y": 1486.19,
+      "w": 880.4,
+      "h": 93.53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "অ্যালার্ম বাজান"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 64.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-fire-s",
+      "type": "shape",
+      "name": "Tip card",
+      "shape": "rect",
+      "x": 1277.2,
+      "y": 1070.02,
+      "w": 1054,
+      "h": 622.53,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8f2222"
+      },
+      "radius": 49.6,
+      "shadow": {
+       "c": "#0000000f",
+       "x": 0,
+       "y": 7.4399999999999995,
+       "blur": 24.8
+      }
+     },
+     {
+      "id": "po3-aware-fire-t",
+      "type": "shape",
+      "name": "Card edge",
+      "shape": "rect",
+      "x": 1277.2,
+      "y": 1070.02,
+      "w": 29.76,
+      "h": 622.53,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "po3-aware-fire-u",
+      "type": "icon",
+      "name": "Tip icon",
+      "icon": "lucide:footprints",
+      "x": 1376.4,
+      "y": 1144.42,
+      "w": 173.6,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "po3-aware-fire-v",
+      "type": "text",
+      "name": "Tip",
+      "x": 1376.4,
+      "y": 1367.62,
+      "w": 880.4,
+      "h": 93.77,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Use the stairs"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 89.3,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-fire-w",
+      "type": "text",
+      "name": "Tip text",
+      "x": 1376.4,
+      "y": 1486.19,
+      "w": 880.4,
+      "h": 93.53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "লিফট নয়, সিঁড়ি ব্যবহার করুন"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 64.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-fire-x",
+      "type": "shape",
+      "name": "Tip card",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1766.95,
+      "w": 1054,
+      "h": 622.53,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8f2222"
+      },
+      "radius": 49.6,
+      "shadow": {
+       "c": "#0000000f",
+       "x": 0,
+       "y": 7.4399999999999995,
+       "blur": 24.8
+      }
+     },
+     {
+      "id": "po3-aware-fire-y",
+      "type": "shape",
+      "name": "Card edge",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 1766.95,
+      "w": 29.76,
+      "h": 622.53,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "po3-aware-fire-z",
+      "type": "icon",
+      "name": "Tip icon",
+      "icon": "lucide:wind",
+      "x": 248,
+      "y": 1841.35,
+      "w": 173.6,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "po3-aware-fire-12",
+      "type": "text",
+      "name": "Tip",
+      "x": 248,
+      "y": 2064.55,
+      "w": 880.4,
+      "h": 88.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stay low under smoke"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 83.9,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-fire-13",
+      "type": "text",
+      "name": "Tip text",
+      "x": 248,
+      "y": 2177.45,
+      "w": 880.4,
+      "h": 87.87,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ধোঁয়ায় নিচু হয়ে চলুন"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 60.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-fire-14",
+      "type": "shape",
+      "name": "Tip card",
+      "shape": "rect",
+      "x": 1277.2,
+      "y": 1766.95,
+      "w": 1054,
+      "h": 622.53,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8f2222"
+      },
+      "radius": 49.6,
+      "shadow": {
+       "c": "#0000000f",
+       "x": 0,
+       "y": 7.4399999999999995,
+       "blur": 24.8
+      }
+     },
+     {
+      "id": "po3-aware-fire-15",
+      "type": "shape",
+      "name": "Card edge",
+      "shape": "rect",
+      "x": 1277.2,
+      "y": 1766.95,
+      "w": 29.76,
+      "h": 622.53,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "po3-aware-fire-16",
+      "type": "icon",
+      "name": "Tip icon",
+      "icon": "lucide:flame-kindling",
+      "x": 1376.4,
+      "y": 1841.35,
+      "w": 173.6,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "po3-aware-fire-1b",
+      "type": "text",
+      "name": "Tip",
+      "x": 1376.4,
+      "y": 2064.55,
+      "w": 880.4,
+      "h": 82.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gas fire? Shut the valve"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 78.9,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-fire-1c",
+      "type": "text",
+      "name": "Tip text",
+      "x": 1376.4,
+      "y": 2172.2,
+      "w": 880.4,
+      "h": 82.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "গ্যাসের লাইন বন্ধ করুন"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 57,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-fire-1d",
+      "type": "shape",
+      "name": "Tip card",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2463.87,
+      "w": 1054,
+      "h": 622.53,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8f2222"
+      },
+      "radius": 49.6,
+      "shadow": {
+       "c": "#0000000f",
+       "x": 0,
+       "y": 7.4399999999999995,
+       "blur": 24.8
+      }
+     },
+     {
+      "id": "po3-aware-fire-1e",
+      "type": "shape",
+      "name": "Card edge",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2463.87,
+      "w": 29.76,
+      "h": 622.53,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "po3-aware-fire-1f",
+      "type": "icon",
+      "name": "Tip icon",
+      "icon": "lucide:map-pin",
+      "x": 248,
+      "y": 2538.27,
+      "w": 173.6,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "po3-aware-fire-1g",
+      "type": "text",
+      "name": "Tip",
+      "x": 248,
+      "y": 2761.47,
+      "w": 880.4,
+      "h": 93.77,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Assembly point"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 89.3,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-fire-1h",
+      "type": "text",
+      "name": "Tip text",
+      "x": 248,
+      "y": 2880.04,
+      "w": 880.4,
+      "h": 93.53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নির্ধারিত স্থানে জড়ো হোন"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 64.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-fire-1i",
+      "type": "shape",
+      "name": "Tip card",
+      "shape": "rect",
+      "x": 1277.2,
+      "y": 2463.87,
+      "w": 1054,
+      "h": 622.53,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8f2222"
+      },
+      "radius": 49.6,
+      "shadow": {
+       "c": "#0000000f",
+       "x": 0,
+       "y": 7.4399999999999995,
+       "blur": 24.8
+      }
+     },
+     {
+      "id": "po3-aware-fire-1j",
+      "type": "shape",
+      "name": "Card edge",
+      "shape": "rect",
+      "x": 1277.2,
+      "y": 2463.87,
+      "w": 29.76,
+      "h": 622.53,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "po3-aware-fire-1k",
+      "type": "icon",
+      "name": "Tip icon",
+      "icon": "lucide:ban",
+      "x": 1376.4,
+      "y": 2538.27,
+      "w": 173.6,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "po3-aware-fire-1l",
+      "type": "text",
+      "name": "Tip",
+      "x": 1376.4,
+      "y": 2761.47,
+      "w": 880.4,
+      "h": 93.77,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Never go back inside"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 89.3,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-fire-1m",
+      "type": "text",
+      "name": "Tip text",
+      "x": 1376.4,
+      "y": 2880.04,
+      "w": 880.4,
+      "h": 93.53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ভেতরে ফিরে যাবেন না"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 64.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po3-aware-fire-1n",
+      "type": "shape",
+      "name": "Hotline bar",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 3160.8,
+      "w": 2182.4,
+      "h": 248,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "radius": 124
+     },
+     {
+      "id": "po3-aware-fire-1o",
+      "type": "icon",
+      "name": "Hotline icon",
+      "icon": "lucide:phone-call",
+      "x": 223.2,
+      "y": 3210.4,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      }
+     },
+     {
+      "id": "po3-aware-fire-1p",
+      "type": "text",
+      "name": "Hotline",
+      "x": 421.6,
+      "y": 3234.22,
+      "w": 1835.2,
+      "h": 101.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fire service · ফায়ার সার্ভিস  ·  16163"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 84.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "po3-aware-fire",
+   "locale": "en",
+   "tags": [
+    "poster",
+    "fire safety",
+    "factory",
+    "bilingual"
+   ]
+  }
+ }
+}

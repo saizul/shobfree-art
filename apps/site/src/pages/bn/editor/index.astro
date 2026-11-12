@@ -1,0 +1,8 @@
+---
+// Thin mount file, owned by WP2 (UI). Bangla editor UI. Editor route is noindex.
+import Base from '../../../layouts/Base.astro';
+import { EditorApp } from '@art/ui';
+---
+<Base title="এডিটর — ShobFree Art" description="ফ্রি অনলাইন ডিজাইন এডিটর। সাইন-আপ লাগে না, ব্রাউজারেই কাজ করে, বাংলা সাপোর্টসহ।" lang="bn" noindex>
+  <EditorApp client:only="preact" locale="bn" />
+</Base>

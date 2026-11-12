@@ -1,0 +1,873 @@
+{
+ "id": "bm3-log-reading",
+ "title": {
+  "en": "Reading log bookmark",
+  "bn": "রিডিং লগ বুকমার্ক"
+ },
+ "category": "bookmark",
+ "size": {
+  "w": 600,
+  "h": 1800,
+  "presetId": "bookmark"
+ },
+ "tags": [
+  "bookmark",
+  "reading log",
+  "tracker"
+ ],
+ "locale": "en",
+ "fonts": [
+  "poppins",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bm3-log-reading",
+  "name": "Reading log bookmark",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 600,
+   "h": 1800,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "bookmark"
+  },
+  "pages": [
+   {
+    "id": "bm3-log-reading-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fff1ec"
+    },
+    "objects": [
+     {
+      "id": "bm3-log-reading-0",
+      "type": "shape",
+      "name": "Edge",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 24,
+      "h": 1800,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "bm3-log-reading-1",
+      "type": "shape",
+      "name": "Tassel hole",
+      "shape": "ellipse",
+      "x": 267,
+      "y": 39,
+      "w": 66,
+      "h": 66,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffe2d6"
+      },
+      "stroke": {
+       "c": "#c4401b",
+       "w": 6
+      }
+     },
+     {
+      "id": "bm3-log-reading-2",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:book-open",
+      "x": 60,
+      "y": 144,
+      "w": 84,
+      "h": 84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "bm3-log-reading-3",
+      "type": "text",
+      "name": "Title",
+      "x": 60,
+      "y": 246,
+      "w": 492,
+      "h": 71.28,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "My reading list"
+       }
+      ],
+      "font": "poppins",
+      "size": 66,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-log-reading-4",
+      "type": "shape",
+      "name": "Entry number disc",
+      "shape": "ellipse",
+      "x": 60,
+      "y": 450,
+      "w": 60,
+      "h": 60,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "bm3-log-reading-5",
+      "type": "text",
+      "name": "Entry number",
+      "x": 60,
+      "y": 462.18,
+      "w": 60,
+      "h": 35.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "poppins",
+      "size": 33,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-log-reading-6",
+      "type": "text",
+      "name": "Field label",
+      "x": 144,
+      "y": 456,
+      "w": 408,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-log-reading-7",
+      "type": "shape",
+      "name": "Book line",
+      "shape": "line",
+      "x": 144,
+      "y": 526.2,
+      "w": 408,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c66"
+      },
+      "stroke": {
+       "c": "#3b0d0c66",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "bm3-log-reading-8",
+      "type": "text",
+      "name": "Dates label",
+      "x": 144,
+      "y": 546,
+      "w": 408,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Started  /  Finished"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-log-reading-9",
+      "type": "shape",
+      "name": "Date line",
+      "shape": "line",
+      "x": 144,
+      "y": 616.2,
+      "w": 408,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c66"
+      },
+      "stroke": {
+       "c": "#3b0d0c66",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "bm3-log-reading-a",
+      "type": "shape",
+      "name": "Entry number disc",
+      "shape": "ellipse",
+      "x": 60,
+      "y": 684,
+      "w": 60,
+      "h": 60,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "bm3-log-reading-b",
+      "type": "text",
+      "name": "Entry number",
+      "x": 60,
+      "y": 696.18,
+      "w": 60,
+      "h": 35.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "poppins",
+      "size": 33,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-log-reading-c",
+      "type": "text",
+      "name": "Field label",
+      "x": 144,
+      "y": 690,
+      "w": 408,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-log-reading-d",
+      "type": "shape",
+      "name": "Book line",
+      "shape": "line",
+      "x": 144,
+      "y": 760.2,
+      "w": 408,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c66"
+      },
+      "stroke": {
+       "c": "#3b0d0c66",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "bm3-log-reading-e",
+      "type": "text",
+      "name": "Dates label",
+      "x": 144,
+      "y": 780,
+      "w": 408,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Started  /  Finished"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-log-reading-f",
+      "type": "shape",
+      "name": "Date line",
+      "shape": "line",
+      "x": 144,
+      "y": 850.2,
+      "w": 408,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c66"
+      },
+      "stroke": {
+       "c": "#3b0d0c66",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "bm3-log-reading-g",
+      "type": "shape",
+      "name": "Entry number disc",
+      "shape": "ellipse",
+      "x": 60,
+      "y": 918,
+      "w": 60,
+      "h": 60,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "bm3-log-reading-h",
+      "type": "text",
+      "name": "Entry number",
+      "x": 60,
+      "y": 930.18,
+      "w": 60,
+      "h": 35.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3"
+       }
+      ],
+      "font": "poppins",
+      "size": 33,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-log-reading-i",
+      "type": "text",
+      "name": "Field label",
+      "x": 144,
+      "y": 924,
+      "w": 408,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-log-reading-j",
+      "type": "shape",
+      "name": "Book line",
+      "shape": "line",
+      "x": 144,
+      "y": 994.2,
+      "w": 408,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c66"
+      },
+      "stroke": {
+       "c": "#3b0d0c66",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "bm3-log-reading-k",
+      "type": "text",
+      "name": "Dates label",
+      "x": 144,
+      "y": 1014,
+      "w": 408,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Started  /  Finished"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-log-reading-l",
+      "type": "shape",
+      "name": "Date line",
+      "shape": "line",
+      "x": 144,
+      "y": 1084.2,
+      "w": 408,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c66"
+      },
+      "stroke": {
+       "c": "#3b0d0c66",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "bm3-log-reading-m",
+      "type": "shape",
+      "name": "Entry number disc",
+      "shape": "ellipse",
+      "x": 60,
+      "y": 1152,
+      "w": 60,
+      "h": 60,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "bm3-log-reading-n",
+      "type": "text",
+      "name": "Entry number",
+      "x": 60,
+      "y": 1164.18,
+      "w": 60,
+      "h": 35.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4"
+       }
+      ],
+      "font": "poppins",
+      "size": 33,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-log-reading-o",
+      "type": "text",
+      "name": "Field label",
+      "x": 144,
+      "y": 1158,
+      "w": 408,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-log-reading-p",
+      "type": "shape",
+      "name": "Book line",
+      "shape": "line",
+      "x": 144,
+      "y": 1228.2,
+      "w": 408,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c66"
+      },
+      "stroke": {
+       "c": "#3b0d0c66",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "bm3-log-reading-q",
+      "type": "text",
+      "name": "Dates label",
+      "x": 144,
+      "y": 1248,
+      "w": 408,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Started  /  Finished"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-log-reading-r",
+      "type": "shape",
+      "name": "Date line",
+      "shape": "line",
+      "x": 144,
+      "y": 1318.2,
+      "w": 408,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c66"
+      },
+      "stroke": {
+       "c": "#3b0d0c66",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "bm3-log-reading-s",
+      "type": "shape",
+      "name": "Entry number disc",
+      "shape": "ellipse",
+      "x": 60,
+      "y": 1386,
+      "w": 60,
+      "h": 60,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "bm3-log-reading-t",
+      "type": "text",
+      "name": "Entry number",
+      "x": 60,
+      "y": 1398.18,
+      "w": 60,
+      "h": 35.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5"
+       }
+      ],
+      "font": "poppins",
+      "size": 33,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-log-reading-u",
+      "type": "text",
+      "name": "Field label",
+      "x": 144,
+      "y": 1392,
+      "w": 408,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-log-reading-v",
+      "type": "shape",
+      "name": "Book line",
+      "shape": "line",
+      "x": 144,
+      "y": 1462.2,
+      "w": 408,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c66"
+      },
+      "stroke": {
+       "c": "#3b0d0c66",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "bm3-log-reading-w",
+      "type": "text",
+      "name": "Dates label",
+      "x": 144,
+      "y": 1482,
+      "w": 408,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Started  /  Finished"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bm3-log-reading-x",
+      "type": "shape",
+      "name": "Date line",
+      "shape": "line",
+      "x": 144,
+      "y": 1552.2,
+      "w": 408,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c66"
+      },
+      "stroke": {
+       "c": "#3b0d0c66",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "bm3-log-reading-y",
+      "type": "text",
+      "name": "Brand",
+      "x": 60,
+      "y": 1692,
+      "w": 492,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5 books this term"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "bm3-log-reading",
+   "locale": "en",
+   "tags": [
+    "bookmark",
+    "reading log",
+    "tracker"
+   ]
+  }
+ }
+}

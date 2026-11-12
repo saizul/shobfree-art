@@ -1,0 +1,243 @@
+{
+ "id": "x2-mosaic-startup",
+ "title": {
+  "en": "Startup header, mosaic",
+  "bn": "স্টার্টআপ হেডার"
+ },
+ "category": "x-header",
+ "size": {
+  "w": 1500,
+  "h": 500,
+  "presetId": "x-header"
+ },
+ "tags": [
+  "x",
+  "startup",
+  "tech"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "x2-mosaic-startup",
+  "name": "Startup header, mosaic",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1500,
+   "h": 500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-header"
+  },
+  "pages": [
+   {
+    "id": "x2-mosaic-startup-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#18181b"
+    },
+    "objects": [
+     {
+      "id": "x2-mosaic-startup-0",
+      "type": "shape",
+      "name": "Mosaic",
+      "shape": "path",
+      "x": 960,
+      "y": 0,
+      "w": 540,
+      "h": 500,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "d": "M60 333.3L60 500L0 500ZM60 333.3L120 333.3L60 500ZM180 166.7L180 333.3L120 333.3ZM240 0L240 166.7L180 166.7ZM180 166.7L240 166.7L180 333.3ZM240 0L300 0L240 166.7ZM300 333.3L300 500L240 500ZM300 0L360 0L300 166.7ZM300 166.7L360 166.7L300 333.3ZM360 0L420 0L360 166.7ZM360 166.7L420 166.7L360 333.3ZM480 0L480 166.7L420 166.7ZM480 166.7L480 333.3L420 333.3ZM480 333.3L480 500L420 500ZM480 0L540 0L480 166.7ZM540 166.7L540 333.3L480 333.3ZM480 333.3L540 333.3L480 500Z"
+     },
+     {
+      "id": "x2-mosaic-startup-1",
+      "type": "shape",
+      "name": "Mosaic 2",
+      "shape": "path",
+      "x": 960,
+      "y": 0,
+      "w": 540,
+      "h": 500,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#22d3eed9"
+      },
+      "d": "M240 166.7L240 333.3L180 333.3ZM300 0L300 166.7L240 166.7ZM300 0L360 0L300 166.7ZM360 333.3L420 333.3L360 500ZM480 0L480 166.7L420 166.7ZM420 166.7L480 166.7L420 333.3ZM540 333.3L540 500L480 500Z"
+     },
+     {
+      "id": "x2-mosaic-startup-2",
+      "type": "shape",
+      "name": "Mosaic 3",
+      "shape": "path",
+      "x": 960,
+      "y": 0,
+      "w": 540,
+      "h": 500,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa33"
+      },
+      "d": "M300 0L300 166.7L240 166.7ZM300 166.7L300 333.3L240 333.3ZM240 333.3L300 333.3L240 500ZM480 166.7L480 333.3L420 333.3ZM540 166.7L540 333.3L480 333.3Z"
+     },
+     {
+      "id": "x2-mosaic-startup-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 420,
+      "y": 114.21,
+      "w": 520,
+      "h": 34.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Now in beta"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27.5,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true
+     },
+     {
+      "id": "x2-mosaic-startup-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 420,
+      "y": 158.59,
+      "w": 520,
+      "h": 104.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hisab — bookkeeping by voice"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 51.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "x2-mosaic-startup-5",
+      "type": "text",
+      "name": "Tagline",
+      "x": 420,
+      "y": 278.04,
+      "w": 520,
+      "h": 48.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Say the sale, we write the ledger"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 32.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "x2-mosaic-startup-6",
+      "type": "icon",
+      "name": "Icon hisab-app.ex",
+      "icon": "lucide:globe",
+      "x": 420,
+      "y": 351.34,
+      "w": 29.9,
+      "h": 29.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "x2-mosaic-startup-7",
+      "type": "text",
+      "name": "Detail",
+      "x": 460.3,
+      "y": 346.79,
+      "w": 227,
+      "h": 39,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "hisab-app.example"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 26,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "x2-mosaic-startup",
+   "locale": "en",
+   "tags": [
+    "x",
+    "startup",
+    "tech"
+   ]
+  }
+ }
+}

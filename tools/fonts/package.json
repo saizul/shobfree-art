@@ -1,0 +1,19 @@
+{
+  "name": "@art/tool-fonts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.ts && node src/preview.ts",
+    "sources": "node src/make-sources.ts",
+    "qa": "node src/bangla-qa.ts",
+    "test": "vitest run --root ../.. tools/fonts && playwright test -c playwright.config.ts"
+  },
+  "dependencies": {
+    "@art/schema": "*"
+  },
+  "devDependencies": {
+    "harfbuzzjs": "1.6.4",
+    "wawoff2": "2.0.1"
+  }
+}

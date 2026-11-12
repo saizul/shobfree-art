@@ -1,0 +1,415 @@
+{
+ "id": "bc3-geo-events-bn",
+ "title": {
+  "en": "Event planner card",
+  "bn": "ইভেন্ট প্ল্যানারের কার্ড"
+ },
+ "category": "business-card",
+ "size": {
+  "w": 1004,
+  "h": 650,
+  "presetId": "business-card-eu"
+ },
+ "tags": [
+  "business card",
+  "events",
+  "wedding",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "anek-bangla",
+  "montserrat"
+ ],
+ "pages": 2,
+ "palette": [
+  "#fff0f6",
+  "#3f0d2e",
+  "#be185d",
+  "#60a5fa",
+  "#831843"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bc3-geo-events-bn",
+  "name": "Event planner card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1004,
+   "h": 650,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "business-card-eu"
+  },
+  "pages": [
+   {
+    "id": "bc3-geo-events-bn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fff0f6"
+    },
+    "objects": [
+     {
+      "id": "bc3-geo-events-bn-0",
+      "type": "shape",
+      "name": "Quarter large",
+      "shape": "path",
+      "x": 601,
+      "y": 247,
+      "w": 403,
+      "h": 403,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      },
+      "d": "M403 403L0 403A403 403 0 0 1 403 0Z"
+     },
+     {
+      "id": "bc3-geo-events-bn-1",
+      "type": "shape",
+      "name": "Quarter small",
+      "shape": "path",
+      "x": 731,
+      "y": 206.05,
+      "w": 273,
+      "h": 273,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#60a5fa"
+      },
+      "d": "M273 0L273 273A273 273 0 0 1 0 0Z"
+     },
+     {
+      "id": "bc3-geo-events-bn-2",
+      "type": "shape",
+      "name": "Rings",
+      "shape": "path",
+      "x": 536,
+      "y": 559,
+      "w": 78,
+      "h": 78,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e66"
+      },
+      "d": "M0 39a39 39 0 1 0 78 0a39 39 0 1 0 -78 0ZM2.6 39a36.4 36.4 0 1 1 72.8 0a36.4 36.4 0 1 1 -72.8 0ZM19.5 39a19.5 19.5 0 1 0 39 0a19.5 19.5 0 1 0 -39 0ZM22.1 39a16.9 16.9 0 1 1 33.8 0a16.9 16.9 0 1 1 -33.8 0Z"
+     },
+     {
+      "id": "bc3-geo-events-bn-3",
+      "type": "text",
+      "name": "Name",
+      "x": 52,
+      "y": 52,
+      "w": 622.48,
+      "h": 69.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সুমাইয়া খাতুন"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 58.5,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc3-geo-events-bn-4",
+      "type": "text",
+      "name": "Role",
+      "x": 52,
+      "y": 130.78,
+      "w": 602.4,
+      "h": 45.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ইভেন্ট ম্যানেজার"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 31.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#831843"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc3-geo-events-bn-5",
+      "type": "icon",
+      "name": "Contact icon",
+      "icon": "lucide:phone",
+      "x": 52,
+      "y": 368.68,
+      "w": 28.6,
+      "h": 28.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      }
+     },
+     {
+      "id": "bc3-geo-events-bn-6",
+      "type": "text",
+      "name": "Contact",
+      "x": 94.25,
+      "y": 366.08,
+      "w": 540.07,
+      "h": 45.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "০১৭০০-০০০০০০"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc3-geo-events-bn-7",
+      "type": "icon",
+      "name": "Contact icon",
+      "icon": "lucide:mail",
+      "x": 52,
+      "y": 426.92,
+      "w": 28.6,
+      "h": 28.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      }
+     },
+     {
+      "id": "bc3-geo-events-bn-8",
+      "type": "text",
+      "name": "Contact",
+      "x": 94.25,
+      "y": 424.32,
+      "w": 540.07,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "sumaiya@utshob.example"
+       }
+      ],
+      "font": "montserrat",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc3-geo-events-bn-9",
+      "type": "icon",
+      "name": "Contact icon",
+      "icon": "lucide:globe",
+      "x": 52,
+      "y": 486.72,
+      "w": 28.6,
+      "h": 28.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      }
+     },
+     {
+      "id": "bc3-geo-events-bn-a",
+      "type": "text",
+      "name": "Contact",
+      "x": 94.25,
+      "y": 484.12,
+      "w": 540.07,
+      "h": 46.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "utshob.example"
+       }
+      ],
+      "font": "montserrat",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     }
+    ]
+   },
+   {
+    "id": "bc3-geo-events-bn-p2",
+    "name": "Back",
+    "bg": {
+     "t": "solid",
+     "c": "#3f0d2e"
+    },
+    "objects": [
+     {
+      "id": "bc3-geo-events-bn-b",
+      "type": "shape",
+      "name": "Corner disc",
+      "shape": "path",
+      "x": -136.5,
+      "y": -136.5,
+      "w": 273,
+      "h": 273,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      },
+      "d": "M0 136.5a136.5 136.5 0 1 0 273 0a136.5 136.5 0 1 0 -273 0Z"
+     },
+     {
+      "id": "bc3-geo-events-bn-c",
+      "type": "shape",
+      "name": "QR backing",
+      "shape": "rect",
+      "x": 666,
+      "y": 175.5,
+      "w": 299,
+      "h": 299,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 13
+     },
+     {
+      "id": "bc3-geo-events-bn-d",
+      "type": "qr",
+      "name": "QR code",
+      "x": 679,
+      "y": 188.5,
+      "w": 273,
+      "h": 273,
+      "rot": 0,
+      "opacity": 1,
+      "text": "https://utshob.example",
+      "fg": "#111111",
+      "bg": "#ffffff",
+      "ecc": "M"
+     },
+     {
+      "id": "bc3-geo-events-bn-e",
+      "type": "text",
+      "name": "Brand",
+      "x": 91,
+      "y": 261.37,
+      "w": 536,
+      "h": 69.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "উৎসব ইভেন্টস"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 58.5,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.18,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff0f6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc3-geo-events-bn-f",
+      "type": "text",
+      "name": "Tagline",
+      "x": 91,
+      "y": 343.4,
+      "w": 536,
+      "h": 45.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বিয়ে · জন্মদিন · কর্পোরেট"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 31.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff0f6"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "bc3-geo-events-bn",
+   "locale": "bn",
+   "tags": [
+    "business card",
+    "events",
+    "wedding",
+    "bangla"
+   ]
+  }
+ }
+}

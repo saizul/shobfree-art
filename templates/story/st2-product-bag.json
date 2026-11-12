@@ -1,0 +1,353 @@
+{
+ "id": "st2-product-bag",
+ "title": {
+  "en": "Handbag story",
+  "bn": "হ্যান্ডব্যাগ"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "fashion",
+  "bag",
+  "story"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display",
+  "noto-sans-bengali",
+  "noto-serif-bengali"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st2-product-bag",
+  "name": "Handbag story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st2-product-bag-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f4e9dc"
+    },
+    "objects": [
+     {
+      "id": "st2-product-bag-0",
+      "type": "shape",
+      "name": "Arch back",
+      "shape": "path",
+      "x": 43.2,
+      "y": 658.8,
+      "w": 993.6,
+      "h": 2816.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "d": "M0 2816.4L0 496.8A496.8 496.8 0 0 1 993.6 496.8L993.6 2816.4ZM496.8 2816.4L496.8 2816.4L496.8 496.8A0 0 0 0 0 496.8 496.8Z"
+     },
+     {
+      "id": "st2-product-bag-1",
+      "type": "image",
+      "name": "Photo: fashion",
+      "asset": "fashion-03",
+      "x": 118.8,
+      "y": 734.4,
+      "w": 842.4,
+      "h": 820.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 252,
+       "y": 0,
+       "w": 1095,
+       "h": 1067
+      },
+      "mask": {
+       "frame": "arch"
+      }
+     },
+     {
+      "id": "st2-product-bag-2",
+      "type": "shape",
+      "name": "Sparkle",
+      "shape": "path",
+      "x": 32.4,
+      "y": 777.6,
+      "w": 172.8,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5e6e42"
+      },
+      "d": "M86.4 0Q117.5 55.3 172.8 86.4Q117.5 117.5 86.4 172.8Q55.3 117.5 0 86.4Q55.3 55.3 86.4 0Z"
+     },
+     {
+      "id": "st2-product-bag-3",
+      "type": "shape",
+      "name": "Plus marks",
+      "shape": "path",
+      "x": 669.6,
+      "y": 249.6,
+      "w": 324,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a2280"
+      },
+      "d": "M21.9 28.2L30.5 28.2L30.5 40.1L42.4 40.1L42.4 48.8L30.5 48.8L30.5 60.6L21.9 60.6L21.9 48.8L10 48.8L10 40.1L21.9 40.1ZM188.5 15.2L197.1 15.2L197.1 27.1L209 27.1L209 35.7L197.1 35.7L197.1 47.6L188.5 47.6L188.5 35.7L176.6 35.7L176.6 27.1L188.5 27.1ZM210.8 53.9L219.4 53.9L219.4 65.7L231.3 65.7L231.3 74.4L219.4 74.4L219.4 86.3L210.8 86.3L210.8 74.4L198.9 74.4L198.9 65.7L210.8 65.7ZM212.1 32.4L220.7 32.4L220.7 44.3L232.6 44.3L232.6 52.9L220.7 52.9L220.7 64.8L212.1 64.8L212.1 52.9L200.2 52.9L200.2 44.3L212.1 44.3ZM210.5 28.6L219.1 28.6L219.1 40.5L231 40.5L231 49.1L219.1 49.1L219.1 61L210.5 61L210.5 49.1L198.6 49.1L198.6 40.5L210.5 40.5Z"
+     },
+     {
+      "id": "st2-product-bag-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 321.87,
+      "w": 907.2,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Handmade in Dhaka"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-product-bag-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 398.52,
+      "w": 907.2,
+      "h": 249.48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The everyday jute tote"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 118.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-product-bag-6",
+      "type": "shape",
+      "name": "Price disc",
+      "shape": "ellipse",
+      "x": 712.8,
+      "y": 1360.8,
+      "w": 302.4,
+      "h": 302.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 10.8,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "st2-product-bag-7",
+      "type": "text",
+      "name": "Old price",
+      "x": 750.6,
+      "y": 1449.9,
+      "w": 226.8,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,600"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 32.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true,
+      "strike": true
+     },
+     {
+      "id": "st2-product-bag-8",
+      "type": "text",
+      "name": "Price",
+      "x": 743.04,
+      "y": 1503.9,
+      "w": 241.92,
+      "h": 70.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,250"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 70.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-product-bag-c",
+      "type": "text",
+      "name": "Subheading",
+      "x": 86.4,
+      "y": 1628.87,
+      "w": 907.2,
+      "h": 60.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lined, zipped and strong enough for groceries."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 40.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st2-product-bag-e",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 384.95,
+      "y": 1732.97,
+      "w": 310.1,
+      "h": 91.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 45.885
+     },
+     {
+      "id": "st2-product-bag-d",
+      "type": "text",
+      "name": "Call to action",
+      "x": 418,
+      "y": 1751.32,
+      "w": 244,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop now"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fashion-03": {
+    "id": "fashion-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/fashion-03.webp",
+    "name": "fashion-03"
+   }
+  },
+  "meta": {
+   "templateId": "st2-product-bag",
+   "locale": "en",
+   "tags": [
+    "fashion",
+    "bag",
+    "story"
+   ]
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "shobfree-art",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*",
+    "tools/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @art/site",
+    "build": "npm run build -w @art/site",
+    "preview": "npm run preview -w @art/site",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tools/icons/tsconfig.json --noEmit",
+    "assets": "npm run build -w @art/tool-icons && npm run build -w @art/tool-fonts",
+    "check": "node tools/seo/check.mjs",
+    "qa:templates": "npm run qa -w @art/tool-templates"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vitest": "5.1.0",
+    "@playwright/test": "1.65.0"
+  }
+}

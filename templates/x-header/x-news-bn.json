@@ -1,0 +1,263 @@
+{
+ "id": "x-news-bn",
+ "title": {
+  "en": "News page header",
+  "bn": "সংবাদ পাতার হেডার"
+ },
+ "category": "x-header",
+ "size": {
+  "w": 1500,
+  "h": 500,
+  "presetId": "x-header"
+ },
+ "tags": [
+  "x",
+  "news",
+  "media"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "noto-serif-bengali",
+  "hind-siliguri",
+  "source-sans-3"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#7f1d1d",
+  "#c81e1e",
+  "#f59e0b",
+  "#8c2a1e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "x-news-bn",
+  "name": "News page header",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1500,
+   "h": 500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-header"
+  },
+  "pages": [
+   {
+    "id": "x-news-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ffffff"
+      },
+      {
+       "o": 1,
+       "c": "#fff5f0"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "x-news-bn-0",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-16",
+      "x": 0,
+      "y": 0,
+      "w": 750,
+      "h": 500,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 53,
+       "w": 1280,
+       "h": 853
+      }
+     },
+     {
+      "id": "x-news-bn-1",
+      "type": "shape",
+      "name": "Photo fade",
+      "shape": "rect",
+      "x": 412.5,
+      "y": 0,
+      "w": 338.5,
+      "h": 500,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#ffffff00"
+        },
+        {
+         "o": 1,
+         "c": "#ffffffe6"
+        }
+       ]
+      }
+     },
+     {
+      "id": "x-news-bn-2",
+      "type": "shape",
+      "name": "Slash",
+      "shape": "path",
+      "x": 710,
+      "y": -25,
+      "w": 90,
+      "h": 550,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e1e"
+      },
+      "d": "M60 0L90 0L30 550L0 550Z"
+     },
+     {
+      "id": "x-news-bn-3",
+      "type": "shape",
+      "name": "Slash thin",
+      "shape": "path",
+      "x": 780,
+      "y": -25,
+      "w": 50,
+      "h": 550,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f59e0b"
+      },
+      "d": "M40 0L50 0L10 550L0 550Z"
+     },
+     {
+      "id": "x-news-bn-4",
+      "type": "shape",
+      "name": "Dot grid",
+      "shape": "path",
+      "x": 1350,
+      "y": 40,
+      "w": 120,
+      "h": 70,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d40"
+      },
+      "d": "M0 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM0 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM0 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM0 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM0 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM16.3 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM32.6 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM48.9 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM65.1 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM81.4 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM97.7 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 35a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0ZM114 67a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+     },
+     {
+      "id": "x-news-bn-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 830,
+      "y": 72,
+      "w": 635,
+      "h": 231,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "প্রতিদিনের খবর"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 110,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "x-news-bn-6",
+      "type": "text",
+      "name": "Tagline",
+      "x": 830,
+      "y": 315.5,
+      "w": 635,
+      "h": 56.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সংক্ষেপে, নির্ভুল, বাংলায়।"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 37.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#8c2a1e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "x-news-bn-7",
+      "type": "text",
+      "name": "Contact",
+      "x": 830,
+      "y": 386.75,
+      "w": 635,
+      "h": 41.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "khobor.example"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 27.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-16": {
+    "id": "city-16",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/city-16.webp",
+    "name": "city-16"
+   }
+  },
+  "meta": {
+   "templateId": "x-news-bn",
+   "locale": "bn",
+   "tags": [
+    "x",
+    "news",
+    "media"
+   ]
+  }
+ }
+}

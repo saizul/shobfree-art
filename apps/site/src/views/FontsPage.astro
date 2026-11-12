@@ -1,0 +1,88 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { fontsManifest } from '../lib/data';
+import { editorHref, localePath, num, type Lang } from '../lib/i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const m = fontsManifest();
+const bn = m?.families.filter((f) => f.script === 'bn') ?? [];
+const latin = m?.families.filter((f) => f.script !== 'bn') ?? [];
+const cats = ['sans', 'serif', 'display', 'handwriting', 'mono'] as const;
+const catName = {
+  en: { sans: 'Sans serif', serif: 'Serif', display: 'Display', handwriting: 'Handwriting & script', mono: 'Monospace' },
+  bn: { sans: 'স্যান্স সেরিফ', serif: 'সেরিফ', display: 'ডিসপ্লে', handwriting: 'হাতের লেখা ও স্ক্রিপ্ট', mono: 'মনোস্পেস' },
+}[lang];
+const c = {
+  en: {
+    title: 'Free Bangla & English Fonts for Design | ShobFree Art',
+    description: 'Open-licence Bangla and English fonts ready in the editor. Every Bangla font is checked for correct conjuncts. No installing, free for commercial use.',
+    h1: 'Bangla and English fonts, ready to use',
+    lead: m
+      ? `${latin.length} Latin and ${bn.length} Bangla font families, all under open licences (OFL or Apache). No installing: they load in the editor when you pick them.`
+      : 'A collection of 100+ Latin and 10+ Bangla open-licence font families is being prepared. No installing: fonts load in the editor when you pick them.',
+    qa: 'Every Bangla font is tested with conjuncts such as ক্ষ, ত্র, শ্রী, দ্ব্য and র‍্যা before it is added. If a font breaks them, it is not included.',
+    bnH: 'Bangla fonts', latinH: 'Latin (English) fonts', name: 'Family', weights: 'Weights', license: 'Licence',
+    use: 'All fonts allow commercial use in your designs. Exported PNG, JPG and PDF files do not require the reader to have the font.',
+    cta: 'Try fonts in the editor', lic: 'Font licences and sources',
+  },
+  bn: {
+    title: 'ডিজাইনের জন্য ফ্রি বাংলা ও ইংরেজি ফন্ট | ShobFree Art',
+    description: 'এডিটরে তৈরি ওপেন-লাইসেন্স বাংলা ও ইংরেজি ফন্ট। প্রতিটা বাংলা ফন্ট যুক্তাক্ষরের জন্য যাচাই করা। ইনস্টল লাগে না, বাণিজ্যিক ব্যবহারও ফ্রি।',
+    h1: 'বাংলা ও ইংরেজি ফন্ট, ব্যবহারের জন্য তৈরি',
+    lead: m
+      ? `${num('bn', latin.length)}টি ল্যাটিন আর ${num('bn', bn.length)}টি বাংলা ফন্ট ফ্যামিলি, সবই ওপেন লাইসেন্সে (OFL বা Apache)। ইনস্টল করতে হয় না: বেছে নিলেই এডিটরে লোড হয়।`
+      : '১০০+ ল্যাটিন আর ১০+ বাংলা ওপেন-লাইসেন্স ফন্ট ফ্যামিলির সংগ্রহ তৈরি হচ্ছে। ইনস্টল করতে হয় না: বেছে নিলেই এডিটরে লোড হয়।',
+    qa: 'যোগ করার আগে প্রতিটা বাংলা ফন্ট ক্ষ, ত্র, শ্রী, দ্ব্য, র‍্যা-র মতো যুক্তাক্ষর দিয়ে পরীক্ষা করা হয়। কোনো ফন্টে এগুলো ভাঙলে সেটা রাখা হয় না।',
+    bnH: 'বাংলা ফন্ট', latinH: 'ল্যাটিন (ইংরেজি) ফন্ট', name: 'ফ্যামিলি', weights: 'ওজন', license: 'লাইসেন্স',
+    use: 'সব ফন্টই আপনার ডিজাইনে বাণিজ্যিক ব্যবহারের অনুমতি দেয়। এক্সপোর্ট করা PNG, JPG আর PDF দেখতে পাঠকের কাছে ফন্ট থাকা লাগে না।',
+    cta: 'এডিটরে ফন্ট চেষ্টা করুন', lic: 'ফন্টের লাইসেন্স ও উৎস',
+  },
+}[lang];
+---
+<SiteLayout lang={lang} title={c.title} description={c.description} crumbs={[{ name: lang === 'bn' ? 'ফন্ট' : 'Fonts', path: localePath(lang, '/fonts/') }]}>
+  <section class="hero">
+    <div class="wrap">
+      <h1>{c.h1}</h1>
+      <p class="lead">{c.lead}</p>
+      <div class="ctas"><a class="btn btn-primary btn-lg" href={editorHref(lang, { panel: 'text' })}>{c.cta}</a></div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap prose">
+      <p class="note">{c.qa}</p>
+      <p class="sample-bn" lang="bn" style="font-size:1.5rem">ক্ষ ত্র শ্রী দ্ব্য ঙ্গ র‍্যা কর্ম্ম ৫০%</p>
+      <p>{c.use}</p>
+    </div>
+  </section>
+  {bn.length > 0 && (
+    <section class="section" aria-labelledby="bnf-h">
+      <div class="wrap">
+        <h2 id="bnf-h">{c.bnH}</h2>
+        <div class="table-scroll">
+          <table class="sizes">
+            <thead><tr><th scope="col">{c.name}</th><th scope="col">{c.weights}</th><th scope="col">{c.license}</th></tr></thead>
+            <tbody>{bn.map((f) => <tr><td>{f.name}</td><td>{num(lang, f.weights.join(', '))}</td><td>{f.license}</td></tr>)}</tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  )}
+  {latin.length > 0 && (
+    <section class="section" aria-labelledby="lf-h">
+      <div class="wrap">
+        <h2 id="lf-h">{c.latinH}</h2>
+        {cats.map((k) => {
+          const list = latin.filter((f) => f.category === k);
+          return list.length > 0 && (
+            <div style="margin-bottom:20px">
+              <h3>{catName[k]} <span class="muted" style="font-weight:400">({num(lang, list.length)})</span></h3>
+              <p class="muted">{list.map((f) => f.name).join(' · ')}</p>
+            </div>
+          );
+        })}
+      </div>
+    </section>
+  )}
+  <section class="section"><div class="wrap"><a href={localePath(lang, '/licenses/')}>{c.lic} →</a></div></section>
+</SiteLayout>

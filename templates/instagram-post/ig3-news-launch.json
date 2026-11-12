@@ -1,0 +1,357 @@
+{
+ "id": "ig3-news-launch",
+ "title": {
+  "en": "Product news card",
+  "bn": "পণ্যের সংবাদ কার্ড"
+ },
+ "category": "instagram-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "news",
+  "tech",
+  "launch",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-sans",
+  "ibm-plex-mono"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ig3-news-launch",
+  "name": "Product news card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ig3-news-launch-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f1f5f9"
+    },
+    "objects": [
+     {
+      "id": "ig3-news-launch-0",
+      "type": "shape",
+      "name": "Brand bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      }
+     },
+     {
+      "id": "ig3-news-launch-1",
+      "type": "text",
+      "name": "Outlet",
+      "x": 64.8,
+      "y": 35.28,
+      "w": 648,
+      "h": 37.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Byte Daily"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f5f9"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-news-launch-2",
+      "type": "text",
+      "name": "Date",
+      "x": 540,
+      "y": 33.75,
+      "w": 475.2,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nov 2026"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 27,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f5f9"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-news-launch-3",
+      "type": "image",
+      "name": "Photo: tech",
+      "asset": "tech-04",
+      "x": 0,
+      "y": 108,
+      "w": 1080,
+      "h": 475.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 248,
+       "w": 1600,
+       "h": 704
+      }
+     },
+     {
+      "id": "ig3-news-launch-4",
+      "type": "shape",
+      "name": "Accent rule",
+      "shape": "rect",
+      "x": 0,
+      "y": 583.2,
+      "w": 1080,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "ig3-news-launch-6",
+      "type": "shape",
+      "name": "Label shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 548.64,
+      "w": 180.43,
+      "h": 67.99,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "radius": 6.48
+     },
+     {
+      "id": "ig3-news-launch-5",
+      "type": "text",
+      "name": "Label",
+      "x": 92.016,
+      "y": 563.7600000000001,
+      "w": 126,
+      "h": 37.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Launch"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 30.2,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-news-launch-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 686.32,
+      "w": 950.4,
+      "h": 140.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Local startup ships a Bangla keyboard with voice typing"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 69.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-news-launch-8",
+      "type": "text",
+      "name": "Summary",
+      "x": 64.8,
+      "y": 851.04,
+      "w": 950.4,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Works offline and learns your spelling over time."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 33.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-news-launch-9",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "line",
+      "x": 64.8,
+      "y": 965.3,
+      "w": 950.4,
+      "h": 2.59,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e2e8f0"
+      },
+      "stroke": {
+       "c": "#e2e8f0",
+       "w": 1.296,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "ig3-news-launch-a",
+      "type": "text",
+      "name": "Source",
+      "x": 64.8,
+      "y": 982.8,
+      "w": 648,
+      "h": 32.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "bytedaily.example"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 25.9,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig3-news-launch-b",
+      "type": "text",
+      "name": "Note",
+      "x": 540,
+      "y": 982.8,
+      "w": 475.2,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Link in bio"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "tech-04": {
+    "id": "tech-04",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/tech-04.webp",
+    "name": "tech-04"
+   }
+  },
+  "meta": {
+   "templateId": "ig3-news-launch",
+   "locale": "en",
+   "tags": [
+    "news",
+    "tech",
+    "launch",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "id": "yt3-split-vlog",
+ "title": {
+  "en": "Travel vlog thumbnail",
+  "bn": "ট্রাভেল ভ্লগ থাম্বনেইল"
+ },
+ "category": "youtube-thumbnail",
+ "size": {
+  "w": 1280,
+  "h": 720,
+  "presetId": "yt-thumb"
+ },
+ "tags": [
+  "youtube",
+  "vlog",
+  "travel",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "roboto",
+  "anton"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "yt3-split-vlog",
+  "name": "Travel vlog thumbnail",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1280,
+   "h": 720,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "yt-thumb"
+  },
+  "pages": [
+   {
+    "id": "yt3-split-vlog-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#e6f4f1"
+    },
+    "objects": [
+     {
+      "id": "yt3-split-vlog-0",
+      "type": "image",
+      "name": "Photo: bangladesh",
+      "asset": "bangladesh-08",
+      "x": 601.6,
+      "y": 0,
+      "w": 678.4,
+      "h": 720,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 198,
+       "y": 0,
+       "w": 885,
+       "h": 939
+      },
+      "mask": {
+       "d": "M.16 0H1V1H0Z"
+      }
+     },
+     {
+      "id": "yt3-split-vlog-1",
+      "type": "shape",
+      "name": "Edge stripe",
+      "shape": "path",
+      "x": 580,
+      "y": 0,
+      "w": 130.14,
+      "h": 720,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "d": "M130.144 0L148.144 0L18 720L0 720Z"
+     },
+     {
+      "id": "yt3-split-vlog-3",
+      "type": "shape",
+      "name": "Badge shape",
+      "shape": "rect",
+      "x": 43.2,
+      "y": 43.2,
+      "w": 195.84,
+      "h": 70.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "radius": 7.2
+     },
+     {
+      "id": "yt3-split-vlog-2",
+      "type": "text",
+      "name": "Badge",
+      "x": 69.12,
+      "y": 57.6,
+      "w": 144,
+      "h": 41.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "VLOG 32"
+       }
+      ],
+      "font": "roboto",
+      "size": 28.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt3-split-vlog-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 43.2,
+      "y": 176.1,
+      "w": 544,
+      "h": 403.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "I slept on a "
+       },
+       {
+        "text": "river boat",
+        "fill": "#0b6e6d"
+       }
+      ],
+      "font": "anton",
+      "size": 134.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt3-split-vlog-5",
+      "type": "text",
+      "name": "Channel",
+      "x": 43.2,
+      "y": 648,
+      "w": 515.2,
+      "h": 35.53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nadia Travels"
+       }
+      ],
+      "font": "roboto",
+      "size": 24.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "bangladesh-08": {
+    "id": "bangladesh-08",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 939,
+    "url": "/templates/assets/bangladesh-08.webp",
+    "name": "bangladesh-08"
+   }
+  },
+  "meta": {
+   "templateId": "yt3-split-vlog",
+   "locale": "en",
+   "tags": [
+    "youtube",
+    "vlog",
+    "travel",
+    "english"
+   ]
+  }
+ }
+}

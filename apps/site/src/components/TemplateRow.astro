@@ -1,0 +1,41 @@
+---
+/** Horizontally scrolling row of real template thumbnails (CSS scroll-snap; arrow buttons are a tiny progressive enhancement). */
+import type { TemplateMeta } from '@art/schema';
+import { editorHref, num, type Lang } from '../lib/i18n';
+interface Props { lang: Lang; id: string; title: string; href: string; items: TemplateMeta[]; total: number }
+const { lang, id, title, href, items, total } = Astro.props;
+const H = 220; // display height of a card in px (CSS scales it down on phones)
+const card = (t: TemplateMeta) => {
+  const ar = Math.min(1.9, Math.max(0.56, t.size.w / t.size.h));
+  const real = t.size.w / t.size.h;
+  return { w: Math.round(H * ar), iw: real >= 1 ? 400 : Math.round(400 * real), ih: real >= 1 ? Math.round(400 / real) : 400 };
+};
+const t = lang === 'bn'
+  ? { all: `সব দেখুন (${num('bn', total)})`, prev: 'আগেরগুলো', next: 'পরেরগুলো', open: 'এডিট করুন' }
+  : { all: `See all (${total})`, prev: 'Scroll back', next: 'Scroll forward', open: 'Edit this' };
+---
+<section class="trow" aria-labelledby={`row-${id}`}>
+  <div class="trow__head">
+    <h3 id={`row-${id}`}>{title}</h3>
+    <div class="trow__nav">
+      <a class="trow__all" href={href}>{t.all}</a>
+      <button class="trow__btn" type="button" data-dir="-1" aria-label={t.prev} hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg></button>
+      <button class="trow__btn" type="button" data-dir="1" aria-label={t.next} hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg></button>
+    </div>
+  </div>
+  <ul class="trow__list">
+    {items.map((m) => {
+      const c = card(m);
+      const name = (lang === 'bn' && m.title.bn) || m.title.en;
+      return (
+        <li style={`--w:${c.w}px`}>
+          <a class="rcard" href={editorHref(lang, { template: m.id })}>
+            <span class="rcard__mat"><img src={m.thumb} alt="" width={c.iw} height={c.ih} loading="lazy" decoding="async" /><span class="rcard__go" aria-hidden="true">{t.open}</span></span>
+            <span class="rcard__t">{name}</span>
+          </a>
+        </li>
+      );
+    })}
+  </ul>
+</section>
+<!-- arrow buttons: /site-js/rows.js (loaded by the home page, external file so a strict CSP works) -->

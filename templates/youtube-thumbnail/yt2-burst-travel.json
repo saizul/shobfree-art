@@ -1,0 +1,266 @@
+{
+ "id": "yt2-burst-travel",
+ "title": {
+  "en": "Travel vlog thumbnail",
+  "bn": "ভ্রমণ ভ্লগ থাম্বনেইল"
+ },
+ "category": "youtube-thumbnail",
+ "size": {
+  "w": 1280,
+  "h": 720,
+  "presetId": "yt-thumb"
+ },
+ "tags": [
+  "youtube",
+  "travel",
+  "vlog"
+ ],
+ "locale": "en",
+ "fonts": [
+  "roboto",
+  "anton"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "yt2-burst-travel",
+  "name": "Travel vlog thumbnail",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1280,
+   "h": 720,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "yt-thumb"
+  },
+  "pages": [
+   {
+    "id": "yt2-burst-travel-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 120,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0b6e6d"
+      },
+      {
+       "o": 1,
+       "c": "#084f4e"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "yt2-burst-travel-0",
+      "type": "shape",
+      "name": "Sunburst",
+      "shape": "path",
+      "x": 371.2,
+      "y": -265.6,
+      "w": 1280,
+      "h": 1280,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff1a"
+      },
+      "d": "M640 640L1545.1 640L1539.4 741.3ZM640 640L1522.4 841.4L1494.3 938.9ZM640 640L1455.5 1032.7L1406.4 1121.5ZM640 640L1347.6 1204.3L1280 1280ZM640 640L1204.3 1347.6L1121.5 1406.4ZM640 640L1032.7 1455.5L938.9 1494.3ZM640 640L841.4 1522.4L741.3 1539.4ZM640 640L640 1545.1L538.7 1539.4ZM640 640L438.6 1522.4L341.1 1494.3ZM640 640L247.3 1455.5L158.5 1406.4ZM640 640L75.7 1347.6L0 1280ZM640 640L-67.6 1204.3L-126.4 1121.5ZM640 640L-175.5 1032.7L-214.3 938.9ZM640 640L-242.4 841.4L-259.4 741.3ZM640 640L-265.1 640L-259.4 538.7ZM640 640L-242.4 438.6L-214.3 341.1ZM640 640L-175.5 247.3L-126.4 158.5ZM640 640L-67.6 75.7L0 0ZM640 640L75.7 -67.6L158.5 -126.4ZM640 640L247.3 -175.5L341.1 -214.3ZM640 640L438.6 -242.4L538.7 -259.4ZM640 640L640 -265.1L741.3 -259.4ZM640 640L841.4 -242.4L938.9 -214.3ZM640 640L1032.7 -175.5L1121.5 -126.4ZM640 640L1204.3 -67.6L1280 0ZM640 640L1347.6 75.7L1406.4 158.5ZM640 640L1455.5 247.3L1494.3 341.1ZM640 640L1522.4 438.6L1539.4 538.7Z"
+     },
+     {
+      "id": "yt2-burst-travel-1",
+      "type": "shape",
+      "name": "Photo ring",
+      "shape": "ellipse",
+      "x": 726.8,
+      "y": 90,
+      "w": 568.8,
+      "h": 568.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "shadow": {
+       "c": "#00000059",
+       "x": 0,
+       "y": 10.8,
+       "blur": 36
+      }
+     },
+     {
+      "id": "yt2-burst-travel-2",
+      "type": "image",
+      "name": "Photo: beach",
+      "asset": "beach-02",
+      "x": 744.8,
+      "y": 108,
+      "w": 532.8,
+      "h": 532.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 230,
+       "y": 0,
+       "w": 820,
+       "h": 820
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "yt2-burst-travel-4",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 43.2,
+      "y": 65.22,
+      "w": 284.8,
+      "h": 88.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "radius": 44.1
+     },
+     {
+      "id": "yt2-burst-travel-3",
+      "type": "text",
+      "name": "Tag",
+      "x": 75.6,
+      "y": 83.22,
+      "w": 220,
+      "h": 52.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "NEW VLOG"
+       }
+      ],
+      "font": "roboto",
+      "size": 36,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt2-burst-travel-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 43.2,
+      "y": 175.02,
+      "w": 640,
+      "h": 364.56,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saint Martin on a student budget"
+       }
+      ],
+      "font": "anton",
+      "size": 124,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt2-burst-travel-6",
+      "type": "text",
+      "name": "Headline 2",
+      "x": 57.6,
+      "y": 575.58,
+      "w": 640,
+      "h": 79.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Full cost inside"
+       }
+      ],
+      "font": "anton",
+      "size": 79.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "autoH": true,
+      "bgBox": {
+       "c": "#06373a",
+       "pad": 14.4,
+       "radius": 7.2
+      }
+     },
+     {
+      "id": "yt2-burst-travel-7",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 640,
+      "y": 57.6,
+      "w": 115.2,
+      "h": 100.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M0 85.7Q23 15.1 94.5 13.1L94.5 23.2Q23 25.2 0 95.8ZM115.2 8.1L81.6 -10.9L88 43.9Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "beach-02": {
+    "id": "beach-02",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 820,
+    "url": "/templates/assets/beach-02.webp",
+    "name": "beach-02"
+   }
+  },
+  "meta": {
+   "templateId": "yt2-burst-travel",
+   "locale": "en",
+   "tags": [
+    "youtube",
+    "travel",
+    "vlog"
+   ]
+  }
+ }
+}

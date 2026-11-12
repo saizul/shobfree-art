@@ -1,0 +1,545 @@
+{
+ "id": "an2-stats-gym",
+ "title": {
+  "en": "Gym milestone",
+  "bn": "জিমের মাইলফলক"
+ },
+ "category": "announcement",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "fitness",
+  "gym",
+  "milestone"
+ ],
+ "locale": "en",
+ "fonts": [
+  "source-sans-3",
+  "oswald"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "an2-stats-gym",
+  "name": "Gym milestone",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "an2-stats-gym-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#18181b"
+    },
+    "objects": [
+     {
+      "id": "an2-stats-gym-0",
+      "type": "image",
+      "name": "Photo: fitness",
+      "asset": "fitness-07",
+      "x": 0,
+      "y": 604.8,
+      "w": 1080,
+      "h": 475.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 182,
+       "w": 1600,
+       "h": 704
+      },
+      "mask": {
+       "d": "M0 .16L1 0V1H0Z"
+      }
+     },
+     {
+      "id": "an2-stats-gym-1",
+      "type": "shape",
+      "name": "Photo shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 604.8,
+      "w": 1080,
+      "h": 475.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#fafafa00"
+        },
+        {
+         "o": 1,
+         "c": "#fafafa59"
+        }
+       ]
+      }
+     },
+     {
+      "id": "an2-stats-gym-2",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 756,
+      "y": 75.6,
+      "w": 259.2,
+      "h": 259.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e63580"
+      },
+      "d": "M0 129.6a129.6 129.6 0 1 0 259.2 0a129.6 129.6 0 1 0 -259.2 0ZM10.8 129.6a118.8 118.8 0 1 1 237.6 0a118.8 118.8 0 1 1 -237.6 0Z"
+     },
+     {
+      "id": "an2-stats-gym-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 117.03,
+      "w": 756,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thank you, members"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 31.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-stats-gym-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 185.58,
+      "w": 928.8,
+      "h": 206.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Five years of sweat and smiles"
+       }
+      ],
+      "font": "oswald",
+      "size": 101,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-stats-gym-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 418.62,
+      "w": 864,
+      "h": 58.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Celebrate with a free class every Friday this month."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 38.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-stats-gym-6",
+      "type": "shape",
+      "name": "Stat card",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 561.6,
+      "w": 291.6,
+      "h": 226.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 32.400000000000006,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 10.8,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "an2-stats-gym-7",
+      "type": "text",
+      "name": "Stat value",
+      "x": 97.2,
+      "y": 598.03,
+      "w": 248.4,
+      "h": 101,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5"
+       }
+      ],
+      "font": "oswald",
+      "size": 101,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-stats-gym-8",
+      "type": "text",
+      "name": "Stat label",
+      "x": 97.2,
+      "y": 709.83,
+      "w": 248.4,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Years"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-stats-gym-9",
+      "type": "shape",
+      "name": "Stat card",
+      "shape": "rect",
+      "x": 394.2,
+      "y": 561.6,
+      "w": 291.6,
+      "h": 226.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 32.400000000000006,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 10.8,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "an2-stats-gym-a",
+      "type": "text",
+      "name": "Stat value",
+      "x": 415.8,
+      "y": 598.03,
+      "w": 248.4,
+      "h": 101,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1,200"
+       }
+      ],
+      "font": "oswald",
+      "size": 101,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-stats-gym-b",
+      "type": "text",
+      "name": "Stat label",
+      "x": 415.8,
+      "y": 709.83,
+      "w": 248.4,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Members"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-stats-gym-c",
+      "type": "shape",
+      "name": "Stat card",
+      "shape": "rect",
+      "x": 712.8,
+      "y": 561.6,
+      "w": 291.6,
+      "h": 226.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 32.400000000000006,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 10.8,
+       "blur": 32.400000000000006
+      }
+     },
+     {
+      "id": "an2-stats-gym-d",
+      "type": "text",
+      "name": "Stat value",
+      "x": 734.4,
+      "y": 598.03,
+      "w": 248.4,
+      "h": 101,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "18"
+       }
+      ],
+      "font": "oswald",
+      "size": 101,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-stats-gym-e",
+      "type": "text",
+      "name": "Stat label",
+      "x": 734.4,
+      "y": 709.83,
+      "w": 248.4,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Coaches"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-stats-gym-g",
+      "type": "shape",
+      "name": "Brand shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 939.6,
+      "w": 320.43,
+      "h": 75.54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "radius": 37.769999999999996
+     },
+     {
+      "id": "an2-stats-gym-f",
+      "type": "text",
+      "name": "Brand",
+      "x": 102.816,
+      "y": 954.7199999999999,
+      "w": 266,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Iron Yard Gym"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "an2-stats-gym-i",
+      "type": "shape",
+      "name": "Website shape",
+      "shape": "rect",
+      "x": 635.86,
+      "y": 939.6,
+      "w": 368.54,
+      "h": 70.23,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 35.115
+     },
+     {
+      "id": "an2-stats-gym-h",
+      "type": "text",
+      "name": "Website",
+      "x": 661.128,
+      "y": 953.6399999999999,
+      "w": 318,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ironyard.example"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fitness-07": {
+    "id": "fitness-07",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/fitness-07.webp",
+    "name": "fitness-07"
+   }
+  },
+  "meta": {
+   "templateId": "an2-stats-gym",
+   "locale": "en",
+   "tags": [
+    "fitness",
+    "gym",
+    "milestone"
+   ]
+  }
+ }
+}

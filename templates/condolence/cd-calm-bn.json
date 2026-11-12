@@ -1,0 +1,286 @@
+{
+ "id": "cd-calm-bn",
+ "title": {
+  "en": "Condolence with photo",
+  "bn": "শোকবার্তা (ছবি)"
+ },
+ "category": "condolence",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "condolence",
+  "mourning",
+  "obituary"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "noto-sans-bengali",
+  "tiro-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f5f5f4",
+  "#1c1917",
+  "#292524",
+  "#a8a29e",
+  "#44403c"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "cd-calm-bn",
+  "name": "Condolence with photo",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "cd-calm-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f5f5f4"
+      },
+      {
+       "o": 1,
+       "c": "#e7e5e4"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "cd-calm-bn-0",
+      "type": "shape",
+      "name": "Frame",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c191759"
+      },
+      "d": "M43.2 43.2L1036.8 43.2L1036.8 1036.8L43.2 1036.8ZM45.900000000000006 45.900000000000006L45.900000000000006 1034.1000000000001L1034.1000000000001 1034.1000000000001L1034.1000000000001 45.900000000000006ZM62.6 62.6L1017.4 62.6L1017.4 1017.4L62.6 1017.4ZM63.99 63.99L63.99 1016.01L1016.01 1016.01L1016.01 63.99Z"
+     },
+     {
+      "id": "cd-calm-bn-1",
+      "type": "shape",
+      "name": "Photo frame",
+      "shape": "ellipse",
+      "x": 388.8,
+      "y": 97.2,
+      "w": 302.4,
+      "h": 372.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#a8a29e",
+       "w": 5.4
+      }
+     },
+     {
+      "id": "cd-calm-bn-2",
+      "type": "shape",
+      "name": "Photo placeholder",
+      "shape": "rect",
+      "x": 399.6,
+      "y": 108,
+      "w": 280.8,
+      "h": 351,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#d6d3d1"
+        },
+        {
+         "o": 1,
+         "c": "#a8a29e"
+        }
+       ]
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "cd-calm-bn-3",
+      "type": "shape",
+      "name": "Photo placeholder art",
+      "shape": "path",
+      "x": 399.6,
+      "y": 108,
+      "w": 280.8,
+      "h": 351,
+      "rot": 0,
+      "opacity": 0.22,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "d": "M119.1 153H161.7Q168.5 153 168.5 159.8V191.2Q168.5 198 161.7 198H119.1Q112.3 198 112.3 191.2V159.8Q112.3 153 119.1 153ZM120.3 157Q116.3 157 116.3 161V190Q116.3 194 120.3 194H160.5Q164.5 194 164.5 190V161Q164.5 157 160.5 157ZM146.6 167.4a5.1 5.1 0 1 0 10.1 0a5.1 5.1 0 1 0 -10.1 0ZM116.3 189.9L132.5 175.5L144.9 184.5L152.8 179.1L164.5 189L164.5 194L116.3 194Z",
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "cd-calm-bn-4",
+      "type": "shape",
+      "name": "Sprig",
+      "shape": "path",
+      "x": 421.2,
+      "y": 939.6,
+      "w": 237.6,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c191780"
+      },
+      "d": "M0 31.4Q118.8 19.4 237.6 31.4L237.6 33.4Q118.8 21.4 0 33.4ZM26 28Q41.8 25.6 51.1 38.6Q35.2 41.1 26 28ZM63.1 22.8Q57.1 8 67.7 -4Q73.7 10.8 63.1 22.8ZM100.2 19.8Q116.1 17.4 125.3 30.4Q109.5 32.9 100.2 19.8ZM137.4 19.8Q131.4 5 142 -7Q148 7.9 137.4 19.8ZM174.5 22.8Q190.3 20.3 199.6 33.4Q183.7 35.9 174.5 22.8ZM211.6 28Q205.6 13.2 216.2 1.2Q222.2 16.1 211.6 28Z"
+     },
+     {
+      "id": "cd-calm-bn-l",
+      "type": "text",
+      "name": "Kicker",
+      "x": 97.2,
+      "y": 506.6,
+      "w": 885.6,
+      "h": 43.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "গভীর শোক"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 28.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cd-calm-bn-m",
+      "type": "text",
+      "name": "Headline",
+      "x": 97.2,
+      "y": 570.73,
+      "w": 885.6,
+      "h": 96.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "আলহাজ্ব আব্দুর রহিম"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 71.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cd-calm-bn-n",
+      "type": "text",
+      "name": "Message",
+      "x": 118.8,
+      "y": 683.85,
+      "w": 842.4,
+      "h": 159.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "১৯৪৮ – ২০২৬\nআমরা তাঁর আত্মার শান্তি কামনা করি এবং শোকসন্তপ্ত পরিবারের প্রতি সমবেদনা জানাই।"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 35.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cd-calm-bn-o",
+      "type": "text",
+      "name": "Sender",
+      "x": 97.2,
+      "y": 868.45,
+      "w": 885.6,
+      "h": 45.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "পরিবারবর্গ"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 30.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "cd-calm-bn",
+   "locale": "bn",
+   "tags": [
+    "condolence",
+    "mourning",
+    "obituary"
+   ]
+  }
+ }
+}

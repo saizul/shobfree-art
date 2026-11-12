@@ -1,0 +1,298 @@
+{
+ "id": "em3-promo-books",
+ "title": {
+  "en": "Bookshop promo email header",
+  "bn": "বইয়ের দোকানের প্রোমো ইমেইল হেডার"
+ },
+ "category": "email-header",
+ "size": {
+  "w": 1200,
+  "h": 400,
+  "presetId": "email-header"
+ },
+ "tags": [
+  "email header",
+  "books",
+  "promo",
+  "sale"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "em3-promo-books",
+  "name": "Bookshop promo email header",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 400,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "email-header"
+  },
+  "pages": [
+   {
+    "id": "em3-promo-books-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0b3b2e"
+      },
+      {
+       "o": 1,
+       "c": "#0f4d3c"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "em3-promo-books-0",
+      "type": "shape",
+      "name": "Photo backing",
+      "shape": "rect",
+      "x": 696,
+      "y": 0,
+      "w": 504,
+      "h": 400,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d5e4b"
+      },
+      "mask": {
+       "d": "M.18 0H1V1H0Z"
+      }
+     },
+     {
+      "id": "em3-promo-books-1",
+      "type": "image",
+      "name": "Photo: books",
+      "asset": "books-06",
+      "x": 696,
+      "y": 0,
+      "w": 504,
+      "h": 400,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 128,
+       "y": 0,
+       "w": 1344,
+       "h": 1067
+      },
+      "mask": {
+       "d": "M.18 0H1V1H0Z"
+      }
+     },
+     {
+      "id": "em3-promo-books-2",
+      "type": "shape",
+      "name": "Slant stripe",
+      "shape": "path",
+      "x": 680,
+      "y": 0,
+      "w": 106.72,
+      "h": 400,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "d": "M90.72 0L106.72 0L16 400L0 400Z"
+     },
+     {
+      "id": "em3-promo-books-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 48,
+      "y": 102.88,
+      "w": 600,
+      "h": 24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Patabahar Books"
+       }
+      ],
+      "font": "lato",
+      "size": 16,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "em3-promo-books-4",
+      "type": "text",
+      "name": "Offer",
+      "x": 48,
+      "y": 130.88,
+      "w": 624,
+      "h": 76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "25% OFF"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 80,
+      "weight": 700,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "em3-promo-books-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 48,
+      "y": 210.88,
+      "w": 600,
+      "h": 30.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book fair preview sale"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 28,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "em3-promo-books-7",
+      "type": "shape",
+      "name": "Code shape",
+      "shape": "rect",
+      "x": 48,
+      "y": 257.12,
+      "w": 171.8,
+      "h": 40,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "radius": 20
+     },
+     {
+      "id": "em3-promo-books-6",
+      "type": "text",
+      "name": "Code",
+      "x": 62.4,
+      "y": 265.12,
+      "w": 143,
+      "h": 24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Code: READ25"
+       }
+      ],
+      "font": "lato",
+      "size": 16,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "em3-promo-books-8",
+      "type": "text",
+      "name": "Validity",
+      "x": 312,
+      "y": 265.12,
+      "w": 360,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ends 31 January"
+       }
+      ],
+      "font": "lato",
+      "size": 14.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "books-06": {
+    "id": "books-06",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/books-06.webp",
+    "name": "books-06"
+   }
+  },
+  "meta": {
+   "templateId": "em3-promo-books",
+   "locale": "en",
+   "tags": [
+    "email header",
+    "books",
+    "promo",
+    "sale"
+   ]
+  }
+ }
+}

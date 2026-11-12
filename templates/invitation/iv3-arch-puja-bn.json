@@ -1,0 +1,281 @@
+{
+ "id": "iv3-arch-puja-bn",
+ "title": {
+  "en": "Puja invitation",
+  "bn": "পূজার নিমন্ত্রণ"
+ },
+ "category": "invitation",
+ "size": {
+  "w": 1500,
+  "h": 2100,
+  "presetId": "invitation-5x7"
+ },
+ "tags": [
+  "invitation",
+  "puja",
+  "festival",
+  "family"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "noto-sans-bengali",
+  "tiro-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff4e0",
+  "#5c0a0a",
+  "#b4161e",
+  "#f2a900",
+  "#7c2d12"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "iv3-arch-puja-bn",
+  "name": "Puja invitation",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1500,
+   "h": 2100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "invitation-5x7"
+  },
+  "pages": [
+   {
+    "id": "iv3-arch-puja-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fff4e0"
+      },
+      {
+       "o": 1,
+       "c": "#ffe8bf"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "iv3-arch-puja-bn-0",
+      "type": "shape",
+      "name": "Arch line",
+      "shape": "path",
+      "x": 270,
+      "y": 75,
+      "w": 960,
+      "h": 786,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b4161e"
+      },
+      "d": "M0 786L0 480A480 480 0 0 1 960 480L960 786ZM7.5 786L952.5 786L952.5 480A472.5 472.5 0 0 0 7.5 480Z"
+     },
+     {
+      "id": "iv3-arch-puja-bn-1",
+      "type": "image",
+      "name": "Photo: festival",
+      "asset": "festival-01",
+      "x": 300,
+      "y": 105,
+      "w": 900,
+      "h": 756,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 294,
+       "w": 1205,
+       "h": 1012
+      },
+      "mask": {
+       "frame": "arch"
+      }
+     },
+     {
+      "id": "iv3-arch-puja-bn-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 150,
+      "y": 978.55,
+      "w": 1200,
+      "h": 67.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শারদীয় শুভেচ্ছা"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 45,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#b4161e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv3-arch-puja-bn-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 150,
+      "y": 1083.55,
+      "w": 1200,
+      "h": 382.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বাড়ির দুর্গাপূজায় নিমন্ত্রণ"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 141.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5c0a0a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv3-arch-puja-bn-4",
+      "type": "text",
+      "name": "Message",
+      "x": 150,
+      "y": 1511.41,
+      "w": 1200,
+      "h": 148.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মায়ের আগমনে অঞ্জলি, প্রসাদ ও সন্ধ্যারতিতে সপরিবারে আপনাকে সাদর নিমন্ত্রণ।"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 49.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7c2d12"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv3-arch-puja-bn-5",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "line",
+      "x": 600,
+      "y": 1712.41,
+      "w": 300,
+      "h": 6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b4161e"
+      },
+      "stroke": {
+       "c": "#b4161e",
+       "w": 3,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "iv3-arch-puja-bn-6",
+      "type": "text",
+      "name": "Date",
+      "x": 150,
+      "y": 1770.91,
+      "w": 1200,
+      "h": 76.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মহাষষ্ঠী থেকে বিজয়া দশমী"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 56.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5c0a0a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv3-arch-puja-bn-7",
+      "type": "text",
+      "name": "Venue",
+      "x": 150,
+      "y": 1869.96,
+      "w": 1200,
+      "h": 67.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "চৌধুরী বাড়ি, গোপালগঞ্জ"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 45,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7c2d12"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "festival-01": {
+    "id": "festival-01",
+    "mime": "image/webp",
+    "w": 1205,
+    "h": 1600,
+    "url": "/templates/assets/festival-01.webp",
+    "name": "festival-01"
+   }
+  },
+  "meta": {
+   "templateId": "iv3-arch-puja-bn",
+   "locale": "bn",
+   "tags": [
+    "invitation",
+    "puja",
+    "festival",
+    "family"
+   ]
+  }
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "id": "lg-tile-green",
+ "title": {
+  "en": "Leaf app logo",
+  "bn": "পাতার লোগো"
+ },
+ "category": "logo",
+ "size": {
+  "w": 500,
+  "h": 500,
+  "presetId": "logo"
+ },
+ "tags": [
+  "logo",
+  "app",
+  "nature"
+ ],
+ "locale": "en",
+ "fonts": [
+  "poppins",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "lg-tile-green",
+  "name": "Leaf app logo",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 500,
+   "h": 500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "logo"
+  },
+  "pages": [
+   {
+    "id": "lg-tile-green-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ecfdf5"
+    },
+    "objects": [
+     {
+      "id": "lg-tile-green-0",
+      "type": "shape",
+      "name": "Icon tile",
+      "shape": "rect",
+      "x": 165,
+      "y": 70,
+      "w": 170,
+      "h": 170,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 135,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#047857"
+        },
+        {
+         "o": 1,
+         "c": "#035a41"
+        }
+       ]
+      },
+      "radius": 45,
+      "shadow": {
+       "c": "#04785759",
+       "x": 0,
+       "y": 10,
+       "blur": 25
+      }
+     },
+     {
+      "id": "lg-tile-green-1",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:sprout",
+      "x": 199,
+      "y": 104,
+      "w": 102,
+      "h": 102,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "lg-tile-green-2",
+      "type": "text",
+      "name": "Brand name",
+      "x": 30,
+      "y": 323.5,
+      "w": 440,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sobuj"
+       }
+      ],
+      "font": "poppins",
+      "size": 50,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lg-tile-green-3",
+      "type": "text",
+      "name": "Tagline",
+      "x": 30,
+      "y": 385,
+      "w": 440,
+      "h": 31.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Plants & gardening"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 21,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "lg-tile-green",
+   "locale": "en",
+   "tags": [
+    "logo",
+    "app",
+    "nature"
+   ]
+  }
+ }
+}

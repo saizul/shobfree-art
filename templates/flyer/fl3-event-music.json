@@ -1,0 +1,751 @@
+{
+ "id": "fl3-event-music",
+ "title": {
+  "en": "Acoustic night flyer",
+  "bn": "অ্যাকুস্টিক নাইটের ফ্লায়ার"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 1748,
+  "h": 2480,
+  "presetId": "a5"
+ },
+ "tags": [
+  "flyer",
+  "music",
+  "concert",
+  "event"
+ ],
+ "locale": "en",
+ "fonts": [
+  "bebas-neue",
+  "inter",
+  "hind-siliguri"
+ ],
+ "pages": 1,
+ "palette": [
+  "#2b1055",
+  "#ffffff",
+  "#ff8a65",
+  "#feb47b",
+  "#e9d5ff"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl3-event-music",
+  "name": "Acoustic night flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1748,
+   "h": 2480,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a5"
+  },
+  "pages": [
+   {
+    "id": "fl3-event-music-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 170,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#2b1055"
+      },
+      {
+       "o": 1,
+       "c": "#4a1a6b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "fl3-event-music-0",
+      "type": "shape",
+      "name": "Rings",
+      "shape": "path",
+      "x": 786.6,
+      "y": -174.8,
+      "w": 1223.6,
+      "h": 1223.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a6540"
+      },
+      "d": "M0 611.8a611.8 611.8 0 1 0 1223.6 0a611.8 611.8 0 1 0 -1223.6 0ZM4.4 611.8a607.4 607.4 0 1 1 1214.9 0a607.4 607.4 0 1 1 -1214.9 0ZM87.4 611.8a524.4 524.4 0 1 0 1048.8 0a524.4 524.4 0 1 0 -1048.8 0ZM91.8 611.8a520 520 0 1 1 1040.1 0a520 520 0 1 1 -1040.1 0ZM174.8 611.8a437 437 0 1 0 874 0a437 437 0 1 0 -874 0ZM179.2 611.8a432.6 432.6 0 1 1 865.3 0a432.6 432.6 0 1 1 -865.3 0ZM262.2 611.8a349.6 349.6 0 1 0 699.2 0a349.6 349.6 0 1 0 -699.2 0ZM266.6 611.8a345.2 345.2 0 1 1 690.5 0a345.2 345.2 0 1 1 -690.5 0ZM349.6 611.8a262.2 262.2 0 1 0 524.4 0a262.2 262.2 0 1 0 -524.4 0ZM354 611.8a257.8 257.8 0 1 1 515.7 0a257.8 257.8 0 1 1 -515.7 0ZM437 611.8a174.8 174.8 0 1 0 349.6 0a174.8 174.8 0 1 0 -349.6 0ZM441.4 611.8a170.4 170.4 0 1 1 340.9 0a170.4 170.4 0 1 1 -340.9 0ZM524.4 611.8a87.4 87.4 0 1 0 174.8 0a87.4 87.4 0 1 0 -174.8 0ZM528.8 611.8a83 83 0 1 1 166.1 0a83 83 0 1 1 -166.1 0Z"
+     },
+     {
+      "id": "fl3-event-music-1",
+      "type": "shape",
+      "name": "Date tile",
+      "shape": "rect",
+      "x": 122.36,
+      "y": 122.36,
+      "w": 419.52,
+      "h": 489.44,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "radius": 34.96
+     },
+     {
+      "id": "fl3-event-music-2",
+      "type": "text",
+      "name": "Day",
+      "x": 122.36,
+      "y": 183.96,
+      "w": 419.52,
+      "h": 261.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "28"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 284.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-music-3",
+      "type": "text",
+      "name": "Month",
+      "x": 139.84,
+      "y": 471.96,
+      "w": 384.56,
+      "h": 70.91,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "NOV"
+       }
+      ],
+      "font": "inter",
+      "size": 48.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-music-4",
+      "type": "text",
+      "name": "Organiser",
+      "x": 646.76,
+      "y": 139.84,
+      "w": 978.88,
+      "h": 70.91,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rooftop Sessions"
+       }
+      ],
+      "font": "inter",
+      "size": 48.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-music-5",
+      "type": "text",
+      "name": "When and where",
+      "x": 646.76,
+      "y": 332.12,
+      "w": 978.88,
+      "h": 120.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thursday, 7 PM\nBrew Lane rooftop, Dhanmondi"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 65.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-music-l",
+      "type": "text",
+      "name": "Kicker",
+      "x": 122.36,
+      "y": 716.68,
+      "w": 1503.28,
+      "h": 70.91,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Live & unplugged"
+       }
+      ],
+      "font": "inter",
+      "size": 48.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-music-m",
+      "type": "text",
+      "name": "Headline",
+      "x": 122.36,
+      "y": 822.55,
+      "w": 1503.28,
+      "h": 147.57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Acoustic night on the roof"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 160.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-music-n",
+      "type": "text",
+      "name": "Subheading",
+      "x": 122.36,
+      "y": 1005.08,
+      "w": 1503.28,
+      "h": 55.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Three bands, fairy lights and hot chocolate."
+       }
+      ],
+      "font": "inter",
+      "size": 38.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-music-o",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 132.85,
+      "y": 1158.8,
+      "w": 48.94,
+      "h": 48.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "stroke": {
+       "c": "#ff8a65",
+       "w": 6.992000000000001
+      }
+     },
+     {
+      "id": "fl3-event-music-p",
+      "type": "shape",
+      "name": "Timeline line",
+      "shape": "rect",
+      "x": 154.7,
+      "y": 1211.24,
+      "w": 5.24,
+      "h": 122.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a6566"
+      }
+     },
+     {
+      "id": "fl3-event-music-q",
+      "type": "text",
+      "name": "Time",
+      "x": 227.24,
+      "y": 1148.31,
+      "w": 349.6,
+      "h": 60.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "19:00"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 65.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-music-r",
+      "type": "text",
+      "name": "Session",
+      "x": 611.8,
+      "y": 1148.31,
+      "w": 1013.84,
+      "h": 75.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Doors open"
+       }
+      ],
+      "font": "inter",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-music-s",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 132.85,
+      "y": 1396.53,
+      "w": 48.94,
+      "h": 48.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "stroke": {
+       "c": "#ff8a65",
+       "w": 6.992000000000001
+      }
+     },
+     {
+      "id": "fl3-event-music-t",
+      "type": "shape",
+      "name": "Timeline line",
+      "shape": "rect",
+      "x": 154.7,
+      "y": 1448.97,
+      "w": 5.24,
+      "h": 122.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a6566"
+      }
+     },
+     {
+      "id": "fl3-event-music-u",
+      "type": "text",
+      "name": "Time",
+      "x": 227.24,
+      "y": 1386.04,
+      "w": 349.6,
+      "h": 60.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "19:30"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 65.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-music-v",
+      "type": "text",
+      "name": "Session",
+      "x": 611.8,
+      "y": 1386.04,
+      "w": 1013.84,
+      "h": 75.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Monsoon Notes"
+       }
+      ],
+      "font": "inter",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-music-w",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 132.85,
+      "y": 1634.26,
+      "w": 48.94,
+      "h": 48.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "stroke": {
+       "c": "#ff8a65",
+       "w": 6.992000000000001
+      }
+     },
+     {
+      "id": "fl3-event-music-x",
+      "type": "shape",
+      "name": "Timeline line",
+      "shape": "rect",
+      "x": 154.7,
+      "y": 1686.7,
+      "w": 5.24,
+      "h": 122.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a6566"
+      }
+     },
+     {
+      "id": "fl3-event-music-y",
+      "type": "text",
+      "name": "Time",
+      "x": 227.24,
+      "y": 1623.77,
+      "w": 349.6,
+      "h": 60.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "20:30"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 65.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-music-z",
+      "type": "text",
+      "name": "Session",
+      "x": 611.8,
+      "y": 1623.77,
+      "w": 1013.84,
+      "h": 75.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kashful"
+       }
+      ],
+      "font": "inter",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-music-10",
+      "type": "shape",
+      "name": "Timeline dot",
+      "shape": "ellipse",
+      "x": 132.85,
+      "y": 1871.99,
+      "w": 48.94,
+      "h": 48.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "stroke": {
+       "c": "#ff8a65",
+       "w": 6.992000000000001
+      }
+     },
+     {
+      "id": "fl3-event-music-11",
+      "type": "text",
+      "name": "Time",
+      "x": 227.24,
+      "y": 1861.5,
+      "w": 349.6,
+      "h": 60.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "21:30"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 65.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-music-12",
+      "type": "text",
+      "name": "Session",
+      "x": 611.8,
+      "y": 1861.5,
+      "w": 1013.84,
+      "h": 75.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "River Owls"
+       }
+      ],
+      "font": "inter",
+      "size": 52.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-music-13",
+      "type": "shape",
+      "name": "Register bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 2217.8,
+      "w": 1748,
+      "h": 262.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "fl3-event-music-14",
+      "type": "shape",
+      "name": "QR backing",
+      "shape": "rect",
+      "x": 1415.88,
+      "y": 2235.28,
+      "w": 227.24,
+      "h": 227.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 13.984000000000002
+     },
+     {
+      "id": "fl3-event-music-15",
+      "type": "qr",
+      "name": "QR code",
+      "x": 1433.3600000000001,
+      "y": 2252.76,
+      "w": 192.27999999999997,
+      "h": 192.27999999999997,
+      "rot": 0,
+      "opacity": 1,
+      "text": "https://brewlane.example",
+      "fg": "#111111",
+      "bg": "#ffffff",
+      "ecc": "M"
+     },
+     {
+      "id": "fl3-event-music-16",
+      "type": "text",
+      "name": "Call to action",
+      "x": 122.36,
+      "y": 2265.75,
+      "w": 1188.64,
+      "h": 83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tickets ৳500 at the door"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 66.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl3-event-music-17",
+      "type": "text",
+      "name": "Contact",
+      "x": 122.36,
+      "y": 2366.23,
+      "w": 1188.64,
+      "h": 65.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "brewlane.example  ·  +880 1700 000000"
+       }
+      ],
+      "font": "inter",
+      "size": 45.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "fl3-event-music",
+   "locale": "en",
+   "tags": [
+    "flyer",
+    "music",
+    "concert",
+    "event"
+   ]
+  }
+ }
+}

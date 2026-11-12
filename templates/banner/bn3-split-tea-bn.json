@@ -1,0 +1,266 @@
+{
+ "id": "bn3-split-tea-bn",
+ "title": {
+  "en": "Tea shop Facebook cover",
+  "bn": "চায়ের দোকানের ফেসবুক কভার"
+ },
+ "category": "banner",
+ "size": {
+  "w": 1640,
+  "h": 624,
+  "presetId": "fb-cover"
+ },
+ "tags": [
+  "banner",
+  "tea",
+  "cover",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "noto-sans-bengali",
+  "tiro-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bn3-split-tea-bn",
+  "name": "Tea shop Facebook cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1640,
+   "h": 624,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-cover"
+  },
+  "pages": [
+   {
+    "id": "bn3-split-tea-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 90,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0b3b2e"
+      },
+      {
+       "o": 1,
+       "c": "#0f4d3c"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bn3-split-tea-bn-0",
+      "type": "shape",
+      "name": "Rings",
+      "shape": "path",
+      "x": 1003.52,
+      "y": 0,
+      "w": 624,
+      "h": 624,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a4d"
+      },
+      "d": "M0 312a312 312 0 1 0 624 0a312 312 0 1 0 -624 0ZM1.9 312a310.1 310.1 0 1 1 620.3 0a310.1 310.1 0 1 1 -620.3 0ZM78 312a234 234 0 1 0 468 0a234 234 0 1 0 -468 0ZM79.9 312a232.1 232.1 0 1 1 464.3 0a232.1 232.1 0 1 1 -464.3 0ZM156 312a156 156 0 1 0 312 0a156 156 0 1 0 -312 0ZM157.9 312a154.1 154.1 0 1 1 308.3 0a154.1 154.1 0 1 1 -308.3 0ZM234 312a78 78 0 1 0 156 0a78 78 0 1 0 -156 0ZM235.9 312a76.1 76.1 0 1 1 152.3 0a76.1 76.1 0 1 1 -152.3 0Z"
+     },
+     {
+      "id": "bn3-split-tea-bn-1",
+      "type": "shape",
+      "name": "Disc",
+      "shape": "ellipse",
+      "x": 1110.85,
+      "y": 82.37,
+      "w": 509.18,
+      "h": 509.18,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "bn3-split-tea-bn-2",
+      "type": "image",
+      "name": "Photo: tea",
+      "asset": "tea-02",
+      "x": 1078.4,
+      "y": 62.4,
+      "w": 499.2,
+      "h": 499.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 252,
+       "y": 0,
+       "w": 1097,
+       "h": 1097
+      },
+      "mask": {
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "bn3-split-tea-bn-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 62.4,
+      "y": 166.14,
+      "w": 916.16,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শ্রীমঙ্গল থেকে সরাসরি"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 20,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn3-split-tea-bn-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 62.4,
+      "y": 208.62,
+      "w": 916.16,
+      "h": 123.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মেঘছায়া চা"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 91.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn3-split-tea-bn-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 62.4,
+      "y": 351.14,
+      "w": 824.54,
+      "h": 31.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "হাতে তোলা পাতা, ধীরে প্রক্রিয়াজাত চা"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 21.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bn3-split-tea-bn-7",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 62.4,
+      "y": 407.9,
+      "w": 138.94,
+      "h": 49.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "radius": 24.984
+     },
+     {
+      "id": "bn3-split-tea-bn-6",
+      "type": "text",
+      "name": "Call to action",
+      "x": 80.37120000000002,
+      "y": 417.88,
+      "w": 103,
+      "h": 30,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "অর্ডার করুন"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 20,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "tea-02": {
+    "id": "tea-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1097,
+    "url": "/templates/assets/tea-02.webp",
+    "name": "tea-02"
+   }
+  },
+  "meta": {
+   "templateId": "bn3-split-tea-bn",
+   "locale": "bn",
+   "tags": [
+    "banner",
+    "tea",
+    "cover",
+    "bangla"
+   ]
+  }
+ }
+}

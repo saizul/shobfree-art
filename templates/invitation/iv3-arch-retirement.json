@@ -1,0 +1,348 @@
+{
+ "id": "iv3-arch-retirement",
+ "title": {
+  "en": "Retirement tea invitation",
+  "bn": "অবসর বিদায় চা-চক্রের আমন্ত্রণ"
+ },
+ "category": "invitation",
+ "size": {
+  "w": 1500,
+  "h": 2100,
+  "presetId": "invitation-5x7"
+ },
+ "tags": [
+  "invitation",
+  "retirement",
+  "office",
+  "tea"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "iv3-arch-retirement",
+  "name": "Retirement tea invitation",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1500,
+   "h": 2100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "invitation-5x7"
+  },
+  "pages": [
+   {
+    "id": "iv3-arch-retirement-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fffdf7"
+      },
+      {
+       "o": 1,
+       "c": "#f8f1e2"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "iv3-arch-retirement-0",
+      "type": "shape",
+      "name": "Arch outline",
+      "shape": "path",
+      "x": 252,
+      "y": 72,
+      "w": 996,
+      "h": 873,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M0 873L0 498A498 498 0 0 1 996 498L996 873Z",
+      "stroke": {
+       "c": "#8a6a32",
+       "w": 4.5
+      }
+     },
+     {
+      "id": "iv3-arch-retirement-1",
+      "type": "image",
+      "name": "Photo: tea",
+      "asset": "tea-05",
+      "x": 285,
+      "y": 105,
+      "w": 930,
+      "h": 840,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 109,
+       "y": 0,
+       "w": 1063,
+       "h": 960
+      },
+      "mask": {
+       "d": "M0 1V0.5536A.5 0.5536 0 0 1 1 0.5536V1Z"
+      }
+     },
+     {
+      "id": "iv3-arch-retirement-2",
+      "type": "shape",
+      "name": "Sprig left",
+      "shape": "path",
+      "x": 127.5,
+      "y": 585,
+      "w": 210,
+      "h": 450,
+      "rot": -18,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      },
+      "d": "M100.8 0H109.2V450H100.8ZM105 73.35Q67.19999999999999 2.4750000000000014 10.5 11.925000000000004Q48.300000000000004 78.07499999999999 105 73.35ZM105 122.24732142857142Q139.425 57.70044642857143 191.0625 66.30669642857143Q156.6375 126.55044642857143 105 122.24732142857142ZM105 171.14464285714288Q73.95 112.92589285714288 27.375 120.68839285714289Q58.425000000000004 175.02589285714288 105 171.14464285714288ZM105 220.04196428571433Q132.675 168.15133928571433 174.1875 175.07008928571435Q146.5125 223.50133928571432 105 220.04196428571433ZM105 268.93928571428575Q80.69999999999999 223.37678571428572 44.24999999999999 229.45178571428573Q68.55 271.9767857142857 105 268.93928571428575ZM105 317.83660714285713Q125.925 278.60223214285713 157.3125 283.8334821428571Q136.3875 320.4522321428571 105 317.83660714285713ZM105 366.73392857142863Q87.45 333.82767857142863 61.125 338.2151785714286Q78.675 368.9276785714286 105 366.73392857142863Z"
+     },
+     {
+      "id": "iv3-arch-retirement-3",
+      "type": "shape",
+      "name": "Sprig right",
+      "shape": "path",
+      "x": 1162.5,
+      "y": 585,
+      "w": 210,
+      "h": 450,
+      "rot": 18,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      },
+      "d": "M100.8 0H109.2V450H100.8ZM105 73.35Q67.19999999999999 2.4750000000000014 10.5 11.925000000000004Q48.300000000000004 78.07499999999999 105 73.35ZM105 122.24732142857142Q139.425 57.70044642857143 191.0625 66.30669642857143Q156.6375 126.55044642857143 105 122.24732142857142ZM105 171.14464285714288Q73.95 112.92589285714288 27.375 120.68839285714289Q58.425000000000004 175.02589285714288 105 171.14464285714288ZM105 220.04196428571433Q132.675 168.15133928571433 174.1875 175.07008928571435Q146.5125 223.50133928571432 105 220.04196428571433ZM105 268.93928571428575Q80.69999999999999 223.37678571428572 44.24999999999999 229.45178571428573Q68.55 271.9767857142857 105 268.93928571428575ZM105 317.83660714285713Q125.925 278.60223214285713 157.3125 283.8334821428571Q136.3875 320.4522321428571 105 317.83660714285713ZM105 366.73392857142863Q87.45 333.82767857142863 61.125 338.2151785714286Q78.675 368.9276785714286 105 366.73392857142863Z",
+      "flipX": true
+     },
+     {
+      "id": "iv3-arch-retirement-j",
+      "type": "text",
+      "name": "Kicker",
+      "x": 165,
+      "y": 1069.5,
+      "w": 1170,
+      "h": 67.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "After 32 years of service"
+       }
+      ],
+      "font": "lato",
+      "size": 45,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv3-arch-retirement-k",
+      "type": "text",
+      "name": "Headline",
+      "x": 165,
+      "y": 1166.9,
+      "w": 1170,
+      "h": 255.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A Farewell Tea for Mr. Habibur Rahman"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 118.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv3-arch-retirement-l",
+      "type": "text",
+      "name": "Message",
+      "x": 165,
+      "y": 1447.55,
+      "w": 1170,
+      "h": 115.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Please join colleagues old and new to thank him, share a story and wish him well."
+       }
+      ],
+      "font": "lato",
+      "size": 38.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv3-arch-retirement-m",
+      "type": "text",
+      "name": "Date",
+      "x": 165,
+      "y": 1600.73,
+      "w": 1170,
+      "h": 45.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thursday, 28 January 2027 · 4:00 PM"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 42.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv3-arch-retirement-n",
+      "type": "text",
+      "name": "Venue",
+      "x": 165,
+      "y": 1696.35,
+      "w": 1170,
+      "h": 54.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Board Room, Level 5, Karnaphuli Insurance"
+       }
+      ],
+      "font": "lato",
+      "size": 36.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "iv3-arch-retirement-o",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "line",
+      "x": 480,
+      "y": 1872.75,
+      "w": 540,
+      "h": 4.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a3299"
+      },
+      "stroke": {
+       "c": "#8a6a3299",
+       "w": 2.25,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "iv3-arch-retirement-p",
+      "type": "text",
+      "name": "RSVP",
+      "x": 150,
+      "y": 1905,
+      "w": 1200,
+      "h": 63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "RSVP to the Admin desk by 25 January"
+       }
+      ],
+      "font": "lato",
+      "size": 42,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "tea-05": {
+    "id": "tea-05",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/tea-05.webp",
+    "name": "tea-05"
+   }
+  },
+  "meta": {
+   "templateId": "iv3-arch-retirement",
+   "locale": "en",
+   "tags": [
+    "invitation",
+    "retirement",
+    "office",
+    "tea"
+   ]
+  }
+ }
+}

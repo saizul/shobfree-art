@@ -1,0 +1,283 @@
+{
+ "id": "pin3-card-recipe",
+ "title": {
+  "en": "Recipe pin",
+  "bn": "রেসিপি পিন"
+ },
+ "category": "pinterest-pin",
+ "size": {
+  "w": 1000,
+  "h": 1500,
+  "presetId": "pinterest"
+ },
+ "tags": [
+  "recipe",
+  "food",
+  "pinterest",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pin3-card-recipe",
+  "name": "Recipe pin",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1000,
+   "h": 1500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "pinterest"
+  },
+  "pages": [
+   {
+    "id": "pin3-card-recipe-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f4e9dc"
+    },
+    "objects": [
+     {
+      "id": "pin3-card-recipe-0",
+      "type": "image",
+      "name": "Photo: food",
+      "asset": "food-07",
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 780,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 31,
+       "y": 0,
+       "w": 1538,
+       "h": 1200
+      }
+     },
+     {
+      "id": "pin3-card-recipe-2",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 70,
+      "w": 409,
+      "h": 75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 37.5
+     },
+     {
+      "id": "pin3-card-recipe-1",
+      "type": "text",
+      "name": "Tag",
+      "x": 97,
+      "y": 85,
+      "w": 355,
+      "h": 45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "30-minute dinner"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin3-card-recipe-3",
+      "type": "shape",
+      "name": "Content card",
+      "shape": "rect",
+      "x": 49,
+      "y": 680,
+      "w": 902,
+      "h": 760,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 40,
+      "shadow": {
+       "c": "#00000029",
+       "x": 0,
+       "y": 8,
+       "blur": 30
+      }
+     },
+     {
+      "id": "pin3-card-recipe-4",
+      "type": "shape",
+      "name": "Card accent",
+      "shape": "rect",
+      "x": 430,
+      "y": 710,
+      "w": 140,
+      "h": 9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 4.5
+     },
+     {
+      "id": "pin3-card-recipe-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 119,
+      "y": 861.25,
+      "w": 762,
+      "h": 283.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lemongrass chicken with "
+       },
+       {
+        "text": "jasmine rice",
+        "fill": "#a34a22"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 90,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin3-card-recipe-6",
+      "type": "text",
+      "name": "Subheading",
+      "x": 119,
+      "y": 1164.75,
+      "w": 762,
+      "h": 114,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "One pan, six ingredients, big flavour. Full recipe on the blog."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 38,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin3-card-recipe-7",
+      "type": "text",
+      "name": "Brand",
+      "x": 348.59999999999997,
+      "y": 1455,
+      "w": 356,
+      "h": 42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "spicelane.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pin3-card-recipe-8",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 295.4,
+      "y": 1457.8,
+      "w": 36.4,
+      "h": 36.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "d": "M18.2 0L23.6 12.8L36.4 18.2L23.6 23.6L18.2 36.4L12.8 23.6L0 18.2L12.8 12.8Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-07": {
+    "id": "food-07",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/food-07.webp",
+    "name": "food-07"
+   }
+  },
+  "meta": {
+   "templateId": "pin3-card-recipe",
+   "locale": "en",
+   "tags": [
+    "recipe",
+    "food",
+    "pinterest",
+    "english"
+   ]
+  }
+ }
+}

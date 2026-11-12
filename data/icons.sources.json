@@ -1,0 +1,16 @@
+{
+  "$comment": "Icon sets used by art/tools/icons (WP3). Exact versions; npm pack verifies registry integrity. Order = priority (dedupe keeps the first, search ranks earlier sets higher). 'variants' = allowed iconify suffixes ('' = base); omitted = all. Allowed licences are enforced in code (MIT, ISC, Apache-2.0, CC0-1.0).",
+  "sets": [
+    { "id": "lucide", "version": "1.2.154", "mode": "stroke" },
+    { "id": "tabler", "version": "1.2.45", "mode": "stroke" },
+    { "id": "ph", "version": "1.2.2", "mode": "fill", "variants": ["", "fill"] },
+    { "id": "mdi", "version": "1.2.3", "mode": "fill" },
+    { "id": "bi", "version": "1.2.7", "mode": "fill", "licenseUrl": "https://github.com/twbs/icons/blob/main/LICENSE" },
+    { "id": "ri", "version": "1.2.10", "mode": "fill" },
+    { "id": "heroicons", "version": "1.2.3", "mode": "stroke", "variants": ["", "solid"] },
+    { "id": "iconoir", "version": "1.2.12", "mode": "stroke" },
+    { "id": "healthicons", "version": "1.2.18", "mode": "fill", "variants": ["", "outline"] },
+    { "id": "noto", "version": "1.2.10", "mode": "fill", "colored": true, "canonical": "Apache-2.0" },
+    { "id": "flag", "version": "1.2.15", "mode": "fill", "colored": true, "variants": ["4x3"], "regionNames": true }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+ "id": "fb3-tot-trip",
+ "title": {
+  "en": "Travel poll post",
+  "bn": "ভ্রমণ পোল পোস্ট"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "travel",
+  "poll",
+  "engagement",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "open-sans",
+  "montserrat"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb3-tot-trip",
+  "name": "Travel poll post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "fb3-tot-trip-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#e6f4f1"
+    },
+    "objects": [
+     {
+      "id": "fb3-tot-trip-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 95.45,
+      "w": 950.4,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weekend vote"
+       }
+      ],
+      "font": "open-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-tot-trip-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 156.95,
+      "w": 950.4,
+      "h": 71.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hills or sea this winter?"
+       }
+      ],
+      "font": "montserrat",
+      "size": 71.6,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-tot-trip-6",
+      "type": "image",
+      "name": "Photo: mountain",
+      "asset": "mountain-01",
+      "x": 64.8,
+      "y": 280.8,
+      "w": 461.7,
+      "h": 561.6,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 363,
+       "y": 0,
+       "w": 874,
+       "h": 1063
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "fb3-tot-trip-8",
+      "type": "shape",
+      "name": "Option 1 shape",
+      "shape": "rect",
+      "x": 197.6,
+      "y": 874.8,
+      "w": 196.1,
+      "h": 91.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "radius": 45.885
+     },
+     {
+      "id": "fb3-tot-trip-7",
+      "type": "text",
+      "name": "Option 1",
+      "x": 230.64999999999998,
+      "y": 893.1600000000001,
+      "w": 130,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hills"
+       }
+      ],
+      "font": "open-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-tot-trip-9",
+      "type": "image",
+      "name": "Photo: beach",
+      "asset": "beach-02",
+      "x": 553.5,
+      "y": 280.8,
+      "w": 461.7,
+      "h": 561.6,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 303,
+       "y": 0,
+       "w": 674,
+       "h": 820
+      },
+      "mask": {
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "fb3-tot-trip-b",
+      "type": "shape",
+      "name": "Option 2 shape",
+      "shape": "rect",
+      "x": 709.3,
+      "y": 874.8,
+      "w": 150.1,
+      "h": 91.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f4a259"
+      },
+      "radius": 45.885
+     },
+     {
+      "id": "fb3-tot-trip-a",
+      "type": "text",
+      "name": "Option 2",
+      "x": 742.35,
+      "y": 893.1600000000001,
+      "w": 84,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sea"
+       }
+      ],
+      "font": "open-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-tot-trip-c",
+      "type": "shape",
+      "name": "VS ring",
+      "shape": "ellipse",
+      "x": 440.64,
+      "y": 462.24,
+      "w": 198.72,
+      "h": 198.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      }
+     },
+     {
+      "id": "fb3-tot-trip-d",
+      "type": "shape",
+      "name": "VS disc",
+      "shape": "ellipse",
+      "x": 453.6,
+      "y": 475.2,
+      "w": 172.8,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      }
+     },
+     {
+      "id": "fb3-tot-trip-e",
+      "type": "text",
+      "name": "VS",
+      "x": 453.6,
+      "y": 534.6,
+      "w": 172.8,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "VS"
+       }
+      ],
+      "font": "montserrat",
+      "size": 54,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb3-tot-trip-f",
+      "type": "text",
+      "name": "Footer",
+      "x": 64.8,
+      "y": 982.8,
+      "w": 950.4,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Comment your pick. We will plan the next group tour around it."
+       }
+      ],
+      "font": "open-sans",
+      "size": 29.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "mountain-01": {
+    "id": "mountain-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1063,
+    "url": "/templates/assets/mountain-01.webp",
+    "name": "mountain-01"
+   },
+   "beach-02": {
+    "id": "beach-02",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 820,
+    "url": "/templates/assets/beach-02.webp",
+    "name": "beach-02"
+   }
+  },
+  "meta": {
+   "templateId": "fb3-tot-trip",
+   "locale": "en",
+   "tags": [
+    "travel",
+    "poll",
+    "engagement",
+    "english"
+   ]
+  }
+ }
+}

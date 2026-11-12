@@ -1,0 +1,25 @@
+{
+  "name": "@art/export",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": {
+    "playground": "vite --config playground/vite.config.ts",
+    "e2e": "playwright test -c playground/playwright.config.ts",
+    "size": "vite build --config playground/vite.config.ts"
+  },
+  "dependencies": {
+    "@art/schema": "*",
+    "@art/assets-client": "*",
+    "@art/engine": "*",
+    "fflate": "0.8.3",
+    "harfbuzzjs": "1.6.4",
+    "pdf-lib": "1.17.1",
+    "wawoff2": "2.0.1"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "6.5.438",
+    "vite": "8.3.8"
+  }
+}

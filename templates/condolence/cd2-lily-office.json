@@ -1,0 +1,275 @@
+{
+ "id": "cd2-lily-office",
+ "title": {
+  "en": "Office condolence notice",
+  "bn": "অফিসের শোকবার্তা"
+ },
+ "category": "condolence",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "condolence",
+  "office",
+  "notice",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "cd2-lily-office",
+  "name": "Office condolence notice",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "cd2-lily-office-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fffdf7"
+    },
+    "objects": [
+     {
+      "id": "cd2-lily-office-0",
+      "type": "shape",
+      "name": "Top band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 25.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      }
+     },
+     {
+      "id": "cd2-lily-office-1",
+      "type": "shape",
+      "name": "Lily",
+      "shape": "path",
+      "x": 518.4,
+      "y": 518.4,
+      "w": 648,
+      "h": 648,
+      "rot": 0,
+      "opacity": 0.35,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M324 285.1Q246.2 156.8 324 0Q401.8 156.8 324 285.1ZM357.7 304.6Q429.9 173.1 604.6 162Q507.7 307.8 357.7 304.6ZM357.7 343.4Q507.7 340.2 604.6 486Q429.9 474.9 357.7 343.4ZM324 362.9Q401.8 491.2 324 648Q246.2 491.2 324 362.9ZM290.3 343.4Q218.1 474.9 43.4 486Q140.3 340.2 290.3 343.4ZM290.3 304.6Q140.3 307.8 43.4 162Q218.1 173.1 290.3 304.6Z",
+      "stroke": {
+       "c": "#8a6a32",
+       "w": 3.78
+      }
+     },
+     {
+      "id": "cd2-lily-office-2",
+      "type": "shape",
+      "name": "Lily centre",
+      "shape": "path",
+      "x": 518.4,
+      "y": 518.4,
+      "w": 648,
+      "h": 648,
+      "rot": 0,
+      "opacity": 0.35,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      },
+      "d": "M285.1 324a38.9 38.9 0 1 0 77.8 0a38.9 38.9 0 1 0 -77.8 0ZM375.8 206.2a16.2 16.2 0 1 0 32.4 0a16.2 16.2 0 1 0 -32.4 0ZM443.9 324a16.2 16.2 0 1 0 32.4 0a16.2 16.2 0 1 0 -32.4 0ZM375.8 441.8a16.2 16.2 0 1 0 32.4 0a16.2 16.2 0 1 0 -32.4 0ZM239.8 441.8a16.2 16.2 0 1 0 32.4 0a16.2 16.2 0 1 0 -32.4 0ZM171.7 324a16.2 16.2 0 1 0 32.4 0a16.2 16.2 0 1 0 -32.4 0ZM239.8 206.2a16.2 16.2 0 1 0 32.4 0a16.2 16.2 0 1 0 -32.4 0Z"
+     },
+     {
+      "id": "cd2-lily-office-3",
+      "type": "shape",
+      "name": "Short rule",
+      "shape": "rect",
+      "x": 97.2,
+      "y": 129.6,
+      "w": 151.2,
+      "h": 6.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      }
+     },
+     {
+      "id": "cd2-lily-office-t",
+      "type": "text",
+      "name": "Kicker",
+      "x": 97.2,
+      "y": 172.8,
+      "w": 777.6,
+      "h": 53.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "With deep sorrow"
+       }
+      ],
+      "font": "lato",
+      "size": 35.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cd2-lily-office-u",
+      "type": "text",
+      "name": "Headline",
+      "x": 97.2,
+      "y": 246.02,
+      "w": 777.6,
+      "h": 85.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mr. Abdul Malek"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 79.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cd2-lily-office-v",
+      "type": "text",
+      "name": "Second line",
+      "x": 97.2,
+      "y": 347.51,
+      "w": 777.6,
+      "h": 46.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Senior Accountant, 1971 – 2026"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 42.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cd2-lily-office-w",
+      "type": "text",
+      "name": "Message",
+      "x": 97.2,
+      "y": 417.51,
+      "w": 777.6,
+      "h": 90.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "He served our company for 28 years with honesty and kindness. The office will hold a prayer at 2 PM on Thursday."
+       }
+      ],
+      "font": "lato",
+      "size": 30.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cd2-lily-office-x",
+      "type": "text",
+      "name": "Sender",
+      "x": 97.2,
+      "y": 539.51,
+      "w": 777.6,
+      "h": 87.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Management and staff, Meghna Textiles"
+       }
+      ],
+      "font": "lato",
+      "size": 29.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "cd2-lily-office",
+   "locale": "en",
+   "tags": [
+    "condolence",
+    "office",
+    "notice",
+    "english"
+   ]
+  }
+ }
+}

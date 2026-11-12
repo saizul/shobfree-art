@@ -1,0 +1,312 @@
+{
+ "id": "sale-flash",
+ "title": {
+  "en": "Flash sale",
+  "bn": "ফ্ল্যাশ সেল"
+ },
+ "category": "sale",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "sale",
+  "flash",
+  "discount"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "bebas-neue"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "sale-flash",
+  "name": "Flash sale",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "sale-flash-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "sale-flash-0",
+      "type": "shape",
+      "name": "Stripe band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "sale-flash-1",
+      "type": "shape",
+      "name": "Stripes",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0e0e0e"
+      },
+      "d": "M0 0L0 0L36.4 0L0 36.4ZM0 81L81 0L117.5 0L0 117.5ZM0 162L162 0L198.5 0L0 198.5ZM27 216L243 0L279.5 0L63.5 216ZM108 216L324 0L360.5 0L144.5 216ZM189 216L405 0L441.5 0L225.5 216ZM270 216L486 0L522.5 0L306.5 216ZM351 216L567 0L603.5 0L387.5 216ZM432 216L648 0L684.5 0L468.5 216ZM513 216L729 0L765.5 0L549.5 216ZM594 216L810 0L846.5 0L630.5 216ZM675 216L891 0L927.5 0L711.5 216ZM756 216L972 0L1008.5 0L792.5 216ZM837 216L1053 0L1080 0L1080 9.5L873.5 216ZM918 216L1080 54L1080 90.5L954.5 216ZM999 216L1080 135L1080 171.5L1035.5 216Z"
+     },
+     {
+      "id": "sale-flash-2",
+      "type": "shape",
+      "name": "Band edge",
+      "shape": "rect",
+      "x": 0,
+      "y": 216,
+      "w": 1080,
+      "h": 12.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e4e4e7"
+      }
+     },
+     {
+      "id": "sale-flash-4",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 392.78,
+      "y": 177.12,
+      "w": 294.43,
+      "h": 74.03,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "radius": 37.015
+     },
+     {
+      "id": "sale-flash-3",
+      "type": "text",
+      "name": "Tag",
+      "x": 420,
+      "y": 192.24,
+      "w": 240,
+      "h": 43.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Today only"
+       }
+      ],
+      "font": "inter",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-flash-a",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 337.24,
+      "w": 928.8,
+      "h": 241.11,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Flash sale"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 253.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.95,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-flash-b",
+      "type": "text",
+      "name": "Discount",
+      "x": 75.6,
+      "y": 598.66,
+      "w": 928.8,
+      "h": 93.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Up to 70% off"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 101.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-flash-c",
+      "type": "text",
+      "name": "Details",
+      "x": 113.4,
+      "y": 722.49,
+      "w": 853.2,
+      "h": 51.48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shoes, bags and watches until midnight."
+       }
+      ],
+      "font": "inter",
+      "size": 35.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-flash-e",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 380.84,
+      "y": 814.58,
+      "w": 318.32,
+      "h": 79.38,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "radius": 39.69
+     },
+     {
+      "id": "sale-flash-d",
+      "type": "text",
+      "name": "Call to action",
+      "x": 410.00000000000006,
+      "y": 830.78,
+      "w": 260,
+      "h": 46.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Grab yours"
+       }
+      ],
+      "font": "inter",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "sale-flash-f",
+      "type": "text",
+      "name": "Footer",
+      "x": 75.6,
+      "y": 969.84,
+      "w": 928.8,
+      "h": 40.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ends 11:59 PM  ·  shop.example"
+       }
+      ],
+      "font": "inter",
+      "size": 28.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "sale-flash",
+   "locale": "en",
+   "tags": [
+    "sale",
+    "flash",
+    "discount"
+   ]
+  }
+ }
+}

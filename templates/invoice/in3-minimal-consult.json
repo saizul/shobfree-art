@@ -1,0 +1,1220 @@
+{
+ "id": "in3-minimal-consult",
+ "title": {
+  "en": "Consultant invoice",
+  "bn": "কনসালট্যান্টের ইনভয়েস"
+ },
+ "category": "invoice",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "invoice",
+  "consulting",
+  "freelance",
+  "minimal"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-sans",
+  "ibm-plex-mono",
+  "anek-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "in3-minimal-consult",
+  "name": "Consultant invoice",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "in3-minimal-consult-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "in3-minimal-consult-0",
+      "type": "text",
+      "name": "Brand",
+      "x": 248,
+      "y": 248,
+      "w": 1240,
+      "h": 70.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Farhan Kabir Consulting"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 69.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-1",
+      "type": "text",
+      "name": "Seller details",
+      "x": 248,
+      "y": 359.6,
+      "w": 992,
+      "h": 156.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Agrabad C/A, Chattogram\nfarhan@fkconsult.example\n+880 1700 000000"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-2",
+      "type": "text",
+      "name": "Title",
+      "x": 1240,
+      "y": 248,
+      "w": 992,
+      "h": 68.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Invoice"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 54.6,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-3",
+      "type": "text",
+      "name": "Invoice number",
+      "x": 1240,
+      "y": 337.28,
+      "w": 992,
+      "h": 55.69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "#2026-017"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 54.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-4",
+      "type": "shape",
+      "name": "Hairline 1",
+      "shape": "rect",
+      "x": 248,
+      "y": 744,
+      "w": 1984,
+      "h": 1.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "in3-minimal-consult-5",
+      "type": "text",
+      "name": "Amount due label",
+      "x": 248,
+      "y": 818.4,
+      "w": 992,
+      "h": 49.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Amount due"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 39.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-6",
+      "type": "text",
+      "name": "Amount due",
+      "x": 248,
+      "y": 892.8,
+      "w": 1364,
+      "h": 208.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,18,000"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 173.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-7",
+      "type": "text",
+      "name": "Meta label",
+      "x": 1488,
+      "y": 830.8,
+      "w": 334.8,
+      "h": 53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Invoice no."
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-8",
+      "type": "text",
+      "name": "Meta value",
+      "x": 1822.8,
+      "y": 832.27,
+      "w": 409.2,
+      "h": 48.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "#2026-017"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-9",
+      "type": "text",
+      "name": "Meta label",
+      "x": 1488,
+      "y": 925.04,
+      "w": 334.8,
+      "h": 53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-a",
+      "type": "text",
+      "name": "Meta value",
+      "x": 1822.8,
+      "y": 926.51,
+      "w": 409.2,
+      "h": 48.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12 Nov 2026"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-b",
+      "type": "text",
+      "name": "Meta label",
+      "x": 1488,
+      "y": 1019.28,
+      "w": 334.8,
+      "h": 53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Due date"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-c",
+      "type": "text",
+      "name": "Meta value",
+      "x": 1822.8,
+      "y": 1020.75,
+      "w": 409.2,
+      "h": 48.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "30 Nov 2026"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-d",
+      "type": "text",
+      "name": "Bill to label",
+      "x": 248,
+      "y": 1215.2,
+      "w": 1240,
+      "h": 50.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bill to"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 40.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-e",
+      "type": "text",
+      "name": "Bill to",
+      "x": 248,
+      "y": 1280.21,
+      "w": 1240,
+      "h": 211.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brightside Media\nPlot 5, Agrabad C/A\nChattogram"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-f",
+      "type": "shape",
+      "name": "Table head rule",
+      "shape": "rect",
+      "x": 248,
+      "y": 1760.99,
+      "w": 1984,
+      "h": 4.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "in3-minimal-consult-g",
+      "type": "text",
+      "name": "Column 1",
+      "x": 285.2,
+      "y": 1677.15,
+      "w": 957.28,
+      "h": 50.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Description"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 40.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-h",
+      "type": "text",
+      "name": "Column 2",
+      "x": 1316.88,
+      "y": 1677.15,
+      "w": 163.68,
+      "h": 50.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hours"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 40.1,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-i",
+      "type": "text",
+      "name": "Column 3",
+      "x": 1554.96,
+      "y": 1677.15,
+      "w": 262.88,
+      "h": 50.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rate"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 40.1,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-j",
+      "type": "text",
+      "name": "Column 4",
+      "x": 1892.24,
+      "y": 1677.15,
+      "w": 302.56,
+      "h": 50.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Amount"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 40.1,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-k",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 248,
+      "y": 1931.86,
+      "w": 1984,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1111111f"
+      }
+     },
+     {
+      "id": "in3-minimal-consult-l",
+      "type": "text",
+      "name": "Item",
+      "x": 285.2,
+      "y": 1812.96,
+      "w": 957.28,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Marketing strategy workshop"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-m",
+      "type": "text",
+      "name": "Cell 2",
+      "x": 1316.88,
+      "y": 1812.96,
+      "w": 163.68,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-n",
+      "type": "text",
+      "name": "Cell 3",
+      "x": 1554.96,
+      "y": 1812.96,
+      "w": 262.88,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4,500"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-o",
+      "type": "text",
+      "name": "Cell 4",
+      "x": 1892.24,
+      "y": 1824.27,
+      "w": 302.56,
+      "h": 48.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "36,000"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-p",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 248,
+      "y": 2101.5,
+      "w": 1984,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1111111f"
+      }
+     },
+     {
+      "id": "in3-minimal-consult-q",
+      "type": "text",
+      "name": "Item",
+      "x": 285.2,
+      "y": 1982.6,
+      "w": 957.28,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Customer research interviews"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-r",
+      "type": "text",
+      "name": "Cell 2",
+      "x": 1316.88,
+      "y": 1982.6,
+      "w": 163.68,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-s",
+      "type": "text",
+      "name": "Cell 3",
+      "x": 1554.96,
+      "y": 1982.6,
+      "w": 262.88,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3,500"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-t",
+      "type": "text",
+      "name": "Cell 4",
+      "x": 1892.24,
+      "y": 1993.9,
+      "w": 302.56,
+      "h": 48.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "42,000"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-u",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 248,
+      "y": 2271.13,
+      "w": 1984,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1111111f"
+      }
+     },
+     {
+      "id": "in3-minimal-consult-v",
+      "type": "text",
+      "name": "Item",
+      "x": 285.2,
+      "y": 2152.23,
+      "w": 957.28,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Campaign plan and report"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-w",
+      "type": "text",
+      "name": "Cell 2",
+      "x": 1316.88,
+      "y": 2152.23,
+      "w": 163.68,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-x",
+      "type": "text",
+      "name": "Cell 3",
+      "x": 1554.96,
+      "y": 2152.23,
+      "w": 262.88,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4,000"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-y",
+      "type": "text",
+      "name": "Cell 4",
+      "x": 1892.24,
+      "y": 2163.53,
+      "w": 302.56,
+      "h": 48.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "40,000"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-z",
+      "type": "text",
+      "name": "Total label",
+      "x": 1488,
+      "y": 2346.77,
+      "w": 409.2,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Subtotal"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-10",
+      "type": "text",
+      "name": "Total value",
+      "x": 1822.8,
+      "y": 2346.77,
+      "w": 372,
+      "h": 56.52,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,18,000"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 47.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-11",
+      "type": "shape",
+      "name": "Total bar",
+      "shape": "rect",
+      "x": 1450.8,
+      "y": 2441.01,
+      "w": 781.2,
+      "h": 141.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e2e2e2"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "in3-minimal-consult-12",
+      "type": "text",
+      "name": "Grand total label",
+      "x": 1488,
+      "y": 2479.31,
+      "w": 372,
+      "h": 64.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Total"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 51.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-13",
+      "type": "text",
+      "name": "Grand total",
+      "x": 1785.6,
+      "y": 2474.91,
+      "w": 409.2,
+      "h": 73.56,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,18,000"
+       }
+      ],
+      "font": "anek-bangla",
+      "size": 61.3,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-14",
+      "type": "text",
+      "name": "Payment label",
+      "x": 248,
+      "y": 2346.77,
+      "w": 1041.6,
+      "h": 47.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Payment details"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 38,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-15",
+      "type": "text",
+      "name": "Payment details",
+      "x": 248,
+      "y": 2409.15,
+      "w": 1041.6,
+      "h": 134.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Standard Chartered, Agrabad\nA/C 0000 0000 0000"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 44.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-16",
+      "type": "shape",
+      "name": "Hairline 2",
+      "shape": "rect",
+      "x": 248,
+      "y": 3111.2,
+      "w": 1984,
+      "h": 1.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "in3-minimal-consult-17",
+      "type": "text",
+      "name": "Terms",
+      "x": 248,
+      "y": 3160.8,
+      "w": 1537.6,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thank you.  Bank transfer within 15 days."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-minimal-consult-18",
+      "type": "text",
+      "name": "Website",
+      "x": 1636.8,
+      "y": 3160.8,
+      "w": 595.2,
+      "h": 36.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "fkconsult.example"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 36,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "in3-minimal-consult",
+   "locale": "en",
+   "tags": [
+    "invoice",
+    "consulting",
+    "freelance",
+    "minimal"
+   ]
+  }
+ }
+}

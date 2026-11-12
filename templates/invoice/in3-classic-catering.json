@@ -1,0 +1,1533 @@
+{
+ "id": "in3-classic-catering",
+ "title": {
+  "en": "Catering invoice",
+  "bn": "ক্যাটারিং ইনভয়েস"
+ },
+ "category": "invoice",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "invoice",
+  "catering",
+  "food",
+  "events"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-serif-display",
+  "dm-sans",
+  "noto-serif-bengali",
+  "noto-sans-bengali"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "in3-classic-catering",
+  "name": "Catering invoice",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "in3-classic-catering-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "in3-classic-catering-0",
+      "type": "shape",
+      "name": "Top rule",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 29.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "in3-classic-catering-1",
+      "type": "shape",
+      "name": "Logo shape",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 198.4,
+      "w": 198.4,
+      "h": 198.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 47.616
+     },
+     {
+      "id": "in3-classic-catering-2",
+      "type": "text",
+      "name": "Logo initials",
+      "x": 218.24,
+      "y": 258.01500000000004,
+      "w": 158.72,
+      "h": 79.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "DC"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 75.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 456.32,
+      "y": 210.8,
+      "w": 992,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dostorkhan Catering"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 74.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-4",
+      "type": "text",
+      "name": "Seller details",
+      "x": 456.32,
+      "y": 322.4,
+      "w": 992,
+      "h": 156.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lalbagh Road, Dhaka\n+880 1700 000000\norders@dostorkhan.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-5",
+      "type": "text",
+      "name": "Title",
+      "x": 1240,
+      "y": 198.4,
+      "w": 1041.6,
+      "h": 156.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "INVOICE"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 148.8,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0.04,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-6",
+      "type": "text",
+      "name": "Meta label",
+      "x": 1438.4,
+      "y": 421.6,
+      "w": 379.44,
+      "h": 63.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Invoice no."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-7",
+      "type": "text",
+      "name": "Meta value",
+      "x": 1817.84,
+      "y": 425.72,
+      "w": 463.76,
+      "h": 49.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "DC-1124"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-8",
+      "type": "text",
+      "name": "Meta label",
+      "x": 1438.4,
+      "y": 515.84,
+      "w": 379.44,
+      "h": 63.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-9",
+      "type": "text",
+      "name": "Meta value",
+      "x": 1817.84,
+      "y": 519.96,
+      "w": 463.76,
+      "h": 49.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12 Nov 2026"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-a",
+      "type": "text",
+      "name": "Meta label",
+      "x": 1438.4,
+      "y": 610.08,
+      "w": 379.44,
+      "h": 63.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Due date"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 42.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-b",
+      "type": "text",
+      "name": "Meta value",
+      "x": 1817.84,
+      "y": 614.2,
+      "w": 463.76,
+      "h": 49.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "On event day"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-c",
+      "type": "text",
+      "name": "Bill to label",
+      "x": 198.4,
+      "y": 778.72,
+      "w": 1116,
+      "h": 60.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bill to"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 40.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-d",
+      "type": "text",
+      "name": "Bill to",
+      "x": 198.4,
+      "y": 853.75,
+      "w": 1116,
+      "h": 211.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mr. Tanvir Ahmed\nShyamoli, Dhaka\nWedding reception, 18 Dec"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-e",
+      "type": "shape",
+      "name": "Table head",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1189.7,
+      "w": 2083.2,
+      "h": 122.51,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "in3-classic-catering-f",
+      "type": "text",
+      "name": "Column 1",
+      "x": 235.6,
+      "y": 1220.88,
+      "w": 1008.86,
+      "h": 60.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Description"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 40.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-g",
+      "type": "text",
+      "name": "Column 2",
+      "x": 1318.86,
+      "y": 1220.88,
+      "w": 175.58,
+      "h": 60.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Qty"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 40.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-h",
+      "type": "text",
+      "name": "Column 3",
+      "x": 1568.85,
+      "y": 1220.88,
+      "w": 279.74,
+      "h": 60.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rate"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 40.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-i",
+      "type": "text",
+      "name": "Column 4",
+      "x": 1922.99,
+      "y": 1220.88,
+      "w": 321.41,
+      "h": 60.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Amount"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 40.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-j",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1480.6,
+      "w": 2083.2,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d23141f"
+      }
+     },
+     {
+      "id": "in3-classic-catering-k",
+      "type": "text",
+      "name": "Item",
+      "x": 235.6,
+      "y": 1361.7,
+      "w": 1008.86,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kacchi biryani package (per guest)"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-l",
+      "type": "text",
+      "name": "Cell 2",
+      "x": 1318.86,
+      "y": 1361.7,
+      "w": 175.58,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "250"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-m",
+      "type": "text",
+      "name": "Cell 3",
+      "x": 1568.85,
+      "y": 1361.7,
+      "w": 279.74,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "450"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-n",
+      "type": "text",
+      "name": "Cell 4",
+      "x": 1922.99,
+      "y": 1372.3,
+      "w": 321.41,
+      "h": 49.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1,12,500"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-o",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1650.24,
+      "w": 2083.2,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d23141f"
+      }
+     },
+     {
+      "id": "in3-classic-catering-p",
+      "type": "text",
+      "name": "Item",
+      "x": 235.6,
+      "y": 1531.34,
+      "w": 1008.86,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Chicken roast (per guest)"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-q",
+      "type": "text",
+      "name": "Cell 2",
+      "x": 1318.86,
+      "y": 1531.34,
+      "w": 175.58,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "250"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-r",
+      "type": "text",
+      "name": "Cell 3",
+      "x": 1568.85,
+      "y": 1531.34,
+      "w": 279.74,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "120"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-s",
+      "type": "text",
+      "name": "Cell 4",
+      "x": 1922.99,
+      "y": 1541.93,
+      "w": 321.41,
+      "h": 49.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "30,000"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-t",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1819.87,
+      "w": 2083.2,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d23141f"
+      }
+     },
+     {
+      "id": "in3-classic-catering-u",
+      "type": "text",
+      "name": "Item",
+      "x": 235.6,
+      "y": 1700.97,
+      "w": 1008.86,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Firni in clay bowls"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-v",
+      "type": "text",
+      "name": "Cell 2",
+      "x": 1318.86,
+      "y": 1700.97,
+      "w": 175.58,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "250"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-w",
+      "type": "text",
+      "name": "Cell 3",
+      "x": 1568.85,
+      "y": 1700.97,
+      "w": 279.74,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "60"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-x",
+      "type": "text",
+      "name": "Cell 4",
+      "x": 1922.99,
+      "y": 1711.56,
+      "w": 321.41,
+      "h": 49.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "15,000"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-y",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1989.5,
+      "w": 2083.2,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d23141f"
+      }
+     },
+     {
+      "id": "in3-classic-catering-z",
+      "type": "text",
+      "name": "Item",
+      "x": 235.6,
+      "y": 1870.6,
+      "w": 1008.86,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Borhani (per glass)"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-10",
+      "type": "text",
+      "name": "Cell 2",
+      "x": 1318.86,
+      "y": 1870.6,
+      "w": 175.58,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "250"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-11",
+      "type": "text",
+      "name": "Cell 3",
+      "x": 1568.85,
+      "y": 1870.6,
+      "w": 279.74,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "40"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-12",
+      "type": "text",
+      "name": "Cell 4",
+      "x": 1922.99,
+      "y": 1881.19,
+      "w": 321.41,
+      "h": 49.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10,000"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-13",
+      "type": "shape",
+      "name": "Row rule",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 2159.13,
+      "w": 2083.2,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d23141f"
+      }
+     },
+     {
+      "id": "in3-classic-catering-14",
+      "type": "text",
+      "name": "Item",
+      "x": 235.6,
+      "y": 2040.23,
+      "w": 1008.86,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Service staff (per person)"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-15",
+      "type": "text",
+      "name": "Cell 2",
+      "x": 1318.86,
+      "y": 2040.23,
+      "w": 175.58,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-16",
+      "type": "text",
+      "name": "Cell 3",
+      "x": 1568.85,
+      "y": 2040.23,
+      "w": 279.74,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1,200"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-17",
+      "type": "text",
+      "name": "Cell 4",
+      "x": 1922.99,
+      "y": 2050.83,
+      "w": 321.41,
+      "h": 49.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14,400"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 47.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-18",
+      "type": "text",
+      "name": "Total label",
+      "x": 1488,
+      "y": 2234.77,
+      "w": 436.48,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Subtotal"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-19",
+      "type": "text",
+      "name": "Total value",
+      "x": 1845.12,
+      "y": 2234.77,
+      "w": 399.28,
+      "h": 61.23,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,81,900"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 47.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-1a",
+      "type": "text",
+      "name": "Total label",
+      "x": 1488,
+      "y": 2329.01,
+      "w": 436.48,
+      "h": 70.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Discount"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-1b",
+      "type": "text",
+      "name": "Total value",
+      "x": 1845.12,
+      "y": 2329.01,
+      "w": 399.28,
+      "h": 61.23,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳-5,000"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 47.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-1c",
+      "type": "shape",
+      "name": "Total bar",
+      "shape": "rect",
+      "x": 1450.8,
+      "y": 2423.25,
+      "w": 830.8,
+      "h": 141.36,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "in3-classic-catering-1d",
+      "type": "text",
+      "name": "Grand total label",
+      "x": 1488,
+      "y": 2455.08,
+      "w": 396.8,
+      "h": 77.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Total"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 51.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-1e",
+      "type": "text",
+      "name": "Grand total",
+      "x": 1805.44,
+      "y": 2454.09,
+      "w": 438.96,
+      "h": 79.69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "৳1,76,900"
+       }
+      ],
+      "font": "noto-serif-bengali",
+      "size": 61.3,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-1f",
+      "type": "text",
+      "name": "Payment label",
+      "x": 198.4,
+      "y": 2234.77,
+      "w": 1091.2,
+      "h": 57,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Payment details"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 38,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-1g",
+      "type": "text",
+      "name": "Payment details",
+      "x": 198.4,
+      "y": 2306.65,
+      "w": 1091.2,
+      "h": 201.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Advance paid: ৳50,000\nBalance by cash or bank transfer\nDutch-Bangla Bank, A/C 0000 0000 0000"
+       }
+      ],
+      "font": "noto-sans-bengali",
+      "size": 44.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-1h",
+      "type": "shape",
+      "name": "Signature line",
+      "shape": "line",
+      "x": 1686.4,
+      "y": 2960.42,
+      "w": 595.2,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "stroke": {
+       "c": "#3d2314",
+       "w": 1.9840000000000002,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "in3-classic-catering-1i",
+      "type": "text",
+      "name": "Signature label",
+      "x": 1537.6,
+      "y": 2987.2,
+      "w": 744,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Authorised signature"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-1j",
+      "type": "text",
+      "name": "Terms",
+      "x": 198.4,
+      "y": 2912.8,
+      "w": 1240,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Final guest count must be confirmed 3 days before the event."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in3-classic-catering-1k",
+      "type": "shape",
+      "name": "Footer",
+      "shape": "rect",
+      "x": 0,
+      "y": 3334.4,
+      "w": 2480,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6ede9"
+      }
+     },
+     {
+      "id": "in3-classic-catering-1l",
+      "type": "text",
+      "name": "Thanks",
+      "x": 198.4,
+      "y": 3401.67,
+      "w": 2083.2,
+      "h": 39.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thank you for your business!   ·   dostorkhan.example"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 37.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "in3-classic-catering",
+   "locale": "en",
+   "tags": [
+    "invoice",
+    "catering",
+    "food",
+    "events"
+   ]
+  }
+ }
+}

@@ -1,0 +1,449 @@
+{
+ "id": "yt2-screen-design",
+ "title": {
+  "en": "Design tutorial",
+  "bn": "ডিজাইন টিউটোরিয়াল"
+ },
+ "category": "youtube-thumbnail",
+ "size": {
+  "w": 1280,
+  "h": 720,
+  "presetId": "yt-thumb"
+ },
+ "tags": [
+  "youtube",
+  "tutorial",
+  "design"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f3f0ff",
+  "#2e1065",
+  "#6d28d9",
+  "#f0abfc",
+  "#5b21b6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "yt2-screen-design",
+  "name": "Design tutorial",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1280,
+   "h": 720,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "yt-thumb"
+  },
+  "pages": [
+   {
+    "id": "yt2-screen-design-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f3f0ff"
+    },
+    "objects": [
+     {
+      "id": "yt2-screen-design-0",
+      "type": "shape",
+      "name": "Grid",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "id": "grid",
+       "c1": "#2e106512",
+       "c2": "#f3f0ff",
+       "scale": 0.9
+      }
+     },
+     {
+      "id": "yt2-screen-design-1",
+      "type": "shape",
+      "name": "Window",
+      "shape": "rect",
+      "x": 640,
+      "y": 115.2,
+      "w": 716.8,
+      "h": 532.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 18,
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 14.4,
+       "blur": 43.2
+      },
+      "stroke": {
+       "c": "#2e10651f",
+       "w": 1.4400000000000002
+      }
+     },
+     {
+      "id": "yt2-screen-design-2",
+      "type": "shape",
+      "name": "Title bar",
+      "shape": "rect",
+      "x": 640,
+      "y": 115.2,
+      "w": 716.8,
+      "h": 57.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "radius": 18
+     },
+     {
+      "id": "yt2-screen-design-3",
+      "type": "shape",
+      "name": "Title bar base",
+      "shape": "rect",
+      "x": 640,
+      "y": 151.2,
+      "w": 716.8,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      }
+     },
+     {
+      "id": "yt2-screen-design-4",
+      "type": "shape",
+      "name": "Window dot",
+      "shape": "ellipse",
+      "x": 665.92,
+      "y": 133.92,
+      "w": 20.16,
+      "h": 20.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f87171"
+      }
+     },
+     {
+      "id": "yt2-screen-design-5",
+      "type": "shape",
+      "name": "Window dot",
+      "shape": "ellipse",
+      "x": 698.32,
+      "y": 133.92,
+      "w": 20.16,
+      "h": 20.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "yt2-screen-design-6",
+      "type": "shape",
+      "name": "Window dot",
+      "shape": "ellipse",
+      "x": 730.72,
+      "y": 133.92,
+      "w": 20.16,
+      "h": 20.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#34d399"
+      }
+     },
+     {
+      "id": "yt2-screen-design-7",
+      "type": "shape",
+      "name": "Code line",
+      "shape": "rect",
+      "x": 683.2,
+      "y": 216,
+      "w": 471.12,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "radius": 10.8
+     },
+     {
+      "id": "yt2-screen-design-8",
+      "type": "shape",
+      "name": "Code line",
+      "shape": "rect",
+      "x": 712,
+      "y": 270,
+      "w": 413.13,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0abfc"
+      },
+      "radius": 10.8
+     },
+     {
+      "id": "yt2-screen-design-9",
+      "type": "shape",
+      "name": "Code line",
+      "shape": "rect",
+      "x": 740.8,
+      "y": 324,
+      "w": 336.35,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e106540"
+      },
+      "radius": 10.8
+     },
+     {
+      "id": "yt2-screen-design-a",
+      "type": "shape",
+      "name": "Code line",
+      "shape": "rect",
+      "x": 683.2,
+      "y": 378,
+      "w": 408.84,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "radius": 10.8
+     },
+     {
+      "id": "yt2-screen-design-b",
+      "type": "shape",
+      "name": "Code line",
+      "shape": "rect",
+      "x": 712,
+      "y": 432,
+      "w": 253.12,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e106540"
+      },
+      "radius": 10.8
+     },
+     {
+      "id": "yt2-screen-design-c",
+      "type": "shape",
+      "name": "Code line",
+      "shape": "rect",
+      "x": 740.8,
+      "y": 486,
+      "w": 439.73,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0abfc"
+      },
+      "radius": 10.8
+     },
+     {
+      "id": "yt2-screen-design-d",
+      "type": "shape",
+      "name": "Code line",
+      "shape": "rect",
+      "x": 683.2,
+      "y": 540,
+      "w": 475.65,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e106540"
+      },
+      "radius": 10.8
+     },
+     {
+      "id": "yt2-screen-design-e",
+      "type": "shape",
+      "name": "Play disc",
+      "shape": "ellipse",
+      "x": 589.6,
+      "y": 554.4,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "shadow": {
+       "c": "#0000004d",
+       "x": 0,
+       "y": 7.2,
+       "blur": 21.6
+      }
+     },
+     {
+      "id": "yt2-screen-design-f",
+      "type": "icon",
+      "name": "Play icon",
+      "icon": "lucide:play",
+      "x": 622,
+      "y": 586.8,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "yt2-screen-design-h",
+      "type": "shape",
+      "name": "Tag shape",
+      "shape": "rect",
+      "x": 43.2,
+      "y": 120.81,
+      "w": 285.8,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "radius": 45
+     },
+     {
+      "id": "yt2-screen-design-g",
+      "type": "text",
+      "name": "Tag",
+      "x": 75.6,
+      "y": 138.81,
+      "w": 221,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "BEGINNER"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt2-screen-design-i",
+      "type": "text",
+      "name": "Headline",
+      "x": 43.2,
+      "y": 232.41,
+      "w": 537.6,
+      "h": 302.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Design a logo in the browser"
+       }
+      ],
+      "font": "poppins",
+      "size": 100.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt2-screen-design-j",
+      "type": "text",
+      "name": "Subheading",
+      "x": 43.2,
+      "y": 556.42,
+      "w": 512,
+      "h": 42.77,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free tools, no sign-up"
+       }
+      ],
+      "font": "poppins",
+      "size": 39.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "yt2-screen-design",
+   "locale": "en",
+   "tags": [
+    "youtube",
+    "tutorial",
+    "design"
+   ]
+  }
+ }
+}

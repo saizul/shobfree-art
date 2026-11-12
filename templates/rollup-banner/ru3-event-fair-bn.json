@@ -1,0 +1,701 @@
+{
+ "id": "ru3-event-fair-bn",
+ "title": {
+  "en": "Trade fair roll-up banner",
+  "bn": "বাণিজ্য মেলার রোল-আপ ব্যানার"
+ },
+ "category": "rollup-banner",
+ "size": {
+  "w": 2409,
+  "h": 5669,
+  "presetId": "rollup-banner"
+ },
+ "tags": [
+  "rollup",
+  "fair",
+  "sme",
+  "bangla"
+ ],
+ "locale": "bn",
+ "fonts": [
+  "hind-siliguri",
+  "baloo-da-2"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ru3-event-fair-bn",
+  "name": "Trade fair roll-up banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2409,
+   "h": 5669,
+   "unit": "mm",
+   "dpi": 72,
+   "presetId": "rollup-banner"
+  },
+  "pages": [
+   {
+    "id": "ru3-event-fair-bn-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0b3b2e"
+      },
+      {
+       "o": 1,
+       "c": "#0f4d3c"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ru3-event-fair-bn-0",
+      "type": "shape",
+      "name": "Glow 1",
+      "shape": "ellipse",
+      "x": 843.15,
+      "y": -750.98,
+      "w": 2409,
+      "h": 2409,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.5,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#e9c46a80"
+        },
+        {
+         "o": 1,
+         "c": "#e9c46a00"
+        }
+       ]
+      }
+     },
+     {
+      "id": "ru3-event-fair-bn-1",
+      "type": "shape",
+      "name": "Glow 2",
+      "shape": "ellipse",
+      "x": -843.15,
+      "y": 1467,
+      "w": 2168.1,
+      "h": 2168.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.5,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#2a9d8f59"
+        },
+        {
+         "o": 1,
+         "c": "#2a9d8f00"
+        }
+       ]
+      }
+     },
+     {
+      "id": "ru3-event-fair-bn-2",
+      "type": "shape",
+      "name": "Rings",
+      "shape": "path",
+      "x": 1084.05,
+      "y": 144.54,
+      "w": 1204.5,
+      "h": 1204.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e740"
+      },
+      "d": "M0 602.3a602.3 602.3 0 1 0 1204.5 0a602.3 602.3 0 1 0 -1204.5 0ZM7.2 602.3a595 595 0 1 1 1190 0a595 595 0 1 1 -1190 0ZM120.5 602.3a481.8 481.8 0 1 0 963.6 0a481.8 481.8 0 1 0 -963.6 0ZM127.7 602.3a474.6 474.6 0 1 1 949.1 0a474.6 474.6 0 1 1 -949.1 0ZM240.9 602.3a361.4 361.4 0 1 0 722.7 0a361.4 361.4 0 1 0 -722.7 0ZM248.1 602.3a354.1 354.1 0 1 1 708.2 0a354.1 354.1 0 1 1 -708.2 0ZM361.4 602.3a240.9 240.9 0 1 0 481.8 0a240.9 240.9 0 1 0 -481.8 0ZM368.6 602.3a233.7 233.7 0 1 1 467.3 0a233.7 233.7 0 1 1 -467.3 0ZM481.8 602.3a120.5 120.5 0 1 0 240.9 0a120.5 120.5 0 1 0 -240.9 0ZM489 602.3a113.2 113.2 0 1 1 226.4 0a113.2 113.2 0 1 1 -226.4 0Z"
+     },
+     {
+      "id": "ru3-event-fair-bn-3",
+      "type": "text",
+      "name": "Organiser",
+      "x": 192.72,
+      "y": 192.72,
+      "w": 1445.4,
+      "h": 144.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "এসএমই উদ্যোক্তা ফোরাম"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 96.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-fair-bn-4",
+      "type": "shape",
+      "name": "Date block",
+      "shape": "rect",
+      "x": 192.72,
+      "y": 529.98,
+      "w": 722.7,
+      "h": 819.06,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "radius": 48.18
+     },
+     {
+      "id": "ru3-event-fair-bn-5",
+      "type": "text",
+      "name": "Day",
+      "x": 192.72,
+      "y": 597.45,
+      "w": 722.7,
+      "h": 443.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "১৫"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 385.4,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-fair-bn-6",
+      "type": "text",
+      "name": "Month",
+      "x": 240.9,
+      "y": 1108.14,
+      "w": 626.34,
+      "h": 144.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ফেব্রুয়ারি"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 96.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-fair-bn-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 192.72,
+      "y": 1541.76,
+      "w": 2023.56,
+      "h": 674.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "নারী উদ্যোক্তা পণ্য মেলা"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 337.3,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-fair-bn-8",
+      "type": "text",
+      "name": "Subheading",
+      "x": 192.72,
+      "y": 2288.63,
+      "w": 2023.56,
+      "h": 159,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "দেশি হস্তশিল্প, পোশাক ও খাবারের ১২০টি স্টল"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 106,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-fair-bn-9",
+      "type": "text",
+      "name": "Agenda title",
+      "x": 192.72,
+      "y": 2616.26,
+      "w": 2023.56,
+      "h": 137.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "অনুষ্ঠানসূচি"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 91.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-fair-bn-a",
+      "type": "shape",
+      "name": "Agenda mark",
+      "shape": "rect",
+      "x": 192.72,
+      "y": 2784.89,
+      "w": 48.18,
+      "h": 216.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "ru3-event-fair-bn-b",
+      "type": "text",
+      "name": "Agenda time",
+      "x": 313.17,
+      "y": 2784.89,
+      "w": 578.16,
+      "h": 110.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সকাল ১০টা"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 96.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-fair-bn-c",
+      "type": "text",
+      "name": "Agenda item",
+      "x": 313.17,
+      "y": 2905.34,
+      "w": 1903.11,
+      "h": 137.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "মেলার উদ্বোধন"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 91.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-fair-bn-d",
+      "type": "shape",
+      "name": "Agenda mark",
+      "shape": "rect",
+      "x": 192.72,
+      "y": 3138.95,
+      "w": 48.18,
+      "h": 216.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2a9d8f"
+      }
+     },
+     {
+      "id": "ru3-event-fair-bn-e",
+      "type": "text",
+      "name": "Agenda time",
+      "x": 313.17,
+      "y": 3138.95,
+      "w": 578.16,
+      "h": 110.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "দুপুর ১২টা"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 96.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-fair-bn-f",
+      "type": "text",
+      "name": "Agenda item",
+      "x": 313.17,
+      "y": 3259.4,
+      "w": 1903.11,
+      "h": 137.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ই-কমার্স কর্মশালা"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 91.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-fair-bn-g",
+      "type": "shape",
+      "name": "Agenda mark",
+      "shape": "rect",
+      "x": 192.72,
+      "y": 3493.01,
+      "w": 48.18,
+      "h": 216.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "ru3-event-fair-bn-h",
+      "type": "text",
+      "name": "Agenda time",
+      "x": 313.17,
+      "y": 3493.01,
+      "w": 578.16,
+      "h": 110.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "বিকাল ৩টা"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 96.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-fair-bn-i",
+      "type": "text",
+      "name": "Agenda item",
+      "x": 313.17,
+      "y": 3613.46,
+      "w": 1903.11,
+      "h": 137.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সফল উদ্যোক্তাদের গল্প"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 91.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-fair-bn-j",
+      "type": "shape",
+      "name": "Agenda mark",
+      "shape": "rect",
+      "x": 192.72,
+      "y": 3847.07,
+      "w": 48.18,
+      "h": 216.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2a9d8f"
+      }
+     },
+     {
+      "id": "ru3-event-fair-bn-k",
+      "type": "text",
+      "name": "Agenda time",
+      "x": 313.17,
+      "y": 3847.07,
+      "w": 578.16,
+      "h": 110.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সন্ধ্যা ৬টা"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 96.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-fair-bn-l",
+      "type": "text",
+      "name": "Agenda item",
+      "x": 313.17,
+      "y": 3967.52,
+      "w": 1903.11,
+      "h": 137.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সাংস্কৃতিক সন্ধ্যা"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 91.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-fair-bn-m",
+      "type": "shape",
+      "name": "Venue card",
+      "shape": "rect",
+      "x": 192.72,
+      "y": 4875.34,
+      "w": 2023.56,
+      "h": 529.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e714"
+      },
+      "radius": 48.18,
+      "stroke": {
+       "c": "#f6f3e74d",
+       "w": 4.8180000000000005
+      }
+     },
+     {
+      "id": "ru3-event-fair-bn-n",
+      "type": "icon",
+      "name": "Venue icon",
+      "icon": "lucide:map-pin",
+      "x": 289.08,
+      "y": 4995.79,
+      "w": 168.63,
+      "h": 168.63,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "ru3-event-fair-bn-o",
+      "type": "text",
+      "name": "Venue",
+      "x": 529.98,
+      "y": 5009.02,
+      "w": 1589.94,
+      "h": 110.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "জেলা শিল্পকলা একাডেমি মাঠ, রাজশাহী"
+       }
+      ],
+      "font": "baloo-da-2",
+      "size": 96.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ru3-event-fair-bn-p",
+      "type": "text",
+      "name": "Event details",
+      "x": 529.98,
+      "y": 5148.79,
+      "w": 1589.94,
+      "h": 122.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "সকাল ১০টা – রাত ৯টা  ·  smeforum.example"
+       }
+      ],
+      "font": "hind-siliguri",
+      "size": 81.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ru3-event-fair-bn",
+   "locale": "bn",
+   "tags": [
+    "rollup",
+    "fair",
+    "sme",
+    "bangla"
+   ]
+  }
+ }
+}

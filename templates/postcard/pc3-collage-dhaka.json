@@ -1,0 +1,490 @@
+{
+ "id": "pc3-collage-dhaka",
+ "title": {
+  "en": "Dhaka city postcard",
+  "bn": "ঢাকা শহরের পোস্টকার্ড"
+ },
+ "category": "postcard",
+ "size": {
+  "w": 1800,
+  "h": 1200,
+  "presetId": "postcard"
+ },
+ "tags": [
+  "postcard",
+  "city",
+  "dhaka",
+  "travel"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 2,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pc3-collage-dhaka",
+  "name": "Dhaka city postcard",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1800,
+   "h": 1200,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "postcard"
+  },
+  "pages": [
+   {
+    "id": "pc3-collage-dhaka-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "pc3-collage-dhaka-0",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-08",
+      "x": 36,
+      "y": 36,
+      "w": 1144,
+      "h": 1128,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 347,
+       "y": 0,
+       "w": 907,
+       "h": 894
+      }
+     },
+     {
+      "id": "pc3-collage-dhaka-1",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-03",
+      "x": 1204,
+      "y": 36,
+      "w": 560,
+      "h": 552,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 272,
+       "y": 0,
+       "w": 1055,
+       "h": 1040
+      }
+     },
+     {
+      "id": "pc3-collage-dhaka-2",
+      "type": "shape",
+      "name": "Title tile",
+      "shape": "rect",
+      "x": 1204,
+      "y": 612,
+      "w": 560,
+      "h": 552,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "pc3-collage-dhaka-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 1252,
+      "y": 732.42,
+      "w": 464,
+      "h": 45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Love from"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-collage-dhaka-4",
+      "type": "text",
+      "name": "Place",
+      "x": 1252,
+      "y": 801.42,
+      "w": 464,
+      "h": 110.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dhaka"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 108,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-collage-dhaka-5",
+      "type": "text",
+      "name": "Caption",
+      "x": 1252,
+      "y": 935.58,
+      "w": 464,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rickshaws, rooftops and endless chai"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     }
+    ],
+    "name": "Front"
+   },
+   {
+    "id": "pc3-collage-dhaka-p2",
+    "name": "Back",
+    "bg": {
+     "t": "solid",
+     "c": "#fbfaf6"
+    },
+    "objects": [
+     {
+      "id": "pc3-collage-dhaka-6",
+      "type": "shape",
+      "name": "Centre rule",
+      "shape": "rect",
+      "x": 898.2,
+      "y": 132,
+      "w": 3.6,
+      "h": 936,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a59"
+      }
+     },
+     {
+      "id": "pc3-collage-dhaka-7",
+      "type": "text",
+      "name": "Message label",
+      "x": 84,
+      "y": 84,
+      "w": 732,
+      "h": 45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Message"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f6888"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-collage-dhaka-8",
+      "type": "text",
+      "name": "Message",
+      "x": 84,
+      "y": 168,
+      "w": 732,
+      "h": 248.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The traffic is real, but so is the food. Tried bakarkhani in Old Dhaka today. More soon!"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 55.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-collage-dhaka-9",
+      "type": "shape",
+      "name": "Stamp box",
+      "shape": "rect",
+      "x": 1500,
+      "y": 84,
+      "w": 216,
+      "h": 264,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#52525b",
+       "w": 3,
+       "dash": [
+        12,
+        8.399999999999999
+       ]
+      }
+     },
+     {
+      "id": "pc3-collage-dhaka-a",
+      "type": "icon",
+      "name": "Stamp icon",
+      "icon": "lucide:stamp",
+      "x": 1560,
+      "y": 156,
+      "w": 96,
+      "h": 96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f6888b3"
+      }
+     },
+     {
+      "id": "pc3-collage-dhaka-b",
+      "type": "shape",
+      "name": "Postmark",
+      "shape": "path",
+      "x": 1236,
+      "y": 108,
+      "w": 240,
+      "h": 240,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f688873"
+      },
+      "d": "M0 120a120 120 0 1 0 240 0a120 120 0 1 0 -240 0ZM3.6 120a116.4 116.4 0 1 1 232.8 0a116.4 116.4 0 1 1 -232.8 0ZM36 120a84 84 0 1 0 168 0a84 84 0 1 0 -168 0ZM39 120a81 81 0 1 1 162 0a81 81 0 1 1 -162 0Z"
+     },
+     {
+      "id": "pc3-collage-dhaka-c",
+      "type": "shape",
+      "name": "Postmark waves",
+      "shape": "path",
+      "x": 1140,
+      "y": 180,
+      "w": 312,
+      "h": 96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M0 96L0 12C6.5 12 6.5 20.5 13 20.5C19.5 20.5 19.5 24 26 24C32.5 24 32.5 20.5 39 20.5C45.5 20.5 45.5 12 52 12C58.5 12 58.5 3.5 65 3.5C71.5 3.5 71.5 0 78 0C84.5 0 84.5 3.5 91 3.5C97.5 3.5 97.5 12 104 12C110.5 12 110.5 20.5 117 20.5C123.5 20.5 123.5 24 130 24C136.5 24 136.5 20.5 143 20.5C149.5 20.5 149.5 12 156 12C162.5 12 162.5 3.5 169 3.5C175.5 3.5 175.5 0 182 0C188.5 0 188.5 3.5 195 3.5C201.5 3.5 201.5 12 208 12C214.5 12 214.5 20.5 221 20.5C227.5 20.5 227.5 24 234 24C240.5 24 240.5 20.5 247 20.5C253.5 20.5 253.5 12 260 12C266.5 12 266.5 3.5 273 3.5C279.5 3.5 279.5 0 286 0C292.5 0 292.5 3.5 299 3.5C305.5 3.5 305.5 12 312 12L312 96",
+      "stroke": {
+       "c": "#1f688873",
+       "w": 3
+      }
+     },
+     {
+      "id": "pc3-collage-dhaka-d",
+      "type": "text",
+      "name": "Address label",
+      "x": 984,
+      "y": 504,
+      "w": 360,
+      "h": 45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "To"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f6888"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pc3-collage-dhaka-e",
+      "type": "shape",
+      "name": "Address line 1",
+      "shape": "line",
+      "x": 984,
+      "y": 622.2,
+      "w": 732,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a73"
+      },
+      "stroke": {
+       "c": "#27272a73",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pc3-collage-dhaka-f",
+      "type": "shape",
+      "name": "Address line 2",
+      "shape": "line",
+      "x": 984,
+      "y": 730.2,
+      "w": 732,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a73"
+      },
+      "stroke": {
+       "c": "#27272a73",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pc3-collage-dhaka-g",
+      "type": "shape",
+      "name": "Address line 3",
+      "shape": "line",
+      "x": 984,
+      "y": 838.2,
+      "w": 732,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a73"
+      },
+      "stroke": {
+       "c": "#27272a73",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     },
+     {
+      "id": "pc3-collage-dhaka-h",
+      "type": "shape",
+      "name": "Address line 4",
+      "shape": "line",
+      "x": 984,
+      "y": 946.2,
+      "w": 732,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a73"
+      },
+      "stroke": {
+       "c": "#27272a73",
+       "w": 1.7999999999999998,
+       "cap": "butt"
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-08": {
+    "id": "city-08",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 894,
+    "url": "/templates/assets/city-08.webp",
+    "name": "city-08"
+   },
+   "city-03": {
+    "id": "city-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1040,
+    "url": "/templates/assets/city-03.webp",
+    "name": "city-03"
+   }
+  },
+  "meta": {
+   "templateId": "pc3-collage-dhaka",
+   "locale": "en",
+   "tags": [
+    "postcard",
+    "city",
+    "dhaka",
+    "travel"
+   ]
+  }
+ }
+}

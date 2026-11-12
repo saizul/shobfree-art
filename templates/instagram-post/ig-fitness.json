@@ -1,0 +1,414 @@
+{
+ "id": "ig-fitness",
+ "title": {
+  "en": "Fitness class",
+  "bn": "ফিটনেস ক্লাস"
+ },
+ "category": "instagram-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "fitness",
+  "gym",
+  "health"
+ ],
+ "locale": "en",
+ "fonts": [
+  "roboto",
+  "anton"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ig-fitness",
+  "name": "Fitness class",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ig-fitness-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#18181b"
+    },
+    "objects": [
+     {
+      "id": "ig-fitness-0",
+      "type": "shape",
+      "name": "Diagonal panel",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 540,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 135,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#a3e635"
+        },
+        {
+         "o": 1,
+         "c": "#82b82a"
+        }
+       ]
+      },
+      "d": "M0 0L1080 0L1080 324L0 540Z"
+     },
+     {
+      "id": "ig-fitness-1",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 712.8,
+      "y": -86.4,
+      "w": 432,
+      "h": 432,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b38"
+      },
+      "d": "M0 216a216 216 0 1 0 432 0a216 216 0 1 0 -432 0ZM13 216a203 203 0 1 1 406.1 0a203 203 0 1 1 -406.1 0Z"
+     },
+     {
+      "id": "ig-fitness-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 86.4,
+      "w": 648,
+      "h": 43.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Morning crew"
+       }
+      ],
+      "font": "roboto",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig-fitness-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 157.19,
+      "w": 691.2,
+      "h": 261.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Strong in 30 minutes"
+       }
+      ],
+      "font": "anton",
+      "size": 130.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig-fitness-1s",
+      "type": "text",
+      "name": "Subheading",
+      "x": 86.4,
+      "y": 579.45,
+      "w": 907.2,
+      "h": 41.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bodyweight circuits for busy people."
+       }
+      ],
+      "font": "anton",
+      "size": 41.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig-fitness-1t",
+      "type": "shape",
+      "name": "Icon background",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 649.09,
+      "w": 66.58,
+      "h": 66.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "ig-fitness-1u",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:dumbbell",
+      "x": 100.96,
+      "y": 663.65,
+      "w": 37.45,
+      "h": 37.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "ig-fitness-1v",
+      "type": "text",
+      "name": "List item",
+      "x": 173.79,
+      "y": 658.24,
+      "w": 819.81,
+      "h": 48.29,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No equipment needed"
+       }
+      ],
+      "font": "roboto",
+      "size": 33.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig-fitness-1w",
+      "type": "shape",
+      "name": "Icon background",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 732.95,
+      "w": 66.58,
+      "h": 66.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "ig-fitness-1x",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:users",
+      "x": 100.96,
+      "y": 747.51,
+      "w": 37.45,
+      "h": 37.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "ig-fitness-1y",
+      "type": "text",
+      "name": "List item",
+      "x": 173.79,
+      "y": 742.1,
+      "w": 819.81,
+      "h": 48.29,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "All levels welcome"
+       }
+      ],
+      "font": "roboto",
+      "size": 33.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig-fitness-1z",
+      "type": "shape",
+      "name": "Icon background",
+      "shape": "ellipse",
+      "x": 86.4,
+      "y": 816.81,
+      "w": 66.58,
+      "h": 66.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      }
+     },
+     {
+      "id": "ig-fitness-20",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:gift",
+      "x": 100.96,
+      "y": 831.37,
+      "w": 37.45,
+      "h": 37.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "ig-fitness-21",
+      "type": "text",
+      "name": "List item",
+      "x": 173.79,
+      "y": 825.96,
+      "w": 819.81,
+      "h": 48.29,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "First week free"
+       }
+      ],
+      "font": "roboto",
+      "size": 33.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ig-fitness-23",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 907.17,
+      "w": 482.32,
+      "h": 79.38,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "radius": 39.69
+     },
+     {
+      "id": "ig-fitness-22",
+      "type": "text",
+      "name": "Call to action",
+      "x": 115.56000000000002,
+      "y": 923.37,
+      "w": 424,
+      "h": 46.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Join the 6 AM class"
+       }
+      ],
+      "font": "roboto",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ig-fitness",
+   "locale": "en",
+   "tags": [
+    "fitness",
+    "gym",
+    "health"
+   ]
+  }
+ }
+}

@@ -1,0 +1,26 @@
+---
+/** One template card: the whole card links to the editor with `?template=<id>` (opens ready to edit). */
+import type { TemplateMeta } from '@art/schema';
+import { presetById } from '@art/schema';
+import { editorHref, num, type Lang } from '../lib/i18n';
+interface Props { lang: Lang; t: TemplateMeta; eager?: boolean }
+const { lang, t, eager = false } = Astro.props;
+const title = (lang === 'bn' && t.title.bn) || t.title.en;
+const p = t.size.presetId ? presetById(t.size.presetId) : undefined;
+const sizeLabel = p ? p.name[lang] : `${num(lang, t.size.w)} × ${num(lang, t.size.h)}`;
+const pages = t.pages > 1 ? (lang === 'bn' ? ` · ${num('bn', t.pages)} পেজ` : ` · ${t.pages} pages`) : '';
+const ar = t.size.w / t.size.h;
+// thumbnails are 400 px on the long side (WP5)
+const iw = ar >= 1 ? 400 : Math.round(400 * ar);
+const ih = ar >= 1 ? Math.round(400 / ar) : 400;
+const shape = ar >= 1.7 ? 'wide' : ar <= 0.62 ? 'tall' : 'std';
+const open = lang === 'bn' ? 'এডিট করুন' : 'Edit this';
+---
+<a class={`tcard tcard--${shape}`} href={editorHref(lang, { template: t.id })} data-tpl-card={t.id}>
+  <span class="tcard__mat" style={`--ar:${t.size.w}/${t.size.h}`}>
+    <img src={t.thumb} alt="" width={iw} height={ih} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+    <span class="tcard__go" aria-hidden="true">{open}</span>
+  </span>
+  <span class="tcard__t" lang={lang === 'bn' && t.title.bn ? 'bn' : 'en'}>{title}</span>
+  <span class="tcard__s">{sizeLabel}{pages}</span>
+</a>

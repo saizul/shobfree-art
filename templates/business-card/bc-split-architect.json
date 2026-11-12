@@ -1,0 +1,392 @@
+{
+ "id": "bc-split-architect",
+ "title": {
+  "en": "Architect business card",
+  "bn": "স্থপতির বিজনেস কার্ড"
+ },
+ "category": "business-card",
+ "size": {
+  "w": 1004,
+  "h": 650,
+  "presetId": "business-card-eu"
+ },
+ "tags": [
+  "business card",
+  "architect",
+  "minimal"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 2,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bc-split-architect",
+  "name": "Architect business card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1004,
+   "h": 650,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "business-card-eu"
+  },
+  "pages": [
+   {
+    "id": "bc-split-architect-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "bc-split-architect-0",
+      "type": "shape",
+      "name": "Bottom bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 630.5,
+      "w": 1004,
+      "h": 19.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "bc-split-architect-1",
+      "type": "text",
+      "name": "Name",
+      "x": 58.5,
+      "y": 256.75,
+      "w": 421.68,
+      "h": 68.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nadia Karim"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 65,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc-split-architect-2",
+      "type": "text",
+      "name": "Role",
+      "x": 58.5,
+      "y": 344.5,
+      "w": 421.68,
+      "h": 48.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Architect"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc-split-architect-3",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 502,
+      "y": 84.5,
+      "w": 2.6,
+      "h": 481,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f293733"
+      }
+     },
+     {
+      "id": "bc-split-architect-4",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:phone",
+      "x": 552.2,
+      "y": 239,
+      "w": 37.38,
+      "h": 37.38,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "bc-split-architect-5",
+      "type": "text",
+      "name": "List item",
+      "x": 612,
+      "y": 239,
+      "w": 361.88,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+880 1700 000000"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc-split-architect-6",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:mail",
+      "x": 552.2,
+      "y": 301.75,
+      "w": 37.38,
+      "h": 37.38,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "bc-split-architect-7",
+      "type": "text",
+      "name": "List item",
+      "x": 612,
+      "y": 301.75,
+      "w": 361.88,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "nadia@karim.example"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc-split-architect-8",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:globe",
+      "x": 552.2,
+      "y": 364.5,
+      "w": 37.38,
+      "h": 37.38,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "bc-split-architect-9",
+      "type": "text",
+      "name": "List item",
+      "x": 612,
+      "y": 364.5,
+      "w": 361.88,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "karim.example"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     }
+    ]
+   },
+   {
+    "id": "bc-split-architect-p2",
+    "name": "Back",
+    "bg": {
+     "t": "linear",
+     "angle": 135,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0f766e"
+      },
+      {
+       "o": 1,
+       "c": "#0b534d"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "bc-split-architect-a",
+      "type": "shape",
+      "name": "Ring",
+      "shape": "path",
+      "x": 549,
+      "y": -130,
+      "w": 650,
+      "h": 650,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff26"
+      },
+      "d": "M0 325a325 325 0 1 0 650 0a325 325 0 1 0 -650 0ZM13 325a312 312 0 1 1 624 0a312 312 0 1 1 -624 0Z"
+     },
+     {
+      "id": "bc-split-architect-b",
+      "type": "shape",
+      "name": "Monogram ring",
+      "shape": "ellipse",
+      "x": 391.5,
+      "y": 162.5,
+      "w": 221,
+      "h": 221,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#ffffff",
+       "w": 5.2
+      }
+     },
+     {
+      "id": "bc-split-architect-c",
+      "type": "text",
+      "name": "Monogram",
+      "x": 391.5,
+      "y": 230.75,
+      "w": 221,
+      "h": 84.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "KS"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 84.5,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bc-split-architect-d",
+      "type": "text",
+      "name": "Brand",
+      "x": 58.5,
+      "y": 416,
+      "w": 887,
+      "h": 53.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Karim Studio"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 35.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "bc-split-architect",
+   "locale": "en",
+   "tags": [
+    "business card",
+    "architect",
+    "minimal"
+   ]
+  }
+ }
+}

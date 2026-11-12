@@ -1,0 +1,236 @@
+{
+ "id": "eid-crescent-both",
+ "title": {
+  "en": "Eid crescent (bilingual)",
+  "bn": "ঈদ মোবারক (দ্বিভাষিক)"
+ },
+ "category": "eid",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "eid",
+  "greeting",
+  "bilingual"
+ ],
+ "locale": "both",
+ "fonts": [
+  "cormorant-garamond",
+  "tiro-bangla"
+ ],
+ "pages": 1,
+ "palette": [
+  "#064e3b",
+  "#fffbeb",
+  "#f5c451",
+  "#34d399",
+  "#bfe9d6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "eid-crescent-both",
+  "name": "Eid crescent (bilingual)",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "eid-crescent-both-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#064e3b"
+      },
+      {
+       "o": 1,
+       "c": "#065f46"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "eid-crescent-both-0",
+      "type": "shape",
+      "name": "Moon glow",
+      "shape": "ellipse",
+      "x": -311.04,
+      "y": 57.89,
+      "w": 964.22,
+      "h": 964.22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f5c4511a"
+      }
+     },
+     {
+      "id": "eid-crescent-both-1",
+      "type": "shape",
+      "name": "Crescent",
+      "shape": "path",
+      "x": -233.28,
+      "y": 151.2,
+      "w": 777.6,
+      "h": 777.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      },
+      "d": "M588.1 55A388.8 388.8 0 1 0 588.1 722.6A334.4 334.4 0 0 1 588.1 55Z"
+     },
+     {
+      "id": "eid-crescent-both-2",
+      "type": "shape",
+      "name": "Stars",
+      "shape": "path",
+      "x": 324,
+      "y": 86.4,
+      "w": 702,
+      "h": 270,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#34d399"
+      },
+      "d": "M641.5 198.8Q646.6 207.9 655.6 213Q646.6 218.1 641.5 227.1Q636.4 218.1 627.3 213Q636.4 207.9 641.5 198.8ZM57.5 95.7Q61.1 102.1 67.6 105.7Q61.1 109.3 57.5 115.8Q53.9 109.3 47.5 105.7Q53.9 102.1 57.5 95.7ZM632 67.1Q637.1 76.2 646.1 81.3Q637.1 86.4 632 95.4Q626.9 86.4 617.8 81.3Q626.9 76.2 632 67.1ZM512.7 99.8Q515.2 104.3 519.7 106.8Q515.2 109.3 512.7 113.8Q510.2 109.3 505.7 106.8Q510.2 104.3 512.7 99.8ZM162 151.9Q165.4 157.9 171.4 161.4Q165.4 164.8 162 170.8Q158.5 164.8 152.5 161.4Q158.5 157.9 162 151.9ZM323.9 205.4Q329.2 214.8 338.6 220Q329.2 225.3 323.9 234.7Q318.7 225.3 309.3 220Q318.7 214.8 323.9 205.4ZM228.4 11.1Q234.1 21.2 244.3 26.9Q234.1 32.6 228.4 42.8Q222.7 32.6 212.6 26.9Q222.7 21.2 228.4 11.1ZM298.2 169.8Q301.7 176 307.9 179.6Q301.7 183.1 298.2 189.3Q294.6 183.1 288.4 179.6Q294.6 176 298.2 169.8ZM613.3 232.9Q618.7 242.5 628.3 247.9Q618.7 253.3 613.3 262.9Q607.9 253.3 598.3 247.9Q607.9 242.5 613.3 232.9Z"
+     },
+     {
+      "id": "eid-crescent-both-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 475.2,
+      "y": 190.99,
+      "w": 540,
+      "h": 57.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Eid Mubarak"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 41.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      },
+      "autoH": true
+     },
+     {
+      "id": "eid-crescent-both-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 475.2,
+      "y": 275.53,
+      "w": 540,
+      "h": 335.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ঈদ মোবারক"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 124.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "autoH": true
+     },
+     {
+      "id": "eid-crescent-both-5",
+      "type": "text",
+      "name": "Message",
+      "x": 475.2,
+      "y": 632.47,
+      "w": 540,
+      "h": 140.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "শান্তি, সৌহার্দ্য আর আনন্দে ভরে উঠুক আপনার ঈদ।"
+       }
+      ],
+      "font": "tiro-bangla",
+      "size": 45.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.55,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#bfe9d6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "eid-crescent-both-6",
+      "type": "text",
+      "name": "Sender",
+      "x": 475.2,
+      "y": 805.61,
+      "w": 540,
+      "h": 105,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wishing you a joyful Eid"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 37.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "eid-crescent-both",
+   "locale": "en",
+   "tags": [
+    "eid",
+    "greeting",
+    "bilingual"
+   ]
+  }
+ }
+}

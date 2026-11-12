@@ -1,0 +1,243 @@
+{
+ "id": "yb3-photo-music",
+ "title": {
+  "en": "Music channel art",
+  "bn": "মিউজিক চ্যানেল আর্ট"
+ },
+ "category": "youtube-banner",
+ "size": {
+  "w": 2560,
+  "h": 1440,
+  "presetId": "yt-banner"
+ },
+ "tags": [
+  "youtube",
+  "channel art",
+  "music",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "bebas-neue"
+ ],
+ "pages": 1,
+ "palette": [
+  "#2b1055",
+  "#ffffff",
+  "#ff8a65",
+  "#feb47b",
+  "#e9d5ff"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "yb3-photo-music",
+  "name": "Music channel art",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2560,
+   "h": 1440,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "yt-banner"
+  },
+  "pages": [
+   {
+    "id": "yb3-photo-music-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "yb3-photo-music-0",
+      "type": "image",
+      "name": "Photo: music",
+      "asset": "music-03",
+      "x": 0,
+      "y": 0,
+      "w": 2560,
+      "h": 1440,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 84,
+       "w": 1600,
+       "h": 900
+      }
+     },
+     {
+      "id": "yb3-photo-music-1",
+      "type": "shape",
+      "name": "Safe band",
+      "shape": "rect",
+      "x": 0,
+      "y": 453.6,
+      "w": 2560,
+      "h": 532.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055db"
+      }
+     },
+     {
+      "id": "yb3-photo-music-2",
+      "type": "shape",
+      "name": "Band rule",
+      "shape": "rect",
+      "x": 0,
+      "y": 442.08,
+      "w": 2560,
+      "h": 11.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "yb3-photo-music-3",
+      "type": "shape",
+      "name": "Band rule 2",
+      "shape": "rect",
+      "x": 0,
+      "y": 986.4,
+      "w": 2560,
+      "h": 11.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      }
+     },
+     {
+      "id": "yb3-photo-music-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 512,
+      "y": 533.28,
+      "w": 1536,
+      "h": 68.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Covers · originals · live sessions"
+       }
+      ],
+      "font": "inter",
+      "size": 47.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yb3-photo-music-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 512,
+      "y": 630.96,
+      "w": 1536,
+      "h": 182.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Paper Boats"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 198,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yb3-photo-music-7",
+      "type": "shape",
+      "name": "Chip",
+      "shape": "rect",
+      "x": 979.4,
+      "y": 844.07,
+      "w": 601.21,
+      "h": 84.73,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "radius": 42.365
+     },
+     {
+      "id": "yb3-photo-music-6",
+      "type": "text",
+      "name": "Chip text",
+      "x": 1010.5,
+      "y": 861.35,
+      "w": 539,
+      "h": 50.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sessions every month"
+       }
+      ],
+      "font": "inter",
+      "size": 34.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "music-03": {
+    "id": "music-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/music-03.webp",
+    "name": "music-03"
+   }
+  },
+  "meta": {
+   "templateId": "yb3-photo-music",
+   "locale": "en",
+   "tags": [
+    "youtube",
+    "channel art",
+    "music",
+    "english"
+   ]
+  }
+ }
+}
