@@ -83,9 +83,12 @@ export async function sceneToSvg(sc: Scene, o: SvgOptions = {}): Promise<string>
       }
     }
   };
+  // cap/join come from the document (share links, project files): only known keywords reach the markup.
+  const CAPS = new Set(['round', 'square']);
+  const JOINS = new Set(['round', 'bevel']);
   const strokeAttr = (s: StrokeSpec) => {
     const c = svgColor(s.c);
-    return ` stroke="${c.hex}"${c.a < 1 ? ` stroke-opacity="${f(c.a)}"` : ''} stroke-width="${f(s.w)}"${s.cap && s.cap !== 'butt' ? ` stroke-linecap="${s.cap}"` : ''}${s.join && s.join !== 'miter' ? ` stroke-linejoin="${s.join}"` : ''}${s.dash?.length ? ` stroke-dasharray="${s.dash.map(f).join(' ')}"` : ''}`;
+    return ` stroke="${c.hex}"${c.a < 1 ? ` stroke-opacity="${f(c.a)}"` : ''} stroke-width="${f(s.w)}"${s.cap && CAPS.has(s.cap) ? ` stroke-linecap="${s.cap}"` : ''}${s.join && JOINS.has(s.join) ? ` stroke-linejoin="${s.join}"` : ''}${s.dash?.length ? ` stroke-dasharray="${s.dash.map(f).join(' ')}"` : ''}`;
   };
 
   const emit = async (n: Node): Promise<string> => {

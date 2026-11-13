@@ -341,6 +341,8 @@ export class PdfWriter {
       page.node.set(PDFName.of('BleedBox'), this.ctx.obj(toPt(b.bleedBox.x, b.bleedBox.y, b.bleedBox.w, b.bleedBox.h)));
     }
     for (const l of sc.links) {
+      // links come from the document: only web and mail links become PDF actions (no javascript:, file:, etc.)
+      if (!/^(https?:\/\/|mailto:)/i.test(l.url)) continue;
       const annot = this.ctx.register(
         this.ctx.obj({
           Type: 'Annot',

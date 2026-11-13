@@ -1,0 +1,758 @@
+{
+ "id": "rl6b-cin-hotel",
+ "title": {
+  "en": "Cinematic Hotel Teaser Reel"
+ },
+ "category": "reel",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "video-vertical"
+ },
+ "tags": [
+  "reel",
+  "instagram reel",
+  "tiktok",
+  "tiktok video",
+  "youtube shorts",
+  "shorts",
+  "short video",
+  "vertical video",
+  "video",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "9:16",
+  "topic:travel",
+  "style:premium",
+  "premium",
+  "luxury",
+  "high end",
+  "elegant",
+  "refined",
+  "hotel teaser",
+  "cinematic",
+  "luxury travel",
+  "resort",
+  "letterbox",
+  "black",
+  "gold",
+  "champagne",
+  "purple",
+  "script",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cinzel",
+  "cormorant-garamond"
+ ],
+ "pages": 2,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "rl6b-cin-hotel",
+  "name": "Cinematic Hotel Teaser Reel",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-vertical"
+  },
+  "pages": [
+   {
+    "id": "rl6b-cin-hotel-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b0b0b"
+    },
+    "objects": [
+     {
+      "id": "rl6b-cin-hotel-0",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-10",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 370,
+       "y": 0,
+       "w": 540,
+       "h": 960
+      },
+      "filters": {
+       "brightness": -0.18
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 1400,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "rl6b-cin-hotel-1",
+      "type": "shape",
+      "name": "Scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 576,
+      "w": 1080,
+      "h": 864,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.45,
+         "c": "#00000069"
+        },
+        {
+         "o": 1,
+         "c": "#0000008c"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "rl6b-cin-hotel-2",
+      "type": "shape",
+      "name": "Letterbox top",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 307.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b0b0b"
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "rl6b-cin-hotel-3",
+      "type": "shape",
+      "name": "Letterbox bottom",
+      "shape": "rect",
+      "x": 0,
+      "y": 1612.8,
+      "w": 1080,
+      "h": 307.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b0b0b"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "rl6b-cin-hotel-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 97.2,
+      "y": 231.6,
+      "w": 885.6,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hotel Amberly presents"
+       }
+      ],
+      "font": "cinzel",
+      "size": 28.1,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.3,
+      "fill": {
+       "t": "solid",
+       "c": "#e8e2d6"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "rl6b-cin-hotel-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 97.2,
+      "y": 806.4,
+      "w": 885.6,
+      "h": 304.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A weekend, slowly"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 145.2,
+      "weight": 500,
+      "italic": true,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 1100,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "rl6b-cin-hotel-6",
+      "type": "shape",
+      "name": "Title rule",
+      "shape": "rect",
+      "x": 453.6,
+      "y": 1228.8,
+      "w": 172.8,
+      "h": 3.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d9c397"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 700,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "rl6b-cin-hotel-7",
+      "type": "text",
+      "name": "Tagline",
+      "x": 97.2,
+      "y": 1267.2,
+      "w": 885.6,
+      "h": 54.18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Garden suites now open for winter"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 38.7,
+      "weight": 400,
+      "italic": true,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e8e2d6"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1800
+       }
+      }
+     }
+    ],
+    "name": "Title",
+    "durationMs": 5000
+   },
+   {
+    "id": "rl6b-cin-hotel-p2",
+    "name": "Details",
+    "bg": {
+     "t": "solid",
+     "c": "#0b0b0b"
+    },
+    "objects": [
+     {
+      "id": "rl6b-cin-hotel-8",
+      "type": "shape",
+      "name": "Frame line",
+      "shape": "path",
+      "x": 64.8,
+      "y": 384,
+      "w": 950.4,
+      "h": 1152,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff59"
+      },
+      "d": "M0 0H950.4Q950.4 0 950.4 0V1152Q950.4 1152 950.4 1152H0Q0 1152 0 1152V0Q0 0 0 0ZM2.2 2.2Q2.2 2.2 2.2 2.2V1149.8Q2.2 1149.8 2.2 1149.8H948.2Q948.2 1149.8 948.2 1149.8V2.2Q948.2 2.2 948.2 2.2Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "rl6b-cin-hotel-9",
+      "type": "text",
+      "name": "Title",
+      "x": 97.2,
+      "y": 499.2,
+      "w": 885.6,
+      "h": 95.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stay with us"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 90.7,
+      "weight": 500,
+      "italic": true,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "rl6b-cin-hotel-a",
+      "type": "text",
+      "name": "When label",
+      "x": 97.2,
+      "y": 768,
+      "w": 885.6,
+      "h": 32.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "When"
+       }
+      ],
+      "font": "cinzel",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.3,
+      "fill": {
+       "t": "solid",
+       "c": "#c8a96a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "rl6b-cin-hotel-b",
+      "type": "text",
+      "name": "When",
+      "x": 97.2,
+      "y": 811.2,
+      "w": 885.6,
+      "h": 67.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From 1 December"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 48.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 680
+       }
+      }
+     },
+     {
+      "id": "rl6b-cin-hotel-c",
+      "type": "text",
+      "name": "Time label",
+      "x": 97.2,
+      "y": 886.8,
+      "w": 885.6,
+      "h": 32.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Time"
+       }
+      ],
+      "font": "cinzel",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.3,
+      "fill": {
+       "t": "solid",
+       "c": "#c8a96a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 820
+       }
+      }
+     },
+     {
+      "id": "rl6b-cin-hotel-d",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 930,
+      "w": 885.6,
+      "h": 67.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Two-night breaks"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 48.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "rl6b-cin-hotel-e",
+      "type": "text",
+      "name": "Where label",
+      "x": 97.2,
+      "y": 1005.6,
+      "w": 885.6,
+      "h": 32.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Where"
+       }
+      ],
+      "font": "cinzel",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.3,
+      "fill": {
+       "t": "solid",
+       "c": "#c8a96a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1040
+       }
+      }
+     },
+     {
+      "id": "rl6b-cin-hotel-f",
+      "type": "text",
+      "name": "Where",
+      "x": 97.2,
+      "y": 1048.8,
+      "w": 885.6,
+      "h": 67.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Willow Lane, Pine Ridge"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 48.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1120
+       }
+      }
+     },
+     {
+      "id": "rl6b-cin-hotel-h",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 361.72,
+      "y": 1382.4,
+      "w": 356.56,
+      "h": 76.14,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 38.07000000000001,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1500
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "rl6b-cin-hotel-g",
+      "type": "text",
+      "name": "Button text",
+      "x": 392.5,
+      "y": 1400.22,
+      "w": 295,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Check dates"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1500
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "rl6b-cin-hotel-i",
+      "type": "text",
+      "name": "Brand",
+      "x": 97.2,
+      "y": 1612.8,
+      "w": 885.6,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "hotelamberly.example"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#bdb6a7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1700
+       }
+      }
+     }
+    ],
+    "durationMs": 5000,
+    "transition": {
+     "type": "dissolve",
+     "ms": 700
+    }
+   }
+  ],
+  "assets": {
+   "interior-10": {
+    "id": "interior-10",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/interior-10.webp",
+    "name": "interior-10"
+   }
+  },
+  "meta": {
+   "templateId": "rl6b-cin-hotel",
+   "locale": "en",
+   "tags": [
+    "reel",
+    "instagram reel",
+    "tiktok",
+    "tiktok video",
+    "youtube shorts",
+    "shorts",
+    "short video",
+    "vertical video",
+    "video",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "9:16",
+    "topic:travel",
+    "style:premium",
+    "premium",
+    "luxury",
+    "high end",
+    "elegant",
+    "refined",
+    "hotel teaser",
+    "cinematic",
+    "luxury travel",
+    "resort",
+    "letterbox",
+    "black",
+    "gold",
+    "champagne",
+    "purple",
+    "script",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,569 @@
+{
+ "id": "ap6l-swiss-run-race",
+ "title": {
+  "en": "Swiss Grid Race Day Animation"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social media post",
+  "motion post",
+  "instagram animation",
+  "social media video",
+  "post animation",
+  "square",
+  "facebook",
+  "topic:fitness",
+  "topic:bold",
+  "fitness",
+  "gym",
+  "sport",
+  "workout",
+  "bold",
+  "vibrant",
+  "eye catching",
+  "style:modern",
+  "modern",
+  "trendy",
+  "contemporary",
+  "gen z",
+  "race day",
+  "10k",
+  "running",
+  "grid layout",
+  "cobalt blue",
+  "yellow",
+  "condensed sans",
+  "english",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4"
+ ],
+ "locale": "en",
+ "fonts": [
+  "antonio",
+  "schibsted-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap6l-swiss-run-race",
+  "name": "Swiss Grid Race Day Animation",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "ap6l-swiss-run-race-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1f3cff"
+    },
+    "objects": [
+     {
+      "id": "ap6l-swiss-run-race-0",
+      "type": "shape",
+      "name": "Grid 1",
+      "shape": "rect",
+      "x": 302.4,
+      "y": 0,
+      "w": 1.73,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff1f"
+      },
+      "anim": {
+       "enter": {
+        "type": "mask-down",
+        "ms": 700,
+        "delayMs": 80
+       }
+      }
+     },
+     {
+      "id": "ap6l-swiss-run-race-1",
+      "type": "shape",
+      "name": "Grid 2",
+      "shape": "rect",
+      "x": 540,
+      "y": 0,
+      "w": 1.73,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff1f"
+      },
+      "anim": {
+       "enter": {
+        "type": "mask-down",
+        "ms": 700,
+        "delayMs": 160
+       }
+      }
+     },
+     {
+      "id": "ap6l-swiss-run-race-2",
+      "type": "shape",
+      "name": "Grid 3",
+      "shape": "rect",
+      "x": 777.6,
+      "y": 0,
+      "w": 1.73,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff1f"
+      },
+      "anim": {
+       "enter": {
+        "type": "mask-down",
+        "ms": 700,
+        "delayMs": 240
+       }
+      }
+     },
+     {
+      "id": "ap6l-swiss-run-race-3",
+      "type": "shape",
+      "name": "Big circle",
+      "shape": "ellipse",
+      "x": 559.87,
+      "y": -86.4,
+      "w": 604.8,
+      "h": 604.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffe14d"
+      },
+      "anim": {
+       "enter": {
+        "type": "zoom-out",
+        "ms": 650,
+        "delayMs": 200
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap6l-swiss-run-race-4",
+      "type": "text",
+      "name": "Numeral",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 437.18,
+      "h": 285.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10K"
+       }
+      ],
+      "font": "antonio",
+      "size": 285.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "elastic",
+        "ms": 1100,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "ap6l-swiss-run-race-5",
+      "type": "text",
+      "name": "Side label",
+      "x": 64.8,
+      "y": 360.7,
+      "w": 380.16,
+      "h": 32.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "City Riverside Run"
+       }
+      ],
+      "font": "schibsted-grotesk",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.16,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "ap6l-swiss-run-race-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 561.6,
+      "w": 817.34,
+      "h": 259.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Race day is coming"
+       }
+      ],
+      "font": "antonio",
+      "size": 129.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "skid",
+        "ms": 800,
+        "delayMs": 700
+       },
+       "emphasis": {
+        "type": "heartbeat",
+        "ms": 1300,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap6l-swiss-run-race-7",
+      "type": "shape",
+      "name": "Info rule",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 864,
+      "w": 950.4,
+      "h": 3.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 600,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "ap6l-swiss-run-race-8",
+      "type": "text",
+      "name": "Info 1 label",
+      "x": 64.8,
+      "y": 885.6,
+      "w": 295.2,
+      "h": 31.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Start"
+       }
+      ],
+      "font": "schibsted-grotesk",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.16,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#dfe3ff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1200
+       }
+      }
+     },
+     {
+      "id": "ap6l-swiss-run-race-9",
+      "type": "text",
+      "name": "Info 1",
+      "x": 64.8,
+      "y": 926.64,
+      "w": 295.2,
+      "h": 41.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sun 8 am"
+       }
+      ],
+      "font": "antonio",
+      "size": 41.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "skid",
+        "ms": 800,
+        "delayMs": 1250
+       }
+      }
+     },
+     {
+      "id": "ap6l-swiss-run-race-a",
+      "type": "text",
+      "name": "Info 2 label",
+      "x": 381.6,
+      "y": 885.6,
+      "w": 295.2,
+      "h": 31.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Route"
+       }
+      ],
+      "font": "schibsted-grotesk",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.16,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#dfe3ff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1320
+       }
+      }
+     },
+     {
+      "id": "ap6l-swiss-run-race-b",
+      "type": "text",
+      "name": "Info 2",
+      "x": 381.6,
+      "y": 926.64,
+      "w": 295.2,
+      "h": 41.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverside"
+       }
+      ],
+      "font": "antonio",
+      "size": 41.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "skid",
+        "ms": 800,
+        "delayMs": 1370
+       }
+      }
+     },
+     {
+      "id": "ap6l-swiss-run-race-c",
+      "type": "text",
+      "name": "Info 3 label",
+      "x": 698.4,
+      "y": 885.6,
+      "w": 295.2,
+      "h": 31.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Entry"
+       }
+      ],
+      "font": "schibsted-grotesk",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.16,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#dfe3ff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1440
+       }
+      }
+     },
+     {
+      "id": "ap6l-swiss-run-race-d",
+      "type": "text",
+      "name": "Info 3",
+      "x": 698.4,
+      "y": 926.64,
+      "w": 295.2,
+      "h": 41.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$25"
+       }
+      ],
+      "font": "antonio",
+      "size": 41.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "skid",
+        "ms": 800,
+        "delayMs": 1490
+       }
+      }
+     }
+    ],
+    "durationMs": 7500
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap6l-swiss-run-race",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social media post",
+    "motion post",
+    "instagram animation",
+    "social media video",
+    "post animation",
+    "square",
+    "facebook",
+    "topic:fitness",
+    "topic:bold",
+    "fitness",
+    "gym",
+    "sport",
+    "workout",
+    "bold",
+    "vibrant",
+    "eye catching",
+    "style:modern",
+    "modern",
+    "trendy",
+    "contemporary",
+    "gen z",
+    "race day",
+    "10k",
+    "running",
+    "grid layout",
+    "cobalt blue",
+    "yellow",
+    "condensed sans",
+    "english",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4"
+   ]
+  }
+ }
+}

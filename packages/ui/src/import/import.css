@@ -1,0 +1,31 @@
+/* WP23 import dialog (lazy chunk) */
+.sf-imp__drop {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-height: 150px;
+  padding: 18px; margin-bottom: 14px; border: 2px dashed var(--sf-border, #e5e7eb); border-radius: 12px; background: #f9fafb;
+  text-align: center; color: #374151; transition: border-color .15s, background .15s;
+}
+.sf-imp__drop p { margin: 0; }
+.sf-imp__drop.is-over { border-color: #0a57d6; background: #eef4ff; }
+.sf-imp__drop.has-file { min-height: 0; align-items: stretch; border-style: solid; border-width: 1px; background: #fff; }
+.sf-imp__file { display: flex; align-items: center; gap: 12px; text-align: left; }
+.sf-imp__meta { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.sf-imp__meta strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sf-imp__meta span { font-size: 13px; color: #6b7280; }
+.sf-imp__badge {
+  flex: none; display: grid; place-items: center; width: 44px; height: 52px; border-radius: 8px; font-size: 12px; font-weight: 700;
+  color: #fff; background: #6b7280;
+}
+.sf-imp__badge.is-pdf { background: #d93025; }
+.sf-imp__badge.is-svg { background: #0f9d58; }
+.sf-imp__badge.is-pptx { background: #c4511c; }
+.sf-imp__modes { grid-template-columns: 1fr 1fr; }
+.sf-imp__progress { display: flex; flex-direction: column; gap: 10px; margin: 6px 0 4px; }
+.sf-imp__bar { height: 8px; border-radius: 99px; background: #e5e7eb; overflow: hidden; }
+.sf-imp__bar span { display: block; height: 100%; background: linear-gradient(90deg, #0a57d6, #14b8a6); border-radius: inherit; transition: width .2s; }
+.sf-imp__prow { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 14px; color: #374151; }
+.sf-imp__pw { display: flex; flex-direction: column; gap: 4px; margin: 0 0 12px; font-size: 14px; }
+.sf-imp__pw input { height: 40px; padding: 0 10px; border: 1px solid var(--sf-border, #e5e7eb); border-radius: 8px; font: inherit; }
+.sf-imp__h { margin: 14px 0 6px; font-size: 14px; }
+.sf-imp__list { margin: 0 0 12px; padding-left: 18px; font-size: 14px; color: #374151; }
+.sf-imp__list li { margin: 2px 0; }
+@media (max-width: 520px) { .sf-imp__modes { grid-template-columns: 1fr; } }

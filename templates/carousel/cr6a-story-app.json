@@ -1,0 +1,1658 @@
+{
+ "id": "cr6a-story-app",
+ "title": {
+  "en": "App Launch Story Timeline Carousel"
+ },
+ "category": "carousel",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "carousel",
+  "carousel post",
+  "instagram carousel",
+  "multi slide post",
+  "swipe post",
+  "slides",
+  "portrait",
+  "portrait 4:5",
+  "topic:technology",
+  "technology",
+  "tech",
+  "app",
+  "software",
+  "saas",
+  "style:modern",
+  "modern",
+  "trendy",
+  "contemporary",
+  "gen z",
+  "launch story",
+  "product history",
+  "timeline carousel",
+  "startup",
+  "purple",
+  "magenta",
+  "yellow",
+  "vibrant",
+  "bold sans",
+  "english",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated carousel"
+ ],
+ "locale": "en",
+ "fonts": [
+  "red-hat-display"
+ ],
+ "pages": 6,
+ "palette": [
+  "#2b1055",
+  "#ffffff",
+  "#ff8a65",
+  "#feb47b",
+  "#e9d5ff"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "cr6a-story-app",
+  "name": "App Launch Story Timeline Carousel",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "cr6a-story-app-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#2a0f5c"
+    },
+    "objects": [
+     {
+      "id": "cr6a-story-app-0",
+      "type": "shape",
+      "name": "Timeline",
+      "shape": "rect",
+      "x": 540,
+      "y": 753.3,
+      "w": 540,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-1",
+      "type": "text",
+      "name": "Slide number",
+      "x": 756,
+      "y": 64.8,
+      "w": 259.2,
+      "h": 32.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "01 / 06"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 24.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cr6a-story-app-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 540,
+      "h": 32.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Northwind"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cr6a-story-app-3",
+      "type": "shape",
+      "name": "Progress track",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 114.32,
+      "w": 950.4,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff4d"
+      }
+     },
+     {
+      "id": "cr6a-story-app-4",
+      "type": "shape",
+      "name": "Progress",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 114.32,
+      "w": 158.4,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 418.8,
+      "w": 928.8,
+      "h": 36.53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "How we got here"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 479.09,
+      "w": 928.8,
+      "h": 190.51,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From side project to your team’s app"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 97.2,
+      "weight": 900,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": -0.03,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 450
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-7",
+      "type": "shape",
+      "name": "Start dot",
+      "shape": "ellipse",
+      "x": 514.08,
+      "y": 730.08,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-8",
+      "type": "text",
+      "name": "Swipe cue",
+      "x": 583.2,
+      "y": 1252.8,
+      "w": 367.2,
+      "h": 32.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Our story"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 24.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cr6a-story-app-9",
+      "type": "shape",
+      "name": "Swipe arrow",
+      "shape": "path",
+      "x": 966.6,
+      "y": 1255.96,
+      "w": 48.6,
+      "h": 25.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "d": "M0 11.3H35.6V0L48.6 13L35.6 25.9V14.6H0Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 0
+       }
+      }
+     }
+    ],
+    "name": "Slide 1",
+    "durationMs": 6000
+   },
+   {
+    "id": "cr6a-story-app-p2",
+    "name": "Slide 2",
+    "bg": {
+     "t": "solid",
+     "c": "#2a0f5c"
+    },
+    "objects": [
+     {
+      "id": "cr6a-story-app-a",
+      "type": "shape",
+      "name": "Timeline",
+      "shape": "rect",
+      "x": 0,
+      "y": 753.3,
+      "w": 1080,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-b",
+      "type": "text",
+      "name": "Slide number",
+      "x": 756,
+      "y": 64.8,
+      "w": 259.2,
+      "h": 32.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "02 / 06"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 24.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cr6a-story-app-c",
+      "type": "text",
+      "name": "Brand",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 540,
+      "h": 32.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Northwind"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cr6a-story-app-d",
+      "type": "shape",
+      "name": "Progress track",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 114.32,
+      "w": 950.4,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff4d"
+      }
+     },
+     {
+      "id": "cr6a-story-app-e",
+      "type": "shape",
+      "name": "Progress",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 114.32,
+      "w": 316.8,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      }
+     },
+     {
+      "id": "cr6a-story-app-f",
+      "type": "shape",
+      "name": "Year node",
+      "shape": "ellipse",
+      "x": 507.6,
+      "y": 723.6,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2a0f5c"
+      },
+      "stroke": {
+       "c": "#ffd23f",
+       "w": 5.4
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-g",
+      "type": "text",
+      "name": "Year",
+      "x": 75.6,
+      "y": 496.8,
+      "w": 928.8,
+      "h": 169.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2021"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 172.8,
+      "weight": 900,
+      "align": "center",
+      "lineH": 0.98,
+      "letterSp": -0.03,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 600,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-h",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 957.27,
+      "w": 928.8,
+      "h": 88.89,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A weekend hack"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 90.7,
+      "weight": 900,
+      "align": "center",
+      "lineH": 0.98,
+      "letterSp": -0.03,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 750
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-i",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 1072.08,
+      "w": 928.8,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Two friends tired of lost files."
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 36.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1200
+       }
+      }
+     }
+    ],
+    "durationMs": 6000,
+    "transition": {
+     "type": "slide",
+     "ms": 600
+    }
+   },
+   {
+    "id": "cr6a-story-app-p3",
+    "name": "Slide 3",
+    "bg": {
+     "t": "solid",
+     "c": "#2a0f5c"
+    },
+    "objects": [
+     {
+      "id": "cr6a-story-app-j",
+      "type": "shape",
+      "name": "Timeline",
+      "shape": "rect",
+      "x": 0,
+      "y": 753.3,
+      "w": 1080,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-k",
+      "type": "text",
+      "name": "Slide number",
+      "x": 756,
+      "y": 64.8,
+      "w": 259.2,
+      "h": 32.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "03 / 06"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 24.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cr6a-story-app-l",
+      "type": "text",
+      "name": "Brand",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 540,
+      "h": 32.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Northwind"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cr6a-story-app-m",
+      "type": "shape",
+      "name": "Progress track",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 114.32,
+      "w": 950.4,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff4d"
+      }
+     },
+     {
+      "id": "cr6a-story-app-n",
+      "type": "shape",
+      "name": "Progress",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 114.32,
+      "w": 475.2,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      }
+     },
+     {
+      "id": "cr6a-story-app-o",
+      "type": "shape",
+      "name": "Year node",
+      "shape": "ellipse",
+      "x": 507.6,
+      "y": 723.6,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2a0f5c"
+      },
+      "stroke": {
+       "c": "#ffd23f",
+       "w": 5.4
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-p",
+      "type": "text",
+      "name": "Year",
+      "x": 75.6,
+      "y": 496.8,
+      "w": 928.8,
+      "h": 169.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2022"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 172.8,
+      "weight": 900,
+      "align": "center",
+      "lineH": 0.98,
+      "letterSp": -0.03,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 600,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-q",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 957.27,
+      "w": 928.8,
+      "h": 88.89,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "First hundred teams"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 90.7,
+      "weight": 900,
+      "align": "center",
+      "lineH": 0.98,
+      "letterSp": -0.03,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 750
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-r",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 1072.08,
+      "w": 928.8,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "All from one forum post."
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 36.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1200
+       }
+      }
+     }
+    ],
+    "durationMs": 6000,
+    "transition": {
+     "type": "slide",
+     "ms": 600
+    }
+   },
+   {
+    "id": "cr6a-story-app-p4",
+    "name": "Slide 4",
+    "bg": {
+     "t": "solid",
+     "c": "#2a0f5c"
+    },
+    "objects": [
+     {
+      "id": "cr6a-story-app-s",
+      "type": "shape",
+      "name": "Timeline",
+      "shape": "rect",
+      "x": 0,
+      "y": 753.3,
+      "w": 1080,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-t",
+      "type": "text",
+      "name": "Slide number",
+      "x": 756,
+      "y": 64.8,
+      "w": 259.2,
+      "h": 32.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "04 / 06"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 24.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cr6a-story-app-u",
+      "type": "text",
+      "name": "Brand",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 540,
+      "h": 32.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Northwind"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cr6a-story-app-v",
+      "type": "shape",
+      "name": "Progress track",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 114.32,
+      "w": 950.4,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff4d"
+      }
+     },
+     {
+      "id": "cr6a-story-app-w",
+      "type": "shape",
+      "name": "Progress",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 114.32,
+      "w": 633.6,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      }
+     },
+     {
+      "id": "cr6a-story-app-x",
+      "type": "shape",
+      "name": "Year node",
+      "shape": "ellipse",
+      "x": 507.6,
+      "y": 723.6,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2a0f5c"
+      },
+      "stroke": {
+       "c": "#ffd23f",
+       "w": 5.4
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-y",
+      "type": "text",
+      "name": "Year",
+      "x": 75.6,
+      "y": 496.8,
+      "w": 928.8,
+      "h": 169.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2024"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 172.8,
+      "weight": 900,
+      "align": "center",
+      "lineH": 0.98,
+      "letterSp": -0.03,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 600,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-z",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 957.27,
+      "w": 928.8,
+      "h": 88.89,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Version 3"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 90.7,
+      "weight": 900,
+      "align": "center",
+      "lineH": 0.98,
+      "letterSp": -0.03,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 750
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-10",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 1072.08,
+      "w": 928.8,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rewritten for speed."
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 36.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1200
+       }
+      }
+     }
+    ],
+    "durationMs": 6000,
+    "transition": {
+     "type": "slide",
+     "ms": 600
+    }
+   },
+   {
+    "id": "cr6a-story-app-p5",
+    "name": "Slide 5",
+    "bg": {
+     "t": "solid",
+     "c": "#2a0f5c"
+    },
+    "objects": [
+     {
+      "id": "cr6a-story-app-11",
+      "type": "shape",
+      "name": "Timeline",
+      "shape": "rect",
+      "x": 0,
+      "y": 753.3,
+      "w": 1080,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-12",
+      "type": "text",
+      "name": "Slide number",
+      "x": 756,
+      "y": 64.8,
+      "w": 259.2,
+      "h": 32.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "05 / 06"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 24.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cr6a-story-app-13",
+      "type": "text",
+      "name": "Brand",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 540,
+      "h": 32.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Northwind"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cr6a-story-app-14",
+      "type": "shape",
+      "name": "Progress track",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 114.32,
+      "w": 950.4,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff4d"
+      }
+     },
+     {
+      "id": "cr6a-story-app-15",
+      "type": "shape",
+      "name": "Progress",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 114.32,
+      "w": 792,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      }
+     },
+     {
+      "id": "cr6a-story-app-16",
+      "type": "shape",
+      "name": "Year node",
+      "shape": "ellipse",
+      "x": 507.6,
+      "y": 723.6,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2a0f5c"
+      },
+      "stroke": {
+       "c": "#ffd23f",
+       "w": 5.4
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-17",
+      "type": "text",
+      "name": "Year",
+      "x": 75.6,
+      "y": 496.8,
+      "w": 928.8,
+      "h": 169.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2026"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 172.8,
+      "weight": 900,
+      "align": "center",
+      "lineH": 0.98,
+      "letterSp": -0.03,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 600,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-18",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 957.27,
+      "w": 928.8,
+      "h": 88.89,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Version 4"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 90.7,
+      "weight": 900,
+      "align": "center",
+      "lineH": 0.98,
+      "letterSp": -0.03,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 750
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-19",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 1072.08,
+      "w": 928.8,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Offline, faster, calmer."
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 36.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1200
+       }
+      }
+     }
+    ],
+    "durationMs": 6000,
+    "transition": {
+     "type": "slide",
+     "ms": 600
+    }
+   },
+   {
+    "id": "cr6a-story-app-p6",
+    "name": "Slide 6",
+    "bg": {
+     "t": "solid",
+     "c": "#2a0f5c"
+    },
+    "objects": [
+     {
+      "id": "cr6a-story-app-1a",
+      "type": "shape",
+      "name": "Timeline",
+      "shape": "rect",
+      "x": 0,
+      "y": 753.3,
+      "w": 540,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-1b",
+      "type": "text",
+      "name": "Slide number",
+      "x": 756,
+      "y": 64.8,
+      "w": 259.2,
+      "h": 32.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "06 / 06"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 24.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cr6a-story-app-1c",
+      "type": "text",
+      "name": "Brand",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 540,
+      "h": 32.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Northwind"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "cr6a-story-app-1d",
+      "type": "shape",
+      "name": "Progress track",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 114.32,
+      "w": 950.4,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff4d"
+      }
+     },
+     {
+      "id": "cr6a-story-app-1e",
+      "type": "shape",
+      "name": "Progress",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 114.32,
+      "w": 950.4,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1dcff"
+      }
+     },
+     {
+      "id": "cr6a-story-app-1f",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 479.09,
+      "w": 928.8,
+      "h": 190.51,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thanks for building it with us"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 97.2,
+      "weight": 900,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": -0.03,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 450
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-1g",
+      "type": "shape",
+      "name": "Start dot",
+      "shape": "ellipse",
+      "x": 514.08,
+      "y": 730.08,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-1i",
+      "type": "shape",
+      "name": "Button",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 1188,
+      "w": 362.2,
+      "h": 75.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "radius": 37.8,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1200
+       }
+      }
+     },
+     {
+      "id": "cr6a-story-app-1h",
+      "type": "text",
+      "name": "Button text",
+      "x": 110.7,
+      "y": 1208.25,
+      "w": 292,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Try Northwind"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 27,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2a0f5c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1200
+       }
+      }
+     }
+    ],
+    "durationMs": 6000,
+    "transition": {
+     "type": "slide",
+     "ms": 600
+    }
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "cr6a-story-app",
+   "locale": "en",
+   "tags": [
+    "carousel",
+    "carousel post",
+    "instagram carousel",
+    "multi slide post",
+    "swipe post",
+    "slides",
+    "portrait",
+    "portrait 4:5",
+    "topic:technology",
+    "technology",
+    "tech",
+    "app",
+    "software",
+    "saas",
+    "style:modern",
+    "modern",
+    "trendy",
+    "contemporary",
+    "gen z",
+    "launch story",
+    "product history",
+    "timeline carousel",
+    "startup",
+    "purple",
+    "magenta",
+    "yellow",
+    "vibrant",
+    "bold sans",
+    "english",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated carousel"
+   ]
+  }
+ }
+}

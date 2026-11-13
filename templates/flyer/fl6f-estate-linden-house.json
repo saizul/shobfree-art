@@ -1,0 +1,873 @@
+{
+ "id": "fl6f-estate-linden-house",
+ "title": {
+  "en": "Family Home For Sale Listing Flyer"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 1748,
+  "h": 2480,
+  "presetId": "a5"
+ },
+ "tags": [
+  "flyer",
+  "leaflet",
+  "handout",
+  "printable flyer",
+  "promo flyer",
+  "event flyer",
+  "a5",
+  "a5 flyer",
+  "half page",
+  "topic:real-estate",
+  "topic:business",
+  "real estate",
+  "property",
+  "home for sale",
+  "open house",
+  "business",
+  "company",
+  "small business",
+  "services",
+  "style:premium",
+  "premium",
+  "luxury",
+  "high end",
+  "refined",
+  "house for sale",
+  "property listing",
+  "real estate agent",
+  "white",
+  "black and white",
+  "minimal",
+  "geometric sans",
+  "print ready",
+  "editable",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans",
+  "inter"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl6f-estate-linden-house",
+  "name": "Family Home For Sale Listing Flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1748,
+   "h": 2480,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a5"
+  },
+  "pages": [
+   {
+    "id": "fl6f-estate-linden-house-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "fl6f-estate-linden-house-0",
+      "type": "image",
+      "name": "Property photo",
+      "asset": "realestate-08",
+      "x": 0,
+      "y": 0,
+      "w": 1748,
+      "h": 1240,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 67,
+       "y": 0,
+       "w": 1146,
+       "h": 813
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "mask": {
+       "d": "M0 0H1V0.901L0 1Z"
+      }
+     },
+     {
+      "id": "fl6f-estate-linden-house-1",
+      "type": "shape",
+      "name": "Accent edge",
+      "shape": "path",
+      "x": 0,
+      "y": 1117.64,
+      "w": 1748,
+      "h": 146.83,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "d": "M0 122.4L1748 0V24.5L0 146.8Z"
+     },
+     {
+      "id": "fl6f-estate-linden-house-2",
+      "type": "shape",
+      "name": "Top shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1748,
+      "h": 279.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#000000c7"
+        },
+        {
+         "o": 0.55,
+         "c": "#00000095"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      }
+     },
+     {
+      "id": "fl6f-estate-linden-house-4",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 104.88,
+      "y": 83.9,
+      "w": 69.75,
+      "h": 69.75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#ffffff",
+       "w": 3.8456
+      }
+     },
+     {
+      "id": "fl6f-estate-linden-house-5",
+      "type": "text",
+      "name": "Brand initial",
+      "x": 104.88,
+      "y": 100.63,
+      "w": 69.75,
+      "h": 36.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.9,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.04,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-linden-house-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 195.6,
+      "y": 94.92,
+      "w": 333,
+      "h": 47.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ashby Homes"
+       }
+      ],
+      "font": "inter",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-linden-house-7",
+      "type": "shape",
+      "name": "Price tag",
+      "shape": "rect",
+      "x": 1148.24,
+      "y": 925.64,
+      "w": 494.88,
+      "h": 139.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "radius": 10.488
+     },
+     {
+      "id": "fl6f-estate-linden-house-6",
+      "type": "text",
+      "name": "Price",
+      "x": 1200.6799999999998,
+      "y": 953.612,
+      "w": 390,
+      "h": 83.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$685,000"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 80.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.04,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-linden-house-8",
+      "type": "text",
+      "name": "Price label",
+      "x": 1148.24,
+      "y": 855.72,
+      "w": 494.88,
+      "h": 43.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Guide price"
+       }
+      ],
+      "font": "inter",
+      "size": 33.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.3,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "bgBox": {
+       "c": "#00000099",
+       "pad": 10.488,
+       "radius": 5.244
+      }
+     },
+     {
+      "id": "fl6f-estate-linden-house-c",
+      "type": "text",
+      "name": "Kicker",
+      "x": 104.88,
+      "y": 1309.92,
+      "w": 1538.24,
+      "h": 59.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "For sale  ·  Open house Sat 11 am"
+       }
+      ],
+      "font": "inter",
+      "size": 45.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-linden-house-d",
+      "type": "text",
+      "name": "Headline",
+      "x": 104.88,
+      "y": 1407.4,
+      "w": 1538.24,
+      "h": 246.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12 Linden Avenue, Pine Ridge"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 118.3,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.04,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-linden-house-e",
+      "type": "text",
+      "name": "Subheading",
+      "x": 104.88,
+      "y": 1695.41,
+      "w": 1538.24,
+      "h": 123.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A light-filled four-bedroom family home with a walled garden, five minutes from the park."
+       }
+      ],
+      "font": "inter",
+      "size": 41.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#545454"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-linden-house-f",
+      "type": "shape",
+      "name": "Fact 1 tile",
+      "shape": "rect",
+      "x": 104.88,
+      "y": 1878.14,
+      "w": 94.39,
+      "h": 94.39,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11111124"
+      },
+      "radius": 17.48
+     },
+     {
+      "id": "fl6f-estate-linden-house-g",
+      "type": "icon",
+      "name": "Fact 1 icon",
+      "icon": "lucide:bed-double",
+      "x": 125.65,
+      "y": 1898.91,
+      "w": 52.86,
+      "h": 52.86,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "fl6f-estate-linden-house-h",
+      "type": "text",
+      "name": "Fact 1",
+      "x": 223.74,
+      "y": 1897.81,
+      "w": 248.22,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4 bedrooms"
+       }
+      ],
+      "font": "inter",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-linden-house-i",
+      "type": "shape",
+      "name": "Fact 2 tile",
+      "shape": "rect",
+      "x": 489.44,
+      "y": 1878.14,
+      "w": 94.39,
+      "h": 94.39,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11111124"
+      },
+      "radius": 17.48
+     },
+     {
+      "id": "fl6f-estate-linden-house-j",
+      "type": "icon",
+      "name": "Fact 2 icon",
+      "icon": "lucide:bath",
+      "x": 510.21,
+      "y": 1898.91,
+      "w": 52.86,
+      "h": 52.86,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "fl6f-estate-linden-house-k",
+      "type": "text",
+      "name": "Fact 2",
+      "x": 608.3,
+      "y": 1897.81,
+      "w": 248.22,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2 bathrooms"
+       }
+      ],
+      "font": "inter",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-linden-house-l",
+      "type": "shape",
+      "name": "Fact 3 tile",
+      "shape": "rect",
+      "x": 874,
+      "y": 1878.14,
+      "w": 94.39,
+      "h": 94.39,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11111124"
+      },
+      "radius": 17.48
+     },
+     {
+      "id": "fl6f-estate-linden-house-m",
+      "type": "icon",
+      "name": "Fact 3 icon",
+      "icon": "lucide:ruler",
+      "x": 894.77,
+      "y": 1898.91,
+      "w": 52.86,
+      "h": 52.86,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "fl6f-estate-linden-house-n",
+      "type": "text",
+      "name": "Fact 3",
+      "x": 992.86,
+      "y": 1897.81,
+      "w": 248.22,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1,950 sq ft"
+       }
+      ],
+      "font": "inter",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-linden-house-o",
+      "type": "shape",
+      "name": "Fact 4 tile",
+      "shape": "rect",
+      "x": 1258.56,
+      "y": 1878.14,
+      "w": 94.39,
+      "h": 94.39,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11111124"
+      },
+      "radius": 17.48
+     },
+     {
+      "id": "fl6f-estate-linden-house-p",
+      "type": "icon",
+      "name": "Fact 4 icon",
+      "icon": "lucide:car",
+      "x": 1279.33,
+      "y": 1898.91,
+      "w": 52.86,
+      "h": 52.86,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "fl6f-estate-linden-house-q",
+      "type": "text",
+      "name": "Fact 4",
+      "x": 1377.42,
+      "y": 1897.81,
+      "w": 248.22,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Garage"
+       }
+      ],
+      "font": "inter",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-linden-house-r",
+      "type": "shape",
+      "name": "Agent rule",
+      "shape": "rect",
+      "x": 104.88,
+      "y": 2095.44,
+      "w": 1538.24,
+      "h": 2.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11111138"
+      }
+     },
+     {
+      "id": "fl6f-estate-linden-house-s",
+      "type": "image",
+      "name": "Agent photo",
+      "asset": "realestate-09",
+      "x": 104.88,
+      "y": 2147.88,
+      "w": 192.28,
+      "h": 192.28,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 92,
+       "y": 0,
+       "w": 1097,
+       "h": 1097
+      },
+      "mask": {
+       "frame": "circle"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "fl6f-estate-linden-house-t",
+      "type": "text",
+      "name": "Agent name",
+      "x": 349.6,
+      "y": 2147.88,
+      "w": 1013.84,
+      "h": 73.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Maya Linton"
+       }
+      ],
+      "font": "inter",
+      "size": 48.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-linden-house-u",
+      "type": "text",
+      "name": "Agent role",
+      "x": 349.6,
+      "y": 2228.22,
+      "w": 1013.84,
+      "h": 45.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Senior agent"
+       }
+      ],
+      "font": "inter",
+      "size": 35,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#545454"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-linden-house-v",
+      "type": "text",
+      "name": "Agent contact",
+      "x": 349.6,
+      "y": 2291.2,
+      "w": 1013.84,
+      "h": 57.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0123   ·   ashbyhomes.example"
+       }
+      ],
+      "font": "inter",
+      "size": 38.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-linden-house-w",
+      "type": "shape",
+      "name": "QR code placeholder background",
+      "shape": "rect",
+      "x": 1433.36,
+      "y": 2137.39,
+      "w": 209.76,
+      "h": 209.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 10.488
+     },
+     {
+      "id": "fl6f-estate-linden-house-x",
+      "type": "shape",
+      "name": "QR code placeholder",
+      "shape": "path",
+      "x": 1433.36,
+      "y": 2137.39,
+      "w": 209.76,
+      "h": 209.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "d": "M16.8 16.8L66.1 16.8L66.1 66.1L16.8 66.1ZM23.8 23.8L23.8 59.1L59.1 59.1L59.1 23.8ZM30.9 30.9L52 30.9L52 52L30.9 52ZM143.6 16.8L193 16.8L193 66.1L143.6 66.1ZM150.7 23.8L150.7 59.1L185.9 59.1L185.9 23.8ZM157.7 30.9L178.9 30.9L178.9 52L157.7 52ZM16.8 143.6L66.1 143.6L66.1 193L16.8 193ZM23.8 150.7L23.8 185.9L59.1 185.9L59.1 150.7ZM30.9 157.7L52 157.7L52 178.9L30.9 178.9ZM73.2 16.8L80.2 16.8L80.2 23.8L73.2 23.8ZM87.3 16.8L94.3 16.8L94.3 23.8L87.3 23.8ZM101.4 16.8L108.4 16.8L108.4 23.8L101.4 23.8ZM122.5 16.8L129.5 16.8L129.5 23.8L122.5 23.8ZM129.5 16.8L136.6 16.8L136.6 23.8L129.5 23.8ZM73.2 23.8L80.2 23.8L80.2 30.9L73.2 30.9ZM80.2 23.8L87.3 23.8L87.3 30.9L80.2 30.9ZM87.3 23.8L94.3 23.8L94.3 30.9L87.3 30.9ZM94.3 23.8L101.4 23.8L101.4 30.9L94.3 30.9ZM101.4 23.8L108.4 23.8L108.4 30.9L101.4 30.9ZM115.5 23.8L122.5 23.8L122.5 30.9L115.5 30.9ZM129.5 23.8L136.6 23.8L136.6 30.9L129.5 30.9ZM94.3 30.9L101.4 30.9L101.4 37.9L94.3 37.9ZM115.5 30.9L122.5 30.9L122.5 37.9L115.5 37.9ZM122.5 30.9L129.5 30.9L129.5 37.9L122.5 37.9ZM129.5 30.9L136.6 30.9L136.6 37.9L129.5 37.9ZM80.2 37.9L87.3 37.9L87.3 45L80.2 45ZM87.3 37.9L94.3 37.9L94.3 45L87.3 45ZM94.3 37.9L101.4 37.9L101.4 45L94.3 45ZM122.5 37.9L129.5 37.9L129.5 45L122.5 45ZM129.5 37.9L136.6 37.9L136.6 45L129.5 45ZM80.2 45L87.3 45L87.3 52L80.2 52ZM94.3 45L101.4 45L101.4 52L94.3 52ZM87.3 52L94.3 52L94.3 59.1L87.3 59.1ZM94.3 52L101.4 52L101.4 59.1L94.3 59.1ZM115.5 52L122.5 52L122.5 59.1L115.5 59.1ZM129.5 52L136.6 52L136.6 59.1L129.5 59.1ZM129.5 59.1L136.6 59.1L136.6 66.1L129.5 66.1ZM80.2 66.1L87.3 66.1L87.3 73.2L80.2 73.2ZM101.4 66.1L108.4 66.1L108.4 73.2L101.4 73.2ZM122.5 66.1L129.5 66.1L129.5 73.2L122.5 73.2ZM16.8 73.2L23.8 73.2L23.8 80.2L16.8 80.2ZM37.9 73.2L45 73.2L45 80.2L37.9 80.2ZM80.2 73.2L87.3 73.2L87.3 80.2L80.2 80.2ZM122.5 73.2L129.5 73.2L129.5 80.2L122.5 80.2ZM164.8 73.2L171.8 73.2L171.8 80.2L164.8 80.2ZM171.8 73.2L178.9 73.2L178.9 80.2L171.8 80.2ZM178.9 73.2L185.9 73.2L185.9 80.2L178.9 80.2ZM185.9 73.2L193 73.2L193 80.2L185.9 80.2ZM23.8 80.2L30.9 80.2L30.9 87.3L23.8 87.3ZM45 80.2L52 80.2L52 87.3L45 87.3ZM87.3 80.2L94.3 80.2L94.3 87.3L87.3 87.3ZM101.4 80.2L108.4 80.2L108.4 87.3L101.4 87.3ZM115.5 80.2L122.5 80.2L122.5 87.3L115.5 87.3ZM129.5 80.2L136.6 80.2L136.6 87.3L129.5 87.3ZM150.7 80.2L157.7 80.2L157.7 87.3L150.7 87.3ZM157.7 80.2L164.8 80.2L164.8 87.3L157.7 87.3ZM171.8 80.2L178.9 80.2L178.9 87.3L171.8 87.3ZM178.9 80.2L185.9 80.2L185.9 87.3L178.9 87.3ZM185.9 80.2L193 80.2L193 87.3L185.9 87.3ZM16.8 87.3L23.8 87.3L23.8 94.3L16.8 94.3ZM23.8 87.3L30.9 87.3L30.9 94.3L23.8 94.3ZM45 87.3L52 87.3L52 94.3L45 94.3ZM59.1 87.3L66.1 87.3L66.1 94.3L59.1 94.3ZM66.1 87.3L73.2 87.3L73.2 94.3L66.1 94.3ZM108.4 87.3L115.5 87.3L115.5 94.3L108.4 94.3ZM122.5 87.3L129.5 87.3L129.5 94.3L122.5 94.3ZM157.7 87.3L164.8 87.3L164.8 94.3L157.7 94.3ZM185.9 87.3L193 87.3L193 94.3L185.9 94.3ZM23.8 94.3L30.9 94.3L30.9 101.4L23.8 101.4ZM30.9 94.3L37.9 94.3L37.9 101.4L30.9 101.4ZM52 94.3L59.1 94.3L59.1 101.4L52 101.4ZM59.1 94.3L66.1 94.3L66.1 101.4L59.1 101.4ZM94.3 94.3L101.4 94.3L101.4 101.4L94.3 101.4ZM101.4 94.3L108.4 94.3L108.4 101.4L101.4 101.4ZM129.5 94.3L136.6 94.3L136.6 101.4L129.5 101.4ZM143.6 94.3L150.7 94.3L150.7 101.4L143.6 101.4ZM157.7 94.3L164.8 94.3L164.8 101.4L157.7 101.4ZM164.8 94.3L171.8 94.3L171.8 101.4L164.8 101.4ZM178.9 94.3L185.9 94.3L185.9 101.4L178.9 101.4ZM185.9 94.3L193 94.3L193 101.4L185.9 101.4ZM16.8 101.4L23.8 101.4L23.8 108.4L16.8 108.4ZM23.8 101.4L30.9 101.4L30.9 108.4L23.8 108.4ZM59.1 101.4L66.1 101.4L66.1 108.4L59.1 108.4ZM66.1 101.4L73.2 101.4L73.2 108.4L66.1 108.4ZM73.2 101.4L80.2 101.4L80.2 108.4L73.2 108.4ZM108.4 101.4L115.5 101.4L115.5 108.4L108.4 108.4ZM115.5 101.4L122.5 101.4L122.5 108.4L115.5 108.4ZM122.5 101.4L129.5 101.4L129.5 108.4L122.5 108.4ZM136.6 101.4L143.6 101.4L143.6 108.4L136.6 108.4ZM164.8 101.4L171.8 101.4L171.8 108.4L164.8 108.4ZM178.9 101.4L185.9 101.4L185.9 108.4L178.9 108.4ZM30.9 108.4L37.9 108.4L37.9 115.5L30.9 115.5ZM37.9 108.4L45 108.4L45 115.5L37.9 115.5ZM45 108.4L52 108.4L52 115.5L45 115.5ZM59.1 108.4L66.1 108.4L66.1 115.5L59.1 115.5ZM66.1 108.4L73.2 108.4L73.2 115.5L66.1 115.5ZM80.2 108.4L87.3 108.4L87.3 115.5L80.2 115.5ZM94.3 108.4L101.4 108.4L101.4 115.5L94.3 115.5ZM101.4 108.4L108.4 108.4L108.4 115.5L101.4 115.5ZM122.5 108.4L129.5 108.4L129.5 115.5L122.5 115.5ZM129.5 108.4L136.6 108.4L136.6 115.5L129.5 115.5ZM136.6 108.4L143.6 108.4L143.6 115.5L136.6 115.5ZM150.7 108.4L157.7 108.4L157.7 115.5L150.7 115.5ZM164.8 108.4L171.8 108.4L171.8 115.5L164.8 115.5ZM171.8 108.4L178.9 108.4L178.9 115.5L171.8 115.5ZM37.9 115.5L45 115.5L45 122.5L37.9 122.5ZM87.3 115.5L94.3 115.5L94.3 122.5L87.3 122.5ZM101.4 115.5L108.4 115.5L108.4 122.5L101.4 122.5ZM108.4 115.5L115.5 115.5L115.5 122.5L108.4 122.5ZM129.5 115.5L136.6 115.5L136.6 122.5L129.5 122.5ZM150.7 115.5L157.7 115.5L157.7 122.5L150.7 122.5ZM178.9 115.5L185.9 115.5L185.9 122.5L178.9 122.5ZM185.9 115.5L193 115.5L193 122.5L185.9 122.5ZM37.9 122.5L45 122.5L45 129.5L37.9 129.5ZM52 122.5L59.1 122.5L59.1 129.5L52 129.5ZM87.3 122.5L94.3 122.5L94.3 129.5L87.3 129.5ZM94.3 122.5L101.4 122.5L101.4 129.5L94.3 129.5ZM108.4 122.5L115.5 122.5L115.5 129.5L108.4 129.5ZM129.5 122.5L136.6 122.5L136.6 129.5L129.5 129.5ZM136.6 122.5L143.6 122.5L143.6 129.5L136.6 129.5ZM143.6 122.5L150.7 122.5L150.7 129.5L143.6 129.5ZM150.7 122.5L157.7 122.5L157.7 129.5L150.7 129.5ZM16.8 129.5L23.8 129.5L23.8 136.6L16.8 136.6ZM23.8 129.5L30.9 129.5L30.9 136.6L23.8 136.6ZM45 129.5L52 129.5L52 136.6L45 136.6ZM59.1 129.5L66.1 129.5L66.1 136.6L59.1 136.6ZM66.1 129.5L73.2 129.5L73.2 136.6L66.1 136.6ZM87.3 129.5L94.3 129.5L94.3 136.6L87.3 136.6ZM94.3 129.5L101.4 129.5L101.4 136.6L94.3 136.6ZM129.5 129.5L136.6 129.5L136.6 136.6L129.5 136.6ZM164.8 129.5L171.8 129.5L171.8 136.6L164.8 136.6ZM178.9 129.5L185.9 129.5L185.9 136.6L178.9 136.6ZM73.2 136.6L80.2 136.6L80.2 143.6L73.2 143.6ZM87.3 136.6L94.3 136.6L94.3 143.6L87.3 143.6ZM108.4 136.6L115.5 136.6L115.5 143.6L108.4 143.6ZM171.8 136.6L178.9 136.6L178.9 143.6L171.8 143.6ZM185.9 136.6L193 136.6L193 143.6L185.9 143.6ZM73.2 143.6L80.2 143.6L80.2 150.7L73.2 150.7ZM87.3 143.6L94.3 143.6L94.3 150.7L87.3 150.7ZM94.3 143.6L101.4 143.6L101.4 150.7L94.3 150.7ZM115.5 143.6L122.5 143.6L122.5 150.7L115.5 150.7ZM122.5 143.6L129.5 143.6L129.5 150.7L122.5 150.7ZM143.6 143.6L150.7 143.6L150.7 150.7L143.6 150.7ZM150.7 143.6L157.7 143.6L157.7 150.7L150.7 150.7ZM178.9 143.6L185.9 143.6L185.9 150.7L178.9 150.7ZM73.2 150.7L80.2 150.7L80.2 157.7L73.2 157.7ZM87.3 150.7L94.3 150.7L94.3 157.7L87.3 157.7ZM136.6 150.7L143.6 150.7L143.6 157.7L136.6 157.7ZM150.7 150.7L157.7 150.7L157.7 157.7L150.7 157.7ZM157.7 150.7L164.8 150.7L164.8 157.7L157.7 157.7ZM171.8 150.7L178.9 150.7L178.9 157.7L171.8 157.7ZM185.9 150.7L193 150.7L193 157.7L185.9 157.7ZM73.2 157.7L80.2 157.7L80.2 164.8L73.2 164.8ZM80.2 157.7L87.3 157.7L87.3 164.8L80.2 164.8ZM87.3 157.7L94.3 157.7L94.3 164.8L87.3 164.8ZM122.5 157.7L129.5 157.7L129.5 164.8L122.5 164.8ZM136.6 157.7L143.6 157.7L143.6 164.8L136.6 164.8ZM143.6 157.7L150.7 157.7L150.7 164.8L143.6 164.8ZM150.7 157.7L157.7 157.7L157.7 164.8L150.7 164.8ZM108.4 164.8L115.5 164.8L115.5 171.8L108.4 171.8ZM143.6 164.8L150.7 164.8L150.7 171.8L143.6 171.8ZM171.8 164.8L178.9 164.8L178.9 171.8L171.8 171.8ZM178.9 164.8L185.9 164.8L185.9 171.8L178.9 171.8ZM185.9 164.8L193 164.8L193 171.8L185.9 171.8ZM73.2 171.8L80.2 171.8L80.2 178.9L73.2 178.9ZM108.4 171.8L115.5 171.8L115.5 178.9L108.4 178.9ZM115.5 171.8L122.5 171.8L122.5 178.9L115.5 178.9ZM122.5 171.8L129.5 171.8L129.5 178.9L122.5 178.9ZM150.7 171.8L157.7 171.8L157.7 178.9L150.7 178.9ZM164.8 171.8L171.8 171.8L171.8 178.9L164.8 178.9ZM178.9 171.8L185.9 171.8L185.9 178.9L178.9 178.9ZM87.3 178.9L94.3 178.9L94.3 185.9L87.3 185.9ZM101.4 178.9L108.4 178.9L108.4 185.9L101.4 185.9ZM122.5 178.9L129.5 178.9L129.5 185.9L122.5 185.9ZM129.5 178.9L136.6 178.9L136.6 185.9L129.5 185.9ZM136.6 178.9L143.6 178.9L143.6 185.9L136.6 185.9ZM143.6 178.9L150.7 178.9L150.7 185.9L143.6 185.9ZM150.7 178.9L157.7 178.9L157.7 185.9L150.7 185.9ZM157.7 178.9L164.8 178.9L164.8 185.9L157.7 185.9ZM80.2 185.9L87.3 185.9L87.3 193L80.2 193ZM87.3 185.9L94.3 185.9L94.3 193L87.3 193ZM94.3 185.9L101.4 185.9L101.4 193L94.3 193ZM101.4 185.9L108.4 185.9L108.4 193L101.4 193ZM115.5 185.9L122.5 185.9L122.5 193L115.5 193ZM122.5 185.9L129.5 185.9L129.5 193L122.5 193ZM129.5 185.9L136.6 185.9L136.6 193L129.5 193ZM143.6 185.9L150.7 185.9L150.7 193L143.6 193ZM157.7 185.9L164.8 185.9L164.8 193L157.7 193ZM164.8 185.9L171.8 185.9L171.8 193L164.8 193ZM178.9 185.9L185.9 185.9L185.9 193L178.9 193ZM185.9 185.9L193 185.9L193 193L185.9 193Z"
+     },
+     {
+      "id": "fl6f-estate-linden-house-y",
+      "type": "text",
+      "name": "QR caption",
+      "x": 1370.43,
+      "y": 2364.63,
+      "w": 335.62,
+      "h": 85.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Scan for the tour"
+       }
+      ],
+      "font": "inter",
+      "size": 32.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.3,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#545454"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "realestate-08": {
+    "id": "realestate-08",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 813,
+    "url": "/templates/assets/realestate-08.webp",
+    "name": "realestate-08"
+   },
+   "realestate-09": {
+    "id": "realestate-09",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1097,
+    "url": "/templates/assets/realestate-09.webp",
+    "name": "realestate-09"
+   }
+  },
+  "meta": {
+   "templateId": "fl6f-estate-linden-house",
+   "locale": "en",
+   "tags": [
+    "flyer",
+    "leaflet",
+    "handout",
+    "printable flyer",
+    "promo flyer",
+    "event flyer",
+    "a5",
+    "a5 flyer",
+    "half page",
+    "topic:real-estate",
+    "topic:business",
+    "real estate",
+    "property",
+    "home for sale",
+    "open house",
+    "business",
+    "company",
+    "small business",
+    "services",
+    "style:premium",
+    "premium",
+    "luxury",
+    "high end",
+    "refined",
+    "house for sale",
+    "property listing",
+    "real estate agent",
+    "white",
+    "black and white",
+    "minimal",
+    "geometric sans",
+    "print ready",
+    "editable",
+    "english"
+   ]
+  }
+ }
+}

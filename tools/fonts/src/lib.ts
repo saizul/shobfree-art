@@ -88,3 +88,20 @@ export function parseRanges(s: string): [number, number][] {
     return [lo, b ? parseInt(b, 16) : lo];
   });
 }
+
+/**
+ * WP25: `{ tag: [familyId…] }` -> `familyId -> tags[]` (sorted, unique). Throws on ids not in `known`
+ * or tags that are not lower-case kebab words, so a typo never reaches the manifest.
+ */
+export function invertTagGroups(groups: Record<string, string[]>, known: string[]): Map<string, string[]> {
+  const ids = new Set(known);
+  const out = new Map<string, Set<string>>();
+  for (const [tag, list] of Object.entries(groups)) {
+    if (!/^[a-z][a-z-]*$/.test(tag)) throw new Error(`font tag "${tag}" must be lower-case kebab`);
+    for (const id of list) {
+      if (!ids.has(id)) throw new Error(`font tag "${tag}": unknown family ${id}`);
+      (out.get(id) ?? out.set(id, new Set()).get(id)!).add(tag);
+    }
+  }
+  return new Map([...out].map(([id, s]) => [id, [...s].sort()]));
+}

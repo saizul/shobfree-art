@@ -51,7 +51,14 @@ for (const p of credits.photos) {
         buf = await big.clone().webp({ quality: q, effort: 5 }).toBuffer();
         if (buf.length <= MAX) break;
       }
-      if (buf.length > MAX) buf = await big.clone().resize(1280, 1280, { fit: 'inside' }).webp({ quality: 60, effort: 5 }).toBuffer();
+      // still too big (busy textures): step the size down before giving up on the byte budget
+      for (const side of [1280, 1100, 960]) {
+        if (buf.length <= MAX) break;
+        for (q = 70; q >= 40; q -= 10) {
+          buf = await big.clone().resize(side, side, { fit: 'inside' }).webp({ quality: q, effort: 5 }).toBuffer();
+          if (buf.length <= MAX) break;
+        }
+      }
       writeFileSync(out, buf);
       writeFileSync(outS, await sharp(src).rotate().resize(SMALL, SMALL, { fit: 'inside' }).webp({ quality: 70, effort: 5 }).toBuffer());
     }

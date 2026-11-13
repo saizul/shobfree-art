@@ -37,7 +37,7 @@ export function validateDoc(d: unknown): string[] {
             if (o.type === 'icon' && !/^[a-z0-9-]+:[a-z0-9-]+$/.test(o.icon)) errs.push(`${at}.icon must be "set:name"`);
             break;
           case 'image':
-            if (!doc.assets?.[o.asset]) errs.push(`${at}.asset ${o.asset} not in doc.assets`);
+            if (!hasAsset(doc, o.asset)) errs.push(`${at}.asset ${o.asset} not in doc.assets`);
             break;
           case 'group':
             visit(o.children, `${at}.children`);
@@ -65,7 +65,7 @@ function checkFill(f: Fill | undefined, at: string, errs: string[], doc: DesignD
       if (!Array.isArray(f.stops) || f.stops.length < 2) errs.push(`${at}.stops needs >= 2`);
       break;
     case 'image':
-      if (!doc.assets?.[f.asset]) errs.push(`${at}.asset not in doc.assets`);
+      if (!hasAsset(doc, f.asset)) errs.push(`${at}.asset not in doc.assets`);
       break;
     case 'pattern':
     case 'none':
@@ -73,4 +73,9 @@ function checkFill(f: Fill | undefined, at: string, errs: string[], doc: DesignD
     default:
       errs.push(`${at}.t unknown`);
   }
+}
+
+/** Own-property lookup: keys like "__proto__" or "toString" must not count as assets. */
+function hasAsset(doc: { assets?: Record<string, unknown> }, key: unknown): boolean {
+  return typeof key === 'string' && !!doc.assets && Object.prototype.hasOwnProperty.call(doc.assets, key) && !!doc.assets[key];
 }

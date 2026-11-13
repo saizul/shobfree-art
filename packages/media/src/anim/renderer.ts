@@ -7,9 +7,9 @@
  * and the same input always gives the same pixels.
  */
 import type { DesignDoc, Fill, Obj, Page, RenderOptions } from '@art/schema';
-import { buildTimeline, charsVisible, locate, poseAt, isAnimated, transitionLayers, type Timeline, type TimelinePage } from './timeline';
-import { clusterCount, stepFor, truncateRuns, typewriterSteps } from './text';
-import type { BoxInfo, Pose } from './presets';
+import { buildTimeline, charsVisible, locate, poseAt, isAnimated, transitionLayers, type Timeline, type TimelinePage, type TransitionLayer } from './timeline';
+import { clusterCount, stepFor, truncateRuns, typewriterSteps, wordEnds } from './text';
+import { PRESET_BY_ID, type BoxInfo, type Pose } from './presets';
 
 /** Anything with the frozen Engine's load + renderPage (a second, unmounted engine instance is ideal). */
 export interface SpriteEngine {
@@ -35,14 +35,24 @@ type AnimLayer = {
   bx: number; by: number; bw: number; bh: number;
   cx: number; cy: number;
   box: BoxInfo;
-  /** typewriter: clusters total + pre-rendered steps */
+  /** typewriter: units total (clusters, or words when `ends` is set) + pre-rendered steps (cluster counts) */
   n?: number;
   steps?: number[];
+  /** word reveal: cumulative cluster count at the end of each word */
+  ends?: number[];
   variants?: Map<number, HTMLCanvasElement>;
 };
 type Layer = StaticLayer | AnimLayer;
 
 const DEG = Math.PI / 180;
+
+/** Text reveal unit of an object's enter/exit preset ('clusters' typewriter, 'words'), if any. */
+export function revealOf(o: Obj): 'clusters' | 'words' | undefined {
+  return PRESET_BY_ID[o.anim?.enter?.type ?? '']?.reveal ?? PRESET_BY_ID[o.anim?.exit?.type ?? '']?.reveal;
+}
+
+/** Evenly spaced subset of at most `max` values (keeps order). */
+const sample = (xs: number[], max: number) => (xs.length <= max ? xs : Array.from({ length: max }, (_, i) => xs[Math.round(((i + 1) / max) * xs.length) - 1]!));
 
 /** Generous effects padding (page px) around an object's rotated box for its sprite. */
 export function spritePad(o: Obj): number {
@@ -132,7 +142,7 @@ export class FrameRenderer {
     const { doc, scale } = this;
     const pages = this.timeline.pages.map((tp) => doc.pages.find((p) => p.id === tp.id)!);
     // 1) plan layers: still runs (full page) and animated sprites
-    type Plan = { kind: 'static'; pid: string } | { kind: 'anim'; obj: Obj; pid: string; b: ReturnType<typeof spriteBounds>; steps?: number[]; n?: number };
+    type Plan = { kind: 'static'; pid: string } | { kind: 'anim'; obj: Obj; pid: string; b: ReturnType<typeof spriteBounds>; steps?: number[]; n?: number; ends?: number[] };
     const plans = new Map<string, Plan[]>();
     const stillPages: Page[] = [];
     const spritePages: Page[] = [];
@@ -161,11 +171,19 @@ export class FrameRenderer {
         const pid = `${ob.id}~a`;
         spritePages.push({ id: pid, bg: NONE, objects: [base] });
         const plan: Plan = { kind: 'anim', obj: ob, pid, b };
-        const tw = ob.anim?.enter?.type === 'typewriter' || ob.anim?.exit?.type === 'typewriter';
-        if (tw && ob.type === 'text') {
+        const rv = revealOf(ob);
+        if (rv && ob.type === 'text') {
           const n = clusterCount(ob);
-          const steps = typewriterSteps(n).filter((s) => s < n);
-          plan.n = n;
+          let steps: number[];
+          if (rv === 'words') {
+            const ends = wordEnds(ob.runs);
+            plan.ends = ends;
+            plan.n = ends.length;
+            steps = sample(ends.slice(0, -1), 120);
+          } else {
+            steps = typewriterSteps(n).filter((s) => s < n);
+            plan.n = n;
+          }
           plan.steps = steps;
           for (const s of steps)
             spritePages.push({ id: `${ob.id}~t${s}`, bg: NONE, objects: [{ ...base, runs: truncateRuns(ob.runs, s), autoH: false } as Obj] });
@@ -209,6 +227,7 @@ export class FrameRenderer {
         };
         if (pl.steps) {
           layer.n = pl.n;
+          if (pl.ends) layer.ends = pl.ends;
           layer.steps = pl.steps;
           layer.variants = new Map(pl.steps.map((s) => [s, crop(rendered.get(`${pl.obj.id}~t${s}`)!, w, h)]));
         }
@@ -236,21 +255,26 @@ export class FrameRenderer {
       let clip = ps.clip;
       if (ps.chars !== undefined) {
         if (l.variants && l.n !== undefined) {
-          const n = charsVisible(ps.chars, l.n);
-          if (n <= 0) continue;
-          if (n < l.n) img = l.variants.get(stepFor(l.steps!, n)) ?? img;
-          if (n < l.n && !stepFor(l.steps!, n)) continue;
+          const k = charsVisible(ps.chars, l.n);
+          if (k <= 0) continue;
+          // clusters to show (word reveal: up to the end of the k-th word)
+          const n = l.ends ? l.ends[k - 1]! : k, all = l.ends ? l.ends[l.ends.length - 1]! : l.n;
+          if (n < all) img = l.variants.get(stepFor(l.steps!, n)) ?? img;
+          if (n < all && !stepFor(l.steps!, n)) continue;
         } else {
           const c = clip ?? { x0: 0, y0: 0, x1: 1, y1: 1 };
           clip = { ...c, x1: Math.min(c.x1, ps.chars) };
         }
       }
       if (clip && (clip.x1 <= clip.x0 || clip.y1 <= clip.y0)) continue;
+      if (ps.shine !== undefined) img = this.shined(img, ps.shine);
       ctx.save();
       ctx.setTransform(s, 0, 0, s, 0, 0);
       ctx.translate(l.cx + ps.dx, l.cy + ps.dy);
       if (ps.rot) ctx.rotate(ps.rot * DEG);
+      if (ps.skx) ctx.transform(1, 0, Math.tan(Math.max(-80, Math.min(80, ps.skx)) * DEG), 1, 0, 0);
       if (ps.sx !== 1 || ps.sy !== 1) ctx.scale(ps.sx, ps.sy);
+      if (ps.blur && ps.blur > 0.05 && 'filter' in ctx) ctx.filter = `blur(${(ps.blur * s).toFixed(2)}px)`;
       if (clip) {
         const o = l.obj;
         ctx.rotate(o.rot * DEG);
@@ -271,6 +295,32 @@ export class FrameRenderer {
       ctx.restore();
     }
     ctx.restore();
+  }
+
+  private shineC: HTMLCanvasElement | null = null;
+
+  /** Sprite with a diagonal light band at position `at` (0..1) painted onto its opaque pixels. */
+  private shined(img: HTMLCanvasElement, at: number): HTMLCanvasElement {
+    const c = (this.shineC ??= canvas(img.width, img.height));
+    if (c.width !== img.width || c.height !== img.height) { c.width = img.width; c.height = img.height; }
+    const g = c.getContext('2d')!;
+    g.setTransform(1, 0, 0, 1, 0, 0);
+    g.globalCompositeOperation = 'source-over';
+    g.clearRect(0, 0, c.width, c.height);
+    g.drawImage(img, 0, 0);
+    const mid = -0.25 + 1.5 * Math.max(0, Math.min(1, at)), half = 0.14;
+    if (mid + half > 0 && mid - half < 1) {
+      const gr = g.createLinearGradient(0, 0, c.width, c.height);
+      const st = (x: number) => Math.max(0, Math.min(1, x));
+      gr.addColorStop(st(mid - half), 'rgba(255,255,255,0)');
+      gr.addColorStop(st(mid), 'rgba(255,255,255,0.65)');
+      gr.addColorStop(st(mid + half), 'rgba(255,255,255,0)');
+      g.globalCompositeOperation = 'source-atop';
+      g.fillStyle = gr;
+      g.fillRect(0, 0, c.width, c.height);
+      g.globalCompositeOperation = 'source-over';
+    }
+    return c;
   }
 
   private tmp(which: 'A' | 'B') {
@@ -306,26 +356,19 @@ export class FrameRenderer {
     const next = this.tmp('B');
     this.drawPage(next.getContext('2d')!, at.page, at.local);
     const W = this.width, H = this.height;
-    const tl = transitionLayers(at.trans.type, at.trans.p, W);
+    const tl = transitionLayers(at.trans.type, at.trans.p, W, H);
     ctx.save();
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.globalAlpha = 1;
     ctx.fillStyle = '#ffffff';
     ctx.fillRect(0, 0, W, H);
-    ctx.globalAlpha = tl.prev.alpha;
-    ctx.drawImage(prev, Math.round(tl.prev.dx), 0);
-    ctx.globalAlpha = tl.next.alpha;
-    if (tl.next.clipX < 1) {
-      ctx.beginPath();
-      ctx.rect(0, 0, W * tl.next.clipX, H);
-      ctx.clip();
+    const order: [HTMLCanvasElement, TransitionLayer][] = tl.prevOnTop ? [[next, tl.next], [prev, tl.prev]] : [[prev, tl.prev], [next, tl.next]];
+    for (const [img, L] of order) drawLayer(ctx, img, L, W, H);
+    if (tl.dip && tl.dip.a > 0) {
+      ctx.globalAlpha = Math.min(1, tl.dip.a);
+      ctx.fillStyle = tl.dip.c;
+      ctx.fillRect(0, 0, W, H);
     }
-    if (tl.next.s !== 1) {
-      ctx.translate(W / 2, H / 2);
-      ctx.scale(tl.next.s, tl.next.s);
-      ctx.translate(-W / 2, -H / 2);
-    }
-    ctx.drawImage(next, Math.round(tl.next.dx), 0);
     ctx.restore();
     return out;
   }
@@ -336,6 +379,29 @@ export class FrameRenderer {
     this.lastFrame.clear();
     this.tmpA = this.tmpB = null;
   }
+}
+
+/** Draw one side of a transition (device px, identity transform on entry; state restored on exit). */
+function drawLayer(ctx: CanvasRenderingContext2D, img: HTMLCanvasElement, L: TransitionLayer, W: number, H: number) {
+  if (L.alpha <= 0.001) return;
+  ctx.save();
+  ctx.globalAlpha = L.alpha;
+  const c = L.clip;
+  if (L.clipX < 1 || c) {
+    ctx.beginPath();
+    if (L.clipX < 1) ctx.rect(0, 0, W * L.clipX, H);
+    else if (c!.k === 'rect') ctx.rect(c!.x0 * W, c!.y0 * H, (c!.x1 - c!.x0) * W, (c!.y1 - c!.y0) * H);
+    else if (c!.k === 'circle') ctx.arc(W / 2, H / 2, Math.max(0, c!.r) * Math.hypot(W, H) / 2, 0, Math.PI * 2);
+    else { const sh = H / c!.n; for (let i = 0; i < c!.n; i++) ctx.rect(0, i * sh, W, sh * Math.max(0, Math.min(1, c!.p))); }
+    ctx.clip();
+  }
+  if (L.s !== 1) {
+    ctx.translate(W / 2, H / 2);
+    ctx.scale(L.s, L.s);
+    ctx.translate(-W / 2, -H / 2);
+  }
+  ctx.drawImage(img, Math.round(L.dx), Math.round(L.dy ?? 0));
+  ctx.restore();
 }
 
 export const createFrameRenderer = (doc: DesignDoc, o: FrameRendererOptions) => FrameRenderer.create(doc, o);

@@ -17,7 +17,7 @@ import { appKind, type ChartType } from '../lib/app';
 import { addImage } from '../lib/actions';
 import { doc, exec, pageId } from '../state/store';
 
-export type ElCat = 'all' | 'shapes' | 'lines' | 'frames' | 'grids' | 'stickers' | 'icons' | 'emoji' | 'photos' | 'charts' | 'tables';
+export type ElCat = 'all' | 'graphics' | 'shapes' | 'lines' | 'frames' | 'grids' | 'stickers' | 'icons' | 'emoji' | 'photos' | 'charts' | 'tables';
 const CATS: { id: ElCat; l: Key }[] = [
   { id: 'all', l: 'el.allCategories' }, { id: 'shapes', l: 'el.shapes' }, { id: 'lines', l: 'el.lines' }, { id: 'frames', l: 'el.frames' },
   { id: 'grids', l: 'el.grids' }, { id: 'stickers', l: 'el.stickers' }, { id: 'photos', l: 'el.photos' }, { id: 'icons', l: 'el.icons' },
@@ -116,8 +116,11 @@ export default function ElementsPanel() {
   const [icons, setIcons] = useState<string[] | null>(null);
   const [qr, setQr] = useState('https://');
   const cat = elCat.value;
-  const setCat = (c: ElCat) => { elCat.value = c; if (c === 'emoji') setIconCat('emoji'); else if (c === 'icons' && iconCat === 'emoji') setIconCat(''); };
+  const setCat = (c: ElCat) => { elCat.value = c as typeof elCat.value; if (c === 'emoji') setIconCat('emoji'); else if (c === 'icons' && iconCat === 'emoji') setIconCat(''); };
   useEffect(() => { iconCategories().then(setCats); }, []);
+  // WP25: graphics library + extra frame masks live in their own lazy chunk
+  const [lib, setLib] = useState<typeof import('./library/LibrarySection') | null>(null);
+  useEffect(() => { if (!lib && (cat === 'all' || (cat as ElCat) === 'graphics' || cat === 'frames')) import('./library/LibrarySection').then((m) => setLib(() => m)); }, [cat]);
   const effIconCat = cat === 'emoji' ? 'emoji' : iconCat;
   const wantIcons = cat === 'all' || cat === 'icons' || cat === 'emoji';
   useEffect(() => {
@@ -140,8 +143,13 @@ export default function ElementsPanel() {
     <div class="sf-pn sf-pn--scroll" data-testid="elements-panel">
       <SearchBox value={q} onInput={setQ} placeholder={t('el.search')} />
       <div class="sf-chips" role="tablist">
-        {CATS.map((c) => <button type="button" role="tab" aria-selected={cat === c.id} class={`sf-chip${cat === c.id ? ' is-on' : ''}`} onClick={() => setCat(c.id)} data-elcat={c.id}>{t(c.l)}</button>)}
+        {CATS.map((c, i) => [
+          <button type="button" role="tab" aria-selected={cat === c.id} class={`sf-chip${cat === c.id ? ' is-on' : ''}`} onClick={() => setCat(c.id)} data-elcat={c.id}>{t(c.l)}</button>,
+          i === 0 && <button type="button" role="tab" aria-selected={(cat as ElCat) === 'graphics'} class={`sf-chip${(cat as ElCat) === 'graphics' ? ' is-on' : ''}`} onClick={() => setCat('graphics')} data-elcat="graphics">Graphics</button>,
+        ])}
       </div>
+      {(cat as ElCat) === 'graphics' && (lib ? <lib.default q={q} /> : <p class="sf-hint">{t('panel.loading')}</p>)}
+      {all && lib && <lib.default q={q} compact onMore={() => setCat('graphics')} />}
       {show('shapes') && shapes.length > 0 && <Section title={t('el.shapes')} action={all ? more('shapes') : undefined}><ElCells items={all ? shapes.slice(0, 8) : shapes} /></Section>}
       {show('lines') && lines.length > 0 && <Section title={t('el.lines')} action={all ? more('lines') : undefined}><ElCells items={all ? lines.slice(0, 4) : lines} /></Section>}
       {show('frames') && frames.length > 0 && (
@@ -154,6 +162,7 @@ export default function ElementsPanel() {
                 <FrameGlyph f={f === 'rect' ? 'none' : f} />
               </button>
             ))}
+            {!all && lib && <lib.ExtraFrameCells q={q} />}
           </div>
           <p class="sf-hint">{img && !appKind(img, 'frame') ? t('el.frameHint') : t('el.frameDrop')}</p>
         </Section>

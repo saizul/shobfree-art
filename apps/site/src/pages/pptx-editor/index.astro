@@ -1,0 +1,6 @@
+---
+import ImportPage from '../../views/ImportPage.astro';
+import { IMPORT_PAGES } from '../../data/import-pages';
+const page = IMPORT_PAGES.find((p) => p.slug === 'pptx-editor')!;
+---
+<ImportPage page={page} />

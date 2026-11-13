@@ -1,0 +1,435 @@
+{
+ "id": "ap6l-edit-design-week",
+ "title": {
+  "en": "Editorial Design Week Animation"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social media post",
+  "motion post",
+  "instagram animation",
+  "social media video",
+  "post animation",
+  "square",
+  "facebook",
+  "topic:business",
+  "topic:minimal",
+  "business",
+  "company",
+  "brand",
+  "minimal",
+  "simple",
+  "clean",
+  "style:professional",
+  "professional",
+  "corporate",
+  "clean layout",
+  "business style",
+  "design week",
+  "event recap",
+  "architecture",
+  "editorial",
+  "white",
+  "black and white",
+  "news serif",
+  "english",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4"
+ ],
+ "locale": "en",
+ "fonts": [
+  "newsreader",
+  "instrument-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap6l-edit-design-week",
+  "name": "Editorial Design Week Animation",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "ap6l-edit-design-week-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "ap6l-edit-design-week-0",
+      "type": "image",
+      "name": "Cover photo",
+      "asset": "interior-06",
+      "x": 0,
+      "y": 97.2,
+      "w": 1080,
+      "h": 486,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 242,
+       "w": 1600,
+       "h": 720
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "mask-down",
+        "ms": 1000,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap6l-edit-design-week-1",
+      "type": "text",
+      "name": "Masthead",
+      "x": 64.8,
+      "y": 28.08,
+      "w": 570.24,
+      "h": 38.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "FORM/WORK"
+       }
+      ],
+      "font": "newsreader",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.04,
+      "letterSp": 0.3,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "mask-up",
+        "ms": 800,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "ap6l-edit-design-week-2",
+      "type": "text",
+      "name": "Issue label",
+      "x": 540,
+      "y": 36.72,
+      "w": 475.2,
+      "h": 31.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No. 03  ·  Design week"
+       }
+      ],
+      "font": "instrument-sans",
+      "size": 24,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0.2,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#545454"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "mask-up",
+        "ms": 800,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "ap6l-edit-design-week-3",
+      "type": "shape",
+      "name": "Rail rule",
+      "shape": "rect",
+      "x": 216,
+      "y": 626.4,
+      "w": 1.73,
+      "h": 410.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11111138"
+      },
+      "anim": {
+       "enter": {
+        "type": "mask-down",
+        "ms": 700,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "ap6l-edit-design-week-4",
+      "type": "text",
+      "name": "Issue number",
+      "x": 64.8,
+      "y": 619.92,
+      "w": 129.6,
+      "h": 103.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "03"
+       }
+      ],
+      "font": "newsreader",
+      "size": 97.2,
+      "weight": 400,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.06,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "mask-up",
+        "ms": 800,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "ap6l-edit-design-week-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 259.2,
+      "y": 626.4,
+      "w": 756,
+      "h": 36.53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Recap"
+       }
+      ],
+      "font": "instrument-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.2,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "mask-up",
+        "ms": 800,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "ap6l-edit-design-week-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 259.2,
+      "y": 686.69,
+      "w": 756,
+      "h": 155.61,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Five rooms we can’t stop thinking about"
+       }
+      ],
+      "font": "newsreader",
+      "size": 73.4,
+      "weight": 400,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.06,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "mask-up",
+        "ms": 800,
+        "delayMs": 750
+       }
+      }
+     },
+     {
+      "id": "ap6l-edit-design-week-7",
+      "type": "text",
+      "name": "Subheading",
+      "x": 259.2,
+      "y": 868.22,
+      "w": 756,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Our notes from the opening night."
+       }
+      ],
+      "font": "instrument-sans",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#545454"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "mask-up",
+        "ms": 800,
+        "delayMs": 1200
+       }
+      }
+     },
+     {
+      "id": "ap6l-edit-design-week-8",
+      "type": "text",
+      "name": "Website",
+      "x": 259.2,
+      "y": 989.28,
+      "w": 756,
+      "h": 31.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "formwork.example"
+       }
+      ],
+      "font": "instrument-sans",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.2,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#545454"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "mask-up",
+        "ms": 800,
+        "delayMs": 1600
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {
+   "interior-06": {
+    "id": "interior-06",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1205,
+    "url": "/templates/assets/interior-06.webp",
+    "name": "interior-06"
+   }
+  },
+  "meta": {
+   "templateId": "ap6l-edit-design-week",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social media post",
+    "motion post",
+    "instagram animation",
+    "social media video",
+    "post animation",
+    "square",
+    "facebook",
+    "topic:business",
+    "topic:minimal",
+    "business",
+    "company",
+    "brand",
+    "minimal",
+    "simple",
+    "clean",
+    "style:professional",
+    "professional",
+    "corporate",
+    "clean layout",
+    "business style",
+    "design week",
+    "event recap",
+    "architecture",
+    "editorial",
+    "white",
+    "black and white",
+    "news serif",
+    "english",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4"
+   ]
+  }
+ }
+}

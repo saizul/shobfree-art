@@ -1,0 +1,842 @@
+{
+ "id": "vd6g-tour-loft",
+ "title": {
+  "en": "City Loft Property Tour Video"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "video",
+  "video template",
+  "youtube video",
+  "motion graphics",
+  "animated video",
+  "mp4",
+  "gif",
+  "animation",
+  "animated",
+  "motion",
+  "16:9",
+  "1920 x 1080",
+  "full hd",
+  "landscape video",
+  "youtube",
+  "creator",
+  "video intro",
+  "social video",
+  "topic:real-estate",
+  "topic:minimal",
+  "real estate",
+  "property",
+  "house tour",
+  "home tour",
+  "minimal",
+  "clean",
+  "simple",
+  "style:premium",
+  "premium",
+  "luxury",
+  "high end",
+  "cinematic",
+  "aesthetic",
+  "property tour",
+  "real estate video",
+  "loft",
+  "listing",
+  "graphite",
+  "charcoal",
+  "aqua",
+  "professional",
+  "tech grotesk",
+  "dark",
+  "english",
+  "editable"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 3,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vd6g-tour-loft",
+  "name": "City Loft Property Tour Video",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vd6g-tour-loft-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "vd6g-tour-loft-0",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-02",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 150,
+       "w": 1600,
+       "h": 900
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 1500,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vd6g-tour-loft-1",
+      "type": "shape",
+      "name": "Side shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1152,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#1e2530e6"
+        },
+        {
+         "o": 0.35,
+         "c": "#1e2530e6"
+        },
+        {
+         "o": 1,
+         "c": "#1e253000"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vd6g-tour-loft-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 768,
+      "h": 36.53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New to market"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.1,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4fd1c5"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vd6g-tour-loft-3",
+      "type": "text",
+      "name": "Title",
+      "x": 64.8,
+      "y": 399.6,
+      "w": 806.4,
+      "h": 280.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Industrial "
+       },
+       {
+        "text": "loft",
+        "fill": "#4fd1c5"
+       },
+       {
+        "text": " living"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 140.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f4f8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd6g-tour-loft-4",
+      "type": "text",
+      "name": "Address",
+      "x": 64.8,
+      "y": 972,
+      "w": 806.4,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Unit 5, Mill Street, Northgate"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#adb7c6"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 1000
+       }
+      }
+     }
+    ],
+    "durationMs": 6000
+   },
+   {
+    "id": "vd6g-tour-loft-p2",
+    "name": "Inside",
+    "bg": {
+     "t": "solid",
+     "c": "#1e2530"
+    },
+    "objects": [
+     {
+      "id": "vd6g-tour-loft-5",
+      "type": "image",
+      "name": "Room photo 1",
+      "asset": "interior-10",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 884.4,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 6,
+       "y": 0,
+       "w": 1268,
+       "h": 960
+      },
+      "mask": {
+       "frame": "rounded"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rounded"
+      },
+      "radius": 17,
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vd6g-tour-loft-6",
+      "type": "image",
+      "name": "Room photo 2",
+      "asset": "city-10",
+      "x": 970.8,
+      "y": 64.8,
+      "w": 884.4,
+      "h": 669.6,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 132,
+       "y": 0,
+       "w": 1337,
+       "h": 1012
+      },
+      "mask": {
+       "frame": "rounded"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rounded"
+      },
+      "radius": 17,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 700,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "vd6g-tour-loft-7",
+      "type": "icon",
+      "name": "Spec icon 1",
+      "icon": "lucide:bed",
+      "x": 64.8,
+      "y": 799.2,
+      "w": 54,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4fd1c5"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vd6g-tour-loft-8",
+      "type": "text",
+      "name": "Spec 1",
+      "x": 140.4,
+      "y": 803.52,
+      "w": 361.2,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 bed"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f4f8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 650
+       }
+      }
+     },
+     {
+      "id": "vd6g-tour-loft-9",
+      "type": "icon",
+      "name": "Spec icon 2",
+      "icon": "lucide:bath",
+      "x": 512.4,
+      "y": 799.2,
+      "w": 54,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4fd1c5"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 750
+       }
+      }
+     },
+     {
+      "id": "vd6g-tour-loft-a",
+      "type": "text",
+      "name": "Spec 2",
+      "x": 588,
+      "y": 803.52,
+      "w": 361.2,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 bath"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f4f8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "vd6g-tour-loft-b",
+      "type": "icon",
+      "name": "Spec icon 3",
+      "icon": "lucide:ruler",
+      "x": 960,
+      "y": 799.2,
+      "w": 54,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4fd1c5"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "vd6g-tour-loft-c",
+      "type": "text",
+      "name": "Spec 3",
+      "x": 1035.6,
+      "y": 803.52,
+      "w": 361.2,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "96 m²"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f4f8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 950
+       }
+      }
+     },
+     {
+      "id": "vd6g-tour-loft-d",
+      "type": "icon",
+      "name": "Spec icon 4",
+      "icon": "lucide:car",
+      "x": 1407.6,
+      "y": 799.2,
+      "w": 54,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4fd1c5"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 1050
+       }
+      }
+     },
+     {
+      "id": "vd6g-tour-loft-e",
+      "type": "text",
+      "name": "Spec 4",
+      "x": 1483.2,
+      "y": 803.52,
+      "w": 361.2,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lift"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f4f8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1100
+       }
+      }
+     }
+    ],
+    "durationMs": 6000,
+    "transition": {
+     "type": "dissolve",
+     "ms": 600
+    }
+   },
+   {
+    "id": "vd6g-tour-loft-p3",
+    "name": "Contact",
+    "bg": {
+     "t": "solid",
+     "c": "#4fd1c5"
+    },
+    "objects": [
+     {
+      "id": "vd6g-tour-loft-f",
+      "type": "text",
+      "name": "Price label",
+      "x": 64.8,
+      "y": 259.2,
+      "w": 1152,
+      "h": 42.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Offers from"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 32.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.1,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#10171f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "vd6g-tour-loft-g",
+      "type": "text",
+      "name": "Price",
+      "x": 64.8,
+      "y": 324,
+      "w": 1152,
+      "h": 176.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$389,000"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 172.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#10171f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 600,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "vd6g-tour-loft-h",
+      "type": "shape",
+      "name": "Agent photo frame",
+      "shape": "rect",
+      "x": 1596,
+      "y": 280.8,
+      "w": 259.2,
+      "h": 259.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "id": "diagonal",
+       "c1": "#747b85",
+       "c2": "#3e4756",
+       "scale": 1.85
+      },
+      "mask": {
+       "frame": "circle"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "circle"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vd6g-tour-loft-j",
+      "type": "text",
+      "name": "Agent",
+      "x": 960,
+      "y": 561.6,
+      "w": 895.2,
+      "h": 35.29,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kit Moreno, Northgate Realty"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#10171f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "vd6g-tour-loft-k",
+      "type": "text",
+      "name": "Contact",
+      "x": 64.8,
+      "y": 950.4,
+      "w": 1790.4,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0119  ·  northgaterealty.example"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#10171f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1000
+       }
+      }
+     }
+    ],
+    "durationMs": 6000,
+    "transition": {
+     "type": "dissolve",
+     "ms": 600
+    }
+   }
+  ],
+  "assets": {
+   "interior-02": {
+    "id": "interior-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/interior-02.webp",
+    "name": "interior-02"
+   },
+   "interior-10": {
+    "id": "interior-10",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/interior-10.webp",
+    "name": "interior-10"
+   },
+   "city-10": {
+    "id": "city-10",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1012,
+    "url": "/templates/assets/city-10.webp",
+    "name": "city-10"
+   }
+  },
+  "meta": {
+   "templateId": "vd6g-tour-loft",
+   "locale": "en",
+   "tags": [
+    "video",
+    "video template",
+    "youtube video",
+    "motion graphics",
+    "animated video",
+    "mp4",
+    "gif",
+    "animation",
+    "animated",
+    "motion",
+    "16:9",
+    "1920 x 1080",
+    "full hd",
+    "landscape video",
+    "youtube",
+    "creator",
+    "video intro",
+    "social video",
+    "topic:real-estate",
+    "topic:minimal",
+    "real estate",
+    "property",
+    "house tour",
+    "home tour",
+    "minimal",
+    "clean",
+    "simple",
+    "style:premium",
+    "premium",
+    "luxury",
+    "high end",
+    "cinematic",
+    "aesthetic",
+    "property tour",
+    "real estate video",
+    "loft",
+    "listing",
+    "graphite",
+    "charcoal",
+    "aqua",
+    "professional",
+    "tech grotesk",
+    "dark",
+    "english",
+    "editable"
+   ]
+  }
+ }
+}

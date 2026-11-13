@@ -42,7 +42,7 @@ describe('presets', () => {
       expect(end.sx, p.id).toBeCloseTo(1, 1);
       expect(end.rot, p.id).toBeCloseTo(0);
       const start = p.enter!(0, 0, box);
-      const visible = start.alpha > 0.01 && (start.clip ? start.clip.x1 > 0 : true) && (start.chars ?? 1) > 0 && start.sx > 0.99 && !start.dx && !start.dy && !start.rot;
+      const visible = start.alpha > 0.01 && (start.clip ? start.clip.x1 > start.clip.x0 && start.clip.y1 > start.clip.y0 : true) && (start.sy ?? 1) > 0.99 && (start.chars ?? 1) > 0 && start.sx > 0.99 && !start.dx && !start.dy && !start.rot;
       expect(visible, `${p.id} should not start at rest`).toBe(false);
     }
   });

@@ -1,0 +1,1147 @@
+{
+ "id": "x6j-launch-dashboard",
+ "title": {
+  "en": "Product Launch Dashboard X Post"
+ },
+ "category": "x-post",
+ "size": {
+  "w": 1600,
+  "h": 900,
+  "presetId": "x-post"
+ },
+ "tags": [
+  "x post",
+  "twitter post",
+  "tweet image",
+  "x image",
+  "social media post",
+  "landscape",
+  "widescreen",
+  "16:9",
+  "topic:technology",
+  "topic:business",
+  "technology",
+  "tech",
+  "software",
+  "saas",
+  "startup",
+  "business",
+  "company",
+  "corporate",
+  "brand",
+  "style:professional",
+  "professional",
+  "business style",
+  "clean layout",
+  "product launch",
+  "new feature",
+  "announcement",
+  "app",
+  "sky blue",
+  "blue",
+  "optimistic",
+  "neo grotesk",
+  "english",
+  "editable",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated tweet"
+ ],
+ "locale": "en",
+ "fonts": [
+  "golos-text",
+  "inter-tight"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "x6j-launch-dashboard",
+  "name": "Product Launch Dashboard X Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1600,
+   "h": 900,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post"
+  },
+  "pages": [
+   {
+    "id": "x6j-launch-dashboard-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 140,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#dbeafe"
+      },
+      {
+       "o": 1,
+       "c": "#c7dcfb"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "x6j-launch-dashboard-0",
+      "type": "shape",
+      "name": "Mesh glow 1",
+      "shape": "ellipse",
+      "x": 560,
+      "y": -35,
+      "w": 1600,
+      "h": 1600,
+      "rot": 0,
+      "opacity": 0.35,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.5,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#1747c8f2"
+        },
+        {
+         "o": 0.55,
+         "c": "#1747c859"
+        },
+        {
+         "o": 1,
+         "c": "#1747c800"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-1",
+      "type": "shape",
+      "name": "Mesh glow 2",
+      "shape": "ellipse",
+      "x": -400,
+      "y": -470,
+      "w": 1120,
+      "h": 1120,
+      "rot": 0,
+      "opacity": 0.35,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.5,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#93b7f3f2"
+        },
+        {
+         "o": 0.55,
+         "c": "#93b7f359"
+        },
+        {
+         "o": 1,
+         "c": "#93b7f300"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-3",
+      "type": "shape",
+      "name": "Badge shape",
+      "shape": "rect",
+      "x": 54,
+      "y": 54,
+      "w": 98.26,
+      "h": 45.54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1747c8"
+      },
+      "radius": 22.77,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-2",
+      "type": "text",
+      "name": "Badge text",
+      "x": 72.63,
+      "y": 63.32,
+      "w": 61,
+      "h": 26.91,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New"
+       }
+      ],
+      "font": "golos-text",
+      "size": 20.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.3,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-5",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 173.86,
+      "y": 55.8,
+      "w": 39.33,
+      "h": 39.33,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#0b2545",
+       "w": 2
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-6",
+      "type": "text",
+      "name": "Brand initial",
+      "x": 173.86,
+      "y": 65.66,
+      "w": 39.33,
+      "h": 19.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "N"
+       }
+      ],
+      "font": "inter-tight",
+      "size": 20,
+      "weight": 900,
+      "align": "center",
+      "lineH": 0.98,
+      "letterSp": -0.03,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-4",
+      "type": "text",
+      "name": "Brand",
+      "x": 223.99,
+      "y": 62.01,
+      "w": 237,
+      "h": 26.91,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Northwind Labs"
+       }
+      ],
+      "font": "golos-text",
+      "size": 20.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 54,
+      "y": 135,
+      "w": 640,
+      "h": 155.23,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Meet the "
+       },
+       {
+        "text": "new team dashboard",
+        "fill": "#1747c8",
+        "font": "inter-tight",
+        "weight": 500,
+        "italic": true
+       }
+      ],
+      "font": "inter-tight",
+      "size": 79.2,
+      "weight": 900,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": -0.03,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-8",
+      "type": "text",
+      "name": "Subheading",
+      "x": 54,
+      "y": 308.23,
+      "w": 640,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Every project, deadline and blocker on one calm screen."
+       }
+      ],
+      "font": "golos-text",
+      "size": 28.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#33506e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-a",
+      "type": "shape",
+      "name": "Button",
+      "shape": "rect",
+      "x": 54,
+      "y": 792,
+      "w": 213.82,
+      "h": 57.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1747c8"
+      },
+      "radius": 28.979999999999997,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-9",
+      "type": "text",
+      "name": "Button text",
+      "x": 80.91,
+      "y": 807.53,
+      "w": 160,
+      "h": 26.91,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Try it free"
+       }
+      ],
+      "font": "golos-text",
+      "size": 20.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.3,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-b",
+      "type": "shape",
+      "name": "Browser panel",
+      "shape": "rect",
+      "x": 768,
+      "y": 90,
+      "w": 868,
+      "h": 846,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f3f8ff"
+      },
+      "radius": 14.4,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 9,
+       "blur": 27
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-c",
+      "type": "shape",
+      "name": "Browser bar",
+      "shape": "path",
+      "x": 768,
+      "y": 90,
+      "w": 868,
+      "h": 67.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e3e9f2"
+      },
+      "d": "M0 67.7V14.4Q0 0 14.4 0H853.6Q868 0 868 14.4V67.7Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-d",
+      "type": "shape",
+      "name": "Browser buttons",
+      "shape": "path",
+      "x": 768,
+      "y": 90,
+      "w": 103.96,
+      "h": 67.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b25454d"
+      },
+      "d": "M24.4 33.8A9.5 9.5 0 1 1 43.3 33.8A9.5 9.5 0 1 1 24.4 33.8ZM54.7 33.8A9.5 9.5 0 1 1 73.6 33.8A9.5 9.5 0 1 1 54.7 33.8ZM85 33.8A9.5 9.5 0 1 1 104 33.8A9.5 9.5 0 1 1 85 33.8Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-e",
+      "type": "shape",
+      "name": "Sidebar",
+      "shape": "rect",
+      "x": 768,
+      "y": 157.68,
+      "w": 173.6,
+      "h": 778.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#eaf0f8"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-f",
+      "type": "shape",
+      "name": "Nav item 1",
+      "shape": "rect",
+      "x": 786,
+      "y": 179.28,
+      "w": 130.2,
+      "h": 14.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b254526"
+      },
+      "radius": 7.2,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-g",
+      "type": "shape",
+      "name": "Nav item 2",
+      "shape": "rect",
+      "x": 786,
+      "y": 220.68,
+      "w": 104.16,
+      "h": 14.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1747c8"
+      },
+      "radius": 7.2,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-h",
+      "type": "shape",
+      "name": "Nav item 3",
+      "shape": "rect",
+      "x": 786,
+      "y": 262.08,
+      "w": 104.16,
+      "h": 14.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b254526"
+      },
+      "radius": 7.2,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-i",
+      "type": "shape",
+      "name": "Nav item 4",
+      "shape": "rect",
+      "x": 786,
+      "y": 303.48,
+      "w": 104.16,
+      "h": 14.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b254526"
+      },
+      "radius": 7.2,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-j",
+      "type": "shape",
+      "name": "Nav item 5",
+      "shape": "rect",
+      "x": 786,
+      "y": 344.88,
+      "w": 104.16,
+      "h": 14.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b254526"
+      },
+      "radius": 7.2,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-k",
+      "type": "shape",
+      "name": "Stat tile 1",
+      "shape": "rect",
+      "x": 959.6,
+      "y": 179.28,
+      "w": 213.47,
+      "h": 99,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1747c8"
+      },
+      "radius": 9,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-l",
+      "type": "shape",
+      "name": "Tile label 1",
+      "shape": "rect",
+      "x": 974,
+      "y": 197.28,
+      "w": 85.39,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff73"
+      },
+      "radius": 5.3999999999999995,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-m",
+      "type": "shape",
+      "name": "Tile value 1",
+      "shape": "rect",
+      "x": 974,
+      "y": 227.88,
+      "w": 128.08,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffcc"
+      },
+      "radius": 5.3999999999999995,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-n",
+      "type": "shape",
+      "name": "Stat tile 2",
+      "shape": "rect",
+      "x": 1185.67,
+      "y": 179.28,
+      "w": 213.47,
+      "h": 99,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d9e7fd"
+      },
+      "radius": 9,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-o",
+      "type": "shape",
+      "name": "Tile label 2",
+      "shape": "rect",
+      "x": 1200.07,
+      "y": 197.28,
+      "w": 85.39,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b254573"
+      },
+      "radius": 5.3999999999999995,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-p",
+      "type": "shape",
+      "name": "Tile value 2",
+      "shape": "rect",
+      "x": 1200.07,
+      "y": 227.88,
+      "w": 128.08,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545cc"
+      },
+      "radius": 5.3999999999999995,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-q",
+      "type": "shape",
+      "name": "Stat tile 3",
+      "shape": "rect",
+      "x": 1411.73,
+      "y": 179.28,
+      "w": 213.47,
+      "h": 99,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d9e7fd"
+      },
+      "radius": 9,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-r",
+      "type": "shape",
+      "name": "Tile label 3",
+      "shape": "rect",
+      "x": 1426.13,
+      "y": 197.28,
+      "w": 85.39,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b254573"
+      },
+      "radius": 5.3999999999999995,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-s",
+      "type": "shape",
+      "name": "Tile value 3",
+      "shape": "rect",
+      "x": 1426.13,
+      "y": 227.88,
+      "w": 128.08,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545cc"
+      },
+      "radius": 5.3999999999999995,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-t",
+      "type": "shape",
+      "name": "Chart bar 1",
+      "shape": "rect",
+      "x": 975.61,
+      "y": 683.78,
+      "w": 48.03,
+      "h": 162.22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1747c859"
+      },
+      "radius": 4.5,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-u",
+      "type": "shape",
+      "name": "Chart bar 2",
+      "shape": "rect",
+      "x": 1055.66,
+      "y": 602.68,
+      "w": 48.03,
+      "h": 243.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1747c859"
+      },
+      "radius": 4.5,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-v",
+      "type": "shape",
+      "name": "Chart bar 3",
+      "shape": "rect",
+      "x": 1135.71,
+      "y": 640.53,
+      "w": 48.03,
+      "h": 205.47,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1747c859"
+      },
+      "radius": 4.5,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-w",
+      "type": "shape",
+      "name": "Chart bar 4",
+      "shape": "rect",
+      "x": 1215.76,
+      "y": 521.57,
+      "w": 48.03,
+      "h": 324.43,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1747c859"
+      },
+      "radius": 4.5,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-x",
+      "type": "shape",
+      "name": "Chart bar 5",
+      "shape": "rect",
+      "x": 1295.81,
+      "y": 564.83,
+      "w": 48.03,
+      "h": 281.17,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1747c859"
+      },
+      "radius": 4.5,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-y",
+      "type": "shape",
+      "name": "Chart bar 6",
+      "shape": "rect",
+      "x": 1375.86,
+      "y": 456.68,
+      "w": 48.03,
+      "h": 389.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1747c859"
+      },
+      "radius": 4.5,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-z",
+      "type": "shape",
+      "name": "Chart bar 7",
+      "shape": "rect",
+      "x": 1455.91,
+      "y": 489.12,
+      "w": 48.03,
+      "h": 356.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1747c859"
+      },
+      "radius": 4.5,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-launch-dashboard-10",
+      "type": "shape",
+      "name": "Chart bar 8",
+      "shape": "rect",
+      "x": 1535.96,
+      "y": 386.39,
+      "w": 48.03,
+      "h": 459.61,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1747c8"
+      },
+      "radius": 4.5,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "x6j-launch-dashboard",
+   "locale": "en",
+   "tags": [
+    "x post",
+    "twitter post",
+    "tweet image",
+    "x image",
+    "social media post",
+    "landscape",
+    "widescreen",
+    "16:9",
+    "topic:technology",
+    "topic:business",
+    "technology",
+    "tech",
+    "software",
+    "saas",
+    "startup",
+    "business",
+    "company",
+    "corporate",
+    "brand",
+    "style:professional",
+    "professional",
+    "business style",
+    "clean layout",
+    "product launch",
+    "new feature",
+    "announcement",
+    "app",
+    "sky blue",
+    "blue",
+    "optimistic",
+    "neo grotesk",
+    "english",
+    "editable",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated tweet"
+   ]
+  }
+ }
+}

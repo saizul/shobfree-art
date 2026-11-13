@@ -7,6 +7,8 @@ import { t } from '../i18n';
 import { addFiles } from '../lib/assets';
 import { dropHint, onDragOver, onDrop } from '../lib/dnd';
 import { DrawLayer } from './DrawLayer';
+import { routeCanvasDrop } from '../import'; // WP23
+import { addImage } from '../lib/actions';
 
 export function Workspace({ onHost }: { onHost: (el: HTMLDivElement) => void }) {
   const host = useRef<HTMLDivElement>(null);
@@ -25,7 +27,7 @@ export function Workspace({ onHost }: { onHost: (el: HTMLDivElement) => void }) 
         data-testid="canvas-host"
         onDragOver={(e) => { onDragOver(e as DragEvent); }}
         onDragLeave={(e) => { if (e.target === e.currentTarget) dropHint.value = null; }}
-        onDrop={(e) => void onDrop(e as DragEvent, async (files) => (await addFiles(files)).ok)}
+        onDrop={(e) => { if (routeCanvasDrop(e as DragEvent, async (f) => (await addFiles(f)).ok.forEach((a) => addImage(a)))) return; void onDrop(e as DragEvent, async (files) => (await addFiles(files)).ok); }}
       >
         {!ready.value && <div class="sf-canvas__loading" role="status"><span class="sf-spinner" />{t('app.loading')}</div>}
         {readOnly.value && <div class="sf-canvas__block" aria-hidden="true" onPointerDown={(e) => e.stopPropagation()} onDblClick={(e) => e.stopPropagation()} />}

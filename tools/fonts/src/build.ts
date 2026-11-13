@@ -11,7 +11,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { FontFamily, FontsManifest } from '@art/schema';
 import { fetchPkg, pool } from '../../icons/src/npm-cache.ts';
-import { assertFontLicense, authorFromAttribution, mapCategory, pickWeights } from './lib.ts';
+import { assertFontLicense, authorFromAttribution, invertTagGroups, mapCategory, pickWeights } from './lib.ts';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ART = join(HERE, '..', '..', '..');
@@ -48,6 +48,8 @@ const BN_SAMPLE = 'আমার সোনার বাংলা';
 
 async function main() {
   const srcs = readJson<{ families: Src[] }>(join(DATA, 'fonts.sources.json')).families;
+  // WP25: style tags (fonts-tags.json) -> FontFamily.tags (extra manifest field, searched by the picker)
+  const tagsById = invertTagGroups(readJson<{ groups: Record<string, string[]> }>(join(DATA, 'fonts-tags.json')).groups, srcs.map((s) => s.id));
   mkdirSync(CACHE, { recursive: true });
   const pkgs = await pool(srcs, 6, (s) => fetchPkg(CACHE, `@fontsource/${s.id}`, s.version));
   rmSync(OUT, { recursive: true, force: true });
@@ -141,6 +143,8 @@ async function main() {
       ...(s.script === 'bn' ? { sample: BN_SAMPLE } : {}),
       popular: s.script === 'bn' ? 1000 - bnRank++ : 500 - latinRank++,
     };
+    const tags = tagsById.get(s.id);
+    if (tags?.length) (fam as FontFamily & { tags?: string[] }).tags = tags;
     if (!fam.italic) {
       delete fam.files['400i'];
       delete fam.bytes['400i'];

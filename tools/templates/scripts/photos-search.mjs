@@ -42,6 +42,17 @@ export const THEMES = {
   realestate: ['house exterior', 'modern house', 'apartment building'],
   kids: ['toys', 'teddy bear', 'baby shoes', 'balloons'],
   food2: ['fruits', 'vegetables market', 'spices', 'fish market', 'mango'],
+  // WP25: library-only themes ('stock' prefix so existing templates keep their photo picks; use them as explicit hints)
+  stockbusiness: ['office meeting room', 'business documents', 'calculator finance', 'office building', 'coworking space', 'conference room', 'briefcase', 'coins money', 'desk laptop office', 'pen and paper documents', 'office supplies', 'whiteboard'],
+  stocktech: ['server room', 'data center', 'computer keyboard', 'microchip', 'robot', 'drone', 'computer monitor', 'electronics', 'solar panels', 'LED lights', 'printed circuit board', 'cables'],
+  stockfood: ['breakfast table', 'fruit bowl', 'sushi', 'pasta', 'soup bowl', 'dessert', 'smoothie', 'barbecue', 'sandwich', 'juice glass', 'tacos', 'ice cream'],
+  stocktravel: ['airport terminal', 'train station', 'old town street', 'tropical island', 'hotel room', 'road landscape', 'harbor boats', 'temple', 'bridge river', 'desert dunes', 'castle', 'lighthouse'],
+  stocknature: ['autumn leaves', 'snow landscape', 'wildflowers meadow', 'river valley', 'canyon', 'clouds sky', 'rainforest', 'sunset clouds', 'lone tree field', 'butterfly', 'coral reef', 'bamboo forest'],
+  stockeducation: ['classroom', 'school bus', 'globe', 'microscope', 'laboratory', 'university campus', 'blackboard', 'stack of books', 'crayons', 'notebook', 'graduation cap', 'science experiment'],
+  stockhealth: ['stethoscope', 'hospital corridor', 'medicine pills', 'healthy food', 'yoga mat', 'running shoes', 'fresh vegetables', 'glass of water', 'first aid kit', 'massage stones', 'herbs', 'dental care'],
+  stockfashion: ['dress hanger', 'sunglasses', 'wristwatch', 'hats', 'scarf', 'boutique', 'sewing machine', 'fabric rolls', 'necklace', 'leather bag', 'shop window clothes', 'perfume'],
+  stocktexture: ['wood grain', 'stone wall', 'brick wall', 'sand texture', 'water surface', 'leaf texture', 'rust texture', 'fabric texture', 'crumpled paper', 'granite', 'tree bark', 'ice texture'],
+  stockbackground: ['bokeh', 'blue sky', 'abstract light', 'pastel', 'sunset sky', 'starry sky', 'ocean horizon', 'fog', 'smoke abstract', 'neon lights', 'green grass', 'gradient'],
 };
 
 const BAD = /\b(logo|poster|map of|diagram|chart|painting|drawing|engraving|illustration|screenshot|icon|flag|stamp|coin|banknote|MET|museum|svg|advert|label|sign|selfie|portrait|woman|man|girl|boy|people|person|face|model|nude|bikini|brand)\b/i;

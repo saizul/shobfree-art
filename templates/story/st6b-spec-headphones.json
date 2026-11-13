@@ -1,0 +1,921 @@
+{
+ "id": "st6b-spec-headphones",
+ "title": {
+  "en": "Headphones Spec Sheet Story"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "story",
+  "instagram story",
+  "facebook story",
+  "whatsapp status",
+  "story template",
+  "vertical",
+  "vertical story",
+  "9:16",
+  "1080x1920",
+  "social media",
+  "topic:technology",
+  "topic:ecommerce",
+  "style:professional",
+  "professional",
+  "corporate",
+  "clean",
+  "business",
+  "product specs",
+  "tech specs",
+  "gadget",
+  "product launch",
+  "features",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated story",
+  "reel",
+  "tiktok",
+  "black",
+  "lime green",
+  "energetic",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st6b-spec-headphones",
+  "name": "Headphones Spec Sheet Story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st6b-spec-headphones-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#18181b"
+    },
+    "objects": [
+     {
+      "id": "st6b-spec-headphones-0",
+      "type": "shape",
+      "name": "Glow disc",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 134.4,
+      "w": 950.4,
+      "h": 950.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.5,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#506a25"
+        },
+        {
+         "o": 1,
+         "c": "#18181b"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-1",
+      "type": "image",
+      "name": "Product photo",
+      "asset": "tech-06",
+      "x": 129.6,
+      "y": 199.2,
+      "w": 820.8,
+      "h": 820.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 266,
+       "y": 0,
+       "w": 1068,
+       "h": 1068
+      },
+      "mask": {
+       "frame": "circle"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "circle"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-3",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 483.32,
+      "y": 987.6,
+      "w": 113.35,
+      "h": 66.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 33.009,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-2",
+      "type": "text",
+      "name": "Button text",
+      "x": 510,
+      "y": 1003.04,
+      "w": 60,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.1,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 1106.4,
+      "w": 907.2,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Quiet Wave Pro"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 86.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 129.6,
+      "y": 1214.4,
+      "w": 820.8,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Over-ear, adaptive noise control"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 34.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-6",
+      "type": "shape",
+      "name": "Spec 1 tile",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 1320.3,
+      "w": 437.4,
+      "h": 124.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 21.6,
+      "stroke": {
+       "c": "#3f3f46",
+       "w": 2.16
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-7",
+      "type": "icon",
+      "name": "Spec 1 icon",
+      "icon": "lucide:battery-full",
+      "x": 114.48,
+      "y": 1356.48,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-8",
+      "type": "text",
+      "name": "Spec 1 label",
+      "x": 189,
+      "y": 1339.74,
+      "w": 318.6,
+      "h": 31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Battery"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-9",
+      "type": "text",
+      "name": "Spec 1 value",
+      "x": 189,
+      "y": 1378.62,
+      "w": 318.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "40 hours"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-a",
+      "type": "shape",
+      "name": "Spec 2 tile",
+      "shape": "rect",
+      "x": 556.2,
+      "y": 1320.3,
+      "w": 437.4,
+      "h": 124.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 21.6,
+      "stroke": {
+       "c": "#3f3f46",
+       "w": 2.16
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1220
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-b",
+      "type": "icon",
+      "name": "Spec 2 icon",
+      "icon": "lucide:headphones",
+      "x": 584.28,
+      "y": 1356.48,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1220
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-c",
+      "type": "text",
+      "name": "Spec 2 label",
+      "x": 658.8,
+      "y": 1339.74,
+      "w": 318.6,
+      "h": 31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Drivers"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1220
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-d",
+      "type": "text",
+      "name": "Spec 2 value",
+      "x": 658.8,
+      "y": 1378.62,
+      "w": 318.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "40 mm"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1220
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-e",
+      "type": "shape",
+      "name": "Spec 3 tile",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 1466.1,
+      "w": 437.4,
+      "h": 124.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 21.6,
+      "stroke": {
+       "c": "#3f3f46",
+       "w": 2.16
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1340
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-f",
+      "type": "icon",
+      "name": "Spec 3 icon",
+      "icon": "lucide:wifi",
+      "x": 114.48,
+      "y": 1502.28,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1340
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-g",
+      "type": "text",
+      "name": "Spec 3 label",
+      "x": 189,
+      "y": 1485.54,
+      "w": 318.6,
+      "h": 31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bluetooth"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1340
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-h",
+      "type": "text",
+      "name": "Spec 3 value",
+      "x": 189,
+      "y": 1524.42,
+      "w": 318.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5.3"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1340
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-i",
+      "type": "shape",
+      "name": "Spec 4 tile",
+      "shape": "rect",
+      "x": 556.2,
+      "y": 1466.1,
+      "w": 437.4,
+      "h": 124.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 21.6,
+      "stroke": {
+       "c": "#3f3f46",
+       "w": 2.16
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1460
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-j",
+      "type": "icon",
+      "name": "Spec 4 icon",
+      "icon": "lucide:timer",
+      "x": 584.28,
+      "y": 1502.28,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1460
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-k",
+      "type": "text",
+      "name": "Spec 4 label",
+      "x": 658.8,
+      "y": 1485.54,
+      "w": 318.6,
+      "h": 31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Quick charge"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1460
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-l",
+      "type": "text",
+      "name": "Spec 4 value",
+      "x": 658.8,
+      "y": 1524.42,
+      "w": 318.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10 min = 5 h"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1460
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-m",
+      "type": "text",
+      "name": "Price",
+      "x": 86.4,
+      "y": 1661.58,
+      "w": 453.6,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$199"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1800
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-o",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 731.04,
+      "y": 1655.1,
+      "w": 262.56,
+      "h": 76.14,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "radius": 38.07000000000001,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1900
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "st6b-spec-headphones-n",
+      "type": "text",
+      "name": "Button text",
+      "x": 761.82,
+      "y": 1672.92,
+      "w": 201,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pre-order"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 32.4,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1900
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 6500
+   }
+  ],
+  "assets": {
+   "tech-06": {
+    "id": "tech-06",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1068,
+    "url": "/templates/assets/tech-06.webp",
+    "name": "tech-06"
+   }
+  },
+  "meta": {
+   "templateId": "st6b-spec-headphones",
+   "locale": "en",
+   "tags": [
+    "story",
+    "instagram story",
+    "facebook story",
+    "whatsapp status",
+    "story template",
+    "vertical",
+    "vertical story",
+    "9:16",
+    "1080x1920",
+    "social media",
+    "topic:technology",
+    "topic:ecommerce",
+    "style:professional",
+    "professional",
+    "corporate",
+    "clean",
+    "business",
+    "product specs",
+    "tech specs",
+    "gadget",
+    "product launch",
+    "features",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated story",
+    "reel",
+    "tiktok",
+    "black",
+    "lime green",
+    "energetic",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

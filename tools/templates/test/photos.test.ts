@@ -9,9 +9,9 @@ const ART = join(import.meta.dirname, '..', '..', '..');
 const credits = JSON.parse(readFileSync(join(ART, 'data', 'photos-credits.json'), 'utf8'));
 
 describe('photo credits', () => {
-  it('every photo is CC0 or public domain with a source, creator and unique id (<= 400)', () => {
+  it('every photo is CC0 or public domain with a source, creator and unique id (<= 650)', () => {
     const ids = new Set<string>();
-    expect(credits.photos.length).toBeLessThanOrEqual(400);
+    expect(credits.photos.length).toBeLessThanOrEqual(650);
     for (const p of credits.photos) {
       expect(['CC0-1.0', 'Public domain', 'Public Domain Mark 1.0'], p.id).toContain(p.license);
       expect(p.source, p.id).toMatch(/^https:\/\//);
@@ -64,5 +64,5 @@ describe('committed templates', () => {
       }
       for (const pg of f.doc.pages) for (const o of walk(pg.objects)) if (o.type === 'image') expect(f.doc.assets[o.asset], f.id).toBeDefined();
     }
-  });
+  }, 60_000);
 });

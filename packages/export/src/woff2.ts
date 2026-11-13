@@ -1,9 +1,10 @@
 /**
  * WOFF2 -> TTF (wawoff2, MIT, Google's woff2 compiled with emscripten).
- * Browser: the classic emscripten script is loaded once from our own origin as a <script> (no eval,
+ * Browser: the classic emscripten script is loaded once from our own origin as a <script> (the patched copy has no eval,
  * works with a `script-src 'self'` CSP); it reads a pre-set global `Module`. Node (tests): the npm entry.
  */
-import bindingUrl from 'wawoff2/build/decompress_binding.js?url';
+// Patched copy (scripts/patch-woff2.mjs): upstream builds functions with `new Function`, which our CSP blocks.
+import bindingUrl from './vendor/wawoff2-decompress_binding.js?url';
 
 type Decompress = (b: Uint8Array) => Uint8Array | false;
 let p: Promise<Decompress> | null = null;

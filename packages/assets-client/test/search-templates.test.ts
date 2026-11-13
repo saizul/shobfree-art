@@ -129,6 +129,6 @@ describe('template matcher (never empty)', () => {
     expect(searchTemplateIndex(rix, 'eid').items[0]!.category).toMatch(/eid|ramadan/);
     expect(searchTemplateIndex(rix, 'cv').items[0]!.category).toBe('resume');
     expect(searchTemplateIndex(rix, 'a').items.length).toBeGreaterThan(10);
-    expect(searchTemplateIndex(rix, 'zzzz').items.length).toBeGreaterThan(10);
+    expect(searchTemplateIndex(rix, 'qxjqxv').items.length).toBeGreaterThan(10);
   });
 });

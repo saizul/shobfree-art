@@ -88,3 +88,15 @@ import { W5O_PACKS } from './w5o.ts'; PACKS.push(...W5O_PACKS); // W5-O
 import { W5P_PACKS } from './w5p.ts'; PACKS.push(...W5P_PACKS); // W5-P
 import { W5Q_PACKS } from './w5q.ts'; PACKS.push(...W5Q_PACKS); // W5-Q
 import { W5T_PACKS } from './w5t.ts'; PACKS.push(...W5T_PACKS); // W5-T
+import { W6B_PACKS } from './w6b.ts'; PACKS.push(...W6B_PACKS); // W6-B
+import { W6A_PACKS } from './w6a.ts'; PACKS.push(...W6A_PACKS); // W6-A
+import { W6C_PACKS } from './w6c.ts'; PACKS.push(...W6C_PACKS); // W6-C
+import { W6D_PACKS } from './w6d.ts'; PACKS.push(...W6D_PACKS); // W6-D
+import { W6E_PACKS } from './w6e.ts'; PACKS.push(...W6E_PACKS); // W6-E
+import { W6F_PACKS } from './w6f.ts'; PACKS.push(...W6F_PACKS); // W6-F
+import { W6G_PACKS } from './w6g.ts'; PACKS.push(...W6G_PACKS); // W6-G
+import { W6H_PACKS } from './w6h.ts'; PACKS.push(...W6H_PACKS); // W6-H
+import { W6I_PACKS } from './w6i.ts'; PACKS.push(...W6I_PACKS); // W6-I
+import { W6J_PACKS } from './w6j.ts'; PACKS.push(...W6J_PACKS); // W6-J
+import { W6K_PACKS } from './w6k.ts'; PACKS.push(...W6K_PACKS); // W6-K
+import { W6L_PACKS } from './w6l.ts'; PACKS.push(...W6L_PACKS); // W6-L

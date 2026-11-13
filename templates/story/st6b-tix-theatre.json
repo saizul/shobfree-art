@@ -1,0 +1,609 @@
+{
+ "id": "st6b-tix-theatre",
+ "title": {
+  "en": "Theatre Premiere Ticket Story"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "story",
+  "instagram story",
+  "facebook story",
+  "whatsapp status",
+  "story template",
+  "vertical",
+  "vertical story",
+  "9:16",
+  "1080x1920",
+  "social media",
+  "topic:music",
+  "topic:celebration",
+  "style:premium",
+  "premium",
+  "luxury",
+  "high end",
+  "elegant",
+  "refined",
+  "theatre",
+  "play",
+  "premiere",
+  "ticket",
+  "stage show",
+  "burgundy",
+  "rose",
+  "red",
+  "maroon",
+  "bold",
+  "classic",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cinzel",
+  "eb-garamond",
+  "montserrat"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st6b-tix-theatre",
+  "name": "Theatre Premiere Ticket Story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st6b-tix-theatre-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#3b1a1f"
+      },
+      {
+       "o": 1,
+       "c": "#46202a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "st6b-tix-theatre-0",
+      "type": "shape",
+      "name": "Ring big",
+      "shape": "path",
+      "x": -216,
+      "y": 96,
+      "w": 1512,
+      "h": 1512,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e8b4a059"
+      },
+      "d": "M0 756A756 756 0 1 1 1512 756A756 756 0 1 1 0 756ZM3.24 756A752.76 752.76 0 1 0 1508.76 756A752.76 752.76 0 1 0 3.24 756Z"
+     },
+     {
+      "id": "st6b-tix-theatre-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 97.2,
+      "y": 134.4,
+      "w": 885.6,
+      "h": 37.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Opening night"
+       }
+      ],
+      "font": "cinzel",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#e8b4a0"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-tix-theatre-2",
+      "type": "shape",
+      "name": "Ticket",
+      "shape": "rect",
+      "x": 97.2,
+      "y": 210,
+      "w": 885.6,
+      "h": 1420.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 37.800000000000004,
+      "shadow": {
+       "c": "#00000040",
+       "x": 0,
+       "y": 15.12,
+       "blur": 43.2
+      }
+     },
+     {
+      "id": "st6b-tix-theatre-3",
+      "type": "image",
+      "name": "Event photo",
+      "asset": "festival-07",
+      "x": 125.28,
+      "y": 238.08,
+      "w": 829.44,
+      "h": 511.49,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 415,
+       "w": 1250,
+       "h": 771
+      },
+      "radius": 26,
+      "app": {
+       "kind": "frame",
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "st6b-tix-theatre-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 162,
+      "y": 786.29,
+      "w": 756,
+      "h": 195.91,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Glass Orchard"
+       }
+      ],
+      "font": "cinzel",
+      "size": 90.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0.08,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-tix-theatre-5",
+      "type": "text",
+      "name": "Date label",
+      "x": 162,
+      "y": 1025.4,
+      "w": 345.6,
+      "h": 31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "cinzel",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#7a6a55"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-tix-theatre-6",
+      "type": "text",
+      "name": "Date",
+      "x": 162,
+      "y": 1065.04,
+      "w": 345.6,
+      "h": 60.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sat 7 Nov"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 42,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-tix-theatre-7",
+      "type": "text",
+      "name": "Time label",
+      "x": 540,
+      "y": 1025.4,
+      "w": 345.6,
+      "h": 31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Time"
+       }
+      ],
+      "font": "cinzel",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#7a6a55"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-tix-theatre-8",
+      "type": "text",
+      "name": "Time",
+      "x": 540,
+      "y": 1065.04,
+      "w": 345.6,
+      "h": 60.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7:30 PM"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 42,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-tix-theatre-9",
+      "type": "text",
+      "name": "Venue label",
+      "x": 162,
+      "y": 1165.8,
+      "w": 345.6,
+      "h": 31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Venue"
+       }
+      ],
+      "font": "cinzel",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#7a6a55"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-tix-theatre-a",
+      "type": "text",
+      "name": "Venue",
+      "x": 162,
+      "y": 1205.44,
+      "w": 345.6,
+      "h": 60.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Royal Lane Theatre"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 42,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-tix-theatre-b",
+      "type": "text",
+      "name": "Seat label",
+      "x": 540,
+      "y": 1165.8,
+      "w": 345.6,
+      "h": 31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Seat"
+       }
+      ],
+      "font": "cinzel",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#7a6a55"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-tix-theatre-c",
+      "type": "text",
+      "name": "Seat",
+      "x": 540,
+      "y": 1205.44,
+      "w": 345.6,
+      "h": 60.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Row F · 12"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 42,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-tix-theatre-d",
+      "type": "shape",
+      "name": "Notch left",
+      "shape": "ellipse",
+      "x": 58.32,
+      "y": 1279.34,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#431f27"
+      }
+     },
+     {
+      "id": "st6b-tix-theatre-e",
+      "type": "shape",
+      "name": "Notch right",
+      "shape": "ellipse",
+      "x": 943.92,
+      "y": 1279.34,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#431f27"
+      }
+     },
+     {
+      "id": "st6b-tix-theatre-f",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "path",
+      "x": 162,
+      "y": 1313.9,
+      "w": 756,
+      "h": 8.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9c9c9"
+      },
+      "d": "M0 4.3A4.3 4.3 0 1 1 8.6 4.3A4.3 4.3 0 1 1 0 4.3ZM23.8 4.3A4.3 4.3 0 1 1 32.4 4.3A4.3 4.3 0 1 1 23.8 4.3ZM47.5 4.3A4.3 4.3 0 1 1 56.2 4.3A4.3 4.3 0 1 1 47.5 4.3ZM71.3 4.3A4.3 4.3 0 1 1 79.9 4.3A4.3 4.3 0 1 1 71.3 4.3ZM95 4.3A4.3 4.3 0 1 1 103.7 4.3A4.3 4.3 0 1 1 95 4.3ZM118.8 4.3A4.3 4.3 0 1 1 127.4 4.3A4.3 4.3 0 1 1 118.8 4.3ZM142.6 4.3A4.3 4.3 0 1 1 151.2 4.3A4.3 4.3 0 1 1 142.6 4.3ZM166.3 4.3A4.3 4.3 0 1 1 175 4.3A4.3 4.3 0 1 1 166.3 4.3ZM190.1 4.3A4.3 4.3 0 1 1 198.7 4.3A4.3 4.3 0 1 1 190.1 4.3ZM213.8 4.3A4.3 4.3 0 1 1 222.5 4.3A4.3 4.3 0 1 1 213.8 4.3ZM237.6 4.3A4.3 4.3 0 1 1 246.2 4.3A4.3 4.3 0 1 1 237.6 4.3ZM261.4 4.3A4.3 4.3 0 1 1 270 4.3A4.3 4.3 0 1 1 261.4 4.3ZM285.1 4.3A4.3 4.3 0 1 1 293.8 4.3A4.3 4.3 0 1 1 285.1 4.3ZM308.9 4.3A4.3 4.3 0 1 1 317.5 4.3A4.3 4.3 0 1 1 308.9 4.3ZM332.6 4.3A4.3 4.3 0 1 1 341.3 4.3A4.3 4.3 0 1 1 332.6 4.3ZM356.4 4.3A4.3 4.3 0 1 1 365 4.3A4.3 4.3 0 1 1 356.4 4.3ZM380.2 4.3A4.3 4.3 0 1 1 388.8 4.3A4.3 4.3 0 1 1 380.2 4.3ZM403.9 4.3A4.3 4.3 0 1 1 412.6 4.3A4.3 4.3 0 1 1 403.9 4.3ZM427.7 4.3A4.3 4.3 0 1 1 436.3 4.3A4.3 4.3 0 1 1 427.7 4.3ZM451.4 4.3A4.3 4.3 0 1 1 460.1 4.3A4.3 4.3 0 1 1 451.4 4.3ZM475.2 4.3A4.3 4.3 0 1 1 483.8 4.3A4.3 4.3 0 1 1 475.2 4.3ZM499 4.3A4.3 4.3 0 1 1 507.6 4.3A4.3 4.3 0 1 1 499 4.3ZM522.7 4.3A4.3 4.3 0 1 1 531.4 4.3A4.3 4.3 0 1 1 522.7 4.3ZM546.5 4.3A4.3 4.3 0 1 1 555.1 4.3A4.3 4.3 0 1 1 546.5 4.3ZM570.2 4.3A4.3 4.3 0 1 1 578.9 4.3A4.3 4.3 0 1 1 570.2 4.3ZM594 4.3A4.3 4.3 0 1 1 602.6 4.3A4.3 4.3 0 1 1 594 4.3ZM617.8 4.3A4.3 4.3 0 1 1 626.4 4.3A4.3 4.3 0 1 1 617.8 4.3ZM641.5 4.3A4.3 4.3 0 1 1 650.2 4.3A4.3 4.3 0 1 1 641.5 4.3ZM665.3 4.3A4.3 4.3 0 1 1 673.9 4.3A4.3 4.3 0 1 1 665.3 4.3ZM689 4.3A4.3 4.3 0 1 1 697.7 4.3A4.3 4.3 0 1 1 689 4.3ZM712.8 4.3A4.3 4.3 0 1 1 721.4 4.3A4.3 4.3 0 1 1 712.8 4.3ZM736.6 4.3A4.3 4.3 0 1 1 745.2 4.3A4.3 4.3 0 1 1 736.6 4.3Z"
+     },
+     {
+      "id": "st6b-tix-theatre-g",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 162,
+      "y": 1372.22,
+      "w": 432,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "d": "M0 0L7.3 0L7.3 108L0 108ZM12 0L15.4 0L15.4 108L12 108ZM23.2 0L32.7 0L32.7 108L23.2 108ZM40 0L47.4 0L47.4 108L40 108ZM52.1 0L54.5 0L54.5 108L52.1 108ZM58.2 0L62.1 0L62.1 108L58.2 108ZM65.8 0L72.3 0L72.3 108L65.8 108ZM75.5 0L83.4 0L83.4 108L75.5 108ZM87.2 0L94 0L94 108L87.2 108ZM101.3 0L107.5 0L107.5 108L101.3 108ZM115 0L124.4 0L124.4 108L115 108ZM133.8 0L139.6 0L139.6 108L133.8 108ZM142.9 0L149.5 0L149.5 108L142.9 108ZM157.8 0L162.2 0L162.2 108L157.8 108ZM166.5 0L173.7 0L173.7 108L166.5 108ZM179 0L186.8 0L186.8 108L179 108ZM193 0L198 0L198 108L193 108ZM203.3 0L206.6 0L206.6 108L203.3 108ZM214.7 0L222.5 0L222.5 108L214.7 108ZM228.7 0L230.7 0L230.7 108L228.7 108ZM239.2 0L243.5 0L243.5 108L239.2 108ZM246.3 0L255.8 0L255.8 108L246.3 108ZM265.3 0L269.2 0L269.2 108L265.3 108ZM273.8 0L281.1 0L281.1 108L273.8 108ZM288 0L294.9 0L294.9 108L288 108ZM298.7 0L308.3 0L308.3 108L298.7 108ZM316.2 0L322.8 0L322.8 108L316.2 108ZM327.4 0L331.8 0L331.8 108L327.4 108ZM340.5 0L348.6 0L348.6 108L340.5 108ZM352.8 0L362.3 0L362.3 108L352.8 108ZM371.3 0L378.8 0L378.8 108L371.3 108ZM387.2 0L390.8 0L390.8 108L387.2 108ZM395.6 0L401.4 0L401.4 108L395.6 108ZM406.9 0L410.5 0L410.5 108L406.9 108ZM415.9 0L424.7 0L424.7 108L415.9 108Z"
+     },
+     {
+      "id": "st6b-tix-theatre-h",
+      "type": "text",
+      "name": "Admit",
+      "x": 615.6,
+      "y": 1383.02,
+      "w": 302.4,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From $28"
+       }
+      ],
+      "font": "montserrat",
+      "size": 43.2,
+      "weight": 900,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-tix-theatre-j",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 352.72,
+      "y": 1684.8,
+      "w": 374.56,
+      "h": 76.14,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e8b4a0"
+      },
+      "radius": 38.07000000000001
+     },
+     {
+      "id": "st6b-tix-theatre-i",
+      "type": "text",
+      "name": "Button text",
+      "x": 383.5,
+      "y": 1702.62,
+      "w": 313,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Choose seats"
+       }
+      ],
+      "font": "cinzel",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#3b1a1f"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "festival-07": {
+    "id": "festival-07",
+    "mime": "image/webp",
+    "w": 1250,
+    "h": 1600,
+    "url": "/templates/assets/festival-07.webp",
+    "name": "festival-07"
+   }
+  },
+  "meta": {
+   "templateId": "st6b-tix-theatre",
+   "locale": "en",
+   "tags": [
+    "story",
+    "instagram story",
+    "facebook story",
+    "whatsapp status",
+    "story template",
+    "vertical",
+    "vertical story",
+    "9:16",
+    "1080x1920",
+    "social media",
+    "topic:music",
+    "topic:celebration",
+    "style:premium",
+    "premium",
+    "luxury",
+    "high end",
+    "elegant",
+    "refined",
+    "theatre",
+    "play",
+    "premiere",
+    "ticket",
+    "stage show",
+    "burgundy",
+    "rose",
+    "red",
+    "maroon",
+    "bold",
+    "classic",
+    "english"
+   ]
+  }
+ }
+}

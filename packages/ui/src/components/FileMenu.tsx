@@ -8,6 +8,7 @@ import { relTime } from '../lib/urlstate';
 import { Icon } from './Icon';
 import { Modal } from './Dialogs';
 import { Pop } from './ui';
+import { IMPORT_LABEL, IMPORT_HINT, openImport } from '../import'; // WP23
 
 /** One hidden file input shared by every "Open from device" entry. */
 let pickFile: (() => void) | null = null;
@@ -36,6 +37,7 @@ export function FileMenuItems() {
       <div class="sf-menu__sep" />
       {item('download', t('file.saveDevice'), () => void saveToDevice(), 'file-save', t('file.saveDeviceHint'))}
       {item('uploads', t('file.openDevice'), () => pickFile?.(), 'file-open')}
+      {item('templates', IMPORT_LABEL, () => openImport(), 'file-import', IMPORT_HINT)}
       <div class="sf-menu__sep" />
       {item('rotate', t('file.versions'), () => (dialog.value = 'versions'), 'file-versions')}
       {item('find', t('find.title'), () => (dialog.value = 'find'), 'file-find')}

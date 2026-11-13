@@ -1,0 +1,900 @@
+{
+ "id": "st6b-spec-home",
+ "title": {
+  "en": "Property Key Facts Story"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "story",
+  "instagram story",
+  "facebook story",
+  "whatsapp status",
+  "story template",
+  "vertical",
+  "vertical story",
+  "9:16",
+  "1080x1920",
+  "social media",
+  "topic:real-estate",
+  "style:professional",
+  "professional",
+  "corporate",
+  "clean",
+  "business",
+  "property details",
+  "key facts",
+  "real estate",
+  "listing",
+  "home",
+  "black and white",
+  "minimal",
+  "grey",
+  "neutral",
+  "understated",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans",
+  "space-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f5f5f4",
+  "#1c1917",
+  "#292524",
+  "#a8a29e",
+  "#44403c"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st6b-spec-home",
+  "name": "Property Key Facts Story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st6b-spec-home-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fafaf7"
+    },
+    "objects": [
+     {
+      "id": "st6b-spec-home-0",
+      "type": "shape",
+      "name": "Glow disc",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 134.4,
+      "w": 950.4,
+      "h": 950.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.5,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#9e9e9c"
+        },
+        {
+         "o": 1,
+         "c": "#fafaf7"
+        }
+       ]
+      }
+     },
+     {
+      "id": "st6b-spec-home-1",
+      "type": "image",
+      "name": "Product photo",
+      "asset": "realestate-07",
+      "x": 129.6,
+      "y": 199.2,
+      "w": 820.8,
+      "h": 820.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 221,
+       "y": 0,
+       "w": 839,
+       "h": 839
+      },
+      "mask": {
+       "frame": "circle"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "st6b-spec-home-3",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 429.32,
+      "y": 987.6,
+      "w": 221.35,
+      "h": 73.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "radius": 36.519000000000005
+     },
+     {
+      "id": "st6b-spec-home-2",
+      "type": "text",
+      "name": "Button text",
+      "x": 456,
+      "y": 1003.04,
+      "w": 168,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "For sale"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-home-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 1106.4,
+      "w": 907.2,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7 Orchard Close"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 86.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-home-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 129.6,
+      "y": 1214.4,
+      "w": 820.8,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Family home with a south garden"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4d4d4d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-home-6",
+      "type": "shape",
+      "name": "Spec 1 tile",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 1320.3,
+      "w": 437.4,
+      "h": 124.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 21.6,
+      "stroke": {
+       "c": "#e7e7e1",
+       "w": 2.16
+      }
+     },
+     {
+      "id": "st6b-spec-home-7",
+      "type": "icon",
+      "name": "Spec 1 icon",
+      "icon": "lucide:bed-double",
+      "x": 114.48,
+      "y": 1356.48,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      }
+     },
+     {
+      "id": "st6b-spec-home-8",
+      "type": "text",
+      "name": "Spec 1 label",
+      "x": 189,
+      "y": 1339.74,
+      "w": 318.6,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bedrooms"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4d4d4d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-home-9",
+      "type": "text",
+      "name": "Spec 1 value",
+      "x": 189,
+      "y": 1378.62,
+      "w": 318.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-home-a",
+      "type": "shape",
+      "name": "Spec 2 tile",
+      "shape": "rect",
+      "x": 556.2,
+      "y": 1320.3,
+      "w": 437.4,
+      "h": 124.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 21.6,
+      "stroke": {
+       "c": "#e7e7e1",
+       "w": 2.16
+      }
+     },
+     {
+      "id": "st6b-spec-home-b",
+      "type": "icon",
+      "name": "Spec 2 icon",
+      "icon": "lucide:bath",
+      "x": 584.28,
+      "y": 1356.48,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      }
+     },
+     {
+      "id": "st6b-spec-home-c",
+      "type": "text",
+      "name": "Spec 2 label",
+      "x": 658.8,
+      "y": 1339.74,
+      "w": 318.6,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bathrooms"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4d4d4d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-home-d",
+      "type": "text",
+      "name": "Spec 2 value",
+      "x": 658.8,
+      "y": 1378.62,
+      "w": 318.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-home-e",
+      "type": "shape",
+      "name": "Spec 3 tile",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 1466.1,
+      "w": 437.4,
+      "h": 124.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 21.6,
+      "stroke": {
+       "c": "#e7e7e1",
+       "w": 2.16
+      }
+     },
+     {
+      "id": "st6b-spec-home-f",
+      "type": "icon",
+      "name": "Spec 3 icon",
+      "icon": "lucide:ruler",
+      "x": 114.48,
+      "y": 1502.28,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      }
+     },
+     {
+      "id": "st6b-spec-home-g",
+      "type": "text",
+      "name": "Spec 3 label",
+      "x": 189,
+      "y": 1485.54,
+      "w": 318.6,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Floor area"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4d4d4d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-home-h",
+      "type": "text",
+      "name": "Spec 3 value",
+      "x": 189,
+      "y": 1524.42,
+      "w": 318.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "142 m²"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-home-i",
+      "type": "shape",
+      "name": "Spec 4 tile",
+      "shape": "rect",
+      "x": 556.2,
+      "y": 1466.1,
+      "w": 437.4,
+      "h": 124.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 21.6,
+      "stroke": {
+       "c": "#e7e7e1",
+       "w": 2.16
+      }
+     },
+     {
+      "id": "st6b-spec-home-j",
+      "type": "icon",
+      "name": "Spec 4 icon",
+      "icon": "lucide:car",
+      "x": 584.28,
+      "y": 1502.28,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      }
+     },
+     {
+      "id": "st6b-spec-home-k",
+      "type": "text",
+      "name": "Spec 4 label",
+      "x": 658.8,
+      "y": 1485.54,
+      "w": 318.6,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Parking"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4d4d4d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-home-l",
+      "type": "text",
+      "name": "Spec 4 value",
+      "x": 658.8,
+      "y": 1524.42,
+      "w": 318.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Driveway"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-home-m",
+      "type": "shape",
+      "name": "Spec 5 tile",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 1611.9,
+      "w": 437.4,
+      "h": 124.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 21.6,
+      "stroke": {
+       "c": "#e7e7e1",
+       "w": 2.16
+      }
+     },
+     {
+      "id": "st6b-spec-home-n",
+      "type": "icon",
+      "name": "Spec 5 icon",
+      "icon": "lucide:trees",
+      "x": 114.48,
+      "y": 1648.08,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      }
+     },
+     {
+      "id": "st6b-spec-home-o",
+      "type": "text",
+      "name": "Spec 5 label",
+      "x": 189,
+      "y": 1631.34,
+      "w": 318.6,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Garden"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4d4d4d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-home-p",
+      "type": "text",
+      "name": "Spec 5 value",
+      "x": 189,
+      "y": 1670.22,
+      "w": 318.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "South facing"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-home-q",
+      "type": "shape",
+      "name": "Spec 6 tile",
+      "shape": "rect",
+      "x": 556.2,
+      "y": 1611.9,
+      "w": 437.4,
+      "h": 124.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 21.6,
+      "stroke": {
+       "c": "#e7e7e1",
+       "w": 2.16
+      }
+     },
+     {
+      "id": "st6b-spec-home-r",
+      "type": "icon",
+      "name": "Spec 6 icon",
+      "icon": "lucide:school",
+      "x": 584.28,
+      "y": 1648.08,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      }
+     },
+     {
+      "id": "st6b-spec-home-s",
+      "type": "text",
+      "name": "Spec 6 label",
+      "x": 658.8,
+      "y": 1631.34,
+      "w": 318.6,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Schools"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4d4d4d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-home-t",
+      "type": "text",
+      "name": "Spec 6 value",
+      "x": 658.8,
+      "y": 1670.22,
+      "w": 318.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5 min walk"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-home-u",
+      "type": "text",
+      "name": "Price",
+      "x": 86.4,
+      "y": 1807.38,
+      "w": 453.6,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$585,000"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-home-w",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 587.04,
+      "y": 1800.9,
+      "w": 406.56,
+      "h": 84.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#141414"
+      },
+      "radius": 42.120000000000005
+     },
+     {
+      "id": "st6b-spec-home-v",
+      "type": "text",
+      "name": "Button text",
+      "x": 617.82,
+      "y": 1818.72,
+      "w": 345,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book a viewing"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fafaf7"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "realestate-07": {
+    "id": "realestate-07",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 839,
+    "url": "/templates/assets/realestate-07.webp",
+    "name": "realestate-07"
+   }
+  },
+  "meta": {
+   "templateId": "st6b-spec-home",
+   "locale": "en",
+   "tags": [
+    "story",
+    "instagram story",
+    "facebook story",
+    "whatsapp status",
+    "story template",
+    "vertical",
+    "vertical story",
+    "9:16",
+    "1080x1920",
+    "social media",
+    "topic:real-estate",
+    "style:professional",
+    "professional",
+    "corporate",
+    "clean",
+    "business",
+    "property details",
+    "key facts",
+    "real estate",
+    "listing",
+    "home",
+    "black and white",
+    "minimal",
+    "grey",
+    "neutral",
+    "understated",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

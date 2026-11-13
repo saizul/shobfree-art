@@ -17,7 +17,16 @@ for (const f of all) {
   if (seen.has(f.id)) throw new Error(`duplicate family ${f.id}`);
   seen.add(f.id);
 }
+// Families already pinned keep their version (pass --update to re-resolve everything).
+const UPDATE = process.argv.includes('--update');
+let pinned = new Map<string, { version: string; license: string }>();
+try {
+  const prev = JSON.parse(readFileSync(join(DATA, 'fonts.sources.json'), 'utf8')) as { families: { id: string; version: string; license: string }[] };
+  pinned = new Map(prev.families.map((f) => [f.id, f]));
+} catch { /* first run */ }
 const out = await pool(all, 8, async (f) => {
+  const old = pinned.get(f.id);
+  if (old && !UPDATE) return { ...f, version: old.version, license: old.license };
   const res = await fetch(`https://registry.npmjs.org/@fontsource%2F${f.id}/latest`);
   if (!res.ok) throw new Error(`@fontsource/${f.id}: ${res.status}`);
   const j = (await res.json()) as { version: string; license: string };

@@ -8,6 +8,10 @@ export interface RouteEntry { path: string; section: Section; priority: number; 
 export const ROUTES: RouteEntry[] = [
   { path: '/', section: 'pages', priority: 1.0, changefreq: 'weekly' },
   { path: '/free-canva-alternative/', section: 'pages', priority: 0.8, changefreq: 'monthly' },
+  // WP23: open PDF / SVG / PowerPoint files as editable designs
+  { path: '/pdf-editor/', section: 'pages', priority: 0.8, changefreq: 'monthly' },
+  { path: '/svg-editor/', section: 'pages', priority: 0.8, changefreq: 'monthly' },
+  { path: '/pptx-editor/', section: 'pages', priority: 0.8, changefreq: 'monthly' },
   { path: '/about/', section: 'pages', priority: 0.4, changefreq: 'yearly' },
   { path: '/privacy/', section: 'pages', priority: 0.3, changefreq: 'yearly' },
   { path: '/terms/', section: 'pages', priority: 0.3, changefreq: 'yearly' },

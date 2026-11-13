@@ -72,6 +72,8 @@ export function VideoDialog() {
       try {
         const out = await ex.exportVideo({
           format: fmt, width: size.w, height: size.h, fps, durationMs: r.durationMs, bitrate, loop, signal: ctrl.signal,
+          // transparent pages (stickers) stay transparent in GIFs
+          transparent: fmt === 'gif' && doc.pages.every((pg) => pg.bg?.t === 'none'),
           frame: (t) => r.drawFrame(t),
           onProgress: (p, stage) => setBusy({ p: 0.15 + p * 0.85, stage: stage === 'frames' ? 'Encoding frames' : 'Finishing' }),
         });

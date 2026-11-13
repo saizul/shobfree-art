@@ -110,6 +110,7 @@ export async function loadSegmenter(model: ModelInfo, o: LoadOptions = {}): Prom
     if (!v.ok) throw Object.assign(new Error(`Model refused: ${v.reason}`), { code: 'licence' });
     o.onProgress?.('licence', 1, 1);
   }
+  if (!model.sha256) throw new Error('Model has no checksum; refusing to download it.');
   const bytes = await fetchCached(model.url, { bytes: model.bytes, sha256: model.sha256, signal: o.signal, onProgress: (l, t) => o.onProgress?.('model', l, t || model.bytes) });
   const session = await (o.createSession ? o.createSession(bytes, model) : defaultSession(bytes, model, o));
   const S = model.input.size;

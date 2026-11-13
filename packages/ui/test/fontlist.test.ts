@@ -20,6 +20,11 @@ describe('font picker list', () => {
     expect(filterFonts(FAMS, 'all', 'CAV', []).map((f) => f.id)).toEqual(['caveat']);
     expect(filterFonts(FAMS, 'recent', '', ['lora', 'nope', 'inter']).map((f) => f.id)).toEqual(['lora', 'inter']);
   });
+  it('searches style tags (WP25)', () => {
+    const tagged = [...FAMS, fam('league-gothic', { tags: ['condensed', 'display'] } as Partial<FontFamily>), fam('sniglet', { tags: ['rounded'] } as Partial<FontFamily>)];
+    expect(filterFonts(tagged, 'all', 'condensed', []).map((f) => f.id)).toEqual(['league-gothic']);
+    expect(filterFonts(tagged, 'all', 'round', []).map((f) => f.id)).toEqual(['sniglet']);
+  });
   it('expands weights (and italics that exist) under one family', () => {
     const rows = flattenRows(filterFonts(FAMS, 'serif', '', []), 'lora');
     expect(rows.map((r) => (r.k === 'fam' ? r.f.id : `${r.w}${r.italic ? 'i' : ''}`))).toEqual(['lora', '400', '400i', '700']);

@@ -41,6 +41,23 @@ export function typewriterSteps(total: number, maxSteps = 120): number[] {
   return Array.from({ length: maxSteps }, (_, i) => Math.max(1, Math.round(((i + 1) / maxSteps) * total)));
 }
 
+/**
+ * WP25: cumulative cluster counts at the end of each word (a word = its clusters plus the whitespace after it),
+ * built on `clusters`, so a word-by-word reveal never splits a Bangla conjunct either.
+ */
+export function wordEnds(runs: Pick<TextRun, 'text'>[]): number[] {
+  const cs = runs.flatMap((r) => clusters(r.text));
+  const isWs = (c: string | undefined) => c !== undefined && /^\s+$/u.test(c);
+  const ends: number[] = [];
+  let seenWord = false;
+  for (let i = 0; i < cs.length; i++) {
+    if (!isWs(cs[i])) seenWord = true;
+    else if (seenWord && i + 1 < cs.length && !isWs(cs[i + 1])) { ends.push(i + 1); seenWord = false; }
+  }
+  if (cs.length) ends.push(cs.length);
+  return ends;
+}
+
 /** Largest pre-rendered step <= n (0 if none). */
 export function stepFor(steps: number[], n: number): number {
   let best = 0;

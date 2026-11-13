@@ -39,7 +39,22 @@ export async function gzip(blob: Blob): Promise<Blob> {
   return new Blob([await new Response(s).arrayBuffer()], { type: 'application/gzip' });
 }
 
-export async function gunzip(blob: Blob): Promise<Blob> {
-  const s = blob.stream().pipeThrough(new DecompressionStream('gzip'));
-  return new Blob([await new Response(s).arrayBuffer()]);
+/** Largest unpacked project file; stops gzip bombs from crashing the tab. */
+export const MAX_GUNZIP = 512 * 1024 * 1024;
+
+export async function gunzip(blob: Blob, max = MAX_GUNZIP): Promise<Blob> {
+  const rd = blob.stream().pipeThrough(new DecompressionStream('gzip')).getReader();
+  const parts: Uint8Array[] = [];
+  let n = 0;
+  for (;;) {
+    const { done, value } = await rd.read();
+    if (done) break;
+    n += value.length;
+    if (n > max) {
+      await rd.cancel().catch(() => {});
+      throw new Error('file too large when unpacked');
+    }
+    parts.push(value);
+  }
+  return new Blob(parts as BlobPart[]);
 }

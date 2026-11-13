@@ -1,0 +1,599 @@
+{
+ "id": "da6i-seq-coffee-lb",
+ "title": {
+  "en": "Coffee Club Three Frame Banner 728x90"
+ },
+ "category": "display-ad",
+ "size": {
+  "w": 728,
+  "h": 90,
+  "presetId": "ad-leaderboard"
+ },
+ "tags": [
+  "display ad",
+  "banner ad",
+  "web banner",
+  "ad banner",
+  "google ads banner",
+  "online ad",
+  "advertising",
+  "programmatic ad",
+  "728x90",
+  "leaderboard",
+  "header banner",
+  "topic:food",
+  "food",
+  "restaurant",
+  "cafe",
+  "bakery",
+  "style:modern",
+  "modern",
+  "trendy",
+  "contemporary",
+  "bold graphic",
+  "coffee",
+  "subscription",
+  "multi frame",
+  "sequence",
+  "terracotta",
+  "burnt orange",
+  "earthy",
+  "heavy gothic",
+  "english",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated banner",
+  "html5 banner"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dela-gothic-one",
+  "atkinson-hyperlegible"
+ ],
+ "pages": 3,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "da6i-seq-coffee-lb",
+  "name": "Coffee Club Three Frame Banner 728x90",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 728,
+   "h": 90,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ad-leaderboard"
+  },
+  "pages": [
+   {
+    "id": "da6i-seq-coffee-lb-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f6e2c4"
+    },
+    "objects": [
+     {
+      "id": "da6i-seq-coffee-lb-0",
+      "type": "text",
+      "name": "Hook",
+      "x": 140,
+      "y": 23.94,
+      "w": 564,
+      "h": 42.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Still tired by 10 am?"
+       }
+      ],
+      "font": "dela-gothic-one",
+      "size": 40.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.04,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#141210"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "words-rise",
+        "ms": 1200,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-coffee-lb-1",
+      "type": "shape",
+      "name": "Sparkle",
+      "shape": "path",
+      "x": 696.2,
+      "y": 6,
+      "w": 19.8,
+      "h": 19.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#141210"
+      },
+      "d": "M9.9 0Q10.9 8.9 19.8 9.9Q10.9 10.9 9.9 19.8Q8.9 10.9 0 9.9Q8.9 8.9 9.9 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 900
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-coffee-lb-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 12,
+      "y": 26.8,
+      "w": 73,
+      "h": 36.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kettle & Crane"
+       }
+      ],
+      "font": "atkinson-hyperlegible",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.06,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#141210"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 100
+       }
+      }
+     }
+    ],
+    "name": "Hook",
+    "durationMs": 3000
+   },
+   {
+    "id": "da6i-seq-coffee-lb-p2",
+    "name": "Benefit",
+    "bg": {
+     "t": "solid",
+     "c": "#a94c25"
+    },
+    "objects": [
+     {
+      "id": "da6i-seq-coffee-lb-3",
+      "type": "image",
+      "name": "Photo",
+      "asset": "coffee-10",
+      "x": 0,
+      "y": 0,
+      "w": 728,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 435,
+       "w": 1600,
+       "h": 198
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "zoom-out",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-coffee-lb-4",
+      "type": "shape",
+      "name": "Benefit plate",
+      "shape": "rect",
+      "x": 276.64,
+      "y": 0,
+      "w": 451.36,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff6eee0"
+      },
+      "anim": {
+       "enter": {
+        "type": "mask-up",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-coffee-lb-5",
+      "type": "text",
+      "name": "Benefit",
+      "x": 288.64,
+      "y": 33.51,
+      "w": 427.36,
+      "h": 22.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fresh beans every fortnight"
+       }
+      ],
+      "font": "dela-gothic-one",
+      "size": 22.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.04,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a94c25"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     }
+    ],
+    "durationMs": 3200,
+    "transition": {
+     "type": "push",
+     "ms": 500
+    }
+   },
+   {
+    "id": "da6i-seq-coffee-lb-p3",
+    "name": "Offer",
+    "bg": {
+     "t": "solid",
+     "c": "#a94c25"
+    },
+    "objects": [
+     {
+      "id": "da6i-seq-coffee-lb-6",
+      "type": "text",
+      "name": "Brand",
+      "x": 12,
+      "y": 26.8,
+      "w": 73,
+      "h": 36.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kettle & Crane"
+       }
+      ],
+      "font": "atkinson-hyperlegible",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.06,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fff6ee"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 100
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-coffee-lb-7",
+      "type": "text",
+      "name": "Kicker",
+      "x": 140,
+      "y": 12.55,
+      "w": 380,
+      "h": 18.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Be honest"
+       }
+      ],
+      "font": "atkinson-hyperlegible",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f7e6cc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 250
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-coffee-lb-8",
+      "type": "text",
+      "name": "Headline",
+      "x": 140,
+      "y": 30.75,
+      "w": 380,
+      "h": 21.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fresh beans every fortnight"
+       }
+      ],
+      "font": "dela-gothic-one",
+      "size": 21,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.04,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff6ee"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 650,
+        "delayMs": 400
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-coffee-lb-9",
+      "type": "text",
+      "name": "Price",
+      "x": 140,
+      "y": 52.59,
+      "w": 58,
+      "h": 24.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$14"
+       }
+      ],
+      "font": "dela-gothic-one",
+      "size": 23.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.04,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff6ee"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 1050
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-coffee-lb-b",
+      "type": "shape",
+      "name": "Button",
+      "shape": "rect",
+      "x": 537,
+      "y": 25,
+      "w": 179,
+      "h": 40,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6e2c4"
+      },
+      "radius": 20,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-coffee-lb-a",
+      "type": "text",
+      "name": "Button text",
+      "x": 551,
+      "y": 35.9,
+      "w": 151,
+      "h": 18.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Join the club →"
+       }
+      ],
+      "font": "atkinson-hyperlegible",
+      "size": 14,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.3,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b1a0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     }
+    ],
+    "durationMs": 4400,
+    "transition": {
+     "type": "zoom",
+     "ms": 500
+    }
+   }
+  ],
+  "assets": {
+   "coffee-10": {
+    "id": "coffee-10",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/coffee-10.webp",
+    "name": "coffee-10"
+   }
+  },
+  "meta": {
+   "templateId": "da6i-seq-coffee-lb",
+   "locale": "en",
+   "tags": [
+    "display ad",
+    "banner ad",
+    "web banner",
+    "ad banner",
+    "google ads banner",
+    "online ad",
+    "advertising",
+    "programmatic ad",
+    "728x90",
+    "leaderboard",
+    "header banner",
+    "topic:food",
+    "food",
+    "restaurant",
+    "cafe",
+    "bakery",
+    "style:modern",
+    "modern",
+    "trendy",
+    "contemporary",
+    "bold graphic",
+    "coffee",
+    "subscription",
+    "multi frame",
+    "sequence",
+    "terracotta",
+    "burnt orange",
+    "earthy",
+    "heavy gothic",
+    "english",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated banner",
+    "html5 banner"
+   ]
+  }
+ }
+}

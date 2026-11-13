@@ -14,6 +14,7 @@ import { Icon } from './Icon';
 import { Pop } from './ui';
 import { Modal } from './Dialogs';
 import { Logo } from './Logo';
+import { IMPORT_LABEL, homeDropProps, openImport } from '../import'; // WP23
 
 const POPULAR = ['fb-post', 'ig-portrait', 'story', 'yt-thumb', 'fb-cover', 'presentation', 'a4', 'a3', 'business-card', 'invitation-5x7', 'resume', 'logo'];
 const PAGE = 48;
@@ -200,7 +201,7 @@ export function Home() {
   const presets = ids.map((id) => PRESETS.find((p) => p.id === id)!).filter(Boolean);
 
   return (
-    <div class="sf-home" data-testid="home" role="region" aria-label={t('home.title')}>
+    <div class="sf-home" data-testid="home" role="region" aria-label={t('home.title')} {...homeDropProps}>
       <header class="sf-home__top">
         <a class="sf-logo" href={l === 'bn' ? '/bn/' : '/'} aria-label={t('app.home')}><Logo full size={30} /></a>
         <div class="sf-top__grow" />
@@ -230,6 +231,11 @@ export function Home() {
                 <span class="sf-size__glyph" aria-hidden="true"><Icon name="uploads" size={24} /></span>
                 <span class="sf-size__name">{t('home.openFile')}</span>
                 <span class="sf-size__dims">{t('home.openFileHint')}</span>
+              </button>
+              <button type="button" class="sf-size sf-size--alt" onClick={() => openImport()} data-testid="import-file-btn">
+                <span class="sf-size__glyph" aria-hidden="true"><Icon name="templates" size={24} /></span>
+                <span class="sf-size__name">{IMPORT_LABEL}</span>
+                <span class="sf-size__dims">PDF, SVG or .pptx</span>
               </button>
             </div>
             {custom && <CustomSize onClose={() => setCustom(false)} />}

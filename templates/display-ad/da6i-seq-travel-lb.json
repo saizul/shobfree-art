@@ -1,0 +1,601 @@
+{
+ "id": "da6i-seq-travel-lb",
+ "title": {
+  "en": "City Break Three Frame Banner 728x90"
+ },
+ "category": "display-ad",
+ "size": {
+  "w": 728,
+  "h": 90,
+  "presetId": "ad-leaderboard"
+ },
+ "tags": [
+  "display ad",
+  "banner ad",
+  "web banner",
+  "ad banner",
+  "google ads banner",
+  "online ad",
+  "advertising",
+  "programmatic ad",
+  "728x90",
+  "leaderboard",
+  "header banner",
+  "topic:travel",
+  "travel",
+  "trip",
+  "hotel",
+  "holiday",
+  "style:modern",
+  "modern",
+  "trendy",
+  "contemporary",
+  "bold graphic",
+  "travel ad",
+  "flights",
+  "multi frame",
+  "sequence",
+  "teal",
+  "dark teal",
+  "orange",
+  "refined",
+  "wide display",
+  "english",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated banner",
+  "html5 banner"
+ ],
+ "locale": "en",
+ "fonts": [
+  "unbounded",
+  "onest"
+ ],
+ "pages": 3,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "da6i-seq-travel-lb",
+  "name": "City Break Three Frame Banner 728x90",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 728,
+   "h": 90,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ad-leaderboard"
+  },
+  "pages": [
+   {
+    "id": "da6i-seq-travel-lb-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f2a65a"
+    },
+    "objects": [
+     {
+      "id": "da6i-seq-travel-lb-0",
+      "type": "text",
+      "name": "Hook",
+      "x": 140,
+      "y": 24.49,
+      "w": 564,
+      "h": 41.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dreaming of the sea?"
+       }
+      ],
+      "font": "unbounded",
+      "size": 38.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.06,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0e3b3f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "words-rise",
+        "ms": 1200,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-travel-lb-1",
+      "type": "shape",
+      "name": "Sparkle",
+      "shape": "path",
+      "x": 696.2,
+      "y": 6,
+      "w": 19.8,
+      "h": 19.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0e3b3f"
+      },
+      "d": "M9.9 0Q10.9 8.9 19.8 9.9Q10.9 10.9 9.9 19.8Q8.9 10.9 0 9.9Q8.9 8.9 9.9 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 900
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-travel-lb-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 12,
+      "y": 26.8,
+      "w": 73,
+      "h": 36.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Skylark Trips"
+       }
+      ],
+      "font": "onest",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.06,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0e3b3f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 100
+       }
+      }
+     }
+    ],
+    "name": "Hook",
+    "durationMs": 3000
+   },
+   {
+    "id": "da6i-seq-travel-lb-p2",
+    "name": "Benefit",
+    "bg": {
+     "t": "solid",
+     "c": "#0e3b3f"
+    },
+    "objects": [
+     {
+      "id": "da6i-seq-travel-lb-3",
+      "type": "image",
+      "name": "Photo",
+      "asset": "beach-13",
+      "x": 0,
+      "y": 0,
+      "w": 728,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 435,
+       "w": 1600,
+       "h": 198
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "zoom-out",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-travel-lb-4",
+      "type": "shape",
+      "name": "Benefit plate",
+      "shape": "rect",
+      "x": 276.64,
+      "y": 0,
+      "w": 451.36,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#eef6f4e0"
+      },
+      "anim": {
+       "enter": {
+        "type": "mask-up",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-travel-lb-5",
+      "type": "text",
+      "name": "Benefit",
+      "x": 288.64,
+      "y": 33.82,
+      "w": 427.36,
+      "h": 22.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Three nights by the sea"
+       }
+      ],
+      "font": "unbounded",
+      "size": 21.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.06,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0e3b3f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     }
+    ],
+    "durationMs": 3200,
+    "transition": {
+     "type": "push",
+     "ms": 500
+    }
+   },
+   {
+    "id": "da6i-seq-travel-lb-p3",
+    "name": "Offer",
+    "bg": {
+     "t": "solid",
+     "c": "#0e3b3f"
+    },
+    "objects": [
+     {
+      "id": "da6i-seq-travel-lb-6",
+      "type": "text",
+      "name": "Brand",
+      "x": 12,
+      "y": 26.8,
+      "w": 73,
+      "h": 36.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Skylark Trips"
+       }
+      ],
+      "font": "onest",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.06,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#eef6f4"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 100
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-travel-lb-7",
+      "type": "text",
+      "name": "Kicker",
+      "x": 140,
+      "y": 13.11,
+      "w": 400,
+      "h": 18.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Spring fares"
+       }
+      ],
+      "font": "onest",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.16,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f2a65a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 250
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-travel-lb-8",
+      "type": "text",
+      "name": "Headline",
+      "x": 140,
+      "y": 31.31,
+      "w": 400,
+      "h": 21.31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Three nights by the sea"
+       }
+      ],
+      "font": "unbounded",
+      "size": 20.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.06,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#eef6f4"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 650,
+        "delayMs": 400
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-travel-lb-9",
+      "type": "text",
+      "name": "Price",
+      "x": 140,
+      "y": 52.62,
+      "w": 159,
+      "h": 24.27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From $299"
+       }
+      ],
+      "font": "unbounded",
+      "size": 22.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.06,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#eef6f4"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 1050
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-travel-lb-b",
+      "type": "shape",
+      "name": "Button",
+      "shape": "rect",
+      "x": 613,
+      "y": 25,
+      "w": 103,
+      "h": 40,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f2a65a"
+      },
+      "radius": 20,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-seq-travel-lb-a",
+      "type": "text",
+      "name": "Button text",
+      "x": 619,
+      "y": 35.9,
+      "w": 91,
+      "h": 18.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Find a trip"
+       }
+      ],
+      "font": "onest",
+      "size": 14,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.3,
+      "letterSp": 0.04,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0e3b3f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     }
+    ],
+    "durationMs": 4400,
+    "transition": {
+     "type": "zoom",
+     "ms": 500
+    }
+   }
+  ],
+  "assets": {
+   "beach-13": {
+    "id": "beach-13",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/beach-13.webp",
+    "name": "beach-13"
+   }
+  },
+  "meta": {
+   "templateId": "da6i-seq-travel-lb",
+   "locale": "en",
+   "tags": [
+    "display ad",
+    "banner ad",
+    "web banner",
+    "ad banner",
+    "google ads banner",
+    "online ad",
+    "advertising",
+    "programmatic ad",
+    "728x90",
+    "leaderboard",
+    "header banner",
+    "topic:travel",
+    "travel",
+    "trip",
+    "hotel",
+    "holiday",
+    "style:modern",
+    "modern",
+    "trendy",
+    "contemporary",
+    "bold graphic",
+    "travel ad",
+    "flights",
+    "multi frame",
+    "sequence",
+    "teal",
+    "dark teal",
+    "orange",
+    "refined",
+    "wide display",
+    "english",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated banner",
+    "html5 banner"
+   ]
+  }
+ }
+}

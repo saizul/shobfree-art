@@ -1,0 +1,40 @@
+---
+/** WP23: home entry "Import PDF, SVG or PowerPoint" (no JS; the editor opens its import dialog for ?import=…). */
+import { IMPORT_PAGES } from '../data/import-pages';
+const tone: Record<string, string> = { pdf: '#d93025', svg: '#0f9d58', pptx: '#c4511c' };
+---
+<section class="xsec imp" aria-labelledby="imp-h">
+  <div class="wrap">
+    <div class="imp__box">
+      <div class="imp__text">
+        <p class="xkicker">Bring your own file</p>
+        <h2 id="imp-h">Import PDF, SVG or PowerPoint</h2>
+        <p>Open a PDF, an SVG or a .pptx deck as a design you can edit — text, shapes, colours and pictures. The file is read by your browser and never uploaded.</p>
+        <a class="btn btn-primary btn-lg" href="/editor/?import=1" data-cta="import">Open a file</a>
+      </div>
+      <ul class="imp__list">
+        {IMPORT_PAGES.map((p) => (
+          <li>
+            <a href={`/${p.slug}/`}>
+              <span class="imp__badge" style={`background:${tone[p.kind]}`} aria-hidden="true">{p.kind.toUpperCase()}</span>
+              <span><strong>{p.label}</strong><small>{p.h1}</small></span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+  .imp__box { display: grid; gap: 24px; align-items: center; padding: 28px; border-radius: 20px; background: linear-gradient(135deg, #eef4ff, #ecfdf5); border: 1px solid #dbe4f3; }
+  @media (min-width: 900px) { .imp__box { grid-template-columns: 1.2fr 1fr; padding: 36px 40px; } }
+  .imp__text h2 { margin: 4px 0 10px; }
+  .imp__text p { margin: 0 0 18px; color: #374151; max-width: 560px; }
+  .imp__list { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+  .imp__list a { display: flex; align-items: center; gap: 14px; padding: 12px 14px; border-radius: 12px; background: #fff; border: 1px solid #e5e7eb; color: inherit; text-decoration: none; }
+  .imp__list a:hover { border-color: #0a57d6; }
+  .imp__list strong { display: block; }
+  .imp__list small { color: #6b7280; font-size: 14px; }
+  .imp__badge { flex: none; display: grid; place-items: center; width: 44px; height: 52px; border-radius: 8px; color: #fff; font-weight: 700; font-size: 12px; }
+</style>

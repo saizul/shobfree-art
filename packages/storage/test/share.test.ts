@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { clone, uid, validateDoc, walk, type DesignDoc, type Obj } from '@art/schema';
 import sample from '@art/schema/samples/sample-doc.json';
-import { decodeShare, encodeShare, fromBase64Url, parseShareHash, shareHash, toBase64Url } from '../src/share';
+import { decodeShare, deflate, encodeShare, fromBase64Url, inflate, parseShareHash, shareHash, toBase64Url } from '../src/share';
+import { gunzip } from '../src/blob';
 
 /** 10-page design built from the schema sample (fresh ids on every page/object). */
 function tenPages(): DesignDoc {
@@ -69,5 +70,21 @@ describe('share link codec', () => {
     expect(parseShareHash('')).toBeNull();
     await expect(decodeShare('1notdeflate')).rejects.toThrow('invalid share link');
     await expect(decodeShare('2abc')).rejects.toThrow('invalid share link');
+  });
+});
+
+describe('decompression limits (security)', () => {
+  it('a share link that inflates past the limit is rejected, not allocated', async () => {
+    const big = new Uint8Array(30 * 1024 * 1024).fill(32); // 30 MB of spaces deflates to ~30 KB
+    const packed = await deflate(big);
+    expect(packed.length).toBeLessThan(100_000);
+    await expect(inflate(packed)).rejects.toThrow(/too large/);
+    await expect(decodeShare('1' + toBase64Url(packed))).rejects.toThrow('invalid share link');
+    expect((await inflate(packed, 40 * 1024 * 1024)).length).toBe(big.length);
+  });
+  it('gunzip stops at its limit', async () => {
+    const gz = new Blob([await new Response(new Blob([new Uint8Array(2_000_000)]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer()]);
+    await expect(gunzip(gz, 1_000_000)).rejects.toThrow(/too large/);
+    expect((await gunzip(gz)).size).toBe(2_000_000);
   });
 });

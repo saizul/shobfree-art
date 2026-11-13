@@ -203,6 +203,28 @@ describe.skipIf(!haveAssets)('HarfBuzz text (real fonts)', () => {
     expect(svg).not.toMatch(/\/Users\//);
   });
 
+  it('untrusted stroke cap/join and links cannot inject markup or script links (security)', async () => {
+    const evil = JSON.parse(JSON.stringify(sample)) as DesignDoc;
+    const objs = evil.pages[0]!.objects as any[];
+    objs.push({ id: 'lineevil0001', type: 'shape', shape: 'line', x: 10, y: 10, w: 200, h: 0, rot: 0, opacity: 1, fill: { t: 'none' },
+      stroke: { c: '#000000', w: 4, cap: 'round"/><script>alert(1)</script><x a="', join: 'bevel" onload="alert(1)' } });
+    objs.push({ id: 'linkevil0001', type: 'shape', shape: 'rect', x: 10, y: 10, w: 50, h: 50, rot: 0, opacity: 1, fill: { t: 'solid', c: '#ff0000' }, link: 'javascript:alert(1)' });
+    objs.push({ id: 'linkgood0001', type: 'shape', shape: 'rect', x: 80, y: 10, w: 50, h: 50, rot: 0, opacity: 1, fill: { t: 'solid', c: '#00ff00' }, link: 'https://art.shobfree.com/' });
+    const svg = await (await exportDoc(evil, { format: 'svg', scale: 1, pages: [] }, nodeDeps())).text();
+    expect(svg).not.toContain('<script');
+    expect(svg).not.toContain('onload');
+    const { PDFDocument, PDFName } = await import('pdf-lib');
+    const d = await PDFDocument.load(await (await exportDoc(evil, { format: 'pdf', scale: 1, pages: [] }, nodeDeps())).arrayBuffer());
+    const annots = (d.getPage(0).node.lookup(PDFName.of('Annots')) as any)?.asArray() ?? [];
+    const uri = (r: any): string => {
+      const u: any = (d.context.lookup(r) as any).lookup(PDFName.of('A')).lookup(PDFName.of('URI'));
+      return u.decodeText ? u.decodeText() : String(u);
+    };
+    const uris: string[] = annots.map(uri);
+    expect(uris.some((u: string) => u.includes('https://art.shobfree.com/'))).toBe(true);
+    expect(uris.some((u: string) => /javascript/i.test(u))).toBe(false);
+  });
+
   it('exports PDF and print PDF with correct page boxes', async () => {
     const { PDFDocument, PDFName } = await import('pdf-lib');
     const pdf = await exportDoc(sample, { format: 'pdf', scale: 1, pages: [] }, nodeDeps());

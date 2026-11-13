@@ -46,6 +46,25 @@
 .sfm-demo--neon { animation-name: d-neon; animation-timing-function: steps(1); } @keyframes d-neon { 0%, 20%, 45%, 100% { opacity: 1; } 10%, 35% { opacity: .2; } }
 .sfm-demo--breathe, .sfm-demo--pulse { animation-name: d-pulse; } @keyframes d-pulse { 50% { transform: scale(1.18); } }
 .sfm-demo--wobble { animation-name: d-wobble; } @keyframes d-wobble { 25% { transform: rotate(-10deg); } 50% { transform: rotate(8deg); } 75% { transform: rotate(-4deg); } }
+/* WP25 presets */
+.sfm-demo--blur-in, .sfm-demo--float-in { animation-name: d-blur; } @keyframes d-blur { 0% { filter: blur(4px); opacity: 0; } 50%, 100% { filter: none; opacity: 1; } }
+.sfm-demo--scale-down { animation-name: d-shrink; } @keyframes d-shrink { 0% { transform: scale(1.7); opacity: 0; } 50%, 100% { transform: none; opacity: 1; } }
+.sfm-demo--zoom-out, .sfm-demo--elastic { animation-name: d-pop; }
+.sfm-demo--flip { animation-name: d-flip; } @keyframes d-flip { 0% { transform: scaleX(0); } 50%, 100% { transform: none; } }
+.sfm-demo--flip-up { animation-name: d-flipy; } @keyframes d-flipy { 0% { transform: scaleY(0); } 50%, 100% { transform: none; } }
+.sfm-demo--drop-bounce { animation-name: d-bounce; }
+.sfm-demo--spin-in { animation-name: d-spinin; } @keyframes d-spinin { 0% { transform: rotate(-360deg) scale(.2); opacity: 0; } 55%, 100% { transform: none; opacity: 1; } }
+.sfm-demo--swing-in, .sfm-demo--swing { animation-name: d-swing; } @keyframes d-swing { 25% { transform: rotate(12deg); } 75% { transform: rotate(-12deg); } }
+.sfm-demo--skid { animation-name: d-skid; } @keyframes d-skid { 0% { transform: translateX(-8px) skewX(20deg); opacity: 0; } 50%, 100% { transform: none; opacity: 1; } }
+.sfm-demo--mask-up { animation-name: d-maskup; } @keyframes d-maskup { 0% { clip-path: inset(100% 0 0 0); } 60%, 100% { clip-path: inset(0); } }
+.sfm-demo--mask-down { animation-name: d-maskdown; } @keyframes d-maskdown { 0% { clip-path: inset(0 0 100% 0); } 60%, 100% { clip-path: inset(0); } }
+.sfm-demo--iris { animation-name: d-iris; } @keyframes d-iris { 0% { clip-path: inset(50%); } 60%, 100% { clip-path: inset(0); } }
+.sfm-demo--words, .sfm-demo--words-rise { animation-name: d-wipe; animation-timing-function: steps(3); }
+.sfm-demo--glitch, .sfm-demo--flash { animation-name: d-neon; animation-timing-function: steps(1); }
+.sfm-demo--float { animation-name: d-float; } @keyframes d-float { 50% { transform: translateY(-4px); } }
+.sfm-demo--heartbeat, .sfm-demo--tada { animation-name: d-pulse; }
+.sfm-demo--jelly { animation-name: d-jelly; } @keyframes d-jelly { 30% { transform: scale(1.2, .8); } 60% { transform: scale(.9, 1.1); } }
+.sfm-demo--shimmer { background-image: linear-gradient(110deg, transparent 30%, rgba(255,255,255,.7) 50%, transparent 70%), linear-gradient(135deg, #0a57d6, #14b8a6); background-size: 300% 100%, 100% 100%; animation-name: d-shine; } @keyframes d-shine { 0% { background-position: 100% 0, 0 0; } 100% { background-position: 0 0, 0 0; } }
 @media (prefers-reduced-motion: reduce) { .sfm-demo { animation: none; } }
 
 /* form bits */

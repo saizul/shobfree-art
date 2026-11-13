@@ -25,6 +25,7 @@ import { Workspace } from './components/Workspace';
 import { MobilePages, PageStrip } from './components/PageStrip';
 import { DownloadDialog, ShortcutsDialog, Toasts } from './components/Dialogs';
 import { MediaHost } from './media'; // WP17 hook
+import { ImportHost } from './import'; // WP23 hook
 
 export interface EditorAppProps {
   /** Ignored: the editor UI is English-only (kept so old mount files still type-check). */
@@ -127,6 +128,7 @@ export function EditorApp(_props: EditorAppProps) {
       {dialog.value === 'versions' && doc.value && <VersionsDialog />}
       {home && <Home />}
       <MediaHost />
+      <ImportHost />
       <Toasts />
     </div>
   );

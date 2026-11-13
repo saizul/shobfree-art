@@ -1,0 +1,714 @@
+{
+ "id": "st6b-spec-plant",
+ "title": {
+  "en": "Plant Care Card Story"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "story",
+  "instagram story",
+  "facebook story",
+  "whatsapp status",
+  "story template",
+  "vertical",
+  "vertical story",
+  "9:16",
+  "1080x1920",
+  "social media",
+  "topic:nature",
+  "style:professional",
+  "professional",
+  "corporate",
+  "clean",
+  "business",
+  "plant care",
+  "care card",
+  "houseplant",
+  "specs",
+  "guide",
+  "mint",
+  "green",
+  "mint green",
+  "fresh",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "space-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st6b-spec-plant",
+  "name": "Plant Care Card Story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st6b-spec-plant-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#e6f5ef"
+    },
+    "objects": [
+     {
+      "id": "st6b-spec-plant-0",
+      "type": "shape",
+      "name": "Glow disc",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 134.4,
+      "w": 950.4,
+      "h": 950.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.5,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#8fc4b3"
+        },
+        {
+         "o": 1,
+         "c": "#e6f5ef"
+        }
+       ]
+      }
+     },
+     {
+      "id": "st6b-spec-plant-1",
+      "type": "image",
+      "name": "Product photo",
+      "asset": "plants-09",
+      "x": 129.6,
+      "y": 199.2,
+      "w": 820.8,
+      "h": 820.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 95,
+       "y": 0,
+       "w": 1411,
+       "h": 1411
+      },
+      "mask": {
+       "frame": "circle"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "st6b-spec-plant-3",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 414.82,
+      "y": 987.6,
+      "w": 250.35,
+      "h": 73.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0c7a5a"
+      },
+      "radius": 36.519000000000005
+     },
+     {
+      "id": "st6b-spec-plant-2",
+      "type": "text",
+      "name": "Button text",
+      "x": 441.5,
+      "y": 1003.04,
+      "w": 197,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Care card"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-plant-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 1106.4,
+      "w": 907.2,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Monstera"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 86.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f2d24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-plant-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 129.6,
+      "y": 1214.4,
+      "w": 820.8,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The easy-going split leaf"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3c5c50"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-plant-6",
+      "type": "shape",
+      "name": "Spec 1 tile",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 1320.3,
+      "w": 437.4,
+      "h": 124.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 21.6,
+      "stroke": {
+       "c": "#cbe9dd",
+       "w": 2.16
+      }
+     },
+     {
+      "id": "st6b-spec-plant-7",
+      "type": "icon",
+      "name": "Spec 1 icon",
+      "icon": "lucide:sun",
+      "x": 114.48,
+      "y": 1356.48,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0c7a5a"
+      }
+     },
+     {
+      "id": "st6b-spec-plant-8",
+      "type": "text",
+      "name": "Spec 1 label",
+      "x": 189,
+      "y": 1339.74,
+      "w": 318.6,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Light"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3c5c50"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-plant-9",
+      "type": "text",
+      "name": "Spec 1 value",
+      "x": 189,
+      "y": 1378.62,
+      "w": 318.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bright, indirect"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f2d24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-plant-a",
+      "type": "shape",
+      "name": "Spec 2 tile",
+      "shape": "rect",
+      "x": 556.2,
+      "y": 1320.3,
+      "w": 437.4,
+      "h": 124.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 21.6,
+      "stroke": {
+       "c": "#cbe9dd",
+       "w": 2.16
+      }
+     },
+     {
+      "id": "st6b-spec-plant-b",
+      "type": "icon",
+      "name": "Spec 2 icon",
+      "icon": "lucide:droplet",
+      "x": 584.28,
+      "y": 1356.48,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0c7a5a"
+      }
+     },
+     {
+      "id": "st6b-spec-plant-c",
+      "type": "text",
+      "name": "Spec 2 label",
+      "x": 658.8,
+      "y": 1339.74,
+      "w": 318.6,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Water"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3c5c50"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-plant-d",
+      "type": "text",
+      "name": "Spec 2 value",
+      "x": 658.8,
+      "y": 1378.62,
+      "w": 318.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Every 7–10 days"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f2d24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-plant-e",
+      "type": "shape",
+      "name": "Spec 3 tile",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 1466.1,
+      "w": 437.4,
+      "h": 124.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 21.6,
+      "stroke": {
+       "c": "#cbe9dd",
+       "w": 2.16
+      }
+     },
+     {
+      "id": "st6b-spec-plant-f",
+      "type": "icon",
+      "name": "Spec 3 icon",
+      "icon": "lucide:thermometer",
+      "x": 114.48,
+      "y": 1502.28,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0c7a5a"
+      }
+     },
+     {
+      "id": "st6b-spec-plant-g",
+      "type": "text",
+      "name": "Spec 3 label",
+      "x": 189,
+      "y": 1485.54,
+      "w": 318.6,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Warmth"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3c5c50"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-plant-h",
+      "type": "text",
+      "name": "Spec 3 value",
+      "x": 189,
+      "y": 1524.42,
+      "w": 318.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "18–27 °C"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f2d24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-plant-i",
+      "type": "shape",
+      "name": "Spec 4 tile",
+      "shape": "rect",
+      "x": 556.2,
+      "y": 1466.1,
+      "w": 437.4,
+      "h": 124.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 21.6,
+      "stroke": {
+       "c": "#cbe9dd",
+       "w": 2.16
+      }
+     },
+     {
+      "id": "st6b-spec-plant-j",
+      "type": "icon",
+      "name": "Spec 4 icon",
+      "icon": "lucide:wind",
+      "x": 584.28,
+      "y": 1502.28,
+      "w": 51.84,
+      "h": 51.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0c7a5a"
+      }
+     },
+     {
+      "id": "st6b-spec-plant-k",
+      "type": "text",
+      "name": "Spec 4 label",
+      "x": 658.8,
+      "y": 1485.54,
+      "w": 318.6,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Humidity"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3c5c50"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-plant-l",
+      "type": "text",
+      "name": "Spec 4 value",
+      "x": 658.8,
+      "y": 1524.42,
+      "w": 318.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Medium"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f2d24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-plant-m",
+      "type": "text",
+      "name": "Price",
+      "x": 86.4,
+      "y": 1661.58,
+      "w": 453.6,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From $24"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f2d24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st6b-spec-plant-o",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 703.04,
+      "y": 1655.1,
+      "w": 290.56,
+      "h": 84.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f2d24"
+      },
+      "radius": 42.120000000000005
+     },
+     {
+      "id": "st6b-spec-plant-n",
+      "type": "text",
+      "name": "Button text",
+      "x": 733.82,
+      "y": 1672.92,
+      "w": 229,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Adopt one"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e6f5ef"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "plants-09": {
+    "id": "plants-09",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1411,
+    "url": "/templates/assets/plants-09.webp",
+    "name": "plants-09"
+   }
+  },
+  "meta": {
+   "templateId": "st6b-spec-plant",
+   "locale": "en",
+   "tags": [
+    "story",
+    "instagram story",
+    "facebook story",
+    "whatsapp status",
+    "story template",
+    "vertical",
+    "vertical story",
+    "9:16",
+    "1080x1920",
+    "social media",
+    "topic:nature",
+    "style:professional",
+    "professional",
+    "corporate",
+    "clean",
+    "business",
+    "plant care",
+    "care card",
+    "houseplant",
+    "specs",
+    "guide",
+    "mint",
+    "green",
+    "mint green",
+    "fresh",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

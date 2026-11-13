@@ -28,6 +28,8 @@ export interface VideoExportOptions {
   loop?: boolean;
   /** gif colours per frame (2..256, default 256). */
   colors?: number;
+  /** gif only: keep transparent pixels (1-bit alpha) instead of painting frames on white. */
+  transparent?: boolean;
   onProgress?: (p: number, stage: 'frames' | 'finishing') => void;
   signal?: AbortSignal;
 }
@@ -80,15 +82,15 @@ export async function exportVideo(o: VideoExportOptions): Promise<VideoResult> {
   ctx.imageSmoothingQuality = 'high';
   const draw = async (i: number) => {
     const src = await o.frame(Math.min(o.durationMs, (i * 1000) / fps));
-    ctx.fillStyle = '#ffffff';
-    ctx.fillRect(0, 0, w, h);
+    if (o.format === 'gif' && o.transparent) ctx.clearRect(0, 0, w, h);
+    else { ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, w, h); }
     ctx.drawImage(src, 0, 0, w, h);
   };
   const check = () => { if (o.signal?.aborted) throw abortErr(); };
 
   if (o.format === 'gif') {
     const { gifWriter } = await import('./gif');
-    const g = gifWriter(w, h, { loop: o.loop, colors: o.colors });
+    const g = gifWriter(w, h, { loop: o.loop, colors: o.colors, transparent: o.transparent });
     for (let i = 0; i < n; i++) {
       check();
       await draw(i);

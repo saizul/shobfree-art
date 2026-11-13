@@ -1,0 +1,875 @@
+{
+ "id": "fl6f-estate-loft-apartment",
+ "title": {
+  "en": "City Loft Apartment Listing Flyer"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "flyer",
+  "leaflet",
+  "handout",
+  "printable flyer",
+  "promo flyer",
+  "event flyer",
+  "a4",
+  "a4 size",
+  "topic:real-estate",
+  "topic:business",
+  "real estate",
+  "property",
+  "home for sale",
+  "open house",
+  "business",
+  "company",
+  "small business",
+  "services",
+  "style:premium",
+  "premium",
+  "luxury",
+  "high end",
+  "refined",
+  "apartment for rent",
+  "loft",
+  "city living",
+  "graphite",
+  "charcoal",
+  "aqua",
+  "professional",
+  "tech grotesk",
+  "print ready",
+  "editable",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-mono",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl6f-estate-loft-apartment",
+  "name": "City Loft Apartment Listing Flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "fl6f-estate-loft-apartment-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1e2530"
+    },
+    "objects": [
+     {
+      "id": "fl6f-estate-loft-apartment-0",
+      "type": "image",
+      "name": "Property photo",
+      "asset": "interior-10",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 1754,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 27,
+       "w": 1280,
+       "h": 905
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "mask": {
+       "d": "M0 0H1V0.901L0 1Z"
+      }
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-1",
+      "type": "shape",
+      "name": "Accent edge",
+      "shape": "path",
+      "x": 0,
+      "y": 1580.4,
+      "w": 2480,
+      "h": 208.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4fd1c5"
+      },
+      "d": "M0 173.6L2480 0V34.7L0 208.3Z"
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-2",
+      "type": "shape",
+      "name": "Top shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 396.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#000000c7"
+        },
+        {
+         "o": 0.55,
+         "c": "#00000095"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      }
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-4",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 148.8,
+      "y": 119.04,
+      "w": 98.95,
+      "h": 98.95,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#ffffff",
+       "w": 5.456
+      }
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-5",
+      "type": "text",
+      "name": "Brand initial",
+      "x": 148.8,
+      "y": 143.27,
+      "w": 98.95,
+      "h": 50.49,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "M"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 49.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 277.51,
+      "y": 134.65,
+      "w": 404,
+      "h": 67.73,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Metro Lofts"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 52.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.1,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-7",
+      "type": "shape",
+      "name": "Price tag",
+      "shape": "rect",
+      "x": 1808.4,
+      "y": 1310.26,
+      "w": 522.8,
+      "h": 195.74,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4fd1c5"
+      },
+      "radius": 14.879999999999999
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-6",
+      "type": "text",
+      "name": "Price",
+      "x": 1882.8,
+      "y": 1349.94,
+      "w": 374,
+      "h": 116.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$2,450"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 114.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#15120f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-8",
+      "type": "text",
+      "name": "Price label",
+      "x": 1808.4,
+      "y": 1211.06,
+      "w": 522.8,
+      "h": 61.23,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Per month"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 47.1,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.3,
+      "letterSp": 0.1,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "bgBox": {
+       "c": "#00000099",
+       "pad": 14.879999999999999,
+       "radius": 7.4399999999999995
+      }
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-c",
+      "type": "text",
+      "name": "Kicker",
+      "x": 148.8,
+      "y": 1853.2,
+      "w": 2182.4,
+      "h": 83.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "To let  ·  Available now"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 64.5,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.1,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4fd1c5"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-d",
+      "type": "text",
+      "name": "Headline",
+      "x": 148.8,
+      "y": 1991.61,
+      "w": 2182.4,
+      "h": 171.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Loft 5, The Old Print Works"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 167.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f4f8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-e",
+      "type": "text",
+      "name": "Subheading",
+      "x": 148.8,
+      "y": 2222.29,
+      "w": 2182.4,
+      "h": 87.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Double-height living room, exposed brick and a west-facing terrace over the canal."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 58.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#adb7c6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-f",
+      "type": "shape",
+      "name": "Fact 1 tile",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2394.06,
+      "w": 133.92,
+      "h": 133.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4fd1c524"
+      },
+      "radius": 24.8
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-g",
+      "type": "icon",
+      "name": "Fact 1 icon",
+      "icon": "lucide:bed-double",
+      "x": 178.26,
+      "y": 2423.52,
+      "w": 75,
+      "h": 75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4fd1c5"
+      }
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-h",
+      "type": "text",
+      "name": "Fact 1",
+      "x": 317.44,
+      "y": 2421.95,
+      "w": 352.16,
+      "h": 78.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2 bedrooms"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 52.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f4f8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-i",
+      "type": "shape",
+      "name": "Fact 2 tile",
+      "shape": "rect",
+      "x": 694.4,
+      "y": 2394.06,
+      "w": 133.92,
+      "h": 133.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4fd1c524"
+      },
+      "radius": 24.8
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-j",
+      "type": "icon",
+      "name": "Fact 2 icon",
+      "icon": "lucide:bath",
+      "x": 723.86,
+      "y": 2423.52,
+      "w": 75,
+      "h": 75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4fd1c5"
+      }
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-k",
+      "type": "text",
+      "name": "Fact 2",
+      "x": 863.04,
+      "y": 2421.95,
+      "w": 352.16,
+      "h": 78.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 bathroom"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 52.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f4f8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-l",
+      "type": "shape",
+      "name": "Fact 3 tile",
+      "shape": "rect",
+      "x": 1240,
+      "y": 2394.06,
+      "w": 133.92,
+      "h": 133.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4fd1c524"
+      },
+      "radius": 24.8
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-m",
+      "type": "icon",
+      "name": "Fact 3 icon",
+      "icon": "lucide:ruler",
+      "x": 1269.46,
+      "y": 2423.52,
+      "w": 75,
+      "h": 75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4fd1c5"
+      }
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-n",
+      "type": "text",
+      "name": "Fact 3",
+      "x": 1408.64,
+      "y": 2421.95,
+      "w": 352.16,
+      "h": 78.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1,100 sq ft"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 52.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f4f8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-o",
+      "type": "shape",
+      "name": "Fact 4 tile",
+      "shape": "rect",
+      "x": 1785.6,
+      "y": 2394.06,
+      "w": 133.92,
+      "h": 133.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4fd1c524"
+      },
+      "radius": 24.8
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-p",
+      "type": "icon",
+      "name": "Fact 4 icon",
+      "icon": "lucide:sun",
+      "x": 1815.06,
+      "y": 2423.52,
+      "w": 75,
+      "h": 75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4fd1c5"
+      }
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-q",
+      "type": "text",
+      "name": "Fact 4",
+      "x": 1954.24,
+      "y": 2421.95,
+      "w": 352.16,
+      "h": 78.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Terrace"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 52.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f4f8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-r",
+      "type": "shape",
+      "name": "Agent rule",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 2962.4,
+      "w": 2182.4,
+      "h": 3.97,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f4f847"
+      }
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-s",
+      "type": "image",
+      "name": "Agent photo",
+      "asset": "interior-07",
+      "x": 148.8,
+      "y": 3036.8,
+      "w": 272.8,
+      "h": 272.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 267,
+       "y": 0,
+       "w": 1067,
+       "h": 1067
+      },
+      "mask": {
+       "frame": "circle"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-t",
+      "type": "text",
+      "name": "Agent name",
+      "x": 496,
+      "y": 3036.8,
+      "w": 1438.4,
+      "h": 104.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ravi Shah"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 69.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f4f8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-u",
+      "type": "text",
+      "name": "Agent role",
+      "x": 496,
+      "y": 3150.82,
+      "w": 1438.4,
+      "h": 64.48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lettings manager"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 49.6,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.1,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#adb7c6"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-v",
+      "type": "text",
+      "name": "Agent contact",
+      "x": 496,
+      "y": 3240.1,
+      "w": 1438.4,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0137   ·   metrolofts.example"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 54.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4fd1c5"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-w",
+      "type": "shape",
+      "name": "QR code placeholder background",
+      "shape": "rect",
+      "x": 2033.6,
+      "y": 3021.92,
+      "w": 297.6,
+      "h": 297.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 14.880000000000003
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-x",
+      "type": "shape",
+      "name": "QR code placeholder",
+      "shape": "path",
+      "x": 2033.6,
+      "y": 3021.92,
+      "w": 297.6,
+      "h": 297.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "d": "M23.8 23.8L93.8 23.8L93.8 93.8L23.8 93.8ZM33.8 33.8L33.8 83.8L83.8 83.8L83.8 33.8ZM43.8 43.8L73.8 43.8L73.8 73.8L43.8 73.8ZM203.8 23.8L273.8 23.8L273.8 93.8L203.8 93.8ZM213.8 33.8L213.8 83.8L263.8 83.8L263.8 33.8ZM223.8 43.8L253.8 43.8L253.8 73.8L223.8 73.8ZM23.8 203.8L93.8 203.8L93.8 273.8L23.8 273.8ZM33.8 213.8L33.8 263.8L83.8 263.8L83.8 213.8ZM43.8 223.8L73.8 223.8L73.8 253.8L43.8 253.8ZM133.8 23.8L143.8 23.8L143.8 33.8L133.8 33.8ZM143.8 23.8L153.8 23.8L153.8 33.8L143.8 33.8ZM163.8 23.8L173.8 23.8L173.8 33.8L163.8 33.8ZM113.8 33.8L123.8 33.8L123.8 43.8L113.8 43.8ZM143.8 33.8L153.8 33.8L153.8 43.8L143.8 43.8ZM113.8 43.8L123.8 43.8L123.8 53.8L113.8 53.8ZM143.8 43.8L153.8 43.8L153.8 53.8L143.8 53.8ZM123.8 53.8L133.8 53.8L133.8 63.8L123.8 63.8ZM133.8 53.8L143.8 53.8L143.8 63.8L133.8 63.8ZM183.8 53.8L193.8 53.8L193.8 63.8L183.8 63.8ZM103.8 63.8L113.8 63.8L113.8 73.8L103.8 73.8ZM113.8 63.8L123.8 63.8L123.8 73.8L113.8 73.8ZM133.8 63.8L143.8 63.8L143.8 73.8L133.8 73.8ZM173.8 63.8L183.8 63.8L183.8 73.8L173.8 73.8ZM113.8 73.8L123.8 73.8L123.8 83.8L113.8 83.8ZM123.8 73.8L133.8 73.8L133.8 83.8L123.8 83.8ZM173.8 73.8L183.8 73.8L183.8 83.8L173.8 83.8ZM103.8 83.8L113.8 83.8L113.8 93.8L103.8 93.8ZM113.8 83.8L123.8 83.8L123.8 93.8L113.8 93.8ZM103.8 93.8L113.8 93.8L113.8 103.8L103.8 103.8ZM123.8 93.8L133.8 93.8L133.8 103.8L123.8 103.8ZM133.8 93.8L143.8 93.8L143.8 103.8L133.8 103.8ZM153.8 93.8L163.8 93.8L163.8 103.8L153.8 103.8ZM23.8 103.8L33.8 103.8L33.8 113.8L23.8 113.8ZM33.8 103.8L43.8 103.8L43.8 113.8L33.8 113.8ZM53.8 103.8L63.8 103.8L63.8 113.8L53.8 113.8ZM133.8 103.8L143.8 103.8L143.8 113.8L133.8 113.8ZM153.8 103.8L163.8 103.8L163.8 113.8L153.8 113.8ZM193.8 103.8L203.8 103.8L203.8 113.8L193.8 113.8ZM223.8 103.8L233.8 103.8L233.8 113.8L223.8 113.8ZM233.8 103.8L243.8 103.8L243.8 113.8L233.8 113.8ZM43.8 113.8L53.8 113.8L53.8 123.8L43.8 123.8ZM63.8 113.8L73.8 113.8L73.8 123.8L63.8 123.8ZM73.8 113.8L83.8 113.8L83.8 123.8L73.8 123.8ZM93.8 113.8L103.8 113.8L103.8 123.8L93.8 123.8ZM123.8 113.8L133.8 113.8L133.8 123.8L123.8 123.8ZM133.8 113.8L143.8 113.8L143.8 123.8L133.8 123.8ZM143.8 113.8L153.8 113.8L153.8 123.8L143.8 123.8ZM203.8 113.8L213.8 113.8L213.8 123.8L203.8 123.8ZM233.8 113.8L243.8 113.8L243.8 123.8L233.8 123.8ZM243.8 113.8L253.8 113.8L253.8 123.8L243.8 123.8ZM253.8 113.8L263.8 113.8L263.8 123.8L253.8 123.8ZM263.8 113.8L273.8 113.8L273.8 123.8L263.8 123.8ZM23.8 123.8L33.8 123.8L33.8 133.8L23.8 133.8ZM43.8 123.8L53.8 123.8L53.8 133.8L43.8 133.8ZM93.8 123.8L103.8 123.8L103.8 133.8L93.8 133.8ZM123.8 123.8L133.8 123.8L133.8 133.8L123.8 133.8ZM133.8 123.8L143.8 123.8L143.8 133.8L133.8 133.8ZM183.8 123.8L193.8 123.8L193.8 133.8L183.8 133.8ZM193.8 123.8L203.8 123.8L203.8 133.8L193.8 133.8ZM213.8 123.8L223.8 123.8L223.8 133.8L213.8 133.8ZM223.8 123.8L233.8 123.8L233.8 133.8L223.8 133.8ZM233.8 123.8L243.8 123.8L243.8 133.8L233.8 133.8ZM43.8 133.8L53.8 133.8L53.8 143.8L43.8 143.8ZM53.8 133.8L63.8 133.8L63.8 143.8L53.8 143.8ZM83.8 133.8L93.8 133.8L93.8 143.8L83.8 143.8ZM103.8 133.8L113.8 133.8L113.8 143.8L103.8 143.8ZM123.8 133.8L133.8 133.8L133.8 143.8L123.8 143.8ZM133.8 133.8L143.8 133.8L143.8 143.8L133.8 143.8ZM143.8 133.8L153.8 133.8L153.8 143.8L143.8 143.8ZM183.8 133.8L193.8 133.8L193.8 143.8L183.8 143.8ZM193.8 133.8L203.8 133.8L203.8 143.8L193.8 143.8ZM233.8 133.8L243.8 133.8L243.8 143.8L233.8 143.8ZM243.8 133.8L253.8 133.8L253.8 143.8L243.8 143.8ZM253.8 133.8L263.8 133.8L263.8 143.8L253.8 143.8ZM43.8 143.8L53.8 143.8L53.8 153.8L43.8 153.8ZM73.8 143.8L83.8 143.8L83.8 153.8L73.8 153.8ZM93.8 143.8L103.8 143.8L103.8 153.8L93.8 153.8ZM133.8 143.8L143.8 143.8L143.8 153.8L133.8 153.8ZM163.8 143.8L173.8 143.8L173.8 153.8L163.8 153.8ZM183.8 143.8L193.8 143.8L193.8 153.8L183.8 153.8ZM193.8 143.8L203.8 143.8L203.8 153.8L193.8 153.8ZM213.8 143.8L223.8 143.8L223.8 153.8L213.8 153.8ZM223.8 143.8L233.8 143.8L233.8 153.8L223.8 153.8ZM233.8 143.8L243.8 143.8L243.8 153.8L233.8 153.8ZM253.8 143.8L263.8 143.8L263.8 153.8L253.8 153.8ZM43.8 153.8L53.8 153.8L53.8 163.8L43.8 163.8ZM73.8 153.8L83.8 153.8L83.8 163.8L73.8 163.8ZM83.8 153.8L93.8 153.8L93.8 163.8L83.8 163.8ZM113.8 153.8L123.8 153.8L123.8 163.8L113.8 163.8ZM123.8 153.8L133.8 153.8L133.8 163.8L123.8 163.8ZM143.8 153.8L153.8 153.8L153.8 163.8L143.8 163.8ZM163.8 153.8L173.8 153.8L173.8 163.8L163.8 163.8ZM173.8 153.8L183.8 153.8L183.8 163.8L173.8 163.8ZM193.8 153.8L203.8 153.8L203.8 163.8L193.8 163.8ZM223.8 153.8L233.8 153.8L233.8 163.8L223.8 163.8ZM233.8 153.8L243.8 153.8L243.8 163.8L233.8 163.8ZM263.8 153.8L273.8 153.8L273.8 163.8L263.8 163.8ZM43.8 163.8L53.8 163.8L53.8 173.8L43.8 173.8ZM53.8 163.8L63.8 163.8L63.8 173.8L53.8 173.8ZM63.8 163.8L73.8 163.8L73.8 173.8L63.8 173.8ZM83.8 163.8L93.8 163.8L93.8 173.8L83.8 173.8ZM113.8 163.8L123.8 163.8L123.8 173.8L113.8 173.8ZM123.8 163.8L133.8 163.8L133.8 173.8L123.8 173.8ZM133.8 163.8L143.8 163.8L143.8 173.8L133.8 173.8ZM153.8 163.8L163.8 163.8L163.8 173.8L153.8 173.8ZM163.8 163.8L173.8 163.8L173.8 173.8L163.8 173.8ZM173.8 163.8L183.8 163.8L183.8 173.8L173.8 173.8ZM183.8 163.8L193.8 163.8L193.8 173.8L183.8 173.8ZM193.8 163.8L203.8 163.8L203.8 173.8L193.8 173.8ZM233.8 163.8L243.8 163.8L243.8 173.8L233.8 173.8ZM253.8 163.8L263.8 163.8L263.8 173.8L253.8 173.8ZM23.8 173.8L33.8 173.8L33.8 183.8L23.8 183.8ZM33.8 173.8L43.8 173.8L43.8 183.8L33.8 183.8ZM43.8 173.8L53.8 173.8L53.8 183.8L43.8 183.8ZM83.8 173.8L93.8 173.8L93.8 183.8L83.8 183.8ZM93.8 173.8L103.8 173.8L103.8 183.8L93.8 183.8ZM113.8 173.8L123.8 173.8L123.8 183.8L113.8 183.8ZM143.8 173.8L153.8 173.8L153.8 183.8L143.8 183.8ZM163.8 173.8L173.8 173.8L173.8 183.8L163.8 183.8ZM173.8 173.8L183.8 173.8L183.8 183.8L173.8 183.8ZM183.8 173.8L193.8 173.8L193.8 183.8L183.8 183.8ZM223.8 173.8L233.8 173.8L233.8 183.8L223.8 183.8ZM243.8 173.8L253.8 173.8L253.8 183.8L243.8 183.8ZM263.8 173.8L273.8 173.8L273.8 183.8L263.8 183.8ZM23.8 183.8L33.8 183.8L33.8 193.8L23.8 193.8ZM43.8 183.8L53.8 183.8L53.8 193.8L43.8 193.8ZM93.8 183.8L103.8 183.8L103.8 193.8L93.8 193.8ZM103.8 183.8L113.8 183.8L113.8 193.8L103.8 193.8ZM133.8 183.8L143.8 183.8L143.8 193.8L133.8 193.8ZM173.8 183.8L183.8 183.8L183.8 193.8L173.8 193.8ZM263.8 183.8L273.8 183.8L273.8 193.8L263.8 193.8ZM103.8 193.8L113.8 193.8L113.8 203.8L103.8 203.8ZM123.8 193.8L133.8 193.8L133.8 203.8L123.8 203.8ZM133.8 193.8L143.8 193.8L143.8 203.8L133.8 203.8ZM173.8 193.8L183.8 193.8L183.8 203.8L173.8 203.8ZM183.8 193.8L193.8 193.8L193.8 203.8L183.8 203.8ZM193.8 193.8L203.8 193.8L203.8 203.8L193.8 203.8ZM203.8 193.8L213.8 193.8L213.8 203.8L203.8 203.8ZM213.8 193.8L223.8 193.8L223.8 203.8L213.8 203.8ZM243.8 193.8L253.8 193.8L253.8 203.8L243.8 203.8ZM133.8 203.8L143.8 203.8L143.8 213.8L133.8 213.8ZM153.8 203.8L163.8 203.8L163.8 213.8L153.8 213.8ZM163.8 203.8L173.8 203.8L173.8 213.8L163.8 213.8ZM183.8 203.8L193.8 203.8L193.8 213.8L183.8 213.8ZM223.8 203.8L233.8 203.8L233.8 213.8L223.8 213.8ZM243.8 203.8L253.8 203.8L253.8 213.8L243.8 213.8ZM113.8 213.8L123.8 213.8L123.8 223.8L113.8 223.8ZM143.8 213.8L153.8 213.8L153.8 223.8L143.8 223.8ZM163.8 213.8L173.8 213.8L173.8 223.8L163.8 223.8ZM173.8 213.8L183.8 213.8L183.8 223.8L173.8 223.8ZM183.8 213.8L193.8 213.8L193.8 223.8L183.8 223.8ZM233.8 213.8L243.8 213.8L243.8 223.8L233.8 223.8ZM243.8 213.8L253.8 213.8L253.8 223.8L243.8 223.8ZM133.8 223.8L143.8 223.8L143.8 233.8L133.8 233.8ZM143.8 223.8L153.8 223.8L153.8 233.8L143.8 233.8ZM173.8 223.8L183.8 223.8L183.8 233.8L173.8 233.8ZM223.8 223.8L233.8 223.8L233.8 233.8L223.8 233.8ZM233.8 223.8L243.8 223.8L243.8 233.8L233.8 233.8ZM243.8 223.8L253.8 223.8L253.8 233.8L243.8 233.8ZM103.8 233.8L113.8 233.8L113.8 243.8L103.8 243.8ZM123.8 233.8L133.8 233.8L133.8 243.8L123.8 243.8ZM133.8 233.8L143.8 233.8L143.8 243.8L133.8 243.8ZM143.8 233.8L153.8 233.8L153.8 243.8L143.8 243.8ZM153.8 233.8L163.8 233.8L163.8 243.8L153.8 243.8ZM163.8 233.8L173.8 233.8L173.8 243.8L163.8 243.8ZM173.8 233.8L183.8 233.8L183.8 243.8L173.8 243.8ZM193.8 233.8L203.8 233.8L203.8 243.8L193.8 243.8ZM203.8 233.8L213.8 233.8L213.8 243.8L203.8 243.8ZM213.8 233.8L223.8 233.8L223.8 243.8L213.8 243.8ZM243.8 233.8L253.8 233.8L253.8 243.8L243.8 243.8ZM263.8 233.8L273.8 233.8L273.8 243.8L263.8 243.8ZM133.8 243.8L143.8 243.8L143.8 253.8L133.8 253.8ZM143.8 243.8L153.8 243.8L153.8 253.8L143.8 253.8ZM163.8 243.8L173.8 243.8L173.8 253.8L163.8 253.8ZM173.8 243.8L183.8 243.8L183.8 253.8L173.8 253.8ZM183.8 243.8L193.8 243.8L193.8 253.8L183.8 253.8ZM203.8 243.8L213.8 243.8L213.8 253.8L203.8 253.8ZM243.8 243.8L253.8 243.8L253.8 253.8L243.8 253.8ZM263.8 243.8L273.8 243.8L273.8 253.8L263.8 253.8ZM123.8 253.8L133.8 253.8L133.8 263.8L123.8 263.8ZM133.8 253.8L143.8 253.8L143.8 263.8L133.8 263.8ZM173.8 253.8L183.8 253.8L183.8 263.8L173.8 263.8ZM203.8 253.8L213.8 253.8L213.8 263.8L203.8 263.8ZM223.8 253.8L233.8 253.8L233.8 263.8L223.8 263.8ZM233.8 253.8L243.8 253.8L243.8 263.8L233.8 263.8ZM243.8 253.8L253.8 253.8L253.8 263.8L243.8 263.8ZM123.8 263.8L133.8 263.8L133.8 273.8L123.8 273.8ZM133.8 263.8L143.8 263.8L143.8 273.8L133.8 273.8ZM173.8 263.8L183.8 263.8L183.8 273.8L173.8 273.8ZM183.8 263.8L193.8 263.8L193.8 273.8L183.8 273.8ZM213.8 263.8L223.8 263.8L223.8 273.8L213.8 273.8ZM223.8 263.8L233.8 263.8L233.8 273.8L223.8 273.8ZM243.8 263.8L253.8 263.8L253.8 273.8L243.8 273.8ZM253.8 263.8L263.8 263.8L263.8 273.8L253.8 273.8ZM263.8 263.8L273.8 263.8L273.8 273.8L263.8 273.8Z"
+     },
+     {
+      "id": "fl6f-estate-loft-apartment-y",
+      "type": "text",
+      "name": "QR caption",
+      "x": 1944.32,
+      "y": 3344.32,
+      "w": 476.16,
+      "h": 115.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Scan for the tour"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 44.6,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.3,
+      "letterSp": 0.1,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#adb7c6"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "interior-10": {
+    "id": "interior-10",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/interior-10.webp",
+    "name": "interior-10"
+   },
+   "interior-07": {
+    "id": "interior-07",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/interior-07.webp",
+    "name": "interior-07"
+   }
+  },
+  "meta": {
+   "templateId": "fl6f-estate-loft-apartment",
+   "locale": "en",
+   "tags": [
+    "flyer",
+    "leaflet",
+    "handout",
+    "printable flyer",
+    "promo flyer",
+    "event flyer",
+    "a4",
+    "a4 size",
+    "topic:real-estate",
+    "topic:business",
+    "real estate",
+    "property",
+    "home for sale",
+    "open house",
+    "business",
+    "company",
+    "small business",
+    "services",
+    "style:premium",
+    "premium",
+    "luxury",
+    "high end",
+    "refined",
+    "apartment for rent",
+    "loft",
+    "city living",
+    "graphite",
+    "charcoal",
+    "aqua",
+    "professional",
+    "tech grotesk",
+    "print ready",
+    "editable",
+    "english"
+   ]
+  }
+ }
+}

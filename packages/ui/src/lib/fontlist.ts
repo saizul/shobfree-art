@@ -17,12 +17,15 @@ export const weightName = (w: number) => WEIGHT_NAMES[w] ?? String(w);
 /** Can this family render Bangla? (Bangla families, or any family with a bengali subset file.) */
 export const bnCapable = (f: FontFamily) => f.script === 'bn' || Object.values(f.files ?? {}).some((x) => x && 'bengali' in x);
 
+/** Style tags from the manifest (WP25: 'condensed', 'rounded', 'slab', 'retro', 'brush', 'elegant', …; extra field). */
+export const fontTags = (f: FontFamily): string[] => (f as FontFamily & { tags?: string[] }).tags ?? [];
+
 export function filterFonts(fams: FontFamily[], tab: FontTab, q: string, recent: string[]): FontFamily[] {
   const ql = q.trim().toLowerCase();
   let list: FontFamily[];
   if (tab === 'recent') list = recent.map((id) => fams.find((f) => f.id === id)).filter((f): f is FontFamily => !!f);
   else list = fams.filter((f) => tab === 'all' || (tab === 'bn' ? bnCapable(f) : f.category === tab));
-  if (ql) list = list.filter((f) => f.name.toLowerCase().includes(ql) || f.id.includes(ql) || f.category.includes(ql) || (ql === 'bangla' && bnCapable(f)));
+  if (ql) list = list.filter((f) => f.name.toLowerCase().includes(ql) || f.id.includes(ql) || f.category.includes(ql) || fontTags(f).some((t) => t.startsWith(ql)) || (ql === 'bangla' && bnCapable(f)));
   if (tab !== 'recent') list = [...list].sort((a, b) => (b.popular ?? 0) - (a.popular ?? 0) || a.name.localeCompare(b.name));
   return list;
 }

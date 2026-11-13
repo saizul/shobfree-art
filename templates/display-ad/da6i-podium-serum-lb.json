@@ -1,0 +1,541 @@
+{
+ "id": "da6i-podium-serum-lb",
+ "title": {
+  "en": "Serum Podium Product Banner 728x90"
+ },
+ "category": "display-ad",
+ "size": {
+  "w": 728,
+  "h": 90,
+  "presetId": "ad-leaderboard"
+ },
+ "tags": [
+  "display ad",
+  "banner ad",
+  "web banner",
+  "ad banner",
+  "google ads banner",
+  "online ad",
+  "advertising",
+  "programmatic ad",
+  "728x90",
+  "leaderboard",
+  "header banner",
+  "topic:beauty",
+  "topic:ecommerce",
+  "beauty",
+  "skincare",
+  "cosmetics",
+  "salon",
+  "ecommerce",
+  "online shop",
+  "store",
+  "shopping",
+  "style:premium",
+  "premium",
+  "luxury",
+  "high end",
+  "aesthetic",
+  "elegant design",
+  "skincare ad",
+  "product showcase",
+  "podium",
+  "dusty rose",
+  "pink",
+  "soft",
+  "fashion serif",
+  "english",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated banner",
+  "html5 banner"
+ ],
+ "locale": "en",
+ "fonts": [
+  "golos-text",
+  "gilda-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "da6i-podium-serum-lb",
+  "name": "Serum Podium Product Banner 728x90",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 728,
+   "h": 90,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ad-leaderboard"
+  },
+  "pages": [
+   {
+    "id": "da6i-podium-serum-lb-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.3021978021978022,
+     "cy": 0.55,
+     "r": 0.9,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fbf3f0"
+      },
+      {
+       "o": 1,
+       "c": "#ecd5ce"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "da6i-podium-serum-lb-0",
+      "type": "shape",
+      "name": "Podium sides",
+      "shape": "path",
+      "x": 146.08,
+      "y": 59,
+      "w": 147.84,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c69790"
+      },
+      "d": "M0 13.5V24.8A73.9 2.2 0 0 0 147.8 24.8V13.5ZM23.7 2.2V13.5A50.3 2.2 0 0 0 124.2 13.5V2.2Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 100
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-podium-serum-lb-1",
+      "type": "shape",
+      "name": "Podium tops",
+      "shape": "path",
+      "x": 146.08,
+      "y": 59,
+      "w": 147.84,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6c6c1"
+      },
+      "d": "M0 13.5A73.9 2.2 0 1 1 147.8 13.5A73.9 2.2 0 1 1 0 13.5ZM23.7 2.2A50.3 2.2 0 1 1 124.2 2.2A50.3 2.2 0 1 1 23.7 2.2Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 100
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-podium-serum-lb-2",
+      "type": "image",
+      "name": "Product photo",
+      "asset": "beauty-08",
+      "x": 194.5,
+      "y": 10.16,
+      "w": 51,
+      "h": 51,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 58,
+       "y": 0,
+       "w": 1485,
+       "h": 1485
+      },
+      "mask": {
+       "frame": "circle"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "circle"
+      },
+      "anim": {
+       "enter": {
+        "type": "drop-bounce",
+        "ms": 1100,
+        "delayMs": 300
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-podium-serum-lb-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 12,
+      "y": 35.9,
+      "w": 71,
+      "h": 18.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nuvelle"
+       }
+      ],
+      "font": "golos-text",
+      "size": 14,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.06,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3a1f1d"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 100
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-podium-serum-lb-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 326,
+      "y": 8.9,
+      "w": 244,
+      "h": 18.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New serum"
+       }
+      ],
+      "font": "golos-text",
+      "size": 14,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.24,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#8c454d"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 250
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-podium-serum-lb-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 326,
+      "y": 27.1,
+      "w": 244,
+      "h": 25.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Glow, gently"
+       }
+      ],
+      "font": "gilda-display",
+      "size": 24,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3a1f1d"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 650,
+        "delayMs": 400
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-podium-serum-lb-6",
+      "type": "text",
+      "name": "Price",
+      "x": 326,
+      "y": 53.02,
+      "w": 46,
+      "h": 28.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$39"
+       }
+      ],
+      "font": "gilda-display",
+      "size": 26,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3a1f1d"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 1050
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-podium-serum-lb-7",
+      "type": "text",
+      "name": "Old price",
+      "x": 378,
+      "y": 59.93,
+      "w": 28,
+      "h": 21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$58"
+       }
+      ],
+      "font": "golos-text",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6a4640"
+      },
+      "autoH": true,
+      "strike": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 1050
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-podium-serum-lb-9",
+      "type": "shape",
+      "name": "Button",
+      "shape": "rect",
+      "x": 626,
+      "y": 25,
+      "w": 90,
+      "h": 40,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3505a"
+      },
+      "radius": 20,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da6i-podium-serum-lb-8",
+      "type": "text",
+      "name": "Button text",
+      "x": 632,
+      "y": 35.9,
+      "w": 78,
+      "h": 18.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Discover"
+       }
+      ],
+      "font": "golos-text",
+      "size": 14,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.3,
+      "letterSp": 0.04,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {
+   "beauty-08": {
+    "id": "beauty-08",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1485,
+    "url": "/templates/assets/beauty-08.webp",
+    "name": "beauty-08"
+   }
+  },
+  "meta": {
+   "templateId": "da6i-podium-serum-lb",
+   "locale": "en",
+   "tags": [
+    "display ad",
+    "banner ad",
+    "web banner",
+    "ad banner",
+    "google ads banner",
+    "online ad",
+    "advertising",
+    "programmatic ad",
+    "728x90",
+    "leaderboard",
+    "header banner",
+    "topic:beauty",
+    "topic:ecommerce",
+    "beauty",
+    "skincare",
+    "cosmetics",
+    "salon",
+    "ecommerce",
+    "online shop",
+    "store",
+    "shopping",
+    "style:premium",
+    "premium",
+    "luxury",
+    "high end",
+    "aesthetic",
+    "elegant design",
+    "skincare ad",
+    "product showcase",
+    "podium",
+    "dusty rose",
+    "pink",
+    "soft",
+    "fashion serif",
+    "english",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated banner",
+    "html5 banner"
+   ]
+  }
+ }
+}

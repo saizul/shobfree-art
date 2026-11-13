@@ -1,0 +1,804 @@
+{
+ "id": "fl6f-estate-cottage",
+ "title": {
+  "en": "Country Cottage Listing Flyer"
+ },
+ "category": "flyer",
+ "size": {
+  "w": 1169,
+  "h": 2480,
+  "presetId": "dl"
+ },
+ "tags": [
+  "flyer",
+  "leaflet",
+  "handout",
+  "printable flyer",
+  "promo flyer",
+  "event flyer",
+  "dl",
+  "rack card",
+  "tall",
+  "slim",
+  "topic:real-estate",
+  "real estate",
+  "property",
+  "home for sale",
+  "open house",
+  "style:premium",
+  "premium",
+  "luxury",
+  "high end",
+  "refined",
+  "cottage for sale",
+  "country home",
+  "property listing",
+  "sage green",
+  "olive",
+  "calm",
+  "warm serif",
+  "print ready",
+  "editable",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lora",
+  "mulish"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fl6f-estate-cottage",
+  "name": "Country Cottage Listing Flyer",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1169,
+   "h": 2480,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "dl"
+  },
+  "pages": [
+   {
+    "id": "fl6f-estate-cottage-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#e2e7da"
+    },
+    "objects": [
+     {
+      "id": "fl6f-estate-cottage-0",
+      "type": "image",
+      "name": "Property photo",
+      "asset": "realestate-05",
+      "x": 0,
+      "y": 0,
+      "w": 1169,
+      "h": 1091.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 192,
+       "w": 960,
+       "h": 896
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "mask": {
+       "d": "M0 0H1V0.925L0 1Z"
+      }
+     },
+     {
+      "id": "fl6f-estate-cottage-1",
+      "type": "shape",
+      "name": "Accent edge",
+      "shape": "path",
+      "x": 0,
+      "y": 1009.37,
+      "w": 1169,
+      "h": 98.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4c6847"
+      },
+      "d": "M0 81.8L1169 0V16.4L0 98.2Z"
+     },
+     {
+      "id": "fl6f-estate-cottage-2",
+      "type": "shape",
+      "name": "Top shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1169,
+      "h": 280.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#000000c7"
+        },
+        {
+         "o": 0.55,
+         "c": "#00000095"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      }
+     },
+     {
+      "id": "fl6f-estate-cottage-4",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 70.14,
+      "y": 56.11,
+      "w": 62.43,
+      "h": 62.43,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#ffffff",
+       "w": 2.5718
+      }
+     },
+     {
+      "id": "fl6f-estate-cottage-5",
+      "type": "text",
+      "name": "Brand initial",
+      "x": 70.14,
+      "y": 70.79,
+      "w": 62.43,
+      "h": 33.07,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "F"
+       }
+      ],
+      "font": "lora",
+      "size": 31.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.06,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-cottage-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 146.6,
+      "y": 65.94,
+      "w": 470,
+      "h": 42.77,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fieldstone Estates"
+       }
+      ],
+      "font": "mulish",
+      "size": 32.9,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-cottage-7",
+      "type": "shape",
+      "name": "Price tag",
+      "shape": "rect",
+      "x": 756.72,
+      "y": 872.44,
+      "w": 342.14,
+      "h": 101.86,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4c6847"
+      },
+      "radius": 7.013999999999999
+     },
+     {
+      "id": "fl6f-estate-cottage-6",
+      "type": "text",
+      "name": "Price",
+      "x": 791.79,
+      "y": 891.1459999999998,
+      "w": 272,
+      "h": 64.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$420,000"
+       }
+      ],
+      "font": "lora",
+      "size": 60.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.06,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-cottage-8",
+      "type": "text",
+      "name": "Price label",
+      "x": 756.72,
+      "y": 825.68,
+      "w": 342.14,
+      "h": 42.77,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Offers over"
+       }
+      ],
+      "font": "mulish",
+      "size": 32.9,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "bgBox": {
+       "c": "#00000099",
+       "pad": 7.013999999999999,
+       "radius": 3.5069999999999997
+      }
+     },
+     {
+      "id": "fl6f-estate-cottage-9",
+      "type": "text",
+      "name": "Kicker",
+      "x": 70.14,
+      "y": 1137.96,
+      "w": 1028.72,
+      "h": 40.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "For sale"
+       }
+      ],
+      "font": "mulish",
+      "size": 31,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4c6847"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-cottage-a",
+      "type": "text",
+      "name": "Headline",
+      "x": 70.14,
+      "y": 1203.98,
+      "w": 1028.72,
+      "h": 223.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bramble Cottage, Hollow Lane"
+       }
+      ],
+      "font": "lora",
+      "size": 105.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.06,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d281d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-cottage-b",
+      "type": "text",
+      "name": "Subheading",
+      "x": 70.14,
+      "y": 1455.05,
+      "w": 1028.72,
+      "h": 112.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A stone cottage with an orchard, a wood burner and views over the valley."
+       }
+      ],
+      "font": "mulish",
+      "size": 37.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#465544"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-cottage-c",
+      "type": "shape",
+      "name": "Fact 1 tile",
+      "shape": "rect",
+      "x": 70.14,
+      "y": 1607,
+      "w": 77.15,
+      "h": 77.15,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4c684724"
+      },
+      "radius": 11.69
+     },
+     {
+      "id": "fl6f-estate-cottage-d",
+      "type": "icon",
+      "name": "Fact 1 icon",
+      "icon": "lucide:bed-double",
+      "x": 87.11,
+      "y": 1623.97,
+      "w": 43.21,
+      "h": 43.21,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4c6847"
+      }
+     },
+     {
+      "id": "fl6f-estate-cottage-e",
+      "type": "text",
+      "name": "Fact 1",
+      "x": 163.66,
+      "y": 1620.9,
+      "w": 409.15,
+      "h": 49.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3 bedrooms"
+       }
+      ],
+      "font": "mulish",
+      "size": 32.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d281d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-cottage-f",
+      "type": "shape",
+      "name": "Fact 2 tile",
+      "shape": "rect",
+      "x": 584.5,
+      "y": 1607,
+      "w": 77.15,
+      "h": 77.15,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4c684724"
+      },
+      "radius": 11.69
+     },
+     {
+      "id": "fl6f-estate-cottage-g",
+      "type": "icon",
+      "name": "Fact 2 icon",
+      "icon": "lucide:bath",
+      "x": 601.47,
+      "y": 1623.97,
+      "w": 43.21,
+      "h": 43.21,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4c6847"
+      }
+     },
+     {
+      "id": "fl6f-estate-cottage-h",
+      "type": "text",
+      "name": "Fact 2",
+      "x": 678.02,
+      "y": 1620.9,
+      "w": 409.15,
+      "h": 49.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 bathroom"
+       }
+      ],
+      "font": "mulish",
+      "size": 32.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d281d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-cottage-i",
+      "type": "shape",
+      "name": "Fact 3 tile",
+      "shape": "rect",
+      "x": 70.14,
+      "y": 1747.28,
+      "w": 77.15,
+      "h": 77.15,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4c684724"
+      },
+      "radius": 11.69
+     },
+     {
+      "id": "fl6f-estate-cottage-j",
+      "type": "icon",
+      "name": "Fact 3 icon",
+      "icon": "lucide:trees",
+      "x": 87.11,
+      "y": 1764.25,
+      "w": 43.21,
+      "h": 43.21,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4c6847"
+      }
+     },
+     {
+      "id": "fl6f-estate-cottage-k",
+      "type": "text",
+      "name": "Fact 3",
+      "x": 163.66,
+      "y": 1761.18,
+      "w": 409.15,
+      "h": 49.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Half acre"
+       }
+      ],
+      "font": "mulish",
+      "size": 32.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d281d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-cottage-l",
+      "type": "shape",
+      "name": "Fact 4 tile",
+      "shape": "rect",
+      "x": 584.5,
+      "y": 1747.28,
+      "w": 77.15,
+      "h": 77.15,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4c684724"
+      },
+      "radius": 11.69
+     },
+     {
+      "id": "fl6f-estate-cottage-m",
+      "type": "icon",
+      "name": "Fact 4 icon",
+      "icon": "lucide:flame",
+      "x": 601.47,
+      "y": 1764.25,
+      "w": 43.21,
+      "h": 43.21,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4c6847"
+      }
+     },
+     {
+      "id": "fl6f-estate-cottage-n",
+      "type": "text",
+      "name": "Fact 4",
+      "x": 678.02,
+      "y": 1761.18,
+      "w": 409.15,
+      "h": 49.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wood burner"
+       }
+      ],
+      "font": "mulish",
+      "size": 32.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d281d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-cottage-o",
+      "type": "shape",
+      "name": "Agent rule",
+      "shape": "rect",
+      "x": 70.14,
+      "y": 2059.16,
+      "w": 1028.72,
+      "h": 1.87,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d281d38"
+      }
+     },
+     {
+      "id": "fl6f-estate-cottage-p",
+      "type": "image",
+      "name": "Agent photo",
+      "asset": "realestate-09",
+      "x": 70.14,
+      "y": 2094.23,
+      "w": 151.97,
+      "h": 151.97,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 92,
+       "y": 0,
+       "w": 1097,
+       "h": 1097
+      },
+      "mask": {
+       "frame": "circle"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "fl6f-estate-cottage-q",
+      "type": "text",
+      "name": "Agent name",
+      "x": 257.18,
+      "y": 2094.23,
+      "w": 841.68,
+      "h": 56.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hannah Pryce"
+       }
+      ],
+      "font": "mulish",
+      "size": 37.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d281d"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-cottage-r",
+      "type": "text",
+      "name": "Agent role",
+      "x": 257.18,
+      "y": 2155.01,
+      "w": 841.68,
+      "h": 42.77,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Country homes"
+       }
+      ],
+      "font": "mulish",
+      "size": 32.9,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#465544"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fl6f-estate-cottage-s",
+      "type": "text",
+      "name": "Agent contact",
+      "x": 257.18,
+      "y": 2209.47,
+      "w": 841.68,
+      "h": 49.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0162   ·   fieldstone.example"
+       }
+      ],
+      "font": "mulish",
+      "size": 32.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4c6847"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "realestate-05": {
+    "id": "realestate-05",
+    "mime": "image/webp",
+    "w": 960,
+    "h": 1280,
+    "url": "/templates/assets/realestate-05.webp",
+    "name": "realestate-05"
+   },
+   "realestate-09": {
+    "id": "realestate-09",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1097,
+    "url": "/templates/assets/realestate-09.webp",
+    "name": "realestate-09"
+   }
+  },
+  "meta": {
+   "templateId": "fl6f-estate-cottage",
+   "locale": "en",
+   "tags": [
+    "flyer",
+    "leaflet",
+    "handout",
+    "printable flyer",
+    "promo flyer",
+    "event flyer",
+    "dl",
+    "rack card",
+    "tall",
+    "slim",
+    "topic:real-estate",
+    "real estate",
+    "property",
+    "home for sale",
+    "open house",
+    "style:premium",
+    "premium",
+    "luxury",
+    "high end",
+    "refined",
+    "cottage for sale",
+    "country home",
+    "property listing",
+    "sage green",
+    "olive",
+    "calm",
+    "warm serif",
+    "print ready",
+    "editable",
+    "english"
+   ]
+  }
+ }
+}

@@ -31,6 +31,14 @@ export const PAGE_STYLES: PageStyle[] = [
   { id: 'reveal', name: 'Reveal', head: 'wipe', text: 'wipe', other: 'fade', stagger: 180 },
   { id: 'playful', name: 'Playful', head: 'tumble', text: 'rise', other: 'pop', stagger: 140, emphasis: 'wobble' },
   { id: 'calm', name: 'Calm breathe', head: 'fade', text: 'fade', other: 'fade', stagger: 220, emphasis: 'breathe' },
+  // WP25
+  { id: 'dreamy', name: 'Dreamy', head: 'blur-in', text: 'float-in', other: 'blur-in', stagger: 180, emphasis: 'float' },
+  { id: 'cinematic', name: 'Cinematic', head: 'mask-up', text: 'mask-up', other: 'fade', stagger: 220 },
+  { id: 'energetic', name: 'Energetic', head: 'elastic', text: 'skid', other: 'zoom-out', stagger: 100, emphasis: 'heartbeat' },
+  { id: 'glitch', name: 'Glitch', head: 'glitch', text: 'glitch', other: 'fade', stagger: 90, emphasis: 'glitch' },
+  { id: 'luxe', name: 'Luxury shine', head: 'iris', text: 'fade', other: 'fade', stagger: 200, emphasis: 'shimmer' },
+  { id: 'wordplay', name: 'Word by word', head: 'words', text: 'words-rise', other: 'fade', stagger: 260 },
+  { id: 'party', name: 'Party', head: 'drop-bounce', text: 'spin-in', other: 'pop', stagger: 130, emphasis: 'tada' },
 ];
 
 const area = (o: Obj) => o.w * o.h;

@@ -1,0 +1,21 @@
+{
+  "name": "@art/import",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./svg": "./src/svg.ts",
+    "./pptx": "./src/pptx.ts",
+    "./pdf": "./src/pdf.ts"
+  },
+  "dependencies": {
+    "@art/schema": "*",
+    "fflate": "0.8.3",
+    "pdfjs-dist": "6.5.438"
+  },
+  "devDependencies": {
+    "jszip": "3.10.1",
+    "pdf-lib": "1.17.1"
+  }
+}

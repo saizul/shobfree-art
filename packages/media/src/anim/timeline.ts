@@ -83,6 +83,9 @@ export function combine(a: Pose, b: Pose): Pose {
     out.clip = { x0: Math.max(c1.x0, c2.x0), y0: Math.max(c1.y0, c2.y0), x1: Math.min(c1.x1, c2.x1), y1: Math.min(c1.y1, c2.y1) };
   }
   if (a.chars !== undefined || b.chars !== undefined) out.chars = Math.min(a.chars ?? 1, b.chars ?? 1);
+  if (a.blur || b.blur) out.blur = (a.blur ?? 0) + (b.blur ?? 0);
+  if (a.skx || b.skx) out.skx = (a.skx ?? 0) + (b.skx ?? 0);
+  if (a.shine !== undefined || b.shine !== undefined) out.shine = a.shine ?? b.shine;
   return out;
 }
 
@@ -101,7 +104,8 @@ function exitPose(spec: NonNullable<AnimSpec['exit']>, p: number, b: BoxInfo): P
   const e = easing(spec.easing, pr.easing)(q);
   const ps = pr.enter(e, q, b);
   if (pr.forwardExit) { ps.dx = -ps.dx; ps.dy = -ps.dy; }
-  if (ps.clip && pr.id !== 'typewriter') {
+  // left-anchored horizontal wipes leave to the right; other masks (reveal up/down, iris) simply play backwards
+  if (ps.clip && !pr.reveal && ps.clip.x0 === 0 && ps.clip.y0 === 0 && ps.clip.y1 === 1) {
     // wipe out to the right: keep the right part
     const w = ps.clip.x1 - ps.clip.x0;
     ps.clip = { x0: 1 - w, y0: ps.clip.y0, x1: 1, y1: ps.clip.y1 };
@@ -145,20 +149,61 @@ export const TRANSITIONS = [
   { id: 'push', name: 'Push' },
   { id: 'zoom', name: 'Zoom' },
   { id: 'wipe', name: 'Wipe' },
+  // WP25
+  { id: 'slide-up', name: 'Slide up' },
+  { id: 'push-up', name: 'Push up' },
+  { id: 'zoom-out', name: 'Zoom out' },
+  { id: 'wipe-down', name: 'Wipe down' },
+  { id: 'iris', name: 'Circle' },
+  { id: 'blinds', name: 'Blinds' },
+  { id: 'split', name: 'Split' },
+  { id: 'dip', name: 'Dip to white' },
+  { id: 'dip-black', name: 'Dip to black' },
 ] as const;
+
+/** WP25: a clip shape for one side of a transition (fractions of the page). */
+export type TransitionClip =
+  | { k: 'rect'; x0: number; y0: number; x1: number; y1: number }
+  | { k: 'circle'; r: number } // r = fraction of the half diagonal, centred
+  | { k: 'blinds'; n: number; p: number }; // n horizontal strips, each p (0..1) open from its top
+
+export interface TransitionLayer {
+  dx: number;
+  s: number;
+  alpha: number;
+  /** Visible width fraction from the left (legacy wipe). */
+  clipX: number;
+  /** WP25 (only set when used) */
+  dy?: number;
+  clip?: TransitionClip;
+}
 
 /**
  * How to draw the two pages during a transition (canvas px). Returns transforms for the previous page
- * and the next page: translate (dx, dy), scale s about the centre, alpha, and a clip width fraction.
+ * and the next page: translate (dx, dy), scale s about the centre, alpha, and a clip (width fraction or shape).
+ * `dip` = a colour drawn over everything with alpha a; `prevOnTop` draws the previous page above the next.
  */
-export function transitionLayers(type: string, p: number, W: number) {
-  const prev = { dx: 0, s: 1, alpha: 1, clipX: 1 };
-  const next = { dx: 0, s: 1, alpha: 1, clipX: 1 };
+export function transitionLayers(type: string, p: number, W: number, H = W): { prev: TransitionLayer; next: TransitionLayer; dip?: { c: string; a: number }; prevOnTop?: boolean } {
+  const prev: TransitionLayer = { dx: 0, s: 1, alpha: 1, clipX: 1 };
+  const next: TransitionLayer = { dx: 0, s: 1, alpha: 1, clipX: 1 };
   switch (type) {
     case 'slide': next.dx = (1 - p) * W; break;
     case 'push': prev.dx = -p * W; next.dx = (1 - p) * W; break;
     case 'zoom': next.s = 0.7 + 0.3 * p; next.alpha = p; break;
     case 'wipe': next.clipX = p; break;
+    case 'slide-up': next.dy = (1 - p) * H; break;
+    case 'push-up': prev.dy = -p * H; next.dy = (1 - p) * H; break;
+    case 'zoom-out': prev.s = 1 + 0.35 * p; prev.alpha = 1 - p; return { prev, next, prevOnTop: true };
+    case 'wipe-down': next.clip = { k: 'rect', x0: 0, y0: 0, x1: 1, y1: p }; break;
+    case 'iris': next.clip = { k: 'circle', r: p }; break;
+    case 'blinds': next.clip = { k: 'blinds', n: 8, p }; break;
+    case 'split': next.clip = { k: 'rect', x0: 0.5 - p / 2, y0: 0, x1: 0.5 + p / 2, y1: 1 }; break;
+    case 'dip':
+    case 'dip-black': {
+      // first half: previous page fades into the colour; second half: next page fades out of it
+      next.alpha = p < 0.5 ? 0 : 1;
+      return { prev, next, dip: { c: type === 'dip' ? '#ffffff' : '#000000', a: 1 - Math.abs(1 - 2 * p) } };
+    }
     case 'dissolve':
     default: next.alpha = p;
   }

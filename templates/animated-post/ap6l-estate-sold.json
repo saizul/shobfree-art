@@ -1,0 +1,680 @@
+{
+ "id": "ap6l-estate-sold",
+ "title": {
+  "en": "Sold Home Celebration Animation"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social media post",
+  "motion post",
+  "instagram animation",
+  "social media video",
+  "post animation",
+  "square",
+  "square 1:1",
+  "instagram",
+  "topic:real-estate",
+  "topic:celebration",
+  "real estate",
+  "property",
+  "home",
+  "celebration",
+  "party",
+  "event",
+  "style:professional",
+  "professional",
+  "corporate",
+  "clean layout",
+  "business style",
+  "sold",
+  "home sold",
+  "realtor",
+  "thank you",
+  "beige",
+  "sand",
+  "brown",
+  "warm",
+  "soft serif",
+  "english",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "party animation"
+ ],
+ "locale": "en",
+ "fonts": [
+  "epilogue",
+  "fraunces"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap6l-estate-sold",
+  "name": "Sold Home Celebration Animation",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ap6l-estate-sold-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#efe8dd"
+    },
+    "objects": [
+     {
+      "id": "ap6l-estate-sold-0",
+      "type": "image",
+      "name": "Property photo",
+      "asset": "realestate-03",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 604.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 401,
+       "w": 853,
+       "h": 478
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "mask-down",
+        "ms": 1000,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap6l-estate-sold-2",
+      "type": "shape",
+      "name": "Ribbon",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 327,
+      "h": 61.75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a5634"
+      },
+      "anim": {
+       "enter": {
+        "type": "skid",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "ap6l-estate-sold-1",
+      "type": "text",
+      "name": "Ribbon text",
+      "x": 91.80000000000001,
+      "y": 78.84000000000002,
+      "w": 273,
+      "h": 33.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sold in 9 days"
+       }
+      ],
+      "font": "epilogue",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "skid",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "ap6l-estate-sold-3",
+      "type": "shape",
+      "name": "Price card",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 509.76,
+      "w": 589.25,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8f4ee"
+      },
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 12.96,
+       "blur": 43.2
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "ap6l-estate-sold-c",
+      "type": "text",
+      "name": "Headline",
+      "x": 101.52,
+      "y": 539.05,
+      "w": 515.81,
+      "h": 51.61,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Over asking"
+       }
+      ],
+      "font": "fraunces",
+      "size": 50.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#23201c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop-bounce",
+        "ms": 1100,
+        "delayMs": 1050
+       }
+      }
+     },
+     {
+      "id": "ap6l-estate-sold-d",
+      "type": "text",
+      "name": "Subheading",
+      "x": 101.52,
+      "y": 616.58,
+      "w": 515.81,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "17 Orchard Close, Bayport"
+       }
+      ],
+      "font": "epilogue",
+      "size": 25.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5a5146"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "spin-in",
+        "ms": 900,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ap6l-estate-sold-e",
+      "type": "icon",
+      "name": "Fact 1 icon",
+      "icon": "lucide:bed-double",
+      "x": 64.8,
+      "y": 725.76,
+      "w": 47.52,
+      "h": 47.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a5634"
+      },
+      "anim": {
+       "enter": {
+        "type": "scale-down",
+        "ms": 500,
+        "delayMs": 1200
+       }
+      }
+     },
+     {
+      "id": "ap6l-estate-sold-f",
+      "type": "text",
+      "name": "Fact 1",
+      "x": 129.6,
+      "y": 732.24,
+      "w": 241.2,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5 beds"
+       }
+      ],
+      "font": "epilogue",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#23201c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "spin-in",
+        "ms": 900,
+        "delayMs": 1250
+       }
+      }
+     },
+     {
+      "id": "ap6l-estate-sold-g",
+      "type": "icon",
+      "name": "Fact 2 icon",
+      "icon": "lucide:bath",
+      "x": 381.6,
+      "y": 725.76,
+      "w": 47.52,
+      "h": 47.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a5634"
+      },
+      "anim": {
+       "enter": {
+        "type": "scale-down",
+        "ms": 500,
+        "delayMs": 1350
+       }
+      }
+     },
+     {
+      "id": "ap6l-estate-sold-h",
+      "type": "text",
+      "name": "Fact 2",
+      "x": 446.4,
+      "y": 732.24,
+      "w": 241.2,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3 baths"
+       }
+      ],
+      "font": "epilogue",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#23201c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "spin-in",
+        "ms": 900,
+        "delayMs": 1400
+       }
+      }
+     },
+     {
+      "id": "ap6l-estate-sold-i",
+      "type": "shape",
+      "name": "Fact rule 1",
+      "shape": "rect",
+      "x": 360,
+      "y": 725.76,
+      "w": 1.73,
+      "h": 47.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#23201c38"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1200
+       }
+      }
+     },
+     {
+      "id": "ap6l-estate-sold-j",
+      "type": "icon",
+      "name": "Fact 3 icon",
+      "icon": "lucide:trees",
+      "x": 698.4,
+      "y": 725.76,
+      "w": 47.52,
+      "h": 47.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a5634"
+      },
+      "anim": {
+       "enter": {
+        "type": "scale-down",
+        "ms": 500,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ap6l-estate-sold-k",
+      "type": "text",
+      "name": "Fact 3",
+      "x": 763.2,
+      "y": 732.24,
+      "w": 241.2,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Garden"
+       }
+      ],
+      "font": "epilogue",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#23201c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "spin-in",
+        "ms": 900,
+        "delayMs": 1550
+       }
+      }
+     },
+     {
+      "id": "ap6l-estate-sold-l",
+      "type": "shape",
+      "name": "Fact rule 2",
+      "shape": "rect",
+      "x": 676.8,
+      "y": 725.76,
+      "w": 1.73,
+      "h": 47.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#23201c38"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1200
+       }
+      }
+     },
+     {
+      "id": "ap6l-estate-sold-n",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "ellipse",
+      "x": 64.8,
+      "y": 965.52,
+      "w": 47.2,
+      "h": 47.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#23201c",
+       "w": 2.3760000000000003
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 1700
+       }
+      }
+     },
+     {
+      "id": "ap6l-estate-sold-o",
+      "type": "text",
+      "name": "Brand initial",
+      "x": 64.8,
+      "y": 976.88,
+      "w": 47.2,
+      "h": 24.48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "H"
+       }
+      ],
+      "font": "fraunces",
+      "size": 24,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#23201c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 1700
+       }
+      }
+     },
+     {
+      "id": "ap6l-estate-sold-m",
+      "type": "text",
+      "name": "Brand",
+      "x": 124.96,
+      "y": 973,
+      "w": 266,
+      "h": 32.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Harbor Realty"
+       }
+      ],
+      "font": "epilogue",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#23201c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 1700
+       }
+      }
+     },
+     {
+      "id": "ap6l-estate-sold-p",
+      "type": "text",
+      "name": "Contact",
+      "x": 540,
+      "y": 974.16,
+      "w": 475.2,
+      "h": 32.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0142"
+       }
+      ],
+      "font": "epilogue",
+      "size": 24.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5a5146"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "spin-in",
+        "ms": 900,
+        "delayMs": 1800
+       }
+      }
+     }
+    ],
+    "durationMs": 8500
+   }
+  ],
+  "assets": {
+   "realestate-03": {
+    "id": "realestate-03",
+    "mime": "image/webp",
+    "w": 853,
+    "h": 1280,
+    "url": "/templates/assets/realestate-03.webp",
+    "name": "realestate-03"
+   }
+  },
+  "meta": {
+   "templateId": "ap6l-estate-sold",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social media post",
+    "motion post",
+    "instagram animation",
+    "social media video",
+    "post animation",
+    "square",
+    "square 1:1",
+    "instagram",
+    "topic:real-estate",
+    "topic:celebration",
+    "real estate",
+    "property",
+    "home",
+    "celebration",
+    "party",
+    "event",
+    "style:professional",
+    "professional",
+    "corporate",
+    "clean layout",
+    "business style",
+    "sold",
+    "home sold",
+    "realtor",
+    "thank you",
+    "beige",
+    "sand",
+    "brown",
+    "warm",
+    "soft serif",
+    "english",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "party animation"
+   ]
+  }
+ }
+}

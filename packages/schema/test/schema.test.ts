@@ -37,3 +37,13 @@ describe('taxonomy', () => {
     expect(TAXONOMY.length).toBe(6);
   });
 });
+
+describe('validateDoc security', () => {
+  it('asset keys must be own properties (no __proto__ / toString)', () => {
+    for (const key of ['__proto__', 'toString', 'constructor']) {
+      const d = JSON.parse(JSON.stringify(sample)) as DesignDoc;
+      (d.pages[0]!.objects as any[]).push({ id: 'imgx00000001', type: 'image', asset: key, x: 0, y: 0, w: 10, h: 10, rot: 0, opacity: 1 });
+      expect(validateDoc(d).some((e) => e.includes('not in doc.assets'))).toBe(true);
+    }
+  });
+});

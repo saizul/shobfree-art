@@ -1,0 +1,408 @@
+{
+ "id": "fb6a-duo-concert",
+ "title": {
+  "en": "Concert Night Duotone Post"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "facebook post",
+  "facebook",
+  "fb post",
+  "social media post",
+  "social post",
+  "square",
+  "square 1:1",
+  "topic:music",
+  "music",
+  "concert",
+  "live music",
+  "gig",
+  "style:modern",
+  "modern",
+  "trendy",
+  "contemporary",
+  "gen z",
+  "duotone",
+  "gig poster",
+  "purple",
+  "magenta",
+  "yellow",
+  "vibrant",
+  "bold sans",
+  "english",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated post"
+ ],
+ "locale": "en",
+ "fonts": [
+  "red-hat-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#2b1055",
+  "#ffffff",
+  "#ff8a65",
+  "#feb47b",
+  "#e9d5ff"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb6a-duo-concert",
+  "name": "Concert Night Duotone Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "fb6a-duo-concert-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffd23f"
+    },
+    "objects": [
+     {
+      "id": "fb6a-duo-concert-0",
+      "type": "image",
+      "name": "Duotone photo",
+      "asset": "music-01",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 200,
+       "y": 0,
+       "w": 1200,
+       "h": 1200
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "filters": {
+       "grayscale": true,
+       "contrast": 0.25,
+       "brightness": 0.05
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "fb6a-duo-concert-1",
+      "type": "shape",
+      "name": "Duotone tint",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "blend": "multiply",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "fb6a-duo-concert-2",
+      "type": "shape",
+      "name": "Bottom shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 432,
+      "w": 1080,
+      "h": 648,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#66541900"
+        },
+        {
+         "o": 1,
+         "c": "#665419d9"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "fb6a-duo-concert-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 570.24,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Live at The Foundry"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "bgBox": {
+       "c": "#00000080",
+       "pad": 6.48,
+       "radius": 3.24
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "fb6a-duo-concert-4",
+      "type": "text",
+      "name": "Date",
+      "x": 540,
+      "y": 64.8,
+      "w": 475.2,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "22 Nov"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 27,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "bgBox": {
+       "c": "#00000080",
+       "pad": 6.48,
+       "radius": 3.24
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "fb6a-duo-concert-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 738.29,
+      "w": 950.4,
+      "h": 137.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Neon Harbour"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 140.4,
+      "weight": 900,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": -0.03,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 650
+       }
+      }
+     },
+     {
+      "id": "fb6a-duo-concert-6",
+      "type": "text",
+      "name": "Subheading",
+      "x": 64.8,
+      "y": 901.8,
+      "w": 950.4,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Album tour with special guests."
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "fb6a-duo-concert-7",
+      "type": "text",
+      "name": "Website",
+      "x": 64.8,
+      "y": 982.8,
+      "w": 950.4,
+      "h": 32.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "foundry.example"
+       }
+      ],
+      "font": "red-hat-display",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0.18,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1400
+       }
+      }
+     }
+    ],
+    "durationMs": 6500
+   }
+  ],
+  "assets": {
+   "music-01": {
+    "id": "music-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/music-01.webp",
+    "name": "music-01"
+   }
+  },
+  "meta": {
+   "templateId": "fb6a-duo-concert",
+   "locale": "en",
+   "tags": [
+    "facebook post",
+    "facebook",
+    "fb post",
+    "social media post",
+    "social post",
+    "square",
+    "square 1:1",
+    "topic:music",
+    "music",
+    "concert",
+    "live music",
+    "gig",
+    "style:modern",
+    "modern",
+    "trendy",
+    "contemporary",
+    "gen z",
+    "duotone",
+    "gig poster",
+    "purple",
+    "magenta",
+    "yellow",
+    "vibrant",
+    "bold sans",
+    "english",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated post"
+   ]
+  }
+ }
+}

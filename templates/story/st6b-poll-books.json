@@ -1,0 +1,720 @@
+{
+ "id": "st6b-poll-books",
+ "title": {
+  "en": "Book Club Vote Poll Story"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "story",
+  "instagram story",
+  "facebook story",
+  "whatsapp status",
+  "story template",
+  "vertical",
+  "vertical story",
+  "9:16",
+  "1080x1920",
+  "social media",
+  "topic:education",
+  "topic:lifestyle",
+  "style:professional",
+  "professional",
+  "corporate",
+  "clean",
+  "business",
+  "poll",
+  "vote",
+  "book club",
+  "reading",
+  "question box",
+  "blush pink",
+  "rose",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated story",
+  "reel",
+  "tiktok",
+  "pink",
+  "soft",
+  "editorial serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st6b-poll-books",
+  "name": "Book Club Vote Poll Story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st6b-poll-books-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 165,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f6e9e4"
+      },
+      {
+       "o": 1,
+       "c": "#efdcd5"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "st6b-poll-books-0",
+      "type": "shape",
+      "name": "Blob",
+      "shape": "path",
+      "x": 594,
+      "y": 115.2,
+      "w": 756,
+      "h": 756,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e2b6a673"
+      },
+      "d": "M721.5 378C724.2 460.3 654 575.7 583.2 635.3C512.3 694.8 381.6 753.7 296.4 735.4C211.3 717.1 107.2 608.2 72.2 525.2C37.3 442.3 49.8 323.1 86.9 237.8C124 152.5 214.8 29.5 294.8 13.4C374.8 -2.7 495.7 80.5 566.8 141.2C638 202 718.8 295.7 721.5 378Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 5200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 156,
+      "w": 907.2,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Vote for next month"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#674548"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-2",
+      "type": "shape",
+      "name": "Poll card",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 242.4,
+      "w": 907.2,
+      "h": 649,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffaf8"
+      },
+      "radius": 43.2,
+      "shadow": {
+       "c": "#0000001f",
+       "x": 0,
+       "y": 12.96,
+       "blur": 43.2
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-3",
+      "type": "text",
+      "name": "Question",
+      "x": 151.2,
+      "y": 318,
+      "w": 777.6,
+      "h": 163,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mystery or memoir for November?"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 79.9,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a2124"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-4",
+      "type": "shape",
+      "name": "Option 1 track",
+      "shape": "rect",
+      "x": 151.2,
+      "y": 545.8,
+      "w": 777.6,
+      "h": 118.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6e8e8"
+      },
+      "radius": 59.400000000000006,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-5",
+      "type": "shape",
+      "name": "Option 1 bar",
+      "shape": "rect",
+      "x": 151.2,
+      "y": 545.8,
+      "w": 365.47,
+      "h": 118.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#dcb7bc"
+      },
+      "radius": 59.400000000000006,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 900,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-6",
+      "type": "text",
+      "name": "Option 1",
+      "x": 194.4,
+      "y": 580.36,
+      "w": 518.4,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A cosy mystery"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a2124"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-7",
+      "type": "text",
+      "name": "Option 1 percent",
+      "x": 712.8,
+      "y": 580.36,
+      "w": 172.8,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "47%"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.7,
+      "weight": 900,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a2124"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-8",
+      "type": "shape",
+      "name": "Option 2 track",
+      "shape": "rect",
+      "x": 151.2,
+      "y": 697,
+      "w": 777.6,
+      "h": 118.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6e8e8"
+      },
+      "radius": 59.400000000000006,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1050
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-9",
+      "type": "shape",
+      "name": "Option 2 bar",
+      "shape": "rect",
+      "x": 151.2,
+      "y": 697,
+      "w": 412.13,
+      "h": 118.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a24a5a"
+      },
+      "radius": 59.400000000000006,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 900,
+        "delayMs": 1150
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-a",
+      "type": "text",
+      "name": "Option 2",
+      "x": 194.4,
+      "y": 731.56,
+      "w": 518.4,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A travel memoir"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1350
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-b",
+      "type": "text",
+      "name": "Option 2 percent",
+      "x": 712.8,
+      "y": 731.56,
+      "w": 172.8,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "53%"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.7,
+      "weight": 900,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a2124"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1350
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-c",
+      "type": "icon",
+      "name": "Tap icon",
+      "icon": "lucide:hand",
+      "x": 507.6,
+      "y": 934.6,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a24a5a"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1500
+       },
+       "emphasis": {
+        "type": "hop",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-d",
+      "type": "text",
+      "name": "Hint",
+      "x": 86.4,
+      "y": 1010.2,
+      "w": 907.2,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tap to vote"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#674548"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-e",
+      "type": "shape",
+      "name": "Question box",
+      "shape": "rect",
+      "x": 149.9,
+      "y": 1107.4,
+      "w": 780.19,
+      "h": 280.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a24a5a"
+      },
+      "radius": 37.800000000000004,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1800
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-f",
+      "type": "text",
+      "name": "Question box title",
+      "x": 193.1,
+      "y": 1145.2,
+      "w": 693.79,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Any titles to suggest?"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1800
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-g",
+      "type": "shape",
+      "name": "Answer field",
+      "shape": "rect",
+      "x": 193.1,
+      "y": 1269.4,
+      "w": 693.79,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fffaf8"
+      },
+      "radius": 21.6,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1800
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-h",
+      "type": "text",
+      "name": "Answer hint",
+      "x": 225.5,
+      "y": 1286.68,
+      "w": 628.99,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Type something…"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#674548"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1800
+       }
+      }
+     },
+     {
+      "id": "st6b-poll-books-i",
+      "type": "text",
+      "name": "Brand",
+      "x": 86.4,
+      "y": 1651.2,
+      "w": 907.2,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Paper Lantern Book Club"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#674548"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2000
+       }
+      }
+     }
+    ],
+    "durationMs": 6500
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "st6b-poll-books",
+   "locale": "en",
+   "tags": [
+    "story",
+    "instagram story",
+    "facebook story",
+    "whatsapp status",
+    "story template",
+    "vertical",
+    "vertical story",
+    "9:16",
+    "1080x1920",
+    "social media",
+    "topic:education",
+    "topic:lifestyle",
+    "style:professional",
+    "professional",
+    "corporate",
+    "clean",
+    "business",
+    "poll",
+    "vote",
+    "book club",
+    "reading",
+    "question box",
+    "blush pink",
+    "rose",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated story",
+    "reel",
+    "tiktok",
+    "pink",
+    "soft",
+    "editorial serif",
+    "english"
+   ]
+  }
+ }
+}

@@ -4,6 +4,7 @@
  * own illustrations, template rows by theme (cards open the preview modal), theme tiles, bento "all the tools",
  * honest numbers from the manifests, FAQ, CTA band. English only. JS: menu.js + rows.js + tpl.js (all tiny).
  */
+import ImportCard from '../components/ImportCard.astro'; // WP23
 import SiteLayout from '../layouts/SiteLayout.astro';
 import Faq from '../components/Faq.astro';
 import TemplateRow from '../components/TemplateRow.astro';
@@ -200,6 +201,8 @@ const start = editorHref(lang, { size: DEFAULT_SIZE });
       </div>
     </div>
   </section>
+
+  <ImportCard />
 
   <section class="xsec xsec--tint" aria-labelledby="rows-h">
     <div class="wrap">

@@ -53,12 +53,31 @@ export function fromBase64Url(s: string): Uint8Array {
   return out;
 }
 
-async function pipe(data: Uint8Array, t: CompressionStream | DecompressionStream): Promise<Uint8Array> {
+/** Largest decompressed share payload (JSON text). Real designs are far below this; it stops "zip bomb" links. */
+export const MAX_SHARE_JSON = 20 * 1024 * 1024;
+
+async function pipe(data: Uint8Array, t: CompressionStream | DecompressionStream, max = Infinity): Promise<Uint8Array> {
   const s = new Blob([data as BlobPart]).stream().pipeThrough(t as unknown as ReadableWritablePair<Uint8Array, Uint8Array>);
-  return new Uint8Array(await new Response(s).arrayBuffer());
+  const rd = s.getReader();
+  const parts: Uint8Array[] = [];
+  let n = 0;
+  for (;;) {
+    const { done, value } = await rd.read();
+    if (done) break;
+    n += value.length;
+    if (n > max) {
+      await rd.cancel().catch(() => {});
+      throw new Error('share data too large');
+    }
+    parts.push(value);
+  }
+  const out = new Uint8Array(n);
+  let o = 0;
+  for (const p of parts) (out.set(p, o), (o += p.length));
+  return out;
 }
 export const deflate = (d: Uint8Array) => pipe(d, new CompressionStream('deflate-raw'));
-export const inflate = (d: Uint8Array) => pipe(d, new DecompressionStream('deflate-raw'));
+export const inflate = (d: Uint8Array, max = MAX_SHARE_JSON) => pipe(d, new DecompressionStream('deflate-raw'), max);
 
 export async function packDoc(doc: DesignDoc): Promise<string> {
   return SHARE_VERSION + toBase64Url(await deflate(new TextEncoder().encode(JSON.stringify(doc))));

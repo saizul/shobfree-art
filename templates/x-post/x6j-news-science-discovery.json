@@ -1,0 +1,499 @@
+{
+ "id": "x6j-news-science-discovery",
+ "title": {
+  "en": "Science News Breaking X Post"
+ },
+ "category": "x-post",
+ "size": {
+  "w": 1600,
+  "h": 900,
+  "presetId": "x-post"
+ },
+ "tags": [
+  "x post",
+  "twitter post",
+  "tweet image",
+  "x image",
+  "social media post",
+  "landscape",
+  "widescreen",
+  "16:9",
+  "topic:news",
+  "topic:science",
+  "news",
+  "update",
+  "announcement",
+  "media",
+  "science",
+  "research",
+  "lab",
+  "style:modern",
+  "modern",
+  "trendy",
+  "contemporary",
+  "bold type",
+  "science news",
+  "discovery",
+  "headline",
+  "midnight blue",
+  "periwinkle",
+  "focused",
+  "editorial grotesk",
+  "english",
+  "editable",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated tweet"
+ ],
+ "locale": "en",
+ "fonts": [
+  "readex-pro",
+  "schibsted-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "x6j-news-science-discovery",
+  "name": "Science News Breaking X Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1600,
+   "h": 900,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "x-post"
+  },
+  "pages": [
+   {
+    "id": "x6j-news-science-discovery-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0c1220"
+    },
+    "objects": [
+     {
+      "id": "x6j-news-science-discovery-0",
+      "type": "image",
+      "name": "News photo",
+      "asset": "stocknature-07",
+      "x": 880,
+      "y": 0,
+      "w": 720,
+      "h": 819,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 273,
+       "y": 0,
+       "w": 1055,
+       "h": 1200
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "x6j-news-science-discovery-2",
+      "type": "shape",
+      "name": "Badge shape",
+      "shape": "rect",
+      "x": 54,
+      "y": 54,
+      "w": 157.26,
+      "h": 45.54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#7aa2ff"
+      },
+      "radius": 3.6,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 500,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "x6j-news-science-discovery-1",
+      "type": "text",
+      "name": "Badge text",
+      "x": 72.63,
+      "y": 63.32,
+      "w": 120,
+      "h": 26.91,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Science"
+       }
+      ],
+      "font": "readex-pro",
+      "size": 20.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.3,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#141210"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 500,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "x6j-news-science-discovery-3",
+      "type": "text",
+      "name": "Time",
+      "x": 440,
+      "y": 59.4,
+      "w": 386,
+      "h": 26.91,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Just now"
+       }
+      ],
+      "font": "readex-pro",
+      "size": 20.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a9b4cc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "x6j-news-science-discovery-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 54,
+      "y": 126.54,
+      "w": 772,
+      "h": 253.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Students map "
+       },
+       {
+        "text": "a new cave system",
+        "fill": "#7aa2ff",
+        "font": "schibsted-grotesk",
+        "weight": 500,
+        "italic": true
+       },
+       {
+        "text": " under the hills"
+       }
+      ],
+      "font": "schibsted-grotesk",
+      "size": 84.6,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#eef2fb"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "x6j-news-science-discovery-5",
+      "type": "text",
+      "name": "Standfirst",
+      "x": 54,
+      "y": 401.94,
+      "w": 772,
+      "h": 89.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Three kilometres of passages surveyed by a university club over one summer."
+       }
+      ],
+      "font": "readex-pro",
+      "size": 29.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a9b4cc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "x6j-news-science-discovery-6",
+      "type": "shape",
+      "name": "Ticker band",
+      "shape": "rect",
+      "x": 0,
+      "y": 819,
+      "w": 1600,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#eef2fb"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "x6j-news-science-discovery-8",
+      "type": "shape",
+      "name": "Badge shape",
+      "shape": "rect",
+      "x": 0,
+      "y": 819,
+      "w": 142.88,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#7aa2ff"
+      },
+      "radius": 0,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 500,
+        "delayMs": 1000
+       }
+      }
+     },
+     {
+      "id": "x6j-news-science-discovery-7",
+      "type": "text",
+      "name": "Badge text",
+      "x": 19.44,
+      "y": 845.46,
+      "w": 104,
+      "h": 28.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Latest"
+       }
+      ],
+      "font": "readex-pro",
+      "size": 21.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.3,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#141210"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 500,
+        "delayMs": 1000
+       }
+      }
+     },
+     {
+      "id": "x6j-news-science-discovery-9",
+      "type": "text",
+      "name": "Ticker",
+      "x": 165.38,
+      "y": 843.3,
+      "w": 1088.12,
+      "h": 32.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Full maps on our site   •   Photo gallery tonight   •   Q and A Thursday"
+       }
+      ],
+      "font": "readex-pro",
+      "size": 21.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0c1220"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 1200
+       }
+      }
+     },
+     {
+      "id": "x6j-news-science-discovery-a",
+      "type": "text",
+      "name": "Source",
+      "x": 1258,
+      "y": 845.46,
+      "w": 288,
+      "h": 28.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lakeview Science"
+       }
+      ],
+      "font": "readex-pro",
+      "size": 21.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.3,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0c1220"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 1200
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {
+   "stocknature-07": {
+    "id": "stocknature-07",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/stocknature-07.webp",
+    "name": "stocknature-07"
+   }
+  },
+  "meta": {
+   "templateId": "x6j-news-science-discovery",
+   "locale": "en",
+   "tags": [
+    "x post",
+    "twitter post",
+    "tweet image",
+    "x image",
+    "social media post",
+    "landscape",
+    "widescreen",
+    "16:9",
+    "topic:news",
+    "topic:science",
+    "news",
+    "update",
+    "announcement",
+    "media",
+    "science",
+    "research",
+    "lab",
+    "style:modern",
+    "modern",
+    "trendy",
+    "contemporary",
+    "bold type",
+    "science news",
+    "discovery",
+    "headline",
+    "midnight blue",
+    "periwinkle",
+    "focused",
+    "editorial grotesk",
+    "english",
+    "editable",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated tweet"
+   ]
+  }
+ }
+}
