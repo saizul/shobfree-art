@@ -1,0 +1,683 @@
+{
+ "id": "ap5c-book-bedtime",
+ "title": {
+  "en": "Bedtime Stories Book Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "portrait 4:5",
+  "instagram portrait",
+  "topic:kids",
+  "topic:love",
+  "kids",
+  "children",
+  "family",
+  "parents",
+  "bedtime story",
+  "good night",
+  "parenting",
+  "storybook",
+  "navy",
+  "dark blue",
+  "techy",
+  "script",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-book-bedtime",
+  "name": "Bedtime Stories Book Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "ap5c-book-bedtime-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.5,
+     "cy": 0.75,
+     "r": 0.9,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#493854"
+      },
+      {
+       "o": 1,
+       "c": "#0f172a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ap5c-book-bedtime-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 928.8,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Night night"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 27,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-bedtime-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 129.6,
+      "w": 928.8,
+      "h": 101.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "One more story, then sleep"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 96.8,
+      "weight": 500,
+      "italic": true,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-bedtime-2",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 257.16,
+      "w": 928.8,
+      "h": 55.86,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Our favourite bedtime books this month."
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 39.9,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 750
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-bedtime-7",
+      "type": "group",
+      "name": "Open book",
+      "x": 152.28,
+      "y": 877.31,
+      "w": 775.44,
+      "h": 289.09,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-book-bedtime-3",
+        "type": "shape",
+        "name": "Book cover",
+        "shape": "rect",
+        "x": 152.28,
+        "y": 898.91,
+        "w": 775.44,
+        "h": 267.49,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#38bdf8"
+        },
+        "radius": 16.200000000000003
+       },
+       {
+        "id": "ap5c-book-bedtime-4",
+        "type": "shape",
+        "name": "Left page",
+        "shape": "path",
+        "x": 168.48,
+        "y": 877.31,
+        "w": 743.04,
+        "h": 267.49,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#fffdf6"
+        },
+        "d": "M371.52 32.099328C267.4944 0 104.02560000000001 0 0 21.399552V267.4944C104.02560000000001 246.09484799999998 267.4944 246.09484799999998 371.52 267.4944Z",
+        "stroke": {
+         "c": "#9cdefc",
+         "w": 2.16
+        }
+       },
+       {
+        "id": "ap5c-book-bedtime-5",
+        "type": "shape",
+        "name": "Right page",
+        "shape": "path",
+        "x": 168.48,
+        "y": 877.31,
+        "w": 743.04,
+        "h": 267.49,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#fffaf0"
+        },
+        "d": "M371.52 32.099328C475.5456 0 639.0143999999999 0 743.04 21.399552V267.4944C639.0143999999999 246.09484799999998 475.5456 246.09484799999998 371.52 267.4944Z",
+        "stroke": {
+         "c": "#9cdefc",
+         "w": 2.16
+        }
+       },
+       {
+        "id": "ap5c-book-bedtime-6",
+        "type": "shape",
+        "name": "Text lines",
+        "shape": "path",
+        "x": 168.48,
+        "y": 877.31,
+        "w": 743.04,
+        "h": 267.49,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#57534e40"
+        },
+        "d": "M62.1 85.6H309.4Q312.1 85.6 312.1 88.3V88.3Q312.1 91 309.4 91H62.1Q59.4 91 59.4 88.3V88.3Q59.4 85.6 62.1 85.6ZM433.7 85.6H680.9Q683.6 85.6 683.6 88.3V88.3Q683.6 91 680.9 91H433.7Q431 91 431 88.3V88.3Q431 85.6 433.7 85.6ZM62.1 125.7H309.4Q312.1 125.7 312.1 128.4V128.4Q312.1 131.1 309.4 131.1H62.1Q59.4 131.1 59.4 128.4V128.4Q59.4 125.7 62.1 125.7ZM433.7 125.7H680.9Q683.6 125.7 683.6 128.4V128.4Q683.6 131.1 680.9 131.1H433.7Q431 131.1 431 128.4V128.4Q431 125.7 433.7 125.7ZM62.1 165.8H309.4Q312.1 165.8 312.1 168.5V168.5Q312.1 171.2 309.4 171.2H62.1Q59.4 171.2 59.4 168.5V168.5Q59.4 165.8 62.1 165.8ZM433.7 165.8H680.9Q683.6 165.8 683.6 168.5V168.5Q683.6 171.2 680.9 171.2H433.7Q431 171.2 431 168.5V168.5Q431 165.8 433.7 165.8ZM62.1 206H309.4Q312.1 206 312.1 208.7V208.7Q312.1 211.4 309.4 211.4H62.1Q59.4 211.4 59.4 208.7V208.7Q59.4 206 62.1 206ZM433.7 206H680.9Q683.6 206 683.6 208.7V208.7Q683.6 211.4 680.9 211.4H433.7Q431 211.4 431 208.7V208.7Q431 206 433.7 206Z"
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-bedtime-8",
+      "type": "shape",
+      "name": "Moon",
+      "shape": "path",
+      "x": 464.4,
+      "y": 553.31,
+      "w": 151.2,
+      "h": 151.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd86b"
+      },
+      "d": "M93.74400000000001 0A75.60000000000001 75.60000000000001 0 1 0 151.20000000000002 93.74400000000001A60.48000000000001 60.48000000000001 0 1 1 93.74400000000001 0Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1100
+       },
+       "emphasis": {
+        "type": "hop",
+        "ms": 2600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-bedtime-9",
+      "type": "shape",
+      "name": "Star 1",
+      "shape": "path",
+      "x": 248.35,
+      "y": 787.46,
+      "w": 46.22,
+      "h": 46.22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd86b"
+      },
+      "d": "M23.1 0Q30.5 15.7 46.2 23.1Q30.5 30.5 23.1 46.2Q15.7 30.5 0 23.1Q15.7 15.7 23.1 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-bedtime-a",
+      "type": "shape",
+      "name": "Star 2",
+      "shape": "path",
+      "x": 313.65,
+      "y": 749.8,
+      "w": 33.04,
+      "h": 33.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      },
+      "d": "M16.5 0Q21.8 11.2 33 16.5Q21.8 21.8 16.5 33Q11.2 21.8 0 16.5Q11.2 11.2 16.5 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1420
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-bedtime-b",
+      "type": "shape",
+      "name": "Star 3",
+      "shape": "path",
+      "x": 407.77,
+      "y": 713.56,
+      "w": 34.77,
+      "h": 34.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd86b"
+      },
+      "d": "M17.4 0Q22.9 11.8 34.8 17.4Q22.9 22.9 17.4 34.8Q11.8 22.9 0 17.4Q11.8 11.8 17.4 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1540
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-bedtime-c",
+      "type": "shape",
+      "name": "Star 4",
+      "shape": "path",
+      "x": 523.49,
+      "y": 703.1,
+      "w": 33.03,
+      "h": 33.03,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      },
+      "d": "M16.5 0Q21.8 11.2 33 16.5Q21.8 21.8 16.5 33Q11.2 21.8 0 16.5Q11.2 11.2 16.5 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1660
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-bedtime-d",
+      "type": "shape",
+      "name": "Star 5",
+      "shape": "path",
+      "x": 638.28,
+      "y": 715.2,
+      "w": 33.13,
+      "h": 33.13,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd86b"
+      },
+      "d": "M16.6 0Q21.9 11.3 33.1 16.6Q21.9 21.9 16.6 33.1Q11.3 21.9 0 16.6Q11.3 11.3 16.6 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1780
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-bedtime-e",
+      "type": "shape",
+      "name": "Star 6",
+      "shape": "path",
+      "x": 733.03,
+      "y": 749.24,
+      "w": 33.6,
+      "h": 33.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      },
+      "d": "M16.8 0Q22.2 11.4 33.6 16.8Q22.2 22.2 16.8 33.6Q11.4 22.2 0 16.8Q11.4 11.4 16.8 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1900
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-bedtime-f",
+      "type": "shape",
+      "name": "Star 7",
+      "shape": "path",
+      "x": 788.42,
+      "y": 793.44,
+      "w": 40.24,
+      "h": 40.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd86b"
+      },
+      "d": "M20.1 0Q26.6 13.7 40.2 20.1Q26.6 26.6 20.1 40.2Q13.7 26.6 0 20.1Q13.7 13.7 20.1 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2020
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-bedtime-h",
+      "type": "shape",
+      "name": "Info chip 1",
+      "shape": "rect",
+      "x": 294.8,
+      "y": 1198.8,
+      "w": 212.56,
+      "h": 54.57,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 27.285000000000004,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 2300
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-bedtime-g",
+      "type": "text",
+      "name": "Info 1",
+      "x": 312.2,
+      "y": 1209,
+      "w": 178,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New list"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 2300
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-bedtime-j",
+      "type": "shape",
+      "name": "Info chip 2",
+      "shape": "rect",
+      "x": 524.64,
+      "y": 1198.8,
+      "w": 260.56,
+      "h": 54.57,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 27.285000000000004,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 2480
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-bedtime-i",
+      "type": "text",
+      "name": "Info 2",
+      "x": 542.2,
+      "y": 1209,
+      "w": 226,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "link in bio"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 2480
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5c-book-bedtime",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "portrait 4:5",
+    "instagram portrait",
+    "topic:kids",
+    "topic:love",
+    "kids",
+    "children",
+    "family",
+    "parents",
+    "bedtime story",
+    "good night",
+    "parenting",
+    "storybook",
+    "navy",
+    "dark blue",
+    "techy",
+    "script",
+    "english"
+   ]
+  }
+ }
+}

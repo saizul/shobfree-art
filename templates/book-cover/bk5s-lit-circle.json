@@ -1,0 +1,280 @@
+{
+ "id": "bk5s-lit-circle",
+ "title": {
+  "en": "Minimal Literary Fiction Book Cover"
+ },
+ "category": "book-cover",
+ "size": {
+  "w": 1800,
+  "h": 2700,
+  "presetId": "book-cover"
+ },
+ "tags": [
+  "book cover",
+  "book cover design",
+  "ebook cover",
+  "novel cover",
+  "paperback cover",
+  "book",
+  "self publishing",
+  "topic:minimal",
+  "topic:elegant",
+  "literary fiction",
+  "minimal cover",
+  "abstract",
+  "novel",
+  "modern classic",
+  "6x9 book cover",
+  "paperback",
+  "kdp",
+  "portrait",
+  "template",
+  "editable",
+  "print",
+  "cream",
+  "orange",
+  "warm",
+  "classic",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "eb-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bk5s-lit-circle",
+  "name": "Minimal Literary Fiction Book Cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1800,
+   "h": 2700,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "book-cover"
+  },
+  "pages": [
+   {
+    "id": "bk5s-lit-circle-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f5f1e8"
+    },
+    "objects": [
+     {
+      "id": "bk5s-lit-circle-0",
+      "type": "shape",
+      "name": "Paper grain",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1800,
+      "h": 2700,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "id": "dots",
+       "c1": "#1c19170d",
+       "c2": "#00000000",
+       "scale": 1.2
+      }
+     },
+     {
+      "id": "bk5s-lit-circle-1",
+      "type": "shape",
+      "name": "Frame",
+      "shape": "rect",
+      "x": 90,
+      "y": 90,
+      "w": 1620,
+      "h": 2520,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#9e9b94",
+       "w": 2.16
+      }
+     },
+     {
+      "id": "bk5s-lit-circle-2",
+      "type": "shape",
+      "name": "Big circle",
+      "shape": "ellipse",
+      "x": 180,
+      "y": 306,
+      "w": 1440,
+      "h": 1440,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      }
+     },
+     {
+      "id": "bk5s-lit-circle-3",
+      "type": "shape",
+      "name": "Horizon block",
+      "shape": "rect",
+      "x": 180,
+      "y": 1026,
+      "w": 1440,
+      "h": 540,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f2c14ed9"
+      },
+      "blend": "multiply"
+     },
+     {
+      "id": "bk5s-lit-circle-4",
+      "type": "text",
+      "name": "Title",
+      "x": 180,
+      "y": 1978.38,
+      "w": 1440,
+      "h": 189,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Quiet Season"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 180,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bk5s-lit-circle-5",
+      "type": "text",
+      "name": "Series",
+      "x": 180,
+      "y": 2192.58,
+      "w": 1440,
+      "h": 46.66,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A novel"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 43.2,
+      "weight": 400,
+      "italic": true,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bk5s-lit-circle-6",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 792,
+      "y": 2268.04,
+      "w": 216,
+      "h": 3.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      }
+     },
+     {
+      "id": "bk5s-lit-circle-7",
+      "type": "text",
+      "name": "Author",
+      "x": 180,
+      "y": 2307.64,
+      "w": 1440,
+      "h": 69.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Iris Vale"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 64.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0.2,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "bk5s-lit-circle",
+   "locale": "en",
+   "tags": [
+    "book cover",
+    "book cover design",
+    "ebook cover",
+    "novel cover",
+    "paperback cover",
+    "book",
+    "self publishing",
+    "topic:minimal",
+    "topic:elegant",
+    "literary fiction",
+    "minimal cover",
+    "abstract",
+    "novel",
+    "modern classic",
+    "6x9 book cover",
+    "paperback",
+    "kdp",
+    "portrait",
+    "template",
+    "editable",
+    "print",
+    "cream",
+    "orange",
+    "warm",
+    "classic",
+    "english"
+   ]
+  }
+ }
+}

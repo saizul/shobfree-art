@@ -1,0 +1,397 @@
+{
+ "id": "ap5b-quote-photo-books",
+ "title": {
+  "en": "Library Photo Quote Animation"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "animated post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated social post",
+  "social media post",
+  "topic:education",
+  "topic:lifestyle",
+  "quote",
+  "quote post",
+  "inspirational quote",
+  "saying",
+  "words of wisdom",
+  "quote card",
+  "book quote",
+  "library",
+  "reading",
+  "portrait 4:5",
+  "instagram portrait",
+  "instagram post",
+  "instagram video",
+  "cream",
+  "orange",
+  "warm",
+  "serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "playfair-display",
+  "lora"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5b-quote-photo-books",
+  "name": "Library Photo Quote Animation",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "ap5b-quote-photo-books-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f7f3ec"
+    },
+    "objects": [
+     {
+      "id": "ap5b-quote-photo-books-0",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "books-11",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 702,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 80,
+       "w": 1600,
+       "h": 1040
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 1000,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5b-quote-photo-books-1",
+      "type": "shape",
+      "name": "Card shadow",
+      "shape": "rect",
+      "x": 97.2,
+      "y": 594,
+      "w": 928.8,
+      "h": 702,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "radius": 21.6,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "ap5b-quote-photo-books-2",
+      "type": "shape",
+      "name": "Card",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 572.4,
+      "w": 928.8,
+      "h": 702,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 21.6,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "ap5b-quote-photo-books-3",
+      "type": "shape",
+      "name": "Quote marks",
+      "shape": "path",
+      "x": 140.4,
+      "y": 528.66,
+      "w": 97.2,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "d": "M42.8 56.4L41.7 63L38.7 68.9L34 73.7L28 76.7L21.4 77.8L14.8 76.7L8.8 73.7L4.1 68.9L1 63L0 56.4L1 49.8L4.1 43.8L8.8 39.1L14.8 36L21.4 35L28 36L34 39.1L38.7 43.8L41.7 49.8L42.8 56.4ZM3.2 54.2L19.2 43.5L36.4 0L42.8 4.7L41.7 56.4ZM97.2 56.4L96.2 63L93.1 68.9L88.4 73.7L82.4 76.7L75.8 77.8L69.2 76.7L63.2 73.7L58.5 68.9L55.5 63L54.4 56.4L55.5 49.8L58.5 43.8L63.2 39.1L69.2 36L75.8 35L82.4 36L88.4 39.1L93.1 43.8L96.2 49.8L97.2 56.4ZM57.6 54.2L73.7 43.5L90.8 0L97.2 4.7L96.1 56.4Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 900
+       },
+       "emphasis": {
+        "type": "hop",
+        "ms": 2800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5b-quote-photo-books-4",
+      "type": "text",
+      "name": "Quote",
+      "x": 140.4,
+      "y": 796.14,
+      "w": 799.2,
+      "h": 149.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A shelf of books is a room full of open doors."
+       }
+      ],
+      "font": "playfair-display",
+      "size": 69.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "ap5b-quote-photo-books-5",
+      "type": "text",
+      "name": "Author",
+      "x": 140.4,
+      "y": 971.32,
+      "w": 799.2,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Henry Ash"
+       }
+      ],
+      "font": "lora",
+      "size": 33.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ap5b-quote-photo-books-6",
+      "type": "text",
+      "name": "Role",
+      "x": 140.4,
+      "y": 1026.97,
+      "w": 799.2,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Librarian"
+       }
+      ],
+      "font": "lora",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1650
+       }
+      }
+     },
+     {
+      "id": "ap5b-quote-photo-books-8",
+      "type": "shape",
+      "name": "Handle chip",
+      "shape": "rect",
+      "x": 624.28,
+      "y": 36.72,
+      "w": 395.24,
+      "h": 59.43,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0000008c"
+      },
+      "radius": 29.715,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1800
+       }
+      }
+     },
+     {
+      "id": "ap5b-quote-photo-books-7",
+      "type": "text",
+      "name": "Handle",
+      "x": 639.4,
+      "y": 45.36,
+      "w": 365,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@inkwell.example"
+       }
+      ],
+      "font": "lora",
+      "size": 28.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1800
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {
+   "books-11": {
+    "id": "books-11",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/books-11.webp",
+    "name": "books-11"
+   }
+  },
+  "meta": {
+   "templateId": "ap5b-quote-photo-books",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated social post",
+    "social media post",
+    "topic:education",
+    "topic:lifestyle",
+    "quote",
+    "quote post",
+    "inspirational quote",
+    "saying",
+    "words of wisdom",
+    "quote card",
+    "book quote",
+    "library",
+    "reading",
+    "portrait 4:5",
+    "instagram portrait",
+    "instagram post",
+    "instagram video",
+    "cream",
+    "orange",
+    "warm",
+    "serif",
+    "english"
+   ]
+  }
+ }
+}

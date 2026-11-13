@@ -1,0 +1,619 @@
+{
+ "id": "pp5f-spec-blender",
+ "title": {
+  "en": "Blender Spec Sheet Product Image"
+ },
+ "category": "product-photo",
+ "size": {
+  "w": 2000,
+  "h": 2000,
+  "presetId": "product-photo"
+ },
+ "tags": [
+  "product image",
+  "product photo",
+  "ecommerce image",
+  "listing image",
+  "marketplace listing",
+  "online store",
+  "product listing",
+  "square 1:1",
+  "shop image",
+  "drop-in frame",
+  "topic:food",
+  "topic:health",
+  "spec sheet",
+  "kitchen appliance",
+  "mint green",
+  "green",
+  "fresh",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans",
+  "archivo-black"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pp5f-spec-blender",
+  "name": "Blender Spec Sheet Product Image",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2000,
+   "h": 2000,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "product-photo"
+  },
+  "pages": [
+   {
+    "id": "pp5f-spec-blender-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "pp5f-spec-blender-0",
+      "type": "shape",
+      "name": "Product panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 2000,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c6f3df"
+      }
+     },
+     {
+      "id": "pp5f-spec-blender-1",
+      "type": "shape",
+      "name": "Floor shadow",
+      "shape": "ellipse",
+      "x": 192,
+      "y": 1278.08,
+      "w": 576,
+      "h": 69.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#00000024"
+      }
+     },
+     {
+      "id": "pp5f-spec-blender-2",
+      "type": "image",
+      "name": "Product frame",
+      "asset": "food-20",
+      "x": 120,
+      "y": 440,
+      "w": 720,
+      "h": 864,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 300,
+       "y": 0,
+       "w": 1000,
+       "h": 1200
+      },
+      "radius": 60,
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "pp5f-spec-blender-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 1080,
+      "y": 160,
+      "w": 800,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Specs"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 60,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-blender-4",
+      "type": "text",
+      "name": "Title",
+      "x": 1080,
+      "y": 260,
+      "w": 800,
+      "h": 268.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Smoothie Blender"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 128,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-blender-5",
+      "type": "shape",
+      "name": "Spec rule 1",
+      "shape": "rect",
+      "x": 1080,
+      "y": 628.8,
+      "w": 800,
+      "h": 5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b1f"
+      }
+     },
+     {
+      "id": "pp5f-spec-blender-6",
+      "type": "icon",
+      "name": "Spec icon 1",
+      "icon": "lucide:zap",
+      "x": 1080,
+      "y": 705.2,
+      "w": 100,
+      "h": 100,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      }
+     },
+     {
+      "id": "pp5f-spec-blender-7",
+      "type": "text",
+      "name": "Spec label 1",
+      "x": 1228,
+      "y": 677,
+      "w": 400,
+      "h": 78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Power"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 52,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-blender-8",
+      "type": "text",
+      "name": "Spec value 1",
+      "x": 1228,
+      "y": 755,
+      "w": 652,
+      "h": 78.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1000 W"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 80,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-blender-9",
+      "type": "shape",
+      "name": "Spec rule 2",
+      "shape": "rect",
+      "x": 1080,
+      "y": 881.6,
+      "w": 800,
+      "h": 5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b1f"
+      }
+     },
+     {
+      "id": "pp5f-spec-blender-a",
+      "type": "icon",
+      "name": "Spec icon 2",
+      "icon": "lucide:glass-water",
+      "x": 1080,
+      "y": 958,
+      "w": 100,
+      "h": 100,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      }
+     },
+     {
+      "id": "pp5f-spec-blender-b",
+      "type": "text",
+      "name": "Spec label 2",
+      "x": 1228,
+      "y": 929.8,
+      "w": 400,
+      "h": 78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Jar"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 52,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-blender-c",
+      "type": "text",
+      "name": "Spec value 2",
+      "x": 1228,
+      "y": 1007.8,
+      "w": 652,
+      "h": 78.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1.5 L"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 80,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-blender-d",
+      "type": "shape",
+      "name": "Spec rule 3",
+      "shape": "rect",
+      "x": 1080,
+      "y": 1134.4,
+      "w": 800,
+      "h": 5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b1f"
+      }
+     },
+     {
+      "id": "pp5f-spec-blender-e",
+      "type": "icon",
+      "name": "Spec icon 3",
+      "icon": "lucide:timer",
+      "x": 1080,
+      "y": 1210.8,
+      "w": 100,
+      "h": 100,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      }
+     },
+     {
+      "id": "pp5f-spec-blender-f",
+      "type": "text",
+      "name": "Spec label 3",
+      "x": 1228,
+      "y": 1182.6,
+      "w": 400,
+      "h": 78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Programs"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 52,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-blender-g",
+      "type": "text",
+      "name": "Spec value 3",
+      "x": 1228,
+      "y": 1260.6,
+      "w": 652,
+      "h": 78.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5 presets"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 80,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-blender-h",
+      "type": "shape",
+      "name": "Spec rule 4",
+      "shape": "rect",
+      "x": 1080,
+      "y": 1387.2,
+      "w": 800,
+      "h": 5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b1f"
+      }
+     },
+     {
+      "id": "pp5f-spec-blender-i",
+      "type": "icon",
+      "name": "Spec icon 4",
+      "icon": "lucide:shield-check",
+      "x": 1080,
+      "y": 1463.6,
+      "w": 100,
+      "h": 100,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      }
+     },
+     {
+      "id": "pp5f-spec-blender-j",
+      "type": "text",
+      "name": "Spec label 4",
+      "x": 1228,
+      "y": 1435.3999999999999,
+      "w": 400,
+      "h": 78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Warranty"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 52,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-blender-k",
+      "type": "text",
+      "name": "Spec value 4",
+      "x": 1228,
+      "y": 1513.3999999999999,
+      "w": 652,
+      "h": 78.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2 years"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 80,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-blender-l",
+      "type": "text",
+      "name": "Price",
+      "x": 1080,
+      "y": 1740,
+      "w": 239,
+      "h": 117.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$79"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 120,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-blender-m",
+      "type": "text",
+      "name": "Brand",
+      "x": 120,
+      "y": 120,
+      "w": 800,
+      "h": 78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kitchenly"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 52,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-20": {
+    "id": "food-20",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/food-20.webp",
+    "name": "food-20"
+   }
+  },
+  "meta": {
+   "templateId": "pp5f-spec-blender",
+   "locale": "en",
+   "tags": [
+    "product image",
+    "product photo",
+    "ecommerce image",
+    "listing image",
+    "marketplace listing",
+    "online store",
+    "product listing",
+    "square 1:1",
+    "shop image",
+    "drop-in frame",
+    "topic:food",
+    "topic:health",
+    "spec sheet",
+    "kitchen appliance",
+    "mint green",
+    "green",
+    "fresh",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

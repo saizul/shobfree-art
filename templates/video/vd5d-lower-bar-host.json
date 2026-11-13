@@ -1,0 +1,349 @@
+{
+ "id": "vd5d-lower-bar-host",
+ "title": {
+  "en": "Travel Host Lower Third"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "video",
+  "youtube video",
+  "video template",
+  "landscape video",
+  "hd video",
+  "1080p",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "topic:travel",
+  "lower third",
+  "name title",
+  "caption bar",
+  "name tag",
+  "broadcast graphics",
+  "host name",
+  "travel show",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "cream",
+  "orange",
+  "warm",
+  "editorial serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-serif-display",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vd5d-lower-bar-host",
+  "name": "Travel Host Lower Third",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vd5d-lower-bar-host-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#efe7da"
+    },
+    "objects": [
+     {
+      "id": "vd5d-lower-bar-host-0",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-12",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 348,
+       "w": 1038,
+       "h": 584
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-bar-host-3",
+      "type": "shape",
+      "name": "Accent block",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 829.78,
+      "w": 17.28,
+      "h": 185.42,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 500,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-bar-host-4",
+      "type": "shape",
+      "name": "Name card",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 829.78,
+      "w": 508.8,
+      "h": 104.42,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 600,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-bar-host-5",
+      "type": "shape",
+      "name": "Role card",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 934.2,
+      "w": 566.8,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 500,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-bar-host-1",
+      "type": "text",
+      "name": "Name",
+      "x": 129.60000000000002,
+      "y": 851.3800000000001,
+      "w": 220,
+      "h": 61.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ivy Moss"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 58.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-bar-host-2",
+      "type": "text",
+      "name": "Role",
+      "x": 118.80000000000001,
+      "y": 950.4000000000001,
+      "w": 502,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Your guide in Riverton"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-bar-host-7",
+      "type": "shape",
+      "name": "Channel bug shape",
+      "shape": "rect",
+      "x": 1621.54,
+      "y": 64.8,
+      "w": 233.66,
+      "h": 64.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917cc"
+      },
+      "radius": 32.385000000000005,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-bar-host-6",
+      "type": "text",
+      "name": "Channel bug",
+      "x": 1644.872,
+      "y": 77.76000000000002,
+      "w": 187,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Far & Near"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f7f3ec"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     }
+    ],
+    "durationMs": 6000
+   }
+  ],
+  "assets": {
+   "city-12": {
+    "id": "city-12",
+    "mime": "image/webp",
+    "w": 1038,
+    "h": 1280,
+    "url": "/templates/assets/city-12.webp",
+    "name": "city-12"
+   }
+  },
+  "meta": {
+   "templateId": "vd5d-lower-bar-host",
+   "locale": "en",
+   "tags": [
+    "video",
+    "youtube video",
+    "video template",
+    "landscape video",
+    "hd video",
+    "1080p",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "topic:travel",
+    "lower third",
+    "name title",
+    "caption bar",
+    "name tag",
+    "broadcast graphics",
+    "host name",
+    "travel show",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "cream",
+    "orange",
+    "warm",
+    "editorial serif",
+    "english"
+   ]
+  }
+ }
+}

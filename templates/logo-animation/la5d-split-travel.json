@@ -1,0 +1,273 @@
+{
+ "id": "la5d-split-travel",
+ "title": {
+  "en": "Travel Agency Split Tile Logo"
+ },
+ "category": "logo-animation",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "logo animation",
+  "animated logo",
+  "logo reveal",
+  "logo intro",
+  "logo sting",
+  "brand animation",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:travel",
+  "logo motion",
+  "brand intro",
+  "logo animation template",
+  "animated brand mark",
+  "travel agency",
+  "tour brand",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "teal",
+  "aqua",
+  "calm",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "poppins",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "la5d-split-travel",
+  "name": "Travel Agency Split Tile Logo",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "la5d-split-travel-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#e6f4f1"
+      },
+      {
+       "o": 1,
+       "c": "#d3ebe6"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "la5d-split-travel-0",
+      "type": "shape",
+      "name": "Left half",
+      "shape": "path",
+      "x": 306,
+      "y": 270,
+      "w": 270,
+      "h": 540,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "d": "M129.6 0L270 0L270 540L129.6 540L0 410.4L0 129.6Z",
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "la5d-split-travel-1",
+      "type": "shape",
+      "name": "Right half",
+      "shape": "path",
+      "x": 576,
+      "y": 270,
+      "w": 270,
+      "h": 540,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f4a259"
+      },
+      "d": "M0 0L140.4 0L270 129.6L270 410.4L140.4 540L0 540Z",
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "la5d-split-travel-2",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:plane",
+      "x": 424.8,
+      "y": 388.8,
+      "w": 302.4,
+      "h": 302.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0a0a0a"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 600,
+        "delayMs": 750
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "la5d-split-travel-3",
+      "type": "text",
+      "name": "Wordmark",
+      "x": 902.4,
+      "y": 322.35,
+      "w": 902.4,
+      "h": 349.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bluewave Tours"
+       }
+      ],
+      "font": "poppins",
+      "size": 162,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 700,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "la5d-split-travel-4",
+      "type": "text",
+      "name": "Tagline",
+      "x": 902.4,
+      "y": 689.55,
+      "w": 902.4,
+      "h": 68.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Small group trips"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 45.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1500
+       }
+      }
+     }
+    ],
+    "durationMs": 5000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "la5d-split-travel",
+   "locale": "en",
+   "tags": [
+    "logo animation",
+    "animated logo",
+    "logo reveal",
+    "logo intro",
+    "logo sting",
+    "brand animation",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:travel",
+    "logo motion",
+    "brand intro",
+    "logo animation template",
+    "animated brand mark",
+    "travel agency",
+    "tour brand",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "teal",
+    "aqua",
+    "calm",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

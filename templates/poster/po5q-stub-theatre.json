@@ -1,0 +1,539 @@
+{
+ "id": "po5q-stub-theatre",
+ "title": {
+  "en": "Ticket Stub Theatre Poster"
+ },
+ "category": "poster",
+ "size": {
+  "w": 3508,
+  "h": 4961,
+  "presetId": "a3"
+ },
+ "tags": [
+  "poster",
+  "print poster",
+  "wall poster",
+  "placard",
+  "topic:music",
+  "topic:elegant",
+  "theatre poster",
+  "play",
+  "ticket stub",
+  "red",
+  "gold",
+  "stage",
+  "a3",
+  "a3 poster",
+  "large print",
+  "printable",
+  "portrait",
+  "template",
+  "editable",
+  "print ready",
+  "maroon",
+  "bold",
+  "classic",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cinzel",
+  "eb-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "po5q-stub-theatre",
+  "name": "Ticket Stub Theatre Poster",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3508,
+   "h": 4961,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a3"
+  },
+  "pages": [
+   {
+    "id": "po5q-stub-theatre-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#7f1d1d"
+    },
+    "objects": [
+     {
+      "id": "po5q-stub-theatre-0",
+      "type": "shape",
+      "name": "Stub",
+      "shape": "rect",
+      "x": 0,
+      "y": 3968.8,
+      "w": 3508,
+      "h": 992.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "po5q-stub-theatre-1",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "line",
+      "x": 0,
+      "y": 3933.72,
+      "w": 3508,
+      "h": 70.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "stroke": {
+       "c": "#7f1d1d",
+       "w": 17.54,
+       "dash": [
+        17.54,
+        38.588
+       ],
+       "cap": "round"
+      }
+     },
+     {
+      "id": "po5q-stub-theatre-2",
+      "type": "shape",
+      "name": "Notch left",
+      "shape": "ellipse",
+      "x": -105.24,
+      "y": 3863.56,
+      "w": 210.48,
+      "h": 210.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      }
+     },
+     {
+      "id": "po5q-stub-theatre-3",
+      "type": "shape",
+      "name": "Notch right",
+      "shape": "ellipse",
+      "x": 3402.76,
+      "y": 3863.56,
+      "w": 210.48,
+      "h": 210.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      }
+     },
+     {
+      "id": "po5q-stub-theatre-4",
+      "type": "image",
+      "name": "Photo",
+      "asset": "night-05",
+      "x": 210.48,
+      "y": 210.48,
+      "w": 3087.04,
+      "h": 1885.18,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 45,
+       "w": 1600,
+       "h": 977
+      },
+      "mask": {
+       "d": "M0 0H1V.42A.08 .08 0 0 0 1 .58V1H0V.58A.08 .08 0 0 0 0 .42Z"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "M0 0H1V.42A.08 .08 0 0 0 1 .58V1H0V.58A.08 .08 0 0 0 0 .42Z"
+      }
+     },
+     {
+      "id": "po5q-stub-theatre-w",
+      "type": "text",
+      "name": "Kicker",
+      "x": 210.48,
+      "y": 2286.33,
+      "w": 3087.04,
+      "h": 102,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Now playing"
+       }
+      ],
+      "font": "cinzel",
+      "size": 81.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-theatre-x",
+      "type": "text",
+      "name": "Headline",
+      "x": 210.48,
+      "y": 2417.47,
+      "w": 3087.04,
+      "h": 608.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Winter Guest"
+       }
+      ],
+      "font": "cinzel",
+      "size": 320.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-theatre-y",
+      "type": "text",
+      "name": "Subhead",
+      "x": 210.48,
+      "y": 3073.04,
+      "w": 3087.04,
+      "h": 136.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A gripping new drama by Elena March"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 94.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-theatre-z",
+      "type": "icon",
+      "name": "Detail icon 1",
+      "icon": "lucide:calendar",
+      "x": 210.48,
+      "y": 3297.33,
+      "w": 100.52,
+      "h": 100.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "po5q-stub-theatre-10",
+      "type": "text",
+      "name": "Detail 1",
+      "x": 356.24,
+      "y": 3297.33,
+      "w": 2941.28,
+      "h": 136.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4 to 20 Dec"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 94.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-theatre-11",
+      "type": "icon",
+      "name": "Detail icon 2",
+      "icon": "lucide:clock",
+      "x": 210.48,
+      "y": 3469.29,
+      "w": 100.52,
+      "h": 100.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "po5q-stub-theatre-12",
+      "type": "text",
+      "name": "Detail 2",
+      "x": 356.24,
+      "y": 3469.29,
+      "w": 2941.28,
+      "h": 136.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7:30 pm"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 94.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-theatre-13",
+      "type": "icon",
+      "name": "Detail icon 3",
+      "icon": "lucide:map-pin",
+      "x": 210.48,
+      "y": 3641.25,
+      "w": 100.52,
+      "h": 100.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "po5q-stub-theatre-14",
+      "type": "text",
+      "name": "Detail 3",
+      "x": 356.24,
+      "y": 3641.25,
+      "w": 2941.28,
+      "h": 136.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lantern Theatre"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 94.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-theatre-15",
+      "type": "text",
+      "name": "Admit",
+      "x": 210.48,
+      "y": 4254.66,
+      "w": 1964.48,
+      "h": 231.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Admit one"
+       }
+      ],
+      "font": "cinzel",
+      "size": 210.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-theatre-16",
+      "type": "text",
+      "name": "Tickets",
+      "x": 210.48,
+      "y": 4521.29,
+      "w": 1964.48,
+      "h": 153.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From $18  ·  lanterntheatre.example"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 106.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-theatre-17",
+      "type": "shape",
+      "name": "Stub divider",
+      "shape": "rect",
+      "x": 2171.45,
+      "y": 4074.04,
+      "w": 7.02,
+      "h": 781.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a80"
+      }
+     },
+     {
+      "id": "po5q-stub-theatre-18",
+      "type": "text",
+      "name": "Ticket number",
+      "x": 2280.2,
+      "y": 4091.58,
+      "w": 1017.32,
+      "h": 114,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Row F · Seat 12"
+       }
+      ],
+      "font": "cinzel",
+      "size": 91.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-theatre-19",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 2280.2,
+      "y": 4275.74,
+      "w": 1017.32,
+      "h": 544.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "d": "M0 0L8.1 0L8.1 544.9L0 544.9ZM16.3 0L32.6 0L32.6 544.9L16.3 544.9ZM40.7 0L57 0L57 544.9L40.7 544.9ZM65.1 0L81.4 0L81.4 544.9L65.1 544.9ZM89.5 0L97.7 0L97.7 544.9L89.5 544.9ZM105.8 0L122.1 0L122.1 544.9L105.8 544.9ZM130.2 0L146.5 0L146.5 544.9L130.2 544.9ZM154.6 0L179 0L179 544.9L154.6 544.9ZM187.2 0L203.5 0L203.5 544.9L187.2 544.9ZM211.6 0L236 0L236 544.9L211.6 544.9ZM244.2 0L268.6 0L268.6 544.9L244.2 544.9ZM276.7 0L293 0L293 544.9L276.7 544.9ZM333.7 0L358.1 0L358.1 544.9L333.7 544.9ZM366.2 0L390.7 0L390.7 544.9L366.2 544.9ZM398.8 0L423.2 0L423.2 544.9L398.8 544.9ZM447.6 0L463.9 0L463.9 544.9L447.6 544.9ZM472 0L488.3 0L488.3 544.9L472 544.9ZM537.1 0L545.3 0L545.3 544.9L537.1 544.9ZM553.4 0L569.7 0L569.7 544.9L553.4 544.9ZM610.4 0L626.7 0L626.7 544.9L610.4 544.9ZM634.8 0L651.1 0L651.1 544.9L634.8 544.9ZM659.2 0L667.4 0L667.4 544.9L659.2 544.9ZM675.5 0L691.8 0L691.8 544.9L675.5 544.9ZM699.9 0L716.2 0L716.2 544.9L699.9 544.9ZM748.7 0L765 0L765 544.9L748.7 544.9ZM773.2 0L797.6 0L797.6 544.9L773.2 544.9ZM862.7 0L870.8 0L870.8 544.9L862.7 544.9ZM879 0L903.4 0L903.4 544.9L879 544.9ZM911.5 0L935.9 0L935.9 544.9L911.5 544.9ZM944.1 0L960.4 0L960.4 544.9L944.1 544.9ZM992.9 0L1001 0L1001 544.9L992.9 544.9Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "night-05": {
+    "id": "night-05",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/night-05.webp",
+    "name": "night-05"
+   }
+  },
+  "meta": {
+   "templateId": "po5q-stub-theatre",
+   "locale": "en",
+   "tags": [
+    "poster",
+    "print poster",
+    "wall poster",
+    "placard",
+    "topic:music",
+    "topic:elegant",
+    "theatre poster",
+    "play",
+    "ticket stub",
+    "red",
+    "gold",
+    "stage",
+    "a3",
+    "a3 poster",
+    "large print",
+    "printable",
+    "portrait",
+    "template",
+    "editable",
+    "print ready",
+    "maroon",
+    "bold",
+    "classic",
+    "english"
+   ]
+  }
+ }
+}

@@ -67,6 +67,24 @@ export const PRESETS: SizePreset[] = [
   { id: 'video-landscape', name: { en: 'Video 16:9 (1080p)', bn: 'ভিডিও ১৬:৯' }, group: 'video', w: 1920, h: 1080, unit: 'px', dpi: 96 },
   { id: 'video-vertical', name: { en: 'Vertical video / Reel / TikTok', bn: 'ভার্টিক্যাল ভিডিও' }, group: 'video', w: 1080, h: 1920, unit: 'px', dpi: 96 },
   { id: 'calendar-a4', name: { en: 'Calendar (A4 landscape)', bn: 'ক্যালেন্ডার (এ৪ আড়াআড়ি)' }, group: 'document', w: mm(297), h: mm(210), unit: 'mm', dpi: 300, display: '297 × 210 mm' },
+  // v1.5 presets (wave 5: motion, ads, screens, small print)
+  { id: 'ad-mrec', name: { en: 'Display ad 300×250', bn: 'ডিসপ্লে অ্যাড ৩০০×২৫০' }, group: 'screen', w: 300, h: 250, unit: 'px', dpi: 96 },
+  { id: 'ad-leaderboard', name: { en: 'Display ad 728×90', bn: 'ডিসপ্লে অ্যাড ৭২৮×৯০' }, group: 'screen', w: 728, h: 90, unit: 'px', dpi: 96 },
+  { id: 'ad-skyscraper', name: { en: 'Display ad 160×600', bn: 'ডিসপ্লে অ্যাড ১৬০×৬০০' }, group: 'screen', w: 160, h: 600, unit: 'px', dpi: 96 },
+  { id: 'ad-halfpage', name: { en: 'Display ad 300×600', bn: 'ডিসপ্লে অ্যাড ৩০০×৬০০' }, group: 'screen', w: 300, h: 600, unit: 'px', dpi: 96 },
+  { id: 'ad-billboard', name: { en: 'Display ad 970×250', bn: 'ডিসপ্লে অ্যাড ৯৭০×২৫০' }, group: 'screen', w: 970, h: 250, unit: 'px', dpi: 96 },
+  { id: 'sticker', name: { en: 'Sticker / GIF 500×500', bn: 'স্টিকার / জিআইএফ' }, group: 'social', w: 500, h: 500, unit: 'px', dpi: 96 },
+  { id: 'twitch-banner', name: { en: 'Twitch banner', bn: 'টুইচ ব্যানার' }, group: 'video', w: 1200, h: 480, unit: 'px', dpi: 96 },
+  { id: 'virtual-bg', name: { en: 'Video call background', bn: 'ভিডিও কল ব্যাকগ্রাউন্ড' }, group: 'screen', w: 1920, h: 1080, unit: 'px', dpi: 96 },
+  { id: 'tv-landscape', name: { en: 'Digital signage 16:9', bn: 'ডিজিটাল সাইনেজ ১৬:৯' }, group: 'screen', w: 1920, h: 1080, unit: 'px', dpi: 96 },
+  { id: 'tv-portrait', name: { en: 'Digital signage 9:16', bn: 'ডিজিটাল সাইনেজ ৯:১৬' }, group: 'screen', w: 1080, h: 1920, unit: 'px', dpi: 96 },
+  { id: 'album-cover', name: { en: 'Album cover', bn: 'অ্যালবাম কভার' }, group: 'social', w: 3000, h: 3000, unit: 'px', dpi: 96 },
+  { id: 'product-photo', name: { en: 'Product image 1:1', bn: 'প্রোডাক্ট ছবি' }, group: 'screen', w: 2000, h: 2000, unit: 'px', dpi: 96 },
+  { id: 'flashcard', name: { en: 'Flashcard 5×3 in', bn: 'ফ্ল্যাশকার্ড ৫×৩ ইঞ্চি' }, group: 'print', w: 1500, h: 900, unit: 'in', dpi: 300, display: '5 × 3 in' },
+  { id: 'door-hanger', name: { en: 'Door hanger 4.25×11 in', bn: 'ডোর হ্যাঙ্গার' }, group: 'print', w: 1275, h: 3300, unit: 'in', dpi: 300, display: '4.25 × 11 in' },
+  { id: 'table-tent', name: { en: 'Table card 4×6 in', bn: 'টেবিল কার্ড ৪×৬ ইঞ্চি' }, group: 'print', w: 1200, h: 1800, unit: 'in', dpi: 300, display: '4 × 6 in' },
+  { id: 'place-card', name: { en: 'Place card 3.5×2 in', bn: 'প্লেস কার্ড' }, group: 'print', w: 1050, h: 600, unit: 'in', dpi: 300, display: '3.5 × 2 in' },
+  { id: 'name-tag', name: { en: 'Name tag 4×3 in', bn: 'নেম ট্যাগ ৪×৩ ইঞ্চি' }, group: 'print', w: 1200, h: 900, unit: 'in', dpi: 300, display: '4 × 3 in' },
 ];
 
 export const presetById = (id: string) => PRESETS.find((p) => p.id === id);

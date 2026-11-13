@@ -1,0 +1,307 @@
+{
+ "id": "ds5g-retail-beauty",
+ "title": {
+  "en": "Beauty Counter Promo Portrait Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "tv-portrait"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "portrait 9:16",
+  "vertical screen",
+  "static",
+  "topic:ecommerce",
+  "topic:beauty",
+  "retail promo",
+  "beauty",
+  "cosmetics",
+  "in-store promo",
+  "portrait screen",
+  "pink",
+  "rose",
+  "soft",
+  "editorial serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-serif-display",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-retail-beauty",
+  "name": "Beauty Counter Promo Portrait Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-portrait"
+  },
+  "pages": [
+   {
+    "id": "ds5g-retail-beauty-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#9e4f5c"
+    },
+    "objects": [
+     {
+      "id": "ds5g-retail-beauty-0",
+      "type": "image",
+      "name": "Promo photo",
+      "asset": "beauty-02",
+      "x": 0,
+      "y": 998.4,
+      "w": 1080,
+      "h": 921.6,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 97,
+       "y": 0,
+       "w": 1406,
+       "h": 1200
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "ds5g-retail-beauty-1",
+      "type": "shape",
+      "name": "Edge",
+      "shape": "path",
+      "x": 0,
+      "y": 921.6,
+      "w": 1080,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "d": "M0 0H1080V21.6Q540 108 0 21.6Z"
+     },
+     {
+      "id": "ds5g-retail-beauty-2",
+      "type": "text",
+      "name": "Big discount",
+      "x": 64.8,
+      "y": 108,
+      "w": 950.4,
+      "h": 330.48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 324,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-retail-beauty-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 449.28,
+      "w": 950.4,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gift with purchase"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 43.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-retail-beauty-4",
+      "type": "text",
+      "name": "Offer",
+      "x": 64.8,
+      "y": 535.68,
+      "w": 950.4,
+      "h": 71.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Glow kit with any serum"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 70.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-retail-beauty-5",
+      "type": "text",
+      "name": "Offer details",
+      "x": 64.8,
+      "y": 628.88,
+      "w": 950.4,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mini cleanser, mist and balm."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-retail-beauty-7",
+      "type": "shape",
+      "name": "Dates pill",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 809.52,
+      "w": 311.8,
+      "h": 83.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 41.58
+     },
+     {
+      "id": "ds5g-retail-beauty-6",
+      "type": "text",
+      "name": "Dates",
+      "x": 97.2,
+      "y": 826.8,
+      "w": 247,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "This month"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "beauty-02": {
+    "id": "beauty-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/beauty-02.webp",
+    "name": "beauty-02"
+   }
+  },
+  "meta": {
+   "templateId": "ds5g-retail-beauty",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "portrait 9:16",
+    "vertical screen",
+    "static",
+    "topic:ecommerce",
+    "topic:beauty",
+    "retail promo",
+    "beauty",
+    "cosmetics",
+    "in-store promo",
+    "portrait screen",
+    "pink",
+    "rose",
+    "soft",
+    "editorial serif",
+    "english"
+   ]
+  }
+ }
+}

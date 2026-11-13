@@ -1,0 +1,4 @@
+/* WP22 hover-preview clips: /site-js/hover.js lays an <img class="clip"> exactly over the card's poster. */
+.clip { animation: clip-in .14s ease-out; }
+@keyframes clip-in { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .clip { display: none; } }

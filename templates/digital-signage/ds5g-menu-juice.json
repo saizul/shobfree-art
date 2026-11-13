@@ -1,0 +1,1249 @@
+{
+ "id": "ds5g-menu-juice",
+ "title": {
+  "en": "Juice Bar Menu Board Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "static",
+  "topic:food",
+  "topic:health",
+  "menu board",
+  "digital menu",
+  "restaurant screen",
+  "cafe screen",
+  "price list",
+  "juice bar",
+  "smoothies",
+  "healthy",
+  "mint green",
+  "green",
+  "fresh",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "poppins",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-menu-juice",
+  "name": "Juice Bar Menu Board Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-menu-juice-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ecfdf5"
+      },
+      {
+       "o": 1,
+       "c": "#d1fae5"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ds5g-menu-juice-0",
+      "type": "shape",
+      "name": "Header band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      }
+     },
+     {
+      "id": "ds5g-menu-juice-1",
+      "type": "text",
+      "name": "Brand",
+      "x": 54,
+      "y": 32.4,
+      "w": 960,
+      "h": 69.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Green Press"
+       }
+      ],
+      "font": "poppins",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-2",
+      "type": "text",
+      "name": "Menu title",
+      "x": 864,
+      "y": 54,
+      "w": 1002,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Juices · Smoothies · Bowls"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-3",
+      "type": "text",
+      "name": "Section Juices",
+      "x": 54,
+      "y": 216,
+      "w": 568,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Juices"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-4",
+      "type": "shape",
+      "name": "Section rule",
+      "shape": "rect",
+      "x": 54,
+      "y": 278.7,
+      "w": 568,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b4d"
+      }
+     },
+     {
+      "id": "ds5g-menu-juice-5",
+      "type": "text",
+      "name": "Price",
+      "x": 521,
+      "y": 300.3,
+      "w": 101,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6.50"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-6",
+      "type": "text",
+      "name": "Item",
+      "x": 54,
+      "y": 300.3,
+      "w": 260,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Green glow"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-7",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b73"
+      },
+      "d": "M327 335.6A2.4 2.4 0 1 1 331.7 335.6A2.4 2.4 0 1 1 327 335.6ZM339.9 335.6A2.4 2.4 0 1 1 344.7 335.6A2.4 2.4 0 1 1 339.9 335.6ZM352.9 335.6A2.4 2.4 0 1 1 357.6 335.6A2.4 2.4 0 1 1 352.9 335.6ZM365.8 335.6A2.4 2.4 0 1 1 370.6 335.6A2.4 2.4 0 1 1 365.8 335.6ZM378.8 335.6A2.4 2.4 0 1 1 383.6 335.6A2.4 2.4 0 1 1 378.8 335.6ZM391.8 335.6A2.4 2.4 0 1 1 396.5 335.6A2.4 2.4 0 1 1 391.8 335.6ZM404.7 335.6A2.4 2.4 0 1 1 409.5 335.6A2.4 2.4 0 1 1 404.7 335.6ZM417.7 335.6A2.4 2.4 0 1 1 422.4 335.6A2.4 2.4 0 1 1 417.7 335.6ZM430.6 335.6A2.4 2.4 0 1 1 435.4 335.6A2.4 2.4 0 1 1 430.6 335.6ZM443.6 335.6A2.4 2.4 0 1 1 448.4 335.6A2.4 2.4 0 1 1 443.6 335.6ZM456.6 335.6A2.4 2.4 0 1 1 461.3 335.6A2.4 2.4 0 1 1 456.6 335.6ZM469.5 335.6A2.4 2.4 0 1 1 474.3 335.6A2.4 2.4 0 1 1 469.5 335.6ZM482.5 335.6A2.4 2.4 0 1 1 487.2 335.6A2.4 2.4 0 1 1 482.5 335.6ZM495.4 335.6A2.4 2.4 0 1 1 500.2 335.6A2.4 2.4 0 1 1 495.4 335.6Z"
+     },
+     {
+      "id": "ds5g-menu-juice-8",
+      "type": "text",
+      "name": "Item note",
+      "x": 54,
+      "y": 353.65,
+      "w": 352,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kale, apple, lemon"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-9",
+      "type": "text",
+      "name": "Price",
+      "x": 521,
+      "y": 517,
+      "w": 101,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6.00"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-a",
+      "type": "text",
+      "name": "Item",
+      "x": 54,
+      "y": 517,
+      "w": 174,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sunrise"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-b",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b73"
+      },
+      "d": "M241 552.3A2.4 2.4 0 1 1 245.7 552.3A2.4 2.4 0 1 1 241 552.3ZM253.9 552.3A2.4 2.4 0 1 1 258.7 552.3A2.4 2.4 0 1 1 253.9 552.3ZM266.9 552.3A2.4 2.4 0 1 1 271.6 552.3A2.4 2.4 0 1 1 266.9 552.3ZM279.8 552.3A2.4 2.4 0 1 1 284.6 552.3A2.4 2.4 0 1 1 279.8 552.3ZM292.8 552.3A2.4 2.4 0 1 1 297.6 552.3A2.4 2.4 0 1 1 292.8 552.3ZM305.8 552.3A2.4 2.4 0 1 1 310.5 552.3A2.4 2.4 0 1 1 305.8 552.3ZM318.7 552.3A2.4 2.4 0 1 1 323.5 552.3A2.4 2.4 0 1 1 318.7 552.3ZM331.7 552.3A2.4 2.4 0 1 1 336.4 552.3A2.4 2.4 0 1 1 331.7 552.3ZM344.6 552.3A2.4 2.4 0 1 1 349.4 552.3A2.4 2.4 0 1 1 344.6 552.3ZM357.6 552.3A2.4 2.4 0 1 1 362.4 552.3A2.4 2.4 0 1 1 357.6 552.3ZM370.6 552.3A2.4 2.4 0 1 1 375.3 552.3A2.4 2.4 0 1 1 370.6 552.3ZM383.5 552.3A2.4 2.4 0 1 1 388.3 552.3A2.4 2.4 0 1 1 383.5 552.3ZM396.5 552.3A2.4 2.4 0 1 1 401.2 552.3A2.4 2.4 0 1 1 396.5 552.3ZM409.4 552.3A2.4 2.4 0 1 1 414.2 552.3A2.4 2.4 0 1 1 409.4 552.3ZM422.4 552.3A2.4 2.4 0 1 1 427.2 552.3A2.4 2.4 0 1 1 422.4 552.3ZM435.4 552.3A2.4 2.4 0 1 1 440.1 552.3A2.4 2.4 0 1 1 435.4 552.3ZM448.3 552.3A2.4 2.4 0 1 1 453.1 552.3A2.4 2.4 0 1 1 448.3 552.3ZM461.3 552.3A2.4 2.4 0 1 1 466 552.3A2.4 2.4 0 1 1 461.3 552.3ZM474.2 552.3A2.4 2.4 0 1 1 479 552.3A2.4 2.4 0 1 1 474.2 552.3ZM487.2 552.3A2.4 2.4 0 1 1 492 552.3A2.4 2.4 0 1 1 487.2 552.3ZM500.2 552.3A2.4 2.4 0 1 1 504.9 552.3A2.4 2.4 0 1 1 500.2 552.3Z"
+     },
+     {
+      "id": "ds5g-menu-juice-c",
+      "type": "text",
+      "name": "Item note",
+      "x": 54,
+      "y": 570.35,
+      "w": 352,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Orange, carrot, ginger"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-d",
+      "type": "text",
+      "name": "Price",
+      "x": 521,
+      "y": 733.7,
+      "w": 101,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6.50"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-e",
+      "type": "text",
+      "name": "Item",
+      "x": 54,
+      "y": 733.7,
+      "w": 243,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Beet boost"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-f",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b73"
+      },
+      "d": "M310 769A2.4 2.4 0 1 1 314.7 769A2.4 2.4 0 1 1 310 769ZM322.9 769A2.4 2.4 0 1 1 327.7 769A2.4 2.4 0 1 1 322.9 769ZM335.9 769A2.4 2.4 0 1 1 340.6 769A2.4 2.4 0 1 1 335.9 769ZM348.8 769A2.4 2.4 0 1 1 353.6 769A2.4 2.4 0 1 1 348.8 769ZM361.8 769A2.4 2.4 0 1 1 366.6 769A2.4 2.4 0 1 1 361.8 769ZM374.8 769A2.4 2.4 0 1 1 379.5 769A2.4 2.4 0 1 1 374.8 769ZM387.7 769A2.4 2.4 0 1 1 392.5 769A2.4 2.4 0 1 1 387.7 769ZM400.7 769A2.4 2.4 0 1 1 405.4 769A2.4 2.4 0 1 1 400.7 769ZM413.6 769A2.4 2.4 0 1 1 418.4 769A2.4 2.4 0 1 1 413.6 769ZM426.6 769A2.4 2.4 0 1 1 431.4 769A2.4 2.4 0 1 1 426.6 769ZM439.6 769A2.4 2.4 0 1 1 444.3 769A2.4 2.4 0 1 1 439.6 769ZM452.5 769A2.4 2.4 0 1 1 457.3 769A2.4 2.4 0 1 1 452.5 769ZM465.5 769A2.4 2.4 0 1 1 470.2 769A2.4 2.4 0 1 1 465.5 769ZM478.4 769A2.4 2.4 0 1 1 483.2 769A2.4 2.4 0 1 1 478.4 769ZM491.4 769A2.4 2.4 0 1 1 496.2 769A2.4 2.4 0 1 1 491.4 769Z"
+     },
+     {
+      "id": "ds5g-menu-juice-g",
+      "type": "text",
+      "name": "Item note",
+      "x": 54,
+      "y": 787.05,
+      "w": 352,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Beet, apple, mint"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-h",
+      "type": "text",
+      "name": "Section Smoothies",
+      "x": 676,
+      "y": 216,
+      "w": 568,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Smoothies"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-i",
+      "type": "shape",
+      "name": "Section rule",
+      "shape": "rect",
+      "x": 676,
+      "y": 278.7,
+      "w": 568,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b4d"
+      }
+     },
+     {
+      "id": "ds5g-menu-juice-j",
+      "type": "text",
+      "name": "Price",
+      "x": 1148,
+      "y": 300.3,
+      "w": 96,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7.00"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-k",
+      "type": "text",
+      "name": "Item",
+      "x": 676,
+      "y": 300.3,
+      "w": 250,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Berry blast"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-l",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b73"
+      },
+      "d": "M939 335.6A2.4 2.4 0 1 1 943.7 335.6A2.4 2.4 0 1 1 939 335.6ZM951.9 335.6A2.4 2.4 0 1 1 956.7 335.6A2.4 2.4 0 1 1 951.9 335.6ZM964.9 335.6A2.4 2.4 0 1 1 969.6 335.6A2.4 2.4 0 1 1 964.9 335.6ZM977.8 335.6A2.4 2.4 0 1 1 982.6 335.6A2.4 2.4 0 1 1 977.8 335.6ZM990.8 335.6A2.4 2.4 0 1 1 995.6 335.6A2.4 2.4 0 1 1 990.8 335.6ZM1003.8 335.6A2.4 2.4 0 1 1 1008.5 335.6A2.4 2.4 0 1 1 1003.8 335.6ZM1016.7 335.6A2.4 2.4 0 1 1 1021.5 335.6A2.4 2.4 0 1 1 1016.7 335.6ZM1029.7 335.6A2.4 2.4 0 1 1 1034.4 335.6A2.4 2.4 0 1 1 1029.7 335.6ZM1042.6 335.6A2.4 2.4 0 1 1 1047.4 335.6A2.4 2.4 0 1 1 1042.6 335.6ZM1055.6 335.6A2.4 2.4 0 1 1 1060.4 335.6A2.4 2.4 0 1 1 1055.6 335.6ZM1068.6 335.6A2.4 2.4 0 1 1 1073.3 335.6A2.4 2.4 0 1 1 1068.6 335.6ZM1081.5 335.6A2.4 2.4 0 1 1 1086.3 335.6A2.4 2.4 0 1 1 1081.5 335.6ZM1094.5 335.6A2.4 2.4 0 1 1 1099.2 335.6A2.4 2.4 0 1 1 1094.5 335.6ZM1107.4 335.6A2.4 2.4 0 1 1 1112.2 335.6A2.4 2.4 0 1 1 1107.4 335.6ZM1120.4 335.6A2.4 2.4 0 1 1 1125.2 335.6A2.4 2.4 0 1 1 1120.4 335.6Z"
+     },
+     {
+      "id": "ds5g-menu-juice-m",
+      "type": "text",
+      "name": "Item note",
+      "x": 676,
+      "y": 353.65,
+      "w": 352,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mixed berries, banana"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-n",
+      "type": "text",
+      "name": "Price",
+      "x": 1148,
+      "y": 517,
+      "w": 96,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7.00"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-o",
+      "type": "text",
+      "name": "Item",
+      "x": 676,
+      "y": 517,
+      "w": 189,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tropical"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-p",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b73"
+      },
+      "d": "M878 552.3A2.4 2.4 0 1 1 882.7 552.3A2.4 2.4 0 1 1 878 552.3ZM890.9 552.3A2.4 2.4 0 1 1 895.7 552.3A2.4 2.4 0 1 1 890.9 552.3ZM903.9 552.3A2.4 2.4 0 1 1 908.6 552.3A2.4 2.4 0 1 1 903.9 552.3ZM916.8 552.3A2.4 2.4 0 1 1 921.6 552.3A2.4 2.4 0 1 1 916.8 552.3ZM929.8 552.3A2.4 2.4 0 1 1 934.6 552.3A2.4 2.4 0 1 1 929.8 552.3ZM942.8 552.3A2.4 2.4 0 1 1 947.5 552.3A2.4 2.4 0 1 1 942.8 552.3ZM955.7 552.3A2.4 2.4 0 1 1 960.5 552.3A2.4 2.4 0 1 1 955.7 552.3ZM968.7 552.3A2.4 2.4 0 1 1 973.4 552.3A2.4 2.4 0 1 1 968.7 552.3ZM981.6 552.3A2.4 2.4 0 1 1 986.4 552.3A2.4 2.4 0 1 1 981.6 552.3ZM994.6 552.3A2.4 2.4 0 1 1 999.4 552.3A2.4 2.4 0 1 1 994.6 552.3ZM1007.6 552.3A2.4 2.4 0 1 1 1012.3 552.3A2.4 2.4 0 1 1 1007.6 552.3ZM1020.5 552.3A2.4 2.4 0 1 1 1025.3 552.3A2.4 2.4 0 1 1 1020.5 552.3ZM1033.5 552.3A2.4 2.4 0 1 1 1038.2 552.3A2.4 2.4 0 1 1 1033.5 552.3ZM1046.4 552.3A2.4 2.4 0 1 1 1051.2 552.3A2.4 2.4 0 1 1 1046.4 552.3ZM1059.4 552.3A2.4 2.4 0 1 1 1064.2 552.3A2.4 2.4 0 1 1 1059.4 552.3ZM1072.4 552.3A2.4 2.4 0 1 1 1077.1 552.3A2.4 2.4 0 1 1 1072.4 552.3ZM1085.3 552.3A2.4 2.4 0 1 1 1090.1 552.3A2.4 2.4 0 1 1 1085.3 552.3ZM1098.3 552.3A2.4 2.4 0 1 1 1103 552.3A2.4 2.4 0 1 1 1098.3 552.3ZM1111.2 552.3A2.4 2.4 0 1 1 1116 552.3A2.4 2.4 0 1 1 1111.2 552.3ZM1124.2 552.3A2.4 2.4 0 1 1 1129 552.3A2.4 2.4 0 1 1 1124.2 552.3Z"
+     },
+     {
+      "id": "ds5g-menu-juice-q",
+      "type": "text",
+      "name": "Item note",
+      "x": 676,
+      "y": 570.35,
+      "w": 352,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mango, pineapple, coconut"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-r",
+      "type": "text",
+      "name": "Price",
+      "x": 1148,
+      "y": 733.7,
+      "w": 96,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7.50"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-s",
+      "type": "text",
+      "name": "Item",
+      "x": 676,
+      "y": 733.7,
+      "w": 319,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Peanut power"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-t",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b73"
+      },
+      "d": "M1008 769A2.4 2.4 0 1 1 1012.7 769A2.4 2.4 0 1 1 1008 769ZM1020.9 769A2.4 2.4 0 1 1 1025.7 769A2.4 2.4 0 1 1 1020.9 769ZM1033.9 769A2.4 2.4 0 1 1 1038.6 769A2.4 2.4 0 1 1 1033.9 769ZM1046.8 769A2.4 2.4 0 1 1 1051.6 769A2.4 2.4 0 1 1 1046.8 769ZM1059.8 769A2.4 2.4 0 1 1 1064.6 769A2.4 2.4 0 1 1 1059.8 769ZM1072.8 769A2.4 2.4 0 1 1 1077.5 769A2.4 2.4 0 1 1 1072.8 769ZM1085.7 769A2.4 2.4 0 1 1 1090.5 769A2.4 2.4 0 1 1 1085.7 769ZM1098.7 769A2.4 2.4 0 1 1 1103.4 769A2.4 2.4 0 1 1 1098.7 769ZM1111.6 769A2.4 2.4 0 1 1 1116.4 769A2.4 2.4 0 1 1 1111.6 769ZM1124.6 769A2.4 2.4 0 1 1 1129.4 769A2.4 2.4 0 1 1 1124.6 769Z"
+     },
+     {
+      "id": "ds5g-menu-juice-u",
+      "type": "text",
+      "name": "Item note",
+      "x": 676,
+      "y": 787.05,
+      "w": 352,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Banana, peanut, oats"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-v",
+      "type": "text",
+      "name": "Section Bowls",
+      "x": 1298,
+      "y": 216,
+      "w": 568,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bowls"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-w",
+      "type": "shape",
+      "name": "Section rule",
+      "shape": "rect",
+      "x": 1298,
+      "y": 278.7,
+      "w": 568,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b4d"
+      }
+     },
+     {
+      "id": "ds5g-menu-juice-x",
+      "type": "text",
+      "name": "Price",
+      "x": 1766,
+      "y": 300.3,
+      "w": 100,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9.50"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-y",
+      "type": "text",
+      "name": "Item",
+      "x": 1298,
+      "y": 300.3,
+      "w": 225,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Acai bowl"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-z",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b73"
+      },
+      "d": "M1536 335.6A2.4 2.4 0 1 1 1540.7 335.6A2.4 2.4 0 1 1 1536 335.6ZM1548.9 335.6A2.4 2.4 0 1 1 1553.7 335.6A2.4 2.4 0 1 1 1548.9 335.6ZM1561.9 335.6A2.4 2.4 0 1 1 1566.6 335.6A2.4 2.4 0 1 1 1561.9 335.6ZM1574.8 335.6A2.4 2.4 0 1 1 1579.6 335.6A2.4 2.4 0 1 1 1574.8 335.6ZM1587.8 335.6A2.4 2.4 0 1 1 1592.6 335.6A2.4 2.4 0 1 1 1587.8 335.6ZM1600.8 335.6A2.4 2.4 0 1 1 1605.5 335.6A2.4 2.4 0 1 1 1600.8 335.6ZM1613.7 335.6A2.4 2.4 0 1 1 1618.5 335.6A2.4 2.4 0 1 1 1613.7 335.6ZM1626.7 335.6A2.4 2.4 0 1 1 1631.4 335.6A2.4 2.4 0 1 1 1626.7 335.6ZM1639.6 335.6A2.4 2.4 0 1 1 1644.4 335.6A2.4 2.4 0 1 1 1639.6 335.6ZM1652.6 335.6A2.4 2.4 0 1 1 1657.4 335.6A2.4 2.4 0 1 1 1652.6 335.6ZM1665.6 335.6A2.4 2.4 0 1 1 1670.3 335.6A2.4 2.4 0 1 1 1665.6 335.6ZM1678.5 335.6A2.4 2.4 0 1 1 1683.3 335.6A2.4 2.4 0 1 1 1678.5 335.6ZM1691.5 335.6A2.4 2.4 0 1 1 1696.2 335.6A2.4 2.4 0 1 1 1691.5 335.6ZM1704.4 335.6A2.4 2.4 0 1 1 1709.2 335.6A2.4 2.4 0 1 1 1704.4 335.6ZM1717.4 335.6A2.4 2.4 0 1 1 1722.2 335.6A2.4 2.4 0 1 1 1717.4 335.6ZM1730.4 335.6A2.4 2.4 0 1 1 1735.1 335.6A2.4 2.4 0 1 1 1730.4 335.6ZM1743.3 335.6A2.4 2.4 0 1 1 1748.1 335.6A2.4 2.4 0 1 1 1743.3 335.6Z"
+     },
+     {
+      "id": "ds5g-menu-juice-10",
+      "type": "text",
+      "name": "Item note",
+      "x": 1298,
+      "y": 353.65,
+      "w": 352,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Granola, berries"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-11",
+      "type": "text",
+      "name": "Price",
+      "x": 1766,
+      "y": 517,
+      "w": 100,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9.50"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-12",
+      "type": "text",
+      "name": "Item",
+      "x": 1298,
+      "y": 517,
+      "w": 269,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pitaya bowl"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-13",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b73"
+      },
+      "d": "M1580 552.3A2.4 2.4 0 1 1 1584.7 552.3A2.4 2.4 0 1 1 1580 552.3ZM1592.9 552.3A2.4 2.4 0 1 1 1597.7 552.3A2.4 2.4 0 1 1 1592.9 552.3ZM1605.9 552.3A2.4 2.4 0 1 1 1610.6 552.3A2.4 2.4 0 1 1 1605.9 552.3ZM1618.8 552.3A2.4 2.4 0 1 1 1623.6 552.3A2.4 2.4 0 1 1 1618.8 552.3ZM1631.8 552.3A2.4 2.4 0 1 1 1636.6 552.3A2.4 2.4 0 1 1 1631.8 552.3ZM1644.8 552.3A2.4 2.4 0 1 1 1649.5 552.3A2.4 2.4 0 1 1 1644.8 552.3ZM1657.7 552.3A2.4 2.4 0 1 1 1662.5 552.3A2.4 2.4 0 1 1 1657.7 552.3ZM1670.7 552.3A2.4 2.4 0 1 1 1675.4 552.3A2.4 2.4 0 1 1 1670.7 552.3ZM1683.6 552.3A2.4 2.4 0 1 1 1688.4 552.3A2.4 2.4 0 1 1 1683.6 552.3ZM1696.6 552.3A2.4 2.4 0 1 1 1701.4 552.3A2.4 2.4 0 1 1 1696.6 552.3ZM1709.6 552.3A2.4 2.4 0 1 1 1714.3 552.3A2.4 2.4 0 1 1 1709.6 552.3ZM1722.5 552.3A2.4 2.4 0 1 1 1727.3 552.3A2.4 2.4 0 1 1 1722.5 552.3ZM1735.5 552.3A2.4 2.4 0 1 1 1740.2 552.3A2.4 2.4 0 1 1 1735.5 552.3Z"
+     },
+     {
+      "id": "ds5g-menu-juice-14",
+      "type": "text",
+      "name": "Item note",
+      "x": 1298,
+      "y": 570.35,
+      "w": 352,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dragon fruit, kiwi"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-15",
+      "type": "text",
+      "name": "Price",
+      "x": 1765,
+      "y": 733.7,
+      "w": 101,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8.00"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-16",
+      "type": "text",
+      "name": "Item",
+      "x": 1298,
+      "y": 733.7,
+      "w": 277,
+      "h": 49.03,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Yogurt bowl"
+       }
+      ],
+      "font": "poppins",
+      "size": 45.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-17",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b73"
+      },
+      "d": "M1588 769A2.4 2.4 0 1 1 1592.7 769A2.4 2.4 0 1 1 1588 769ZM1600.9 769A2.4 2.4 0 1 1 1605.7 769A2.4 2.4 0 1 1 1600.9 769ZM1613.9 769A2.4 2.4 0 1 1 1618.6 769A2.4 2.4 0 1 1 1613.9 769ZM1626.8 769A2.4 2.4 0 1 1 1631.6 769A2.4 2.4 0 1 1 1626.8 769ZM1639.8 769A2.4 2.4 0 1 1 1644.6 769A2.4 2.4 0 1 1 1639.8 769ZM1652.8 769A2.4 2.4 0 1 1 1657.5 769A2.4 2.4 0 1 1 1652.8 769ZM1665.7 769A2.4 2.4 0 1 1 1670.5 769A2.4 2.4 0 1 1 1665.7 769ZM1678.7 769A2.4 2.4 0 1 1 1683.4 769A2.4 2.4 0 1 1 1678.7 769ZM1691.6 769A2.4 2.4 0 1 1 1696.4 769A2.4 2.4 0 1 1 1691.6 769ZM1704.6 769A2.4 2.4 0 1 1 1709.4 769A2.4 2.4 0 1 1 1704.6 769ZM1717.6 769A2.4 2.4 0 1 1 1722.3 769A2.4 2.4 0 1 1 1717.6 769ZM1730.5 769A2.4 2.4 0 1 1 1735.3 769A2.4 2.4 0 1 1 1730.5 769ZM1743.5 769A2.4 2.4 0 1 1 1748.2 769A2.4 2.4 0 1 1 1743.5 769Z"
+     },
+     {
+      "id": "ds5g-menu-juice-18",
+      "type": "text",
+      "name": "Item note",
+      "x": 1298,
+      "y": 787.05,
+      "w": 352,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Honey, nuts, fruit"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-menu-juice-19",
+      "type": "shape",
+      "name": "Footer band",
+      "shape": "rect",
+      "x": 0,
+      "y": 993.6,
+      "w": 1920,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b0f"
+      }
+     },
+     {
+      "id": "ds5g-menu-juice-1a",
+      "type": "text",
+      "name": "Footer note",
+      "x": 54,
+      "y": 1015.2,
+      "w": 1812,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Add a protein scoop for 1.50"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-menu-juice",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "static",
+    "topic:food",
+    "topic:health",
+    "menu board",
+    "digital menu",
+    "restaurant screen",
+    "cafe screen",
+    "price list",
+    "juice bar",
+    "smoothies",
+    "healthy",
+    "mint green",
+    "green",
+    "fresh",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

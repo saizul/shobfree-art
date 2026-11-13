@@ -11,9 +11,17 @@ declare const __ART_ROOT__: string;
 const ROOT: string = typeof __ART_ROOT__ === 'string' ? __ART_ROOT__ : join(process.cwd(), '../..');
 const PUBLIC = join(ROOT, 'apps/site/public');
 
+/**
+ * Build-time override of the templates folder (absolute path; default apps/site/public/templates). Used to measure the
+ * build with a synthetic 10,000-template catalogue in a temp dir (tools/seo/synth-catalog.mjs, WP20). Not for production.
+ */
+const TPL_DIR = process.env.ART_TEMPLATES_DIR;
+const tplRel = (rel: string) => (TPL_DIR && rel.startsWith('apps/site/public/templates/') ? join(TPL_DIR, rel.slice('apps/site/public/templates/'.length)) : rel);
+
 function readJson<T>(...candidates: string[]): T | null {
-  for (const rel of candidates) {
-    const p = join(ROOT, rel);
+  for (const rel0 of candidates) {
+    const rel = tplRel(rel0);
+    const p = rel.startsWith('/') ? rel : join(ROOT, rel);
     if (!existsSync(p)) continue;
     try {
       return JSON.parse(readFileSync(p, 'utf8')) as T;
@@ -73,6 +81,41 @@ export function templatesFor(categoryId: string, limit = 12): TemplateMeta[] {
   const rel = cat.index.replace(/^\//, '');
   const list = readJson<TemplateMeta[]>(join('apps/site/public', rel));
   return Array.isArray(list) ? list.slice(0, limit) : [];
+}
+
+let motionCache: Map<string, number> | null = null;
+/**
+ * Animated templates: id -> total timeline ms (WP20). Read from `/templates/motion.json` (written by the template
+ * build); older builds without it are scanned once from the template JSON files (any page transition or object anim).
+ */
+export function motionIds(): Map<string, number> {
+  if (motionCache) return motionCache;
+  const m = readJson<{ v: 1; ids: Record<string, number> }>('apps/site/public/templates/motion.json');
+  if (m && m.ids) return (motionCache = new Map(Object.entries(m.ids)));
+  motionCache = new Map();
+  const idx = templatesIndex();
+  for (const c of idx?.categories ?? []) {
+    for (const meta of templatesFor(c.id, 1e9)) {
+      const f = readJson<{ doc?: { pages: { durationMs?: number; transition?: { type: string }; objects: { anim?: object }[] }[] } }>(join('apps/site/public', meta.src.replace(/^\//, '')));
+      const pages = f?.doc?.pages ?? [];
+      if (pages.some((p) => (p.transition && p.transition.type !== 'none') || p.objects.some((o) => !!o.anim)))
+        motionCache.set(meta.id, pages.reduce((n, p) => n + (p.durationMs ?? 5000), 0));
+    }
+  }
+  return motionCache;
+}
+
+let clipCache: Map<string, string> | null = null;
+/**
+ * Hover-preview clips (WP22): id -> short content hash, from `/templates/clips.json` (written by
+ * `npm run video-clips -w @art/media`). Empty when the clips step has not run (cards then have no hover clip).
+ */
+export function clipIds(): Map<string, string> {
+  if (clipCache) return clipCache;
+  const m = readJson<{ v: 1; ids: Record<string, { b: number; h: string }> }>('apps/site/public/templates/clips.json');
+  clipCache = new Map();
+  for (const [id, e] of Object.entries(m?.ids ?? {})) if (e && typeof e.h === 'string') clipCache.set(id, e.h);
+  return clipCache;
 }
 
 export interface PhotoCredit { id: string; title: string; creator: string; license: string; licenseUrl: string; source: string; provider: string }

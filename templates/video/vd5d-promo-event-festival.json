@@ -1,0 +1,658 @@
+{
+ "id": "vd5d-promo-event-festival",
+ "title": {
+  "en": "Night Festival Event Promo"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "video",
+  "youtube video",
+  "video template",
+  "landscape video",
+  "hd video",
+  "1080p",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "topic:celebration",
+  "topic:music",
+  "promo video",
+  "promotional video",
+  "video ad",
+  "advert",
+  "commercial",
+  "festival",
+  "night market",
+  "lights",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "purple",
+  "gold",
+  "premium",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vd5d-promo-event-festival",
+  "name": "Night Festival Event Promo",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vd5d-promo-event-festival-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 140,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#1e1b4b"
+      },
+      {
+       "o": 1,
+       "c": "#312e81"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vd5d-promo-event-festival-0",
+      "type": "shape",
+      "name": "Arch shadow",
+      "shape": "path",
+      "x": 1186.8,
+      "y": 118.8,
+      "w": 614.4,
+      "h": 928.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#818cf8"
+      },
+      "d": "M0 307.2L0 307.2L2.6 267.1L10.5 227.7L23.4 189.6L41.2 153.6L63.5 120.2L90 90L120.2 63.5L153.6 41.2L189.6 23.4L227.7 10.5L267.1 2.6L307.2 0L347.3 2.6L386.7 10.5L424.8 23.4L460.8 41.2L494.2 63.5L524.4 90L550.9 120.2L573.2 153.6L591 189.6L603.9 227.7L611.8 267.1L614.4 307.2L614.4 928.8L0 928.8Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-festival-1",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "festival-07",
+      "x": 1230,
+      "y": 75.6,
+      "w": 614.4,
+      "h": 928.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 96,
+       "y": 0,
+       "w": 1058,
+       "h": 1600
+      },
+      "mask": {
+       "frame": "arch"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "arch"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-festival-2",
+      "type": "shape",
+      "name": "Calendar",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 216,
+      "h": 237.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e2a6b"
+      },
+      "radius": 17.28,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 6.48,
+       "blur": 21.6
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-festival-3",
+      "type": "shape",
+      "name": "Calendar strip",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 216,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "radius": 17.28,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-festival-4",
+      "type": "text",
+      "name": "Month",
+      "x": 75.6,
+      "y": 84.24,
+      "w": 216,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "NOV"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-festival-5",
+      "type": "text",
+      "name": "Day",
+      "x": 75.6,
+      "y": 162.65,
+      "w": 216,
+      "h": 128.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "08"
+       }
+      ],
+      "font": "poppins",
+      "size": 118.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-festival-6",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 356.4,
+      "w": 1046.4,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lantern night"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-festival-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 419.1,
+      "w": 1046.4,
+      "h": 209.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Harbour Lights Festival"
+       }
+      ],
+      "font": "poppins",
+      "size": 97.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 850
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-festival-8",
+      "type": "icon",
+      "name": "Detail 1 icon",
+      "icon": "lucide:clock",
+      "x": 75.6,
+      "y": 657.59,
+      "w": 38.02,
+      "h": 38.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1150
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-festival-9",
+      "type": "text",
+      "name": "Detail 1",
+      "x": 134.35,
+      "y": 650.65,
+      "w": 987.65,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From 6 pm"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1150
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-festival-a",
+      "type": "icon",
+      "name": "Detail 2 icon",
+      "icon": "lucide:map-pin",
+      "x": 75.6,
+      "y": 731.09,
+      "w": 38.02,
+      "h": 38.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-festival-b",
+      "type": "text",
+      "name": "Detail 2",
+      "x": 134.35,
+      "y": 724.15,
+      "w": 987.65,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Old Harbour Pier"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-festival-c",
+      "type": "icon",
+      "name": "Detail 3 icon",
+      "icon": "lucide:globe",
+      "x": 75.6,
+      "y": 804.59,
+      "w": 38.02,
+      "h": 38.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1450
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-festival-d",
+      "type": "text",
+      "name": "Detail 3",
+      "x": 134.35,
+      "y": 797.65,
+      "w": 987.65,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "harbourlights.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1450
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-festival-f",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 928.8,
+      "w": 482.32,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 40.5,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1700
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-festival-e",
+      "type": "text",
+      "name": "Call to action",
+      "x": 104.76000000000002,
+      "y": 945,
+      "w": 424,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "See the programme"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1700
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-festival-g",
+      "type": "shape",
+      "name": "Plus marks",
+      "shape": "path",
+      "x": 1078.8,
+      "y": 874.8,
+      "w": 108,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M14 76.4L20.6 76.4L20.6 85L29.2 85L29.2 91.6L20.6 91.6L20.6 100.2L14 100.2L14 91.6L5.4 91.6L5.4 85L14 85ZM25.1 40.4L31.8 40.4L31.8 49L40.3 49L40.3 55.6L31.8 55.6L31.8 64.2L25.1 64.2L25.1 55.6L16.5 55.6L16.5 49L25.1 49ZM47.7 28.2L54.4 28.2L54.4 36.8L63 36.8L63 43.4L54.4 43.4L54.4 52L47.7 52L47.7 43.4L39.2 43.4L39.2 36.8L47.7 36.8ZM33.8 80.4L40.5 80.4L40.5 89L49 89L49 95.6L40.5 95.6L40.5 104.2L33.8 104.2L33.8 95.6L25.3 95.6L25.3 89L33.8 89Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1500
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {
+   "festival-07": {
+    "id": "festival-07",
+    "mime": "image/webp",
+    "w": 1250,
+    "h": 1600,
+    "url": "/templates/assets/festival-07.webp",
+    "name": "festival-07"
+   }
+  },
+  "meta": {
+   "templateId": "vd5d-promo-event-festival",
+   "locale": "en",
+   "tags": [
+    "video",
+    "youtube video",
+    "video template",
+    "landscape video",
+    "hd video",
+    "1080p",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "topic:celebration",
+    "topic:music",
+    "promo video",
+    "promotional video",
+    "video ad",
+    "advert",
+    "commercial",
+    "festival",
+    "night market",
+    "lights",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "purple",
+    "gold",
+    "premium",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

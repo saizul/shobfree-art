@@ -1,0 +1,1445 @@
+{
+ "id": "in5n-band-print",
+ "title": {
+  "en": "Header Band Print Shop Invoice"
+ },
+ "category": "invoice",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "invoice",
+  "invoice template",
+  "bill",
+  "billing",
+  "payment request",
+  "small business",
+  "topic:business",
+  "print invoice",
+  "printing",
+  "print shop",
+  "a4",
+  "printable",
+  "portrait document",
+  "template",
+  "editable",
+  "yellow",
+  "black",
+  "bold",
+  "condensed sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "oswald",
+  "source-sans-3"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffd23f",
+  "#1a1a1a",
+  "#c81e4a",
+  "#3a3424"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "in5n-band-print",
+  "name": "Header Band Print Shop Invoice",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "in5n-band-print-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fff9e4"
+    },
+    "objects": [
+     {
+      "id": "in5n-band-print-0",
+      "type": "shape",
+      "name": "Header band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 545.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "in5n-band-print-1",
+      "type": "icon",
+      "name": "Logo icon",
+      "icon": "lucide:printer",
+      "x": 223.2,
+      "y": 173.6,
+      "w": 198.4,
+      "h": 198.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      }
+     },
+     {
+      "id": "in5n-band-print-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 481.12,
+      "y": 226.97,
+      "w": 992,
+      "h": 91.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Inkwell Print Co."
+       }
+      ],
+      "font": "oswald",
+      "size": 87.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-3",
+      "type": "text",
+      "name": "Document title",
+      "x": 1116,
+      "y": 168.46,
+      "w": 1140.8,
+      "h": 208.69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "INVOICE"
+       }
+      ],
+      "font": "oswald",
+      "size": 204.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": 0.04,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-4",
+      "type": "shape",
+      "name": "Meta box",
+      "shape": "rect",
+      "x": 223.2,
+      "y": 694.4,
+      "w": 644.8,
+      "h": 223.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 24.8,
+      "stroke": {
+       "c": "#d6d1c0",
+       "w": 2
+      }
+     },
+     {
+      "id": "in5n-band-print-5",
+      "type": "text",
+      "name": "Meta label",
+      "x": 272.8,
+      "y": 734.08,
+      "w": 545.6,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Invoice no."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-6",
+      "type": "text",
+      "name": "Meta value",
+      "x": 272.8,
+      "y": 803.52,
+      "w": 545.6,
+      "h": 70.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "IPC-2290"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 46.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-7",
+      "type": "shape",
+      "name": "Meta box",
+      "shape": "rect",
+      "x": 917.6,
+      "y": 694.4,
+      "w": 644.8,
+      "h": 223.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 24.8,
+      "stroke": {
+       "c": "#d6d1c0",
+       "w": 2
+      }
+     },
+     {
+      "id": "in5n-band-print-8",
+      "type": "text",
+      "name": "Meta label",
+      "x": 967.2,
+      "y": 734.08,
+      "w": 545.6,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Issued"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-9",
+      "type": "text",
+      "name": "Meta value",
+      "x": 967.2,
+      "y": 803.52,
+      "w": 545.6,
+      "h": 70.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12 April 2027"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 46.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-a",
+      "type": "shape",
+      "name": "Meta box",
+      "shape": "rect",
+      "x": 1612,
+      "y": 694.4,
+      "w": 644.8,
+      "h": 223.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 24.8,
+      "stroke": {
+       "c": "#d6d1c0",
+       "w": 2
+      }
+     },
+     {
+      "id": "in5n-band-print-b",
+      "type": "text",
+      "name": "Meta label",
+      "x": 1661.6,
+      "y": 734.08,
+      "w": 545.6,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Due"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-c",
+      "type": "text",
+      "name": "Meta value",
+      "x": 1661.6,
+      "y": 803.52,
+      "w": 545.6,
+      "h": 70.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "26 April 2027"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 46.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-d",
+      "type": "text",
+      "name": "From label",
+      "x": 223.2,
+      "y": 1066.4,
+      "w": 992,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-e",
+      "type": "text",
+      "name": "From name",
+      "x": 223.2,
+      "y": 1138.29,
+      "w": 992,
+      "h": 67.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Inkwell Print Co."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 44.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-f",
+      "type": "text",
+      "name": "From details",
+      "x": 223.2,
+      "y": 1215.41,
+      "w": 992,
+      "h": 239.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "22 Mill Street\nNorthgate\nben@inkwell.example\n+1 555 0179"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-g",
+      "type": "text",
+      "name": "Bill to label",
+      "x": 1289.6,
+      "y": 1066.4,
+      "w": 992,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bill to"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-h",
+      "type": "text",
+      "name": "Bill to name",
+      "x": 1289.6,
+      "y": 1138.29,
+      "w": 992,
+      "h": 67.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Low Tide Fest"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 44.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-i",
+      "type": "text",
+      "name": "Bill to details",
+      "x": 1289.6,
+      "y": 1215.41,
+      "w": 992,
+      "h": 179.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Jamie Wells\nHarbour Office\nPort Ellery PE3 4DD"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-j",
+      "type": "shape",
+      "name": "Table header",
+      "shape": "rect",
+      "x": 223.2,
+      "y": 1628.13,
+      "w": 2033.6,
+      "h": 114.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "in5n-band-print-k",
+      "type": "text",
+      "name": "Column 1",
+      "x": 257.92,
+      "y": 1653.15,
+      "w": 845.68,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Description"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff9e4"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-l",
+      "type": "text",
+      "name": "Column 2",
+      "x": 1173.04,
+      "y": 1653.15,
+      "w": 154.26,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Qty"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff9e4"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-m",
+      "type": "text",
+      "name": "Column 3",
+      "x": 1396.74,
+      "y": 1653.15,
+      "w": 337.28,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rate"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff9e4"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-n",
+      "type": "text",
+      "name": "Column 4",
+      "x": 1803.46,
+      "y": 1653.15,
+      "w": 418.62,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Amount"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff9e4"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-o",
+      "type": "text",
+      "name": "Item 1",
+      "x": 257.92,
+      "y": 1767.23,
+      "w": 845.68,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Business cards (500)"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-p",
+      "type": "text",
+      "name": "Item 1 qty",
+      "x": 1173.04,
+      "y": 1767.23,
+      "w": 154.26,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-q",
+      "type": "text",
+      "name": "Item 1 rate",
+      "x": 1396.74,
+      "y": 1767.23,
+      "w": 337.28,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "£48.00"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-r",
+      "type": "text",
+      "name": "Item 1 amount",
+      "x": 1803.46,
+      "y": 1767.23,
+      "w": 418.62,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "£96.00"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-s",
+      "type": "shape",
+      "name": "Row line",
+      "shape": "rect",
+      "x": 223.2,
+      "y": 1855.05,
+      "w": 2033.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d6d1c0"
+      }
+     },
+     {
+      "id": "in5n-band-print-t",
+      "type": "text",
+      "name": "Item 2",
+      "x": 257.92,
+      "y": 1881.3,
+      "w": 845.68,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A1 posters"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-u",
+      "type": "text",
+      "name": "Item 2 qty",
+      "x": 1173.04,
+      "y": 1881.3,
+      "w": 154.26,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "20"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-v",
+      "type": "text",
+      "name": "Item 2 rate",
+      "x": 1396.74,
+      "y": 1881.3,
+      "w": 337.28,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "£6.50"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-w",
+      "type": "text",
+      "name": "Item 2 amount",
+      "x": 1803.46,
+      "y": 1881.3,
+      "w": 418.62,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "£130.00"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-x",
+      "type": "shape",
+      "name": "Row line",
+      "shape": "rect",
+      "x": 223.2,
+      "y": 1969.13,
+      "w": 2033.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d6d1c0"
+      }
+     },
+     {
+      "id": "in5n-band-print-y",
+      "type": "text",
+      "name": "Item 3",
+      "x": 257.92,
+      "y": 1995.38,
+      "w": 845.68,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Roll-up banner"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-z",
+      "type": "text",
+      "name": "Item 3 qty",
+      "x": 1173.04,
+      "y": 1995.38,
+      "w": 154.26,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-10",
+      "type": "text",
+      "name": "Item 3 rate",
+      "x": 1396.74,
+      "y": 1995.38,
+      "w": 337.28,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "£95.00"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-11",
+      "type": "text",
+      "name": "Item 3 amount",
+      "x": 1803.46,
+      "y": 1995.38,
+      "w": 418.62,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "£95.00"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-12",
+      "type": "shape",
+      "name": "Row line",
+      "shape": "rect",
+      "x": 223.2,
+      "y": 2083.21,
+      "w": 2033.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d6d1c0"
+      }
+     },
+     {
+      "id": "in5n-band-print-13",
+      "type": "text",
+      "name": "Item 4",
+      "x": 257.92,
+      "y": 2109.46,
+      "w": 845.68,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Design adjustments"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-14",
+      "type": "text",
+      "name": "Item 4 qty",
+      "x": 1173.04,
+      "y": 2109.46,
+      "w": 154.26,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-15",
+      "type": "text",
+      "name": "Item 4 rate",
+      "x": 1396.74,
+      "y": 2109.46,
+      "w": 337.28,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "£40.00"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-16",
+      "type": "text",
+      "name": "Item 4 amount",
+      "x": 1803.46,
+      "y": 2109.46,
+      "w": 418.62,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "£40.00"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-17",
+      "type": "shape",
+      "name": "Row line",
+      "shape": "rect",
+      "x": 223.2,
+      "y": 2197.29,
+      "w": 2033.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d6d1c0"
+      }
+     },
+     {
+      "id": "in5n-band-print-18",
+      "type": "text",
+      "name": "Totals label",
+      "x": 1314.4,
+      "y": 2272.93,
+      "w": 518.32,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Subtotal"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-19",
+      "type": "text",
+      "name": "Totals value",
+      "x": 1832.72,
+      "y": 2272.93,
+      "w": 424.08,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "£361.00"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-1a",
+      "type": "text",
+      "name": "Totals label",
+      "x": 1314.4,
+      "y": 2357.25,
+      "w": 518.32,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "VAT 20%"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-1b",
+      "type": "text",
+      "name": "Totals value",
+      "x": 1832.72,
+      "y": 2357.25,
+      "w": 424.08,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "£72.20"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-1c",
+      "type": "shape",
+      "name": "Total box",
+      "shape": "rect",
+      "x": 1314.4,
+      "y": 2456.45,
+      "w": 942.4,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "in5n-band-print-1d",
+      "type": "text",
+      "name": "Total label",
+      "x": 1364,
+      "y": 2495.68,
+      "w": 471.2,
+      "h": 70.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Total due"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 46.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-1e",
+      "type": "text",
+      "name": "Total",
+      "x": 1738.48,
+      "y": 2494.95,
+      "w": 468.72,
+      "h": 71.81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "£433.20"
+       }
+      ],
+      "font": "oswald",
+      "size": 70.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-1f",
+      "type": "text",
+      "name": "Note",
+      "x": 223.2,
+      "y": 2297.73,
+      "w": 793.6,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Collected 12 April."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-band-print-1g",
+      "type": "shape",
+      "name": "Footer stripe",
+      "shape": "rect",
+      "x": 0,
+      "y": 3458.4,
+      "w": 2480,
+      "h": 49.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e4a"
+      }
+     },
+     {
+      "id": "in5n-band-print-1h",
+      "type": "text",
+      "name": "Thank you",
+      "x": 985,
+      "y": 3309.6,
+      "w": 510,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thank you for your business."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 42.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "in5n-band-print",
+   "locale": "en",
+   "tags": [
+    "invoice",
+    "invoice template",
+    "bill",
+    "billing",
+    "payment request",
+    "small business",
+    "topic:business",
+    "print invoice",
+    "printing",
+    "print shop",
+    "a4",
+    "printable",
+    "portrait document",
+    "template",
+    "editable",
+    "yellow",
+    "black",
+    "bold",
+    "condensed sans",
+    "english"
+   ]
+  }
+ }
+}

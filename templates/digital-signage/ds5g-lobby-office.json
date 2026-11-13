@@ -1,0 +1,883 @@
+{
+ "id": "ds5g-lobby-office",
+ "title": {
+  "en": "Animated Office Lobby Welcome Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:business",
+  "lobby screen",
+  "welcome screen",
+  "reception display",
+  "office",
+  "corporate",
+  "visitors",
+  "teal",
+  "grey",
+  "professional",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-lobby-office",
+  "name": "Animated Office Lobby Welcome Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-lobby-office-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ffffff"
+      },
+      {
+       "o": 1,
+       "c": "#f1f5f9"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ds5g-lobby-office-0",
+      "type": "shape",
+      "name": "Info panel",
+      "shape": "rect",
+      "x": 1267.2,
+      "y": 0,
+      "w": 652.8,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-1",
+      "type": "shape",
+      "name": "Soft shape",
+      "shape": "path",
+      "x": -192,
+      "y": 486,
+      "w": 1056,
+      "h": 1056,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e1f"
+      },
+      "d": "M1113 528C1120 650 1012.7 824.5 915.2 915.2C817.7 1005.9 660.1 1069.1 528 1072.1C395.9 1075.2 201.1 1024.2 122.5 933.5C43.8 842.8 54.8 661.8 56.1 528C57.5 394.2 51.9 225.9 130.5 130.5C209.2 35.1 404.3 -53.1 528 -44.4C651.7 -35.6 775.5 87.6 873 183C970.5 278.4 1106 406 1113 528Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1230
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 4200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-2",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "path",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "d": "M16.2 0H48.6Q64.8 0 64.8 16.2V48.6Q64.8 64.8 48.6 64.8H16.2Q0 64.8 0 48.6V16.2Q0 0 16.2 0Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 162,
+      "y": 88.56,
+      "w": 1029.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fernstack HQ"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 304
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 323.19,
+      "w": 1116,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Welcome"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 922
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-5",
+      "type": "text",
+      "name": "Welcome message",
+      "x": 75.6,
+      "y": 399.84,
+      "w": 1116,
+      "h": 374.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Good morning, visitors from Lakeview Partners"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 118.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1076
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-6",
+      "type": "text",
+      "name": "Subtitle",
+      "x": 75.6,
+      "y": 806.46,
+      "w": 1116,
+      "h": 58.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Please check in at reception. Your host will meet you shortly."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 38.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2928
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-7",
+      "type": "shape",
+      "name": "Clock face",
+      "shape": "ellipse",
+      "x": 1496.4,
+      "y": 97.2,
+      "w": 194.4,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff14"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 459
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-8",
+      "type": "shape",
+      "name": "Clock ticks",
+      "shape": "path",
+      "x": 1496.4,
+      "y": 97.2,
+      "w": 194.4,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M95 19.4L95 1.9L99.4 1.9L99.4 19.4ZM138.1 22L143 13.6L146.7 15.8L141.8 24.2ZM170.2 52.6L178.6 47.7L180.8 51.4L172.4 56.3ZM175 95L192.5 95L192.5 99.4L175 99.4ZM172.4 138.1L180.8 143L178.6 146.7L170.2 141.8ZM141.8 170.2L146.7 178.6L143 180.8L138.1 172.4ZM99.4 175L99.4 192.5L95 192.5L95 175ZM56.3 172.4L51.4 180.8L47.7 178.6L52.6 170.2ZM24.2 141.8L15.8 146.7L13.6 143L22 138.1ZM19.4 99.4L1.9 99.4L1.9 95L19.4 95ZM22 56.3L13.6 51.4L15.8 47.7L24.2 52.6ZM52.6 24.2L47.7 15.8L51.4 13.6L56.3 22Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 613
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-9",
+      "type": "shape",
+      "name": "Clock hands",
+      "shape": "path",
+      "x": 1496.4,
+      "y": 97.2,
+      "w": 194.4,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "d": "M95.6 100L48.4 72.8L51.7 67.2L98.8 94.4ZM90.7 97.2A6.5 6.5 0 1 1 103.7 97.2A6.5 6.5 0 1 1 90.7 97.2ZM96.1 95.3L160.1 58.4L162.3 62.1L98.3 99.1ZM92.9 97.2A4.3 4.3 0 1 1 101.5 97.2A4.3 4.3 0 1 1 92.9 97.2Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 767
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-a",
+      "type": "text",
+      "name": "Date",
+      "x": 1310.4,
+      "y": 324,
+      "w": 566.4,
+      "h": 38.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thursday, 14 March"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.7,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1385
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-b",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 1310.4,
+      "y": 388.8,
+      "w": 566.4,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff4d"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1539
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-c",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 410.4,
+      "w": 108,
+      "h": 38.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.7,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1693
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-d",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 413.64,
+      "w": 447.6,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Product & Design"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1848
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-e",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 470.54,
+      "w": 108,
+      "h": 38.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.7,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2002
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-f",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 473.78,
+      "w": 447.6,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Engineering"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2157
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-g",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 530.68,
+      "w": 108,
+      "h": 38.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.7,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2311
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-h",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 533.92,
+      "w": 447.6,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Meeting rooms"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2465
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-i",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 590.82,
+      "w": 108,
+      "h": 38.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.7,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2620
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-j",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 594.06,
+      "w": 447.6,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cafe & Lounge"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2774
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-k",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 650.96,
+      "w": 108,
+      "h": 38.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.7,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3083
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-l",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 654.2,
+      "w": 447.6,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Reception"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3237
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-m",
+      "type": "shape",
+      "name": "Wifi card",
+      "shape": "rect",
+      "x": 1310.4,
+      "y": 918,
+      "w": 566.4,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff14"
+      },
+      "radius": 16.200000000000003,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3391
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-n",
+      "type": "icon",
+      "name": "Wifi icon",
+      "icon": "lucide:wifi",
+      "x": 1337.4,
+      "y": 941.76,
+      "w": 60.48,
+      "h": 60.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 3546
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-office-o",
+      "type": "text",
+      "name": "Wifi details",
+      "x": 1418.4,
+      "y": 948.24,
+      "w": 436.8,
+      "h": 84.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Guest wifi: Fernstack-Guest · Password at reception"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffcc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 3700
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-lobby-office",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:business",
+    "lobby screen",
+    "welcome screen",
+    "reception display",
+    "office",
+    "corporate",
+    "visitors",
+    "teal",
+    "grey",
+    "professional",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

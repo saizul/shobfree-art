@@ -1,0 +1,501 @@
+{
+ "id": "vd5d-lower-news-local",
+ "title": {
+  "en": "Local News Lower Third Band"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "video",
+  "youtube video",
+  "video template",
+  "landscape video",
+  "hd video",
+  "1080p",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "topic:news",
+  "lower third",
+  "name title",
+  "caption bar",
+  "name tag",
+  "broadcast graphics",
+  "news lower third",
+  "breaking news",
+  "headline bar",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "red",
+  "maroon",
+  "bold",
+  "condensed sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "oswald",
+  "source-sans-3"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vd5d-lower-news-local",
+  "name": "Local News Lower Third Band",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vd5d-lower-news-local-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#991b1b"
+    },
+    "objects": [
+     {
+      "id": "vd5d-lower-news-local-0",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-14",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 0,
+       "w": 1600,
+       "h": 900
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-local-1",
+      "type": "shape",
+      "name": "Scanlines",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#00000026"
+      },
+      "d": "M0 0L1920 0L1920 1L0 1ZM0 8.6L1920 8.6L1920 9.6L0 9.6ZM0 17.3L1920 17.3L1920 18.3L0 18.3ZM0 25.9L1920 25.9L1920 26.9L0 26.9ZM0 34.6L1920 34.6L1920 35.6L0 35.6ZM0 43.2L1920 43.2L1920 44.2L0 44.2ZM0 51.8L1920 51.8L1920 52.8L0 52.8ZM0 60.5L1920 60.5L1920 61.5L0 61.5ZM0 69.1L1920 69.1L1920 70.1L0 70.1ZM0 77.8L1920 77.8L1920 78.8L0 78.8ZM0 86.4L1920 86.4L1920 87.4L0 87.4ZM0 95L1920 95L1920 96L0 96ZM0 103.7L1920 103.7L1920 104.7L0 104.7ZM0 112.3L1920 112.3L1920 113.3L0 113.3ZM0 121L1920 121L1920 122L0 122Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-local-2",
+      "type": "shape",
+      "name": "Channel label",
+      "shape": "rect",
+      "x": 0,
+      "y": 859.68,
+      "w": 237.6,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-local-3",
+      "type": "text",
+      "name": "Label text",
+      "x": 16.2,
+      "y": 892.23,
+      "w": 205.2,
+      "h": 96.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "LOCAL NEWS"
+       }
+      ],
+      "font": "oswald",
+      "size": 47.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-local-4",
+      "type": "shape",
+      "name": "Headline box",
+      "shape": "rect",
+      "x": 237.6,
+      "y": 859.68,
+      "w": 1682.4,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8f2222"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 700,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-local-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 270,
+      "y": 888.8,
+      "w": 1358.4,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverton"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-local-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 270,
+      "y": 931.97,
+      "w": 1358.4,
+      "h": 60.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New footbridge opens over the river"
+       }
+      ],
+      "font": "oswald",
+      "size": 59.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1000
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-local-7",
+      "type": "shape",
+      "name": "Ticker strip",
+      "shape": "rect",
+      "x": 0,
+      "y": 1021.68,
+      "w": 1920,
+      "h": 58.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 500,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-local-8",
+      "type": "text",
+      "name": "Ticker text",
+      "x": 32.4,
+      "y": 1029.76,
+      "w": 1596,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Library extends weekend hours     •     Farmers market returns Saturday     •     Road works on Elm Street end Friday"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 900,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-local-9",
+      "type": "shape",
+      "name": "Clock box",
+      "shape": "rect",
+      "x": 1660.8,
+      "y": 881.28,
+      "w": 226.8,
+      "h": 118.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "radius": 6.48,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-local-a",
+      "type": "text",
+      "name": "Clock",
+      "x": 1660.8,
+      "y": 914.01,
+      "w": 226.8,
+      "h": 53.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "18:30"
+       }
+      ],
+      "font": "oswald",
+      "size": 52.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-local-c",
+      "type": "shape",
+      "name": "Channel bug shape",
+      "shape": "rect",
+      "x": 1590.94,
+      "y": 32.4,
+      "w": 296.66,
+      "h": 64.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7edcc"
+      },
+      "radius": 32.385000000000005,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-local-b",
+      "type": "text",
+      "name": "Channel bug",
+      "x": 1614.272,
+      "y": 45.36000000000001,
+      "w": 250,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverton Today"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1d"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {
+   "city-14": {
+    "id": "city-14",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 900,
+    "url": "/templates/assets/city-14.webp",
+    "name": "city-14"
+   }
+  },
+  "meta": {
+   "templateId": "vd5d-lower-news-local",
+   "locale": "en",
+   "tags": [
+    "video",
+    "youtube video",
+    "video template",
+    "landscape video",
+    "hd video",
+    "1080p",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "topic:news",
+    "lower third",
+    "name title",
+    "caption bar",
+    "name tag",
+    "broadcast graphics",
+    "news lower third",
+    "breaking news",
+    "headline bar",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "red",
+    "maroon",
+    "bold",
+    "condensed sans",
+    "english"
+   ]
+  }
+ }
+}

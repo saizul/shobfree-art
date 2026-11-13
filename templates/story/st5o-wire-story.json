@@ -1,0 +1,454 @@
+{
+ "id": "st5o-wire-story",
+ "title": {
+  "en": "Developing News Story Vertical Post"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "story",
+  "instagram story",
+  "facebook story",
+  "vertical",
+  "social media story",
+  "vertical 9:16",
+  "1080x1920",
+  "news",
+  "media",
+  "journalism",
+  "update",
+  "headline",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "reel",
+  "tiktok",
+  "topic:news",
+  "news post",
+  "local news",
+  "breaking news",
+  "news update",
+  "press",
+  "news story",
+  "swipe up",
+  "black and white",
+  "monochrome",
+  "minimal",
+  "editorial serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "merriweather",
+  "libre-franklin"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st5o-wire-story",
+  "name": "Developing News Story Vertical Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st5o-wire-story-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "st5o-wire-story-0",
+      "type": "shape",
+      "name": "Top strip",
+      "shape": "rect",
+      "x": 0,
+      "y": 141.6,
+      "w": 1080,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 500,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "st5o-wire-story-2",
+      "type": "shape",
+      "name": "Label shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 155.1,
+      "w": 201.2,
+      "h": 64.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e1e"
+      },
+      "radius": 6.48,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 200
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "st5o-wire-story-1",
+      "type": "text",
+      "name": "Label",
+      "x": 88.4,
+      "y": 168.76,
+      "w": 154,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Breaking"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 200
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "st5o-wire-story-3",
+      "type": "text",
+      "name": "Timestamp",
+      "x": 540,
+      "y": 165.36,
+      "w": 475.2,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Just now"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "st5o-wire-story-4",
+      "type": "image",
+      "name": "News photo",
+      "asset": "city-07",
+      "x": 64.8,
+      "y": 255,
+      "w": 950.4,
+      "h": 799.2,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 102,
+       "w": 1280,
+       "h": 1076
+      },
+      "radius": 13,
+      "app": {
+       "kind": "frame",
+       "frame": "rounded"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "st5o-wire-story-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 1086.6,
+      "w": 950.4,
+      "h": 252.07,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Power restored to most homes after morning outage"
+       }
+      ],
+      "font": "merriweather",
+      "size": 77.8,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "st5o-wire-story-6",
+      "type": "text",
+      "name": "Dateline",
+      "x": 64.8,
+      "y": 1360.27,
+      "w": 950.4,
+      "h": 90.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Crews are still working in the north district. Expect short interruptions until 3 PM."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "st5o-wire-story-7",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1616.4,
+      "w": 950.4,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11111140"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 500,
+        "delayMs": 1700
+       }
+      }
+     },
+     {
+      "id": "st5o-wire-story-8",
+      "type": "text",
+      "name": "Outlet",
+      "x": 64.8,
+      "y": 1631.52,
+      "w": 570.24,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverton Daily"
+       }
+      ],
+      "font": "libre-franklin",
+      "size": 27,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1900
+       }
+      }
+     },
+     {
+      "id": "st5o-wire-story-9",
+      "type": "text",
+      "name": "Web",
+      "x": 540,
+      "y": 1631.52,
+      "w": 475.2,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "rivertondaily.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 2000
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {
+   "city-07": {
+    "id": "city-07",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1280,
+    "url": "/templates/assets/city-07.webp",
+    "name": "city-07"
+   }
+  },
+  "meta": {
+   "templateId": "st5o-wire-story",
+   "locale": "en",
+   "tags": [
+    "story",
+    "instagram story",
+    "facebook story",
+    "vertical",
+    "social media story",
+    "vertical 9:16",
+    "1080x1920",
+    "news",
+    "media",
+    "journalism",
+    "update",
+    "headline",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "reel",
+    "tiktok",
+    "topic:news",
+    "news post",
+    "local news",
+    "breaking news",
+    "news update",
+    "press",
+    "news story",
+    "swipe up",
+    "black and white",
+    "monochrome",
+    "minimal",
+    "editorial serif",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "id": "la5d-split-health",
+ "title": {
+  "en": "Clinic Split Tile Logo Reveal"
+ },
+ "category": "logo-animation",
+ "size": {
+  "w": 500,
+  "h": 500,
+  "presetId": "logo"
+ },
+ "tags": [
+  "logo animation",
+  "animated logo",
+  "logo reveal",
+  "logo intro",
+  "logo sting",
+  "brand animation",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:health",
+  "logo motion",
+  "brand intro",
+  "logo animation template",
+  "animated brand mark",
+  "clinic logo",
+  "healthcare",
+  "medical",
+  "square",
+  "1:1",
+  "logo size",
+  "mint green",
+  "green",
+  "fresh",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "la5d-split-health",
+  "name": "Clinic Split Tile Logo Reveal",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 500,
+   "h": 500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "logo"
+  },
+  "pages": [
+   {
+    "id": "la5d-split-health-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ecfdf5"
+      },
+      {
+       "o": 1,
+       "c": "#d1fae5"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "la5d-split-health-0",
+      "type": "shape",
+      "name": "Left half",
+      "shape": "path",
+      "x": 155,
+      "y": 85,
+      "w": 95,
+      "h": 190,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "d": "M45.6 0L95 0L95 190L45.6 190L0 144.4L0 45.6Z",
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "la5d-split-health-1",
+      "type": "shape",
+      "name": "Right half",
+      "shape": "path",
+      "x": 250,
+      "y": 85,
+      "w": 95,
+      "h": 190,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      },
+      "d": "M0 0L49.4 0L95 45.6L95 144.4L49.4 190L0 190Z",
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "la5d-split-health-2",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:heart-pulse",
+      "x": 196.8,
+      "y": 126.8,
+      "w": 106.4,
+      "h": 106.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f1f"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 600,
+        "delayMs": 750
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "la5d-split-health-3",
+      "type": "text",
+      "name": "Wordmark",
+      "x": 30,
+      "y": 305,
+      "w": 440,
+      "h": 52.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brightside Clinic"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 50,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "la5d-split-health-4",
+      "type": "text",
+      "name": "Tagline",
+      "x": 30,
+      "y": 365.5,
+      "w": 440,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Family health care"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 18,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1500
+       }
+      }
+     }
+    ],
+    "durationMs": 5000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "la5d-split-health",
+   "locale": "en",
+   "tags": [
+    "logo animation",
+    "animated logo",
+    "logo reveal",
+    "logo intro",
+    "logo sting",
+    "brand animation",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:health",
+    "logo motion",
+    "brand intro",
+    "logo animation template",
+    "animated brand mark",
+    "clinic logo",
+    "healthcare",
+    "medical",
+    "square",
+    "1:1",
+    "logo size",
+    "mint green",
+    "green",
+    "fresh",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,522 @@
+{
+ "id": "ap5c-device-webinar",
+ "title": {
+  "en": "Tech Webinar Laptop Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "portrait 4:5",
+  "instagram portrait",
+  "topic:technology",
+  "topic:business",
+  "technology",
+  "tech",
+  "software",
+  "digital",
+  "webinar",
+  "online class",
+  "workshop",
+  "laptop",
+  "teal",
+  "aqua",
+  "calm",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-device-webinar",
+  "name": "Tech Webinar Laptop Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "ap5c-device-webinar-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#e6f4f1"
+      },
+      {
+       "o": 1,
+       "c": "#d3ebe6"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ap5c-device-webinar-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 928.8,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free online workshop"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-device-webinar-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 129.6,
+      "w": 928.8,
+      "h": 165.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Automate your inbox in one hour"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 81,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "ap5c-device-webinar-5",
+      "type": "group",
+      "name": "Laptop",
+      "x": 76.71,
+      "y": 348.84,
+      "w": 926.57,
+      "h": 515.98,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-device-webinar-2",
+        "type": "shape",
+        "name": "Laptop lid",
+        "shape": "rect",
+        "x": 140.62,
+        "y": 348.84,
+        "w": 798.77,
+        "h": 479.26,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#1c1917"
+        },
+        "radius": 21.6
+       },
+       {
+        "id": "ap5c-device-webinar-3",
+        "type": "shape",
+        "name": "Laptop base",
+        "shape": "path",
+        "x": 76.71,
+        "y": 828.1,
+        "w": 926.57,
+        "h": 36.72,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#3e6668"
+        },
+        "d": "M0 0H926.5708799999999L894.6201599999999 36.72H31.950719999999997Z"
+       },
+       {
+        "id": "ap5c-device-webinar-4",
+        "type": "shape",
+        "name": "Trackpad notch",
+        "shape": "rect",
+        "x": 464.4,
+        "y": 828.1,
+        "w": 151.2,
+        "h": 12.96,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#769696"
+        },
+        "radius": 6.48
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "ap5c-device-webinar-6",
+      "type": "image",
+      "name": "Screen photo",
+      "asset": "tech-07",
+      "x": 157.9,
+      "y": 366.12,
+      "w": 764.21,
+      "h": 444.7,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 54,
+       "w": 1280,
+       "h": 745
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 1200
+       }
+      }
+     },
+     {
+      "id": "ap5c-device-webinar-8",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 247.77,
+      "y": 903.7,
+      "w": 208.3,
+      "h": 70.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 35.1,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 2100
+       }
+      }
+     },
+     {
+      "id": "ap5c-device-webinar-7",
+      "type": "text",
+      "name": "Button text",
+      "x": 273.42,
+      "y": 918.55,
+      "w": 157,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thu 6 PM"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 2100
+       }
+      }
+     },
+     {
+      "id": "ap5c-device-webinar-a",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 473.35,
+      "y": 903.7,
+      "w": 209.3,
+      "h": 70.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 35.1,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 2320
+       }
+      }
+     },
+     {
+      "id": "ap5c-device-webinar-9",
+      "type": "text",
+      "name": "Button text",
+      "x": 499,
+      "y": 918.55,
+      "w": 158,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Live Q&A"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 2320
+       }
+      }
+     },
+     {
+      "id": "ap5c-device-webinar-c",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 699.93,
+      "y": 903.7,
+      "w": 132.3,
+      "h": 70.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 35.1,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 2540
+       }
+      }
+     },
+     {
+      "id": "ap5c-device-webinar-b",
+      "type": "text",
+      "name": "Button text",
+      "x": 725.58,
+      "y": 918.55,
+      "w": 81,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 2540
+       }
+      }
+     },
+     {
+      "id": "ap5c-device-webinar-d",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 1242,
+      "w": 928.8,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "flowdesk.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2900
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {
+   "tech-07": {
+    "id": "tech-07",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 853,
+    "url": "/templates/assets/tech-07.webp",
+    "name": "tech-07"
+   }
+  },
+  "meta": {
+   "templateId": "ap5c-device-webinar",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "portrait 4:5",
+    "instagram portrait",
+    "topic:technology",
+    "topic:business",
+    "technology",
+    "tech",
+    "software",
+    "digital",
+    "webinar",
+    "online class",
+    "workshop",
+    "laptop",
+    "teal",
+    "aqua",
+    "calm",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

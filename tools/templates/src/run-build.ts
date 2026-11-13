@@ -1,7 +1,8 @@
 /**
  * npm run build -w @art/tool-templates
  * art/templates/**.json -> art/apps/site/public/templates/
- *   index.json (TemplatesIndex), <cat>/index.json (TemplateMeta[]), <cat>/<id>.json, thumbs/<id>.webp (<= 20 KB, 400 px)
+ *   index.json (TemplatesIndex), <cat>/index.json (TemplateMeta[]), <cat>/<id>.json, thumbs/<id>.webp (<= 20 KB, 400 px),
+ *   motion.json ({ v: 1, ids: { <id>: total ms } } for every template whose doc moves — site badge, /templates/animated/, Play)
  * Thumbnails are rendered by the real engine (engine.renderPage) in the harness page and cached by content hash.
  * Also writes contact sheets: docs/art/shots/WP5/*.png (grouped) and tools/templates/.cache/sheets/<cat>.png (review).
  * Flags: --no-sheets
@@ -21,6 +22,19 @@ export function readTemplates(): TemplateFile[] {
     for (const f of readdirSync(dir).sort()) if (f.endsWith('.json')) out.push(JSON.parse(readFileSync(join(dir, f), 'utf8')));
   }
   return out;
+}
+
+/** Page length used when a page has no durationMs (same default as @art/media's timeline). */
+const DEFAULT_PAGE_MS = 5000;
+/** True when any page has a transition or any object carries an enter/exit/emphasis animation. */
+export function docMoves(doc: TemplateFile['doc']): boolean {
+  return doc.pages.some((p) => (p.transition && p.transition.type !== 'none') || p.objects.some((o) => !!(o.anim && (o.anim.enter || o.anim.exit || o.anim.emphasis))));
+}
+/** motion.json payload: id -> total timeline length in ms, for templates that move. */
+export function motionIndex(files: TemplateFile[]): { v: 1; ids: Record<string, number> } {
+  const ids: Record<string, number> = {};
+  for (const f of files) if (docMoves(f.doc)) ids[f.id] = f.doc.pages.reduce((n, p) => n + (p.durationMs ?? DEFAULT_PAGE_MS), 0);
+  return { v: 1, ids };
 }
 
 export const SHEET_GROUPS: { file: string; title: string; cats: string[] }[] = [
@@ -88,7 +102,9 @@ if (import.meta.main) {
     }
     const index: TemplatesIndex = { v: 1, generated: new Date().toISOString().slice(0, 10), total: files.length, categories: cats };
     writeFileSync(join(OUT, 'index.json'), JSON.stringify(index));
-    console.log(`index: ${files.length} templates in ${cats.length} categories`);
+    const motion = motionIndex(files);
+    writeFileSync(join(OUT, 'motion.json'), JSON.stringify(motion));
+    console.log(`index: ${files.length} templates in ${cats.length} categories, ${Object.keys(motion.ids).length} animated`);
 
     if (!noSheets) {
       const review = join(TOOL, '.cache', 'sheets');

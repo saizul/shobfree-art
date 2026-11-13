@@ -1,0 +1,477 @@
+{
+ "id": "ap5b-ann-break-rebrand",
+ "title": {
+  "en": "Rebrand News Ticker Animation"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "animated post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated social post",
+  "social media post",
+  "topic:business",
+  "topic:news",
+  "announcement",
+  "news",
+  "update",
+  "business update",
+  "big news",
+  "rebrand",
+  "new name",
+  "company news",
+  "square",
+  "instagram post",
+  "instagram video",
+  "instagram",
+  "black and white",
+  "monochrome",
+  "minimal",
+  "bold condensed",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "roboto",
+  "anton",
+  "space-mono"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5b-ann-break-rebrand",
+  "name": "Rebrand News Ticker Animation",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ap5b-ann-break-rebrand-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "ap5b-ann-break-rebrand-0",
+      "type": "shape",
+      "name": "Ticker band",
+      "shape": "rect",
+      "x": 0,
+      "y": 45.36,
+      "w": 1080,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5b-ann-break-rebrand-1",
+      "type": "text",
+      "name": "Ticker text",
+      "x": 75.6,
+      "y": 63.47500000000001,
+      "w": 928.8,
+      "h": 50.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "NEWS   /   NEWS   /   NEWS   /   NEWS"
+       }
+      ],
+      "font": "roboto",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 900,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "ap5b-ann-break-rebrand-2",
+      "type": "shape",
+      "name": "Stripes",
+      "shape": "path",
+      "x": 810,
+      "y": 174.96,
+      "w": 194.4,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "d": "M0 129.6L0 0L21.6 0L0 129.6ZM0 129.6L54 0L75.6 0L0 129.6ZM0 129.6L108 0L129.6 0L0 129.6ZM32.4 129.6L162 0L183.6 0L54 129.6ZM86.4 129.6L194.4 0L194.4 0L108 129.6ZM140.4 129.6L194.4 0L194.4 0L162 129.6Z",
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "ap5b-ann-break-rebrand-4",
+      "type": "shape",
+      "name": "Label shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 185.76,
+      "w": 367.32,
+      "h": 79.38,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "radius": 6.48,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "ap5b-ann-break-rebrand-3",
+      "type": "text",
+      "name": "Label",
+      "x": 104.76000000000002,
+      "y": 201.96000000000004,
+      "w": 309,
+      "h": 46.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Company news"
+       }
+      ],
+      "font": "roboto",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "ap5b-ann-break-rebrand-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 304.56,
+      "w": 928.8,
+      "h": 300.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Same team, new name"
+       }
+      ],
+      "font": "anton",
+      "size": 147.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "ap5b-ann-break-rebrand-6",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 631.18,
+      "w": 278.64,
+      "h": 6.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 1200
+       }
+      }
+     },
+     {
+      "id": "ap5b-ann-break-rebrand-7",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 659.26,
+      "w": 928.8,
+      "h": 112.81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brightline Studio is now Lumen & Co. Our work, people and promise stay the same."
+       }
+      ],
+      "font": "roboto",
+      "size": 38.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1400
+       }
+      }
+     },
+     {
+      "id": "ap5b-ann-break-rebrand-8",
+      "type": "text",
+      "name": "Date",
+      "x": 75.6,
+      "y": 789.35,
+      "w": 928.8,
+      "h": 42.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Effective 01.09"
+       }
+      ],
+      "font": "space-mono",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.3,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "typewriter",
+        "ms": 700,
+        "delayMs": 1600
+       }
+      }
+     },
+     {
+      "id": "ap5b-ann-break-rebrand-9",
+      "type": "shape",
+      "name": "Footer rule",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 918,
+      "w": 928.8,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e4e4e7"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 1800
+       }
+      }
+     },
+     {
+      "id": "ap5b-ann-break-rebrand-a",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 939.6,
+      "w": 453.6,
+      "h": 42.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lumen & Co."
+       }
+      ],
+      "font": "roboto",
+      "size": 29.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1900
+       }
+      }
+     },
+     {
+      "id": "ap5b-ann-break-rebrand-b",
+      "type": "text",
+      "name": "Handle",
+      "x": 550.8,
+      "y": 939.6,
+      "w": 453.6,
+      "h": 42.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "lumenco.example"
+       }
+      ],
+      "font": "roboto",
+      "size": 29.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1900
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5b-ann-break-rebrand",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated social post",
+    "social media post",
+    "topic:business",
+    "topic:news",
+    "announcement",
+    "news",
+    "update",
+    "business update",
+    "big news",
+    "rebrand",
+    "new name",
+    "company news",
+    "square",
+    "instagram post",
+    "instagram video",
+    "instagram",
+    "black and white",
+    "monochrome",
+    "minimal",
+    "bold condensed",
+    "english"
+   ]
+  }
+ }
+}

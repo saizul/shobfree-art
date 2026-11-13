@@ -1,0 +1,999 @@
+{
+ "id": "ds5g-sched-conf",
+ "title": {
+  "en": "Animated Conference Agenda Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:business",
+  "topic:technology",
+  "event schedule",
+  "agenda screen",
+  "conference",
+  "program",
+  "timetable",
+  "navy",
+  "dark blue",
+  "techy",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-sched-conf",
+  "name": "Animated Conference Agenda Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-sched-conf-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0f172a"
+      },
+      {
+       "o": 1,
+       "c": "#173853"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ds5g-sched-conf-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 125.82,
+      "w": 1056,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Day 1"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 32.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-1",
+      "type": "text",
+      "name": "Event title",
+      "x": 64.8,
+      "y": 183.6,
+      "w": 1056,
+      "h": 75.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Build Summit 2027"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 75.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 287
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-2",
+      "type": "text",
+      "name": "Date and venue",
+      "x": 1152,
+      "y": 222.48,
+      "w": 703.2,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "May 12  ·  Hall A"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 32.4,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 833
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-3",
+      "type": "shape",
+      "name": "Row 1",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 313.2,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 423
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-4",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 337.67,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "09:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 560
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-5",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 337.67,
+      "w": 1218,
+      "h": 34.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Opening keynote: Small teams, big products"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 696
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-6",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 341.88,
+      "w": 291.6,
+      "h": 34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Main stage"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27.2,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1652
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-7",
+      "type": "shape",
+      "name": "Now row",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 419.4,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 15.12,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 969
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-8",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 443.87,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10:15"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1106
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-9",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 443.87,
+      "w": 1218,
+      "h": 34.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Designing calm software"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1242
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-a",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 448.08,
+      "w": 291.6,
+      "h": 34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Now · Room 2"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27.2,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2198
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-b",
+      "type": "shape",
+      "name": "Row 3",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 525.6,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1379
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-c",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 550.07,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11:30"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1515
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-d",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 550.07,
+      "w": 1218,
+      "h": 34.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shipping weekly without burning out"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1788
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-e",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 554.28,
+      "w": 291.6,
+      "h": 34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Room 1"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27.2,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2744
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-f",
+      "type": "shape",
+      "name": "Row 4",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 631.8,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1925
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-g",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 656.27,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "13:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2062
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-h",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 656.27,
+      "w": 1218,
+      "h": 34.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lunch and demos"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2335
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-i",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 660.48,
+      "w": 291.6,
+      "h": 34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Atrium"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27.2,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3290
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-j",
+      "type": "shape",
+      "name": "Row 5",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 738,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2471
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-k",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 762.47,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14:30"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2608
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-l",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 762.47,
+      "w": 1218,
+      "h": 34.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Panel: The next decade of the web"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2881
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-m",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 766.68,
+      "w": 291.6,
+      "h": 34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Main stage"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27.2,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3563
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-n",
+      "type": "shape",
+      "name": "Row 6",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 844.2,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3017
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-o",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 868.67,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "16:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3154
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-p",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 868.67,
+      "w": 1218,
+      "h": 34.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Closing drinks"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3427
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-conf-q",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 872.88,
+      "w": 291.6,
+      "h": 34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Terrace"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27.2,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3700
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-sched-conf",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:business",
+    "topic:technology",
+    "event schedule",
+    "agenda screen",
+    "conference",
+    "program",
+    "timetable",
+    "navy",
+    "dark blue",
+    "techy",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

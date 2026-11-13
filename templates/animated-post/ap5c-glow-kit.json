@@ -1,0 +1,622 @@
+{
+ "id": "ap5c-glow-kit",
+ "title": {
+  "en": "Glow Kit Arch Photo Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "square 1:1",
+  "topic:beauty",
+  "beauty",
+  "cosmetics",
+  "skincare",
+  "makeup",
+  "self care",
+  "glow kit",
+  "gift set",
+  "arch photo",
+  "luxury",
+  "pink",
+  "rose",
+  "soft",
+  "elegant serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-glow-kit",
+  "name": "Glow Kit Arch Photo Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ap5c-glow-kit-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.25,
+     "cy": 0.4,
+     "r": 0.9,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fdfaf9"
+      },
+      {
+       "o": 1,
+       "c": "#f6e7e2"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ap5c-glow-kit-0",
+      "type": "shape",
+      "name": "Arch outline",
+      "shape": "path",
+      "x": 54,
+      "y": 75.6,
+      "w": 518.4,
+      "h": 928.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M0 928.8V259.2A259.2 259.2 0 0 1 518.4 259.2V928.8Z",
+      "stroke": {
+       "c": "#9e4f5c",
+       "w": 3.78
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-kit-1",
+      "type": "image",
+      "name": "Arch photo",
+      "asset": "beauty-02",
+      "x": 75.6,
+      "y": 97.2,
+      "w": 475.2,
+      "h": 885.6,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 478,
+       "y": 0,
+       "w": 644,
+       "h": 1200
+      },
+      "mask": {
+       "frame": "arch"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "arch"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 900,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-kit-2",
+      "type": "shape",
+      "name": "Sparkle 1",
+      "shape": "path",
+      "x": 287.09,
+      "y": 378.79,
+      "w": 51.85,
+      "h": 51.85,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M25.9 0Q34.2 17.6 51.8 25.9Q34.2 34.2 25.9 51.8Q17.6 34.2 0 25.9Q17.6 17.6 25.9 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1100
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-kit-3",
+      "type": "shape",
+      "name": "Sparkle 2",
+      "shape": "path",
+      "x": 344.63,
+      "y": 683.75,
+      "w": 50.25,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e8c4b8"
+      },
+      "d": "M25.1 0Q33.2 17.1 50.2 25.1Q33.2 33.2 25.1 50.2Q17.1 33.2 0 25.1Q17.1 17.1 25.1 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1260
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2060,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-kit-4",
+      "type": "shape",
+      "name": "Sparkle 3",
+      "shape": "path",
+      "x": 119.35,
+      "y": 883.35,
+      "w": 37.4,
+      "h": 37.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M18.7 0Q24.7 12.7 37.4 18.7Q24.7 24.7 18.7 37.4Q12.7 24.7 0 18.7Q12.7 12.7 18.7 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1420
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2320,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-kit-5",
+      "type": "shape",
+      "name": "Sparkle 4",
+      "shape": "path",
+      "x": 175.97,
+      "y": 761.02,
+      "w": 35.59,
+      "h": 35.59,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e8c4b8"
+      },
+      "d": "M17.8 0Q23.5 12.1 35.6 17.8Q23.5 23.5 17.8 35.6Q12.1 23.5 0 17.8Q12.1 12.1 17.8 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1580
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2580,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-kit-6",
+      "type": "shape",
+      "name": "Sparkle 5",
+      "shape": "path",
+      "x": 277.67,
+      "y": 254.73,
+      "w": 29.59,
+      "h": 29.59,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M14.8 0Q19.5 10.1 29.6 14.8Q19.5 19.5 14.8 29.6Q10.1 19.5 0 14.8Q10.1 10.1 14.8 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1740
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2840,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-kit-7",
+      "type": "text",
+      "name": "Kicker",
+      "x": 615.6,
+      "y": 118.8,
+      "w": 388.8,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Limited edition"
+       }
+      ],
+      "font": "lato",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-kit-8",
+      "type": "text",
+      "name": "Headline",
+      "x": 615.6,
+      "y": 303.87,
+      "w": 388.8,
+      "h": 209.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Glow Kit"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 97.2,
+      "weight": 400,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-kit-9",
+      "type": "text",
+      "name": "Subheading",
+      "x": 615.6,
+      "y": 539.74,
+      "w": 388.8,
+      "h": 106.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Serum, mist and balm in a keepsake box."
+       }
+      ],
+      "font": "lato",
+      "size": 35.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1250
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-kit-a",
+      "type": "text",
+      "name": "Price",
+      "x": 615.6,
+      "y": 689.74,
+      "w": 92,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$59"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 54,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2000
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-kit-b",
+      "type": "text",
+      "name": "Old price",
+      "x": 729.2,
+      "y": 700.54,
+      "w": 216,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$78"
+       }
+      ],
+      "font": "lato",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true,
+      "strike": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2200
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-kit-d",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 615.6,
+      "y": 770.74,
+      "w": 300.4,
+      "h": 75.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "radius": 37.938,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2500
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-kit-c",
+      "type": "text",
+      "name": "Button text",
+      "x": 643.3,
+      "y": 786.78,
+      "w": 245,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop the kit"
+       }
+      ],
+      "font": "lato",
+      "size": 29.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2500
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-kit-e",
+      "type": "text",
+      "name": "Handle",
+      "x": 615.6,
+      "y": 972,
+      "w": 388.8,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "petallab.example"
+       }
+      ],
+      "font": "lato",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2800
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {
+   "beauty-02": {
+    "id": "beauty-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/beauty-02.webp",
+    "name": "beauty-02"
+   }
+  },
+  "meta": {
+   "templateId": "ap5c-glow-kit",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "square 1:1",
+    "topic:beauty",
+    "beauty",
+    "cosmetics",
+    "skincare",
+    "makeup",
+    "self care",
+    "glow kit",
+    "gift set",
+    "arch photo",
+    "luxury",
+    "pink",
+    "rose",
+    "soft",
+    "elegant serif",
+    "english"
+   ]
+  }
+ }
+}

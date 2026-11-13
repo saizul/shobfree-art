@@ -1,0 +1,708 @@
+{
+ "id": "da5f-clock-cyber-lb",
+ "title": {
+  "en": "Cyber Deals Countdown Leaderboard"
+ },
+ "category": "display-ad",
+ "size": {
+  "w": 728,
+  "h": 90,
+  "presetId": "ad-leaderboard"
+ },
+ "tags": [
+  "display ad",
+  "banner ad",
+  "web banner",
+  "online ad",
+  "advertising",
+  "ad banner",
+  "google display ad",
+  "programmatic ad",
+  "topic:technology",
+  "topic:ecommerce",
+  "animated",
+  "animation",
+  "motion",
+  "animated banner",
+  "html5 banner",
+  "animated ad",
+  "gif",
+  "gif banner",
+  "video",
+  "mp4",
+  "sale banner",
+  "discount ad",
+  "promo banner",
+  "deal",
+  "cyber deals",
+  "countdown",
+  "728x90",
+  "leaderboard",
+  "leaderboard ad",
+  "header banner",
+  "top banner",
+  "black",
+  "lime green",
+  "energetic",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "jetbrains-mono",
+  "ibm-plex-mono",
+  "outfit",
+  "space-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "da5f-clock-cyber-lb",
+  "name": "Cyber Deals Countdown Leaderboard",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 728,
+   "h": 90,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ad-leaderboard"
+  },
+  "pages": [
+   {
+    "id": "da5f-clock-cyber-lb-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.7,
+     "cy": 0.3,
+     "r": 1,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#313d20"
+      },
+      {
+       "o": 1,
+       "c": "#18181b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "da5f-clock-cyber-lb-0",
+      "type": "shape",
+      "name": "Tile 1",
+      "shape": "rect",
+      "x": 140,
+      "y": 14.58,
+      "w": 48.67,
+      "h": 60.83,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2f2f32"
+      },
+      "radius": 6.8133333333333335,
+      "stroke": {
+       "c": "#a3e635cc",
+       "w": 1.5
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 550,
+        "delayMs": 200
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-clock-cyber-lb-1",
+      "type": "text",
+      "name": "Number 1",
+      "x": 140,
+      "y": 21.67,
+      "w": 48.67,
+      "h": 29.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "02"
+       }
+      ],
+      "font": "jetbrains-mono",
+      "size": 24.3,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 550,
+        "delayMs": 200
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-clock-cyber-lb-2",
+      "type": "text",
+      "name": "Unit 1",
+      "x": 140,
+      "y": 50.83,
+      "w": 48.67,
+      "h": 17.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hrs"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 14,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 550,
+        "delayMs": 200
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-clock-cyber-lb-3",
+      "type": "shape",
+      "name": "Tile 2",
+      "shape": "rect",
+      "x": 193.67,
+      "y": 14.58,
+      "w": 48.67,
+      "h": 60.83,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2f2f32"
+      },
+      "radius": 6.8133333333333335,
+      "stroke": {
+       "c": "#a3e635cc",
+       "w": 1.5
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 550,
+        "delayMs": 360
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-clock-cyber-lb-4",
+      "type": "text",
+      "name": "Number 2",
+      "x": 193.67,
+      "y": 21.67,
+      "w": 48.67,
+      "h": 29.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "15"
+       }
+      ],
+      "font": "jetbrains-mono",
+      "size": 24.3,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 550,
+        "delayMs": 360
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-clock-cyber-lb-5",
+      "type": "text",
+      "name": "Unit 2",
+      "x": 193.67,
+      "y": 50.83,
+      "w": 48.67,
+      "h": 17.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Min"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 14,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 550,
+        "delayMs": 360
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-clock-cyber-lb-6",
+      "type": "shape",
+      "name": "Tile 3",
+      "shape": "rect",
+      "x": 247.33,
+      "y": 14.58,
+      "w": 48.67,
+      "h": 60.83,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2f2f32"
+      },
+      "radius": 6.8133333333333335,
+      "stroke": {
+       "c": "#a3e635cc",
+       "w": 1.5
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 550,
+        "delayMs": 520
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-clock-cyber-lb-7",
+      "type": "text",
+      "name": "Number 3",
+      "x": 247.33,
+      "y": 21.67,
+      "w": 48.67,
+      "h": 29.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "00"
+       }
+      ],
+      "font": "jetbrains-mono",
+      "size": 24.3,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 550,
+        "delayMs": 520
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-clock-cyber-lb-8",
+      "type": "text",
+      "name": "Unit 3",
+      "x": 247.33,
+      "y": 50.83,
+      "w": 48.67,
+      "h": 17.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sec"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 14,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 550,
+        "delayMs": 520
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-clock-cyber-lb-9",
+      "type": "text",
+      "name": "Brand",
+      "x": 38.3,
+      "y": 37.3,
+      "w": 66,
+      "h": 15.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bytehaus"
+       }
+      ],
+      "font": "outfit",
+      "size": 14,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-clock-cyber-lb-a",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "path",
+      "x": 10,
+      "y": 34,
+      "w": 22,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "d": "M11 0Q15.4 6.6 22 11Q15.4 15.4 11 22Q6.6 15.4 0 11Q6.6 6.6 11 0Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-clock-cyber-lb-b",
+      "type": "text",
+      "name": "Kicker",
+      "x": 318,
+      "y": 10.66,
+      "w": 196,
+      "h": 17.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cyber deals"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 14,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 300
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-clock-cyber-lb-c",
+      "type": "text",
+      "name": "Headline",
+      "x": 318,
+      "y": 28.34,
+      "w": 196,
+      "h": 51,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Prices drop at noon"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 25,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 650,
+        "delayMs": 450
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-clock-cyber-lb-e",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 562,
+      "y": 28.13,
+      "w": 152,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 16.875,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-clock-cyber-lb-d",
+      "type": "text",
+      "name": "Call to action",
+      "x": 575.5,
+      "y": 35.63,
+      "w": 125,
+      "h": 18.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Get notified"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 15,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     }
+    ],
+    "durationMs": 9000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "da5f-clock-cyber-lb",
+   "locale": "en",
+   "tags": [
+    "display ad",
+    "banner ad",
+    "web banner",
+    "online ad",
+    "advertising",
+    "ad banner",
+    "google display ad",
+    "programmatic ad",
+    "topic:technology",
+    "topic:ecommerce",
+    "animated",
+    "animation",
+    "motion",
+    "animated banner",
+    "html5 banner",
+    "animated ad",
+    "gif",
+    "gif banner",
+    "video",
+    "mp4",
+    "sale banner",
+    "discount ad",
+    "promo banner",
+    "deal",
+    "cyber deals",
+    "countdown",
+    "728x90",
+    "leaderboard",
+    "leaderboard ad",
+    "header banner",
+    "top banner",
+    "black",
+    "lime green",
+    "energetic",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,286 @@
+{
+ "id": "bg5f-overlay-festival",
+ "title": {
+  "en": "Festival Recap Blog Banner"
+ },
+ "category": "blog-graphic",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "blog graphic",
+  "blog banner",
+  "blog header",
+  "featured image",
+  "blog post image",
+  "article header",
+  "web banner",
+  "1200x628",
+  "social share image",
+  "open graph image",
+  "topic:music",
+  "topic:celebration",
+  "festival recap",
+  "event blog",
+  "red",
+  "maroon",
+  "bold",
+  "bold condensed",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "roboto",
+  "anton"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bg5f-overlay-festival",
+  "name": "Festival Recap Blog Banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bg5f-overlay-festival-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#7f1d1d"
+    },
+    "objects": [
+     {
+      "id": "bg5f-overlay-festival-0",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "festival-02",
+      "x": 0,
+      "y": 0,
+      "w": 1200,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 115,
+       "w": 1600,
+       "h": 837
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "bg5f-overlay-festival-1",
+      "type": "shape",
+      "name": "Scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 125.6,
+      "w": 1200,
+      "h": 502.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 0,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#7f1d1df5"
+        },
+        {
+         "o": 0.55,
+         "c": "#7f1d1dd0"
+        },
+        {
+         "o": 1,
+         "c": "#7f1d1d00"
+        }
+       ]
+      }
+     },
+     {
+      "id": "bg5f-overlay-festival-3",
+      "type": "shape",
+      "name": "Category shape",
+      "shape": "rect",
+      "x": 37.68,
+      "y": 37.68,
+      "w": 91.1,
+      "h": 35.57,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "radius": 5.024000000000001
+     },
+     {
+      "id": "bg5f-overlay-festival-2",
+      "type": "text",
+      "name": "Category",
+      "x": 47.728,
+      "y": 42.704,
+      "w": 71,
+      "h": 25.52,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Recap"
+       }
+      ],
+      "font": "roboto",
+      "size": 17.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bg5f-overlay-festival-4",
+      "type": "text",
+      "name": "Title",
+      "x": 37.68,
+      "y": 374.49,
+      "w": 936,
+      "h": 152,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The best moments from Summer Lights"
+       }
+      ],
+      "font": "anton",
+      "size": 76,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bg5f-overlay-festival-5",
+      "type": "text",
+      "name": "Byline",
+      "x": 37.68,
+      "y": 541.56,
+      "w": 936,
+      "h": 23.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "By Dee Hart  ·  Jul 30  ·  4 min"
+       }
+      ],
+      "font": "roboto",
+      "size": 16.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e5d2d2"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bg5f-overlay-festival-6",
+      "type": "text",
+      "name": "Site",
+      "x": 720,
+      "y": 590.32,
+      "w": 442.32,
+      "h": 22.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "summerlights.example"
+       }
+      ],
+      "font": "roboto",
+      "size": 15.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e5d2d2"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "festival-02": {
+    "id": "festival-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/festival-02.webp",
+    "name": "festival-02"
+   }
+  },
+  "meta": {
+   "templateId": "bg5f-overlay-festival",
+   "locale": "en",
+   "tags": [
+    "blog graphic",
+    "blog banner",
+    "blog header",
+    "featured image",
+    "blog post image",
+    "article header",
+    "web banner",
+    "1200x628",
+    "social share image",
+    "open graph image",
+    "topic:music",
+    "topic:celebration",
+    "festival recap",
+    "event blog",
+    "red",
+    "maroon",
+    "bold",
+    "bold condensed",
+    "english"
+   ]
+  }
+ }
+}

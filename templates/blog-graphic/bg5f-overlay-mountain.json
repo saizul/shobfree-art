@@ -1,0 +1,313 @@
+{
+ "id": "bg5f-overlay-mountain",
+ "title": {
+  "en": "Hiking Trip Photo Overlay Blog Header"
+ },
+ "category": "blog-graphic",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "blog graphic",
+  "blog banner",
+  "blog header",
+  "featured image",
+  "blog post image",
+  "article header",
+  "web banner",
+  "1200x628",
+  "social share image",
+  "open graph image",
+  "topic:travel",
+  "topic:nature",
+  "hiking blog",
+  "trip report",
+  "navy",
+  "dark blue",
+  "techy",
+  "modern sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "open-sans",
+  "montserrat"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bg5f-overlay-mountain",
+  "name": "Hiking Trip Photo Overlay Blog Header",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bg5f-overlay-mountain-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "bg5f-overlay-mountain-0",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "mountain-08",
+      "x": 0,
+      "y": 0,
+      "w": 1200,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 417,
+       "w": 853,
+       "h": 446
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "bg5f-overlay-mountain-1",
+      "type": "shape",
+      "name": "Scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 125.6,
+      "w": 1200,
+      "h": 502.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 0,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#0f172af5"
+        },
+        {
+         "o": 0.55,
+         "c": "#0f172ad0"
+        },
+        {
+         "o": 1,
+         "c": "#0f172a00"
+        }
+       ]
+      }
+     },
+     {
+      "id": "bg5f-overlay-mountain-3",
+      "type": "shape",
+      "name": "Category shape",
+      "shape": "rect",
+      "x": 37.68,
+      "y": 37.68,
+      "w": 161.1,
+      "h": 36.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 5.024000000000001
+     },
+     {
+      "id": "bg5f-overlay-mountain-2",
+      "type": "text",
+      "name": "Category",
+      "x": 47.728,
+      "y": 42.704,
+      "w": 141,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Trip report"
+       }
+      ],
+      "font": "open-sans",
+      "size": 17.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bg5f-overlay-mountain-4",
+      "type": "text",
+      "name": "Title",
+      "x": 37.68,
+      "y": 344.07,
+      "w": 936,
+      "h": 138.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Four days on the ridge trail"
+       }
+      ],
+      "font": "montserrat",
+      "size": 69.1,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bg5f-overlay-mountain-5",
+      "type": "text",
+      "name": "Dek",
+      "x": 37.68,
+      "y": 493.58,
+      "w": 936,
+      "h": 32.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "What we packed, what we wished we had, and the views."
+       }
+      ],
+      "font": "open-sans",
+      "size": 21.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cfd1d4"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bg5f-overlay-mountain-6",
+      "type": "text",
+      "name": "Byline",
+      "x": 37.68,
+      "y": 540.75,
+      "w": 936,
+      "h": 24.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "By Sol Ortega  ·  9 min read"
+       }
+      ],
+      "font": "open-sans",
+      "size": 16.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cfd1d4"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bg5f-overlay-mountain-7",
+      "type": "text",
+      "name": "Site",
+      "x": 720,
+      "y": 590.32,
+      "w": 442.32,
+      "h": 23.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ridgeline.example"
+       }
+      ],
+      "font": "open-sans",
+      "size": 15.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cfd1d4"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "mountain-08": {
+    "id": "mountain-08",
+    "mime": "image/webp",
+    "w": 853,
+    "h": 1280,
+    "url": "/templates/assets/mountain-08.webp",
+    "name": "mountain-08"
+   }
+  },
+  "meta": {
+   "templateId": "bg5f-overlay-mountain",
+   "locale": "en",
+   "tags": [
+    "blog graphic",
+    "blog banner",
+    "blog header",
+    "featured image",
+    "blog post image",
+    "article header",
+    "web banner",
+    "1200x628",
+    "social share image",
+    "open graph image",
+    "topic:travel",
+    "topic:nature",
+    "hiking blog",
+    "trip report",
+    "navy",
+    "dark blue",
+    "techy",
+    "modern sans",
+    "english"
+   ]
+  }
+ }
+}

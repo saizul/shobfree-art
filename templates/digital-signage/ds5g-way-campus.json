@@ -1,0 +1,757 @@
+{
+ "id": "ds5g-way-campus",
+ "title": {
+  "en": "Campus Directions Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "static",
+  "topic:education",
+  "wayfinding",
+  "campus map",
+  "university",
+  "directions",
+  "green",
+  "gold",
+  "natural",
+  "condensed sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "source-sans-3",
+  "oswald"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-way-campus",
+  "name": "Campus Directions Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-way-campus-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b3b2e"
+    },
+    "objects": [
+     {
+      "id": "ds5g-way-campus-0",
+      "type": "shape",
+      "name": "Header",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 237.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "ds5g-way-campus-7",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 66.23,
+      "w": 1790.4,
+      "h": 40.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "North Gate"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 26.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-campus-8",
+      "type": "text",
+      "name": "Title",
+      "x": 64.8,
+      "y": 121.7,
+      "w": 1790.4,
+      "h": 72.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Campus directions"
+       }
+      ],
+      "font": "oswald",
+      "size": 72.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-campus-9",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 507.6,
+      "w": 862.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e72e"
+      }
+     },
+     {
+      "id": "ds5g-way-campus-a",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 329.4,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-campus-b",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 355.32,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 270,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-campus-c",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:library",
+      "x": 823.92,
+      "y": 342.36,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "ds5g-way-campus-d",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 358.56,
+      "w": 538.8,
+      "h": 60.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Library"
+       }
+      ],
+      "font": "oswald",
+      "size": 59.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-campus-e",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 745.2,
+      "w": 862.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e72e"
+      }
+     },
+     {
+      "id": "ds5g-way-campus-f",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 567,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-campus-g",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 592.92,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-campus-h",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:users",
+      "x": 823.92,
+      "y": 579.96,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "ds5g-way-campus-i",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 596.16,
+      "w": 538.8,
+      "h": 60.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Student centre"
+       }
+      ],
+      "font": "oswald",
+      "size": 59.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-campus-j",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 982.8,
+      "w": 862.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e72e"
+      }
+     },
+     {
+      "id": "ds5g-way-campus-k",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 804.6,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-campus-l",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 830.52,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 180,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-campus-m",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:flask-conical",
+      "x": 823.92,
+      "y": 817.56,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "ds5g-way-campus-n",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 833.76,
+      "w": 538.8,
+      "h": 60.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Science block"
+       }
+      ],
+      "font": "oswald",
+      "size": 59.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-campus-o",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 992.4,
+      "y": 507.6,
+      "w": 862.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e72e"
+      }
+     },
+     {
+      "id": "ds5g-way-campus-p",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 992.4,
+      "y": 329.4,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-campus-q",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 1018.32,
+      "y": 355.32,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-campus-r",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:dumbbell",
+      "x": 1751.52,
+      "y": 342.36,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "ds5g-way-campus-s",
+      "type": "text",
+      "name": "Destination",
+      "x": 1154.4,
+      "y": 358.56,
+      "w": 538.8,
+      "h": 60.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sports hall"
+       }
+      ],
+      "font": "oswald",
+      "size": 59.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-campus-t",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 992.4,
+      "y": 745.2,
+      "w": 862.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e72e"
+      }
+     },
+     {
+      "id": "ds5g-way-campus-u",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 992.4,
+      "y": 567,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-campus-v",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 1018.32,
+      "y": 592.92,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 180,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-campus-w",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:graduation-cap",
+      "x": 1751.52,
+      "y": 579.96,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "ds5g-way-campus-x",
+      "type": "text",
+      "name": "Destination",
+      "x": 1154.4,
+      "y": 596.16,
+      "w": 538.8,
+      "h": 60.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Admissions"
+       }
+      ],
+      "font": "oswald",
+      "size": 59.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-campus-y",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 992.4,
+      "y": 982.8,
+      "w": 862.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e72e"
+      }
+     },
+     {
+      "id": "ds5g-way-campus-z",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 992.4,
+      "y": 804.6,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-campus-10",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 1018.32,
+      "y": 830.52,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 90,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-campus-11",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:bus",
+      "x": 1751.52,
+      "y": 817.56,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "ds5g-way-campus-12",
+      "type": "text",
+      "name": "Destination",
+      "x": 1154.4,
+      "y": 833.76,
+      "w": 538.8,
+      "h": 60.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bus stop"
+       }
+      ],
+      "font": "oswald",
+      "size": 59.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-campus-13",
+      "type": "text",
+      "name": "Footer note",
+      "x": 64.8,
+      "y": 1009.8,
+      "w": 1790.4,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shuttle bus every 15 minutes from the main square"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 28.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-way-campus",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "static",
+    "topic:education",
+    "wayfinding",
+    "campus map",
+    "university",
+    "directions",
+    "green",
+    "gold",
+    "natural",
+    "condensed sans",
+    "english"
+   ]
+  }
+ }
+}

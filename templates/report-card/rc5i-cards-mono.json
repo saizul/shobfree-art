@@ -1,0 +1,1585 @@
+{
+ "id": "rc5i-cards-mono",
+ "title": {
+  "en": "Minimal Black and White Report Card"
+ },
+ "category": "report-card",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "report card",
+  "progress report",
+  "student report",
+  "grade report",
+  "school report",
+  "report",
+  "topic:education",
+  "topic:minimal",
+  "minimal",
+  "black and white",
+  "grade cards",
+  "printable report card",
+  "a4",
+  "printable",
+  "pdf",
+  "print",
+  "education",
+  "template",
+  "editable",
+  "monochrome",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-sans",
+  "ibm-plex-mono"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "rc5i-cards-mono",
+  "name": "Minimal Black and White Report Card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "rc5i-cards-mono-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "rc5i-cards-mono-0",
+      "type": "shape",
+      "name": "Sidebar",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 768.8,
+      "h": 3508,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "rc5i-cards-mono-1",
+      "type": "shape",
+      "name": "Student photo frame",
+      "shape": "rect",
+      "x": 124,
+      "y": 173.6,
+      "w": 520.8,
+      "h": 520.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "id": "diagonal",
+       "c1": "#acacae",
+       "c2": "#efeff1",
+       "scale": 3.72
+      },
+      "mask": {
+       "frame": "rounded"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "rc5i-cards-mono-3",
+      "type": "text",
+      "name": "Student name",
+      "x": 124,
+      "y": 753.92,
+      "w": 520.8,
+      "h": 65.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Isla Fraser"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-4",
+      "type": "text",
+      "name": "Class",
+      "x": 124,
+      "y": 829.63,
+      "w": 520.8,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Year 8 · Form 8K"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4c4"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-5",
+      "type": "text",
+      "name": "Info label",
+      "x": 124,
+      "y": 941.2,
+      "w": 520.8,
+      "h": 38.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Student ID"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 31,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4c4"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-6",
+      "type": "text",
+      "name": "Info value",
+      "x": 124,
+      "y": 984.91,
+      "w": 520.8,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "KS-8031"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-7",
+      "type": "text",
+      "name": "Info label",
+      "x": 124,
+      "y": 1073.63,
+      "w": 520.8,
+      "h": 38.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tutor"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 31,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4c4"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-8",
+      "type": "text",
+      "name": "Info value",
+      "x": 124,
+      "y": 1117.34,
+      "w": 520.8,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mr. Hugo Bennett"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-9",
+      "type": "text",
+      "name": "Info label",
+      "x": 124,
+      "y": 1206.06,
+      "w": 520.8,
+      "h": 38.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Term"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 31,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4c4"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-a",
+      "type": "text",
+      "name": "Info value",
+      "x": 124,
+      "y": 1249.77,
+      "w": 520.8,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Autumn"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-b",
+      "type": "text",
+      "name": "Stat value",
+      "x": 124,
+      "y": 1363.29,
+      "w": 520.8,
+      "h": 85.99,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "96%"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 84.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-c",
+      "type": "text",
+      "name": "Stat label",
+      "x": 124,
+      "y": 1449.28,
+      "w": 520.8,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Attendance"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4c4"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-d",
+      "type": "text",
+      "name": "Stat value",
+      "x": 124,
+      "y": 1535.46,
+      "w": 520.8,
+      "h": 85.99,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 84.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-e",
+      "type": "text",
+      "name": "Stat label",
+      "x": 124,
+      "y": 1621.45,
+      "w": 520.8,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Late arrivals"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4c4"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-f",
+      "type": "text",
+      "name": "School",
+      "x": 892.8,
+      "y": 124,
+      "w": 1463.2,
+      "h": 41.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kingsbridge School"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 33.5,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-g",
+      "type": "text",
+      "name": "Title",
+      "x": 892.8,
+      "y": 173.32,
+      "w": 1463.2,
+      "h": 96.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Report Card"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 94.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-h",
+      "type": "text",
+      "name": "Term",
+      "x": 892.8,
+      "y": 276.84,
+      "w": 1463.2,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Autumn term · 2027"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-i",
+      "type": "shape",
+      "name": "Subject card",
+      "shape": "rect",
+      "x": 892.8,
+      "y": 388.41,
+      "w": 711.76,
+      "h": 839.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ececec"
+      },
+      "radius": 34.72
+     },
+     {
+      "id": "rc5i-cards-mono-j",
+      "type": "shape",
+      "name": "Grade tile",
+      "shape": "rect",
+      "x": 1396.24,
+      "y": 413.21,
+      "w": 183.52,
+      "h": 183.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "radius": 29.759999999999998
+     },
+     {
+      "id": "rc5i-cards-mono-k",
+      "type": "text",
+      "name": "Grade",
+      "x": 1396.24,
+      "y": 465.65,
+      "w": 183.52,
+      "h": 78.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B+"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 77.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-l",
+      "type": "text",
+      "name": "Subject",
+      "x": 927.52,
+      "y": 418.17,
+      "w": 429.04,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "English"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-m",
+      "type": "text",
+      "name": "Score",
+      "x": 927.52,
+      "y": 482.68,
+      "w": 429.04,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "87 / 100"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-n",
+      "type": "text",
+      "name": "Comment",
+      "x": 927.52,
+      "y": 544.06,
+      "w": 429.04,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Perceptive reader."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-o",
+      "type": "shape",
+      "name": "Subject card",
+      "shape": "rect",
+      "x": 1644.24,
+      "y": 388.41,
+      "w": 711.76,
+      "h": 839.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ececec"
+      },
+      "radius": 34.72
+     },
+     {
+      "id": "rc5i-cards-mono-p",
+      "type": "shape",
+      "name": "Grade tile",
+      "shape": "rect",
+      "x": 2147.68,
+      "y": 413.21,
+      "w": 183.52,
+      "h": 183.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "radius": 29.759999999999998
+     },
+     {
+      "id": "rc5i-cards-mono-q",
+      "type": "text",
+      "name": "Grade",
+      "x": 2147.68,
+      "y": 465.65,
+      "w": 183.52,
+      "h": 78.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A-"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 77.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-r",
+      "type": "text",
+      "name": "Subject",
+      "x": 1678.96,
+      "y": 418.17,
+      "w": 429.04,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Maths"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-s",
+      "type": "text",
+      "name": "Score",
+      "x": 1678.96,
+      "y": 482.68,
+      "w": 429.04,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "91 / 100"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-t",
+      "type": "text",
+      "name": "Comment",
+      "x": 1678.96,
+      "y": 544.06,
+      "w": 429.04,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Excellent reasoning."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-u",
+      "type": "shape",
+      "name": "Subject card",
+      "shape": "rect",
+      "x": 892.8,
+      "y": 1267.9,
+      "w": 711.76,
+      "h": 839.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ececec"
+      },
+      "radius": 34.72
+     },
+     {
+      "id": "rc5i-cards-mono-v",
+      "type": "shape",
+      "name": "Grade tile",
+      "shape": "rect",
+      "x": 1396.24,
+      "y": 1292.7,
+      "w": 183.52,
+      "h": 183.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "radius": 29.759999999999998
+     },
+     {
+      "id": "rc5i-cards-mono-w",
+      "type": "text",
+      "name": "Grade",
+      "x": 1396.24,
+      "y": 1345.14,
+      "w": 183.52,
+      "h": 78.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B+"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 77.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-x",
+      "type": "text",
+      "name": "Subject",
+      "x": 927.52,
+      "y": 1297.66,
+      "w": 429.04,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Science"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-y",
+      "type": "text",
+      "name": "Score",
+      "x": 927.52,
+      "y": 1362.17,
+      "w": 429.04,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "89 / 100"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-z",
+      "type": "text",
+      "name": "Comment",
+      "x": 927.52,
+      "y": 1423.55,
+      "w": 429.04,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Careful, precise lab work."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-10",
+      "type": "shape",
+      "name": "Subject card",
+      "shape": "rect",
+      "x": 1644.24,
+      "y": 1267.9,
+      "w": 711.76,
+      "h": 839.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ececec"
+      },
+      "radius": 34.72
+     },
+     {
+      "id": "rc5i-cards-mono-11",
+      "type": "shape",
+      "name": "Grade tile",
+      "shape": "rect",
+      "x": 2147.68,
+      "y": 1292.7,
+      "w": 183.52,
+      "h": 183.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "radius": 29.759999999999998
+     },
+     {
+      "id": "rc5i-cards-mono-12",
+      "type": "text",
+      "name": "Grade",
+      "x": 2147.68,
+      "y": 1345.14,
+      "w": 183.52,
+      "h": 78.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 77.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-13",
+      "type": "text",
+      "name": "Subject",
+      "x": 1678.96,
+      "y": 1297.66,
+      "w": 429.04,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "History"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-14",
+      "type": "text",
+      "name": "Score",
+      "x": 1678.96,
+      "y": 1362.17,
+      "w": 429.04,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "93 / 100"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-15",
+      "type": "text",
+      "name": "Comment",
+      "x": 1678.96,
+      "y": 1423.55,
+      "w": 429.04,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Superb essays."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-16",
+      "type": "shape",
+      "name": "Subject card",
+      "shape": "rect",
+      "x": 892.8,
+      "y": 2147.39,
+      "w": 711.76,
+      "h": 839.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ececec"
+      },
+      "radius": 34.72
+     },
+     {
+      "id": "rc5i-cards-mono-17",
+      "type": "shape",
+      "name": "Grade tile",
+      "shape": "rect",
+      "x": 1396.24,
+      "y": 2172.19,
+      "w": 183.52,
+      "h": 183.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "radius": 29.759999999999998
+     },
+     {
+      "id": "rc5i-cards-mono-18",
+      "type": "text",
+      "name": "Grade",
+      "x": 1396.24,
+      "y": 2224.63,
+      "w": 183.52,
+      "h": 78.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 77.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-19",
+      "type": "text",
+      "name": "Subject",
+      "x": 927.52,
+      "y": 2177.15,
+      "w": 429.04,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Geography"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-1a",
+      "type": "text",
+      "name": "Score",
+      "x": 927.52,
+      "y": 2241.66,
+      "w": 429.04,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "84 / 100"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-1b",
+      "type": "text",
+      "name": "Comment",
+      "x": 927.52,
+      "y": 2303.04,
+      "w": 429.04,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Good fieldwork."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-1c",
+      "type": "shape",
+      "name": "Subject card",
+      "shape": "rect",
+      "x": 1644.24,
+      "y": 2147.39,
+      "w": 711.76,
+      "h": 839.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ececec"
+      },
+      "radius": 34.72
+     },
+     {
+      "id": "rc5i-cards-mono-1d",
+      "type": "shape",
+      "name": "Grade tile",
+      "shape": "rect",
+      "x": 2147.68,
+      "y": 2172.19,
+      "w": 183.52,
+      "h": 183.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "radius": 29.759999999999998
+     },
+     {
+      "id": "rc5i-cards-mono-1e",
+      "type": "text",
+      "name": "Grade",
+      "x": 2147.68,
+      "y": 2224.63,
+      "w": 183.52,
+      "h": 78.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 77.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-1f",
+      "type": "text",
+      "name": "Subject",
+      "x": 1678.96,
+      "y": 2177.15,
+      "w": 429.04,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "French"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-1g",
+      "type": "text",
+      "name": "Score",
+      "x": 1678.96,
+      "y": 2241.66,
+      "w": 429.04,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "86 / 100"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-1h",
+      "type": "text",
+      "name": "Comment",
+      "x": 1678.96,
+      "y": 2303.04,
+      "w": 429.04,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Confident speaker."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-1i",
+      "type": "text",
+      "name": "Comment title",
+      "x": 892.8,
+      "y": 3026.88,
+      "w": 1463.2,
+      "h": 38.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Teacher’s comment"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 31,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-1j",
+      "type": "shape",
+      "name": "Answer lines",
+      "shape": "path",
+      "x": 892.8,
+      "y": 3130.11,
+      "w": 1463.2,
+      "h": 128.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M0 0L1463.2 0M0 64.48L1463.2 64.48M0 128.96L1463.2 128.96",
+      "stroke": {
+       "c": "#a0a0a0",
+       "w": 2.4800000000000004,
+       "cap": "round",
+       "join": "round"
+      }
+     },
+     {
+      "id": "rc5i-cards-mono-1k",
+      "type": "shape",
+      "name": "Signature line",
+      "shape": "rect",
+      "x": 892.8,
+      "y": 3343.08,
+      "w": 454.67,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "rc5i-cards-mono-1l",
+      "type": "text",
+      "name": "Signature caption",
+      "x": 892.8,
+      "y": 3359.2,
+      "w": 454.67,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Class teacher"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-1m",
+      "type": "shape",
+      "name": "Signature line",
+      "shape": "rect",
+      "x": 1397.07,
+      "y": 3343.08,
+      "w": 454.67,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "rc5i-cards-mono-1n",
+      "type": "text",
+      "name": "Signature caption",
+      "x": 1397.07,
+      "y": 3359.2,
+      "w": 454.67,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Principal"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "rc5i-cards-mono-1o",
+      "type": "shape",
+      "name": "Signature line",
+      "shape": "rect",
+      "x": 1901.33,
+      "y": 3343.08,
+      "w": 454.67,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "rc5i-cards-mono-1p",
+      "type": "text",
+      "name": "Signature caption",
+      "x": 1901.33,
+      "y": 3359.2,
+      "w": 454.67,
+      "h": 46.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Parent / guardian"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "rc5i-cards-mono",
+   "locale": "en",
+   "tags": [
+    "report card",
+    "progress report",
+    "student report",
+    "grade report",
+    "school report",
+    "report",
+    "topic:education",
+    "topic:minimal",
+    "minimal",
+    "black and white",
+    "grade cards",
+    "printable report card",
+    "a4",
+    "printable",
+    "pdf",
+    "print",
+    "education",
+    "template",
+    "editable",
+    "monochrome",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

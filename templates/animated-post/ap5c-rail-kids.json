@@ -1,0 +1,719 @@
+{
+ "id": "ap5c-rail-kids",
+ "title": {
+  "en": "Kids Clothing Collection Rail Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "square 1:1",
+  "topic:fashion",
+  "topic:kids",
+  "fashion",
+  "clothing",
+  "style",
+  "outfit",
+  "apparel",
+  "kids clothes",
+  "childrenswear",
+  "back to school",
+  "collection",
+  "blue",
+  "light blue",
+  "trustworthy",
+  "rounded playful",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "nunito",
+  "fredoka"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-rail-kids",
+  "name": "Kids Clothing Collection Rail Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ap5c-rail-kids-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#eff6ff"
+    },
+    "objects": [
+     {
+      "id": "ap5c-rail-kids-0",
+      "type": "shape",
+      "name": "Floor band",
+      "shape": "rect",
+      "x": 0,
+      "y": 648,
+      "w": 1080,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#dbeafe"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-kids-1",
+      "type": "shape",
+      "name": "Rail",
+      "shape": "rect",
+      "x": 54,
+      "y": 118.8,
+      "w": 972,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4f647d"
+      },
+      "radius": 5.4,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-kids-5",
+      "type": "group",
+      "name": "Hanging tee 1",
+      "x": 98.82,
+      "y": 113.4,
+      "w": 185.76,
+      "h": 491.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-rail-kids-2",
+        "type": "shape",
+        "name": "Hook 1",
+        "shape": "path",
+        "x": 174.42,
+        "y": 113.4,
+        "w": 34.56,
+        "h": 48.6,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M17.28 48.6V19.44Q17.28 0 34.56 6.48",
+        "stroke": {
+         "c": "#4f647d",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-kids-3",
+        "type": "shape",
+        "name": "Hanger 1",
+        "shape": "path",
+        "x": 113.68,
+        "y": 162,
+        "w": 156.04,
+        "h": 43.2,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 43.2L78.0192 0L156.0384 43.2Z",
+        "stroke": {
+         "c": "#4f647d",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-kids-4",
+        "type": "shape",
+        "name": "Garment 1",
+        "shape": "path",
+        "x": 98.82,
+        "y": 194.4,
+        "w": 185.76,
+        "h": 410.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "linear",
+         "angle": 180,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#f5ad74"
+          },
+          {
+           "o": 1,
+           "c": "#d78f55"
+          }
+         ]
+        },
+        "d": "M55.7 0L74.3 20.5L111.5 20.5L130 0L185.8 82.1L163.5 156L144.9 131.3L144.9 410.4L40.9 410.4L40.9 131.3L22.3 156L0 82.1Z",
+        "shadow": {
+         "c": "#0000001f",
+         "x": 0,
+         "y": 8.64,
+         "blur": 27
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 300,
+        "easing": "back-out"
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 2800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-kids-9",
+      "type": "group",
+      "name": "Hanging skirt 2",
+      "x": 331.02,
+      "y": 113.4,
+      "w": 185.76,
+      "h": 491.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-rail-kids-6",
+        "type": "shape",
+        "name": "Hook 2",
+        "shape": "path",
+        "x": 406.62,
+        "y": 113.4,
+        "w": 34.56,
+        "h": 48.6,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M17.28 48.6V19.44Q17.28 0 34.56 6.48",
+        "stroke": {
+         "c": "#4f647d",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-kids-7",
+        "type": "shape",
+        "name": "Hanger 2",
+        "shape": "path",
+        "x": 345.88,
+        "y": 162,
+        "w": 156.04,
+        "h": 43.2,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 43.2L78.0192 0L156.0384 43.2Z",
+        "stroke": {
+         "c": "#4f647d",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-kids-8",
+        "type": "shape",
+        "name": "Garment 2",
+        "shape": "path",
+        "x": 331.02,
+        "y": 194.4,
+        "w": 185.76,
+        "h": 410.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "linear",
+         "angle": 180,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#ea8066"
+          },
+          {
+           "o": 1,
+           "c": "#cb6247"
+          }
+         ]
+        },
+        "d": "M49.1 0H136.7Q144.9 0 144.9 8.2V32.8Q144.9 41 136.7 41H49.1Q40.9 41 40.9 32.8V8.2Q40.9 0 49.1 0ZM40.9 41L144.9 41L182 410.4L3.7 410.4Z",
+        "shadow": {
+         "c": "#0000001f",
+         "x": 0,
+         "y": 8.64,
+         "blur": 27
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 550,
+        "easing": "back-out"
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 3100,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-kids-d",
+      "type": "group",
+      "name": "Hanging shirt 3",
+      "x": 563.22,
+      "y": 113.4,
+      "w": 185.76,
+      "h": 491.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-rail-kids-a",
+        "type": "shape",
+        "name": "Hook 3",
+        "shape": "path",
+        "x": 638.82,
+        "y": 113.4,
+        "w": 34.56,
+        "h": 48.6,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M17.28 48.6V19.44Q17.28 0 34.56 6.48",
+        "stroke": {
+         "c": "#4f647d",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-kids-b",
+        "type": "shape",
+        "name": "Hanger 3",
+        "shape": "path",
+        "x": 578.08,
+        "y": 162,
+        "w": 156.04,
+        "h": 43.2,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 43.2L78.0192 0L156.0384 43.2Z",
+        "stroke": {
+         "c": "#4f647d",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-kids-c",
+        "type": "shape",
+        "name": "Garment 3",
+        "shape": "path",
+        "x": 563.22,
+        "y": 194.4,
+        "w": 185.76,
+        "h": 410.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "linear",
+         "angle": 180,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#44a99c"
+          },
+          {
+           "o": 1,
+           "c": "#258a7e"
+          }
+         ]
+        },
+        "d": "M63.2 0L92.9 41L122.6 0L185.8 65.7L174.6 254.4L152.3 246.2L148.6 410.4L37.2 410.4L33.4 246.2L11.1 254.4L0 65.7Z",
+        "shadow": {
+         "c": "#0000001f",
+         "x": 0,
+         "y": 8.64,
+         "blur": 27
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 800,
+        "easing": "back-out"
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 3400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-kids-h",
+      "type": "group",
+      "name": "Hanging dress 4",
+      "x": 795.42,
+      "y": 113.4,
+      "w": 185.76,
+      "h": 491.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-rail-kids-e",
+        "type": "shape",
+        "name": "Hook 4",
+        "shape": "path",
+        "x": 871.02,
+        "y": 113.4,
+        "w": 34.56,
+        "h": 48.6,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M17.28 48.6V19.44Q17.28 0 34.56 6.48",
+        "stroke": {
+         "c": "#4f647d",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-kids-f",
+        "type": "shape",
+        "name": "Hanger 4",
+        "shape": "path",
+        "x": 810.28,
+        "y": 162,
+        "w": 156.04,
+        "h": 43.2,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 43.2L78.0192 0L156.0384 43.2Z",
+        "stroke": {
+         "c": "#4f647d",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-kids-g",
+        "type": "shape",
+        "name": "Garment 4",
+        "shape": "path",
+        "x": 795.42,
+        "y": 194.4,
+        "w": 185.76,
+        "h": 410.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "linear",
+         "angle": 180,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#eccb7c"
+          },
+          {
+           "o": 1,
+           "c": "#cdac5d"
+          }
+         ]
+        },
+        "d": "M66.9 0L81.7 20.5L104 20.5L118.9 0L126.3 123.1L111.5 172.4L178.3 410.4L7.4 410.4L74.3 172.4L59.4 123.1Z",
+        "shadow": {
+         "c": "#0000001f",
+         "x": 0,
+         "y": 8.64,
+         "blur": 27
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 1050,
+        "easing": "back-out"
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 3700,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-kids-i",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 653.4,
+      "w": 928.8,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Little wardrobe"
+       }
+      ],
+      "font": "nunito",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-kids-j",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 702,
+      "w": 650.16,
+      "h": 158.91,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Play-proof clothes for busy kids"
+       }
+      ],
+      "font": "fredoka",
+      "size": 76.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.04,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 1700
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-kids-l",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 751,
+      "y": 796.11,
+      "w": 253.4,
+      "h": 75.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "radius": 37.938,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2600
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-kids-k",
+      "type": "text",
+      "name": "Button text",
+      "x": 778.7,
+      "y": 812.15,
+      "w": 198,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop kids"
+       }
+      ],
+      "font": "nunito",
+      "size": 29.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2600
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5c-rail-kids",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "square 1:1",
+    "topic:fashion",
+    "topic:kids",
+    "fashion",
+    "clothing",
+    "style",
+    "outfit",
+    "apparel",
+    "kids clothes",
+    "childrenswear",
+    "back to school",
+    "collection",
+    "blue",
+    "light blue",
+    "trustworthy",
+    "rounded playful",
+    "english"
+   ]
+  }
+ }
+}

@@ -58,3 +58,54 @@ describe('SFSearch', () => {
     expect(S.dist('ab', 'ba', 2)).toBe(1);
   });
 });
+
+describe('SFSearch v3 shards + animated (WP20)', () => {
+  type Any = Record<string, unknown>;
+  const X = () => (globalThis as unknown as { SFSearch: { unpack: (r: Any) => Idx; withTags: (d: Idx, t: Any | null) => Idx } }).SFSearch;
+  const raw = {
+    v: 3,
+    n: 4,
+    c: [['gift-card', 'Gift card & tag'], ['reel', 'Reel & TikTok video'], ['facebook-post', 'Facebook post'], ['video', 'Video']],
+    o: [['celebration', 'Celebration & party'], ['marketing', 'Marketing']],
+    s: [[1080, 1080], [1080, 1920]],
+    t: [
+      ['g1', 'Golden gift voucher', 0, 0, 1, '0'],
+      ['r1', 'Neon opening teaser', 1, 1, 3, '1', 1],
+      ['f1', 'Weekend market post', 2, 0, 1, '1'],
+      ['v1', 'Channel intro', 3, 0, 1, '', 1],
+    ],
+  };
+  const tags = { v: 3, n: 4, t: [], g: ['gift present', 'shop launch', 'farmers fresh', 'youtube'] };
+  it('unpacks the first shard (sizes table, animated flag) and merges the tags shard', () => {
+    const d = X().unpack(raw);
+    expect(d.t[1]).toEqual(['r1', 'Neon opening teaser', 'reel', 1080, 1920, 3, 'marketing', 'animated', 1]);
+    expect(d.t[0]![8]).toBe(0);
+    const m = X().withTags(d, tags);
+    expect(m).not.toBe(d);
+    expect(m.t[1]![7]).toBe('animated shop launch');
+    expect(m.t[2]![7]).toBe('farmers fresh');
+    expect(X().withTags(d, { v: 3, n: 99, t: [], g: [] })).toBe(d);
+    expect(X().withTags(d, null)).toBe(d);
+  });
+  it('animation words return animated templates first (gif is not gift), before and after tags arrive', () => {
+    const d = X().unpack(raw);
+    for (const data of [d, X().withTags(d, tags)]) {
+      for (const q of ['animated', 'animation', 'motion', 'gif', 'video', 'reel', 'tiktok', 'moving']) {
+        const r = S.search(data, q);
+        expect(r.items.length, q).toBeGreaterThan(0);
+        expect(['r1', 'v1'], q).toContain(r.items[0]![0]);
+      }
+      expect(S.search(data, 'gift').items[0]![0]).toBe('g1');
+    }
+    expect(S.search(X().withTags(d, tags), 'farmers').items[0]![0]).toBe('f1');
+  });
+  it('rows beyond the first shard arrive with the second shard (same order as the build)', () => {
+    const first = X().unpack({ ...raw, t: raw.t.slice(0, 2) });
+    expect(first.t.length).toBe(2);
+    expect(S.search(first, 'zzzz').items.length).toBe(2); // never empty with the first shard alone
+    const all = X().withTags(first, { ...tags, t: raw.t.slice(2) });
+    expect(all.t.map((r) => r[0])).toEqual(['g1', 'r1', 'f1', 'v1']);
+    expect(all.t[3]).toEqual(['v1', 'Channel intro', 'video', 1080, 1080, 1, '', 'animated youtube', 1]);
+    expect(X().withTags(first, tags)).toBe(first); // row count mismatch -> unchanged
+  });
+});

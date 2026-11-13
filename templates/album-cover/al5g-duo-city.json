@@ -1,0 +1,306 @@
+{
+ "id": "al5g-duo-city",
+ "title": {
+  "en": "Duotone City Night Album Cover"
+ },
+ "category": "album-cover",
+ "size": {
+  "w": 3000,
+  "h": 3000,
+  "presetId": "album-cover"
+ },
+ "tags": [
+  "album cover",
+  "album art",
+  "cover art",
+  "music cover",
+  "single cover",
+  "ep cover",
+  "mixtape cover",
+  "playlist cover",
+  "streaming cover",
+  "square 3000",
+  "music",
+  "topic:music",
+  "topic:lifestyle",
+  "topic:bold",
+  "hip hop",
+  "rap",
+  "city",
+  "duotone",
+  "urban",
+  "photo cover",
+  "navy",
+  "dark blue",
+  "techy",
+  "elegant serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton",
+  "lato"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "al5g-duo-city",
+  "name": "Duotone City Night Album Cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3000,
+   "h": 3000,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "album-cover"
+  },
+  "pages": [
+   {
+    "id": "al5g-duo-city-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "al5g-duo-city-0",
+      "type": "image",
+      "name": "Photo: night",
+      "asset": "night-01",
+      "x": 0,
+      "y": 0,
+      "w": 3000,
+      "h": 3000,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 268,
+       "y": 0,
+       "w": 1065,
+       "h": 1065
+      },
+      "filters": {
+       "grayscale": true,
+       "contrast": 0.25
+      }
+     },
+     {
+      "id": "al5g-duo-city-1",
+      "type": "shape",
+      "name": "Colour tint",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 3000,
+      "h": 3000,
+      "rot": 0,
+      "opacity": 0.55,
+      "fill": {
+       "t": "solid",
+       "c": "#3b6cff"
+      },
+      "blend": "multiply"
+     },
+     {
+      "id": "al5g-duo-city-2",
+      "type": "shape",
+      "name": "Shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 3000,
+      "h": 3000,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#0f172a00"
+        },
+        {
+         "o": 1,
+         "c": "#0f172a99"
+        }
+       ]
+      }
+     },
+     {
+      "id": "al5g-duo-city-3",
+      "type": "shape",
+      "name": "Inset frame",
+      "shape": "rect",
+      "x": 150,
+      "y": 150,
+      "w": 2700,
+      "h": 2700,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#ffffffd9",
+       "w": 10.5
+      }
+     },
+     {
+      "id": "al5g-duo-city-6",
+      "type": "shape",
+      "name": "Title plate",
+      "shape": "rect",
+      "x": 240,
+      "y": 2137.2,
+      "w": 1500,
+      "h": 622.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0000008c"
+      }
+     },
+     {
+      "id": "al5g-duo-city-4",
+      "type": "text",
+      "name": "Album title",
+      "x": 330,
+      "y": 2242,
+      "w": 1320,
+      "h": 226.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Late Trains"
+       }
+      ],
+      "font": "anton",
+      "size": 226.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "al5g-duo-city-5",
+      "type": "text",
+      "name": "Artist",
+      "x": 330,
+      "y": 2529,
+      "w": 1320,
+      "h": 126,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sol Rivera"
+       }
+      ],
+      "font": "lato",
+      "size": 84,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "al5g-duo-city-7",
+      "type": "text",
+      "name": "Release line",
+      "x": 2032,
+      "y": 240,
+      "w": 728,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mixtape  /  2027"
+       }
+      ],
+      "font": "lato",
+      "size": 72,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "bgBox": {
+       "c": "#00000080",
+       "pad": 24,
+       "radius": 12
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "night-01": {
+    "id": "night-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1065,
+    "url": "/templates/assets/night-01.webp",
+    "name": "night-01"
+   }
+  },
+  "meta": {
+   "templateId": "al5g-duo-city",
+   "locale": "en",
+   "tags": [
+    "album cover",
+    "album art",
+    "cover art",
+    "music cover",
+    "single cover",
+    "ep cover",
+    "mixtape cover",
+    "playlist cover",
+    "streaming cover",
+    "square 3000",
+    "music",
+    "topic:music",
+    "topic:lifestyle",
+    "topic:bold",
+    "hip hop",
+    "rap",
+    "city",
+    "duotone",
+    "urban",
+    "photo cover",
+    "navy",
+    "dark blue",
+    "techy",
+    "elegant serif",
+    "english"
+   ]
+  }
+ }
+}

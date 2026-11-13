@@ -9,9 +9,10 @@ import { allTemplates } from '../../../lib/gallery';
 const all = allTemplates();
 const popular = all.slice(0, 30);
 ---
-<SiteLayout lang="en" title="Search templates | ShobFree Art" description={`Search ${all.length.toLocaleString('en-US')} free, editable design templates by word, format or theme.`} noindex robots="noindex,follow" crumbs={[{ name: 'Templates', path: '/templates/' }, { name: 'Search', path: '/templates/search/' }]} ogImage={false}>
+<SiteLayout lang="en" title="Search templates | ShobFree Art" description={`Search thousands of free, editable design templates by word, format or theme.`} noindex robots="noindex,follow" crumbs={[{ name: 'Templates', path: '/templates/' }, { name: 'Search', path: '/templates/search/' }]} ogImage={false}>
   <Fragment slot="head">
     <script is:inline src="/site-js/tpl.js" defer></script>
+    <script is:inline src="/site-js/hover.js" defer></script>
     <script is:inline src="/site-js/search-core.js" defer></script>
     <script is:inline src="/site-js/search.js" defer></script>
   </Fragment>

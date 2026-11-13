@@ -1,0 +1,386 @@
+{
+ "id": "ds5g-retail-plants",
+ "title": {
+  "en": "Animated Garden Centre Promo Portrait Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "tv-portrait"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "portrait 9:16",
+  "vertical screen",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:ecommerce",
+  "topic:nature",
+  "retail promo",
+  "garden centre",
+  "plant sale",
+  "in-store promo",
+  "portrait screen",
+  "green",
+  "gold",
+  "natural",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-retail-plants",
+  "name": "Animated Garden Centre Promo Portrait Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-portrait"
+  },
+  "pages": [
+   {
+    "id": "ds5g-retail-plants-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#e9c46a"
+    },
+    "objects": [
+     {
+      "id": "ds5g-retail-plants-0",
+      "type": "image",
+      "name": "Promo photo",
+      "asset": "plants-13",
+      "x": 0,
+      "y": 998.4,
+      "w": 1080,
+      "h": 921.6,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 175,
+       "y": 0,
+       "w": 1250,
+       "h": 1067
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1690
+       }
+      }
+     },
+     {
+      "id": "ds5g-retail-plants-1",
+      "type": "shape",
+      "name": "Edge",
+      "shape": "path",
+      "x": 0,
+      "y": 921.6,
+      "w": 1080,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "d": "M0 0H1080V21.6Q540 108 0 21.6Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1470
+       }
+      }
+     },
+     {
+      "id": "ds5g-retail-plants-2",
+      "type": "text",
+      "name": "Big discount",
+      "x": 64.8,
+      "y": 108,
+      "w": 950.4,
+      "h": 349.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "25%"
+       }
+      ],
+      "font": "anton",
+      "size": 349.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 150
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-retail-plants-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 468.7,
+      "w": 950.4,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Off houseplants"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 43.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 370
+       }
+      }
+     },
+     {
+      "id": "ds5g-retail-plants-4",
+      "type": "text",
+      "name": "Offer",
+      "x": 64.8,
+      "y": 555.1,
+      "w": 950.4,
+      "h": 75.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Green up your home"
+       }
+      ],
+      "font": "anton",
+      "size": 75.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 590
+       }
+      }
+     },
+     {
+      "id": "ds5g-retail-plants-5",
+      "type": "text",
+      "name": "Offer details",
+      "x": 64.8,
+      "y": 652.5,
+      "w": 950.4,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ferns, palms, pothos and more."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 810
+       }
+      }
+     },
+     {
+      "id": "ds5g-retail-plants-7",
+      "type": "shape",
+      "name": "Dates pill",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 809.52,
+      "w": 370.8,
+      "h": 83.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "radius": 41.58,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1030
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-retail-plants-6",
+      "type": "text",
+      "name": "Dates",
+      "x": 97.2,
+      "y": 826.8,
+      "w": 306,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Until April 30"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1250
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {
+   "plants-13": {
+    "id": "plants-13",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/plants-13.webp",
+    "name": "plants-13"
+   }
+  },
+  "meta": {
+   "templateId": "ds5g-retail-plants",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "portrait 9:16",
+    "vertical screen",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:ecommerce",
+    "topic:nature",
+    "retail promo",
+    "garden centre",
+    "plant sale",
+    "in-store promo",
+    "portrait screen",
+    "green",
+    "gold",
+    "natural",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

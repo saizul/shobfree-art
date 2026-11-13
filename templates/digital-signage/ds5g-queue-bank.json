@@ -1,0 +1,792 @@
+{
+ "id": "ds5g-queue-bank",
+ "title": {
+  "en": "Animated Bank Queue Now Serving Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:finance",
+  "topic:business",
+  "queue display",
+  "now serving",
+  "ticket number",
+  "bank",
+  "waiting area",
+  "navy",
+  "dark blue",
+  "techy",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-queue-bank",
+  "name": "Animated Bank Queue Now Serving Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-queue-bank-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "ds5g-queue-bank-0",
+      "type": "shape",
+      "name": "Now panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#142b43"
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-1",
+      "type": "text",
+      "name": "Brand",
+      "x": 54,
+      "y": 54,
+      "w": 852,
+      "h": 37.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Coinly Bank · Riverton"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 30.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-2",
+      "type": "text",
+      "name": "Now label",
+      "x": 54,
+      "y": 216,
+      "w": 852,
+      "h": 59.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Now serving"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 47.5,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 505
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-3",
+      "type": "text",
+      "name": "Ticket number",
+      "x": 54,
+      "y": 391,
+      "w": 852,
+      "h": 298.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A 042"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 298.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1215
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-4",
+      "type": "text",
+      "name": "Counter call",
+      "x": 54,
+      "y": 722,
+      "w": 852,
+      "h": 48.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Please go to counter 3"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2280
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-5",
+      "type": "text",
+      "name": "List head 1",
+      "x": 1014,
+      "y": 54,
+      "w": 426,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Counter"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 328
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-6",
+      "type": "text",
+      "name": "List head 2",
+      "x": 1440,
+      "y": 54,
+      "w": 426,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ticket"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.1,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 683
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-7",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 1014,
+      "y": 295.92,
+      "w": 852,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff26"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1393
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-8",
+      "type": "text",
+      "name": "Counter",
+      "x": 1014,
+      "y": 170.42,
+      "w": 468.6,
+      "h": 66.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Counter 1"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 860
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-9",
+      "type": "text",
+      "name": "Ticket",
+      "x": 1440,
+      "y": 170.42,
+      "w": 426,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B 117"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1038
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-a",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 1014,
+      "y": 479.52,
+      "w": 852,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff26"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1925
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-b",
+      "type": "text",
+      "name": "Counter",
+      "x": 1014,
+      "y": 354.02,
+      "w": 468.6,
+      "h": 66.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Counter 2"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1570
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-c",
+      "type": "text",
+      "name": "Ticket",
+      "x": 1440,
+      "y": 354.02,
+      "w": 426,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A 041"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1748
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-d",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 1014,
+      "y": 663.12,
+      "w": 852,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff26"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2635
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-e",
+      "type": "text",
+      "name": "Counter",
+      "x": 1014,
+      "y": 537.62,
+      "w": 468.6,
+      "h": 66.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Counter 3"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 2103
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-f",
+      "type": "text",
+      "name": "Ticket",
+      "x": 1440,
+      "y": 537.62,
+      "w": 426,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A 042"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 2458
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-g",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 1014,
+      "y": 846.72,
+      "w": 852,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff26"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3168
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-h",
+      "type": "text",
+      "name": "Counter",
+      "x": 1014,
+      "y": 721.22,
+      "w": 468.6,
+      "h": 66.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Counter 4"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 2813
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-i",
+      "type": "text",
+      "name": "Ticket",
+      "x": 1440,
+      "y": 721.22,
+      "w": 426,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "C 008"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 2990
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-j",
+      "type": "shape",
+      "name": "Message strip",
+      "shape": "rect",
+      "x": 960,
+      "y": 928.8,
+      "w": 960,
+      "h": 151.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff0f"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3345
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-k",
+      "type": "icon",
+      "name": "Info icon",
+      "icon": "lucide:info",
+      "x": 1014,
+      "y": 966.6,
+      "w": 75.6,
+      "h": 75.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 3523
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-bank-l",
+      "type": "text",
+      "name": "Message",
+      "x": 1122,
+      "y": 972,
+      "w": 744,
+      "h": 90.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Average wait today: 6 minutes. Thank you for your patience."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 3700
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-queue-bank",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:finance",
+    "topic:business",
+    "queue display",
+    "now serving",
+    "ticket number",
+    "bank",
+    "waiting area",
+    "navy",
+    "dark blue",
+    "techy",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

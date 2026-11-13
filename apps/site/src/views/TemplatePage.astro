@@ -6,33 +6,39 @@
 import SiteLayout from '../layouts/SiteLayout.astro';
 import TemplateCard from '../components/TemplateCard.astro';
 import { categoryById, presetById } from '@art/schema';
-import { pageThumbs, relatedTo, templateById } from '../lib/gallery';
+import { motionMs, pageThumbs, relatedTo, templateById } from '../lib/gallery';
 import { topicsOf, topicById } from '../lib/topics';
+import { midSentence } from '../data/categories';
 
 interface Props { id: string }
 const m = templateById(Astro.props.id);
 if (!m) throw new Error(`template page: unknown id ${Astro.props.id}`);
 const cat = categoryById(m.category);
 const catName = cat?.name.en ?? m.category;
+const catLower = midSentence(catName);
 const preset = m.size.presetId ? presetById(m.size.presetId) : undefined;
 const dims = preset?.display ?? `${m.size.w} × ${m.size.h} px`;
 const topics = topicsOf(m).map((id) => topicById(id)!).filter(Boolean);
 const thumbs = pageThumbs(m);
 const related = relatedTo(m, 20);
+// Animated templates: Play preview (iframe player /templates/play/, loaded only on click — WP20)
+const animMs = motionMs(m);
+const secs = animMs ? `${Math.round(animMs / 100) / 10} s` : '';
 const edit = `/editor/?template=${encodeURIComponent(m.id)}`;
 const ar = m.size.w / m.size.h;
 const iw = ar >= 1 ? 400 : Math.round(400 * ar);
 const ih = ar >= 1 ? Math.round(400 / ar) : 400;
-const title = `${m.title.en} — free ${catName.toLowerCase()} template | ShobFree Art`;
-const description = `Edit the "${m.title.en}" ${catName.toLowerCase()} template for free in your browser: ${dims}${m.pages > 1 ? `, ${m.pages} pages` : ''}. No sign-up, no watermark.`;
+const title = `${m.title.en} — free ${catLower} template | ShobFree Art`;
+const description = `Edit the "${m.title.en}" ${catLower} template for free in your browser: ${dims}${m.pages > 1 ? `, ${m.pages} pages` : ''}. No sign-up, no watermark.`;
 const crumbs = [
   { name: 'Templates', path: '/templates/' },
   { name: catName, path: `/templates/${m.category}/` },
   { name: m.title.en, path: `/templates/t/${m.id}/` },
 ];
 ---
-<SiteLayout lang="en" title={title} description={description} noindex robots="noindex,follow" crumbs={crumbs} ogImage={false}>
+<SiteLayout lang="en" title={title} description={description} noindex robots="noindex,follow" crumbs={crumbs} ogImage={false} slimHeader>
   <script slot="head" is:inline src="/site-js/tpl.js" defer></script>
+  <script slot="head" is:inline src="/site-js/hover.js" defer></script>
   <article class="tpv wrap" data-tpv={m.id} data-edit={edit} aria-labelledby="tpv-h">
     <div class="tpv__top">
       <div class="tpv__stage" style={`--ar:${m.size.w}/${m.size.h}`}>
@@ -40,6 +46,13 @@ const crumbs = [
           {thumbs.map((src, i) => (
             <img class="tpv__img" src={src} alt={`${m.title.en}${thumbs.length > 1 ? `, page ${i + 1}` : ''}`} width={iw} height={ih} data-page={i} hidden={i > 0} decoding="async" />
           ))}
+          {animMs > 0 && (
+            <>
+              <button class="tpv__play" type="button" data-play={m.src} aria-label={`Play the animation of ${m.title.en}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>Play preview</button>
+              <span class="tpv__busy" role="status">Loading animation…</span>
+              <button class="tpv__stop" type="button" data-stop><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z" /></svg>Stop</button>
+            </>
+          )}
         </div>
         {thumbs.length > 1 && (
           <div class="tpv__pages" aria-label="Pages">
@@ -60,6 +73,7 @@ const crumbs = [
         <dl class="tpv__facts">
           <div><dt>Size</dt><dd>{preset ? `${preset.name.en} · ${dims}` : dims}</dd></div>
           <div><dt>Pages</dt><dd>{m.pages}</dd></div>
+          {animMs > 0 && <div><dt>Motion</dt><dd>Animated · {secs} · MP4, WebM or GIF</dd></div>}
           <div><dt>Language</dt><dd>{m.locale === 'bn' ? 'Bangla' : m.locale === 'both' ? 'Bangla + English' : 'English'}</dd></div>
         </dl>
         {topics.length > 0 && (
@@ -72,7 +86,7 @@ const crumbs = [
           Edit this template
         </a>
         <p class="tpv__note">Opens in the free editor — change every word, colour and photo. No sign-up, no watermark, nothing uploaded.</p>
-        <a class="tpv__blank" href={`/editor/?size=${encodeURIComponent(m.size.presetId ?? cat?.presets[0] ?? 'fb-post')}&cat=${encodeURIComponent(m.category)}`}>Or start a blank {catName.toLowerCase()} →</a>
+        <a class="tpv__blank" href={`/editor/?size=${encodeURIComponent(m.size.presetId ?? cat?.presets[0] ?? 'fb-post')}&cat=${encodeURIComponent(m.category)}`}>Or start a blank {catLower} →</a>
       </div>
     </div>
     {related.length > 0 && (

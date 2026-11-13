@@ -1,0 +1,561 @@
+{
+ "id": "st5d-banner-sched-cozy",
+ "title": {
+  "en": "Cozy Streamer Schedule Banner"
+ },
+ "category": "stream",
+ "size": {
+  "w": 1200,
+  "h": 480,
+  "presetId": "twitch-banner"
+ },
+ "tags": [
+  "stream",
+  "streaming",
+  "live stream",
+  "twitch",
+  "streamer",
+  "stream graphics",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:gaming",
+  "twitch banner",
+  "stream banner",
+  "channel header",
+  "streamer banner",
+  "stream schedule",
+  "cozy games",
+  "profile banner",
+  "channel banner",
+  "header",
+  "lavender",
+  "purple",
+  "gentle",
+  "rounded playful",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "nunito",
+  "fredoka"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f3f0ff",
+  "#2e1065",
+  "#6d28d9",
+  "#f0abfc",
+  "#5b21b6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st5d-banner-sched-cozy",
+  "name": "Cozy Streamer Schedule Banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 480,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "twitch-banner"
+  },
+  "pages": [
+   {
+    "id": "st5d-banner-sched-cozy-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 120,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f3f0ff"
+      },
+      {
+       "o": 1,
+       "c": "#e9e3ff"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "st5d-banner-sched-cozy-0",
+      "type": "shape",
+      "name": "Diagonal panel",
+      "shape": "path",
+      "x": 624,
+      "y": 0,
+      "w": 576,
+      "h": 480,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "d": "M96 0L576 0L576 480L0 480Z",
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cozy-1",
+      "type": "shape",
+      "name": "Triangles",
+      "shape": "path",
+      "x": 19.2,
+      "y": 19.2,
+      "w": 144,
+      "h": 96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0abfc99"
+      },
+      "d": "M126.5 32.3L128.8 48.8L113.4 42.5ZM137.5 10.5L123.9 20.2L122.3 3.6ZM41.4 20.5L27.9 10.9L43 4ZM28.7 60.2L33.7 76.1L17.5 72.5ZM141.9 22.6L135 37.7L125.4 24.1ZM28.8 44.7L12.2 44.8L20.4 30.4Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 300
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cozy-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 38.4,
+      "y": 157.85,
+      "w": 552,
+      "h": 31.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cozy games and chill"
+       }
+      ],
+      "font": "nunito",
+      "size": 21.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cozy-3",
+      "type": "text",
+      "name": "Handle",
+      "x": 38.4,
+      "y": 194.3,
+      "w": 552,
+      "h": 85.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "mossy_mira"
+       }
+      ],
+      "font": "fredoka",
+      "size": 81.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 350
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cozy-4",
+      "type": "text",
+      "name": "Tagline",
+      "x": 38.4,
+      "y": 287.66,
+      "w": 552,
+      "h": 34.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Farming, crafting and good vibes"
+       }
+      ],
+      "font": "nunito",
+      "size": 23,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cozy-5",
+      "type": "shape",
+      "name": "Day 1 tile",
+      "shape": "rect",
+      "x": 758.4,
+      "y": 168,
+      "w": 124.8,
+      "h": 144,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 9.6,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cozy-6",
+      "type": "text",
+      "name": "Day 1",
+      "x": 758.4,
+      "y": 187.2,
+      "w": 124.8,
+      "h": 40.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "MON"
+       }
+      ],
+      "font": "fredoka",
+      "size": 38.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cozy-7",
+      "type": "text",
+      "name": "Day 1 time",
+      "x": 763.2,
+      "y": 266.85,
+      "w": 115.2,
+      "h": 25.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7 PM"
+       }
+      ],
+      "font": "nunito",
+      "size": 17.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cozy-8",
+      "type": "shape",
+      "name": "Day 2 tile",
+      "shape": "rect",
+      "x": 897.6,
+      "y": 168,
+      "w": 124.8,
+      "h": 144,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 9.6,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cozy-9",
+      "type": "text",
+      "name": "Day 2",
+      "x": 897.6,
+      "y": 187.2,
+      "w": 124.8,
+      "h": 40.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "WED"
+       }
+      ],
+      "font": "fredoka",
+      "size": 38.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cozy-a",
+      "type": "text",
+      "name": "Day 2 time",
+      "x": 902.4,
+      "y": 266.85,
+      "w": 115.2,
+      "h": 25.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7 PM"
+       }
+      ],
+      "font": "nunito",
+      "size": 17.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cozy-b",
+      "type": "shape",
+      "name": "Day 3 tile",
+      "shape": "rect",
+      "x": 1036.8,
+      "y": 168,
+      "w": 124.8,
+      "h": 144,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 9.6,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 1120
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cozy-c",
+      "type": "text",
+      "name": "Day 3",
+      "x": 1036.8,
+      "y": 187.2,
+      "w": 124.8,
+      "h": 40.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SAT"
+       }
+      ],
+      "font": "fredoka",
+      "size": 38.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 1120
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cozy-d",
+      "type": "text",
+      "name": "Day 3 time",
+      "x": 1041.6,
+      "y": 266.85,
+      "w": 115.2,
+      "h": 25.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2 PM"
+       }
+      ],
+      "font": "nunito",
+      "size": 17.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 1120
+       }
+      }
+     }
+    ],
+    "durationMs": 6000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "st5d-banner-sched-cozy",
+   "locale": "en",
+   "tags": [
+    "stream",
+    "streaming",
+    "live stream",
+    "twitch",
+    "streamer",
+    "stream graphics",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:gaming",
+    "twitch banner",
+    "stream banner",
+    "channel header",
+    "streamer banner",
+    "stream schedule",
+    "cozy games",
+    "profile banner",
+    "channel banner",
+    "header",
+    "lavender",
+    "purple",
+    "gentle",
+    "rounded playful",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,36 +1,62 @@
 /**
- * npm run qa -w @art/tool-templates  [ids...]  [--report]
- * Structural + rendered QA for every template in art/templates (real engine in the harness page).
+ * npm run qa -w @art/tool-templates  [ids...]  [--only=5a[,5b…]]  [--cat=reel[,…]]  [--report]
+ * Structural + rendered QA for every template in art/templates (real engine in the harness page), incl. the motion
+ * rules for animated templates (web/motion-qa.ts: known presets, 50 % rule, page lengths).
+ * --only=<s>: ids that start with <s> or whose first dash segment ends with it (`--only=5a` → `rl5a-…`, `ap5a-…`),
+ *   so a builder can QA just their own set; catalogue checks then cover only the categories in that set.
  * --report rewrites docs/art/templates-qa.md. Exit code 1 when any error is found.
  */
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import type { TemplateFile } from '@art/schema';
 import { iconExists } from './icons-check.ts';
 import { CATEGORIES } from './categories.ts';
 import { PUBLIC, REPO, TEMPLATES, openHarness } from './harness.ts';
 import { readTemplates } from './run-build.ts';
 import type { Issue } from './qa-checks.ts';
 
-const args = process.argv.slice(2);
-const report = args.includes('--report');
-const only = args.filter((a) => !a.startsWith('--'));
+export interface QaArgs { ids: string[]; only: string[]; cats: string[]; report: boolean }
+export function parseQaArgs(argv: string[]): QaArgs {
+  const list = (k: string) => argv.filter((a) => a.startsWith(`--${k}=`)).flatMap((a) => a.slice(k.length + 3).split(',')).map((x) => x.trim()).filter(Boolean);
+  return { ids: argv.filter((a) => !a.startsWith('--')), only: list('only'), cats: list('cat'), report: argv.includes('--report') };
+}
+/** `--only` matcher: id prefix, or suffix of the first dash segment (`5a` matches `rl5a-neon-reel`). */
+export const matchesOnly = (id: string, only: string[]) => !only.length || only.some((s) => id.startsWith(s) || (id.split('-')[0] ?? '').endsWith(s));
+export function selectTemplates(all: TemplateFile[], a: QaArgs): TemplateFile[] {
+  return all.filter((f) => (!a.ids.length || a.ids.includes(f.id)) && matchesOnly(f.id, a.only) && (!a.cats.length || a.cats.includes(f.category)));
+}
+/** Catalogue checks (unique ids; >= 6 templates per category). Filtered runs only check the categories they touch. */
+export function catalogIssues(all: TemplateFile[], files: TemplateFile[], filtered: boolean): string[] {
+  const out: string[] = [];
+  const ids = new Set<string>();
+  for (const f of all) {
+    if (ids.has(f.id)) out.push(`duplicate id ${f.id}`);
+    ids.add(f.id);
+  }
+  const touched = new Set(files.map((f) => f.category));
+  for (const c of CATEGORIES) {
+    if (filtered && !touched.has(c.id)) continue;
+    const n = all.filter((f) => f.category === c.id).length;
+    if (n > 0 && n < 6) out.push(`category ${c.id} has only ${n} templates (< 6)`); // empty = not built yet (hidden on the site)
+  }
+  return out;
+}
+
+if (import.meta.main) await main();
+
+async function main() {
+const args = parseQaArgs(process.argv.slice(2));
+const report = args.report;
 const all = readTemplates();
-const files = only.length ? all.filter((f) => only.includes(f.id)) : all;
+const filtered = !!(args.ids.length || args.only.length || args.cats.length);
+const files = selectTemplates(all, args);
+if (filtered) console.log(`QA filter: ${files.length} of ${all.length} templates${args.only.length ? ` (--only=${args.only.join(',')})` : ''}${args.cats.length ? ` (--cat=${args.cats.join(',')})` : ''}`);
+if (!files.length) { console.log('no templates match the filter'); process.exit(1); }
 const allowFile = join(TEMPLATES, 'qa-allow.json');
 const allow: Record<string, string[]> = existsSync(allowFile) ? JSON.parse(readFileSync(allowFile, 'utf8')) : {};
 
 const results = new Map<string, Issue[]>();
-const global: string[] = [];
-// node-side structural checks
-const ids = new Set<string>();
-for (const f of all) {
-  if (ids.has(f.id)) global.push(`duplicate id ${f.id}`);
-  ids.add(f.id);
-}
-for (const c of CATEGORIES) {
-  const n = all.filter((f) => f.category === c.id).length;
-  if (n < 6) global.push(`category ${c.id} has only ${n} templates (< 6)`);
-}
+const global: string[] = catalogIssues(all, files, filtered);
 const absPath = /\/Users\/|[A-Z]:\\\\/;
 
 const { page, close } = await openHarness();
@@ -117,3 +143,4 @@ ${counts}
   console.log('report -> docs/art/templates-qa.md');
 }
 process.exit(errors ? 1 : 0);
+}

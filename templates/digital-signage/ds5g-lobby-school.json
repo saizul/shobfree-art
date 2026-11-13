@@ -1,0 +1,884 @@
+{
+ "id": "ds5g-lobby-school",
+ "title": {
+  "en": "Animated School Reception Welcome Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:education",
+  "topic:kids",
+  "lobby screen",
+  "school screen",
+  "reception display",
+  "welcome screen",
+  "parents",
+  "blue",
+  "light blue",
+  "trustworthy",
+  "rounded playful",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "nunito",
+  "fredoka"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-lobby-school",
+  "name": "Animated School Reception Welcome Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-lobby-school-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#eff6ff"
+      },
+      {
+       "o": 1,
+       "c": "#dbeafe"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ds5g-lobby-school-0",
+      "type": "shape",
+      "name": "Info panel",
+      "shape": "rect",
+      "x": 1267.2,
+      "y": 0,
+      "w": 652.8,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-1",
+      "type": "shape",
+      "name": "Soft shape",
+      "shape": "path",
+      "x": -192,
+      "y": 486,
+      "w": 1056,
+      "h": 1056,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed81f"
+      },
+      "d": "M1018.9 528C1027 648.1 994.3 814.9 912.5 912.5C830.7 1010 658.5 1111 528 1113.3C397.5 1115.7 215.8 1024.2 129.4 926.6C42.9 829.1 12.1 663.8 9.2 528C6.3 392.2 25.3 198.2 111.7 111.7C198.2 25.2 402.6 -4.4 528 9C653.4 22.3 782.3 105.3 864.1 191.9C946 278.4 1010.9 407.9 1018.9 528Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1076
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 4200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-2",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "path",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "d": "M16.2 0H48.6Q64.8 0 64.8 16.2V48.6Q64.8 64.8 48.6 64.8H16.2Q0 64.8 0 48.6V16.2Q0 0 16.2 0Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 162,
+      "y": 88.56,
+      "w": 1029.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Maple Street Primary"
+       }
+      ],
+      "font": "nunito",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 304
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 385.56,
+      "w": 1116,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hello!"
+       }
+      ],
+      "font": "nunito",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 922
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-5",
+      "type": "text",
+      "name": "Welcome message",
+      "x": 75.6,
+      "y": 462.21,
+      "w": 1116,
+      "h": 249.48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Welcome to our Spring Open Day"
+       }
+      ],
+      "font": "fredoka",
+      "size": 118.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1230
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-6",
+      "type": "text",
+      "name": "Subtitle",
+      "x": 75.6,
+      "y": 744.09,
+      "w": 1116,
+      "h": 58.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tours leave from the hall every 20 minutes."
+       }
+      ],
+      "font": "nunito",
+      "size": 38.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2620
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-7",
+      "type": "shape",
+      "name": "Clock face",
+      "shape": "ellipse",
+      "x": 1496.4,
+      "y": 97.2,
+      "w": 194.4,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff14"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 459
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-8",
+      "type": "shape",
+      "name": "Clock ticks",
+      "shape": "path",
+      "x": 1496.4,
+      "y": 97.2,
+      "w": 194.4,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M95 19.4L95 1.9L99.4 1.9L99.4 19.4ZM138.1 22L143 13.6L146.7 15.8L141.8 24.2ZM170.2 52.6L178.6 47.7L180.8 51.4L172.4 56.3ZM175 95L192.5 95L192.5 99.4L175 99.4ZM172.4 138.1L180.8 143L178.6 146.7L170.2 141.8ZM141.8 170.2L146.7 178.6L143 180.8L138.1 172.4ZM99.4 175L99.4 192.5L95 192.5L95 175ZM56.3 172.4L51.4 180.8L47.7 178.6L52.6 170.2ZM24.2 141.8L15.8 146.7L13.6 143L22 138.1ZM19.4 99.4L1.9 99.4L1.9 95L19.4 95ZM22 56.3L13.6 51.4L15.8 47.7L24.2 52.6ZM52.6 24.2L47.7 15.8L51.4 13.6L56.3 22Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 613
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-9",
+      "type": "shape",
+      "name": "Clock hands",
+      "shape": "path",
+      "x": 1496.4,
+      "y": 97.2,
+      "w": 194.4,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#93c5fd"
+      },
+      "d": "M95.6 100L48.4 72.8L51.7 67.2L98.8 94.4ZM90.7 97.2A6.5 6.5 0 1 1 103.7 97.2A6.5 6.5 0 1 1 90.7 97.2ZM96.1 95.3L160.1 58.4L162.3 62.1L98.3 99.1ZM92.9 97.2A4.3 4.3 0 1 1 101.5 97.2A4.3 4.3 0 1 1 92.9 97.2Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 767
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-a",
+      "type": "text",
+      "name": "Date",
+      "x": 1310.4,
+      "y": 324,
+      "w": 566.4,
+      "h": 38.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturday, 22 March"
+       }
+      ],
+      "font": "fredoka",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1385
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-b",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 1310.4,
+      "y": 388.8,
+      "w": 566.4,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff4d"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1539
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-c",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 410.4,
+      "w": 108,
+      "h": 38.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "H"
+       }
+      ],
+      "font": "fredoka",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#93c5fd"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1693
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-d",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 413.64,
+      "w": 447.6,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Main hall"
+       }
+      ],
+      "font": "nunito",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1848
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-e",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 470.54,
+      "w": 108,
+      "h": 38.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "L"
+       }
+      ],
+      "font": "fredoka",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#93c5fd"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2002
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-f",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 473.78,
+      "w": 447.6,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Library"
+       }
+      ],
+      "font": "nunito",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2157
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-g",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 530.68,
+      "w": 108,
+      "h": 38.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "S"
+       }
+      ],
+      "font": "fredoka",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#93c5fd"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2311
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-h",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 533.92,
+      "w": 447.6,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Science lab"
+       }
+      ],
+      "font": "nunito",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2465
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-i",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 590.82,
+      "w": 108,
+      "h": 38.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "fredoka",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#93c5fd"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2774
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-j",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 594.06,
+      "w": 447.6,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Art room"
+       }
+      ],
+      "font": "nunito",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2928
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-k",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 650.96,
+      "w": 108,
+      "h": 38.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "P"
+       }
+      ],
+      "font": "fredoka",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#93c5fd"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3083
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-l",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 654.2,
+      "w": 447.6,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Playground"
+       }
+      ],
+      "font": "nunito",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3237
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-m",
+      "type": "shape",
+      "name": "Wifi card",
+      "shape": "rect",
+      "x": 1310.4,
+      "y": 918,
+      "w": 566.4,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff14"
+      },
+      "radius": 16.200000000000003,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3391
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-n",
+      "type": "icon",
+      "name": "Wifi icon",
+      "icon": "lucide:wifi",
+      "x": 1337.4,
+      "y": 941.76,
+      "w": 60.48,
+      "h": 60.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#93c5fd"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 3546
+       }
+      }
+     },
+     {
+      "id": "ds5g-lobby-school-o",
+      "type": "text",
+      "name": "Wifi details",
+      "x": 1418.4,
+      "y": 948.24,
+      "w": 436.8,
+      "h": 84.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Visitor wifi: MSP-Visitors · No password"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffcc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 3700
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-lobby-school",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:education",
+    "topic:kids",
+    "lobby screen",
+    "school screen",
+    "reception display",
+    "welcome screen",
+    "parents",
+    "blue",
+    "light blue",
+    "trustworthy",
+    "rounded playful",
+    "english"
+   ]
+  }
+ }
+}

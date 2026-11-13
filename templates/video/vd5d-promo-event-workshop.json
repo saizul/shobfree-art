@@ -1,0 +1,657 @@
+{
+ "id": "vd5d-promo-event-workshop",
+ "title": {
+  "en": "Workshop Event Promo Video"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "video",
+  "youtube video",
+  "video template",
+  "landscape video",
+  "hd video",
+  "1080p",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "topic:education",
+  "topic:business",
+  "promo video",
+  "promotional video",
+  "video ad",
+  "advert",
+  "commercial",
+  "workshop",
+  "training",
+  "seminar",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "blue",
+  "light blue",
+  "trustworthy",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vd5d-promo-event-workshop",
+  "name": "Workshop Event Promo Video",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vd5d-promo-event-workshop-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 140,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#eff6ff"
+      },
+      {
+       "o": 1,
+       "c": "#dbeafe"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vd5d-promo-event-workshop-0",
+      "type": "shape",
+      "name": "Arch shadow",
+      "shape": "path",
+      "x": 1186.8,
+      "y": 118.8,
+      "w": 614.4,
+      "h": 928.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#93c5fd"
+      },
+      "d": "M0 307.2L0 307.2L2.6 267.1L10.5 227.7L23.4 189.6L41.2 153.6L63.5 120.2L90 90L120.2 63.5L153.6 41.2L189.6 23.4L227.7 10.5L267.1 2.6L307.2 0L347.3 2.6L386.7 10.5L424.8 23.4L460.8 41.2L494.2 63.5L524.4 90L550.9 120.2L573.2 153.6L591 189.6L603.9 227.7L611.8 267.1L614.4 307.2L614.4 928.8L0 928.8Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-workshop-1",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "workspace-08",
+      "x": 1230,
+      "y": 75.6,
+      "w": 614.4,
+      "h": 928.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 4,
+       "y": 0,
+       "w": 1058,
+       "h": 1600
+      },
+      "mask": {
+       "frame": "arch"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "arch"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-workshop-2",
+      "type": "shape",
+      "name": "Calendar",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 216,
+      "h": 237.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 17.28,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 6.48,
+       "blur": 21.6
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-workshop-3",
+      "type": "shape",
+      "name": "Calendar strip",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 216,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "radius": 17.28,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-workshop-4",
+      "type": "text",
+      "name": "Month",
+      "x": 75.6,
+      "y": 84.24,
+      "w": 216,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "MAR"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-workshop-5",
+      "type": "text",
+      "name": "Day",
+      "x": 75.6,
+      "y": 164.43,
+      "w": 216,
+      "h": 124.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 118.8,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-workshop-6",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 356.4,
+      "w": 1046.4,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free workshop"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-workshop-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 419.1,
+      "w": 1046.4,
+      "h": 102.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Intro to bookkeeping"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 97.2,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 850
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-workshop-8",
+      "type": "icon",
+      "name": "Detail 1 icon",
+      "icon": "lucide:clock",
+      "x": 75.6,
+      "y": 549.7,
+      "w": 38.02,
+      "h": 38.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1150
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-workshop-9",
+      "type": "text",
+      "name": "Detail 1",
+      "x": 134.35,
+      "y": 542.76,
+      "w": 987.65,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tuesday, 6 to 8 pm"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1150
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-workshop-a",
+      "type": "icon",
+      "name": "Detail 2 icon",
+      "icon": "lucide:map-pin",
+      "x": 75.6,
+      "y": 623.2,
+      "w": 38.02,
+      "h": 38.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-workshop-b",
+      "type": "text",
+      "name": "Detail 2",
+      "x": 134.35,
+      "y": 616.26,
+      "w": 987.65,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Northside Library, Room 2"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-workshop-c",
+      "type": "icon",
+      "name": "Detail 3 icon",
+      "icon": "lucide:globe",
+      "x": 75.6,
+      "y": 696.7,
+      "w": 38.02,
+      "h": 38.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1450
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-workshop-d",
+      "type": "text",
+      "name": "Detail 3",
+      "x": 134.35,
+      "y": 689.76,
+      "w": 987.65,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "northside.example"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1450
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-workshop-f",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 928.8,
+      "w": 308.32,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "radius": 40.5,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1700
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-workshop-e",
+      "type": "text",
+      "name": "Call to action",
+      "x": 104.76000000000002,
+      "y": 945,
+      "w": 250,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Save a seat"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#eff6ff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1700
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-workshop-g",
+      "type": "shape",
+      "name": "Plus marks",
+      "shape": "path",
+      "x": 1078.8,
+      "y": 874.8,
+      "w": 108,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "d": "M84.7 79.8L91.3 79.8L91.3 88.4L99.9 88.4L99.9 95L91.3 95L91.3 103.6L84.7 103.6L84.7 95L76.1 95L76.1 88.4L84.7 88.4ZM81.1 28.1L87.8 28.1L87.8 36.6L96.3 36.6L96.3 43.3L87.8 43.3L87.8 51.8L81.1 51.8L81.1 43.3L72.6 43.3L72.6 36.6L81.1 36.6ZM59.2 65.1L65.9 65.1L65.9 73.7L74.4 73.7L74.4 80.3L65.9 80.3L65.9 88.9L59.2 88.9L59.2 80.3L50.7 80.3L50.7 73.7L59.2 73.7ZM30.9 32L37.6 32L37.6 40.5L46.1 40.5L46.1 47.2L37.6 47.2L37.6 55.7L30.9 55.7L30.9 47.2L22.4 47.2L22.4 40.5L30.9 40.5Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1500
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {
+   "workspace-08": {
+    "id": "workspace-08",
+    "mime": "image/webp",
+    "w": 1067,
+    "h": 1600,
+    "url": "/templates/assets/workspace-08.webp",
+    "name": "workspace-08"
+   }
+  },
+  "meta": {
+   "templateId": "vd5d-promo-event-workshop",
+   "locale": "en",
+   "tags": [
+    "video",
+    "youtube video",
+    "video template",
+    "landscape video",
+    "hd video",
+    "1080p",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "topic:education",
+    "topic:business",
+    "promo video",
+    "promotional video",
+    "video ad",
+    "advert",
+    "commercial",
+    "workshop",
+    "training",
+    "seminar",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "blue",
+    "light blue",
+    "trustworthy",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

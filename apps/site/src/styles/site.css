@@ -479,3 +479,13 @@ a.pager__step:hover { border-color: var(--border-2); background: var(--bg-soft);
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+/* Link back to the ShobFree tools site */
+.mm__ext { text-decoration: none; color: var(--text); white-space: nowrap; }
+.mm__ext svg { width: 14px; height: 14px; }
+.mm__ext:hover { background: var(--surface-2, rgba(10, 87, 214, .08)); }
+@media (max-width: 1180px) { .mnav .mm__ext { display: none; } }
+/* Header CTA never wraps; the search box gives way first */
+.hdr__end { flex: none; }
+.hdr__cta { white-space: nowrap; }
+.hsearch { min-width: 140px; }
+@media (max-width: 1280px) { .hsearch { max-width: 240px; } }

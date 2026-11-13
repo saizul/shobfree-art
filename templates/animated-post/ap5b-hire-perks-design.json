@@ -1,0 +1,837 @@
+{
+ "id": "ap5b-hire-perks-design",
+ "title": {
+  "en": "Job Perks Grid Hiring Animation"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "animated post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated social post",
+  "social media post",
+  "topic:business",
+  "topic:technology",
+  "hiring",
+  "we are hiring",
+  "job post",
+  "job opening",
+  "recruitment",
+  "careers",
+  "vacancy",
+  "job perks",
+  "benefits",
+  "product design",
+  "square",
+  "instagram post",
+  "instagram video",
+  "instagram",
+  "purple",
+  "gold",
+  "premium",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5b-hire-perks-design",
+  "name": "Job Perks Grid Hiring Animation",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ap5b-hire-perks-design-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#312e81"
+    },
+    "objects": [
+     {
+      "id": "ap5b-hire-perks-design-0",
+      "type": "shape",
+      "name": "Top panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 410.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 106.13,
+      "w": 928.8,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "We are hiring"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 165.53,
+      "w": 928.8,
+      "h": 93.31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Product designer"
+       }
+      ],
+      "font": "poppins",
+      "size": 86.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 450
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-3",
+      "type": "text",
+      "name": "Role",
+      "x": 75.6,
+      "y": 273.96,
+      "w": 928.8,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Full time  ·  Remote"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-4",
+      "type": "shape",
+      "name": "Perk 1 tile",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 464.4,
+      "w": 290.88,
+      "h": 201.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e2a6b"
+      },
+      "radius": 21.6,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-5",
+      "type": "icon",
+      "name": "Perk 1 icon",
+      "icon": "lucide:globe",
+      "x": 186.71,
+      "y": 500.75,
+      "w": 68.67,
+      "h": 68.67,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-6",
+      "type": "text",
+      "name": "Perk 1",
+      "x": 97.2,
+      "y": 586.7,
+      "w": 247.68,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Remote first"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-7",
+      "type": "shape",
+      "name": "Perk 2 tile",
+      "shape": "rect",
+      "x": 394.56,
+      "y": 464.4,
+      "w": 290.88,
+      "h": 201.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e2a6b"
+      },
+      "radius": 21.6,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 940
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-8",
+      "type": "icon",
+      "name": "Perk 2 icon",
+      "icon": "lucide:shield-check",
+      "x": 505.67,
+      "y": 500.75,
+      "w": 68.67,
+      "h": 68.67,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 940
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-9",
+      "type": "text",
+      "name": "Perk 2",
+      "x": 416.16,
+      "y": 586.7,
+      "w": 247.68,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Health cover"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 940
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-a",
+      "type": "shape",
+      "name": "Perk 3 tile",
+      "shape": "rect",
+      "x": 713.52,
+      "y": 464.4,
+      "w": 290.88,
+      "h": 201.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e2a6b"
+      },
+      "radius": 21.6,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1080
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-b",
+      "type": "icon",
+      "name": "Perk 3 icon",
+      "icon": "lucide:book-open",
+      "x": 824.63,
+      "y": 500.75,
+      "w": 68.67,
+      "h": 68.67,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1080
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-c",
+      "type": "text",
+      "name": "Perk 3",
+      "x": 735.12,
+      "y": 586.7,
+      "w": 247.68,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Learning budget"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1080
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-d",
+      "type": "shape",
+      "name": "Perk 4 tile",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 694.44,
+      "w": 290.88,
+      "h": 201.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e2a6b"
+      },
+      "radius": 21.6,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1220
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-e",
+      "type": "icon",
+      "name": "Perk 4 icon",
+      "icon": "lucide:sun",
+      "x": 186.71,
+      "y": 730.79,
+      "w": 68.67,
+      "h": 68.67,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1220
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-f",
+      "type": "text",
+      "name": "Perk 4",
+      "x": 97.2,
+      "y": 816.74,
+      "w": 247.68,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4-day summer"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1220
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-g",
+      "type": "shape",
+      "name": "Perk 5 tile",
+      "shape": "rect",
+      "x": 394.56,
+      "y": 694.44,
+      "w": 290.88,
+      "h": 201.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e2a6b"
+      },
+      "radius": 21.6,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1360
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-h",
+      "type": "icon",
+      "name": "Perk 5 icon",
+      "icon": "lucide:laptop",
+      "x": 505.67,
+      "y": 730.79,
+      "w": 68.67,
+      "h": 68.67,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1360
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-i",
+      "type": "text",
+      "name": "Perk 5",
+      "x": 416.16,
+      "y": 816.74,
+      "w": 247.68,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New laptop"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1360
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-j",
+      "type": "shape",
+      "name": "Perk 6 tile",
+      "shape": "rect",
+      "x": 713.52,
+      "y": 694.44,
+      "w": 290.88,
+      "h": 201.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2e2a6b"
+      },
+      "radius": 21.6,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-k",
+      "type": "icon",
+      "name": "Perk 6 icon",
+      "icon": "lucide:plane",
+      "x": 824.63,
+      "y": 730.79,
+      "w": 68.67,
+      "h": 68.67,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-l",
+      "type": "text",
+      "name": "Perk 6",
+      "x": 735.12,
+      "y": 816.74,
+      "w": 247.68,
+      "h": 46.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Team retreats"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 31.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-n",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 933.12,
+      "w": 298.26,
+      "h": 83.73,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 41.865,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1800
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-m",
+      "type": "text",
+      "name": "Call to action",
+      "x": 105.73200000000001,
+      "y": 949.86,
+      "w": 238,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Apply now"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 33.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#312e81"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1800
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5b-hire-perks-design-o",
+      "type": "text",
+      "name": "Contact",
+      "x": 540,
+      "y": 954.72,
+      "w": 464.4,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "careers@tally.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1900
+       }
+      }
+     }
+    ],
+    "durationMs": 7500
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5b-hire-perks-design",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated social post",
+    "social media post",
+    "topic:business",
+    "topic:technology",
+    "hiring",
+    "we are hiring",
+    "job post",
+    "job opening",
+    "recruitment",
+    "careers",
+    "vacancy",
+    "job perks",
+    "benefits",
+    "product design",
+    "square",
+    "instagram post",
+    "instagram video",
+    "instagram",
+    "purple",
+    "gold",
+    "premium",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

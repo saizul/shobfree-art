@@ -1,0 +1,691 @@
+{
+ "id": "ds5g-sched-meet",
+ "title": {
+  "en": "Meeting Room Bookings Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "static",
+  "topic:business",
+  "room schedule",
+  "meeting room",
+  "bookings",
+  "office screen",
+  "calendar",
+  "teal",
+  "grey",
+  "professional",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans",
+  "space-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-sched-meet",
+  "name": "Meeting Room Bookings Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-sched-meet-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#1f2937"
+      },
+      {
+       "o": 1,
+       "c": "#1c3842"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ds5g-sched-meet-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 113.94,
+      "w": 1056,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Room bookings"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-meet-1",
+      "type": "text",
+      "name": "Event title",
+      "x": 64.8,
+      "y": 179.82,
+      "w": 1056,
+      "h": 79.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Today in the Oak Room"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 75.6,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-meet-2",
+      "type": "text",
+      "name": "Date and venue",
+      "x": 1152,
+      "y": 222.48,
+      "w": 703.2,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tuesday  ·  Floor 3"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-meet-3",
+      "type": "shape",
+      "name": "Row 1",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 313.2,
+      "w": 1790.4,
+      "h": 112.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-meet-4",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 344.08,
+      "w": 172.8,
+      "h": 48.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "08:30"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 40.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-meet-5",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 344.08,
+      "w": 1218,
+      "h": 42.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Design stand-up"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 40.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-meet-6",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 349.13,
+      "w": 291.6,
+      "h": 48.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Oak"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-meet-7",
+      "type": "shape",
+      "name": "Now row",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 440.64,
+      "w": 1790.4,
+      "h": 112.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-meet-8",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 471.52,
+      "w": 172.8,
+      "h": 48.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 40.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-meet-9",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 471.52,
+      "w": 1218,
+      "h": 42.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Client review: Juniper Lane"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 40.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-meet-a",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 476.57,
+      "w": 291.6,
+      "h": 48.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "In use · Oak"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-meet-b",
+      "type": "shape",
+      "name": "Row 3",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 568.08,
+      "w": 1790.4,
+      "h": 112.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-meet-c",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 598.96,
+      "w": 172.8,
+      "h": 48.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 40.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-meet-d",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 598.96,
+      "w": 1218,
+      "h": 42.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 40.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-meet-e",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 604.01,
+      "w": 291.6,
+      "h": 48.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Oak"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-meet-f",
+      "type": "shape",
+      "name": "Row 4",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 695.52,
+      "w": 1790.4,
+      "h": 112.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-meet-g",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 726.4,
+      "w": 172.8,
+      "h": 48.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "13:30"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 40.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-meet-h",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 726.4,
+      "w": 1218,
+      "h": 42.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hiring panel"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 40.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-meet-i",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 731.45,
+      "w": 291.6,
+      "h": 48.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Oak"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-meet-j",
+      "type": "shape",
+      "name": "Row 5",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 822.96,
+      "w": 1790.4,
+      "h": 112.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-meet-k",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 853.84,
+      "w": 172.8,
+      "h": 48.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "15:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 40.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-meet-l",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 853.84,
+      "w": 1218,
+      "h": 42.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sprint planning"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 40.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-meet-m",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 858.89,
+      "w": 291.6,
+      "h": 48.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Oak"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-sched-meet",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "static",
+    "topic:business",
+    "room schedule",
+    "meeting room",
+    "bookings",
+    "office screen",
+    "calendar",
+    "teal",
+    "grey",
+    "professional",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

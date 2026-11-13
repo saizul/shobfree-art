@@ -1,0 +1,791 @@
+{
+ "id": "ds5g-sched-gym",
+ "title": {
+  "en": "Gym Class Timetable Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "static",
+  "topic:fitness",
+  "class schedule",
+  "gym timetable",
+  "fitness classes",
+  "timetable",
+  "screen",
+  "coral",
+  "peach",
+  "friendly",
+  "condensed sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "source-sans-3",
+  "oswald",
+  "space-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-sched-gym",
+  "name": "Gym Class Timetable Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-sched-gym-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#3b0d0c"
+      },
+      {
+       "o": 1,
+       "c": "#56170f"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ds5g-sched-gym-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 111.72,
+      "w": 1056,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Today at Ironleaf"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a2"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-1",
+      "type": "text",
+      "name": "Event title",
+      "x": 64.8,
+      "y": 177.6,
+      "w": 1056,
+      "h": 81.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Class timetable"
+       }
+      ],
+      "font": "oswald",
+      "size": 81.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-2",
+      "type": "text",
+      "name": "Date and venue",
+      "x": 1152,
+      "y": 222.48,
+      "w": 703.2,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Monday  ·  Studios 1 & 2"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 32.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-3",
+      "type": "shape",
+      "name": "Row 1",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 313.2,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-gym-4",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 337.67,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "07:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-5",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 337.67,
+      "w": 1218,
+      "h": 38.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sunrise spin"
+       }
+      ],
+      "font": "oswald",
+      "size": 37.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-6",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 341.88,
+      "w": 291.6,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Studio 1"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 27.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-7",
+      "type": "shape",
+      "name": "Row 2",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 419.4,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-gym-8",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 443.87,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "09:30"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-9",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 443.87,
+      "w": 1218,
+      "h": 38.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Strength basics"
+       }
+      ],
+      "font": "oswald",
+      "size": 37.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-a",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 448.08,
+      "w": 291.6,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Studio 2"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 27.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-b",
+      "type": "shape",
+      "name": "Now row",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 525.6,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-gym-c",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 550.07,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12:15"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-d",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 550.07,
+      "w": 1218,
+      "h": 38.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lunch HIIT"
+       }
+      ],
+      "font": "oswald",
+      "size": 37.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-e",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 554.28,
+      "w": 291.6,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Now · Studio 1"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 27.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-f",
+      "type": "shape",
+      "name": "Row 4",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 631.8,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-gym-g",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 656.27,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "17:30"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-h",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 656.27,
+      "w": 1218,
+      "h": 38.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Boxing fit"
+       }
+      ],
+      "font": "oswald",
+      "size": 37.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-i",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 660.48,
+      "w": 291.6,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Studio 2"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 27.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-j",
+      "type": "shape",
+      "name": "Row 5",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 738,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-gym-k",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 762.47,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "18:30"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-l",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 762.47,
+      "w": 1218,
+      "h": 38.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Flow yoga"
+       }
+      ],
+      "font": "oswald",
+      "size": 37.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-m",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 766.68,
+      "w": 291.6,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Studio 1"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 27.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-n",
+      "type": "shape",
+      "name": "Row 6",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 844.2,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-gym-o",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 868.67,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "19:30"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-p",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 868.67,
+      "w": 1218,
+      "h": 38.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Core and stretch"
+       }
+      ],
+      "font": "oswald",
+      "size": 37.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-gym-q",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 872.88,
+      "w": 291.6,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Studio 2"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 27.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-sched-gym",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "static",
+    "topic:fitness",
+    "class schedule",
+    "gym timetable",
+    "fitness classes",
+    "timetable",
+    "screen",
+    "coral",
+    "peach",
+    "friendly",
+    "condensed sans",
+    "english"
+   ]
+  }
+ }
+}

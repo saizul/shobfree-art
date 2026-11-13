@@ -1,0 +1,757 @@
+{
+ "id": "ds5g-way-hospital",
+ "title": {
+  "en": "Hospital Wayfinding Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "static",
+  "topic:health",
+  "wayfinding",
+  "directions",
+  "hospital",
+  "clinic",
+  "teal",
+  "aqua",
+  "calm",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-way-hospital",
+  "name": "Hospital Wayfinding Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-way-hospital-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "ds5g-way-hospital-0",
+      "type": "shape",
+      "name": "Header",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 237.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "ds5g-way-hospital-7",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 66.25,
+      "w": 1790.4,
+      "h": 40.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Main entrance"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 26.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-hospital-8",
+      "type": "text",
+      "name": "Title",
+      "x": 64.8,
+      "y": 121.72,
+      "w": 1790.4,
+      "h": 72.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Departments"
+       }
+      ],
+      "font": "poppins",
+      "size": 67.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-hospital-9",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 507.6,
+      "w": 862.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a2e"
+      }
+     },
+     {
+      "id": "ds5g-way-hospital-a",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 329.4,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-hospital-b",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 355.32,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 180,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-hospital-c",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:siren",
+      "x": 823.92,
+      "y": 342.36,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "ds5g-way-hospital-d",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 358.56,
+      "w": 538.8,
+      "h": 58.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Emergency"
+       }
+      ],
+      "font": "poppins",
+      "size": 54,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-hospital-e",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 745.2,
+      "w": 862.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a2e"
+      }
+     },
+     {
+      "id": "ds5g-way-hospital-f",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 567,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-hospital-g",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 592.92,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-hospital-h",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:clipboard-list",
+      "x": 823.92,
+      "y": 579.96,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "ds5g-way-hospital-i",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 596.16,
+      "w": 538.8,
+      "h": 58.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Outpatients"
+       }
+      ],
+      "font": "poppins",
+      "size": 54,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-hospital-j",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 982.8,
+      "w": 862.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a2e"
+      }
+     },
+     {
+      "id": "ds5g-way-hospital-k",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 804.6,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-hospital-l",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 830.52,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 270,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-hospital-m",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:scan",
+      "x": 823.92,
+      "y": 817.56,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "ds5g-way-hospital-n",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 833.76,
+      "w": 538.8,
+      "h": 58.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Radiology"
+       }
+      ],
+      "font": "poppins",
+      "size": 54,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-hospital-o",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 992.4,
+      "y": 507.6,
+      "w": 862.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a2e"
+      }
+     },
+     {
+      "id": "ds5g-way-hospital-p",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 992.4,
+      "y": 329.4,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-hospital-q",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 1018.32,
+      "y": 355.32,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-hospital-r",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:pill",
+      "x": 1751.52,
+      "y": 342.36,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "ds5g-way-hospital-s",
+      "type": "text",
+      "name": "Destination",
+      "x": 1154.4,
+      "y": 358.56,
+      "w": 538.8,
+      "h": 58.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pharmacy"
+       }
+      ],
+      "font": "poppins",
+      "size": 54,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-hospital-t",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 992.4,
+      "y": 745.2,
+      "w": 862.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a2e"
+      }
+     },
+     {
+      "id": "ds5g-way-hospital-u",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 992.4,
+      "y": 567,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-hospital-v",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 1018.32,
+      "y": 592.92,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 180,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-hospital-w",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:coffee",
+      "x": 1751.52,
+      "y": 579.96,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "ds5g-way-hospital-x",
+      "type": "text",
+      "name": "Destination",
+      "x": 1154.4,
+      "y": 596.16,
+      "w": 538.8,
+      "h": 58.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cafe"
+       }
+      ],
+      "font": "poppins",
+      "size": 54,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-hospital-y",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 992.4,
+      "y": 982.8,
+      "w": 862.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a2e"
+      }
+     },
+     {
+      "id": "ds5g-way-hospital-z",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 992.4,
+      "y": 804.6,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-hospital-10",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 1018.32,
+      "y": 830.52,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 270,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-hospital-11",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:arrow-up-down",
+      "x": 1751.52,
+      "y": 817.56,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      }
+     },
+     {
+      "id": "ds5g-way-hospital-12",
+      "type": "text",
+      "name": "Destination",
+      "x": 1154.4,
+      "y": 833.76,
+      "w": 538.8,
+      "h": 58.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lifts"
+       }
+      ],
+      "font": "poppins",
+      "size": 54,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-hospital-13",
+      "type": "text",
+      "name": "Footer note",
+      "x": 64.8,
+      "y": 1009.8,
+      "w": 1790.4,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ask any staff member if you need help"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2f5d62"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-way-hospital",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "static",
+    "topic:health",
+    "wayfinding",
+    "directions",
+    "hospital",
+    "clinic",
+    "teal",
+    "aqua",
+    "calm",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

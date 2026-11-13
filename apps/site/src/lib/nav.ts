@@ -1,20 +1,30 @@
 /** Header mega-menu model (build time): Templates (taxonomy groups), Create (blank sizes), Help. */
 import { PRESETS, TAXONOMY, presetById } from '@art/schema';
-import { galleryCategories, allTemplates } from './gallery';
+import { ANIMATED, ANIMATED_BASE, galleryCategories, allTemplates, listingFor } from './gallery';
 import { editorHref, localePath, num, type Lang } from './i18n';
 
-export interface NavLink { href: string; label: string; meta?: string; ar?: number }
-export interface NavColumn { title: string; links: NavLink[] }
+export interface NavLink { href: string; label: string; meta?: string; ar?: number; /** highlighted link (e.g. "All animated templates") */ hl?: boolean }
+export interface NavColumn { id?: string; title: string; links: NavLink[]; more?: NavLink[] }
 
+/** Links shown per mega-menu column before the rest fold into "More …" (desktop; the mobile drawer lists all). */
+export const MENU_VISIBLE = 9;
+
+/**
+ * Mega-menu "Templates" columns: one per taxonomy group (v1.5: 6 groups), only categories with templates
+ * (empty ones stay hidden until they have some). `links` = first MENU_VISIBLE, `more` = the rest.
+ */
 export function templateColumns(lang: Lang): NavColumn[] {
   const live = new Map(galleryCategories().map((c) => [c.id, c]));
-  return TAXONOMY.map((g) => ({
-    title: g.name[lang],
-    links: g.categories.filter((c) => live.has(c.id)).map((c) => {
+  return TAXONOMY.map((g) => {
+    const all: NavLink[] = g.categories.filter((c) => live.has(c.id)).map((c) => {
       const p = presetById(c.presets[0] ?? '');
-      return { href: localePath(lang, `/templates/${c.id}/`), label: c.name[lang], meta: num(lang, live.get(c.id)!.count), ar: p ? p.w / p.h : 1 };
-    }),
-  })).filter((col) => col.links.length > 0);
+      return { href: localePath(lang, `/templates/${c.id}/`), label: c.name[lang], ar: p ? p.w / p.h : 1 };
+    });
+    // Video & animation starts with the cross-format "All animated templates" listing (WP20)
+    if (g.id === 'motion' && listingFor(ANIMATED)) all.unshift({ href: ANIMATED_BASE, label: 'All animated templates', ar: 16 / 9, hl: true });
+    const cut = all.length > MENU_VISIBLE + 1 ? MENU_VISIBLE : all.length;
+    return { id: g.id, title: g.name[lang], links: all.slice(0, cut), more: all.slice(cut) };
+  }).filter((col) => col.links.length > 0);
 }
 
 export const templateTotal = () => allTemplates().length;

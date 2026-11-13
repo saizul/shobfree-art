@@ -34,6 +34,6 @@ describe('taxonomy', () => {
     expect(new Set(ALL_CATEGORIES.map((c) => c.id)).size).toBe(ALL_CATEGORIES.length);
     for (const c of ALL_CATEGORIES) for (const p of c.presets) expect(presetById(p), `${c.id}:${p}`).toBeTruthy();
     expect(TOTAL_TARGET).toBeGreaterThanOrEqual(1000);
-    expect(TAXONOMY.length).toBe(5);
+    expect(TAXONOMY.length).toBe(6);
   });
 });

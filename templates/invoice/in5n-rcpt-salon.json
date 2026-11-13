@@ -1,0 +1,794 @@
+{
+ "id": "in5n-rcpt-salon",
+ "title": {
+  "en": "Receipt Strip Salon Receipt"
+ },
+ "category": "invoice",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "invoice",
+  "invoice template",
+  "bill",
+  "billing",
+  "payment request",
+  "small business",
+  "topic:beauty",
+  "salon receipt",
+  "beauty receipt",
+  "receipt",
+  "a4",
+  "printable",
+  "portrait document",
+  "template",
+  "editable",
+  "pink",
+  "rose",
+  "soft",
+  "script",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond",
+  "ibm-plex-mono"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "in5n-rcpt-salon",
+  "name": "Receipt Strip Salon Receipt",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "in5n-rcpt-salon-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f0dcd5"
+    },
+    "objects": [
+     {
+      "id": "in5n-rcpt-salon-0",
+      "type": "shape",
+      "name": "Receipt paper",
+      "shape": "path",
+      "x": 496,
+      "y": 198.4,
+      "w": 1488,
+      "h": 3111.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M0 0L78.3 39.7L156.6 0L234.9 39.7L313.3 0L391.6 39.7L469.9 0L548.2 39.7L626.5 0L704.8 39.7L783.2 0L861.5 39.7L939.8 0L1018.1 39.7L1096.4 0L1174.7 39.7L1253.1 0L1331.4 39.7L1409.7 0L1488 39.7L1488 3071.5L1409.7 3111.2L1331.4 3071.5L1253.1 3111.2L1174.7 3071.5L1096.4 3111.2L1018.1 3071.5L939.8 3111.2L861.5 3071.5L783.2 3111.2L704.8 3071.5L626.5 3111.2L548.2 3071.5L469.9 3111.2L391.6 3071.5L313.3 3111.2L234.9 3071.5L156.6 3111.2L78.3 3071.5L0 3111.2Z",
+      "shadow": {
+       "c": "#0000001f",
+       "x": 0,
+       "y": 12.4,
+       "blur": 49.6
+      }
+     },
+     {
+      "id": "in5n-rcpt-salon-1",
+      "type": "icon",
+      "name": "Logo icon",
+      "icon": "lucide:scissors",
+      "x": 1140.8,
+      "y": 372,
+      "w": 198.4,
+      "h": 198.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "in5n-rcpt-salon-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 929,
+      "y": 620,
+      "w": 622,
+      "h": 83.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Velvet Room Salon"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 79.4,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-3",
+      "type": "text",
+      "name": "Shop details",
+      "x": 1010.5,
+      "y": 728.17,
+      "w": 459,
+      "h": 46.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3 Arcade Row, Riverton"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 34.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-4",
+      "type": "text",
+      "name": "Shop details",
+      "x": 1125,
+      "y": 784.94,
+      "w": 230,
+      "h": 46.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "+1 555 0127"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 34.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-5",
+      "type": "shape",
+      "name": "Dashed rule",
+      "shape": "line",
+      "x": 644.8,
+      "y": 916.11,
+      "w": 1190.4,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "stroke": {
+       "c": "#6e4b43",
+       "w": 2.4800000000000004,
+       "dash": [
+        19.840000000000003,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "in5n-rcpt-salon-6",
+      "type": "text",
+      "name": "Document title",
+      "x": 1040,
+      "y": 975.63,
+      "w": 400,
+      "h": 78.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "RECEIPT"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 74.4,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-7",
+      "type": "text",
+      "name": "Meta label",
+      "x": 644.8,
+      "y": 1093.43,
+      "w": 595.2,
+      "h": 57.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Receipt no."
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-8",
+      "type": "text",
+      "name": "Meta value",
+      "x": 1120.96,
+      "y": 1093.43,
+      "w": 714.24,
+      "h": 57.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "VR-3302"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-9",
+      "type": "text",
+      "name": "Meta label",
+      "x": 644.8,
+      "y": 1167.83,
+      "w": 595.2,
+      "h": 57.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Issued"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-a",
+      "type": "text",
+      "name": "Meta value",
+      "x": 1120.96,
+      "y": 1167.83,
+      "w": 714.24,
+      "h": 57.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9 Apr 2027 13:10"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-b",
+      "type": "shape",
+      "name": "Dashed rule",
+      "shape": "line",
+      "x": 644.8,
+      "y": 1267.03,
+      "w": 1190.4,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "stroke": {
+       "c": "#6e4b43",
+       "w": 2.4800000000000004,
+       "dash": [
+        19.840000000000003,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "in5n-rcpt-salon-c",
+      "type": "text",
+      "name": "Item 1",
+      "x": 644.8,
+      "y": 1326.55,
+      "w": 809.47,
+      "h": 57.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cut & blow-dry"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-d",
+      "type": "text",
+      "name": "Item 1 amount",
+      "x": 1454.27,
+      "y": 1326.55,
+      "w": 380.93,
+      "h": 57.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$55.00"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-e",
+      "type": "text",
+      "name": "Item 2",
+      "x": 644.8,
+      "y": 1418.92,
+      "w": 809.47,
+      "h": 57.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gloss treatment"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-f",
+      "type": "text",
+      "name": "Item 2 amount",
+      "x": 1454.27,
+      "y": 1418.92,
+      "w": 380.93,
+      "h": 57.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$25.00"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-g",
+      "type": "text",
+      "name": "Item 3",
+      "x": 644.8,
+      "y": 1511.29,
+      "w": 809.47,
+      "h": 57.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shampoo 250 ml"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-h",
+      "type": "text",
+      "name": "Item 3 amount",
+      "x": 1454.27,
+      "y": 1511.29,
+      "w": 380.93,
+      "h": 57.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$18.00"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-i",
+      "type": "shape",
+      "name": "Dashed rule",
+      "shape": "line",
+      "x": 644.8,
+      "y": 1603.66,
+      "w": 1190.4,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "stroke": {
+       "c": "#6e4b43",
+       "w": 2.4800000000000004,
+       "dash": [
+        19.840000000000003,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "in5n-rcpt-salon-j",
+      "type": "text",
+      "name": "Totals label",
+      "x": 644.8,
+      "y": 1663.18,
+      "w": 595.2,
+      "h": 57.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Subtotal"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-k",
+      "type": "text",
+      "name": "Totals value",
+      "x": 1240,
+      "y": 1663.18,
+      "w": 595.2,
+      "h": 57.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$98.00"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-l",
+      "type": "text",
+      "name": "Totals label",
+      "x": 644.8,
+      "y": 1737.58,
+      "w": 595.2,
+      "h": 57.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tax 8%"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-m",
+      "type": "text",
+      "name": "Totals value",
+      "x": 1240,
+      "y": 1737.58,
+      "w": 595.2,
+      "h": 57.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$7.84"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-n",
+      "type": "text",
+      "name": "Total label",
+      "x": 644.8,
+      "y": 1836.78,
+      "w": 595.2,
+      "h": 100.44,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "TOTAL"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-o",
+      "type": "text",
+      "name": "Total",
+      "x": 1120.96,
+      "y": 1836.78,
+      "w": 714.24,
+      "h": 100.44,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$105.84"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 74.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-rcpt-salon-p",
+      "type": "shape",
+      "name": "Decorative barcode",
+      "shape": "path",
+      "x": 644.8,
+      "y": 1985.58,
+      "w": 1190.4,
+      "h": 173.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "d": "M178.6 0L190.4 0L190.4 173.6L178.6 173.6ZM198.5 0L217.6 0L217.6 173.6L198.5 173.6ZM223.1 0L233.9 0L233.9 173.6L223.1 173.6ZM244 0L256.6 0L256.6 173.6L244 173.6ZM263.9 0L275.9 0L275.9 173.6L263.9 173.6ZM281.8 0L293.7 0L293.7 173.6L281.8 173.6ZM305.1 0L319.6 0L319.6 173.6L305.1 173.6ZM335.4 0L344.6 0L344.6 173.6L335.4 173.6ZM360.7 0L368.9 0L368.9 173.6L360.7 173.6ZM376.3 0L384.8 0L384.8 173.6L376.3 173.6ZM392.2 0L405.9 0L405.9 173.6L392.2 173.6ZM416.2 0L429.2 0L429.2 173.6L416.2 173.6ZM435.7 0L445.8 0L445.8 173.6L435.7 173.6ZM454.4 0L465.6 0L465.6 173.6L454.4 173.6ZM472.4 0L489.7 0L489.7 173.6L472.4 173.6ZM502.7 0L516.2 0L516.2 173.6L502.7 173.6ZM522.2 0L531.1 0L531.1 173.6L522.2 173.6ZM540.1 0L558.5 0L558.5 173.6L540.1 173.6ZM575.5 0L587.5 0L587.5 173.6L575.5 173.6ZM599.6 0L617.4 0L617.4 173.6L599.6 173.6ZM630.6 0L639 0L639 173.6L630.6 173.6ZM646 0L654.2 0L654.2 173.6L646 173.6ZM670.9 0L690.7 0L690.7 173.6L670.9 173.6ZM702.2 0L718.4 0L718.4 173.6L702.2 173.6ZM730.8 0L743 0L743 173.6L730.8 173.6ZM751.9 0L767.8 0L767.8 173.6L751.9 173.6ZM776.4 0L791.8 0L791.8 173.6L776.4 173.6ZM804 0L815.4 0L815.4 173.6L804 173.6ZM830.4 0L842.5 0L842.5 173.6L830.4 173.6ZM851.4 0L869.3 0L869.3 173.6L851.4 173.6ZM883.4 0L902.1 0L902.1 173.6L883.4 173.6ZM917.3 0L934.1 0L934.1 173.6L917.3 173.6ZM948.3 0L960 0L960 173.6L948.3 173.6ZM971.3 0L990.4 0L990.4 173.6L971.3 173.6ZM1001.3 0L1011.2 0L1011.2 173.6L1001.3 173.6Z"
+     },
+     {
+      "id": "in5n-rcpt-salon-q",
+      "type": "text",
+      "name": "Thank you",
+      "x": 817,
+      "y": 2208.78,
+      "w": 846,
+      "h": 57.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "You look wonderful. See you soon!"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.35,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "in5n-rcpt-salon",
+   "locale": "en",
+   "tags": [
+    "invoice",
+    "invoice template",
+    "bill",
+    "billing",
+    "payment request",
+    "small business",
+    "topic:beauty",
+    "salon receipt",
+    "beauty receipt",
+    "receipt",
+    "a4",
+    "printable",
+    "portrait document",
+    "template",
+    "editable",
+    "pink",
+    "rose",
+    "soft",
+    "script",
+    "english"
+   ]
+  }
+ }
+}

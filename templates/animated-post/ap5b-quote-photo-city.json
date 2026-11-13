@@ -1,0 +1,397 @@
+{
+ "id": "ap5b-quote-photo-city",
+ "title": {
+  "en": "City Lights Photo Quote Animation"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "animated post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated social post",
+  "social media post",
+  "topic:lifestyle",
+  "topic:motivation",
+  "quote",
+  "quote post",
+  "inspirational quote",
+  "saying",
+  "words of wisdom",
+  "quote card",
+  "city quote",
+  "urban",
+  "ambition",
+  "square",
+  "facebook post",
+  "facebook video",
+  "facebook",
+  "black and white",
+  "monochrome",
+  "minimal",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-mono",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5b-quote-photo-city",
+  "name": "City Lights Photo Quote Animation",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "ap5b-quote-photo-city-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "ap5b-quote-photo-city-0",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "city-16",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 540,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 160,
+       "w": 1280,
+       "h": 640
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 1000,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5b-quote-photo-city-1",
+      "type": "shape",
+      "name": "Card shadow",
+      "shape": "rect",
+      "x": 97.2,
+      "y": 410.4,
+      "w": 928.8,
+      "h": 615.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "radius": 21.6,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "ap5b-quote-photo-city-2",
+      "type": "shape",
+      "name": "Card",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 388.8,
+      "w": 928.8,
+      "h": 615.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f4f4f5"
+      },
+      "radius": 21.6,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "ap5b-quote-photo-city-3",
+      "type": "shape",
+      "name": "Quote marks",
+      "shape": "path",
+      "x": 140.4,
+      "y": 345.06,
+      "w": 97.2,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "d": "M42.8 56.4L41.7 63L38.7 68.9L34 73.7L28 76.7L21.4 77.8L14.8 76.7L8.8 73.7L4.1 68.9L1 63L0 56.4L1 49.8L4.1 43.8L8.8 39.1L14.8 36L21.4 35L28 36L34 39.1L38.7 43.8L41.7 49.8L42.8 56.4ZM3.2 54.2L19.2 43.5L36.4 0L42.8 4.7L41.7 56.4ZM97.2 56.4L96.2 63L93.1 68.9L88.4 73.7L82.4 76.7L75.8 77.8L69.2 76.7L63.2 73.7L58.5 68.9L55.5 63L54.4 56.4L55.5 49.8L58.5 43.8L63.2 39.1L69.2 36L75.8 35L82.4 36L88.4 39.1L93.1 43.8L96.2 49.8L97.2 56.4ZM57.6 54.2L73.7 43.5L90.8 0L97.2 4.7L96.1 56.4Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 900
+       },
+       "emphasis": {
+        "type": "hop",
+        "ms": 2800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5b-quote-photo-city-4",
+      "type": "text",
+      "name": "Quote",
+      "x": 140.4,
+      "y": 555.59,
+      "w": 799.2,
+      "h": 185.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Big cities, bigger dreams, and a quiet place to plan them."
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 60.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "ap5b-quote-photo-city-5",
+      "type": "text",
+      "name": "Author",
+      "x": 140.4,
+      "y": 766.64,
+      "w": 799.2,
+      "h": 41.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mina Cho"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 33.5,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ap5b-quote-photo-city-6",
+      "type": "text",
+      "name": "Role",
+      "x": 140.4,
+      "y": 813.92,
+      "w": 799.2,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Architect"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1650
+       }
+      }
+     },
+     {
+      "id": "ap5b-quote-photo-city-8",
+      "type": "shape",
+      "name": "Handle chip",
+      "shape": "rect",
+      "x": 641.28,
+      "y": 36.72,
+      "w": 378.24,
+      "h": 52.41,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0000008c"
+      },
+      "radius": 26.205000000000002,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1800
+       }
+      }
+     },
+     {
+      "id": "ap5b-quote-photo-city-7",
+      "type": "text",
+      "name": "Handle",
+      "x": 656.4,
+      "y": 45.36,
+      "w": 348,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@citynotes.example"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.1,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1800
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {
+   "city-16": {
+    "id": "city-16",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/city-16.webp",
+    "name": "city-16"
+   }
+  },
+  "meta": {
+   "templateId": "ap5b-quote-photo-city",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated social post",
+    "social media post",
+    "topic:lifestyle",
+    "topic:motivation",
+    "quote",
+    "quote post",
+    "inspirational quote",
+    "saying",
+    "words of wisdom",
+    "quote card",
+    "city quote",
+    "urban",
+    "ambition",
+    "square",
+    "facebook post",
+    "facebook video",
+    "facebook",
+    "black and white",
+    "monochrome",
+    "minimal",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

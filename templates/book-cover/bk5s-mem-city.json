@@ -1,0 +1,320 @@
+{
+ "id": "bk5s-mem-city",
+ "title": {
+  "en": "City Memoir Duotone Book Cover"
+ },
+ "category": "book-cover",
+ "size": {
+  "w": 1800,
+  "h": 2700,
+  "presetId": "book-cover"
+ },
+ "tags": [
+  "book cover",
+  "book cover design",
+  "ebook cover",
+  "novel cover",
+  "paperback cover",
+  "book",
+  "self publishing",
+  "topic:lifestyle",
+  "topic:bold",
+  "memoir",
+  "city life",
+  "red duotone",
+  "essays",
+  "autobiography",
+  "6x9 book cover",
+  "paperback",
+  "kdp",
+  "portrait",
+  "template",
+  "editable",
+  "print",
+  "red",
+  "maroon",
+  "bold",
+  "editorial serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "bodoni-moda",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bk5s-mem-city",
+  "name": "City Memoir Duotone Book Cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1800,
+   "h": 2700,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "book-cover"
+  },
+  "pages": [
+   {
+    "id": "bk5s-mem-city-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#7e6012"
+    },
+    "objects": [
+     {
+      "id": "bk5s-mem-city-0",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-06",
+      "x": 0,
+      "y": 0,
+      "w": 1800,
+      "h": 2700,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 320,
+       "y": 0,
+       "w": 640,
+       "h": 960
+      },
+      "filters": {
+       "grayscale": true
+      }
+     },
+     {
+      "id": "bk5s-mem-city-1",
+      "type": "shape",
+      "name": "Duotone colour",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1800,
+      "h": 2700,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "blend": "multiply"
+     },
+     {
+      "id": "bk5s-mem-city-2",
+      "type": "shape",
+      "name": "Shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 1620,
+      "w": 1800,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 1,
+         "c": "#000000bf"
+        }
+       ]
+      }
+     },
+     {
+      "id": "bk5s-mem-city-3",
+      "type": "shape",
+      "name": "Top shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1800,
+      "h": 810,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 0,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 1,
+         "c": "#0000008c"
+        }
+       ]
+      }
+     },
+     {
+      "id": "bk5s-mem-city-4",
+      "type": "text",
+      "name": "Author",
+      "x": 144,
+      "y": 144,
+      "w": 1512,
+      "h": 170.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Grace Whitfield"
+       }
+      ],
+      "font": "bodoni-moda",
+      "size": 170.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bk5s-mem-city-5",
+      "type": "text",
+      "name": "Series",
+      "x": 144,
+      "y": 2193.84,
+      "w": 1512,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Essays"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 43.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bk5s-mem-city-6",
+      "type": "text",
+      "name": "Title",
+      "x": 144,
+      "y": 2280.24,
+      "w": 1512,
+      "h": 158.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Night Shifts"
+       }
+      ],
+      "font": "bodoni-moda",
+      "size": 151.2,
+      "weight": 400,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bk5s-mem-city-7",
+      "type": "text",
+      "name": "Subtitle",
+      "x": 144,
+      "y": 2467.8,
+      "w": 1512,
+      "h": 70.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ten years in a city that never sleeps"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 46.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-06": {
+    "id": "city-06",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/city-06.webp",
+    "name": "city-06"
+   }
+  },
+  "meta": {
+   "templateId": "bk5s-mem-city",
+   "locale": "en",
+   "tags": [
+    "book cover",
+    "book cover design",
+    "ebook cover",
+    "novel cover",
+    "paperback cover",
+    "book",
+    "self publishing",
+    "topic:lifestyle",
+    "topic:bold",
+    "memoir",
+    "city life",
+    "red duotone",
+    "essays",
+    "autobiography",
+    "6x9 book cover",
+    "paperback",
+    "kdp",
+    "portrait",
+    "template",
+    "editable",
+    "print",
+    "red",
+    "maroon",
+    "bold",
+    "editorial serif",
+    "english"
+   ]
+  }
+ }
+}

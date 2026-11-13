@@ -16,7 +16,8 @@ export const SHOTS = join(REPO, 'docs', 'art', 'shots', process.env.TPL_SHOTS ??
 export const PORT = Number(process.env.TPL_PORT ?? 4335);
 
 export async function openHarness(): Promise<{ page: Page; close: () => Promise<void> }> {
-  const server = await createServer({ configFile: join(TOOL, 'vite.config.ts') });
+  // No HMR / file watching: a batch run must never be reloaded mid-evaluate (wave-5 full gen was).
+  const server = await createServer({ configFile: join(TOOL, 'vite.config.ts'), server: { hmr: false, watch: null } });
   await server.listen(PORT);
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1200, height: 900 } });
@@ -24,6 +25,8 @@ export async function openHarness(): Promise<{ page: Page; close: () => Promise<
     if (m.type() === 'error' || m.type() === 'warning') console.log(`[page ${m.type()}]`, m.text().slice(0, 300));
   });
   page.on('pageerror', (e) => console.log('[page error]', e.message));
+  page.on('crash', () => console.log('[page crash] renderer crashed (out of memory?)'));
+  page.on('framenavigated', (f) => { if (f === page.mainFrame()) console.log('[page navigated]', f.url()); });
   await page.goto(`http://localhost:${PORT}/`, { waitUntil: 'load' });
   await page.waitForFunction(() => !!(window as any).__ready, null, { timeout: 120_000 });
   await page.evaluate(() => (window as any).__ready);

@@ -1,0 +1,1075 @@
+{
+ "id": "in5n-min-dev",
+ "title": {
+  "en": "Minimal Developer Invoice"
+ },
+ "category": "invoice",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "invoice",
+  "invoice template",
+  "bill",
+  "billing",
+  "payment request",
+  "small business",
+  "topic:technology",
+  "topic:minimal",
+  "developer invoice",
+  "freelance invoice",
+  "software",
+  "a4",
+  "printable",
+  "portrait document",
+  "template",
+  "editable",
+  "black",
+  "lime green",
+  "energetic",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "in5n-min-dev",
+  "name": "Minimal Developer Invoice",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "in5n-min-dev-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "in5n-min-dev-0",
+      "type": "text",
+      "name": "Document title",
+      "x": 272.8,
+      "y": 248,
+      "w": 1240,
+      "h": 43.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "INVOICE"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 34.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.3,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#55781c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-1",
+      "type": "text",
+      "name": "Document number",
+      "x": 272.8,
+      "y": 322.4,
+      "w": 1934.4,
+      "h": 322.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "0117"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 322.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1d2026"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-2",
+      "type": "text",
+      "name": "Meta label",
+      "x": 272.8,
+      "y": 793.6,
+      "w": 595.2,
+      "h": 43.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Issued"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 34.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4a505c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-3",
+      "type": "text",
+      "name": "Meta value",
+      "x": 272.8,
+      "y": 853.12,
+      "w": 595.2,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 June 2027"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d2026"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-4",
+      "type": "text",
+      "name": "Meta label",
+      "x": 917.6,
+      "y": 793.6,
+      "w": 595.2,
+      "h": 43.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Due"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 34.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4a505c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-5",
+      "type": "text",
+      "name": "Meta value",
+      "x": 917.6,
+      "y": 853.12,
+      "w": 595.2,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "15 June 2027"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d2026"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-6",
+      "type": "text",
+      "name": "Bill to label",
+      "x": 1562.4,
+      "y": 793.6,
+      "w": 644.8,
+      "h": 43.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bill to"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 34.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4a505c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-7",
+      "type": "text",
+      "name": "Bill to name",
+      "x": 1562.4,
+      "y": 856.82,
+      "w": 644.8,
+      "h": 67.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Northwind Labs"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 44.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d2026"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-8",
+      "type": "text",
+      "name": "Bill to details",
+      "x": 1562.4,
+      "y": 933.94,
+      "w": 644.8,
+      "h": 59.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverton Innovation Hub"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a505c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-9",
+      "type": "shape",
+      "name": "Table header",
+      "shape": "rect",
+      "x": 272.8,
+      "y": 1289.6,
+      "w": 1934.4,
+      "h": 128.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "in5n-min-dev-a",
+      "type": "text",
+      "name": "Column 1",
+      "x": 307.52,
+      "y": 1322.05,
+      "w": 801.04,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Description"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a505c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-b",
+      "type": "text",
+      "name": "Column 2",
+      "x": 1178,
+      "y": 1322.05,
+      "w": 143.34,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Qty"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a505c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-c",
+      "type": "text",
+      "name": "Column 3",
+      "x": 1390.78,
+      "y": 1322.05,
+      "w": 317.44,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rate"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a505c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-d",
+      "type": "text",
+      "name": "Column 4",
+      "x": 1777.66,
+      "y": 1322.05,
+      "w": 394.82,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Amount"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a505c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-e",
+      "type": "text",
+      "name": "Item 1",
+      "x": 307.52,
+      "y": 1451.02,
+      "w": 801.04,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "API development (hours)"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d2026"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-f",
+      "type": "text",
+      "name": "Item 1 qty",
+      "x": 1178,
+      "y": 1451.02,
+      "w": 143.34,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "36"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a505c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-g",
+      "type": "text",
+      "name": "Item 1 rate",
+      "x": 1390.78,
+      "y": 1451.02,
+      "w": 317.44,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$95.00"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a505c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-h",
+      "type": "text",
+      "name": "Item 1 amount",
+      "x": 1777.66,
+      "y": 1451.02,
+      "w": 394.82,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$3,420.00"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d2026"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-i",
+      "type": "shape",
+      "name": "Row line",
+      "shape": "rect",
+      "x": 272.8,
+      "y": 1546.28,
+      "w": 1934.4,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d6d7d8"
+      }
+     },
+     {
+      "id": "in5n-min-dev-j",
+      "type": "text",
+      "name": "Item 2",
+      "x": 307.52,
+      "y": 1579.98,
+      "w": 801.04,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Code review"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d2026"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-k",
+      "type": "text",
+      "name": "Item 2 qty",
+      "x": 1178,
+      "y": 1579.98,
+      "w": 143.34,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a505c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-l",
+      "type": "text",
+      "name": "Item 2 rate",
+      "x": 1390.78,
+      "y": 1579.98,
+      "w": 317.44,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$95.00"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a505c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-m",
+      "type": "text",
+      "name": "Item 2 amount",
+      "x": 1777.66,
+      "y": 1579.98,
+      "w": 394.82,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$380.00"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d2026"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-n",
+      "type": "shape",
+      "name": "Row line",
+      "shape": "rect",
+      "x": 272.8,
+      "y": 1675.24,
+      "w": 1934.4,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d6d7d8"
+      }
+     },
+     {
+      "id": "in5n-min-dev-o",
+      "type": "text",
+      "name": "Item 3",
+      "x": 307.52,
+      "y": 1708.94,
+      "w": 801.04,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Deployment support"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d2026"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-p",
+      "type": "text",
+      "name": "Item 3 qty",
+      "x": 1178,
+      "y": 1708.94,
+      "w": 143.34,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a505c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-q",
+      "type": "text",
+      "name": "Item 3 rate",
+      "x": 1390.78,
+      "y": 1708.94,
+      "w": 317.44,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$250.00"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a505c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-r",
+      "type": "text",
+      "name": "Item 3 amount",
+      "x": 1777.66,
+      "y": 1708.94,
+      "w": 394.82,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$250.00"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d2026"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-s",
+      "type": "shape",
+      "name": "Row line",
+      "shape": "rect",
+      "x": 272.8,
+      "y": 1804.2,
+      "w": 1934.4,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d6d7d8"
+      }
+     },
+     {
+      "id": "in5n-min-dev-t",
+      "type": "text",
+      "name": "Totals label",
+      "x": 1240,
+      "y": 1904.64,
+      "w": 496,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Subtotal"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a505c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-u",
+      "type": "text",
+      "name": "Totals value",
+      "x": 1736,
+      "y": 1904.64,
+      "w": 471.2,
+      "h": 64.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$4,050.00"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 42.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d2026"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-v",
+      "type": "text",
+      "name": "Total label",
+      "x": 1240,
+      "y": 2058.4,
+      "w": 496,
+      "h": 53.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Total due"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#55781c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-w",
+      "type": "text",
+      "name": "Total",
+      "x": 1240,
+      "y": 2132.8,
+      "w": 967.2,
+      "h": 177.07,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$4,050.00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 173.6,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1d2026"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-x",
+      "type": "shape",
+      "name": "Footer rule",
+      "shape": "rect",
+      "x": 272.8,
+      "y": 3210.4,
+      "w": 1934.4,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d6d7d8"
+      }
+     },
+     {
+      "id": "in5n-min-dev-y",
+      "type": "shape",
+      "name": "Logo mark 1",
+      "shape": "path",
+      "x": 272.8,
+      "y": 3260,
+      "w": 109.12,
+      "h": 109.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "d": "M37.5 23.2L11.3 58.2L1.7 51L27.9 16ZM11.3 51L37.5 85.9L27.9 93.1L1.7 58.2ZM38.7 19.6L38.1 22.2L36.5 24.3L34.1 25.5L31.4 25.5L29 24.3L27.3 22.2L26.7 19.6L27.3 17L29 14.9L31.4 13.8L34.1 13.8L36.5 14.9L38.1 17ZM12.5 54.6L12 57.2L10.3 59.3L7.9 60.4L5.2 60.4L2.8 59.3L1.1 57.2L0.5 54.6L1.1 52L2.8 49.9L5.2 48.7L7.9 48.7L10.3 49.9L12 52ZM38.7 89.5L38.1 92.1L36.5 94.2L34.1 95.3L31.4 95.3L29 94.2L27.3 92.1L26.7 89.5L27.3 86.9L29 84.8L31.4 83.6L34.1 83.6L36.5 84.8L38.1 86.9Z"
+     },
+     {
+      "id": "in5n-min-dev-z",
+      "type": "shape",
+      "name": "Logo mark 2",
+      "shape": "path",
+      "x": 272.8,
+      "y": 3260,
+      "w": 109.12,
+      "h": 109.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "d": "M81.2 16L107.4 51L97.8 58.2L71.6 23.2ZM107.4 58.2L81.2 93.1L71.6 85.9L97.8 51ZM82.4 19.6L81.8 22.2L80.1 24.3L77.7 25.5L75 25.5L72.6 24.3L71 22.2L70.4 19.6L71 17L72.6 14.9L75 13.8L77.7 13.8L80.1 14.9L81.8 17ZM108.6 54.6L108 57.2L106.3 59.3L103.9 60.4L101.2 60.4L98.8 59.3L97.2 57.2L96.6 54.6L97.2 52L98.8 49.9L101.2 48.7L103.9 48.7L106.3 49.9L108 52ZM82.4 89.5L81.8 92.1L80.1 94.2L77.7 95.3L75 95.3L72.6 94.2L71 92.1L70.4 89.5L71 86.9L72.6 84.8L75 83.6L77.7 83.6L80.1 84.8L81.8 86.9Z"
+     },
+     {
+      "id": "in5n-min-dev-10",
+      "type": "shape",
+      "name": "Logo mark 3",
+      "shape": "path",
+      "x": 272.8,
+      "y": 3260,
+      "w": 109.12,
+      "h": 109.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#22d3ee"
+      },
+      "d": "M69.1 16.6L51.7 95.1L40 92.5L57.4 14ZM69.3 15.3L68.7 17.9L67 20L64.6 21.1L62 21.1L59.5 20L57.9 17.9L57.3 15.3L57.9 12.7L59.5 10.6L62 9.4L64.6 9.4L67 10.6L68.7 12.7ZM51.8 93.8L51.2 96.4L49.6 98.5L47.2 99.7L44.5 99.7L42.1 98.5L40.4 96.4L39.8 93.8L40.4 91.2L42.1 89.2L44.5 88L47.2 88L49.6 89.2L51.2 91.2Z"
+     },
+     {
+      "id": "in5n-min-dev-11",
+      "type": "text",
+      "name": "Brand",
+      "x": 421.6,
+      "y": 3290.64,
+      "w": 868,
+      "h": 47.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ravi Menon"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 46.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1d2026"
+      },
+      "autoH": true
+     },
+     {
+      "id": "in5n-min-dev-12",
+      "type": "text",
+      "name": "Contact line",
+      "x": 1041.6,
+      "y": 3288.54,
+      "w": 1165.6,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "ravi@stackyard.example   ravimenon.example"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a505c"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "in5n-min-dev",
+   "locale": "en",
+   "tags": [
+    "invoice",
+    "invoice template",
+    "bill",
+    "billing",
+    "payment request",
+    "small business",
+    "topic:technology",
+    "topic:minimal",
+    "developer invoice",
+    "freelance invoice",
+    "software",
+    "a4",
+    "printable",
+    "portrait document",
+    "template",
+    "editable",
+    "black",
+    "lime green",
+    "energetic",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

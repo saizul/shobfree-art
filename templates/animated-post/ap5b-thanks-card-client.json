@@ -1,0 +1,418 @@
+{
+ "id": "ap5b-thanks-card-client",
+ "title": {
+  "en": "Folded Thank You Card Animation"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "animated post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated social post",
+  "social media post",
+  "topic:business",
+  "topic:lifestyle",
+  "thank you",
+  "thank you post",
+  "thanks",
+  "gratitude",
+  "appreciation",
+  "customer appreciation",
+  "thank you card",
+  "client thanks",
+  "handwritten",
+  "square",
+  "instagram post",
+  "instagram video",
+  "instagram",
+  "terracotta",
+  "brown",
+  "earthy",
+  "editorial serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "great-vibes",
+  "caveat",
+  "kalam",
+  "sacramento",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5b-thanks-card-client",
+  "name": "Folded Thank You Card Animation",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ap5b-thanks-card-client-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ecdcc8"
+    },
+    "objects": [
+     {
+      "id": "ap5b-thanks-card-client-0",
+      "type": "shape",
+      "name": "Card cover",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 151.2,
+      "w": 464.4,
+      "h": 777.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ba7759"
+      },
+      "shadow": {
+       "c": "#00000026",
+       "x": -6.48,
+       "y": 15.12,
+       "blur": 43.2
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5b-thanks-card-client-1",
+      "type": "shape",
+      "name": "Card inside",
+      "shape": "rect",
+      "x": 540,
+      "y": 151.2,
+      "w": 464.4,
+      "h": 777.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "shadow": {
+       "c": "#00000026",
+       "x": 6.48,
+       "y": 15.12,
+       "blur": 43.2
+      },
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5b-thanks-card-client-2",
+      "type": "shape",
+      "name": "Fold shade",
+      "shape": "rect",
+      "x": 522.72,
+      "y": 151.2,
+      "w": 34.56,
+      "h": 777.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.5,
+         "c": "#0000001f"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "ap5b-thanks-card-client-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 129.6,
+      "y": 310.46,
+      "w": 356.4,
+      "h": 310.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thank you"
+       }
+      ],
+      "font": "great-vibes",
+      "size": 134.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f1f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 1000,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "ap5b-thanks-card-client-4",
+      "type": "shape",
+      "name": "Heart",
+      "shape": "path",
+      "x": 243,
+      "y": 652.9,
+      "w": 129.6,
+      "h": 116.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d4b3c"
+      },
+      "d": "M64.8 29.2L64.9 28.4L65.3 26.2L66.4 22.8L68.4 18.6L71.6 14.1L75.9 9.7L81.3 6.1L87.7 3.5L94.7 2.3L102 2.7L109.2 4.7L115.9 8.3L121.6 13.2L125.9 19.2L128.7 25.9L129.6 33L128.7 40.3L125.9 47.6L121.6 54.6L115.9 61.4L109.2 67.9L102 74.1L94.7 80.1L87.7 86L81.3 91.5L75.9 96.8L71.6 101.7L68.4 106.1L66.4 109.7L65.3 112.4L64.9 114.1L64.8 114.7L64.7 114.1L64.3 112.4L63.2 109.7L61.2 106.1L58 101.7L53.7 96.8L48.3 91.5L41.9 86L34.9 80.1L27.6 74.1L20.4 67.9L13.7 61.4L8 54.6L3.7 47.6L0.9 40.3L0 33L0.9 25.9L3.7 19.2L8 13.2L13.7 8.3L20.4 4.7L27.6 2.7L34.9 2.3L41.9 3.5L48.3 6.1L53.7 9.7L58 14.1L61.2 18.6L63.2 22.8L64.3 26.2L64.7 28.4Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5b-thanks-card-client-5",
+      "type": "text",
+      "name": "Greeting",
+      "x": 588.6,
+      "y": 300.39,
+      "w": 367.2,
+      "h": 50.49,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dear Nadia,"
+       }
+      ],
+      "font": "caveat",
+      "size": 45.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2933"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "ap5b-thanks-card-client-6",
+      "type": "text",
+      "name": "Message",
+      "x": 588.6,
+      "y": 368.16,
+      "w": 367.2,
+      "h": 299.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "It was a joy to build your new brand. Thank you for trusting us with it."
+       }
+      ],
+      "font": "kalam",
+      "size": 49.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2933"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "ap5b-thanks-card-client-7",
+      "type": "text",
+      "name": "Signature",
+      "x": 588.6,
+      "y": 693.47,
+      "w": 367.2,
+      "h": 86.14,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gareth & team"
+       }
+      ],
+      "font": "sacramento",
+      "size": 74.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 700,
+        "delayMs": 1900
+       }
+      }
+     },
+     {
+      "id": "ap5b-thanks-card-client-8",
+      "type": "text",
+      "name": "Brand",
+      "x": 0,
+      "y": 988.2,
+      "w": 1080,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lumen & Co."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 2100
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5b-thanks-card-client",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated social post",
+    "social media post",
+    "topic:business",
+    "topic:lifestyle",
+    "thank you",
+    "thank you post",
+    "thanks",
+    "gratitude",
+    "appreciation",
+    "customer appreciation",
+    "thank you card",
+    "client thanks",
+    "handwritten",
+    "square",
+    "instagram post",
+    "instagram video",
+    "instagram",
+    "terracotta",
+    "brown",
+    "earthy",
+    "editorial serif",
+    "english"
+   ]
+  }
+ }
+}

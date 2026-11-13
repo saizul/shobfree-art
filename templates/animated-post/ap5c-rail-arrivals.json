@@ -1,0 +1,717 @@
+{
+ "id": "ap5c-rail-arrivals",
+ "title": {
+  "en": "New Arrivals Clothes Rail Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "square 1:1",
+  "topic:fashion",
+  "fashion",
+  "clothing",
+  "style",
+  "outfit",
+  "apparel",
+  "new arrivals",
+  "boutique",
+  "clothes rail",
+  "new collection",
+  "cream",
+  "orange",
+  "warm",
+  "elegant serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "bodoni-moda"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-rail-arrivals",
+  "name": "New Arrivals Clothes Rail Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ap5c-rail-arrivals-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f7f3ec"
+    },
+    "objects": [
+     {
+      "id": "ap5c-rail-arrivals-0",
+      "type": "shape",
+      "name": "Floor band",
+      "shape": "rect",
+      "x": 0,
+      "y": 648,
+      "w": 1080,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#efe7da"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-arrivals-1",
+      "type": "shape",
+      "name": "Rail",
+      "shape": "rect",
+      "x": 54,
+      "y": 118.8,
+      "w": 972,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5e5a57"
+      },
+      "radius": 5.4,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-arrivals-5",
+      "type": "group",
+      "name": "Hanging coat 1",
+      "x": 98.82,
+      "y": 113.4,
+      "w": 185.76,
+      "h": 491.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-rail-arrivals-2",
+        "type": "shape",
+        "name": "Hook 1",
+        "shape": "path",
+        "x": 174.42,
+        "y": 113.4,
+        "w": 34.56,
+        "h": 48.6,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M17.28 48.6V19.44Q17.28 0 34.56 6.48",
+        "stroke": {
+         "c": "#5e5a57",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-arrivals-3",
+        "type": "shape",
+        "name": "Hanger 1",
+        "shape": "path",
+        "x": 113.68,
+        "y": 162,
+        "w": 156.04,
+        "h": 43.2,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 43.2L78.0192 0L156.0384 43.2Z",
+        "stroke": {
+         "c": "#5e5a57",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-arrivals-4",
+        "type": "shape",
+        "name": "Garment 1",
+        "shape": "path",
+        "x": 98.82,
+        "y": 194.4,
+        "w": 185.76,
+        "h": 410.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "linear",
+         "angle": 180,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#c15829"
+          },
+          {
+           "o": 1,
+           "c": "#a2390b"
+          }
+         ]
+        },
+        "d": "M59.4 0L92.9 57.5L126.3 0L185.8 49.2L182 254.4L159.8 254.4L159.8 410.4L26 410.4L26 254.4L3.7 254.4L0 49.2Z",
+        "shadow": {
+         "c": "#0000001f",
+         "x": 0,
+         "y": 8.64,
+         "blur": 27
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 300,
+        "easing": "back-out"
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 2800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-arrivals-9",
+      "type": "group",
+      "name": "Hanging dress 2",
+      "x": 331.02,
+      "y": 113.4,
+      "w": 185.76,
+      "h": 491.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-rail-arrivals-6",
+        "type": "shape",
+        "name": "Hook 2",
+        "shape": "path",
+        "x": 406.62,
+        "y": 113.4,
+        "w": 34.56,
+        "h": 48.6,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M17.28 48.6V19.44Q17.28 0 34.56 6.48",
+        "stroke": {
+         "c": "#5e5a57",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-arrivals-7",
+        "type": "shape",
+        "name": "Hanger 2",
+        "shape": "path",
+        "x": 345.88,
+        "y": 162,
+        "w": 156.04,
+        "h": 43.2,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 43.2L78.0192 0L156.0384 43.2Z",
+        "stroke": {
+         "c": "#5e5a57",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-arrivals-8",
+        "type": "shape",
+        "name": "Garment 2",
+        "shape": "path",
+        "x": 331.02,
+        "y": 194.4,
+        "w": 185.76,
+        "h": 410.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "linear",
+         "angle": 180,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#f4c863"
+          },
+          {
+           "o": 1,
+           "c": "#d5aa45"
+          }
+         ]
+        },
+        "d": "M66.9 0L81.7 20.5L104 20.5L118.9 0L126.3 123.1L111.5 172.4L178.3 410.4L7.4 410.4L74.3 172.4L59.4 123.1Z",
+        "shadow": {
+         "c": "#0000001f",
+         "x": 0,
+         "y": 8.64,
+         "blur": 27
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 550,
+        "easing": "back-out"
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 3100,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-arrivals-d",
+      "type": "group",
+      "name": "Hanging tee 3",
+      "x": 563.22,
+      "y": 113.4,
+      "w": 185.76,
+      "h": 491.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-rail-arrivals-a",
+        "type": "shape",
+        "name": "Hook 3",
+        "shape": "path",
+        "x": 638.82,
+        "y": 113.4,
+        "w": 34.56,
+        "h": 48.6,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M17.28 48.6V19.44Q17.28 0 34.56 6.48",
+        "stroke": {
+         "c": "#5e5a57",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-arrivals-b",
+        "type": "shape",
+        "name": "Hanger 3",
+        "shape": "path",
+        "x": 578.08,
+        "y": 162,
+        "w": 156.04,
+        "h": 43.2,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 43.2L78.0192 0L156.0384 43.2Z",
+        "stroke": {
+         "c": "#5e5a57",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-arrivals-c",
+        "type": "shape",
+        "name": "Garment 3",
+        "shape": "path",
+        "x": 563.22,
+        "y": 194.4,
+        "w": 185.76,
+        "h": 410.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "linear",
+         "angle": 180,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#8a4a2d"
+          },
+          {
+           "o": 1,
+           "c": "#6b2b0e"
+          }
+         ]
+        },
+        "d": "M55.7 0L74.3 20.5L111.5 20.5L130 0L185.8 82.1L163.5 156L144.9 131.3L144.9 410.4L40.9 410.4L40.9 131.3L22.3 156L0 82.1Z",
+        "shadow": {
+         "c": "#0000001f",
+         "x": 0,
+         "y": 8.64,
+         "blur": 27
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 800,
+        "easing": "back-out"
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 3400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-arrivals-h",
+      "type": "group",
+      "name": "Hanging skirt 4",
+      "x": 795.42,
+      "y": 113.4,
+      "w": 185.76,
+      "h": 491.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-rail-arrivals-e",
+        "type": "shape",
+        "name": "Hook 4",
+        "shape": "path",
+        "x": 871.02,
+        "y": 113.4,
+        "w": 34.56,
+        "h": 48.6,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M17.28 48.6V19.44Q17.28 0 34.56 6.48",
+        "stroke": {
+         "c": "#5e5a57",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-arrivals-f",
+        "type": "shape",
+        "name": "Hanger 4",
+        "shape": "path",
+        "x": 810.28,
+        "y": 162,
+        "w": 156.04,
+        "h": 43.2,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 43.2L78.0192 0L156.0384 43.2Z",
+        "stroke": {
+         "c": "#5e5a57",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-arrivals-g",
+        "type": "shape",
+        "name": "Garment 4",
+        "shape": "path",
+        "x": 795.42,
+        "y": 194.4,
+        "w": 185.76,
+        "h": 410.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "linear",
+         "angle": 180,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#f5d68d"
+          },
+          {
+           "o": 1,
+           "c": "#d7b76e"
+          }
+         ]
+        },
+        "d": "M49.1 0H136.7Q144.9 0 144.9 8.2V32.8Q144.9 41 136.7 41H49.1Q40.9 41 40.9 32.8V8.2Q40.9 0 49.1 0ZM40.9 41L144.9 41L182 410.4L3.7 410.4Z",
+        "shadow": {
+         "c": "#0000001f",
+         "x": 0,
+         "y": 8.64,
+         "blur": 27
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 1050,
+        "easing": "back-out"
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 3700,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-arrivals-i",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 653.4,
+      "w": 928.8,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Autumn drop"
+       }
+      ],
+      "font": "lato",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-arrivals-j",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 702,
+      "w": 650.16,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New arrivals are in"
+       }
+      ],
+      "font": "bodoni-moda",
+      "size": 86.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 1700
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-arrivals-l",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 759,
+      "y": 810,
+      "w": 245.4,
+      "h": 75.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "radius": 37.938,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2600
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-arrivals-k",
+      "type": "text",
+      "name": "Button text",
+      "x": 786.7,
+      "y": 826.04,
+      "w": 190,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop new"
+       }
+      ],
+      "font": "lato",
+      "size": 29.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2600
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5c-rail-arrivals",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "square 1:1",
+    "topic:fashion",
+    "fashion",
+    "clothing",
+    "style",
+    "outfit",
+    "apparel",
+    "new arrivals",
+    "boutique",
+    "clothes rail",
+    "new collection",
+    "cream",
+    "orange",
+    "warm",
+    "elegant serif",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,60 @@
+/* WP20: 6-group mega menu, animated badge, Play preview. Flat white, mobile first. */
+
+/* ---------- mega menu: 6 template groups ---------- */
+.mm__panel { max-height: calc(100vh - 90px); overflow-y: auto; overscroll-behavior: contain; }
+.mm__cols { gap: 8px 20px; }
+.mm__col a { padding: 5px 8px; font-size: .88rem; }
+.mm__ct { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: .8rem; text-transform: none; letter-spacing: 0; }
+.mm__more { margin-top: 2px; }
+.mm__more > summary { display: inline-flex; align-items: center; gap: 4px; padding: 6px 8px; border-radius: 9px; font-size: .84rem; font-weight: 600; color: var(--accent); list-style: none; cursor: pointer; }
+.mm__more > summary::-webkit-details-marker { display: none; }
+.mm__more > summary:hover { background: var(--accent-soft); }
+.mm__more > summary svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s var(--ease); }
+.mm__more[open] > summary svg { transform: rotate(180deg); }
+.mm__more ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 1px; }
+.mm__col a.mm__hl { color: var(--accent); font-weight: 600; }
+.mm__col a.mm__hl .mm__ic { background: linear-gradient(135deg, #8b5cf6, #0a57d6); }
+.mm__col a.mm__hl .mm__ic svg { width: 12px; height: 12px; fill: #fff; }
+@media (max-width: 1280px) {
+  .mm__cols { gap: 6px 12px; }
+  .mm__col a { gap: 7px; font-size: .84rem; }
+  .mm__ic { width: 20px; height: 20px; }
+}
+
+/* slim header (template preview pages) */
+.mnav--slim { display: flex; align-items: center; gap: 2px; }
+.mnav--slim .mm__t { text-decoration: none; }
+.menu-slim { list-style: none; margin: 12px 0 0; padding: 0; display: grid; }
+.menu-slim a { display: block; padding: 12px 4px; border-bottom: 1px solid var(--border); color: var(--text); text-decoration: none; font-weight: 600; }
+
+/* ---------- "Animated" badge on template cards ---------- */
+.tcard__anim { position: absolute; left: 8px; top: 8px; display: inline-flex; align-items: center; gap: 4px; padding: 3px 8px 3px 6px; border-radius: 999px; background: rgba(17, 24, 39, .78); color: #fff; font-size: .72rem; font-weight: 600; line-height: 1.2; letter-spacing: .01em; pointer-events: none; backdrop-filter: blur(4px); }
+.tcard__anim svg { width: 10px; height: 10px; fill: currentColor; }
+@media (max-width: 600px) {
+  /* narrow cards: icon-only badge (text stays for screen readers) so it never collides with the pages badge */
+  .tcard__anim { font-size: 0; gap: 0; padding: 6px; }
+}
+.strip a { position: relative; }
+.strip a > .tcard__anim { font-style: normal; }
+.chips a.chip--anim { display: inline-flex; align-items: center; gap: 5px; }
+.chips a.chip--anim svg { width: 11px; height: 11px; fill: currentColor; }
+
+/* ---------- Play preview (template page + preview modal) ---------- */
+.tpv__play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px 12px 16px; border: 0; border-radius: 999px; background: rgba(17, 24, 39, .82); color: #fff; font: inherit; font-weight: 600; font-size: .95rem; cursor: pointer; box-shadow: 0 10px 30px -10px rgba(0, 0, 0, .5); transition: background .15s, transform .15s; z-index: 2; }
+.tpv__play:hover { background: var(--accent); transform: translate(-50%, -50%) scale(1.04); }
+.tpv__play:focus-visible { outline: 3px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 6px var(--accent); }
+.tpv__play svg { width: 18px; height: 18px; fill: currentColor; }
+.tpv__view { position: relative; }
+.tpv__player { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: transparent; opacity: 0; transition: opacity .25s; }
+.tpv__player.is-on { opacity: 1; }
+.tpv.is-playing .tpv__play { display: none; }
+.tpv__stop { position: absolute; right: 12px; bottom: 12px; z-index: 2; display: none; align-items: center; gap: 6px; padding: 7px 12px; border: 0; border-radius: 999px; background: rgba(17, 24, 39, .78); color: #fff; font: inherit; font-size: .82rem; font-weight: 600; cursor: pointer; }
+.tpv.is-playing .tpv__stop { display: inline-flex; }
+.tpv__stop svg { width: 12px; height: 12px; fill: currentColor; }
+.tpv__busy { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2; display: none; padding: 8px 14px; border-radius: 999px; background: rgba(17, 24, 39, .78); color: #fff; font-size: .85rem; }
+.tpv.is-loading .tpv__busy { display: block; }
+.tpv.is-loading .tpv__play { display: none; }
+.tpv__animnote { margin: 6px 0 0; font-size: .86rem; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) {
+  .tpv__player { transition: none; }
+}

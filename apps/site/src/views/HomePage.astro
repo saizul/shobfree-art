@@ -11,7 +11,7 @@ import ToolArt from '../components/ToolArt.astro';
 type ToolKind = 'bg' | 'anim' | 'text' | 'chart' | 'qr' | 'bulk' | 'share' | 'export' | 'table' | 'draw' | 'mockup' | 'photo';
 import { PRESETS, presetById, type TemplateMeta } from '@art/schema';
 import { fontsManifest, iconsIndex, photoCredits } from '../lib/data';
-import { allTemplates, galleryCategories, isBangla, listingFor, liveTopics, topicListing } from '../lib/gallery';
+import { ANIMATED, allTemplates, galleryCategories, isBangla, listingFor, liveTopics, topicListing } from '../lib/gallery';
 import { editorHref, type Lang } from '../lib/i18n';
 import { faqPage, webApplication } from '../lib/seo';
 
@@ -78,6 +78,9 @@ const rows = rowDefs.map((r) => {
   items.forEach((m) => seen.add(m.id));
   return { ...r, l, items };
 }).filter((r) => r.l && r.items.length > 4);
+// "Templates that move" row (WP20): animated templates, second row on the page; plain HTML (no extra JS).
+const animL = listingFor(ANIMATED);
+if (animL && animL.items.length > 4) rows.splice(1, 0, { id: ANIMATED, title: 'Templates that move', l: animL, items: animL.items.slice(0, 16) });
 const TONES = ['#0a57d6', '#08a89a', '#ff7a45', '#e64b8c', '#8b5cf6', '#65a30d', '#f59e0b', '#0ea5e9', '#d946ef', '#ef4444', '#14b8a6', '#6366f1'];
 const tileTopics = topics.slice().sort((a, b) => b.count - a.count).slice(0, 12);
 const tileThumb = (id: string) => topicListing(id)?.items.slice(0, 3) ?? [];
@@ -114,6 +117,7 @@ const start = editorHref(lang, { size: DEFAULT_SIZE });
   <Fragment slot="head">
     <script is:inline src="/site-js/rows.js" defer></script>
     <script is:inline src="/site-js/tpl.js" defer></script>
+    <script is:inline src="/site-js/hover.js" defer></script>
   </Fragment>
 
   <section class="xhero" aria-labelledby="xhero-h">
@@ -138,7 +142,7 @@ const start = editorHref(lang, { size: DEFAULT_SIZE });
         <form class="xsearch" action="/templates/search/" method="get" role="search">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="M20 20l-4.2-4.2" /></svg>
           <label class="sr" for="home-q">Search templates</label>
-          <input id="home-q" name="q" type="search" placeholder={`Search ${fmt(tplCount)} free templates`} autocomplete="off" enterkeyhint="search" />
+          <input id="home-q" name="q" type="search" placeholder="Search thousands of free templates" autocomplete="off" enterkeyhint="search" />
           <button type="submit">Search</button>
         </form>
         <div class="hhero__cta xhero__cta">
@@ -203,7 +207,7 @@ const start = editorHref(lang, { size: DEFAULT_SIZE });
         <div>
           <p class="xkicker">Templates</p>
           <h2 id="rows-h">Templates for absolutely anything</h2>
-          <p>{fmt(tplCount)} original designs across {formatCount} formats. Tap one to preview it, then make it yours.</p>
+          <p>Thousands of original designs across {formatCount} formats. Tap one to preview it, then make it yours.</p>
         </div>
         <a class="btn btn-ghost" href="/templates/">Browse all templates →</a>
       </div>
@@ -217,7 +221,6 @@ const start = editorHref(lang, { size: DEFAULT_SIZE });
             <a href={`/templates/topic/${x.id}/`}>
               <span class="xthemes__pics" aria-hidden="true">{tileThumb(x.id).map((m) => <img src={m.thumb} alt="" width="60" height="60" loading="lazy" decoding="async" />)}</span>
               <span class="xthemes__t">{x.name}</span>
-              <span class="xthemes__n">{x.count} templates</span>
             </a>
           </li>
         ))}
@@ -250,20 +253,6 @@ const start = editorHref(lang, { size: DEFAULT_SIZE });
     </div>
   </section>
 
-  <section class="xsec xsec--stats" aria-labelledby="stats-h">
-    <div class="wrap">
-      <h2 id="stats-h" class="xstats__h">The numbers, honestly</h2>
-      <p class="xstats__sub">Counted from the site’s own files when this page was built — no made-up figures, no fake reviews.</p>
-      <ul class="xstats">
-        <li style="--c:#0a57d6"><strong>{fmt(tplCount)}</strong><span>original templates</span></li>
-        <li style="--c:#08a89a"><strong>{formatCount}</strong><span>design formats</span></li>
-        <li style="--c:#ff7a45"><strong>{topics.length}</strong><span>themes</span></li>
-        <li style="--c:#8b5cf6"><strong>{fmt(fontCount)}</strong><span>fonts ({bnFonts} Bangla)</span></li>
-        <li style="--c:#e64b8c"><strong>{fmt(iconCount)}</strong><span>icons</span></li>
-        {photoCount > 0 ? <li style="--c:#65a30d"><strong>{fmt(photoCount)}</strong><span>CC0 photos</span></li> : <li style="--c:#65a30d"><strong>0</strong><span>sign-ups needed</span></li>}
-      </ul>
-    </div>
-  </section>
 
   <Faq lang={lang} items={faq} />
 

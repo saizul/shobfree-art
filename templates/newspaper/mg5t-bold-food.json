@@ -1,0 +1,586 @@
+{
+ "id": "mg5t-bold-food",
+ "title": {
+  "en": "Food Magazine Cover with Photo"
+ },
+ "category": "newspaper",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "magazine cover",
+  "magazine",
+  "cover",
+  "editorial",
+  "publication",
+  "topic:food",
+  "food magazine",
+  "cooking magazine",
+  "recipes",
+  "kitchen",
+  "seasonal",
+  "a4",
+  "printable",
+  "pdf",
+  "print",
+  "template",
+  "editable",
+  "terracotta",
+  "brown",
+  "earthy",
+  "editorial serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "abril-fatface",
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "mg5t-bold-food",
+  "name": "Food Magazine Cover with Photo",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "mg5t-bold-food-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#3d2314"
+    },
+    "objects": [
+     {
+      "id": "mg5t-bold-food-0",
+      "type": "image",
+      "name": "Cover photo",
+      "asset": "food-09",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 3508,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 423,
+       "y": 0,
+       "w": 754,
+       "h": 1067
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "mg5t-bold-food-1",
+      "type": "shape",
+      "name": "Top scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 841.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#000000c4"
+        },
+        {
+         "o": 0.6,
+         "c": "#00000080"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      }
+     },
+     {
+      "id": "mg5t-bold-food-2",
+      "type": "shape",
+      "name": "Bottom scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 1824.16,
+      "w": 2480,
+      "h": 1683.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.45,
+         "c": "#0000008c"
+        },
+        {
+         "o": 1,
+         "c": "#000000d1"
+        }
+       ]
+      }
+     },
+     {
+      "id": "mg5t-bold-food-3",
+      "type": "shape",
+      "name": "Side scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1364,
+      "h": 3508,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#000000b0"
+        },
+        {
+         "o": 0.7,
+         "c": "#00000060"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      }
+     },
+     {
+      "id": "mg5t-bold-food-4",
+      "type": "text",
+      "name": "Masthead",
+      "x": 148.8,
+      "y": 104.16,
+      "w": 2182.4,
+      "h": 372,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Simmer"
+       }
+      ],
+      "font": "abril-fatface",
+      "size": 372,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg5t-bold-food-5",
+      "type": "text",
+      "name": "Issue line",
+      "x": 148.8,
+      "y": 486.08,
+      "w": 2182.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Issue 41  ·  Autumn 2027"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg5t-bold-food-6",
+      "type": "text",
+      "name": "Cover line number",
+      "x": 148.8,
+      "y": 674.56,
+      "w": 892.8,
+      "h": 119.81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "30"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 114.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg5t-bold-food-7",
+      "type": "text",
+      "name": "Cover line",
+      "x": 148.8,
+      "y": 801.81,
+      "w": 892.8,
+      "h": 78.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Recipes for autumn evenings"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 52.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg5t-bold-food-8",
+      "type": "text",
+      "name": "Cover line number",
+      "x": 148.8,
+      "y": 954.36,
+      "w": 892.8,
+      "h": 119.81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 114.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg5t-bold-food-9",
+      "type": "text",
+      "name": "Cover line",
+      "x": 148.8,
+      "y": 1081.61,
+      "w": 892.8,
+      "h": 78.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Soups from one pot"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 52.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg5t-bold-food-a",
+      "type": "text",
+      "name": "Cover line number",
+      "x": 148.8,
+      "y": 1234.16,
+      "w": 892.8,
+      "h": 119.81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 114.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg5t-bold-food-b",
+      "type": "text",
+      "name": "Cover line",
+      "x": 148.8,
+      "y": 1361.41,
+      "w": 892.8,
+      "h": 78.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Perfect loaf, step by step"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 52.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg5t-bold-food-c",
+      "type": "text",
+      "name": "Kicker",
+      "x": 148.8,
+      "y": 2768.93,
+      "w": 1785.6,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cosy kitchen"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 39.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg5t-bold-food-d",
+      "type": "text",
+      "name": "Cover headline",
+      "x": 148.8,
+      "y": 2843.36,
+      "w": 1785.6,
+      "h": 416.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Slow food for chilly nights"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 198.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg5t-bold-food-e",
+      "type": "text",
+      "name": "Cover subline",
+      "x": 148.8,
+      "y": 3284.8,
+      "w": 1785.6,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "One-pot stews, warm breads and the easiest apple cake you will ever bake."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 49.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "mg5t-bold-food-f",
+      "type": "shape",
+      "name": "Code box",
+      "shape": "rect",
+      "x": 2008.8,
+      "y": 3160.8,
+      "w": 322.4,
+      "h": 198.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 9.920000000000002
+     },
+     {
+      "id": "mg5t-bold-food-g",
+      "type": "shape",
+      "name": "Code stripes",
+      "shape": "path",
+      "x": 2008.8,
+      "y": 3160.8,
+      "w": 322.4,
+      "h": 198.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "d": "M25.79 23.81H37.4V154.75H25.79ZM46.43 23.81H54.16V154.75H46.43ZM58.68 23.81H66.41V154.75H58.68ZM70.93 23.81H78.67V154.75H70.93ZM83.18 23.81H90.92V154.75H83.18ZM95.43 23.81H107.04V154.75H95.43ZM111.55 23.81H119.29V154.75H111.55ZM123.8 23.81H127.67V154.75H123.8ZM132.18 23.81H143.79V154.75H132.18ZM148.3 23.81H152.17V154.75H148.3ZM156.69 23.81H168.29V154.75H156.69ZM172.81 23.81H180.54V154.75H172.81ZM185.06 23.81H188.93V154.75H185.06ZM197.95 23.81H209.56V154.75H197.95ZM218.59 23.81H230.19V154.75H218.59ZM234.71 23.81H242.44V154.75H234.71ZM246.96 23.81H254.7V154.75H246.96ZM259.21 23.81H266.95V154.75H259.21ZM275.97 23.81H283.71V154.75H275.97ZM292.74 23.81H300.48V154.75H292.74Z"
+     },
+     {
+      "id": "mg5t-bold-food-h",
+      "type": "text",
+      "name": "Price",
+      "x": 2008.8,
+      "y": 3086.4,
+      "w": 322.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$6.50"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "food-09": {
+    "id": "food-09",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/food-09.webp",
+    "name": "food-09"
+   }
+  },
+  "meta": {
+   "templateId": "mg5t-bold-food",
+   "locale": "en",
+   "tags": [
+    "magazine cover",
+    "magazine",
+    "cover",
+    "editorial",
+    "publication",
+    "topic:food",
+    "food magazine",
+    "cooking magazine",
+    "recipes",
+    "kitchen",
+    "seasonal",
+    "a4",
+    "printable",
+    "pdf",
+    "print",
+    "template",
+    "editable",
+    "terracotta",
+    "brown",
+    "earthy",
+    "editorial serif",
+    "english"
+   ]
+  }
+ }
+}

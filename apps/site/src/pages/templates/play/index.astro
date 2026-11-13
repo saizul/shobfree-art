@@ -1,0 +1,26 @@
+---
+/**
+ * Animation player page (WP20): loaded in an iframe by /site-js/tpl.js only after "Play preview" is pressed.
+ * noindex, not in any sitemap, never linked. Its bundled script (engine + renderer) is the on-demand preview chunk.
+ */
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Animation preview | ShobFree Art</title>
+    <meta name="description" content="Plays the animation of a ShobFree Art template inside its preview." />
+    <meta name="robots" content="noindex,nofollow" />
+    <style>
+      html, body { margin: 0; height: 100%; background: transparent; overflow: hidden; }
+      canvas { display: block; width: 100%; height: 100%; border-radius: 8px; }
+    </style>
+  </head>
+  <body>
+    <canvas aria-label="Animation preview"></canvas>
+    <script>
+      import '../../../scripts/player';
+    </script>
+  </body>
+</html>

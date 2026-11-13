@@ -2,7 +2,7 @@
  * Harness page (Vite, port 4335), driven by Playwright from src/run-*.ts:
  *  __gen()            build every catalog entry with real font measurement (engine layoutText)
  *  __render(file)     thumbnails through the real engine (engine.renderPage)
- *  __qa(file, allow)  browser-side checks (text fit/overlap/contrast/blank/Bangla/conjuncts)
+ *  __qa(file, allow)  browser-side checks (text fit/overlap/contrast/blank/Bangla/conjuncts; motion rules, web/motion-qa.ts)
  *  __sheet(items)     contact sheet PNG
  */
 import type { DesignDoc, FontsManifest, TemplateFile, TextObj } from '@art/schema';
@@ -15,6 +15,7 @@ import { PAIRS, facesOf } from '../src/fonts.ts';
 import { CATALOG } from '../src/catalog.ts';
 import { buildTemplate, type Built } from '../src/generate.ts';
 import { runChecks, type Issue } from '../src/qa-checks.ts';
+import { motionIssues } from './motion-qa.ts';
 
 declare global {
   interface Window {
@@ -174,7 +175,7 @@ window.__qa = async (f, allow) => {
   // engine-side autoH: after load, engine keeps h = layout height; compare with ours
   await engine.load(f.doc);
   const engineDoc = engine.toDoc();
-  return runChecks(f, {
+  const issues = runChecks(f, {
     manifest,
     renders,
     iconErrors,
@@ -184,6 +185,8 @@ window.__qa = async (f, allow) => {
     wordW: (o: TextObj, w: string) => measurer.width(w, { font: o.font, size: o.size, weight: o.weight, italic: !!o.italic, underline: false, strike: false, letterSp: o.letterSp }),
     conjunct: (font: string) => conjunctOk(font),
   });
+  // WP20: animated templates follow the 50 % rule and use known preset/easing/transition ids
+  return [...issues, ...motionIssues(f)];
 };
 
 /** Canvas conjunct sanity check: ক্ষ must shape narrower than ক + ষ drawn separately, and no dotted circle. */

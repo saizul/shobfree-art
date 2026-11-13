@@ -1,0 +1,2434 @@
+{
+ "id": "pl5t-block-mono",
+ "title": {
+  "en": "Minimal Hourly Day Planner"
+ },
+ "category": "planner",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "planner",
+  "printable planner",
+  "organizer",
+  "tracker",
+  "planner page",
+  "topic:minimal",
+  "hourly planner",
+  "minimal planner",
+  "black and white",
+  "printer friendly",
+  "daily",
+  "schedule",
+  "a4",
+  "printable",
+  "pdf",
+  "print",
+  "template",
+  "editable",
+  "monochrome",
+  "minimal",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pl5t-block-mono",
+  "name": "Minimal Hourly Day Planner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "pl5t-block-mono-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "pl5t-block-mono-0",
+      "type": "shape",
+      "name": "Title tab",
+      "shape": "rect",
+      "x": 148.8,
+      "y": 148.8,
+      "w": 54.56,
+      "h": 223.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "radius": 27.280000000000005
+     },
+     {
+      "id": "pl5t-block-mono-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 248,
+      "y": 148.8,
+      "w": 1240,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hour by hour"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 37.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-2",
+      "type": "text",
+      "name": "Title",
+      "x": 248,
+      "y": 212.04,
+      "w": 1388.8,
+      "h": 150.99,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Day plan"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 143.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-3",
+      "type": "text",
+      "name": "Field label",
+      "x": 1537.6,
+      "y": 163.68,
+      "w": 248,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Date"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-4",
+      "type": "shape",
+      "name": "Field line",
+      "shape": "rect",
+      "x": 1785.6,
+      "y": 214.49,
+      "w": 545.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a0a0a0"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-5",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 462.23,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5 am"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-6",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 451.31,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-7",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 525.61,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-8",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 611.31,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6 am"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-9",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 600.39,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-a",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 674.69,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-b",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 760.39,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7 am"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-c",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 749.47,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-d",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 823.77,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-e",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 909.47,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8 am"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-f",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 898.55,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-g",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 972.84,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-h",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 1058.54,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9 am"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-i",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 1047.62,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-j",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 1121.92,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-k",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 1207.62,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10 am"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-l",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 1196.7,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-m",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 1271,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-n",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 1356.7,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11 am"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-o",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 1345.78,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-p",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 1420.08,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-q",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 1505.78,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12 pm"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-r",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 1494.86,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-s",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 1569.16,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-t",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 1654.86,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 pm"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-u",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 1643.94,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-v",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 1718.24,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-w",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 1803.94,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2 pm"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-x",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 1793.02,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-y",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 1867.31,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-z",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 1953.01,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3 pm"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-10",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 1942.09,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-11",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 2016.39,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-12",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 2102.09,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4 pm"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-13",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 2091.17,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-14",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 2165.47,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-15",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 2251.17,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5 pm"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-16",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 2240.25,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-17",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 2314.55,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-18",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 2400.25,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6 pm"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-19",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 2389.33,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-1a",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 2463.63,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-1b",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 2549.33,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "7 pm"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-1c",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 2538.41,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-1d",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 2612.71,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-1e",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 2698.41,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8 pm"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-1f",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 2687.49,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-1g",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 2761.79,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-1h",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 2847.48,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9 pm"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-1i",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 2836.56,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-1j",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 2910.86,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-1k",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 2996.56,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10 pm"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-1l",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 2985.64,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-1m",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 3059.94,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-1n",
+      "type": "text",
+      "name": "Hour",
+      "x": 148.8,
+      "y": 3145.64,
+      "w": 198.4,
+      "h": 52.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11 pm"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-1o",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 3134.72,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-1p",
+      "type": "shape",
+      "name": "Half-hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 3209.02,
+      "w": 1165.6,
+      "h": 2.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#e2e2e2",
+       "w": 2,
+       "dash": [
+        14.879999999999999,
+        14.879999999999999
+       ]
+      }
+     },
+     {
+      "id": "pl5t-block-mono-1q",
+      "type": "shape",
+      "name": "Hour line",
+      "shape": "rect",
+      "x": 372,
+      "y": 3283.8,
+      "w": 1165.6,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-1r",
+      "type": "shape",
+      "name": "Section box",
+      "shape": "rect",
+      "x": 1612,
+      "y": 452.31,
+      "w": 719.2,
+      "h": 644.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f4f4f5"
+      },
+      "radius": 39.68000000000001
+     },
+     {
+      "id": "pl5t-block-mono-1s",
+      "type": "text",
+      "name": "Section label",
+      "x": 1661.6,
+      "y": 496.95,
+      "w": 620,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Top 3 priorities"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 37.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-1t",
+      "type": "text",
+      "name": "Priority number",
+      "x": 1661.6,
+      "y": 571.35,
+      "w": 74.4,
+      "h": 67.73,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 64.5,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-1u",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1750.88,
+      "y": 634.83,
+      "w": 530.72,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b0b0b1"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-1v",
+      "type": "text",
+      "name": "Priority number",
+      "x": 1661.6,
+      "y": 720.15,
+      "w": 74.4,
+      "h": 67.73,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 64.5,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-1w",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1750.88,
+      "y": 783.63,
+      "w": 530.72,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b0b0b1"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-1x",
+      "type": "text",
+      "name": "Priority number",
+      "x": 1661.6,
+      "y": 868.95,
+      "w": 74.4,
+      "h": 67.73,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 64.5,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-1y",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1750.88,
+      "y": 932.43,
+      "w": 530.72,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b0b0b1"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-1z",
+      "type": "shape",
+      "name": "Section box",
+      "shape": "rect",
+      "x": 1612,
+      "y": 1156.63,
+      "w": 719.2,
+      "h": 893.83,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 39.68000000000001,
+      "stroke": {
+       "c": "#c4c4c4",
+       "w": 2.4800000000000004
+      }
+     },
+     {
+      "id": "pl5t-block-mono-20",
+      "type": "text",
+      "name": "Section label",
+      "x": 1661.6,
+      "y": 1201.27,
+      "w": 620,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "To do"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 37.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-21",
+      "type": "shape",
+      "name": "Checkbox",
+      "shape": "rect",
+      "x": 1661.6,
+      "y": 1295.51,
+      "w": 44.64,
+      "h": 44.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 8.928,
+      "stroke": {
+       "c": "#111111",
+       "w": 4.0176
+      }
+     },
+     {
+      "id": "pl5t-block-mono-22",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1731.04,
+      "y": 1339.15,
+      "w": 550.56,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cbcbcb"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-23",
+      "type": "shape",
+      "name": "Checkbox",
+      "shape": "rect",
+      "x": 1661.6,
+      "y": 1384.79,
+      "w": 44.64,
+      "h": 44.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 8.928,
+      "stroke": {
+       "c": "#111111",
+       "w": 4.0176
+      }
+     },
+     {
+      "id": "pl5t-block-mono-24",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1731.04,
+      "y": 1428.43,
+      "w": 550.56,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cbcbcb"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-25",
+      "type": "shape",
+      "name": "Checkbox",
+      "shape": "rect",
+      "x": 1661.6,
+      "y": 1474.07,
+      "w": 44.64,
+      "h": 44.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 8.928,
+      "stroke": {
+       "c": "#111111",
+       "w": 4.0176
+      }
+     },
+     {
+      "id": "pl5t-block-mono-26",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1731.04,
+      "y": 1517.71,
+      "w": 550.56,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cbcbcb"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-27",
+      "type": "shape",
+      "name": "Checkbox",
+      "shape": "rect",
+      "x": 1661.6,
+      "y": 1563.35,
+      "w": 44.64,
+      "h": 44.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 8.928,
+      "stroke": {
+       "c": "#111111",
+       "w": 4.0176
+      }
+     },
+     {
+      "id": "pl5t-block-mono-28",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1731.04,
+      "y": 1606.99,
+      "w": 550.56,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cbcbcb"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-29",
+      "type": "shape",
+      "name": "Checkbox",
+      "shape": "rect",
+      "x": 1661.6,
+      "y": 1652.63,
+      "w": 44.64,
+      "h": 44.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 8.928,
+      "stroke": {
+       "c": "#111111",
+       "w": 4.0176
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2a",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1731.04,
+      "y": 1696.27,
+      "w": 550.56,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cbcbcb"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2b",
+      "type": "shape",
+      "name": "Checkbox",
+      "shape": "rect",
+      "x": 1661.6,
+      "y": 1741.91,
+      "w": 44.64,
+      "h": 44.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 8.928,
+      "stroke": {
+       "c": "#111111",
+       "w": 4.0176
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2c",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1731.04,
+      "y": 1785.55,
+      "w": 550.56,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cbcbcb"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2d",
+      "type": "shape",
+      "name": "Checkbox",
+      "shape": "rect",
+      "x": 1661.6,
+      "y": 1831.19,
+      "w": 44.64,
+      "h": 44.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 8.928,
+      "stroke": {
+       "c": "#111111",
+       "w": 4.0176
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2e",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1731.04,
+      "y": 1874.83,
+      "w": 550.56,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cbcbcb"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2f",
+      "type": "shape",
+      "name": "Checkbox",
+      "shape": "rect",
+      "x": 1661.6,
+      "y": 1920.47,
+      "w": 44.64,
+      "h": 44.64,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 8.928,
+      "stroke": {
+       "c": "#111111",
+       "w": 4.0176
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2g",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1731.04,
+      "y": 1964.11,
+      "w": 550.56,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cbcbcb"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2h",
+      "type": "shape",
+      "name": "Section box",
+      "shape": "rect",
+      "x": 1612,
+      "y": 2109.98,
+      "w": 719.2,
+      "h": 297.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f2f2f3"
+      },
+      "radius": 39.68000000000001
+     },
+     {
+      "id": "pl5t-block-mono-2i",
+      "type": "text",
+      "name": "Section label",
+      "x": 1661.6,
+      "y": 2154.62,
+      "w": 620,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Water"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 37.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-2j",
+      "type": "shape",
+      "name": "Water drop",
+      "shape": "path",
+      "x": 1677.1,
+      "y": 2233.98,
+      "w": 46.5,
+      "h": 65.87,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M23.25 0C23.25 0 46.5 32.94 46.5 43.48A23.25 23.25 0 1 1 0 43.48C0 32.94 23.25 0 23.25 0Z",
+      "stroke": {
+       "c": "#111111",
+       "w": 2.976
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2k",
+      "type": "shape",
+      "name": "Water drop",
+      "shape": "path",
+      "x": 1754.6,
+      "y": 2233.98,
+      "w": 46.5,
+      "h": 65.87,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M23.25 0C23.25 0 46.5 32.94 46.5 43.48A23.25 23.25 0 1 1 0 43.48C0 32.94 23.25 0 23.25 0Z",
+      "stroke": {
+       "c": "#111111",
+       "w": 2.976
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2l",
+      "type": "shape",
+      "name": "Water drop",
+      "shape": "path",
+      "x": 1832.1,
+      "y": 2233.98,
+      "w": 46.5,
+      "h": 65.87,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M23.25 0C23.25 0 46.5 32.94 46.5 43.48A23.25 23.25 0 1 1 0 43.48C0 32.94 23.25 0 23.25 0Z",
+      "stroke": {
+       "c": "#111111",
+       "w": 2.976
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2m",
+      "type": "shape",
+      "name": "Water drop",
+      "shape": "path",
+      "x": 1909.6,
+      "y": 2233.98,
+      "w": 46.5,
+      "h": 65.87,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M23.25 0C23.25 0 46.5 32.94 46.5 43.48A23.25 23.25 0 1 1 0 43.48C0 32.94 23.25 0 23.25 0Z",
+      "stroke": {
+       "c": "#111111",
+       "w": 2.976
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2n",
+      "type": "shape",
+      "name": "Water drop",
+      "shape": "path",
+      "x": 1987.1,
+      "y": 2233.98,
+      "w": 46.5,
+      "h": 65.87,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M23.25 0C23.25 0 46.5 32.94 46.5 43.48A23.25 23.25 0 1 1 0 43.48C0 32.94 23.25 0 23.25 0Z",
+      "stroke": {
+       "c": "#111111",
+       "w": 2.976
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2o",
+      "type": "shape",
+      "name": "Water drop",
+      "shape": "path",
+      "x": 2064.6,
+      "y": 2233.98,
+      "w": 46.5,
+      "h": 65.87,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M23.25 0C23.25 0 46.5 32.94 46.5 43.48A23.25 23.25 0 1 1 0 43.48C0 32.94 23.25 0 23.25 0Z",
+      "stroke": {
+       "c": "#111111",
+       "w": 2.976
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2p",
+      "type": "shape",
+      "name": "Water drop",
+      "shape": "path",
+      "x": 2142.1,
+      "y": 2233.98,
+      "w": 46.5,
+      "h": 65.87,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M23.25 0C23.25 0 46.5 32.94 46.5 43.48A23.25 23.25 0 1 1 0 43.48C0 32.94 23.25 0 23.25 0Z",
+      "stroke": {
+       "c": "#111111",
+       "w": 2.976
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2q",
+      "type": "shape",
+      "name": "Water drop",
+      "shape": "path",
+      "x": 2219.6,
+      "y": 2233.98,
+      "w": 46.5,
+      "h": 65.87,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M23.25 0C23.25 0 46.5 32.94 46.5 43.48A23.25 23.25 0 1 1 0 43.48C0 32.94 23.25 0 23.25 0Z",
+      "stroke": {
+       "c": "#111111",
+       "w": 2.976
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2r",
+      "type": "shape",
+      "name": "Section box",
+      "shape": "rect",
+      "x": 1612,
+      "y": 2467.1,
+      "w": 719.2,
+      "h": 817.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f4f4f5"
+      },
+      "radius": 39.68000000000001
+     },
+     {
+      "id": "pl5t-block-mono-2s",
+      "type": "text",
+      "name": "Section label",
+      "x": 1661.6,
+      "y": 2511.74,
+      "w": 620,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Grateful for"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 37.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-2t",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1661.6,
+      "y": 2639.7,
+      "w": 620,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b0b0b1"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2u",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1661.6,
+      "y": 2728.98,
+      "w": 620,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b0b0b1"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2v",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1661.6,
+      "y": 2818.26,
+      "w": 620,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b0b0b1"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2w",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1661.6,
+      "y": 2907.54,
+      "w": 620,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b0b0b1"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2x",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1661.6,
+      "y": 2996.82,
+      "w": 620,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b0b0b1"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2y",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1661.6,
+      "y": 3086.1,
+      "w": 620,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b0b0b1"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-2z",
+      "type": "shape",
+      "name": "Write-on line",
+      "shape": "rect",
+      "x": 1661.6,
+      "y": 3175.38,
+      "w": 620,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b0b0b1"
+      }
+     },
+     {
+      "id": "pl5t-block-mono-30",
+      "type": "text",
+      "name": "Brand",
+      "x": 148.8,
+      "y": 3364.16,
+      "w": 1277.2,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Studio Fernhill"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pl5t-block-mono-31",
+      "type": "text",
+      "name": "Website",
+      "x": 1490.48,
+      "y": 3364.16,
+      "w": 840.72,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "fernhill.example"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "pl5t-block-mono",
+   "locale": "en",
+   "tags": [
+    "planner",
+    "printable planner",
+    "organizer",
+    "tracker",
+    "planner page",
+    "topic:minimal",
+    "hourly planner",
+    "minimal planner",
+    "black and white",
+    "printer friendly",
+    "daily",
+    "schedule",
+    "a4",
+    "printable",
+    "pdf",
+    "print",
+    "template",
+    "editable",
+    "monochrome",
+    "minimal",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

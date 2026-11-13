@@ -1,0 +1,497 @@
+{
+ "id": "ig5o-wire-bridge",
+ "title": {
+  "en": "Developing Story News Instagram Post"
+ },
+ "category": "instagram-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "instagram post",
+  "instagram",
+  "ig post",
+  "social media post",
+  "social post",
+  "square",
+  "square 1:1",
+  "news",
+  "media",
+  "journalism",
+  "update",
+  "headline",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated post",
+  "topic:news",
+  "news post",
+  "local news",
+  "breaking news",
+  "news update",
+  "press",
+  "developing story",
+  "traffic",
+  "city news",
+  "photo news",
+  "cream",
+  "orange",
+  "warm",
+  "editorial serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "merriweather",
+  "libre-franklin"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ig5o-wire-bridge",
+  "name": "Developing Story News Instagram Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ig5o-wire-bridge-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f7f3ec"
+    },
+    "objects": [
+     {
+      "id": "ig5o-wire-bridge-0",
+      "type": "shape",
+      "name": "Top strip",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 500,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ig5o-wire-bridge-2",
+      "type": "shape",
+      "name": "Label shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 13.5,
+      "w": 239.2,
+      "h": 64.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e1e"
+      },
+      "radius": 6.48,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 200
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ig5o-wire-bridge-1",
+      "type": "text",
+      "name": "Label",
+      "x": 88.4,
+      "y": 27.16,
+      "w": 192,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Developing"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 400,
+        "delayMs": 200
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ig5o-wire-bridge-3",
+      "type": "text",
+      "name": "Timestamp",
+      "x": 540,
+      "y": 23.76,
+      "w": 475.2,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Updated 9:42 AM"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f7f3ec"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "ig5o-wire-bridge-4",
+      "type": "image",
+      "name": "News photo",
+      "asset": "city-08",
+      "x": 64.8,
+      "y": 113.4,
+      "w": 950.4,
+      "h": 388.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 120,
+       "w": 1600,
+       "h": 655
+      },
+      "radius": 13,
+      "app": {
+       "kind": "frame",
+       "frame": "rounded"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "ig5o-wire-bridge-5",
+      "type": "text",
+      "name": "Photo credit",
+      "x": 86.4,
+      "y": 448.2,
+      "w": 907.2,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Photo: City press office"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 24,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "bgBox": {
+       "c": "#00000099",
+       "pad": 6.48,
+       "radius": 4.32
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "ig5o-wire-bridge-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 534.6,
+      "w": 950.4,
+      "h": 135.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Old Mill Bridge closes for urgent repairs"
+       }
+      ],
+      "font": "merriweather",
+      "size": 62.6,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "ig5o-wire-bridge-7",
+      "type": "text",
+      "name": "Dateline",
+      "x": 64.8,
+      "y": 691.42,
+      "w": 950.4,
+      "h": 90.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "RIVERTON — Crews found worn bearings during a routine check. Detours via Elm Road until Friday."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ig5o-wire-bridge-8",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 961.2,
+      "w": 950.4,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c191740"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 500,
+        "delayMs": 1700
+       }
+      }
+     },
+     {
+      "id": "ig5o-wire-bridge-9",
+      "type": "text",
+      "name": "Outlet",
+      "x": 64.8,
+      "y": 976.32,
+      "w": 570.24,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverton Daily"
+       }
+      ],
+      "font": "libre-franklin",
+      "size": 27,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1900
+       }
+      }
+     },
+     {
+      "id": "ig5o-wire-bridge-a",
+      "type": "text",
+      "name": "Web",
+      "x": 540,
+      "y": 976.32,
+      "w": 475.2,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "rivertondaily.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 2000
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {
+   "city-08": {
+    "id": "city-08",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 894,
+    "url": "/templates/assets/city-08.webp",
+    "name": "city-08"
+   }
+  },
+  "meta": {
+   "templateId": "ig5o-wire-bridge",
+   "locale": "en",
+   "tags": [
+    "instagram post",
+    "instagram",
+    "ig post",
+    "social media post",
+    "social post",
+    "square",
+    "square 1:1",
+    "news",
+    "media",
+    "journalism",
+    "update",
+    "headline",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated post",
+    "topic:news",
+    "news post",
+    "local news",
+    "breaking news",
+    "news update",
+    "press",
+    "developing story",
+    "traffic",
+    "city news",
+    "photo news",
+    "cream",
+    "orange",
+    "warm",
+    "editorial serif",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,971 @@
+{
+ "id": "ds5g-kpi-fund",
+ "title": {
+  "en": "Animated Charity Fundraiser Progress Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:nonprofit",
+  "topic:business",
+  "kpi dashboard",
+  "fundraising",
+  "charity",
+  "donation tracker",
+  "event screen",
+  "purple",
+  "gold",
+  "premium",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-kpi-fund",
+  "name": "Animated Charity Fundraiser Progress Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-kpi-fund-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1e1b4b"
+    },
+    "objects": [
+     {
+      "id": "ds5g-kpi-fund-0",
+      "type": "text",
+      "name": "Brand",
+      "x": 43.2,
+      "y": 43.2,
+      "w": 768,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wellspring Trust"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffbf"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-1",
+      "type": "text",
+      "name": "Dashboard title",
+      "x": 43.2,
+      "y": 86.4,
+      "w": 1152,
+      "h": 62.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fundraiser live"
+       }
+      ],
+      "font": "poppins",
+      "size": 58.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 292
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-2",
+      "type": "text",
+      "name": "Date",
+      "x": 1152,
+      "y": 108,
+      "w": 724.8,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gala night"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffbf"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 718
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-3",
+      "type": "shape",
+      "name": "Metric 1 card",
+      "shape": "rect",
+      "x": 43.2,
+      "y": 205.2,
+      "w": 426,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff0f"
+      },
+      "radius": 17.28,
+      "stroke": {
+       "c": "#ffffff1f",
+       "w": 2.16
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 434
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-4",
+      "type": "text",
+      "name": "Metric 1 label",
+      "x": 75.6,
+      "y": 237.6,
+      "w": 361.2,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Raised so far"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffbf"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 576
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-5",
+      "type": "text",
+      "name": "Metric 1 value",
+      "x": 75.6,
+      "y": 291.6,
+      "w": 361.2,
+      "h": 93.31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$48,200"
+       }
+      ],
+      "font": "poppins",
+      "size": 86.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1002
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-6",
+      "type": "shape",
+      "name": "Metric 2 card",
+      "shape": "rect",
+      "x": 512.4,
+      "y": 205.2,
+      "w": 426,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff0f"
+      },
+      "radius": 17.28,
+      "stroke": {
+       "c": "#ffffff1f",
+       "w": 2.16
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 860
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-7",
+      "type": "text",
+      "name": "Metric 2 label",
+      "x": 544.8,
+      "y": 237.6,
+      "w": 361.2,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Donors"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffbf"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1144
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-8",
+      "type": "text",
+      "name": "Metric 2 value",
+      "x": 544.8,
+      "y": 291.6,
+      "w": 361.2,
+      "h": 93.31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "512"
+       }
+      ],
+      "font": "poppins",
+      "size": 86.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1428
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-9",
+      "type": "shape",
+      "name": "Metric 3 card",
+      "shape": "rect",
+      "x": 981.6,
+      "y": 205.2,
+      "w": 426,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff0f"
+      },
+      "radius": 17.28,
+      "stroke": {
+       "c": "#ffffff1f",
+       "w": 2.16
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1286
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-a",
+      "type": "text",
+      "name": "Metric 3 label",
+      "x": 1014,
+      "y": 237.6,
+      "w": 361.2,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wells funded"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffbf"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1570
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-b",
+      "type": "text",
+      "name": "Metric 3 value",
+      "x": 1014,
+      "y": 291.6,
+      "w": 361.2,
+      "h": 93.31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "24"
+       }
+      ],
+      "font": "poppins",
+      "size": 86.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1854
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-c",
+      "type": "shape",
+      "name": "Metric 4 card",
+      "shape": "rect",
+      "x": 1450.8,
+      "y": 205.2,
+      "w": 426,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff0f"
+      },
+      "radius": 17.28,
+      "stroke": {
+       "c": "#ffffff1f",
+       "w": 2.16
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1712
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-d",
+      "type": "text",
+      "name": "Metric 4 label",
+      "x": 1483.2,
+      "y": 237.6,
+      "w": 361.2,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Of our goal"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffbf"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1996
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-e",
+      "type": "text",
+      "name": "Metric 4 value",
+      "x": 1483.2,
+      "y": 291.6,
+      "w": 361.2,
+      "h": 93.31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "80%"
+       }
+      ],
+      "font": "poppins",
+      "size": 86.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 2422
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-f",
+      "type": "shape",
+      "name": "Chart card",
+      "shape": "rect",
+      "x": 43.2,
+      "y": 464.4,
+      "w": 1190.4,
+      "h": 464.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff0f"
+      },
+      "radius": 17.28,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2138
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-g",
+      "type": "text",
+      "name": "Chart title",
+      "x": 75.6,
+      "y": 491.4,
+      "w": 1125.6,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Raised per hour (sample)"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffbf"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2280
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-h",
+      "type": "shape",
+      "name": "Bars",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M133.7 816H215.4Q224 816 224 824.6V877Q224 885.6 215.4 885.6H133.7Q125 885.6 125 877V824.6Q125 816 133.7 816ZM288.3 763.8H370Q378.6 763.8 378.6 772.4V877Q378.6 885.6 370 885.6H288.3Q279.7 885.6 279.7 877V772.4Q279.7 763.8 288.3 763.8ZM442.9 729H524.6Q533.3 729 533.3 737.6V877Q533.3 885.6 524.6 885.6H442.9Q434.3 885.6 434.3 877V737.6Q434.3 729 442.9 729ZM597.6 746.4H679.2Q687.9 746.4 687.9 755V877Q687.9 885.6 679.2 885.6H597.6Q588.9 885.6 588.9 877V755Q588.9 746.4 597.6 746.4ZM752.2 676.8H833.9Q842.5 676.8 842.5 685.4V877Q842.5 885.6 833.9 885.6H752.2Q743.5 885.6 743.5 877V685.4Q743.5 676.8 752.2 676.8ZM906.8 624.6H988.5Q997.1 624.6 997.1 633.2V877Q997.1 885.6 988.5 885.6H906.8Q898.2 885.6 898.2 877V633.2Q898.2 624.6 906.8 624.6ZM1061.4 572.4H1143.1Q1151.8 572.4 1151.8 581V877Q1151.8 885.6 1143.1 885.6H1061.4Q1052.8 885.6 1052.8 877V581Q1052.8 572.4 1061.4 572.4Z"
+     },
+     {
+      "id": "ds5g-kpi-fund-i",
+      "type": "shape",
+      "name": "News card",
+      "shape": "rect",
+      "x": 1276.8,
+      "y": 464.4,
+      "w": 600,
+      "h": 464.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff0f"
+      },
+      "radius": 17.28,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2564
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-j",
+      "type": "text",
+      "name": "News title",
+      "x": 1309.2,
+      "y": 491.4,
+      "w": 535.2,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Team news"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffbf"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2706
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-k",
+      "type": "shape",
+      "name": "News dot",
+      "shape": "ellipse",
+      "x": 1311.36,
+      "y": 559.44,
+      "w": 17.28,
+      "h": 17.28,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2990
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-l",
+      "type": "text",
+      "name": "News item",
+      "x": 1347,
+      "y": 550.8,
+      "w": 497.4,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Text GIVE to 555-0142 to donate"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2848
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-m",
+      "type": "shape",
+      "name": "News dot",
+      "shape": "ellipse",
+      "x": 1311.36,
+      "y": 631.8,
+      "w": 17.28,
+      "h": 17.28,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3274
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-n",
+      "type": "text",
+      "name": "News item",
+      "x": 1347,
+      "y": 623.16,
+      "w": 497.4,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Auction closes at 9:30 PM"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3132
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-o",
+      "type": "shape",
+      "name": "News dot",
+      "shape": "ellipse",
+      "x": 1311.36,
+      "y": 704.16,
+      "w": 17.28,
+      "h": 17.28,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3558
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-p",
+      "type": "text",
+      "name": "News item",
+      "x": 1347,
+      "y": 695.52,
+      "w": 497.4,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thank you to our volunteers"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3416
+       }
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-q",
+      "type": "shape",
+      "name": "Ticker band",
+      "shape": "rect",
+      "x": 0,
+      "y": 982.8,
+      "w": 1920,
+      "h": 97.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "ds5g-kpi-fund-r",
+      "type": "text",
+      "name": "Ticker",
+      "x": 43.2,
+      "y": 1008.72,
+      "w": 1833.6,
+      "h": 34.99,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sample data · Every gift brings clean water closer"
+       }
+      ],
+      "font": "poppins",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0f1722"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3700
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-kpi-fund",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:nonprofit",
+    "topic:business",
+    "kpi dashboard",
+    "fundraising",
+    "charity",
+    "donation tracker",
+    "event screen",
+    "purple",
+    "gold",
+    "premium",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

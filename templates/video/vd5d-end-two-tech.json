@@ -1,0 +1,672 @@
+{
+ "id": "vd5d-end-two-tech",
+ "title": {
+  "en": "Tech Review End Screen Template"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "video",
+  "youtube video",
+  "video template",
+  "landscape video",
+  "hd video",
+  "1080p",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "topic:technology",
+  "youtube outro",
+  "end screen",
+  "end card",
+  "outro",
+  "video ending",
+  "subscribe",
+  "watch next",
+  "review channel",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "navy",
+  "dark blue",
+  "techy",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vd5d-end-two-tech",
+  "name": "Tech Review End Screen Template",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vd5d-end-two-tech-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0f172a"
+      },
+      {
+       "o": 1,
+       "c": "#1e293b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vd5d-end-two-tech-0",
+      "type": "shape",
+      "name": "Wave",
+      "shape": "path",
+      "x": 0,
+      "y": 777.6,
+      "w": 1920,
+      "h": 302.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334155b3"
+      },
+      "d": "M0 40.6L40 45.6L80 49.3L120 51.4L160 51.8L200 50.4L240 47.3L280 42.8L320 37.1L360 30.7L400 23.9L440 17.3L480 11.3L520 6.2L560 2.5L600 0.4L640 0.1L680 1.5L720 4.5L760 9L800 14.7L840 21.1L880 27.9L920 34.5L960 40.6L1000 45.6L1040 49.3L1080 51.4L1120 51.8L1160 50.4L1200 47.3L1240 42.8L1280 37.1L1320 30.7L1360 23.9L1400 17.3L1440 11.3L1480 6.2L1520 2.5L1560 0.4L1600 0.1L1640 1.5L1680 4.5L1720 9L1760 14.7L1800 21.1L1840 27.9L1880 34.5L1920 40.6L1920 302.4L0 302.4Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-tech-1",
+      "type": "shape",
+      "name": "Sparkles",
+      "shape": "path",
+      "x": 1725.6,
+      "y": 38.88,
+      "w": 151.2,
+      "h": 151.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      },
+      "d": "M104.1 57.8Q109.7 69.6 121.5 75.2Q109.7 80.8 104.1 92.6Q98.5 80.8 86.7 75.2Q98.5 69.6 104.1 57.8ZM108.7 13.4Q114.5 25.7 126.7 31.5Q114.5 37.3 108.7 49.5Q102.9 37.3 90.6 31.5Q102.9 25.7 108.7 13.4ZM123.4 42.8Q126.9 50.3 134.4 53.8Q126.9 57.3 123.4 64.8Q119.9 57.3 112.4 53.8Q119.9 50.3 123.4 42.8ZM65.1 16.9Q69.8 27 79.9 31.8Q69.8 36.5 65.1 46.6Q60.3 36.5 50.2 31.8Q60.3 27 65.1 16.9Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 300
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-tech-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 1344,
+      "h": 43.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Keep watching"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 34.6,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-tech-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 118.85,
+      "w": 1344,
+      "h": 77.11,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "More honest reviews"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 75.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 250
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-tech-4",
+      "type": "shape",
+      "name": "Avatar ring",
+      "shape": "path",
+      "x": 91.92,
+      "y": 256.44,
+      "w": 368.16,
+      "h": 368.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "d": "M368.2 184.1L367.3 202.1L364.6 220L360.2 237.5L354.1 254.5L346.4 270.9L337.1 286.3L326.4 300.9L314.2 314.2L300.9 326.4L286.3 337.1L270.9 346.4L254.5 354.1L237.5 360.2L220 364.6L202.1 367.3L184.1 368.2L166 367.3L148.2 364.6L130.6 360.2L113.6 354.1L97.3 346.4L81.8 337.1L67.3 326.4L53.9 314.2L41.8 300.9L31 286.3L21.7 270.9L14 254.5L7.9 237.5L3.5 220L0.9 202.1L0 184.1L0.9 166L3.5 148.2L7.9 130.6L14 113.6L21.7 97.3L31 81.8L41.8 67.3L53.9 53.9L67.3 41.8L81.8 31L97.3 21.7L113.6 14L130.6 7.9L148.2 3.5L166 0.9L184.1 0L202.1 0.9L220 3.5L237.5 7.9L254.5 14L270.9 21.7L286.3 31L300.9 41.8L314.2 53.9L326.4 67.3L337.1 81.8L346.4 97.3L354.1 113.6L360.2 130.6L364.6 148.2L367.3 166ZM360.8 166.7L358.3 149.4L354 132.5L348.2 116.1L340.7 100.4L331.7 85.4L321.4 71.4L309.7 58.5L296.7 46.8L282.7 36.4L267.8 27.5L252 20L235.6 14.1L218.7 9.9L201.5 7.3L184.1 6.5L166.7 7.3L149.4 9.9L132.5 14.1L116.1 20L100.4 27.5L85.4 36.4L71.4 46.8L58.5 58.5L46.8 71.4L36.4 85.4L27.5 100.4L20 116.1L14.1 132.5L9.9 149.4L7.3 166.7L6.5 184.1L7.3 201.5L9.9 218.7L14.1 235.6L20 252L27.5 267.8L36.4 282.7L46.8 296.7L58.5 309.7L71.4 321.4L85.4 331.7L100.4 340.7L116.1 348.2L132.5 354L149.4 358.3L166.7 360.8L184.1 361.7L201.5 360.8L218.7 358.3L235.6 354L252 348.2L267.8 340.7L282.7 331.7L296.7 321.4L309.7 309.7L321.4 296.7L331.7 282.7L340.7 267.8L348.2 252L354 235.6L358.3 218.7L360.8 201.5L361.7 184.1Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 500
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 2600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-tech-5",
+      "type": "shape",
+      "name": "Avatar frame",
+      "shape": "rect",
+      "x": 107.04,
+      "y": 271.56,
+      "w": 337.92,
+      "h": 337.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "id": "diagonal",
+       "c1": "#7b818c",
+       "c2": "#424b5a",
+       "scale": 2.41
+      },
+      "mask": {
+       "frame": "circle"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "circle"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 550
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-tech-8",
+      "type": "shape",
+      "name": "Follow button",
+      "shape": "rect",
+      "x": 132.84,
+      "y": 652.68,
+      "w": 286.32,
+      "h": 66.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 33.009,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 900
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-tech-7",
+      "type": "text",
+      "name": "Follow text",
+      "x": 214.272,
+      "y": 668.124,
+      "w": 174,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Subscribe"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 900
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-tech-9",
+      "type": "icon",
+      "name": "Follow icon",
+      "icon": "lucide:bell",
+      "x": 163.73,
+      "y": 668.14,
+      "w": 35.1,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 900
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-tech-a",
+      "type": "shape",
+      "name": "Video 1 frame",
+      "shape": "rect",
+      "x": 530.4,
+      "y": 271.56,
+      "w": 640.8,
+      "h": 360.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "id": "diagonal",
+       "c1": "#7b818c",
+       "c2": "#424b5a",
+       "scale": 2.57
+      },
+      "radius": 15.12,
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 650
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-tech-c",
+      "type": "shape",
+      "name": "Video 1 play button",
+      "shape": "ellipse",
+      "x": 803.94,
+      "y": 404.93,
+      "w": 93.72,
+      "h": 93.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 650
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-tech-d",
+      "type": "shape",
+      "name": "Video 1 play icon",
+      "shape": "path",
+      "x": 830.18,
+      "y": 426.48,
+      "w": 50.61,
+      "h": 50.61,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "d": "M11.1 6.1L45.5 25.3L11.1 44.5Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 650
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-tech-e",
+      "type": "text",
+      "name": "Video 1 title",
+      "x": 530.4,
+      "y": 647.13,
+      "w": 640.8,
+      "h": 37.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Best budget earbuds"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 30.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 650
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-tech-f",
+      "type": "shape",
+      "name": "Video 2 frame",
+      "shape": "rect",
+      "x": 1214.4,
+      "y": 271.56,
+      "w": 640.8,
+      "h": 360.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "id": "diagonal",
+       "c1": "#7b818c",
+       "c2": "#424b5a",
+       "scale": 2.57
+      },
+      "radius": 15.12,
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 850
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-tech-h",
+      "type": "shape",
+      "name": "Video 2 play button",
+      "shape": "ellipse",
+      "x": 1487.94,
+      "y": 404.93,
+      "w": 93.72,
+      "h": 93.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 850
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-tech-i",
+      "type": "shape",
+      "name": "Video 2 play icon",
+      "shape": "path",
+      "x": 1514.18,
+      "y": 426.48,
+      "w": 50.61,
+      "h": 50.61,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "d": "M11.1 6.1L45.5 25.3L11.1 44.5Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 850
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-tech-j",
+      "type": "text",
+      "name": "Video 2 title",
+      "x": 1214.4,
+      "y": 647.13,
+      "w": 640.8,
+      "h": 37.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Laptop long-term test"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 30.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 850
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-tech-k",
+      "type": "text",
+      "name": "Brand",
+      "x": 64.8,
+      "y": 982.8,
+      "w": 1790.4,
+      "h": 32.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Byte Bench"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 25.9,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1300
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vd5d-end-two-tech",
+   "locale": "en",
+   "tags": [
+    "video",
+    "youtube video",
+    "video template",
+    "landscape video",
+    "hd video",
+    "1080p",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "topic:technology",
+    "youtube outro",
+    "end screen",
+    "end card",
+    "outro",
+    "video ending",
+    "subscribe",
+    "watch next",
+    "review channel",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "navy",
+    "dark blue",
+    "techy",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

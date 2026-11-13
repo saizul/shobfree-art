@@ -1,0 +1,735 @@
+{
+ "id": "ap5c-notif-bank",
+ "title": {
+  "en": "Banking App Alerts Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "portrait 4:5",
+  "instagram portrait",
+  "topic:technology",
+  "topic:finance",
+  "technology",
+  "tech",
+  "software",
+  "digital",
+  "fintech",
+  "banking app",
+  "alerts",
+  "money app",
+  "emerald green",
+  "gold",
+  "rich",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#064e3b",
+  "#fffbeb",
+  "#f5c451",
+  "#34d399",
+  "#bfe9d6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-notif-bank",
+  "name": "Banking App Alerts Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "ap5c-notif-bank-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 200,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#064e3b"
+      },
+      {
+       "o": 1,
+       "c": "#317148"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ap5c-notif-bank-0",
+      "type": "shape",
+      "name": "Glow",
+      "shape": "ellipse",
+      "x": 594,
+      "y": -202.5,
+      "w": 756,
+      "h": 756,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#34d39940"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 4000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-bank-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 928.8,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Coinly app"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-bank-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 129.6,
+      "w": 928.8,
+      "h": 187.27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Know where every dollar goes"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 91.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-bank-9",
+      "type": "group",
+      "name": "Notification 1",
+      "x": 75.6,
+      "y": 678.24,
+      "w": 928.8,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-notif-bank-3",
+        "type": "shape",
+        "name": "Card 1",
+        "shape": "rect",
+        "x": 75.6,
+        "y": 678.24,
+        "w": 928.8,
+        "h": 140.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#1f6956"
+        },
+        "radius": 32.400000000000006,
+        "shadow": {
+         "c": "#00000029",
+         "x": 0,
+         "y": 10.8,
+         "blur": 43.2
+        }
+       },
+       {
+        "id": "ap5c-notif-bank-4",
+        "type": "shape",
+        "name": "Card icon 1 disc",
+        "shape": "ellipse",
+        "x": 102.6,
+        "y": 705.24,
+        "w": 86.4,
+        "h": 86.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#f5c451"
+        }
+       },
+       {
+        "id": "ap5c-notif-bank-5",
+        "type": "icon",
+        "name": "Card icon 1",
+        "icon": "lucide:wallet",
+        "x": 121.61,
+        "y": 724.25,
+        "w": 48.38,
+        "h": 48.38,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#064e3b"
+        }
+       },
+       {
+        "id": "ap5c-notif-bank-6",
+        "type": "text",
+        "name": "Card title 1",
+        "x": 226.8,
+        "y": 704.16,
+        "w": 658.8,
+        "h": 46.95,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Salary received"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 31.3,
+        "weight": 700,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#fffbeb"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-bank-7",
+        "type": "text",
+        "name": "Card text 1",
+        "x": 226.8,
+        "y": 751.68,
+        "w": 745.2,
+        "h": 38.85,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "+ $3,240.00"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 25.9,
+        "weight": 400,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#bfe9d6"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-bank-8",
+        "type": "text",
+        "name": "Card time 1",
+        "x": 896.4,
+        "y": 706.32,
+        "w": 86.4,
+        "h": 37.2,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "now"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 24.8,
+        "weight": 400,
+        "align": "right",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#bfe9d6"
+        },
+        "autoH": true
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 650,
+        "delayMs": 1000,
+        "easing": "back-out"
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-bank-g",
+      "type": "group",
+      "name": "Notification 2",
+      "x": 91.8,
+      "y": 846.72,
+      "w": 896.4,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-notif-bank-a",
+        "type": "shape",
+        "name": "Card 2",
+        "shape": "rect",
+        "x": 91.8,
+        "y": 846.72,
+        "w": 896.4,
+        "h": 140.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#1f6956"
+        },
+        "radius": 32.400000000000006,
+        "shadow": {
+         "c": "#00000029",
+         "x": 0,
+         "y": 10.8,
+         "blur": 43.2
+        }
+       },
+       {
+        "id": "ap5c-notif-bank-b",
+        "type": "shape",
+        "name": "Card icon 2 disc",
+        "shape": "ellipse",
+        "x": 118.8,
+        "y": 873.72,
+        "w": 86.4,
+        "h": 86.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#34d399"
+        }
+       },
+       {
+        "id": "ap5c-notif-bank-c",
+        "type": "icon",
+        "name": "Card icon 2",
+        "icon": "lucide:piggy-bank",
+        "x": 137.81,
+        "y": 892.73,
+        "w": 48.38,
+        "h": 48.38,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#053d2f"
+        }
+       },
+       {
+        "id": "ap5c-notif-bank-d",
+        "type": "text",
+        "name": "Card title 2",
+        "x": 243,
+        "y": 872.64,
+        "w": 626.4,
+        "h": 46.95,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Saved to vacation fund"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 31.3,
+        "weight": 700,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#fffbeb"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-bank-e",
+        "type": "text",
+        "name": "Card text 2",
+        "x": 243,
+        "y": 920.16,
+        "w": 712.8,
+        "h": 38.85,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "$150 auto transfer"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 25.9,
+        "weight": 400,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#bfe9d6"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-bank-f",
+        "type": "text",
+        "name": "Card time 2",
+        "x": 880.2,
+        "y": 874.8,
+        "w": 86.4,
+        "h": 37.2,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "1h"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 24.8,
+        "weight": 400,
+        "align": "right",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#bfe9d6"
+        },
+        "autoH": true
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 650,
+        "delayMs": 1380,
+        "easing": "back-out"
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-bank-n",
+      "type": "group",
+      "name": "Notification 3",
+      "x": 108,
+      "y": 1015.2,
+      "w": 864,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-notif-bank-h",
+        "type": "shape",
+        "name": "Card 3",
+        "shape": "rect",
+        "x": 108,
+        "y": 1015.2,
+        "w": 864,
+        "h": 140.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#1f6956"
+        },
+        "radius": 32.400000000000006,
+        "shadow": {
+         "c": "#00000029",
+         "x": 0,
+         "y": 10.8,
+         "blur": 43.2
+        }
+       },
+       {
+        "id": "ap5c-notif-bank-i",
+        "type": "shape",
+        "name": "Card icon 3 disc",
+        "shape": "ellipse",
+        "x": 135,
+        "y": 1042.2,
+        "w": 86.4,
+        "h": 86.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#f5c451"
+        }
+       },
+       {
+        "id": "ap5c-notif-bank-j",
+        "type": "icon",
+        "name": "Card icon 3",
+        "icon": "lucide:receipt",
+        "x": 154.01,
+        "y": 1061.21,
+        "w": 48.38,
+        "h": 48.38,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#064e3b"
+        }
+       },
+       {
+        "id": "ap5c-notif-bank-k",
+        "type": "text",
+        "name": "Card title 3",
+        "x": 259.2,
+        "y": 1041.12,
+        "w": 594,
+        "h": 46.95,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Bill paid on time"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 31.3,
+        "weight": 700,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#fffbeb"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-bank-l",
+        "type": "text",
+        "name": "Card text 3",
+        "x": 259.2,
+        "y": 1088.64,
+        "w": 680.4,
+        "h": 38.85,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Electricity, $62.10"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 25.9,
+        "weight": 400,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#bfe9d6"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-bank-m",
+        "type": "text",
+        "name": "Card time 3",
+        "x": 864,
+        "y": 1043.28,
+        "w": 86.4,
+        "h": 37.2,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "3h"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 24.8,
+        "weight": 400,
+        "align": "right",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#bfe9d6"
+        },
+        "autoH": true
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 650,
+        "delayMs": 1760,
+        "easing": "back-out"
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-bank-o",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 1242,
+      "w": 928.8,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "coinly.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#bfe9d6"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2600
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5c-notif-bank",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "portrait 4:5",
+    "instagram portrait",
+    "topic:technology",
+    "topic:finance",
+    "technology",
+    "tech",
+    "software",
+    "digital",
+    "fintech",
+    "banking app",
+    "alerts",
+    "money app",
+    "emerald green",
+    "gold",
+    "rich",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

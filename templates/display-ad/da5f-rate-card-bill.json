@@ -1,0 +1,599 @@
+{
+ "id": "da5f-rate-card-bill",
+ "title": {
+  "en": "Cashback Card Billboard Banner"
+ },
+ "category": "display-ad",
+ "size": {
+  "w": 970,
+  "h": 250,
+  "presetId": "ad-billboard"
+ },
+ "tags": [
+  "display ad",
+  "banner ad",
+  "web banner",
+  "online ad",
+  "advertising",
+  "ad banner",
+  "google display ad",
+  "programmatic ad",
+  "topic:finance",
+  "animated",
+  "animation",
+  "motion",
+  "animated banner",
+  "html5 banner",
+  "animated ad",
+  "gif",
+  "gif banner",
+  "video",
+  "mp4",
+  "finance ad",
+  "bank banner",
+  "rate ad",
+  "cashback card",
+  "credit card ad",
+  "970x250",
+  "billboard",
+  "billboard ad",
+  "wide banner",
+  "masthead banner",
+  "purple",
+  "gold",
+  "premium",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "archivo-black",
+  "dm-sans",
+  "outfit",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "da5f-rate-card-bill",
+  "name": "Cashback Card Billboard Banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 970,
+   "h": 250,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ad-billboard"
+  },
+  "pages": [
+   {
+    "id": "da5f-rate-card-bill-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#1e1b4b"
+      },
+      {
+       "o": 1,
+       "c": "#312e81"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "da5f-rate-card-bill-0",
+      "type": "shape",
+      "name": "Chart area",
+      "shape": "path",
+      "x": 582,
+      "y": 112.5,
+      "w": 388,
+      "h": 137.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf2438"
+      },
+      "d": "M0 137.5L0 116.9L55.4 107.3L110.9 110L166.3 90.8L221.7 85.3L277.1 68.8L332.6 57.8L388 38.5L388 137.5Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 100
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-card-bill-1",
+      "type": "shape",
+      "name": "Chart line",
+      "shape": "path",
+      "x": 582,
+      "y": 112.5,
+      "w": 388,
+      "h": 137.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M0 110.4L55.4 101.1L110.9 103.7L166.3 85.1L221.7 79.8L277.1 63.8L332.6 53.2L388 34.6L388 39.1L332.6 57.7L277.1 68.3L221.7 84.3L166.3 89.6L110.9 108.2L55.4 105.6L0 114.9Z",
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 900,
+        "delayMs": 300
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-card-bill-2",
+      "type": "text",
+      "name": "Rate",
+      "x": 590,
+      "y": 10,
+      "w": 372,
+      "h": 73.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3%"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 75,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 600
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3000,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-card-bill-3",
+      "type": "text",
+      "name": "Rate label",
+      "x": 590,
+      "y": 83.5,
+      "w": 372,
+      "h": 36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cash back"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 24,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 600
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3000,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-card-bill-4",
+      "type": "text",
+      "name": "Brand",
+      "x": 54.3,
+      "y": 27.3,
+      "w": 108,
+      "h": 15.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Northstar Card"
+       }
+      ],
+      "font": "outfit",
+      "size": 14,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-card-bill-5",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "rect",
+      "x": 26,
+      "y": 24,
+      "w": 22,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "radius": 4.84,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-card-bill-v",
+      "type": "text",
+      "name": "Kicker",
+      "x": 26,
+      "y": 67.45,
+      "w": 524,
+      "h": 21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Everyday card"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 300
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-card-bill-w",
+      "type": "text",
+      "name": "Headline",
+      "x": 26,
+      "y": 89.83,
+      "w": 524,
+      "h": 34.24,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cash back on "
+       },
+       {
+        "text": "every",
+        "fill": "#fbbf24"
+       },
+       {
+        "text": " grocery run"
+       }
+      ],
+      "font": "poppins",
+      "size": 31.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 650,
+        "delayMs": 450
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-card-bill-x",
+      "type": "text",
+      "name": "Subheading",
+      "x": 26,
+      "y": 125.79,
+      "w": 524,
+      "h": 21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No annual fee. Apply in minutes and get a decision fast."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 550,
+        "delayMs": 800
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-card-bill-y",
+      "type": "text",
+      "name": "Terms",
+      "x": 26,
+      "y": 149.55,
+      "w": 524,
+      "h": 21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Illustrative offer. Terms apply."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 14,
+      "weight": 400,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1200
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-card-bill-10",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 26,
+      "y": 184,
+      "w": 161.4,
+      "h": 45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "radius": 22.5,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-card-bill-z",
+      "type": "text",
+      "name": "Call to action",
+      "x": 42.2,
+      "y": 193,
+      "w": 129,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Apply now"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 18,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "da5f-rate-card-bill",
+   "locale": "en",
+   "tags": [
+    "display ad",
+    "banner ad",
+    "web banner",
+    "online ad",
+    "advertising",
+    "ad banner",
+    "google display ad",
+    "programmatic ad",
+    "topic:finance",
+    "animated",
+    "animation",
+    "motion",
+    "animated banner",
+    "html5 banner",
+    "animated ad",
+    "gif",
+    "gif banner",
+    "video",
+    "mp4",
+    "finance ad",
+    "bank banner",
+    "rate ad",
+    "cashback card",
+    "credit card ad",
+    "970x250",
+    "billboard",
+    "billboard ad",
+    "wide banner",
+    "masthead banner",
+    "purple",
+    "gold",
+    "premium",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

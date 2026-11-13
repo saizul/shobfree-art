@@ -1,0 +1,790 @@
+{
+ "id": "ds5g-queue-clinic",
+ "title": {
+  "en": "Animated Clinic Patient Call Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:health",
+  "queue display",
+  "patient call",
+  "clinic",
+  "waiting room",
+  "now serving",
+  "teal",
+  "aqua",
+  "calm",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "space-grotesk",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-queue-clinic",
+  "name": "Animated Clinic Patient Call Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-queue-clinic-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#111827"
+    },
+    "objects": [
+     {
+      "id": "ds5g-queue-clinic-0",
+      "type": "shape",
+      "name": "Now panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2c292d"
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-1",
+      "type": "text",
+      "name": "Brand",
+      "x": 54,
+      "y": 54,
+      "w": 852,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brightwell Clinic"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-2",
+      "type": "text",
+      "name": "Now label",
+      "x": 54,
+      "y": 216,
+      "w": 852,
+      "h": 71.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Now calling"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 47.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 505
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-3",
+      "type": "text",
+      "name": "Ticket number",
+      "x": 54,
+      "y": 378,
+      "w": 852,
+      "h": 324,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "P 019"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 324,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f4a259"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1038
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-4",
+      "type": "text",
+      "name": "Counter call",
+      "x": 54,
+      "y": 734.4,
+      "w": 852,
+      "h": 51.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Room 4 · Dr. Lane"
+       }
+      ],
+      "font": "poppins",
+      "size": 47.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2280
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-5",
+      "type": "text",
+      "name": "List head 1",
+      "x": 1014,
+      "y": 54,
+      "w": 426,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Room"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 328
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-6",
+      "type": "text",
+      "name": "List head 2",
+      "x": 1440,
+      "y": 54,
+      "w": 426,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ticket"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 683
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-7",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 1014,
+      "y": 295.92,
+      "w": 852,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff26"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1393
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-8",
+      "type": "text",
+      "name": "Counter",
+      "x": 1014,
+      "y": 170.42,
+      "w": 468.6,
+      "h": 69.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Room 1"
+       }
+      ],
+      "font": "poppins",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 860
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-9",
+      "type": "text",
+      "name": "Ticket",
+      "x": 1440,
+      "y": 170.42,
+      "w": 426,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "P 016"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f4a259"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1215
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-a",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 1014,
+      "y": 479.52,
+      "w": 852,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff26"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1925
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-b",
+      "type": "text",
+      "name": "Counter",
+      "x": 1014,
+      "y": 354.02,
+      "w": 468.6,
+      "h": 69.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Room 2"
+       }
+      ],
+      "font": "poppins",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1570
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-c",
+      "type": "text",
+      "name": "Ticket",
+      "x": 1440,
+      "y": 354.02,
+      "w": 426,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "P 018"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1748
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-d",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 1014,
+      "y": 663.12,
+      "w": 852,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff26"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2635
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-e",
+      "type": "text",
+      "name": "Counter",
+      "x": 1014,
+      "y": 537.62,
+      "w": 468.6,
+      "h": 69.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Room 3"
+       }
+      ],
+      "font": "poppins",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 2103
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-f",
+      "type": "text",
+      "name": "Ticket",
+      "x": 1440,
+      "y": 537.62,
+      "w": 426,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "P 017"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 2458
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-g",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 1014,
+      "y": 846.72,
+      "w": 852,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff26"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3168
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-h",
+      "type": "text",
+      "name": "Counter",
+      "x": 1014,
+      "y": 721.22,
+      "w": 468.6,
+      "h": 69.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Room 4"
+       }
+      ],
+      "font": "poppins",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 2813
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-i",
+      "type": "text",
+      "name": "Ticket",
+      "x": 1440,
+      "y": 721.22,
+      "w": 426,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "P 019"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 2990
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-j",
+      "type": "shape",
+      "name": "Message strip",
+      "shape": "rect",
+      "x": 960,
+      "y": 928.8,
+      "w": 960,
+      "h": 151.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff0f"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3345
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-k",
+      "type": "icon",
+      "name": "Info icon",
+      "icon": "lucide:info",
+      "x": 1014,
+      "y": 966.6,
+      "w": 75.6,
+      "h": 75.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f4a259"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 3523
+       }
+      }
+     },
+     {
+      "id": "ds5g-queue-clinic-l",
+      "type": "text",
+      "name": "Message",
+      "x": 1122,
+      "y": 972,
+      "w": 744,
+      "h": 90.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Please keep your ticket. Your number will appear when a room is ready."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 3700
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-queue-clinic",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:health",
+    "queue display",
+    "patient call",
+    "clinic",
+    "waiting room",
+    "now serving",
+    "teal",
+    "aqua",
+    "calm",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

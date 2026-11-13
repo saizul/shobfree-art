@@ -1,0 +1,320 @@
+{
+ "id": "bk5s-mem-river",
+ "title": {
+  "en": "Memoir Duotone Photo Book Cover"
+ },
+ "category": "book-cover",
+ "size": {
+  "w": 1800,
+  "h": 2700,
+  "presetId": "book-cover"
+ },
+ "tags": [
+  "book cover",
+  "book cover design",
+  "ebook cover",
+  "novel cover",
+  "paperback cover",
+  "book",
+  "self publishing",
+  "topic:lifestyle",
+  "topic:travel",
+  "memoir",
+  "biography",
+  "duotone",
+  "travel writing",
+  "life story",
+  "6x9 book cover",
+  "paperback",
+  "kdp",
+  "portrait",
+  "template",
+  "editable",
+  "print",
+  "teal",
+  "aqua",
+  "calm",
+  "editorial serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "bodoni-moda",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bk5s-mem-river",
+  "name": "Memoir Duotone Photo Book Cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1800,
+   "h": 2700,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "book-cover"
+  },
+  "pages": [
+   {
+    "id": "bk5s-mem-river-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#063737"
+    },
+    "objects": [
+     {
+      "id": "bk5s-mem-river-0",
+      "type": "image",
+      "name": "Photo: bangladesh",
+      "asset": "bangladesh-02",
+      "x": 0,
+      "y": 0,
+      "w": 1800,
+      "h": 2700,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 400,
+       "y": 0,
+       "w": 800,
+       "h": 1200
+      },
+      "filters": {
+       "grayscale": true
+      }
+     },
+     {
+      "id": "bk5s-mem-river-1",
+      "type": "shape",
+      "name": "Duotone colour",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1800,
+      "h": 2700,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "blend": "multiply"
+     },
+     {
+      "id": "bk5s-mem-river-2",
+      "type": "shape",
+      "name": "Shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 1620,
+      "w": 1800,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 1,
+         "c": "#000000bf"
+        }
+       ]
+      }
+     },
+     {
+      "id": "bk5s-mem-river-3",
+      "type": "shape",
+      "name": "Top shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1800,
+      "h": 810,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 0,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 1,
+         "c": "#0000008c"
+        }
+       ]
+      }
+     },
+     {
+      "id": "bk5s-mem-river-4",
+      "type": "text",
+      "name": "Author",
+      "x": 144,
+      "y": 144,
+      "w": 1512,
+      "h": 170.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Samuel Adeyemi"
+       }
+      ],
+      "font": "bodoni-moda",
+      "size": 170.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bk5s-mem-river-5",
+      "type": "text",
+      "name": "Series",
+      "x": 144,
+      "y": 2193.84,
+      "w": 1512,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A memoir"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 43.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bk5s-mem-river-6",
+      "type": "text",
+      "name": "Title",
+      "x": 144,
+      "y": 2280.24,
+      "w": 1512,
+      "h": 158.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The River Remembers"
+       }
+      ],
+      "font": "bodoni-moda",
+      "size": 151.2,
+      "weight": 400,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bk5s-mem-river-7",
+      "type": "text",
+      "name": "Subtitle",
+      "x": 144,
+      "y": 2467.8,
+      "w": 1512,
+      "h": 70.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A memoir of boats, family and leaving home"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 46.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "bangladesh-02": {
+    "id": "bangladesh-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/bangladesh-02.webp",
+    "name": "bangladesh-02"
+   }
+  },
+  "meta": {
+   "templateId": "bk5s-mem-river",
+   "locale": "en",
+   "tags": [
+    "book cover",
+    "book cover design",
+    "ebook cover",
+    "novel cover",
+    "paperback cover",
+    "book",
+    "self publishing",
+    "topic:lifestyle",
+    "topic:travel",
+    "memoir",
+    "biography",
+    "duotone",
+    "travel writing",
+    "life story",
+    "6x9 book cover",
+    "paperback",
+    "kdp",
+    "portrait",
+    "template",
+    "editable",
+    "print",
+    "teal",
+    "aqua",
+    "calm",
+    "editorial serif",
+    "english"
+   ]
+  }
+ }
+}

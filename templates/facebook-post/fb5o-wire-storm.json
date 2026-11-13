@@ -1,0 +1,362 @@
+{
+ "id": "fb5o-wire-storm",
+ "title": {
+  "en": "Weather Update News Facebook Post"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "facebook post",
+  "facebook",
+  "fb post",
+  "social media post",
+  "social post",
+  "square",
+  "square 1:1",
+  "news",
+  "media",
+  "journalism",
+  "update",
+  "headline",
+  "topic:news",
+  "topic:nature",
+  "news post",
+  "local news",
+  "breaking news",
+  "news update",
+  "press",
+  "weather",
+  "storm",
+  "alert",
+  "public safety",
+  "teal",
+  "grey",
+  "professional",
+  "condensed sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "source-sans-3",
+  "merriweather",
+  "libre-franklin"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb5o-wire-storm",
+  "name": "Weather Update News Facebook Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "fb5o-wire-storm-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "fb5o-wire-storm-0",
+      "type": "shape",
+      "name": "Top strip",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      }
+     },
+     {
+      "id": "fb5o-wire-storm-2",
+      "type": "shape",
+      "name": "Label shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 13.5,
+      "w": 179.2,
+      "h": 64.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c81e1e"
+      },
+      "radius": 6.48
+     },
+     {
+      "id": "fb5o-wire-storm-1",
+      "type": "text",
+      "name": "Label",
+      "x": 88.4,
+      "y": 27.16,
+      "w": 132,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weather"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 24.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb5o-wire-storm-3",
+      "type": "text",
+      "name": "Timestamp",
+      "x": 540,
+      "y": 23.76,
+      "w": 475.2,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Live, 6:15 PM"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 25.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb5o-wire-storm-4",
+      "type": "image",
+      "name": "News photo",
+      "asset": "night-03",
+      "x": 64.8,
+      "y": 113.4,
+      "w": 950.4,
+      "h": 388.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 206,
+       "w": 1600,
+       "h": 655
+      },
+      "radius": 13,
+      "app": {
+       "kind": "frame",
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "fb5o-wire-storm-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 534.6,
+      "w": 950.4,
+      "h": 135.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Strong winds expected overnight across the valley"
+       }
+      ],
+      "font": "merriweather",
+      "size": 62.6,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb5o-wire-storm-6",
+      "type": "text",
+      "name": "Dateline",
+      "x": 64.8,
+      "y": 691.42,
+      "w": 950.4,
+      "h": 90.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Secure loose items outdoors and charge your phone. Updates every hour on our site."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb5o-wire-storm-7",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 961.2,
+      "w": 950.4,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f293740"
+      }
+     },
+     {
+      "id": "fb5o-wire-storm-8",
+      "type": "text",
+      "name": "Outlet",
+      "x": 64.8,
+      "y": 976.32,
+      "w": 570.24,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Valley News 7"
+       }
+      ],
+      "font": "libre-franklin",
+      "size": 27,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb5o-wire-storm-9",
+      "type": "text",
+      "name": "Web",
+      "x": 540,
+      "y": 976.32,
+      "w": 475.2,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "valleynews7.example"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 25.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "night-03": {
+    "id": "night-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/night-03.webp",
+    "name": "night-03"
+   }
+  },
+  "meta": {
+   "templateId": "fb5o-wire-storm",
+   "locale": "en",
+   "tags": [
+    "facebook post",
+    "facebook",
+    "fb post",
+    "social media post",
+    "social post",
+    "square",
+    "square 1:1",
+    "news",
+    "media",
+    "journalism",
+    "update",
+    "headline",
+    "topic:news",
+    "topic:nature",
+    "news post",
+    "local news",
+    "breaking news",
+    "news update",
+    "press",
+    "weather",
+    "storm",
+    "alert",
+    "public safety",
+    "teal",
+    "grey",
+    "professional",
+    "condensed sans",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,651 @@
+{
+ "id": "lc5j-cups-sandwich",
+ "title": {
+  "en": "Deli Lunch Loyalty Card"
+ },
+ "category": "loyalty-card",
+ "size": {
+  "w": 1051,
+  "h": 602,
+  "presetId": "business-card"
+ },
+ "tags": [
+  "loyalty card",
+  "punch card",
+  "stamp card",
+  "reward card",
+  "membership card",
+  "customer loyalty",
+  "small business",
+  "topic:food",
+  "topic:business",
+  "deli",
+  "lunch card",
+  "sandwich",
+  "yellow",
+  "business card size",
+  "wallet card",
+  "two sided",
+  "template",
+  "editable",
+  "black",
+  "bold",
+  "slab serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "alfa-slab-one",
+  "work-sans"
+ ],
+ "pages": 2,
+ "palette": [
+  "#ffd23f",
+  "#1a1a1a",
+  "#c81e4a",
+  "#3a3424"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "lc5j-cups-sandwich",
+  "name": "Deli Lunch Loyalty Card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1051,
+   "h": 602,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "business-card"
+  },
+  "pages": [
+   {
+    "id": "lc5j-cups-sandwich-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffc61a"
+    },
+    "objects": [
+     {
+      "id": "lc5j-cups-sandwich-0",
+      "type": "shape",
+      "name": "Pattern",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1051,
+      "h": 602,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "c2": "#00000000",
+       "id": "dots",
+       "c1": "#1a1a1a14",
+       "scale": 2
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-1",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 489.38,
+      "y": 84.28,
+      "w": 72.24,
+      "h": 72.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "d": "M0 0L72.2 0L72.2 21.7L21.7 21.7L21.7 72.2L0 72.2ZM32.5 32.5L72.2 32.5L72.2 72.2L32.5 72.2Z"
+     },
+     {
+      "id": "lc5j-cups-sandwich-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 48.16,
+      "y": 304.31,
+      "w": 954.68,
+      "h": 71.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stack Deli"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 66.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-cups-sandwich-3",
+      "type": "text",
+      "name": "Tagline",
+      "x": 48.16,
+      "y": 381.83,
+      "w": 954.68,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fresh daily since 2019"
+       }
+      ],
+      "font": "work-sans",
+      "size": 32.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     }
+    ],
+    "name": "Front"
+   },
+   {
+    "id": "lc5j-cups-sandwich-p2",
+    "name": "Back",
+    "bg": {
+     "t": "solid",
+     "c": "#ffd23f"
+    },
+    "objects": [
+     {
+      "id": "lc5j-cups-sandwich-4",
+      "type": "text",
+      "name": "Reward line",
+      "x": 42.14,
+      "y": 36.12,
+      "w": 966.72,
+      "h": 40.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Buy 9 lunches, get 1 free"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 38.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-cups-sandwich-5",
+      "type": "shape",
+      "name": "Stamp 1",
+      "shape": "ellipse",
+      "x": 42.14,
+      "y": 100.63,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#816d2b",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-6",
+      "type": "icon",
+      "name": "Stamp 1 icon",
+      "icon": "lucide:sandwich",
+      "x": 86.86,
+      "y": 145.35,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#bf9e35"
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-7",
+      "type": "shape",
+      "name": "Stamp 2",
+      "shape": "ellipse",
+      "x": 239.1,
+      "y": 100.63,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#816d2b",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-8",
+      "type": "icon",
+      "name": "Stamp 2 icon",
+      "icon": "lucide:sandwich",
+      "x": 283.82,
+      "y": 145.35,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#bf9e35"
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-9",
+      "type": "shape",
+      "name": "Stamp 3",
+      "shape": "ellipse",
+      "x": 436.05,
+      "y": 100.63,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#816d2b",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-a",
+      "type": "icon",
+      "name": "Stamp 3 icon",
+      "icon": "lucide:sandwich",
+      "x": 480.78,
+      "y": 145.35,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#bf9e35"
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-b",
+      "type": "shape",
+      "name": "Stamp 4",
+      "shape": "ellipse",
+      "x": 633.01,
+      "y": 100.63,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#816d2b",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-c",
+      "type": "icon",
+      "name": "Stamp 4 icon",
+      "icon": "lucide:sandwich",
+      "x": 677.73,
+      "y": 145.35,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#bf9e35"
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-d",
+      "type": "shape",
+      "name": "Stamp 5",
+      "shape": "ellipse",
+      "x": 829.96,
+      "y": 100.63,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#816d2b",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-e",
+      "type": "icon",
+      "name": "Stamp 5 icon",
+      "icon": "lucide:sandwich",
+      "x": 874.69,
+      "y": 145.35,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#bf9e35"
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-f",
+      "type": "shape",
+      "name": "Stamp 6",
+      "shape": "ellipse",
+      "x": 42.14,
+      "y": 293.97,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#816d2b",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-g",
+      "type": "icon",
+      "name": "Stamp 6 icon",
+      "icon": "lucide:sandwich",
+      "x": 86.86,
+      "y": 338.7,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#bf9e35"
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-h",
+      "type": "shape",
+      "name": "Stamp 7",
+      "shape": "ellipse",
+      "x": 239.1,
+      "y": 293.97,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#816d2b",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-i",
+      "type": "icon",
+      "name": "Stamp 7 icon",
+      "icon": "lucide:sandwich",
+      "x": 283.82,
+      "y": 338.7,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#bf9e35"
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-j",
+      "type": "shape",
+      "name": "Stamp 8",
+      "shape": "ellipse",
+      "x": 436.05,
+      "y": 293.97,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#816d2b",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-k",
+      "type": "icon",
+      "name": "Stamp 8 icon",
+      "icon": "lucide:sandwich",
+      "x": 480.78,
+      "y": 338.7,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#bf9e35"
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-l",
+      "type": "shape",
+      "name": "Stamp 9",
+      "shape": "ellipse",
+      "x": 633.01,
+      "y": 293.97,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#816d2b",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-m",
+      "type": "icon",
+      "name": "Stamp 9 icon",
+      "icon": "lucide:sandwich",
+      "x": 677.73,
+      "y": 338.7,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#bf9e35"
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-n",
+      "type": "shape",
+      "name": "Stamp 10 reward",
+      "shape": "ellipse",
+      "x": 829.96,
+      "y": 293.97,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "lc5j-cups-sandwich-o",
+      "type": "text",
+      "name": "Reward word",
+      "x": 842.49,
+      "y": 357.47,
+      "w": 153.85,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "FREE"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 51.9,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd23f"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-cups-sandwich-p",
+      "type": "text",
+      "name": "Terms",
+      "x": 42.14,
+      "y": 535.78,
+      "w": 966.72,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weekdays only. One stamp per lunch."
+       }
+      ],
+      "font": "work-sans",
+      "size": 32.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "lc5j-cups-sandwich",
+   "locale": "en",
+   "tags": [
+    "loyalty card",
+    "punch card",
+    "stamp card",
+    "reward card",
+    "membership card",
+    "customer loyalty",
+    "small business",
+    "topic:food",
+    "topic:business",
+    "deli",
+    "lunch card",
+    "sandwich",
+    "yellow",
+    "business card size",
+    "wallet card",
+    "two sided",
+    "template",
+    "editable",
+    "black",
+    "bold",
+    "slab serif",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,288 @@
+{
+ "id": "gs5c-live-live",
+ "title": {
+  "en": "Live Now Blinking Sticker"
+ },
+ "category": "gif-sticker",
+ "size": {
+  "w": 500,
+  "h": 500,
+  "presetId": "sticker"
+ },
+ "tags": [
+  "gif sticker",
+  "sticker",
+  "animated sticker",
+  "gif",
+  "transparent",
+  "transparent background",
+  "png sticker",
+  "reaction",
+  "loop",
+  "looping",
+  "animated",
+  "animation",
+  "motion",
+  "whatsapp sticker",
+  "story sticker",
+  "emoji",
+  "square sticker 500",
+  "topic:social",
+  "topic:marketing",
+  "live",
+  "live now",
+  "streaming",
+  "broadcast",
+  "blinking dot",
+  "red",
+  "maroon",
+  "bold",
+  "rounded playful",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton",
+  "fredoka"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "gs5c-live-live",
+  "name": "Live Now Blinking Sticker",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 500,
+   "h": 500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "sticker"
+  },
+  "pages": [
+   {
+    "id": "gs5c-live-live-p1",
+    "bg": {
+     "t": "none"
+    },
+    "objects": [
+     {
+      "id": "gs5c-live-live-1",
+      "type": "shape",
+      "name": "Pill",
+      "shape": "rect",
+      "x": 104.5,
+      "y": 157.5,
+      "w": 291,
+      "h": 125,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e11d48"
+      },
+      "radius": 62.5,
+      "stroke": {
+       "c": "#ffffff",
+       "w": 9,
+       "join": "round"
+      },
+      "shadow": {
+       "c": "#00000038",
+       "x": 0,
+       "y": 4,
+       "blur": 11
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "gs5c-live-live-0",
+      "type": "text",
+      "name": "Label",
+      "x": 210,
+      "y": 178,
+      "w": 151,
+      "h": 85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "LIVE"
+       }
+      ],
+      "font": "anton",
+      "size": 85,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "gs5c-live-live-2",
+      "type": "shape",
+      "name": "Blinking dot",
+      "shape": "ellipse",
+      "x": 139.5,
+      "y": 195,
+      "w": 50,
+      "h": 50,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 400
+       },
+       "emphasis": {
+        "type": "neon",
+        "ms": 1200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "gs5c-live-live-3",
+      "type": "shape",
+      "name": "Dot ring",
+      "shape": "path",
+      "x": 124.5,
+      "y": 180,
+      "w": 80,
+      "h": 80,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff99"
+      },
+      "d": "M0 40A40 40 0 1 1 80 40A40 40 0 1 1 0 40ZM6 40A34 34 0 1 0 74 40A34 34 0 1 0 6 40Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 500
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "gs5c-live-live-4",
+      "type": "text",
+      "name": "Caption",
+      "x": 40,
+      "y": 302.5,
+      "w": 420,
+      "h": 40,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "join us now"
+       }
+      ],
+      "font": "fredoka",
+      "size": 40,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "stroke": {
+       "c": "#ffffff",
+       "w": 6,
+       "join": "round"
+      },
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 3,
+       "blur": 8
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     }
+    ],
+    "durationMs": 3000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "gs5c-live-live",
+   "locale": "en",
+   "tags": [
+    "gif sticker",
+    "sticker",
+    "animated sticker",
+    "gif",
+    "transparent",
+    "transparent background",
+    "png sticker",
+    "reaction",
+    "loop",
+    "looping",
+    "animated",
+    "animation",
+    "motion",
+    "whatsapp sticker",
+    "story sticker",
+    "emoji",
+    "square sticker 500",
+    "topic:social",
+    "topic:marketing",
+    "live",
+    "live now",
+    "streaming",
+    "broadcast",
+    "blinking dot",
+    "red",
+    "maroon",
+    "bold",
+    "rounded playful",
+    "english"
+   ]
+  }
+ }
+}

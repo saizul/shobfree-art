@@ -7,12 +7,13 @@
  *                     photo in data/photos-credits.json is already built; network only when files are missing
  *   3. templates      gen (art/templates/*.json, deterministic) + build (thumbnails, index) --no-sheets
  *   4. video thumbs   poster-frame thumbnails of video templates (npm run video-thumbs -w @art/media)
- *   5. page thumbs    pages 2..N of multi-page templates (tools/seo/page-thumbs.mjs, cached)
- *   6. site           astro build + OG images (npm run build)
- *   7. seo check      tools/seo/check.mjs on dist/
+ *   5. video clips    hover-preview clips of animated templates (npm run video-clips -w @art/media, WP22, cached)
+ *   6. page thumbs    pages 2..N of multi-page templates (tools/seo/page-thumbs.mjs, cached)
+ *   7. site           astro build + OG images (npm run build)
+ *   8. seo check      tools/seo/check.mjs on dist/
  *
  * Flags: --from=<step> start at a step (e.g. --from=site), --skip=<step,step>, --qa (full template QA after gen).
- * Env: TPL_PORT (template harness, default 4335), MEDIA_PORT (video thumbs, default 4363).
+ * Env: TPL_PORT (template harness, default 4335), MEDIA_PORT (video thumbs + clips, default 4363).
  * Needs once per machine: `npx playwright install chromium`. Exit code != 0 on the first failing step.
  */
 import { execFileSync } from 'node:child_process';
@@ -50,8 +51,9 @@ const STEPS = [
     run(npm, ['run', 'build', '-w', '@art/tool-templates', '--', '--no-sheets']);
   }],
   ['video-thumbs', () => run(npm, ['run', 'video-thumbs', '-w', '@art/media'])],
+  ['video-clips', () => run(npm, ['run', 'video-clips', '-w', '@art/media'])],
   ['page-thumbs', () => run('node', ['tools/seo/page-thumbs.mjs'], { TPL_PORT: process.env.TPL_PORT ?? '4363' })],
-  ['site', () => run(npm, ['run', 'build'])],
+  ['site', () => { run(npm, ['run', 'build']); run('node', ['tools/seo/cache-bust.mjs']); }],
   ['seo-check', () => run('node', ['tools/seo/check.mjs'])],
 ];
 

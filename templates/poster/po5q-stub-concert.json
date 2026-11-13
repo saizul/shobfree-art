@@ -1,0 +1,541 @@
+{
+ "id": "po5q-stub-concert",
+ "title": {
+  "en": "Ticket Stub Concert Poster"
+ },
+ "category": "poster",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "poster",
+  "print poster",
+  "wall poster",
+  "placard",
+  "topic:music",
+  "topic:bold",
+  "concert poster",
+  "ticket",
+  "gig",
+  "navy",
+  "live music",
+  "tour",
+  "a4",
+  "a4 printable",
+  "full page",
+  "printable",
+  "portrait",
+  "template",
+  "editable",
+  "print ready",
+  "dark blue",
+  "techy",
+  "bold condensed",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "roboto",
+  "anton"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "po5q-stub-concert",
+  "name": "Ticket Stub Concert Poster",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "po5q-stub-concert-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "po5q-stub-concert-0",
+      "type": "shape",
+      "name": "Stub",
+      "shape": "rect",
+      "x": 0,
+      "y": 2806.4,
+      "w": 2480,
+      "h": 701.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "po5q-stub-concert-1",
+      "type": "shape",
+      "name": "Perforation",
+      "shape": "line",
+      "x": 0,
+      "y": 2781.6,
+      "w": 2480,
+      "h": 49.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "stroke": {
+       "c": "#0f172a",
+       "w": 12.4,
+       "dash": [
+        12.4,
+        27.280000000000005
+       ],
+       "cap": "round"
+      }
+     },
+     {
+      "id": "po5q-stub-concert-2",
+      "type": "shape",
+      "name": "Notch left",
+      "shape": "ellipse",
+      "x": -74.4,
+      "y": 2732,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "po5q-stub-concert-3",
+      "type": "shape",
+      "name": "Notch right",
+      "shape": "ellipse",
+      "x": 2405.6,
+      "y": 2732,
+      "w": 148.8,
+      "h": 148.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      }
+     },
+     {
+      "id": "po5q-stub-concert-4",
+      "type": "image",
+      "name": "Photo",
+      "asset": "music-01",
+      "x": 148.8,
+      "y": 148.8,
+      "w": 2182.4,
+      "h": 1333.04,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 111,
+       "w": 1600,
+       "h": 977
+      },
+      "mask": {
+       "d": "M0 0H1V.42A.08 .08 0 0 0 1 .58V1H0V.58A.08 .08 0 0 0 0 .42Z"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "M0 0H1V.42A.08 .08 0 0 0 1 .58V1H0V.58A.08 .08 0 0 0 0 .42Z"
+      }
+     },
+     {
+      "id": "po5q-stub-concert-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 148.8,
+      "y": 1652.42,
+      "w": 2182.4,
+      "h": 100.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Live in concert"
+       }
+      ],
+      "font": "roboto",
+      "size": 69.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-concert-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 148.8,
+      "y": 1777.85,
+      "w": 2182.4,
+      "h": 285.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Juno Park"
+       }
+      ],
+      "font": "anton",
+      "size": 300.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.95,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-concert-7",
+      "type": "text",
+      "name": "Subhead",
+      "x": 148.8,
+      "y": 2102.63,
+      "w": 2182.4,
+      "h": 107.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Long Summer tour with special guests Kite Season"
+       }
+      ],
+      "font": "roboto",
+      "size": 74.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-concert-8",
+      "type": "icon",
+      "name": "Detail icon 1",
+      "icon": "lucide:calendar",
+      "x": 148.8,
+      "y": 2296.06,
+      "w": 85.56,
+      "h": 85.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "po5q-stub-concert-9",
+      "type": "text",
+      "name": "Detail 1",
+      "x": 272.86,
+      "y": 2284.9,
+      "w": 2058.34,
+      "h": 107.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fri 30 May"
+       }
+      ],
+      "font": "roboto",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-concert-a",
+      "type": "icon",
+      "name": "Detail icon 2",
+      "icon": "lucide:clock",
+      "x": 148.8,
+      "y": 2417.59,
+      "w": 85.56,
+      "h": 85.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "po5q-stub-concert-b",
+      "type": "text",
+      "name": "Detail 2",
+      "x": 272.86,
+      "y": 2406.43,
+      "w": 2058.34,
+      "h": 107.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Doors 7 pm"
+       }
+      ],
+      "font": "roboto",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-concert-c",
+      "type": "icon",
+      "name": "Detail icon 3",
+      "icon": "lucide:map-pin",
+      "x": 148.8,
+      "y": 2539.11,
+      "w": 85.56,
+      "h": 85.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "po5q-stub-concert-d",
+      "type": "text",
+      "name": "Detail 3",
+      "x": 272.86,
+      "y": 2527.94,
+      "w": 2058.34,
+      "h": 107.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Harbour Arena"
+       }
+      ],
+      "font": "roboto",
+      "size": 74.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-concert-e",
+      "type": "text",
+      "name": "Admit",
+      "x": 148.8,
+      "y": 3012.64,
+      "w": 1388.8,
+      "h": 163.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "General admission"
+       }
+      ],
+      "font": "anton",
+      "size": 163.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-concert-f",
+      "type": "text",
+      "name": "Tickets",
+      "x": 148.8,
+      "y": 3201.14,
+      "w": 1388.8,
+      "h": 100.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$35  ·  harbourarena.example"
+       }
+      ],
+      "font": "roboto",
+      "size": 69.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-concert-g",
+      "type": "shape",
+      "name": "Stub divider",
+      "shape": "rect",
+      "x": 1535.12,
+      "y": 2880.8,
+      "w": 4.96,
+      "h": 552.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a80"
+      }
+     },
+     {
+      "id": "po5q-stub-concert-h",
+      "type": "text",
+      "name": "Ticket number",
+      "x": 1612,
+      "y": 2893.2,
+      "w": 719.2,
+      "h": 93.53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No. 0812"
+       }
+      ],
+      "font": "roboto",
+      "size": 64.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "po5q-stub-concert-i",
+      "type": "shape",
+      "name": "Barcode",
+      "shape": "path",
+      "x": 1612,
+      "y": 3036.33,
+      "w": 719.2,
+      "h": 372.47,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "d": "M0 0L11.5 0L11.5 372.5L0 372.5ZM17.3 0L34.5 0L34.5 372.5L17.3 372.5ZM40.3 0L51.8 0L51.8 372.5L40.3 372.5ZM57.5 0L69 0L69 372.5L57.5 372.5ZM97.8 0L103.6 0L103.6 372.5L97.8 372.5ZM109.3 0L120.8 0L120.8 372.5L109.3 372.5ZM126.6 0L138.1 0L138.1 372.5L126.6 372.5ZM143.8 0L155.3 0L155.3 372.5L143.8 372.5ZM184.1 0L201.4 0L201.4 372.5L184.1 372.5ZM207.1 0L224.4 0L224.4 372.5L207.1 372.5ZM230.1 0L235.9 0L235.9 372.5L230.1 372.5ZM241.7 0L253.2 0L253.2 372.5L241.7 372.5ZM258.9 0L276.2 0L276.2 372.5L258.9 372.5ZM281.9 0L287.7 0L287.7 372.5L281.9 372.5ZM293.4 0L310.7 0L310.7 372.5L293.4 372.5ZM316.4 0L333.7 0L333.7 372.5L316.4 372.5ZM420 0L425.8 0L425.8 372.5L420 372.5ZM431.5 0L448.8 0L448.8 372.5L431.5 372.5ZM454.5 0L466 0L466 372.5L454.5 372.5ZM471.8 0L483.3 0L483.3 372.5L471.8 372.5ZM489.1 0L500.6 0L500.6 372.5L489.1 372.5ZM517.8 0L523.6 0L523.6 372.5L517.8 372.5ZM546.6 0L563.9 0L563.9 372.5L546.6 372.5ZM569.6 0L575.4 0L575.4 372.5L569.6 372.5ZM592.6 0L609.9 0L609.9 372.5L592.6 372.5ZM615.6 0L621.4 0L621.4 372.5L615.6 372.5ZM627.1 0L632.9 0L632.9 372.5L627.1 372.5ZM638.6 0L655.9 0L655.9 372.5L638.6 372.5Z"
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "music-01": {
+    "id": "music-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/music-01.webp",
+    "name": "music-01"
+   }
+  },
+  "meta": {
+   "templateId": "po5q-stub-concert",
+   "locale": "en",
+   "tags": [
+    "poster",
+    "print poster",
+    "wall poster",
+    "placard",
+    "topic:music",
+    "topic:bold",
+    "concert poster",
+    "ticket",
+    "gig",
+    "navy",
+    "live music",
+    "tour",
+    "a4",
+    "a4 printable",
+    "full page",
+    "printable",
+    "portrait",
+    "template",
+    "editable",
+    "print ready",
+    "dark blue",
+    "techy",
+    "bold condensed",
+    "english"
+   ]
+  }
+ }
+}

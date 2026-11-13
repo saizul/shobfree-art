@@ -3,6 +3,8 @@
  * `cat` = template category id passed to the editor (`/editor/?size=<preset>&cat=<cat>`) and used
  * to filter `/templates/index.json` (WP5). `presets` = ids from PRESETS in @art/schema, first = default.
  */
+import { MOTION_MAKERS } from './makers-motion';
+
 export interface Faq { q: string; a: string }
 export interface MakerCopy {
   /** <title>, ≤ 60 chars incl. brand */
@@ -26,7 +28,10 @@ export interface Maker {
   /** small decorative glyph for cards (pure CSS/SVG shape id) */
   shape: 'square' | 'portrait' | 'tall' | 'wide' | 'card' | 'doc' | 'landscape';
   en: MakerCopy;
-  bn: MakerCopy;
+  /** Bangla copy (older pages only; the site is English since WP15) */
+  bn?: MakerCopy;
+  /** Gallery listings for the template strip, first with templates wins (default: [cat]). */
+  strip?: string[];
 }
 
 export const MAKERS: Maker[] = [
@@ -1031,5 +1036,6 @@ export const MAKERS: Maker[] = [
     },
   },
 ];
+MAKERS.push(...MOTION_MAKERS);
 
 export const makerBySlug = (slug: string) => MAKERS.find((m) => m.slug === slug);

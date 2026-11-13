@@ -1,0 +1,435 @@
+{
+ "id": "bf5k-product-anim",
+ "title": {
+  "en": "Animated Price Burst Product Post"
+ },
+ "category": "black-friday",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "black friday",
+  "black friday sale",
+  "cyber monday",
+  "sale",
+  "discount",
+  "deals",
+  "holiday sale",
+  "promotion",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:ecommerce",
+  "topic:technology",
+  "product photo",
+  "keyboard",
+  "price burst",
+  "square",
+  "facebook post",
+  "instagram post",
+  "social media post",
+  "1:1",
+  "animated post",
+  "instagram video",
+  "black",
+  "red",
+  "edgy",
+  "bold condensed",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton",
+  "roboto",
+  "lato",
+  "kanit"
+ ],
+ "pages": 1,
+ "palette": [
+  "#121212",
+  "#ffffff",
+  "#e11d2e",
+  "#f5f5f5",
+  "#d4d4d4"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bf5k-product-anim",
+  "name": "Animated Price Burst Product Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "bf5k-product-anim-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#121212"
+    },
+    "objects": [
+     {
+      "id": "bf5k-product-anim-0",
+      "type": "image",
+      "name": "Product photo",
+      "asset": "tech-03",
+      "x": 475.2,
+      "y": 0,
+      "w": 604.8,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 464,
+       "y": 0,
+       "w": 672,
+       "h": 1200
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "bf5k-product-anim-1",
+      "type": "shape",
+      "name": "Price badge",
+      "shape": "path",
+      "x": 339.12,
+      "y": 108,
+      "w": 302.4,
+      "h": 302.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e11d2e"
+      },
+      "d": "M151.2 0L176 26.6L209.1 11.5L221.8 45.6L258.1 44.3L256.8 80.6L290.9 93.3L275.8 126.4L302.4 151.2L275.8 176L290.9 209.1L256.8 221.8L258.1 258.1L221.8 256.8L209.1 290.9L176 275.8L151.2 302.4L126.4 275.8L93.3 290.9L80.6 256.8L44.3 258.1L45.6 221.8L11.5 209.1L26.6 176L0 151.2L26.6 126.4L11.5 93.3L45.6 80.6L44.3 44.3L80.6 45.6L93.3 11.5L126.4 26.6Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "spin",
+        "ms": 12000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "bf5k-product-anim-2",
+      "type": "text",
+      "name": "Price",
+      "x": 375.41,
+      "y": 192.67,
+      "w": 229.82,
+      "h": 97.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$39"
+       }
+      ],
+      "font": "anton",
+      "size": 95.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "bf5k-product-anim-3",
+      "type": "text",
+      "name": "Old price",
+      "x": 399.6,
+      "y": 289.88,
+      "w": 181.44,
+      "h": 56.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$79"
+       }
+      ],
+      "font": "roboto",
+      "size": 39.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "strike": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "bf5k-product-anim-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 336.69,
+      "w": 231.12,
+      "h": 32.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Doorbuster"
+       }
+      ],
+      "font": "lato",
+      "size": 30.8,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#e11d2e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "bf5k-product-anim-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 384.15,
+      "w": 231.12,
+      "h": 165.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Glow Keys"
+       }
+      ],
+      "font": "kanit",
+      "size": 82.6,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 540
+       }
+      }
+     },
+     {
+      "id": "bf5k-product-anim-6",
+      "type": "text",
+      "name": "Headline 2",
+      "x": 75.6,
+      "y": 557.99,
+      "w": 231.12,
+      "h": 99.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Backlit keyboard"
+       }
+      ],
+      "font": "kanit",
+      "size": 49.7,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#e11d2e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 780
+       }
+      }
+     },
+     {
+      "id": "bf5k-product-anim-8",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 670.35,
+      "w": 171.56,
+      "h": 72.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e11d2e"
+      },
+      "radius": 36.482,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1120
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1700,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "bf5k-product-anim-7",
+      "type": "text",
+      "name": "Call to action",
+      "x": 102.3786,
+      "y": 685.23,
+      "w": 118,
+      "h": 43.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Get it"
+       }
+      ],
+      "font": "roboto",
+      "size": 29.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1120
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1700,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {
+   "tech-03": {
+    "id": "tech-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/tech-03.webp",
+    "name": "tech-03"
+   }
+  },
+  "meta": {
+   "templateId": "bf5k-product-anim",
+   "locale": "en",
+   "tags": [
+    "black friday",
+    "black friday sale",
+    "cyber monday",
+    "sale",
+    "discount",
+    "deals",
+    "holiday sale",
+    "promotion",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:ecommerce",
+    "topic:technology",
+    "product photo",
+    "keyboard",
+    "price burst",
+    "square",
+    "facebook post",
+    "instagram post",
+    "social media post",
+    "1:1",
+    "animated post",
+    "instagram video",
+    "black",
+    "red",
+    "edgy",
+    "bold condensed",
+    "english"
+   ]
+  }
+ }
+}

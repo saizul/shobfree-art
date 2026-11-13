@@ -1,0 +1,464 @@
+{
+ "id": "da5f-energy-hiit-lb",
+ "title": {
+  "en": "HIIT Class Energy Leaderboard"
+ },
+ "category": "display-ad",
+ "size": {
+  "w": 728,
+  "h": 90,
+  "presetId": "ad-leaderboard"
+ },
+ "tags": [
+  "display ad",
+  "banner ad",
+  "web banner",
+  "online ad",
+  "advertising",
+  "ad banner",
+  "google display ad",
+  "programmatic ad",
+  "topic:fitness",
+  "animated",
+  "animation",
+  "motion",
+  "animated banner",
+  "html5 banner",
+  "animated ad",
+  "gif",
+  "gif banner",
+  "video",
+  "mp4",
+  "gym ad",
+  "fitness banner",
+  "membership offer",
+  "hiit class",
+  "workout",
+  "728x90",
+  "leaderboard",
+  "leaderboard ad",
+  "header banner",
+  "top banner",
+  "red",
+  "maroon",
+  "bold",
+  "condensed type",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "outfit",
+  "inter",
+  "anton"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "da5f-energy-hiit-lb",
+  "name": "HIIT Class Energy Leaderboard",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 728,
+   "h": 90,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ad-leaderboard"
+  },
+  "pages": [
+   {
+    "id": "da5f-energy-hiit-lb-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#7f1d1d"
+    },
+    "objects": [
+     {
+      "id": "da5f-energy-hiit-lb-0",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "fitness-01",
+      "x": 0,
+      "y": 0,
+      "w": 728,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 437,
+       "w": 1600,
+       "h": 198
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 5000,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-energy-hiit-lb-1",
+      "type": "shape",
+      "name": "Slanted panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 582.4,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1df5"
+      },
+      "mask": {
+       "d": "M0 0H1L0.86 1H0Z"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-energy-hiit-lb-2",
+      "type": "shape",
+      "name": "Speed stripes",
+      "shape": "path",
+      "x": 489.22,
+      "y": 0,
+      "w": 93.18,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M0 90L0 0L12.8 0L0 90ZM0 90L36.6 0L49.5 0L0 90ZM0 90L73.3 0L86.1 0L0 90ZM19.9 90L93.2 0L93.2 0L32.7 90ZM56.5 90L93.2 0L93.2 0L69.4 90Z",
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 500,
+        "delayMs": 400
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-energy-hiit-lb-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 38.3,
+      "y": 37.3,
+      "w": 89,
+      "h": 15.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ignite Studio"
+       }
+      ],
+      "font": "outfit",
+      "size": 14,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-energy-hiit-lb-4",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "rect",
+      "x": 10,
+      "y": 34,
+      "w": 22,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "radius": 4.84,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-energy-hiit-lb-6",
+      "type": "text",
+      "name": "Kicker",
+      "x": 142,
+      "y": 21.35,
+      "w": 393,
+      "h": 20.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "30-minute HIIT"
+       }
+      ],
+      "font": "inter",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 300
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-energy-hiit-lb-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 142,
+      "y": 41.83,
+      "w": 393,
+      "h": 26.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sweat more, sit less"
+       }
+      ],
+      "font": "anton",
+      "size": 26.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 650,
+        "delayMs": 450
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-energy-hiit-lb-9",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 566,
+      "y": 26.63,
+      "w": 148,
+      "h": 36.75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "radius": 3,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-energy-hiit-lb-8",
+      "type": "text",
+      "name": "Call to action",
+      "x": 579.5,
+      "y": 34.13,
+      "w": 121,
+      "h": 21.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book class"
+       }
+      ],
+      "font": "inter",
+      "size": 15,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {
+   "fitness-01": {
+    "id": "fitness-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1071,
+    "url": "/templates/assets/fitness-01.webp",
+    "name": "fitness-01"
+   }
+  },
+  "meta": {
+   "templateId": "da5f-energy-hiit-lb",
+   "locale": "en",
+   "tags": [
+    "display ad",
+    "banner ad",
+    "web banner",
+    "online ad",
+    "advertising",
+    "ad banner",
+    "google display ad",
+    "programmatic ad",
+    "topic:fitness",
+    "animated",
+    "animation",
+    "motion",
+    "animated banner",
+    "html5 banner",
+    "animated ad",
+    "gif",
+    "gif banner",
+    "video",
+    "mp4",
+    "gym ad",
+    "fitness banner",
+    "membership offer",
+    "hiit class",
+    "workout",
+    "728x90",
+    "leaderboard",
+    "leaderboard ad",
+    "header banner",
+    "top banner",
+    "red",
+    "maroon",
+    "bold",
+    "condensed type",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,514 @@
+{
+ "id": "ap5c-cover-bridal",
+ "title": {
+  "en": "Bridal Style Cover Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "square 1:1",
+  "topic:fashion",
+  "topic:love",
+  "fashion",
+  "clothing",
+  "style",
+  "outfit",
+  "apparel",
+  "bridal",
+  "wedding dress",
+  "magazine cover",
+  "elegant",
+  "ivory",
+  "navy",
+  "gold",
+  "script",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-cover-bridal",
+  "name": "Bridal Style Cover Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ap5c-cover-bridal-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f8f1e2"
+    },
+    "objects": [
+     {
+      "id": "ap5c-cover-bridal-0",
+      "type": "image",
+      "name": "Cover photo",
+      "asset": "wedding-07",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 200,
+       "y": 0,
+       "w": 1200,
+       "h": 1200
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-bridal-1",
+      "type": "shape",
+      "name": "Scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 367.2,
+      "w": 1080,
+      "h": 712.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.45,
+         "c": "#000000a8"
+        },
+        {
+         "o": 1,
+         "c": "#000000e0"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-bridal-2",
+      "type": "shape",
+      "name": "Top scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 367.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#000000b8"
+        },
+        {
+         "o": 0.6,
+         "c": "#00000080"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-bridal-3",
+      "type": "text",
+      "name": "Masthead",
+      "x": 64.8,
+      "y": 43.2,
+      "w": 950.4,
+      "h": 254,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Veil"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 241.9,
+      "weight": 500,
+      "italic": true,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 900,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-bridal-4",
+      "type": "text",
+      "name": "Issue line",
+      "x": 64.8,
+      "y": 313.4,
+      "w": 950.4,
+      "h": 31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Bridal Edit  |  Spring"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 24.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "bgBox": {
+       "c": "#141414",
+       "pad": 8.64,
+       "radius": 4.32
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-bridal-a",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 609.81,
+      "w": 760.32,
+      "h": 167.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gowns for every kind of love story"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 79.9,
+      "weight": 500,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-bridal-b",
+      "type": "shape",
+      "name": "Line mark 1",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 817.56,
+      "w": 32.4,
+      "h": 4.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 400,
+        "delayMs": 1900
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-bridal-c",
+      "type": "text",
+      "name": "Cover line 1",
+      "x": 113.4,
+      "y": 804.6,
+      "w": 760.32,
+      "h": 47.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Real brides, real budgets"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 33.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1900
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-bridal-d",
+      "type": "shape",
+      "name": "Line mark 2",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 886.62,
+      "w": 32.4,
+      "h": 4.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 400,
+        "delayMs": 2150
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-bridal-e",
+      "type": "text",
+      "name": "Cover line 2",
+      "x": 113.4,
+      "y": 873.66,
+      "w": 760.32,
+      "h": 47.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Twelve dreamy veils"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 33.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 2150
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-bridal-f",
+      "type": "shape",
+      "name": "Line mark 3",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 955.68,
+      "w": 32.4,
+      "h": 4.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 400,
+        "delayMs": 2400
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-bridal-g",
+      "type": "text",
+      "name": "Cover line 3",
+      "x": 113.4,
+      "y": 942.72,
+      "w": 760.32,
+      "h": 47.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shoes you can dance in"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 33.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 2400
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {
+   "wedding-07": {
+    "id": "wedding-07",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/wedding-07.webp",
+    "name": "wedding-07"
+   }
+  },
+  "meta": {
+   "templateId": "ap5c-cover-bridal",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "square 1:1",
+    "topic:fashion",
+    "topic:love",
+    "fashion",
+    "clothing",
+    "style",
+    "outfit",
+    "apparel",
+    "bridal",
+    "wedding dress",
+    "magazine cover",
+    "elegant",
+    "ivory",
+    "navy",
+    "gold",
+    "script",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,733 @@
+{
+ "id": "ap5c-notif-delivery",
+ "title": {
+  "en": "Delivery Tracking App Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "square 1:1",
+  "topic:technology",
+  "topic:ecommerce",
+  "technology",
+  "tech",
+  "software",
+  "digital",
+  "delivery app",
+  "order tracking",
+  "logistics",
+  "ecommerce",
+  "coral",
+  "peach",
+  "friendly",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-notif-delivery",
+  "name": "Delivery Tracking App Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ap5c-notif-delivery-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 200,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fff1ec"
+      },
+      {
+       "o": 1,
+       "c": "#f4c5b4"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ap5c-notif-delivery-0",
+      "type": "shape",
+      "name": "Glow",
+      "shape": "ellipse",
+      "x": 594,
+      "y": -162,
+      "w": 756,
+      "h": 756,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a240"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 4000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-delivery-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 928.8,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Parcelpath"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-delivery-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 129.6,
+      "w": 928.8,
+      "h": 187.27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Watch your order come home"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 91.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-delivery-9",
+      "type": "group",
+      "name": "Notification 1",
+      "x": 75.6,
+      "y": 408.24,
+      "w": 928.8,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-notif-delivery-3",
+        "type": "shape",
+        "name": "Card 1",
+        "shape": "rect",
+        "x": 75.6,
+        "y": 408.24,
+        "w": 928.8,
+        "h": 140.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#ffffff"
+        },
+        "radius": 32.400000000000006,
+        "shadow": {
+         "c": "#00000029",
+         "x": 0,
+         "y": 10.8,
+         "blur": 43.2
+        }
+       },
+       {
+        "id": "ap5c-notif-delivery-4",
+        "type": "shape",
+        "name": "Card icon 1 disc",
+        "shape": "ellipse",
+        "x": 102.6,
+        "y": 435.24,
+        "w": 86.4,
+        "h": 86.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#c4401b"
+        }
+       },
+       {
+        "id": "ap5c-notif-delivery-5",
+        "type": "icon",
+        "name": "Card icon 1",
+        "icon": "lucide:package",
+        "x": 121.61,
+        "y": 454.25,
+        "w": 48.38,
+        "h": 48.38,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#ffffff"
+        }
+       },
+       {
+        "id": "ap5c-notif-delivery-6",
+        "type": "text",
+        "name": "Card title 1",
+        "x": 226.8,
+        "y": 434.16,
+        "w": 658.8,
+        "h": 46.95,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Order packed"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 31.3,
+        "weight": 700,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#3b0d0c"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-delivery-7",
+        "type": "text",
+        "name": "Card text 1",
+        "x": 226.8,
+        "y": 481.68,
+        "w": 745.2,
+        "h": 38.85,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Ready at the warehouse"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 25.9,
+        "weight": 400,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#7a2e24"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-delivery-8",
+        "type": "text",
+        "name": "Card time 1",
+        "x": 896.4,
+        "y": 436.32,
+        "w": 86.4,
+        "h": 37.2,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "8:02"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 24.8,
+        "weight": 400,
+        "align": "right",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#7a2e24"
+        },
+        "autoH": true
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 650,
+        "delayMs": 1000,
+        "easing": "back-out"
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-delivery-g",
+      "type": "group",
+      "name": "Notification 2",
+      "x": 91.8,
+      "y": 576.72,
+      "w": 896.4,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-notif-delivery-a",
+        "type": "shape",
+        "name": "Card 2",
+        "shape": "rect",
+        "x": 91.8,
+        "y": 576.72,
+        "w": 896.4,
+        "h": 140.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#ffffff"
+        },
+        "radius": 32.400000000000006,
+        "shadow": {
+         "c": "#00000029",
+         "x": 0,
+         "y": 10.8,
+         "blur": 43.2
+        }
+       },
+       {
+        "id": "ap5c-notif-delivery-b",
+        "type": "shape",
+        "name": "Card icon 2 disc",
+        "shape": "ellipse",
+        "x": 118.8,
+        "y": 603.72,
+        "w": 86.4,
+        "h": 86.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#ffb4a2"
+        }
+       },
+       {
+        "id": "ap5c-notif-delivery-c",
+        "type": "icon",
+        "name": "Card icon 2",
+        "icon": "lucide:truck",
+        "x": 137.81,
+        "y": 622.73,
+        "w": 48.38,
+        "h": 48.38,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#3b0d0c"
+        }
+       },
+       {
+        "id": "ap5c-notif-delivery-d",
+        "type": "text",
+        "name": "Card title 2",
+        "x": 243,
+        "y": 602.64,
+        "w": 626.4,
+        "h": 46.95,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Out for delivery"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 31.3,
+        "weight": 700,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#3b0d0c"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-delivery-e",
+        "type": "text",
+        "name": "Card text 2",
+        "x": 243,
+        "y": 650.16,
+        "w": 712.8,
+        "h": 38.85,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Driver is 4 stops away"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 25.9,
+        "weight": 400,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#7a2e24"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-delivery-f",
+        "type": "text",
+        "name": "Card time 2",
+        "x": 880.2,
+        "y": 604.8,
+        "w": 86.4,
+        "h": 37.2,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "11:40"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 24.8,
+        "weight": 400,
+        "align": "right",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#7a2e24"
+        },
+        "autoH": true
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 650,
+        "delayMs": 1380,
+        "easing": "back-out"
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-delivery-n",
+      "type": "group",
+      "name": "Notification 3",
+      "x": 108,
+      "y": 745.2,
+      "w": 864,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-notif-delivery-h",
+        "type": "shape",
+        "name": "Card 3",
+        "shape": "rect",
+        "x": 108,
+        "y": 745.2,
+        "w": 864,
+        "h": 140.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#ffffff"
+        },
+        "radius": 32.400000000000006,
+        "shadow": {
+         "c": "#00000029",
+         "x": 0,
+         "y": 10.8,
+         "blur": 43.2
+        }
+       },
+       {
+        "id": "ap5c-notif-delivery-i",
+        "type": "shape",
+        "name": "Card icon 3 disc",
+        "shape": "ellipse",
+        "x": 135,
+        "y": 772.2,
+        "w": 86.4,
+        "h": 86.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#c4401b"
+        }
+       },
+       {
+        "id": "ap5c-notif-delivery-j",
+        "type": "icon",
+        "name": "Card icon 3",
+        "icon": "lucide:house",
+        "x": 154.01,
+        "y": 791.21,
+        "w": 48.38,
+        "h": 48.38,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#ffffff"
+        }
+       },
+       {
+        "id": "ap5c-notif-delivery-k",
+        "type": "text",
+        "name": "Card title 3",
+        "x": 259.2,
+        "y": 771.12,
+        "w": 594,
+        "h": 46.95,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Delivered"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 31.3,
+        "weight": 700,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#3b0d0c"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-delivery-l",
+        "type": "text",
+        "name": "Card text 3",
+        "x": 259.2,
+        "y": 818.64,
+        "w": 680.4,
+        "h": 38.85,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Left at your front door"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 25.9,
+        "weight": 400,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#7a2e24"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-delivery-m",
+        "type": "text",
+        "name": "Card time 3",
+        "x": 864,
+        "y": 773.28,
+        "w": 86.4,
+        "h": 37.2,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "now"
+         }
+        ],
+        "font": "dm-sans",
+        "size": 24.8,
+        "weight": 400,
+        "align": "right",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#7a2e24"
+        },
+        "autoH": true
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 650,
+        "delayMs": 1760,
+        "easing": "back-out"
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-delivery-o",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 972,
+      "w": 928.8,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "parcelpath.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2600
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5c-notif-delivery",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "square 1:1",
+    "topic:technology",
+    "topic:ecommerce",
+    "technology",
+    "tech",
+    "software",
+    "digital",
+    "delivery app",
+    "order tracking",
+    "logistics",
+    "ecommerce",
+    "coral",
+    "peach",
+    "friendly",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

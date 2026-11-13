@@ -1,0 +1,482 @@
+{
+ "id": "ap5b-sale-split-living",
+ "title": {
+  "en": "Living Room Sale Split Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "animated post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated social post",
+  "social media post",
+  "topic:lifestyle",
+  "topic:real-estate",
+  "sale",
+  "sale post",
+  "discount",
+  "offer",
+  "promotion",
+  "deal",
+  "furniture sale",
+  "sofa sale",
+  "living room",
+  "square",
+  "facebook post",
+  "facebook video",
+  "facebook",
+  "teal",
+  "aqua",
+  "calm",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "archivo-black",
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5b-sale-split-living",
+  "name": "Living Room Sale Split Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "ap5b-sale-split-living-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b6e6d"
+    },
+    "objects": [
+     {
+      "id": "ap5b-sale-split-living-0",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "interior-01",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 518.4,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 493,
+       "w": 1280,
+       "h": 614
+      },
+      "mask": {
+       "d": "M0 0H1V0.86L0 1Z"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "M0 0H1V0.86L0 1Z"
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-living-1",
+      "type": "shape",
+      "name": "Discount chip",
+      "shape": "path",
+      "x": 766.8,
+      "y": 352.08,
+      "w": 237.6,
+      "h": 237.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#06373a"
+      },
+      "d": "M118.8 0L136.5 18.2L159.4 7.2L169.9 30.3L195.2 27.8L197.1 53.1L221.7 59.4L214.8 83.9L235.8 98.2L221 118.8L235.8 139.4L214.8 153.7L221.7 178.2L197.1 184.5L195.2 209.8L169.9 207.3L159.4 230.4L136.5 219.4L118.8 237.6L101.1 219.4L78.2 230.4L67.7 207.3L42.4 209.8L40.5 184.5L15.9 178.2L22.8 153.7L1.8 139.4L16.6 118.8L1.8 98.2L22.8 83.9L15.9 59.4L40.5 53.1L42.4 27.8L67.7 30.3L78.2 7.2L101.1 18.2Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 2600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-living-2",
+      "type": "text",
+      "name": "Discount",
+      "x": 790.56,
+      "y": 454.71,
+      "w": 190.08,
+      "h": 32.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Save $200"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 33,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#e6f4f1"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 2600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-living-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 561.6,
+      "w": 724.46,
+      "h": 53.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Living room event"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 35.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-living-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 627.96,
+      "w": 724.46,
+      "h": 181.44,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sofas you will sink into"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 86.4,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 550
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-living-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 826.68,
+      "w": 724.46,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free delivery on orders over $500."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 36.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-living-6",
+      "type": "text",
+      "name": "Price",
+      "x": 75.6,
+      "y": 918,
+      "w": 201,
+      "h": 74.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$899"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 75.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1200
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-living-7",
+      "type": "text",
+      "name": "Old price",
+      "x": 309,
+      "y": 921.95,
+      "w": 134,
+      "h": 61.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1,099"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 41,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1350
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-living-8",
+      "type": "shape",
+      "name": "Strike line",
+      "shape": "rect",
+      "x": 305.76,
+      "y": 953.93,
+      "w": 140.48,
+      "h": 3.78,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1350
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-living-a",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 628.08,
+      "y": 924.48,
+      "w": 376.32,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 40.5,
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 800,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-living-9",
+      "type": "text",
+      "name": "Call to action",
+      "x": 657.2399999999999,
+      "y": 940.6800000000001,
+      "w": 318,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Browse sofas"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b6e6d"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 800,
+        "delayMs": 1500
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {
+   "interior-01": {
+    "id": "interior-01",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1600,
+    "url": "/templates/assets/interior-01.webp",
+    "name": "interior-01"
+   }
+  },
+  "meta": {
+   "templateId": "ap5b-sale-split-living",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated social post",
+    "social media post",
+    "topic:lifestyle",
+    "topic:real-estate",
+    "sale",
+    "sale post",
+    "discount",
+    "offer",
+    "promotion",
+    "deal",
+    "furniture sale",
+    "sofa sale",
+    "living room",
+    "square",
+    "facebook post",
+    "facebook video",
+    "facebook",
+    "teal",
+    "aqua",
+    "calm",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

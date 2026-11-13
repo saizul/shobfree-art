@@ -1,0 +1,658 @@
+{
+ "id": "vd5d-promo-event-market",
+ "title": {
+  "en": "Farmers Market Event Promo Video"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "video",
+  "youtube video",
+  "video template",
+  "landscape video",
+  "hd video",
+  "1080p",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "topic:food",
+  "topic:lifestyle",
+  "promo video",
+  "promotional video",
+  "video ad",
+  "advert",
+  "commercial",
+  "event promo",
+  "market",
+  "weekend event",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "coral",
+  "peach",
+  "friendly",
+  "rounded playful",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "nunito",
+  "fredoka"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vd5d-promo-event-market",
+  "name": "Farmers Market Event Promo Video",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vd5d-promo-event-market-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 140,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fff1ec"
+      },
+      {
+       "o": 1,
+       "c": "#ffe2d6"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vd5d-promo-event-market-0",
+      "type": "shape",
+      "name": "Arch shadow",
+      "shape": "path",
+      "x": 1186.8,
+      "y": 118.8,
+      "w": 614.4,
+      "h": 928.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a2"
+      },
+      "d": "M0 307.2L0 307.2L2.6 267.1L10.5 227.7L23.4 189.6L41.2 153.6L63.5 120.2L90 90L120.2 63.5L153.6 41.2L189.6 23.4L227.7 10.5L267.1 2.6L307.2 0L347.3 2.6L386.7 10.5L424.8 23.4L460.8 41.2L494.2 63.5L524.4 90L550.9 120.2L573.2 153.6L591 189.6L603.9 227.7L611.8 267.1L614.4 307.2L614.4 928.8L0 928.8Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-market-1",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "food-17",
+      "x": 1230,
+      "y": 75.6,
+      "w": 614.4,
+      "h": 928.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 71,
+       "y": 0,
+       "w": 1058,
+       "h": 1600
+      },
+      "mask": {
+       "frame": "arch"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "arch"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-market-2",
+      "type": "shape",
+      "name": "Calendar",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 216,
+      "h": 237.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 17.28,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 6.48,
+       "blur": 21.6
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-market-3",
+      "type": "shape",
+      "name": "Calendar strip",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 216,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "radius": 17.28,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-market-4",
+      "type": "text",
+      "name": "Month",
+      "x": 75.6,
+      "y": 84.24,
+      "w": 216,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "JUN"
+       }
+      ],
+      "font": "nunito",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-market-5",
+      "type": "text",
+      "name": "Day",
+      "x": 75.6,
+      "y": 164.43,
+      "w": 216,
+      "h": 124.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14"
+       }
+      ],
+      "font": "fredoka",
+      "size": 118.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-market-6",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 356.4,
+      "w": 1046.4,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Every Saturday"
+       }
+      ],
+      "font": "nunito",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b43b19"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-market-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 419.1,
+      "w": 1046.4,
+      "h": 204.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverside Farmers Market"
+       }
+      ],
+      "font": "fredoka",
+      "size": 97.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 850
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-market-8",
+      "type": "icon",
+      "name": "Detail 1 icon",
+      "icon": "lucide:clock",
+      "x": 75.6,
+      "y": 651.76,
+      "w": 38.02,
+      "h": 38.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1150
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-market-9",
+      "type": "text",
+      "name": "Detail 1",
+      "x": 134.35,
+      "y": 644.82,
+      "w": 987.65,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8 am to 1 pm"
+       }
+      ],
+      "font": "nunito",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1150
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-market-a",
+      "type": "icon",
+      "name": "Detail 2 icon",
+      "icon": "lucide:map-pin",
+      "x": 75.6,
+      "y": 725.26,
+      "w": 38.02,
+      "h": 38.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-market-b",
+      "type": "text",
+      "name": "Detail 2",
+      "x": 134.35,
+      "y": 718.32,
+      "w": 987.65,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverside Park, Main Gate"
+       }
+      ],
+      "font": "nunito",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-market-c",
+      "type": "icon",
+      "name": "Detail 3 icon",
+      "icon": "lucide:globe",
+      "x": 75.6,
+      "y": 798.76,
+      "w": 38.02,
+      "h": 38.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1450
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-market-d",
+      "type": "text",
+      "name": "Detail 3",
+      "x": 134.35,
+      "y": 791.82,
+      "w": 987.65,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "riversidemarket.example"
+       }
+      ],
+      "font": "nunito",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1450
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-market-f",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 928.8,
+      "w": 405.32,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "radius": 40.5,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1700
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-market-e",
+      "type": "text",
+      "name": "Call to action",
+      "x": 104.76000000000002,
+      "y": 945,
+      "w": 347,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Plan your visit"
+       }
+      ],
+      "font": "nunito",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fff1ec"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1700
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-market-g",
+      "type": "shape",
+      "name": "Plus marks",
+      "shape": "path",
+      "x": 1078.8,
+      "y": 874.8,
+      "w": 108,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "d": "M89.8 0.3L96.4 0.3L96.4 8.9L105 8.9L105 15.5L96.4 15.5L96.4 24.1L89.8 24.1L89.8 15.5L81.2 15.5L81.2 8.9L89.8 8.9ZM43.4 56.1L50.1 56.1L50.1 64.7L58.6 64.7L58.6 71.3L50.1 71.3L50.1 79.9L43.4 79.9L43.4 71.3L34.8 71.3L34.8 64.7L43.4 64.7ZM50.7 40.1L57.4 40.1L57.4 48.6L65.9 48.6L65.9 55.3L57.4 55.3L57.4 63.8L50.7 63.8L50.7 55.3L42.2 55.3L42.2 48.6L50.7 48.6ZM52.7 48.6L59.4 48.6L59.4 57.2L67.9 57.2L67.9 63.8L59.4 63.8L59.4 72.4L52.7 72.4L52.7 63.8L44.2 63.8L44.2 57.2L52.7 57.2Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1500
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {
+   "food-17": {
+    "id": "food-17",
+    "mime": "image/webp",
+    "w": 1200,
+    "h": 1600,
+    "url": "/templates/assets/food-17.webp",
+    "name": "food-17"
+   }
+  },
+  "meta": {
+   "templateId": "vd5d-promo-event-market",
+   "locale": "en",
+   "tags": [
+    "video",
+    "youtube video",
+    "video template",
+    "landscape video",
+    "hd video",
+    "1080p",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "topic:food",
+    "topic:lifestyle",
+    "promo video",
+    "promotional video",
+    "video ad",
+    "advert",
+    "commercial",
+    "event promo",
+    "market",
+    "weekend event",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "coral",
+    "peach",
+    "friendly",
+    "rounded playful",
+    "english"
+   ]
+  }
+ }
+}

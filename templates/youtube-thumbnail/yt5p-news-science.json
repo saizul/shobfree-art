@@ -1,0 +1,429 @@
+{
+ "id": "yt5p-news-science",
+ "title": {
+  "en": "Science News Thumbnail"
+ },
+ "category": "youtube-thumbnail",
+ "size": {
+  "w": 1280,
+  "h": 720,
+  "presetId": "yt-thumb"
+ },
+ "tags": [
+  "youtube thumbnail",
+  "video thumbnail",
+  "thumbnail",
+  "youtube",
+  "video cover",
+  "clickable thumbnail",
+  "topic:news",
+  "topic:science",
+  "high contrast",
+  "bold title",
+  "click worthy",
+  "science news",
+  "discovery",
+  "explainer",
+  "16:9",
+  "1280x720",
+  "landscape",
+  "channel art",
+  "creator",
+  "blue",
+  "light blue",
+  "trustworthy",
+  "condensed sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "source-sans-3",
+  "oswald"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "yt5p-news-science",
+  "name": "Science News Thumbnail",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1280,
+   "h": 720,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "yt-thumb"
+  },
+  "pages": [
+   {
+    "id": "yt5p-news-science-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#111111"
+    },
+    "objects": [
+     {
+      "id": "yt5p-news-science-0",
+      "type": "image",
+      "name": "Photo: night",
+      "asset": "night-02",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 350,
+       "w": 1600,
+       "h": 900
+      }
+     },
+     {
+      "id": "yt5p-news-science-1",
+      "type": "shape",
+      "name": "Shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 720,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#0b0b0bf0"
+        },
+        {
+         "o": 0.5,
+         "c": "#0b0b0bd1"
+        },
+        {
+         "o": 1,
+         "c": "#0b0b0b26"
+        }
+       ]
+      }
+     },
+     {
+      "id": "yt5p-news-science-3",
+      "type": "shape",
+      "name": "Kicker box",
+      "shape": "rect",
+      "x": 36,
+      "y": 36,
+      "w": 259.51,
+      "h": 44.65,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2563eb"
+      },
+      "radius": 4.32
+     },
+     {
+      "id": "yt5p-news-science-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 68.26,
+      "y": 45.68,
+      "w": 195,
+      "h": 25.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Science brief"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 23,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt5p-news-science-4",
+      "type": "shape",
+      "name": "Live dot",
+      "shape": "ellipse",
+      "x": 46.08,
+      "y": 51.85,
+      "w": 12.96,
+      "h": 12.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "yt5p-news-science-5",
+      "type": "text",
+      "name": "Date",
+      "x": 309.91,
+      "y": 45.37,
+      "w": 288,
+      "h": 30.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "This month"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 20.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e5e5e5"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt5p-news-science-6",
+      "type": "text",
+      "name": "Title",
+      "x": 36,
+      "y": 198.08,
+      "w": 793.6,
+      "h": 95.47,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A "
+       },
+       {
+        "text": "strange",
+        "fill": "#93c5fd"
+       }
+      ],
+      "font": "oswald",
+      "size": 93.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt5p-news-science-7",
+      "type": "text",
+      "name": "Title line 2",
+      "x": 36,
+      "y": 297.87,
+      "w": 793.6,
+      "h": 95.47,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "signal from"
+       }
+      ],
+      "font": "oswald",
+      "size": 93.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt5p-news-science-8",
+      "type": "text",
+      "name": "Title line 3",
+      "x": 36,
+      "y": 397.66,
+      "w": 793.6,
+      "h": 95.47,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "deep space"
+       }
+      ],
+      "font": "oswald",
+      "size": 93.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt5p-news-science-9",
+      "type": "shape",
+      "name": "Ticker band",
+      "shape": "rect",
+      "x": 0,
+      "y": 648,
+      "w": 1280,
+      "h": 72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "yt5p-news-science-b",
+      "type": "shape",
+      "name": "Ticker label box",
+      "shape": "rect",
+      "x": 0,
+      "y": 648,
+      "w": 165.34,
+      "h": 72.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2563eb"
+      },
+      "radius": 0
+     },
+     {
+      "id": "yt5p-news-science-a",
+      "type": "text",
+      "name": "Ticker label",
+      "x": 39.17,
+      "y": 670.54,
+      "w": 87,
+      "h": 26.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Space"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 24.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "yt5p-news-science-c",
+      "type": "text",
+      "name": "Ticker text",
+      "x": 183.34,
+      "y": 670.32,
+      "w": 1071.46,
+      "h": 32.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Meteor shower peak  ·  New moon dates  ·  Ask a scientist"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 21.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "night-02": {
+    "id": "night-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1600,
+    "url": "/templates/assets/night-02.webp",
+    "name": "night-02"
+   }
+  },
+  "meta": {
+   "templateId": "yt5p-news-science",
+   "locale": "en",
+   "tags": [
+    "youtube thumbnail",
+    "video thumbnail",
+    "thumbnail",
+    "youtube",
+    "video cover",
+    "clickable thumbnail",
+    "topic:news",
+    "topic:science",
+    "high contrast",
+    "bold title",
+    "click worthy",
+    "science news",
+    "discovery",
+    "explainer",
+    "16:9",
+    "1280x720",
+    "landscape",
+    "channel art",
+    "creator",
+    "blue",
+    "light blue",
+    "trustworthy",
+    "condensed sans",
+    "english"
+   ]
+  }
+ }
+}

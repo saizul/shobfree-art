@@ -1,0 +1,435 @@
+{
+ "id": "da5f-split-sneaker-lb",
+ "title": {
+  "en": "Sneaker Drop Leaderboard Banner"
+ },
+ "category": "display-ad",
+ "size": {
+  "w": 728,
+  "h": 90,
+  "presetId": "ad-leaderboard"
+ },
+ "tags": [
+  "display ad",
+  "banner ad",
+  "web banner",
+  "online ad",
+  "advertising",
+  "ad banner",
+  "google display ad",
+  "programmatic ad",
+  "topic:fashion",
+  "topic:fitness",
+  "animated",
+  "animation",
+  "motion",
+  "animated banner",
+  "html5 banner",
+  "animated ad",
+  "gif",
+  "gif banner",
+  "video",
+  "mp4",
+  "retail ad",
+  "shopping ad",
+  "ecommerce banner",
+  "product ad",
+  "sneakers",
+  "shoes ad",
+  "728x90",
+  "leaderboard",
+  "leaderboard ad",
+  "header banner",
+  "top banner",
+  "black",
+  "lime green",
+  "energetic",
+  "bold condensed",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "outfit",
+  "roboto",
+  "anton"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "da5f-split-sneaker-lb",
+  "name": "Sneaker Drop Leaderboard Banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 728,
+   "h": 90,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ad-leaderboard"
+  },
+  "pages": [
+   {
+    "id": "da5f-split-sneaker-lb-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#27272a"
+    },
+    "objects": [
+     {
+      "id": "da5f-split-sneaker-lb-0",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "shoes-01",
+      "x": 134,
+      "y": 0,
+      "w": 168,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 479,
+       "w": 1200,
+       "h": 643
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 900,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 6000,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-split-sneaker-lb-1",
+      "type": "shape",
+      "name": "Accent rule",
+      "shape": "rect",
+      "x": 132,
+      "y": 0,
+      "w": 4,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 600,
+        "delayMs": 200
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-split-sneaker-lb-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 38.3,
+      "y": 37.3,
+      "w": 73,
+      "h": 15.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stride Lab"
+       }
+      ],
+      "font": "outfit",
+      "size": 14,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-split-sneaker-lb-3",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "rect",
+      "x": 10,
+      "y": 34,
+      "w": 22,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 4.84,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-split-sneaker-lb-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 318,
+      "y": 21.01,
+      "w": 221,
+      "h": 20.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Just dropped"
+       }
+      ],
+      "font": "roboto",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 300
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-split-sneaker-lb-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 318,
+      "y": 41.49,
+      "w": 221,
+      "h": 27.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Run lighter today"
+       }
+      ],
+      "font": "anton",
+      "size": 27.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 650,
+        "delayMs": 450
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-split-sneaker-lb-8",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 572,
+      "y": 26.63,
+      "w": 142,
+      "h": 36.75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 18.375,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-split-sneaker-lb-7",
+      "type": "text",
+      "name": "Call to action",
+      "x": 585.5,
+      "y": 34.13,
+      "w": 115,
+      "h": 21.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop shoes"
+       }
+      ],
+      "font": "roboto",
+      "size": 15,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     }
+    ],
+    "durationMs": 7500
+   }
+  ],
+  "assets": {
+   "shoes-01": {
+    "id": "shoes-01",
+    "mime": "image/webp",
+    "w": 1200,
+    "h": 1600,
+    "url": "/templates/assets/shoes-01.webp",
+    "name": "shoes-01"
+   }
+  },
+  "meta": {
+   "templateId": "da5f-split-sneaker-lb",
+   "locale": "en",
+   "tags": [
+    "display ad",
+    "banner ad",
+    "web banner",
+    "online ad",
+    "advertising",
+    "ad banner",
+    "google display ad",
+    "programmatic ad",
+    "topic:fashion",
+    "topic:fitness",
+    "animated",
+    "animation",
+    "motion",
+    "animated banner",
+    "html5 banner",
+    "animated ad",
+    "gif",
+    "gif banner",
+    "video",
+    "mp4",
+    "retail ad",
+    "shopping ad",
+    "ecommerce banner",
+    "product ad",
+    "sneakers",
+    "shoes ad",
+    "728x90",
+    "leaderboard",
+    "leaderboard ad",
+    "header banner",
+    "top banner",
+    "black",
+    "lime green",
+    "energetic",
+    "bold condensed",
+    "english"
+   ]
+  }
+ }
+}

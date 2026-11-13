@@ -1,0 +1,512 @@
+{
+ "id": "id5s-swiss-library",
+ "title": {
+  "en": "Library Card Swiss Style"
+ },
+ "category": "id-card",
+ "size": {
+  "w": 638,
+  "h": 1016,
+  "presetId": "id-card"
+ },
+ "tags": [
+  "id card",
+  "identity card",
+  "badge",
+  "lanyard badge",
+  "photo id",
+  "id badge",
+  "name badge",
+  "topic:education",
+  "topic:bold",
+  "library card",
+  "public library",
+  "yellow",
+  "borrower card",
+  "reader",
+  "54 x 86 mm",
+  "cr80",
+  "portrait badge",
+  "printable",
+  "template",
+  "editable",
+  "print",
+  "black",
+  "bold",
+  "condensed type",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "archivo-black",
+  "bebas-neue",
+  "ibm-plex-mono"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffd23f",
+  "#1a1a1a",
+  "#c81e4a",
+  "#3a3424"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "id5s-swiss-library",
+  "name": "Library Card Swiss Style",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 638,
+   "h": 1016,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "id-card"
+  },
+  "pages": [
+   {
+    "id": "id5s-swiss-library-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffd23f"
+    },
+    "objects": [
+     {
+      "id": "id5s-swiss-library-0",
+      "type": "shape",
+      "name": "Top bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 638,
+      "h": 15.31,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "id5s-swiss-library-1",
+      "type": "shape",
+      "name": "Grid line 1",
+      "shape": "rect",
+      "x": 158.75,
+      "y": 0,
+      "w": 1.5,
+      "h": 1016,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e8c03b"
+      }
+     },
+     {
+      "id": "id5s-swiss-library-2",
+      "type": "shape",
+      "name": "Grid line 2",
+      "shape": "rect",
+      "x": 318.25,
+      "y": 0,
+      "w": 1.5,
+      "h": 1016,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e8c03b"
+      }
+     },
+     {
+      "id": "id5s-swiss-library-3",
+      "type": "shape",
+      "name": "Grid line 3",
+      "shape": "rect",
+      "x": 477.75,
+      "y": 0,
+      "w": 1.5,
+      "h": 1016,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e8c03b"
+      }
+     },
+     {
+      "id": "id5s-swiss-library-4",
+      "type": "shape",
+      "name": "Lanyard slot",
+      "shape": "rect",
+      "x": 267.96,
+      "y": 35.09,
+      "w": 102.08,
+      "h": 19.14,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd95c"
+      },
+      "radius": 9.57,
+      "stroke": {
+       "c": "#0000002e",
+       "w": 2
+      }
+     },
+     {
+      "id": "id5s-swiss-library-5",
+      "type": "text",
+      "name": "Organisation",
+      "x": 38.28,
+      "y": 76.56,
+      "w": 357.28,
+      "h": 93.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Maple Street Library"
+       }
+      ],
+      "font": "inter",
+      "size": 32.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-swiss-library-6",
+      "type": "shape",
+      "name": "Photo frame",
+      "shape": "rect",
+      "x": 408.32,
+      "y": 76.56,
+      "w": 191.4,
+      "h": 229.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "id": "diagonal",
+       "c1": "#baaf89",
+       "c2": "#ffefb9",
+       "scale": 1.37
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "id5s-swiss-library-8",
+      "type": "text",
+      "name": "Initials",
+      "x": 25.52,
+      "y": 255.2,
+      "w": 395.56,
+      "h": 206.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "GK"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 229,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.9,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-swiss-library-9",
+      "type": "text",
+      "name": "Name",
+      "x": 38.28,
+      "y": 474.06,
+      "w": 561.44,
+      "h": 81.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Grace Kim"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 79.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-swiss-library-a",
+      "type": "text",
+      "name": "Role",
+      "x": 38.28,
+      "y": 564.39,
+      "w": 561.44,
+      "h": 48.14,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Adult member"
+       }
+      ],
+      "font": "inter",
+      "size": 33.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-swiss-library-b",
+      "type": "shape",
+      "name": "Table rule",
+      "shape": "rect",
+      "x": 38.28,
+      "y": 624.29,
+      "w": 561.44,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      }
+     },
+     {
+      "id": "id5s-swiss-library-c",
+      "type": "text",
+      "name": "Branch label",
+      "x": 38.28,
+      "y": 638.05,
+      "w": 255.2,
+      "h": 46.69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Branch"
+       }
+      ],
+      "font": "inter",
+      "size": 32.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-swiss-library-d",
+      "type": "text",
+      "name": "Branch",
+      "x": 287.1,
+      "y": 638.05,
+      "w": 312.62,
+      "h": 37.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Maple Street"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 40.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-swiss-library-e",
+      "type": "shape",
+      "name": "Branch rule",
+      "shape": "rect",
+      "x": 38.28,
+      "y": 691.65,
+      "w": 561.44,
+      "h": 1.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c6a436"
+      }
+     },
+     {
+      "id": "id5s-swiss-library-f",
+      "type": "text",
+      "name": "Valid label",
+      "x": 38.28,
+      "y": 702.6,
+      "w": 255.2,
+      "h": 46.69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Valid"
+       }
+      ],
+      "font": "inter",
+      "size": 32.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3a3424"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-swiss-library-g",
+      "type": "text",
+      "name": "Valid",
+      "x": 287.1,
+      "y": 702.6,
+      "w": 312.62,
+      "h": 37.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12/2029"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 40.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-swiss-library-h",
+      "type": "shape",
+      "name": "Valid rule",
+      "shape": "rect",
+      "x": 38.28,
+      "y": 756.2,
+      "w": 561.44,
+      "h": 1.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c6a436"
+      }
+     },
+     {
+      "id": "id5s-swiss-library-i",
+      "type": "text",
+      "name": "ID number",
+      "x": 38.28,
+      "y": 942.94,
+      "w": 561.44,
+      "h": 34.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "LPL-88213"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 32.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1a1a1a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "id5s-swiss-library",
+   "locale": "en",
+   "tags": [
+    "id card",
+    "identity card",
+    "badge",
+    "lanyard badge",
+    "photo id",
+    "id badge",
+    "name badge",
+    "topic:education",
+    "topic:bold",
+    "library card",
+    "public library",
+    "yellow",
+    "borrower card",
+    "reader",
+    "54 x 86 mm",
+    "cr80",
+    "portrait badge",
+    "printable",
+    "template",
+    "editable",
+    "print",
+    "black",
+    "bold",
+    "condensed type",
+    "english"
+   ]
+  }
+ }
+}

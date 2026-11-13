@@ -1,0 +1,491 @@
+{
+ "id": "da5f-home-cottage-half",
+ "title": {
+  "en": "Cottage Listing Static Half Page"
+ },
+ "category": "display-ad",
+ "size": {
+  "w": 300,
+  "h": 600,
+  "presetId": "ad-halfpage"
+ },
+ "tags": [
+  "display ad",
+  "banner ad",
+  "web banner",
+  "online ad",
+  "advertising",
+  "ad banner",
+  "google display ad",
+  "programmatic ad",
+  "topic:real-estate",
+  "static banner",
+  "static ad",
+  "image ad",
+  "real estate ad",
+  "property banner",
+  "home listing ad",
+  "cottage",
+  "country home",
+  "300x600",
+  "half page ad",
+  "large skyscraper",
+  "half page banner",
+  "pink",
+  "rose",
+  "soft",
+  "script",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "outfit",
+  "cormorant-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "da5f-home-cottage-half",
+  "name": "Cottage Listing Static Half Page",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 300,
+   "h": 600,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ad-halfpage"
+  },
+  "pages": [
+   {
+    "id": "da5f-home-cottage-half-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "da5f-home-cottage-half-0",
+      "type": "shape",
+      "name": "Art panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 300,
+      "w": 300,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0dcd5"
+      }
+     },
+     {
+      "id": "da5f-home-cottage-half-1",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "realestate-01",
+      "x": 79.24,
+      "y": 324.19,
+      "w": 141.52,
+      "h": 181.44,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 266,
+       "y": 0,
+       "w": 749,
+       "h": 960
+      },
+      "mask": {
+       "frame": "arch"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "arch"
+      }
+     },
+     {
+      "id": "da5f-home-cottage-half-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 48.3,
+      "y": 26.3,
+      "w": 94,
+      "h": 15.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Meadow & Co"
+       }
+      ],
+      "font": "outfit",
+      "size": 14,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "da5f-home-cottage-half-3",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "path",
+      "x": 20,
+      "y": 23,
+      "w": 22,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "d": "M0 22L0 9.9L2.2 9.1L2.3 8.4L2.5 7.6L2.7 6.8L3 6.1L3.3 5.4L3.7 4.7L4.1 4.1L4.6 3.5L5.1 2.9L5.7 2.4L6.3 1.9L6.9 1.5L7.6 1.1L8.3 0.8L9 0.5L9.8 0.3L10.6 0.1L11.3 0L12.1 0L22 0L22 9.9L22 12.9L21.9 13.6L21.7 14.4L21.4 15.2L21.1 15.9L20.7 16.6L20.2 17.3L19.7 17.9L19.1 18.5L18.5 19.1L17.8 19.6L17 20.1L16.2 20.5L15.4 20.9L14.5 21.2L13.6 21.5L12.7 21.7L11.8 21.9L10.8 22L9.9 22Z"
+     },
+     {
+      "id": "da5f-home-cottage-half-e",
+      "type": "text",
+      "name": "Kicker",
+      "x": 20,
+      "y": 85.84,
+      "w": 260,
+      "h": 17.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Country cottage"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 14.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "da5f-home-cottage-half-f",
+      "type": "text",
+      "name": "Headline",
+      "x": 20,
+      "y": 105.72,
+      "w": 260,
+      "h": 37.49,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Roses at the gate"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 35.7,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "da5f-home-cottage-half-g",
+      "type": "text",
+      "name": "Subheading",
+      "x": 20,
+      "y": 146.03,
+      "w": 260,
+      "h": 47.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A quiet two-bed with a wood stove and an acre of garden."
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 16.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "da5f-home-cottage-half-h",
+      "type": "text",
+      "name": "Price",
+      "x": 20,
+      "y": 195.89,
+      "w": 100,
+      "h": 43.47,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$298k"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 41.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "da5f-home-cottage-half-i",
+      "type": "icon",
+      "name": "Fact icon 1",
+      "icon": "lucide:bed-double",
+      "x": 20,
+      "y": 243.18,
+      "w": 15.4,
+      "h": 15.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "da5f-home-cottage-half-j",
+      "type": "text",
+      "name": "Fact 1",
+      "x": 41,
+      "y": 242.18,
+      "w": 28,
+      "h": 21.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2 bd"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 15.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "da5f-home-cottage-half-k",
+      "type": "icon",
+      "name": "Fact icon 2",
+      "icon": "lucide:bath",
+      "x": 84.4,
+      "y": 243.18,
+      "w": 15.4,
+      "h": 15.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "da5f-home-cottage-half-l",
+      "type": "text",
+      "name": "Fact 2",
+      "x": 105.4,
+      "y": 242.18,
+      "w": 25,
+      "h": 21.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 ba"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 15.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "da5f-home-cottage-half-m",
+      "type": "icon",
+      "name": "Fact icon 3",
+      "icon": "lucide:ruler",
+      "x": 145.8,
+      "y": 243.18,
+      "w": 15.4,
+      "h": 15.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      }
+     },
+     {
+      "id": "da5f-home-cottage-half-n",
+      "type": "text",
+      "name": "Fact 3",
+      "x": 166.8,
+      "y": 242.18,
+      "w": 35,
+      "h": 21.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 acre"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 15.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "da5f-home-cottage-half-p",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 20,
+      "y": 536,
+      "w": 271.6,
+      "h": 38.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 19.125,
+      "stroke": {
+       "c": "#9e4f5c",
+       "w": 2
+      }
+     },
+     {
+      "id": "da5f-home-cottage-half-o",
+      "type": "text",
+      "name": "Call to action",
+      "x": 35.3,
+      "y": 544.5,
+      "w": 241,
+      "h": 21.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Arrange a viewing"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 17,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "realestate-01": {
+    "id": "realestate-01",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/realestate-01.webp",
+    "name": "realestate-01"
+   }
+  },
+  "meta": {
+   "templateId": "da5f-home-cottage-half",
+   "locale": "en",
+   "tags": [
+    "display ad",
+    "banner ad",
+    "web banner",
+    "online ad",
+    "advertising",
+    "ad banner",
+    "google display ad",
+    "programmatic ad",
+    "topic:real-estate",
+    "static banner",
+    "static ad",
+    "image ad",
+    "real estate ad",
+    "property banner",
+    "home listing ad",
+    "cottage",
+    "country home",
+    "300x600",
+    "half page ad",
+    "large skyscraper",
+    "half page banner",
+    "pink",
+    "rose",
+    "soft",
+    "script",
+    "english"
+   ]
+  }
+ }
+}

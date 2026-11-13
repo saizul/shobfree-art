@@ -1,6 +1,6 @@
 ---
 /** Rich site footer: brand, templates, themes, makers, legal; subtle developer credit on the bottom line. */
-import { MAKERS } from '../data/makers';
+import { liveMakers } from '../lib/makers';
 import { UI, localePath, type Lang } from '../lib/i18n';
 import { galleryCategories, liveTopics } from '../lib/gallery';
 interface Props { lang: Lang }
@@ -38,7 +38,7 @@ const site = [
         </div>
         <div class="ftr__makers">
           <h2>{t.makers}</h2>
-          <ul>{MAKERS.map((m) => <li><a href={localePath(lang, `/${m.slug}/`)}>{`${m.en.label} maker`}</a></li>)}</ul>
+          <ul>{liveMakers().map((m) => <li><a href={localePath(lang, `/${m.slug}/`)}>{`${m.en.label} maker`}</a></li>)}</ul>
         </div>
         <div>
           <h2>ShobFree Art</h2>

@@ -1,0 +1,416 @@
+{
+ "id": "eh5r-order-packed",
+ "title": {
+  "en": "Order Packed Status Email Banner"
+ },
+ "category": "email-header",
+ "size": {
+  "w": 1200,
+  "h": 400,
+  "presetId": "email-header"
+ },
+ "tags": [
+  "email header",
+  "email banner",
+  "newsletter header",
+  "email marketing",
+  "mailchimp header",
+  "email design",
+  "shop email",
+  "topic:ecommerce",
+  "topic:nature",
+  "order update",
+  "packed",
+  "transactional email",
+  "1200x400",
+  "newsletter",
+  "mint green",
+  "green",
+  "fresh",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "eh5r-order-packed",
+  "name": "Order Packed Status Email Banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 400,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "email-header"
+  },
+  "pages": [
+   {
+    "id": "eh5r-order-packed-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "eh5r-order-packed-0",
+      "type": "text",
+      "name": "Order line",
+      "x": 32,
+      "y": 32,
+      "w": 1136,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Greenroom   ·   Order #GR-8812"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 14.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "eh5r-order-packed-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 32,
+      "y": 57.6,
+      "w": 1136,
+      "h": 43.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "We are packing your plants"
+       }
+      ],
+      "font": "poppins",
+      "size": 40,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "eh5r-order-packed-2",
+      "type": "shape",
+      "name": "Track",
+      "shape": "rect",
+      "x": 168,
+      "y": 204,
+      "w": 864,
+      "h": 4.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b1f"
+      }
+     },
+     {
+      "id": "eh5r-order-packed-3",
+      "type": "shape",
+      "name": "Track done",
+      "shape": "rect",
+      "x": 168,
+      "y": 204,
+      "w": 288,
+      "h": 4.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      }
+     },
+     {
+      "id": "eh5r-order-packed-4",
+      "type": "shape",
+      "name": "Step dot 1",
+      "shape": "ellipse",
+      "x": 154.4,
+      "y": 192.8,
+      "w": 27.2,
+      "h": 27.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "stroke": {
+       "c": "#047857",
+       "w": 2.4
+      }
+     },
+     {
+      "id": "eh5r-order-packed-5",
+      "type": "text",
+      "name": "Step 1",
+      "x": 24,
+      "y": 242.4,
+      "w": 288,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ordered"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 17.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "eh5r-order-packed-6",
+      "type": "shape",
+      "name": "Step dot 2",
+      "shape": "ellipse",
+      "x": 428,
+      "y": 178.4,
+      "w": 56,
+      "h": 56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "stroke": {
+       "c": "#047857",
+       "w": 2.4
+      }
+     },
+     {
+      "id": "eh5r-order-packed-7",
+      "type": "icon",
+      "name": "Current step icon",
+      "icon": "lucide:package",
+      "x": 439.2,
+      "y": 189.6,
+      "w": 33.6,
+      "h": 33.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "eh5r-order-packed-8",
+      "type": "text",
+      "name": "Step 2",
+      "x": 312,
+      "y": 242.4,
+      "w": 288,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Packed"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 17.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "eh5r-order-packed-9",
+      "type": "shape",
+      "name": "Step dot 3",
+      "shape": "ellipse",
+      "x": 730.4,
+      "y": 192.8,
+      "w": 27.2,
+      "h": 27.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "stroke": {
+       "c": "#064e3b4d",
+       "w": 2.4
+      }
+     },
+     {
+      "id": "eh5r-order-packed-a",
+      "type": "text",
+      "name": "Step 3",
+      "x": 600,
+      "y": 242.4,
+      "w": 288,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shipped"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 17.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "eh5r-order-packed-b",
+      "type": "shape",
+      "name": "Step dot 4",
+      "shape": "ellipse",
+      "x": 1018.4,
+      "y": 192.8,
+      "w": 27.2,
+      "h": 27.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "stroke": {
+       "c": "#064e3b4d",
+       "w": 2.4
+      }
+     },
+     {
+      "id": "eh5r-order-packed-c",
+      "type": "text",
+      "name": "Step 4",
+      "x": 888,
+      "y": 242.4,
+      "w": 288,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Delivered"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 17.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "eh5r-order-packed-d",
+      "type": "text",
+      "name": "Details",
+      "x": 32,
+      "y": 353.6,
+      "w": 1136,
+      "h": 21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Carefully wrapped and ready to ship tomorrow"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 14,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "eh5r-order-packed",
+   "locale": "en",
+   "tags": [
+    "email header",
+    "email banner",
+    "newsletter header",
+    "email marketing",
+    "mailchimp header",
+    "email design",
+    "shop email",
+    "topic:ecommerce",
+    "topic:nature",
+    "order update",
+    "packed",
+    "transactional email",
+    "1200x400",
+    "newsletter",
+    "mint green",
+    "green",
+    "fresh",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

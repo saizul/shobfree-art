@@ -1,0 +1,579 @@
+{
+ "id": "rl5a-list-townhouse",
+ "title": {
+  "en": "Townhouse Listing Reel"
+ },
+ "category": "reel",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "video-vertical"
+ },
+ "tags": [
+  "reel",
+  "instagram reel",
+  "tiktok",
+  "tiktok video",
+  "youtube shorts",
+  "shorts",
+  "short video",
+  "vertical video",
+  "video",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "9:16",
+  "topic:real-estate",
+  "just listed",
+  "listing",
+  "open house",
+  "property",
+  "realtor",
+  "cream",
+  "orange",
+  "warm",
+  "elegant serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display",
+  "montserrat"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "rl5a-list-townhouse",
+  "name": "Townhouse Listing Reel",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-vertical"
+  },
+  "pages": [
+   {
+    "id": "rl5a-list-townhouse-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f7f3ec"
+    },
+    "objects": [
+     {
+      "id": "rl5a-list-townhouse-0",
+      "type": "image",
+      "name": "Photo: homes",
+      "asset": "realestate-04",
+      "x": 86.4,
+      "y": 156,
+      "w": 907.2,
+      "h": 960,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 186,
+       "y": 0,
+       "w": 907,
+       "h": 960
+      },
+      "mask": {
+       "frame": "arch"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "arch"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "rl5a-list-townhouse-1",
+      "type": "shape",
+      "name": "Seal",
+      "shape": "ellipse",
+      "x": 712.8,
+      "y": 889.2,
+      "w": 324,
+      "h": 324,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 700
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 2600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "rl5a-list-townhouse-2",
+      "type": "shape",
+      "name": "Seal ring",
+      "shape": "path",
+      "x": 734.4,
+      "y": 910.8,
+      "w": 280.8,
+      "h": 280.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffb3"
+      },
+      "d": "M140.4 0A140.4 140.4 0 1 1 140.2 0L140.2 4.3A136.1 136.1 0 1 0 140.4 4.3Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "rl5a-list-townhouse-3",
+      "type": "text",
+      "name": "Seal text",
+      "x": 756,
+      "y": 986.4,
+      "w": 237.6,
+      "h": 91.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Open house Sat 11–1"
+       }
+      ],
+      "font": "lato",
+      "size": 30.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "rl5a-list-townhouse-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 1180.8,
+      "w": 562.46,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Just listed"
+       }
+      ],
+      "font": "lato",
+      "size": 33.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "rl5a-list-townhouse-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 1234.8,
+      "w": 907.2,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Georgian townhouse"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 81,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1000
+       }
+      }
+     },
+     {
+      "id": "rl5a-list-townhouse-6",
+      "type": "text",
+      "name": "Address",
+      "x": 86.4,
+      "y": 1429.2,
+      "w": 907.2,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9 Cedar Terrace, Old Town"
+       }
+      ],
+      "font": "lato",
+      "size": 36.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1200
+       }
+      }
+     },
+     {
+      "id": "rl5a-list-townhouse-7",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 1504.8,
+      "w": 907.2,
+      "h": 3.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e7dccb"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 600,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "rl5a-list-townhouse-8",
+      "type": "icon",
+      "name": "Stat 1 icon",
+      "icon": "lucide:bed-double",
+      "x": 86.4,
+      "y": 1548,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "rl5a-list-townhouse-9",
+      "type": "text",
+      "name": "Stat 1",
+      "x": 172.8,
+      "y": 1554.48,
+      "w": 205.2,
+      "h": 51.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3 beds"
+       }
+      ],
+      "font": "montserrat",
+      "size": 41,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "rl5a-list-townhouse-a",
+      "type": "icon",
+      "name": "Stat 2 icon",
+      "icon": "lucide:bath",
+      "x": 388.8,
+      "y": 1548,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1680
+       }
+      }
+     },
+     {
+      "id": "rl5a-list-townhouse-b",
+      "type": "text",
+      "name": "Stat 2",
+      "x": 475.2,
+      "y": 1554.48,
+      "w": 205.2,
+      "h": 51.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2 baths"
+       }
+      ],
+      "font": "montserrat",
+      "size": 41,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1680
+       }
+      }
+     },
+     {
+      "id": "rl5a-list-townhouse-c",
+      "type": "icon",
+      "name": "Stat 3 icon",
+      "icon": "lucide:ruler",
+      "x": 691.2,
+      "y": 1548,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1860
+       }
+      }
+     },
+     {
+      "id": "rl5a-list-townhouse-d",
+      "type": "text",
+      "name": "Stat 3",
+      "x": 777.6,
+      "y": 1554.48,
+      "w": 205.2,
+      "h": 47.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1,640 sq ft"
+       }
+      ],
+      "font": "montserrat",
+      "size": 37.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1860
+       }
+      }
+     },
+     {
+      "id": "rl5a-list-townhouse-e",
+      "type": "text",
+      "name": "Price",
+      "x": 86.4,
+      "y": 1666.8,
+      "w": 907.2,
+      "h": 121.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$740,000"
+       }
+      ],
+      "font": "montserrat",
+      "size": 97.2,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 2200
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 2200,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 6000
+   }
+  ],
+  "assets": {
+   "realestate-04": {
+    "id": "realestate-04",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/realestate-04.webp",
+    "name": "realestate-04"
+   }
+  },
+  "meta": {
+   "templateId": "rl5a-list-townhouse",
+   "locale": "en",
+   "tags": [
+    "reel",
+    "instagram reel",
+    "tiktok",
+    "tiktok video",
+    "youtube shorts",
+    "shorts",
+    "short video",
+    "vertical video",
+    "video",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "9:16",
+    "topic:real-estate",
+    "just listed",
+    "listing",
+    "open house",
+    "property",
+    "realtor",
+    "cream",
+    "orange",
+    "warm",
+    "elegant serif",
+    "english"
+   ]
+  }
+ }
+}

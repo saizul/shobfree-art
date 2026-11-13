@@ -1,0 +1,460 @@
+{
+ "id": "vd5d-end-next-docu",
+ "title": {
+  "en": "Documentary Next Episode Screen"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "video",
+  "youtube video",
+  "video template",
+  "landscape video",
+  "hd video",
+  "1080p",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "topic:news",
+  "youtube outro",
+  "end screen",
+  "end card",
+  "outro",
+  "video ending",
+  "subscribe",
+  "next episode",
+  "documentary",
+  "series",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "grey",
+  "neutral",
+  "understated",
+  "classic",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cinzel",
+  "eb-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f5f5f4",
+  "#1c1917",
+  "#292524",
+  "#a8a29e",
+  "#44403c"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vd5d-end-next-docu",
+  "name": "Documentary Next Episode Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vd5d-end-next-docu-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f5f5f4"
+    },
+    "objects": [
+     {
+      "id": "vd5d-end-next-docu-0",
+      "type": "shape",
+      "name": "Right panel",
+      "shape": "rect",
+      "x": 960,
+      "y": 0,
+      "w": 960,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e7e5e4"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-docu-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 305.08,
+      "w": 729.6,
+      "h": 43.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Next episode"
+       }
+      ],
+      "font": "cinzel",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "typewriter",
+        "ms": 700,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-docu-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 361.29,
+      "w": 729.6,
+      "h": 190.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The River Keepers"
+       }
+      ],
+      "font": "cinzel",
+      "size": 86.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 450
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-docu-3",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 572.97,
+      "w": 729.6,
+      "h": 50.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Episode three of Waterline"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 35,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-docu-4",
+      "type": "shape",
+      "name": "Chevrons",
+      "shape": "path",
+      "x": 75.6,
+      "y": 874.8,
+      "w": 194.4,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "d": "M0 0L19.4 0L55.1 32.4L19.4 64.8L0 64.8L35.6 32.4ZM64.8 0L84.2 0L119.9 32.4L84.2 64.8L64.8 64.8L100.4 32.4ZM129.6 0L149 0L184.7 32.4L149 64.8L129.6 64.8L165.2 32.4Z",
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 800,
+        "delayMs": 1000
+       },
+       "emphasis": {
+        "type": "hop",
+        "ms": 1400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-docu-5",
+      "type": "shape",
+      "name": "Timer track",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 982.8,
+      "w": 729.6,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d6d3d1"
+      },
+      "radius": 5.4,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1000
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-docu-6",
+      "type": "shape",
+      "name": "Timer bar",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 982.8,
+      "w": 452.35,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "radius": 5.4,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 1400,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-docu-7",
+      "type": "shape",
+      "name": "Card shadow",
+      "shape": "rect",
+      "x": 1059.6,
+      "y": 313.2,
+      "w": 806.4,
+      "h": 453.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#29252480"
+      },
+      "radius": 17.28,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-docu-8",
+      "type": "shape",
+      "name": "Next video frame",
+      "shape": "rect",
+      "x": 1038,
+      "y": 291.6,
+      "w": 806.4,
+      "h": 453.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "id": "diagonal",
+       "c1": "#acaaa9",
+       "c2": "#e6e5e3",
+       "scale": 3.24
+      },
+      "radius": 17.28,
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-docu-a",
+      "type": "shape",
+      "name": "Next video play button",
+      "shape": "ellipse",
+      "x": 1382.23,
+      "y": 459.43,
+      "w": 117.94,
+      "h": 117.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-docu-b",
+      "type": "shape",
+      "name": "Next video play icon",
+      "shape": "path",
+      "x": 1415.25,
+      "y": 486.56,
+      "w": 63.69,
+      "h": 63.69,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M14 7.6L57.3 31.8L14 56Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-docu-c",
+      "type": "text",
+      "name": "Next video title",
+      "x": 1038,
+      "y": 760.32,
+      "w": 806.4,
+      "h": 37.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Episode 3"
+       }
+      ],
+      "font": "cinzel",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vd5d-end-next-docu",
+   "locale": "en",
+   "tags": [
+    "video",
+    "youtube video",
+    "video template",
+    "landscape video",
+    "hd video",
+    "1080p",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "topic:news",
+    "youtube outro",
+    "end screen",
+    "end card",
+    "outro",
+    "video ending",
+    "subscribe",
+    "next episode",
+    "documentary",
+    "series",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "grey",
+    "neutral",
+    "understated",
+    "classic",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,656 @@
+{
+ "id": "vd5d-promo-event-concert",
+ "title": {
+  "en": "Live Concert Event Promo Video"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "video",
+  "youtube video",
+  "video template",
+  "landscape video",
+  "hd video",
+  "1080p",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "topic:music",
+  "promo video",
+  "promotional video",
+  "video ad",
+  "advert",
+  "commercial",
+  "concert",
+  "live music",
+  "gig",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "purple",
+  "orange",
+  "moody",
+  "condensed type",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "bebas-neue"
+ ],
+ "pages": 1,
+ "palette": [
+  "#2b1055",
+  "#ffffff",
+  "#ff8a65",
+  "#feb47b",
+  "#e9d5ff"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vd5d-promo-event-concert",
+  "name": "Live Concert Event Promo Video",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vd5d-promo-event-concert-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 140,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#2b1055"
+      },
+      {
+       "o": 1,
+       "c": "#4a1a6b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vd5d-promo-event-concert-0",
+      "type": "shape",
+      "name": "Arch shadow",
+      "shape": "path",
+      "x": 1186.8,
+      "y": 118.8,
+      "w": 614.4,
+      "h": 928.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#feb47b"
+      },
+      "d": "M0 307.2L0 307.2L2.6 267.1L10.5 227.7L23.4 189.6L41.2 153.6L63.5 120.2L90 90L120.2 63.5L153.6 41.2L189.6 23.4L227.7 10.5L267.1 2.6L307.2 0L347.3 2.6L386.7 10.5L424.8 23.4L460.8 41.2L494.2 63.5L524.4 90L550.9 120.2L573.2 153.6L591 189.6L603.9 227.7L611.8 267.1L614.4 307.2L614.4 928.8L0 928.8Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-concert-1",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "music-01",
+      "x": 1230,
+      "y": 75.6,
+      "w": 614.4,
+      "h": 928.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 403,
+       "y": 0,
+       "w": 794,
+       "h": 1200
+      },
+      "mask": {
+       "frame": "arch"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "arch"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-concert-2",
+      "type": "shape",
+      "name": "Calendar",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 216,
+      "h": 237.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3a1763"
+      },
+      "radius": 17.28,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 6.48,
+       "blur": 21.6
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-concert-3",
+      "type": "shape",
+      "name": "Calendar strip",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 216,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "radius": 17.28,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-concert-4",
+      "type": "text",
+      "name": "Month",
+      "x": 75.6,
+      "y": 84.24,
+      "w": 216,
+      "h": 46.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "OCT"
+       }
+      ],
+      "font": "inter",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-concert-5",
+      "type": "text",
+      "name": "Day",
+      "x": 75.6,
+      "y": 158.49,
+      "w": 216,
+      "h": 136.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "03"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 148.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-concert-6",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 356.4,
+      "w": 1046.4,
+      "h": 50.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Live in concert"
+       }
+      ],
+      "font": "inter",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-concert-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 417.37,
+      "w": 1046.4,
+      "h": 111.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Low Tides"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 121.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 850
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-concert-8",
+      "type": "icon",
+      "name": "Detail 1 icon",
+      "icon": "lucide:clock",
+      "x": 75.6,
+      "y": 556.83,
+      "w": 38.02,
+      "h": 38.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1150
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-concert-9",
+      "type": "text",
+      "name": "Detail 1",
+      "x": 134.35,
+      "y": 550.75,
+      "w": 987.65,
+      "h": 50.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Doors 7 pm, show 8 pm"
+       }
+      ],
+      "font": "inter",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1150
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-concert-a",
+      "type": "icon",
+      "name": "Detail 2 icon",
+      "icon": "lucide:map-pin",
+      "x": 75.6,
+      "y": 628.6,
+      "w": 38.02,
+      "h": 38.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-concert-b",
+      "type": "text",
+      "name": "Detail 2",
+      "x": 134.35,
+      "y": 622.52,
+      "w": 987.65,
+      "h": 50.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Grand Hall, Lakeview"
+       }
+      ],
+      "font": "inter",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-concert-c",
+      "type": "icon",
+      "name": "Detail 3 icon",
+      "icon": "lucide:globe",
+      "x": 75.6,
+      "y": 700.37,
+      "w": 38.02,
+      "h": 38.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1450
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-concert-d",
+      "type": "text",
+      "name": "Detail 3",
+      "x": 134.35,
+      "y": 694.29,
+      "w": 987.65,
+      "h": 50.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "lowtide.example"
+       }
+      ],
+      "font": "inter",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1450
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-concert-f",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 928.8,
+      "w": 324.32,
+      "h": 79.38,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 39.69,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1700
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-concert-e",
+      "type": "text",
+      "name": "Call to action",
+      "x": 104.76000000000002,
+      "y": 945,
+      "w": 266,
+      "h": 46.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Get tickets"
+       }
+      ],
+      "font": "inter",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1700
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-concert-g",
+      "type": "shape",
+      "name": "Plus marks",
+      "shape": "path",
+      "x": 1078.8,
+      "y": 874.8,
+      "w": 108,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "d": "M49.5 19.4L56.2 19.4L56.2 27.9L64.7 27.9L64.7 34.6L56.2 34.6L56.2 43.1L49.5 43.1L49.5 34.6L41 34.6L41 27.9L49.5 27.9ZM18.4 48.3L25.1 48.3L25.1 56.9L33.6 56.9L33.6 63.5L25.1 63.5L25.1 72.1L18.4 72.1L18.4 63.5L9.9 63.5L9.9 56.9L18.4 56.9ZM84.9 18.3L91.6 18.3L91.6 26.8L100.1 26.8L100.1 33.5L91.6 33.5L91.6 42L84.9 42L84.9 33.5L76.4 33.5L76.4 26.8L84.9 26.8ZM28.9 38.9L35.5 38.9L35.5 47.4L44.1 47.4L44.1 54.1L35.5 54.1L35.5 62.6L28.9 62.6L28.9 54.1L20.3 54.1L20.3 47.4L28.9 47.4Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1500
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {
+   "music-01": {
+    "id": "music-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/music-01.webp",
+    "name": "music-01"
+   }
+  },
+  "meta": {
+   "templateId": "vd5d-promo-event-concert",
+   "locale": "en",
+   "tags": [
+    "video",
+    "youtube video",
+    "video template",
+    "landscape video",
+    "hd video",
+    "1080p",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "topic:music",
+    "promo video",
+    "promotional video",
+    "video ad",
+    "advert",
+    "commercial",
+    "concert",
+    "live music",
+    "gig",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "purple",
+    "orange",
+    "moody",
+    "condensed type",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,470 @@
+{
+ "id": "st5d-banner-sched-music",
+ "title": {
+  "en": "Music Streamer Schedule Banner"
+ },
+ "category": "stream",
+ "size": {
+  "w": 1200,
+  "h": 480,
+  "presetId": "twitch-banner"
+ },
+ "tags": [
+  "stream",
+  "streaming",
+  "live stream",
+  "twitch",
+  "streamer",
+  "stream graphics",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:music",
+  "twitch banner",
+  "stream banner",
+  "channel header",
+  "streamer banner",
+  "music stream",
+  "live music",
+  "dj",
+  "profile banner",
+  "channel banner",
+  "header",
+  "purple",
+  "orange",
+  "moody",
+  "condensed type",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "bebas-neue"
+ ],
+ "pages": 1,
+ "palette": [
+  "#2b1055",
+  "#ffffff",
+  "#ff8a65",
+  "#feb47b",
+  "#e9d5ff"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st5d-banner-sched-music",
+  "name": "Music Streamer Schedule Banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 480,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "twitch-banner"
+  },
+  "pages": [
+   {
+    "id": "st5d-banner-sched-music-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 120,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#2b1055"
+      },
+      {
+       "o": 1,
+       "c": "#4a1a6b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "st5d-banner-sched-music-0",
+      "type": "shape",
+      "name": "Diagonal panel",
+      "shape": "path",
+      "x": 624,
+      "y": 0,
+      "w": 576,
+      "h": 480,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "d": "M96 0L576 0L576 480L0 480Z",
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-music-1",
+      "type": "shape",
+      "name": "Triangles",
+      "shape": "path",
+      "x": 19.2,
+      "y": 19.2,
+      "w": 144,
+      "h": 96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#feb47b99"
+      },
+      "d": "M73.8 31.5L65 45.6L57.2 31ZM39.5 38.9L23.2 35.7L34.1 23.1ZM64 12.9L78.5 4.8L78.2 21.5ZM104.2 48.3L94.8 62L87.6 47ZM39 79.5L28 67.1L44.3 63.8ZM107 73.9L98.3 59.7L115 59.3Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 300
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-music-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 38.4,
+      "y": 154.87,
+      "w": 552,
+      "h": 30.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Live music"
+       }
+      ],
+      "font": "inter",
+      "size": 21.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-music-3",
+      "type": "text",
+      "name": "Handle",
+      "x": 38.4,
+      "y": 190.27,
+      "w": 552,
+      "h": 93.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "NIGHT SIGNAL"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 102,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 350
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-music-4",
+      "type": "text",
+      "name": "Tagline",
+      "x": 38.4,
+      "y": 291.79,
+      "w": 552,
+      "h": 33.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Synths, requests and late-night sets"
+       }
+      ],
+      "font": "inter",
+      "size": 23,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-music-5",
+      "type": "shape",
+      "name": "Day 1 tile",
+      "shape": "rect",
+      "x": 897.6,
+      "y": 168,
+      "w": 124.8,
+      "h": 144,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3a1763"
+      },
+      "radius": 9.6,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-music-6",
+      "type": "text",
+      "name": "Day 1",
+      "x": 897.6,
+      "y": 187.2,
+      "w": 124.8,
+      "h": 44.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "FRI"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 48,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-music-7",
+      "type": "text",
+      "name": "Day 1 time",
+      "x": 902.4,
+      "y": 267.71000000000004,
+      "w": 115.2,
+      "h": 25.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10 PM"
+       }
+      ],
+      "font": "inter",
+      "size": 17.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-music-8",
+      "type": "shape",
+      "name": "Day 2 tile",
+      "shape": "rect",
+      "x": 1036.8,
+      "y": 168,
+      "w": 124.8,
+      "h": 144,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3a1763"
+      },
+      "radius": 9.6,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-music-9",
+      "type": "text",
+      "name": "Day 2",
+      "x": 1036.8,
+      "y": 187.2,
+      "w": 124.8,
+      "h": 44.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SAT"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 48,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-music-a",
+      "type": "text",
+      "name": "Day 2 time",
+      "x": 1041.6,
+      "y": 267.71000000000004,
+      "w": 115.2,
+      "h": 25.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10 PM"
+       }
+      ],
+      "font": "inter",
+      "size": 17.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9d5ff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 960
+       }
+      }
+     }
+    ],
+    "durationMs": 6000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "st5d-banner-sched-music",
+   "locale": "en",
+   "tags": [
+    "stream",
+    "streaming",
+    "live stream",
+    "twitch",
+    "streamer",
+    "stream graphics",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:music",
+    "twitch banner",
+    "stream banner",
+    "channel header",
+    "streamer banner",
+    "music stream",
+    "live music",
+    "dj",
+    "profile banner",
+    "channel banner",
+    "header",
+    "purple",
+    "orange",
+    "moody",
+    "condensed type",
+    "english"
+   ]
+  }
+ }
+}

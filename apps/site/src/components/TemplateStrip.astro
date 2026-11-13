@@ -3,33 +3,35 @@
  * Template strip for a category. At build time it reads /templates/index.json (WP5) and the
  * category chunk if present; otherwise it renders an honest "coming soon" placeholder.
  */
-import { templatesFor } from '../lib/data';
 import { localePath, num, type Lang } from '../lib/i18n';
-import { isBangla, listingFor } from '../lib/gallery';
+import { clipUrl, isAnimated, isBangla, listingFor } from '../lib/gallery';
 import { englishFirst } from '../lib/paging';
 import { presetById } from '@art/schema';
 interface Props { lang: Lang; cat: string; presetId: string; limit?: number }
 const { lang, cat, presetId, limit = 8 } = Astro.props;
 // English templates lead (≤ 20 % Bangla), as on the gallery (WP19)
-const items = englishFirst(templatesFor(cat, 10_000), isBangla).slice(0, limit);
+// `cat` = a category id or any gallery listing key (e.g. 'animated', WP20)
 const listing = listingFor(cat);
+const items = englishFirst(listing?.items ?? [], isBangla).slice(0, limit);
 const p = presetById(presetId);
 const ar = p ? `${p.w} / ${p.h}` : '1';
 const t = {
-  en: { soon: 'Templates for this category are being designed. You can start from a blank page at the right size today.', open: 'Open template', all: (n: number) => `See all ${n} templates` },
-  bn: { soon: 'এই ক্যাটাগরির টেমপ্লেট ডিজাইন চলছে। আজই সঠিক মাপের খালি পেজ থেকে শুরু করতে পারেন।', open: 'টেমপ্লেট খুলুন', all: (n: number) => `সব ${num('bn', n)}টি টেমপ্লেট দেখুন` },
+  en: { soon: 'Templates for this category are being designed. You can start from a blank page at the right size today.', open: 'Open template', all: (_n: number) => 'See all templates' },
+  bn: { soon: 'এই ক্যাটাগরির টেমপ্লেট ডিজাইন চলছে। আজই সঠিক মাপের খালি পেজ থেকে শুরু করতে পারেন।', open: 'টেমপ্লেট খুলুন', all: (_n: number) => 'সব টেমপ্লেট দেখুন' },
 }[lang];
 ---
 {items.length > 0 ? (
   <>
   <div class="strip">
     {items.map((it) => (
-      <a href={`/templates/t/${it.id}/`} data-tpl={it.id} style={`--ar:${it.size.w} / ${it.size.h}`} aria-label={`${t.open}: ${(lang === 'bn' && it.title.bn) || it.title.en}`}>
+      <a href={`/templates/t/${it.id}/`} data-tpl={it.id} data-clip={clipUrl(it)} style={`--ar:${it.size.w} / ${it.size.h}`} aria-label={`${t.open}: ${(lang === 'bn' && it.title.bn) || it.title.en}`}>
         <img src={it.thumb} alt="" width={it.size.w > it.size.h ? 300 : Math.round((300 * it.size.w) / it.size.h)} height={it.size.w > it.size.h ? Math.round((300 * it.size.h) / it.size.w) : 300} loading="lazy" decoding="async" />
         <span>{(lang === 'bn' && it.title.bn) || it.title.en}</span>
+        {isAnimated(it) && <i class="tcard__anim"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>Animated</i>}
       </a>
     ))}
   </div>
+  {items.some((it) => clipUrl(it)) && <script is:inline src="/site-js/hover.js" defer></script>}
   {listing && <p style="margin:16px 0 0"><a href={localePath(lang, listing.base)}>{t.all(listing.items.length)} →</a></p>}
   </>
 ) : (

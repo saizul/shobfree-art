@@ -90,6 +90,36 @@ describe('template matcher (never empty)', () => {
     expect(performance.now() - t0).toBeLessThan(1500);
   });
 
+  it('animation words find animated templates before look-alikes ("gif" is not "gift") — WP20', () => {
+    const set = [
+      ...SET,
+      T('gift-1', 'Gift voucher', 'gift-card', ['gift', 'voucher']),
+      T('rl-1', 'Neon grand opening reel', 'reel', ['animated', 'animation', 'motion', 'reel', 'tiktok']),
+      T('ap-1', 'Flash sale animated post', 'animated-post', ['animated', 'sale', 'gif']),
+      T('vd-1', 'Channel intro', 'video', ['intro']),
+    ];
+    const aix = buildTemplateIndex(set);
+    const top = (q: string) => searchTemplateIndex(aix, q).items.map((x) => x.id);
+    expect(top('gif')[0]).toBe('ap-1');
+    expect(top('gif')).not.toContain('gift-1');
+    for (const q of ['animation', 'animated', 'motion', 'moving', 'video', 'reel', 'tiktok']) {
+      const ids = top(q);
+      expect(ids.length, q).toBeGreaterThan(0);
+      expect(['rl-1', 'ap-1', 'vd-1'], q).toContain(ids[0]);
+    }
+    expect(top('gift')[0]).toBe('gift-1');
+  });
+
+  it('scales to 10,000 templates (index + searches stay fast) — WP20', () => {
+    const words = ['party', 'sale', 'eid', 'resume', 'menu', 'poster', 'flyer', 'wedding', 'card', 'quote', 'school', 'shop', 'reel', 'animated'];
+    const cats = ['birthday', 'eid', 'sale', 'resume', 'menu', 'flyer', 'reel', 'animated-post', 'gift-card', 'video'];
+    const big: SearchableTemplate[] = Array.from({ length: 10_000 }, (_, i) => T(`t${i}`, `${words[i % 14]} design ${i} ${words[(i * 7) % 14]}`, cats[i % 10]!, [words[(i * 5) % 14]!, `topic:${['business', 'food', 'love'][i % 3]}`]));
+    const t0 = performance.now();
+    const bix = buildTemplateIndex(big);
+    for (const q of ['a', 'biday', 'zzzz', 'eid', 'cv', 'gif', 'animation', 'party sale', 'qoute', 'xyz']) expect(searchTemplateIndex(bix, q).items.length, q).toBeGreaterThan(0);
+    expect(performance.now() - t0).toBeLessThan(3000);
+  });
+
   const PUB = join(__dirname, '../../../apps/site/public/templates');
   it.skipIf(!existsSync(join(PUB, 'index.json')))('real template set: the five owner queries return related templates', () => {
     const ix0 = JSON.parse(readFileSync(join(PUB, 'index.json'), 'utf8')) as TemplatesIndex;

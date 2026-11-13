@@ -31,7 +31,7 @@ test('mega menu: keyboard open/close (desktop) and accordion drawer (mobile)', a
     await page.locator('.menu > summary').click();
     const tplAcc = page.locator('.menu-panel > details.acc').first();
     await tplAcc.locator('> summary').click();
-    await tplAcc.locator('.acc--sub > summary').last().click(); // Occasions & festivals
+    await tplAcc.locator('.acc--sub > summary', { hasText: 'Occasions & festivals' }).click(); // taxonomy v1.5: no longer the last group
     await page.locator('.menu a[href="/templates/eid/"]').click();
   }
   await expect(page).toHaveURL(/\/templates\/eid\/$/);

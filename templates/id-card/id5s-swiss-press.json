@@ -1,0 +1,511 @@
+{
+ "id": "id5s-swiss-press",
+ "title": {
+  "en": "Minimal Press Pass ID Card"
+ },
+ "category": "id-card",
+ "size": {
+  "w": 638,
+  "h": 1016,
+  "presetId": "id-card"
+ },
+ "tags": [
+  "id card",
+  "identity card",
+  "badge",
+  "lanyard badge",
+  "photo id",
+  "id badge",
+  "name badge",
+  "topic:news",
+  "topic:minimal",
+  "press pass",
+  "media badge",
+  "journalist",
+  "black and white",
+  "reporter",
+  "54 x 86 mm",
+  "cr80",
+  "portrait badge",
+  "printable",
+  "template",
+  "editable",
+  "print",
+  "monochrome",
+  "minimal",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans",
+  "archivo-black",
+  "ibm-plex-mono"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "id5s-swiss-press",
+  "name": "Minimal Press Pass ID Card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 638,
+   "h": 1016,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "id-card"
+  },
+  "pages": [
+   {
+    "id": "id5s-swiss-press-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "id5s-swiss-press-0",
+      "type": "shape",
+      "name": "Top bar",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 638,
+      "h": 15.31,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "id5s-swiss-press-1",
+      "type": "shape",
+      "name": "Grid line 1",
+      "shape": "rect",
+      "x": 158.75,
+      "y": 0,
+      "w": 1.5,
+      "h": 1016,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e7e7e7"
+      }
+     },
+     {
+      "id": "id5s-swiss-press-2",
+      "type": "shape",
+      "name": "Grid line 2",
+      "shape": "rect",
+      "x": 318.25,
+      "y": 0,
+      "w": 1.5,
+      "h": 1016,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e7e7e7"
+      }
+     },
+     {
+      "id": "id5s-swiss-press-3",
+      "type": "shape",
+      "name": "Grid line 3",
+      "shape": "rect",
+      "x": 477.75,
+      "y": 0,
+      "w": 1.5,
+      "h": 1016,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e7e7e7"
+      }
+     },
+     {
+      "id": "id5s-swiss-press-4",
+      "type": "shape",
+      "name": "Lanyard slot",
+      "shape": "rect",
+      "x": 267.96,
+      "y": 35.09,
+      "w": 102.08,
+      "h": 19.14,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 9.57,
+      "stroke": {
+       "c": "#0000002e",
+       "w": 2
+      }
+     },
+     {
+      "id": "id5s-swiss-press-5",
+      "type": "text",
+      "name": "Organisation",
+      "x": 38.28,
+      "y": 76.56,
+      "w": 357.28,
+      "h": 96.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lakeview Courier"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-swiss-press-6",
+      "type": "shape",
+      "name": "Photo frame",
+      "shape": "rect",
+      "x": 408.32,
+      "y": 76.56,
+      "w": 191.4,
+      "h": 229.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "id": "diagonal",
+       "c1": "#acacae",
+       "c2": "#efeff1",
+       "scale": 1.37
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "id5s-swiss-press-8",
+      "type": "text",
+      "name": "Initials",
+      "x": 25.52,
+      "y": 255.2,
+      "w": 395.56,
+      "h": 232.83,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "HL"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 258.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.9,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-swiss-press-9",
+      "type": "text",
+      "name": "Name",
+      "x": 38.28,
+      "y": 500.79,
+      "w": 561.44,
+      "h": 65.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hannah Lindqvist"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 63.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-swiss-press-a",
+      "type": "text",
+      "name": "Role",
+      "x": 38.28,
+      "y": 574.8,
+      "w": 561.44,
+      "h": 49.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Reporter"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 33.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-swiss-press-b",
+      "type": "shape",
+      "name": "Table rule",
+      "shape": "rect",
+      "x": 38.28,
+      "y": 636.36,
+      "w": 561.44,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "id5s-swiss-press-c",
+      "type": "text",
+      "name": "Desk label",
+      "x": 38.28,
+      "y": 650.12,
+      "w": 255.2,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Desk"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-swiss-press-d",
+      "type": "text",
+      "name": "Desk",
+      "x": 287.1,
+      "y": 650.12,
+      "w": 312.62,
+      "h": 33.81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "City news"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.2,
+      "weight": 800,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-swiss-press-e",
+      "type": "shape",
+      "name": "Desk rule",
+      "shape": "rect",
+      "x": 38.28,
+      "y": 705.33,
+      "w": 561.44,
+      "h": 1.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4c4"
+      }
+     },
+     {
+      "id": "id5s-swiss-press-f",
+      "type": "text",
+      "name": "Valid label",
+      "x": 38.28,
+      "y": 716.28,
+      "w": 255.2,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Valid"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-swiss-press-g",
+      "type": "text",
+      "name": "Valid",
+      "x": 287.1,
+      "y": 716.28,
+      "w": 312.62,
+      "h": 33.81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2027"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.2,
+      "weight": 800,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-swiss-press-h",
+      "type": "shape",
+      "name": "Valid rule",
+      "shape": "rect",
+      "x": 38.28,
+      "y": 771.49,
+      "w": 561.44,
+      "h": 1.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4c4"
+      }
+     },
+     {
+      "id": "id5s-swiss-press-i",
+      "type": "text",
+      "name": "ID number",
+      "x": 38.28,
+      "y": 942.94,
+      "w": 561.44,
+      "h": 34.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "PRESS 0427"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 32.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "id5s-swiss-press",
+   "locale": "en",
+   "tags": [
+    "id card",
+    "identity card",
+    "badge",
+    "lanyard badge",
+    "photo id",
+    "id badge",
+    "name badge",
+    "topic:news",
+    "topic:minimal",
+    "press pass",
+    "media badge",
+    "journalist",
+    "black and white",
+    "reporter",
+    "54 x 86 mm",
+    "cr80",
+    "portrait badge",
+    "printable",
+    "template",
+    "editable",
+    "print",
+    "monochrome",
+    "minimal",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

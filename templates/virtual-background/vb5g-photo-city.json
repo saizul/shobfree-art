@@ -1,0 +1,282 @@
+{
+ "id": "vb5g-photo-city",
+ "title": {
+  "en": "City View Photo Video Call Background"
+ },
+ "category": "virtual-background",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "virtual-bg"
+ },
+ "tags": [
+  "virtual background",
+  "video call background",
+  "zoom background",
+  "teams background",
+  "meeting background",
+  "webcam background",
+  "online meeting",
+  "remote work",
+  "work from home",
+  "landscape 16:9",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:travel",
+  "topic:business",
+  "photo background",
+  "city",
+  "skyline",
+  "urban",
+  "blurred",
+  "navy",
+  "dark blue",
+  "techy",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vb5g-photo-city",
+  "name": "City View Photo Video Call Background",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "virtual-bg"
+  },
+  "pages": [
+   {
+    "id": "vb5g-photo-city-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "vb5g-photo-city-0",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-02",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 39,
+       "w": 1600,
+       "h": 900
+      },
+      "filters": {
+       "blur": 0.1,
+       "brightness": -0.04
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vb5g-photo-city-1",
+      "type": "shape",
+      "name": "Vignette",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.75,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 1,
+         "c": "#00000073"
+        }
+       ]
+      }
+     },
+     {
+      "id": "vb5g-photo-city-2",
+      "type": "shape",
+      "name": "Light glow",
+      "shape": "ellipse",
+      "x": 1382.4,
+      "y": -237.6,
+      "w": 691.2,
+      "h": 691.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.5,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#fff2cc59"
+        },
+        {
+         "o": 1,
+         "c": "#fff2cc00"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 150
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 4200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vb5g-photo-city-3",
+      "type": "shape",
+      "name": "Name chip",
+      "shape": "rect",
+      "x": 1416,
+      "y": 43.2,
+      "w": 460.8,
+      "h": 87,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11111199"
+      },
+      "radius": 17.28,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 370
+       }
+      }
+     },
+     {
+      "id": "vb5g-photo-city-4",
+      "type": "text",
+      "name": "Brand",
+      "x": 1437.6,
+      "y": 66.96,
+      "w": 417.6,
+      "h": 31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ledgerly"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 24.8,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 590
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {
+   "city-02": {
+    "id": "city-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 978,
+    "url": "/templates/assets/city-02.webp",
+    "name": "city-02"
+   }
+  },
+  "meta": {
+   "templateId": "vb5g-photo-city",
+   "locale": "en",
+   "tags": [
+    "virtual background",
+    "video call background",
+    "zoom background",
+    "teams background",
+    "meeting background",
+    "webcam background",
+    "online meeting",
+    "remote work",
+    "work from home",
+    "landscape 16:9",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:travel",
+    "topic:business",
+    "photo background",
+    "city",
+    "skyline",
+    "urban",
+    "blurred",
+    "navy",
+    "dark blue",
+    "techy",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

@@ -9,7 +9,7 @@ import { SITE } from '../../lib/i18n';
 
 export function getStaticPaths() {
   return ROUTES.map((r) => r.path)
-    .filter((p) => !p.startsWith('/editor/') && !p.startsWith('/templates/t/') && !p.startsWith('/templates/topic/'))
+    .filter((p) => !p.startsWith('/editor/') && !p.startsWith('/templates/t/') && !p.startsWith('/templates/topic/') && !p.startsWith('/templates/animated/'))
     .map((p) => ({ params: { slug: p === '/' ? undefined : p.replace(/^\/|\/$/g, '') }, props: { to: p } }));
 }
 const { to } = Astro.props as { to: string };

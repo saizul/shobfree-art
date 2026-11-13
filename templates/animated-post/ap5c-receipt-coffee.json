@@ -1,0 +1,658 @@
+{
+ "id": "ap5c-receipt-coffee",
+ "title": {
+  "en": "Latte Factor Receipt Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "portrait 4:5",
+  "instagram portrait",
+  "topic:finance",
+  "finance",
+  "money",
+  "personal finance",
+  "money tips",
+  "latte factor",
+  "small expenses",
+  "saving tips",
+  "receipt",
+  "terracotta",
+  "brown",
+  "earthy",
+  "elegant serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-mono",
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-receipt-coffee",
+  "name": "Latte Factor Receipt Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "ap5c-receipt-coffee-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f4e9dc"
+      },
+      {
+       "o": 1,
+       "c": "#ecdcc8"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ap5c-receipt-coffee-3",
+      "type": "group",
+      "name": "Receipt paper",
+      "x": 464.4,
+      "y": 64.8,
+      "w": 540,
+      "h": 419.04,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-receipt-coffee-0",
+        "type": "shape",
+        "name": "Receipt",
+        "shape": "path",
+        "x": 464.4,
+        "y": 64.8,
+        "w": 540,
+        "h": 419.04,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#fffdf8"
+        },
+        "d": "M0 0L540 0L540 419L540 419L501.4 401.8L462.9 419L424.3 401.8L385.7 419L347.1 401.8L308.6 419L270 401.8L231.4 419L192.9 401.8L154.3 419L115.7 401.8L77.1 419L38.6 401.8L0 419Z",
+        "shadow": {
+         "c": "#0000002e",
+         "x": 0,
+         "y": 10.8,
+         "blur": 43.2
+        }
+       },
+       {
+        "id": "ap5c-receipt-coffee-1",
+        "type": "text",
+        "name": "Receipt title",
+        "x": 496.8,
+        "y": 97.2,
+        "w": 475.2,
+        "h": 36.24,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "YEAR OF LATTES"
+         }
+        ],
+        "font": "space-mono",
+        "size": 30.2,
+        "weight": 700,
+        "align": "center",
+        "lineH": 1.2,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#1c1917"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-receipt-coffee-2",
+        "type": "shape",
+        "name": "Rule",
+        "shape": "path",
+        "x": 496.8,
+        "y": 151.2,
+        "w": 475.2,
+        "h": 2.16,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 0H475.2",
+        "stroke": {
+         "c": "#78716c",
+         "w": 2.16,
+         "dash": [
+          8.64,
+          6.48
+         ]
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-coffee-4",
+      "type": "text",
+      "name": "Row 1",
+      "x": 496.8,
+      "y": 172.8,
+      "w": 324,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Latte x 365"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-coffee-5",
+      "type": "text",
+      "name": "Amount 1",
+      "x": 761.4,
+      "y": 172.8,
+      "w": 210.6,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1,642"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-coffee-6",
+      "type": "text",
+      "name": "Row 2",
+      "x": 496.8,
+      "y": 233.28,
+      "w": 324,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pastry x 52"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1120
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-coffee-7",
+      "type": "text",
+      "name": "Amount 2",
+      "x": 761.4,
+      "y": 233.28,
+      "w": 210.6,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$208"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1120
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-coffee-8",
+      "type": "text",
+      "name": "Row 3",
+      "x": 496.8,
+      "y": 293.76,
+      "w": 324,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tips"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1340
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-coffee-9",
+      "type": "text",
+      "name": "Amount 3",
+      "x": 761.4,
+      "y": 293.76,
+      "w": 210.6,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$110"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1340
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-coffee-a",
+      "type": "shape",
+      "name": "Total rule",
+      "shape": "rect",
+      "x": 496.8,
+      "y": 359.64,
+      "w": 475.2,
+      "h": 3.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 1560
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-coffee-b",
+      "type": "text",
+      "name": "Total label",
+      "x": 496.8,
+      "y": 375.84,
+      "w": 216,
+      "h": 38.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "TOTAL"
+       }
+      ],
+      "font": "space-mono",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1760
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-coffee-c",
+      "type": "text",
+      "name": "Total",
+      "x": 680.4,
+      "y": 375.84,
+      "w": 291.6,
+      "h": 38.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1,960"
+       }
+      ],
+      "font": "space-mono",
+      "size": 32.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#b91c1c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1860
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-coffee-d",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 345.6,
+      "h": 37.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Small spends add up"
+       }
+      ],
+      "font": "lato",
+      "size": 24.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-coffee-e",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 129.6,
+      "w": 345.6,
+      "h": 226.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "One daily latte for a year"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 75.6,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-coffee-f",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 382.32,
+      "w": 345.6,
+      "h": 106.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Not saying stop. Just know the number."
+       }
+      ],
+      "font": "lato",
+      "size": 35.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1050
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-coffee-g",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 1242,
+      "w": 345.6,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@centsibly"
+       }
+      ],
+      "font": "lato",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2900
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5c-receipt-coffee",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "portrait 4:5",
+    "instagram portrait",
+    "topic:finance",
+    "finance",
+    "money",
+    "personal finance",
+    "money tips",
+    "latte factor",
+    "small expenses",
+    "saving tips",
+    "receipt",
+    "terracotta",
+    "brown",
+    "earthy",
+    "elegant serif",
+    "english"
+   ]
+  }
+ }
+}

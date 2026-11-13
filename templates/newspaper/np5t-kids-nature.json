@@ -1,0 +1,3087 @@
+{
+ "id": "np5t-kids-nature",
+ "title": {
+  "en": "Kids Nature Club Newspaper"
+ },
+ "category": "newspaper",
+ "size": {
+  "w": 3300,
+  "h": 5100,
+  "presetId": "newspaper"
+ },
+ "tags": [
+  "newspaper",
+  "front page",
+  "news",
+  "newsletter",
+  "headline",
+  "topic:news",
+  "topic:kids",
+  "topic:nature",
+  "nature club",
+  "kids newspaper",
+  "eco club",
+  "school garden",
+  "wildlife",
+  "classroom",
+  "tabloid",
+  "11 x 17",
+  "print",
+  "template",
+  "editable",
+  "mint green",
+  "green",
+  "fresh",
+  "rounded playful",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "luckiest-guy",
+  "nunito",
+  "fredoka"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "np5t-kids-nature",
+  "name": "Kids Nature Club Newspaper",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3300,
+   "h": 5100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "newspaper"
+  },
+  "pages": [
+   {
+    "id": "np5t-kids-nature-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ecfdf5"
+    },
+    "objects": [
+     {
+      "id": "np5t-kids-nature-0",
+      "type": "shape",
+      "name": "Torn masthead",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 3300,
+      "h": 567.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "d": "M0 0H3300V528L3300 528L3217.5 567.6L3135 528L3052.5 567.6L2970 528L2887.5 567.6L2805 528L2722.5 567.6L2640 528L2557.5 567.6L2475 528L2392.5 567.6L2310 528L2227.5 567.6L2145 528L2062.5 567.6L1980 528L1897.5 567.6L1815 528L1732.5 567.6L1650 528L1567.5 567.6L1485 528L1402.5 567.6L1320 528L1237.5 567.6L1155 528L1072.5 567.6L990 528L907.5 567.6L825 528L742.5 567.6L660 528L577.5 567.6L495 528L412.5 567.6L330 528L247.5 567.6L165 528L82.5 567.6L0 528Z"
+     },
+     {
+      "id": "np5t-kids-nature-1",
+      "type": "text",
+      "name": "Masthead",
+      "x": 132,
+      "y": 66,
+      "w": 2310,
+      "h": 264,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Bug Bulletin"
+       }
+      ],
+      "font": "luckiest-guy",
+      "size": 264,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2",
+      "type": "text",
+      "name": "Edition",
+      "x": 132,
+      "y": 343.2,
+      "w": 2310,
+      "h": 64.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Issue 1  ·  Summer term"
+       }
+      ],
+      "font": "nunito",
+      "size": 42.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-3",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:sprout",
+      "x": 2838,
+      "y": 99,
+      "w": 330,
+      "h": 330,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "np5t-kids-nature-4",
+      "type": "image",
+      "name": "Top story photo",
+      "asset": "flowers-12",
+      "x": 132,
+      "y": 660,
+      "w": 1980,
+      "h": 858,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 453,
+       "w": 1600,
+       "h": 693
+      },
+      "mask": {
+       "frame": "rounded"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "np5t-kids-nature-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 132,
+      "y": 1570.8,
+      "w": 1980,
+      "h": 69.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Garden news"
+       }
+      ],
+      "font": "nunito",
+      "size": 46.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 132,
+      "y": 1653.3,
+      "w": 1980,
+      "h": 318.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sunflower race: who grew the tallest?"
+       }
+      ],
+      "font": "fredoka",
+      "size": 151.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-7",
+      "type": "text",
+      "name": "Column text 1",
+      "x": 132,
+      "y": 2011.68,
+      "w": 963.6,
+      "h": 495.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "In April every child in Eco Club planted one sunflower seed. We watered them every day and measured them each Friday. Some grew slowly and some shot up like rockets! The winner was Leo's sunflower, which grew taller than our teacher. It was 2 metres and 10 centimetres tall. We will save the seeds for the birds in winter and plant new ones next spring."
+       }
+      ],
+      "font": "nunito",
+      "size": 41.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-8",
+      "type": "shape",
+      "name": "Feature box",
+      "shape": "rect",
+      "x": 2191.2,
+      "y": 660,
+      "w": 976.8,
+      "h": 768,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f4f3c5"
+      },
+      "radius": 66
+     },
+     {
+      "id": "np5t-kids-nature-9",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:bug",
+      "x": 2257.2,
+      "y": 726,
+      "w": 132,
+      "h": 132,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      }
+     },
+     {
+      "id": "np5t-kids-nature-a",
+      "type": "text",
+      "name": "Feature title",
+      "x": 2257.2,
+      "y": 891,
+      "w": 844.8,
+      "h": 90.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bug of the month"
+       }
+      ],
+      "font": "fredoka",
+      "size": 85.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-b",
+      "type": "text",
+      "name": "Feature text",
+      "x": 2257.2,
+      "y": 1000.89,
+      "w": 844.8,
+      "h": 123.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ladybirds eat greenfly and help keep plants healthy."
+       }
+      ],
+      "font": "nunito",
+      "size": 41.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-c",
+      "type": "shape",
+      "name": "Feature box",
+      "shape": "rect",
+      "x": 2191.2,
+      "y": 1494,
+      "w": 976.8,
+      "h": 768,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#bee2d5"
+      },
+      "radius": 66
+     },
+     {
+      "id": "np5t-kids-nature-d",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:leaf",
+      "x": 2257.2,
+      "y": 1560,
+      "w": 132,
+      "h": 132,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      }
+     },
+     {
+      "id": "np5t-kids-nature-e",
+      "type": "text",
+      "name": "Feature title",
+      "x": 2257.2,
+      "y": 1725,
+      "w": 844.8,
+      "h": 90.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Nature tip"
+       }
+      ],
+      "font": "fredoka",
+      "size": 85.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-f",
+      "type": "text",
+      "name": "Feature text",
+      "x": 2257.2,
+      "y": 1834.89,
+      "w": 844.8,
+      "h": 123.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Leave a small pile of logs for hedgehogs and beetles."
+       }
+      ],
+      "font": "nunito",
+      "size": 41.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-g",
+      "type": "shape",
+      "name": "Feature box",
+      "shape": "rect",
+      "x": 2191.2,
+      "y": 2328,
+      "w": 976.8,
+      "h": 768,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 66
+     },
+     {
+      "id": "np5t-kids-nature-h",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:recycle",
+      "x": 2257.2,
+      "y": 2394,
+      "w": 132,
+      "h": 132,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      }
+     },
+     {
+      "id": "np5t-kids-nature-i",
+      "type": "text",
+      "name": "Feature title",
+      "x": 2257.2,
+      "y": 2559,
+      "w": 844.8,
+      "h": 90.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "We need"
+       }
+      ],
+      "font": "fredoka",
+      "size": 85.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-j",
+      "type": "text",
+      "name": "Feature text",
+      "x": 2257.2,
+      "y": 2668.89,
+      "w": 844.8,
+      "h": 61.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Old jam jars for our bug hotel project."
+       }
+      ],
+      "font": "nunito",
+      "size": 41.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-k",
+      "type": "shape",
+      "name": "Puzzle box",
+      "shape": "rect",
+      "x": 132,
+      "y": 3228,
+      "w": 1386,
+      "h": 1740,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 66
+     },
+     {
+      "id": "np5t-kids-nature-l",
+      "type": "text",
+      "name": "Puzzle title",
+      "x": 198,
+      "y": 3280.8,
+      "w": 1254,
+      "h": 83.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Word search"
+       }
+      ],
+      "font": "fredoka",
+      "size": 79.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-m",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "S"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-n",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "E"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-o",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "E"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-p",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "D"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-q",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-r",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "J"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-s",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "F"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-t",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-u",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "F"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-v",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "T"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-w",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "S"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-x",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "V"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-y",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "N"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-z",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "N"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-10",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "E"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-11",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "H"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-12",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "H"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-13",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "O"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-14",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "R"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-15",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "W"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-16",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "I"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-17",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "L"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-18",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "E"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-19",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1a",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "F"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1b",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "G"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1c",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1d",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1e",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "P"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1f",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "T"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1g",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "R"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1h",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "I"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1i",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Y"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1j",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "D"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1k",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "K"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1l",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "U"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1m",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "R"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1n",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "O"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1o",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "O"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1p",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "T"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1q",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "C"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1r",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "T"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1s",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "H"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1t",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "J"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1u",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "F"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1v",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "H"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1w",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "P"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1x",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "V"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1y",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "V"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-1z",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-20",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "C"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-21",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "G"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-22",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "E"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-23",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "F"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-24",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "G"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-25",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "C"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-26",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-27",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "E"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-28",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "E"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-29",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "W"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2a",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "J"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2b",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "O"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2c",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "V"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2d",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "S"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2e",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "G"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2f",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "S"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2g",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "M"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2h",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2i",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2j",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "N"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2k",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "G"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2l",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "I"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2m",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "S"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2n",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "O"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2o",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "I"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2p",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "L"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2q",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Y"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2r",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "S"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2s",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "U"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2t",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "G"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2u",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "M"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2v",
+      "type": "text",
+      "name": "Word list",
+      "x": 198,
+      "y": 4713,
+      "w": 1254,
+      "h": 59.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SEED  ·  LEAF  ·  ROOT  ·  BEE  ·  SOIL"
+       }
+      ],
+      "font": "nunito",
+      "size": 39.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2w",
+      "type": "shape",
+      "name": "Class news header",
+      "shape": "rect",
+      "x": 1597.2,
+      "y": 3228,
+      "w": 1570.8,
+      "h": 132,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "radius": 46.199999999999996
+     },
+     {
+      "id": "np5t-kids-nature-2x",
+      "type": "text",
+      "name": "Class news title",
+      "x": 1650,
+      "y": 3256.88,
+      "w": 1465.2,
+      "h": 74.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Class news"
+       }
+      ],
+      "font": "nunito",
+      "size": 49.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-2y",
+      "type": "shape",
+      "name": "Bullet",
+      "shape": "ellipse",
+      "x": 1613.7,
+      "y": 3422.7,
+      "w": 46.2,
+      "h": 46.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      }
+     },
+     {
+      "id": "np5t-kids-nature-2z",
+      "type": "text",
+      "name": "Class news item",
+      "x": 1696.2,
+      "y": 3412.8,
+      "w": 1471.8,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pond dipping on Thursday. Wear wellies!"
+       }
+      ],
+      "font": "nunito",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-30",
+      "type": "shape",
+      "name": "Bullet",
+      "shape": "ellipse",
+      "x": 1613.7,
+      "y": 3941.1,
+      "w": 46.2,
+      "h": 46.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      }
+     },
+     {
+      "id": "np5t-kids-nature-31",
+      "type": "text",
+      "name": "Class news item",
+      "x": 1696.2,
+      "y": 3931.2,
+      "w": 1471.8,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Watering rota is on the classroom door."
+       }
+      ],
+      "font": "nunito",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-nature-32",
+      "type": "shape",
+      "name": "Bullet",
+      "shape": "ellipse",
+      "x": 1613.7,
+      "y": 4459.5,
+      "w": 46.2,
+      "h": 46.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      }
+     },
+     {
+      "id": "np5t-kids-nature-33",
+      "type": "text",
+      "name": "Class news item",
+      "x": 1696.2,
+      "y": 4449.6,
+      "w": 1471.8,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thank you to the parents who built the new planters."
+       }
+      ],
+      "font": "nunito",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "flowers-12": {
+    "id": "flowers-12",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1600,
+    "url": "/templates/assets/flowers-12.webp",
+    "name": "flowers-12"
+   }
+  },
+  "meta": {
+   "templateId": "np5t-kids-nature",
+   "locale": "en",
+   "tags": [
+    "newspaper",
+    "front page",
+    "news",
+    "newsletter",
+    "headline",
+    "topic:news",
+    "topic:kids",
+    "topic:nature",
+    "nature club",
+    "kids newspaper",
+    "eco club",
+    "school garden",
+    "wildlife",
+    "classroom",
+    "tabloid",
+    "11 x 17",
+    "print",
+    "template",
+    "editable",
+    "mint green",
+    "green",
+    "fresh",
+    "rounded playful",
+    "english"
+   ]
+  }
+ }
+}

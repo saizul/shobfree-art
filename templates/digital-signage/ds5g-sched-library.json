@@ -1,0 +1,892 @@
+{
+ "id": "ds5g-sched-library",
+ "title": {
+  "en": "Library Events Portrait Schedule Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "tv-portrait"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "portrait 9:16",
+  "vertical screen",
+  "static",
+  "topic:education",
+  "topic:kids",
+  "event schedule",
+  "library events",
+  "community",
+  "timetable",
+  "portrait screen",
+  "cream",
+  "orange",
+  "warm",
+  "serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lora",
+  "playfair-display",
+  "space-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-sched-library",
+  "name": "Library Events Portrait Schedule Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-portrait"
+  },
+  "pages": [
+   {
+    "id": "ds5g-sched-library-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#1c1917"
+      },
+      {
+       "o": 1,
+       "c": "#3b2115"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ds5g-sched-library-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 224.81,
+      "w": 950.4,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "This week"
+       }
+      ],
+      "font": "lora",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f2c14e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-1",
+      "type": "text",
+      "name": "Event title",
+      "x": 64.8,
+      "y": 290.69,
+      "w": 950.4,
+      "h": 93.31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "At Maple Library"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 86.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-2",
+      "type": "text",
+      "name": "Date and venue",
+      "x": 64.8,
+      "y": 405.6,
+      "w": 950.4,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "March 10–16  ·  Community room"
+       }
+      ],
+      "font": "lora",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-3",
+      "type": "shape",
+      "name": "Row 1",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 481.2,
+      "w": 950.4,
+      "h": 171.91,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-library-4",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 536.35,
+      "w": 172.8,
+      "h": 39.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mon 10:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 33,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-5",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 536.35,
+      "w": 399.6,
+      "h": 53.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Baby rhyme time"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 49.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-6",
+      "type": "text",
+      "name": "Room",
+      "x": 691.2,
+      "y": 542.51,
+      "w": 291.6,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kids"
+       }
+      ],
+      "font": "lora",
+      "size": 39.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-7",
+      "type": "shape",
+      "name": "Row 2",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 668.23,
+      "w": 950.4,
+      "h": 171.91,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-library-8",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 723.38,
+      "w": 172.8,
+      "h": 44.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tue 16:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 37.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-9",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 723.38,
+      "w": 399.6,
+      "h": 53.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Homework club"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 49.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-a",
+      "type": "text",
+      "name": "Room",
+      "x": 691.2,
+      "y": 729.54,
+      "w": 291.6,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Study"
+       }
+      ],
+      "font": "lora",
+      "size": 39.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-b",
+      "type": "shape",
+      "name": "Now row",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 855.26,
+      "w": 950.4,
+      "h": 171.91,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-library-c",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 910.41,
+      "w": 172.8,
+      "h": 41.28,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wed 18:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-d",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 910.41,
+      "w": 399.6,
+      "h": 29.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book club: The Lantern Keeper"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 26.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-e",
+      "type": "text",
+      "name": "Room",
+      "x": 691.2,
+      "y": 916.57,
+      "w": 291.6,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Now · Room 1"
+       }
+      ],
+      "font": "lora",
+      "size": 32.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-f",
+      "type": "shape",
+      "name": "Row 4",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1042.29,
+      "w": 950.4,
+      "h": 171.91,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-library-g",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 1097.44,
+      "w": 172.8,
+      "h": 44.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thu 11:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 37.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-h",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 1097.44,
+      "w": 399.6,
+      "h": 45.58,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Computer help desk"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 42.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-i",
+      "type": "text",
+      "name": "Room",
+      "x": 691.2,
+      "y": 1103.6,
+      "w": 291.6,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lobby"
+       }
+      ],
+      "font": "lora",
+      "size": 39.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-j",
+      "type": "shape",
+      "name": "Row 5",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1229.31,
+      "w": 950.4,
+      "h": 171.91,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-library-k",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 1284.47,
+      "w": 172.8,
+      "h": 50.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fri 15:30"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 42.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-l",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 1284.47,
+      "w": 399.6,
+      "h": 53.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lego builders"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 49.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-m",
+      "type": "text",
+      "name": "Room",
+      "x": 691.2,
+      "y": 1290.63,
+      "w": 291.6,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kids"
+       }
+      ],
+      "font": "lora",
+      "size": 39.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-n",
+      "type": "shape",
+      "name": "Row 6",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1416.34,
+      "w": 950.4,
+      "h": 171.91,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-library-o",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 1471.5,
+      "w": 172.8,
+      "h": 44.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sat 10:30"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 37.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-p",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 1471.5,
+      "w": 399.6,
+      "h": 53.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Story time"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 49.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-q",
+      "type": "text",
+      "name": "Room",
+      "x": 691.2,
+      "y": 1477.66,
+      "w": 291.6,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kids"
+       }
+      ],
+      "font": "lora",
+      "size": 39.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-r",
+      "type": "shape",
+      "name": "Row 7",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1603.37,
+      "w": 950.4,
+      "h": 171.91,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12
+     },
+     {
+      "id": "ds5g-sched-library-s",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 1658.52,
+      "w": 172.8,
+      "h": 44.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sat 14:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 37.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-t",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 1658.52,
+      "w": 399.6,
+      "h": 53.68,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Local history talk"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 49.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-sched-library-u",
+      "type": "text",
+      "name": "Room",
+      "x": 691.2,
+      "y": 1664.68,
+      "w": 291.6,
+      "h": 59.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Room 1"
+       }
+      ],
+      "font": "lora",
+      "size": 39.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-sched-library",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "portrait 9:16",
+    "vertical screen",
+    "static",
+    "topic:education",
+    "topic:kids",
+    "event schedule",
+    "library events",
+    "community",
+    "timetable",
+    "portrait screen",
+    "cream",
+    "orange",
+    "warm",
+    "serif",
+    "english"
+   ]
+  }
+ }
+}

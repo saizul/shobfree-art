@@ -15,6 +15,8 @@ const asJson = args.includes('--json');
 const PENDING_ROUTES = [];
 /** Home page JS budget (WP15: <= 30 KB gz). */
 const HOME_JS_GZ = 30 * 1024;
+/** On-demand animation player iframe (/templates/play/, WP20): engine + renderer, loaded only after "Play preview". */
+const PLAY_JS_GZ = 300 * 1024;
 
 export function check(distDir) {
   const errors = [];
@@ -28,6 +30,14 @@ export function check(distDir) {
     return { file: f, path: urlPathOf(distDir, f), html, ...parsePage(html) };
   });
   const byPath = new Map(pages.map((p) => [p.path, p]));
+  const htmlByFile = new Map(pages.map((p) => [p.file, p.html]));
+  // WP20 (10,000+ templates): link targets repeat across thousands of pages -> resolve each path once
+  const resolved = new Map();
+  const resolvesOnce = (path) => {
+    let r = resolved.get(path);
+    if (r === undefined) resolved.set(path, (r = resolves(distDir, path)));
+    return r;
+  };
   const isEditor = (p) => /^\/(bn\/)?editor\//.test(p);
   const indexable = pages.filter((p) => !(p.robots ?? '').includes('noindex'));
 
@@ -71,11 +81,15 @@ export function check(distDir) {
     if (p.robots !== 'noindex,follow') err(p.path, 'template preview page must be noindex,follow');
     if (p.h1s.length !== 1) err(p.path, `expected exactly one <h1>, found ${p.h1s.length}`);
     if (!/\/editor\/\?template=/.test(p.html)) err(p.path, 'no "Edit this template" editor link');
+    // Play preview is on demand only: preview pages must not load any module script (the player lives in an iframe)
+    if (/<script[^>]+type="module"/.test(p.html)) err(p.path, 'template preview page loads a module script (Play preview must stay on demand)');
   }
+  const play = byPath.get('/templates/play/');
+  if (play && !(play.robots ?? '').includes('noindex')) err('/templates/play/', 'animation player page must be noindex');
 
   // 1b. Templates gallery pagination: 30 cards per page (last page 1..30), reciprocal rel=prev/next
   const PER_PAGE = 30;
-  const gallery = pages.filter((p) => /^\/templates\//.test(p.path) && !/^\/templates\/(t|search)\//.test(p.path));
+  const gallery = pages.filter((p) => /^\/templates\//.test(p.path) && !/^\/templates\/(t|search|play)\//.test(p.path));
   for (const p of gallery) {
     if (p.cards === 0) { err(p.path, 'gallery page without template cards'); continue; }
     if (p.next ? p.cards !== PER_PAGE : p.cards > PER_PAGE) err(p.path, `gallery page has ${p.cards} cards (expected ${p.next ? PER_PAGE : `1-${PER_PAGE}`})`);
@@ -98,7 +112,7 @@ export function check(distDir) {
       if (h.startsWith(SITE)) path = h.slice(SITE.length) || '/';
       else if (h.startsWith('/') && !h.startsWith('//')) path = h;
       if (path === null) continue;
-      if (!resolves(distDir, path)) {
+      if (!resolvesOnce(path)) {
         const key = path.split('?')[0].split('#')[0];
         if (!missing.has(key)) missing.set(key, new Set());
         missing.get(key).add(p.path);
@@ -150,27 +164,45 @@ export function check(distDir) {
     return jsCache.get(src);
   };
   const budgets = [];
+  const closures = new Map();
+  const closureOf = (src) => {
+    let c = closures.get(src);
+    if (!c) closures.set(src, (c = jsClosure(distDir, src, new Set())));
+    return c;
+  };
   for (const p of pages) {
     const local = p.scripts.filter((s) => s.startsWith('/') || s.startsWith(SITE)).map((s) => s.replace(SITE, ''));
     const all = new Set();
-    for (const s of local) jsClosure(distDir, s, all);
+    for (const s of local) for (const x of closureOf(s)) all.add(x);
     const total = [...all].reduce((a, s) => a + jsGz(s), 0);
-    const limit = isEditor(p.path) ? LIMITS.editorJsGz : p.path === '/' ? HOME_JS_GZ : LIMITS.landingJsGz;
-    budgets.push({ path: p.path, jsGz: total, htmlGz: gz(Buffer.from(p.html)) });
+    const limit = isEditor(p.path) ? LIMITS.editorJsGz : p.path === '/' ? HOME_JS_GZ : p.path === '/templates/play/' ? PLAY_JS_GZ : LIMITS.landingJsGz;
+    // gzip size of every page is costly at 10,000+ pages: template preview pages report 0 (same layout for all)
+    budgets.push({ path: p.path, jsGz: total, htmlGz: p.path.startsWith('/templates/t/') ? 0 : gz(Buffer.from(p.html)) });
     if (total > limit) err(p.path, `JS ${Math.round(total / 1024)} KB gz > ${limit / 1024} KB budget`);
   }
 
-  // 4b. Search index budget (must scale to ~5,000 templates: <= 150 KB gz)
+  // 4b. Search index budget: the first shard (titles/formats/themes) must stay <= 150 KB gz at 10,000+ templates;
+  // the second shard (remaining rows + tags) is fetched afterwards (WP20) and only reported.
   const sidx = join(distDir, 'site-data/templates.json');
   if (existsSync(sidx)) {
     const size = gz(readFileSync(sidx));
     budgets.push({ path: '/site-data/templates.json', jsGz: 0, htmlGz: size });
-    if (size > 150 * 1024) errors.push(`search index ${Math.round(size / 1024)} KB gz > 150 KB`);
+    if (size > 150 * 1024) errors.push(`search index (first shard) ${Math.round(size / 1024)} KB gz > 150 KB`);
+  }
+  const tidx = join(distDir, 'site-data/templates-more.json');
+  if (existsSync(tidx)) budgets.push({ path: '/site-data/templates-more.json', jsGz: 0, htmlGz: gz(readFileSync(tidx)) });
+  // 4c. Owner rule (2026-11-13): never show a template count. Flags "1,234 templates" / "5000 designs" style text
+  // (numbers >= 100) in page text and in the site scripts.
+  const COUNT = /(?<![\d.,:×x-])\b(\d{1,3}(?:,\d{3})+|\d{3,})\+?\s+(?:free\s+|original\s+|editable\s+)?(?:templates|designs)\b/i;
+  for (const p of pages) {
+    const text = p.html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ');
+    const m = text.match(COUNT);
+    if (m) err(p.path, `shows a template count ("${m[0]}") — owner rule: no counts on the site`);
   }
 
   // 5. No local paths or private data leaked into the output
   for (const f of walk(distDir).filter((f) => /\.(html|js|css|json|xml|txt|webmanifest|svg)$/.test(f))) {
-    const s = readFileSync(f, 'utf8');
+    const s = htmlByFile.get(f) ?? readFileSync(f, 'utf8');
     // /home/web_user is the Emscripten virtual HOME inside onnxruntime-web / harfbuzz wasm glue, not a leak
     if (/\/Users\/|\/home\/(?!web_user\b)[a-z]/.test(s)) errors.push(`local filesystem path leaked in ${f.replace(distDir, '')}`);
   }
@@ -182,10 +214,12 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const r = check(dist);
   if (asJson) console.log(JSON.stringify(r, null, 2));
   else {
-    const maxLanding = Math.max(0, ...r.budgets.filter((b) => !/editor/.test(b.path)).map((b) => b.jsGz));
-    const editor = r.budgets.filter((b) => /editor/.test(b.path)).map((b) => `${b.path} ${Math.round(b.jsGz / 1024)} KB`);
+    const isEd = (b) => /^\/(bn\/)?editor\//.test(b.path);
+    const maxLanding = Math.max(0, ...r.budgets.filter((b) => !isEd(b) && b.path !== '/templates/play/').map((b) => b.jsGz));
+    const play = r.budgets.find((b) => b.path === '/templates/play/');
+    const editor = r.budgets.filter(isEd).map((b) => `${b.path} ${Math.round(b.jsGz / 1024)} KB`);
     console.log(`pages: ${r.pages.length} (indexable ${r.indexable}), sitemap URLs: ${r.sitemapUrls}, gallery pages: ${r.galleryPages}`);
-    console.log(`max landing JS: ${(maxLanding / 1024).toFixed(1)} KB gz; editor JS: ${editor.join(', ') || 'n/a'}`);
+    console.log(`max landing JS: ${(maxLanding / 1024).toFixed(1)} KB gz; editor JS: ${editor.join(', ') || 'n/a'}${play ? `; on-demand animation player: ${(play.jsGz / 1024).toFixed(1)} KB gz` : ''}`);
     for (const w of r.warnings) console.log(`WARN  ${w}`);
     for (const e of r.errors) console.log(`ERROR ${e}`);
     console.log(r.errors.length ? `FAILED with ${r.errors.length} error(s)` : 'OK');

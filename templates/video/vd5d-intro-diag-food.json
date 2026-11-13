@@ -1,0 +1,400 @@
+{
+ "id": "vd5d-intro-diag-food",
+ "title": {
+  "en": "Diagonal Panel Food Channel Intro"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "video",
+  "youtube video",
+  "video template",
+  "landscape video",
+  "hd video",
+  "1080p",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "topic:food",
+  "youtube intro",
+  "channel intro",
+  "video intro",
+  "opener",
+  "intro animation",
+  "food channel",
+  "recipes",
+  "cooking",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "terracotta",
+  "brown",
+  "earthy",
+  "editorial serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vd5d-intro-diag-food",
+  "name": "Diagonal Panel Food Channel Intro",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vd5d-intro-diag-food-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f4e9dc"
+    },
+    "objects": [
+     {
+      "id": "vd5d-intro-diag-food-0",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "food-11",
+      "x": 806.4,
+      "y": 0,
+      "w": 1113.6,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 145,
+       "y": 0,
+       "w": 990,
+       "h": 960
+      },
+      "mask": {
+       "d": "M0.18 0L1 0L1 1L0 1Z"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "M0.18 0L1 0L1 1L0 1Z"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 900,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-food-1",
+      "type": "shape",
+      "name": "Colour panel",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1190.4,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "d": "M0 0L1190.4 0L960 1080L0 1080Z",
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-food-2",
+      "type": "shape",
+      "name": "Edge stripe",
+      "shape": "path",
+      "x": 960,
+      "y": 0,
+      "w": 268.8,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#5e6e42"
+      },
+      "d": "M230.4 0L268.8 0L38.4 1080L0 1080Z",
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 800,
+        "delayMs": 250
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-food-3",
+      "type": "shape",
+      "name": "Triangles",
+      "shape": "path",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 172.8,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff59"
+      },
+      "d": "M49.1 59.6L21.9 52.5L41.7 32.5ZM154.1 35.4L130.2 50.2L129.3 22.1ZM44.7 70.1L72.7 71.1L57.8 94.9ZM151.7 23.4L159.5 50.3L132.3 43.6ZM112.5 28.1L127.7 51.7L99.6 53ZM38.5 103.2L66.3 106.9L49.1 129.2Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-food-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 299.11,
+      "w": 768,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weeknight cooking"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-food-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 363.98,
+      "w": 768,
+      "h": 272.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "One Pan Supper"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 129.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 950
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-food-6",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 657.74,
+      "w": 768,
+      "h": 58.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dinner in thirty minutes, one pan to wash"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 38.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-food-8",
+      "type": "shape",
+      "name": "Schedule bar",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 942.3,
+      "w": 359.2,
+      "h": 62.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "radius": 31.05,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1600
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-food-7",
+      "type": "text",
+      "name": "Schedule note",
+      "x": 97.20000000000002,
+      "y": 953.0999999999999,
+      "w": 316,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Every Wednesday"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f4e9dc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1600
+       }
+      }
+     }
+    ],
+    "durationMs": 6000
+   }
+  ],
+  "assets": {
+   "food-11": {
+    "id": "food-11",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/food-11.webp",
+    "name": "food-11"
+   }
+  },
+  "meta": {
+   "templateId": "vd5d-intro-diag-food",
+   "locale": "en",
+   "tags": [
+    "video",
+    "youtube video",
+    "video template",
+    "landscape video",
+    "hd video",
+    "1080p",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "topic:food",
+    "youtube intro",
+    "channel intro",
+    "video intro",
+    "opener",
+    "intro animation",
+    "food channel",
+    "recipes",
+    "cooking",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "terracotta",
+    "brown",
+    "earthy",
+    "editorial serif",
+    "english"
+   ]
+  }
+ }
+}

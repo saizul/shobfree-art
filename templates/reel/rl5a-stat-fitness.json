@@ -1,0 +1,649 @@
+{
+ "id": "rl5a-stat-fitness",
+ "title": {
+  "en": "Workout Progress Stat Reel"
+ },
+ "category": "reel",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "video-vertical"
+ },
+ "tags": [
+  "reel",
+  "instagram reel",
+  "tiktok",
+  "tiktok video",
+  "youtube shorts",
+  "shorts",
+  "short video",
+  "vertical video",
+  "video",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "9:16",
+  "topic:fitness",
+  "statistic",
+  "fitness progress",
+  "members",
+  "challenge results",
+  "data",
+  "black",
+  "lime green",
+  "energetic",
+  "condensed type",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "bebas-neue"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "rl5a-stat-fitness",
+  "name": "Workout Progress Stat Reel",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-vertical"
+  },
+  "pages": [
+   {
+    "id": "rl5a-stat-fitness-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#18181b"
+      },
+      {
+       "o": 1,
+       "c": "#27272a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "rl5a-stat-fitness-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 166.8,
+      "w": 907.2,
+      "h": 50.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "30-day challenge results"
+       }
+      ],
+      "font": "inter",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "rl5a-stat-fitness-1",
+      "type": "text",
+      "name": "Big number",
+      "x": 75.6,
+      "y": 231.6,
+      "w": 928.8,
+      "h": 349.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "58%"
+       }
+      ],
+      "font": "inter",
+      "size": 388.8,
+      "weight": 900,
+      "align": "left",
+      "lineH": 0.9,
+      "letterSp": -0.05,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 200
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 2400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "rl5a-stat-fitness-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 613.92,
+      "w": 907.2,
+      "h": 161.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "of members finished every single session."
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 87.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "rl5a-stat-fitness-3",
+      "type": "text",
+      "name": "Bar 1 label",
+      "x": 86.4,
+      "y": 851.07,
+      "w": 635.04,
+      "h": 50.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "All 30 days"
+       }
+      ],
+      "font": "inter",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "rl5a-stat-fitness-4",
+      "type": "shape",
+      "name": "Bar 1 track",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 905.07,
+      "w": 653.18,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3f3f46"
+      },
+      "radius": 24.3,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "rl5a-stat-fitness-5",
+      "type": "shape",
+      "name": "Bar 1",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 905.07,
+      "w": 653.18,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 24.3,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 700,
+        "delayMs": 1200
+       }
+      }
+     },
+     {
+      "id": "rl5a-stat-fitness-6",
+      "type": "text",
+      "name": "Bar 1 value",
+      "x": 766.8,
+      "y": 896.43,
+      "w": 226.8,
+      "h": 54.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "58"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 59.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "rl5a-stat-fitness-7",
+      "type": "text",
+      "name": "Bar 2 label",
+      "x": 86.4,
+      "y": 991.47,
+      "w": 635.04,
+      "h": 50.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "20+ days"
+       }
+      ],
+      "font": "inter",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1350
+       }
+      }
+     },
+     {
+      "id": "rl5a-stat-fitness-8",
+      "type": "shape",
+      "name": "Bar 2 track",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 1045.47,
+      "w": 653.18,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3f3f46"
+      },
+      "radius": 24.3,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1350
+       }
+      }
+     },
+     {
+      "id": "rl5a-stat-fitness-9",
+      "type": "shape",
+      "name": "Bar 2",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 1045.47,
+      "w": 349.12,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6b942b"
+      },
+      "radius": 24.3,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 700,
+        "delayMs": 1450
+       }
+      }
+     },
+     {
+      "id": "rl5a-stat-fitness-a",
+      "type": "text",
+      "name": "Bar 2 value",
+      "x": 766.8,
+      "y": 1036.83,
+      "w": 226.8,
+      "h": 54.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "31"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 59.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1750
+       }
+      }
+     },
+     {
+      "id": "rl5a-stat-fitness-b",
+      "type": "text",
+      "name": "Bar 3 label",
+      "x": 86.4,
+      "y": 1131.87,
+      "w": 635.04,
+      "h": 50.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Under 20"
+       }
+      ],
+      "font": "inter",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1600
+       }
+      }
+     },
+     {
+      "id": "rl5a-stat-fitness-c",
+      "type": "shape",
+      "name": "Bar 3 track",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 1185.87,
+      "w": 653.18,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3f3f46"
+      },
+      "radius": 24.3,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1600
+       }
+      }
+     },
+     {
+      "id": "rl5a-stat-fitness-d",
+      "type": "shape",
+      "name": "Bar 3",
+      "shape": "rect",
+      "x": 86.4,
+      "y": 1185.87,
+      "w": 123.88,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6b942b"
+      },
+      "radius": 24.3,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 700,
+        "delayMs": 1700
+       }
+      }
+     },
+     {
+      "id": "rl5a-stat-fitness-e",
+      "type": "text",
+      "name": "Bar 3 value",
+      "x": 766.8,
+      "y": 1177.23,
+      "w": 226.8,
+      "h": 54.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 59.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2000
+       }
+      }
+     },
+     {
+      "id": "rl5a-stat-fitness-f",
+      "type": "text",
+      "name": "Source",
+      "x": 86.4,
+      "y": 1315.47,
+      "w": 907.2,
+      "h": 40.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ironleaf Fitness, 240 members (example data)."
+       }
+      ],
+      "font": "inter",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2400
+       }
+      }
+     },
+     {
+      "id": "rl5a-stat-fitness-g",
+      "type": "text",
+      "name": "Brand",
+      "x": 86.4,
+      "y": 1640.4,
+      "w": 907.2,
+      "h": 42.34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@ironleaf.fit"
+       }
+      ],
+      "font": "inter",
+      "size": 29.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2500
+       }
+      }
+     }
+    ],
+    "durationMs": 6500
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "rl5a-stat-fitness",
+   "locale": "en",
+   "tags": [
+    "reel",
+    "instagram reel",
+    "tiktok",
+    "tiktok video",
+    "youtube shorts",
+    "shorts",
+    "short video",
+    "vertical video",
+    "video",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "9:16",
+    "topic:fitness",
+    "statistic",
+    "fitness progress",
+    "members",
+    "challenge results",
+    "data",
+    "black",
+    "lime green",
+    "energetic",
+    "condensed type",
+    "english"
+   ]
+  }
+ }
+}

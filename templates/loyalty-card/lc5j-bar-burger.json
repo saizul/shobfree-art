@@ -1,0 +1,595 @@
+{
+ "id": "lc5j-bar-burger",
+ "title": {
+  "en": "Burger Rewards Card"
+ },
+ "category": "loyalty-card",
+ "size": {
+  "w": 1051,
+  "h": 602,
+  "presetId": "business-card"
+ },
+ "tags": [
+  "loyalty card",
+  "punch card",
+  "stamp card",
+  "reward card",
+  "membership card",
+  "customer loyalty",
+  "small business",
+  "topic:food",
+  "burger",
+  "rewards",
+  "milestones",
+  "coral",
+  "business card size",
+  "wallet card",
+  "two sided",
+  "template",
+  "editable",
+  "peach",
+  "friendly",
+  "slab serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "alfa-slab-one",
+  "work-sans"
+ ],
+ "pages": 2,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "lc5j-bar-burger",
+  "name": "Burger Rewards Card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1051,
+   "h": 602,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "business-card"
+  },
+  "pages": [
+   {
+    "id": "lc5j-bar-burger-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "lc5j-bar-burger-0",
+      "type": "shape",
+      "name": "Pattern",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1051,
+      "h": 602,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "c2": "#00000000",
+       "id": "grid",
+       "c1": "#3b0d0c14",
+       "scale": 2
+      }
+     },
+     {
+      "id": "lc5j-bar-burger-1",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 489.38,
+      "y": 84.28,
+      "w": 72.24,
+      "h": 72.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "d": "M0 72.2L36.1 0L72.2 72.2ZM21.7 59.2L50.6 59.2L36.1 31.8Z"
+     },
+     {
+      "id": "lc5j-bar-burger-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 48.16,
+      "y": 304.31,
+      "w": 954.68,
+      "h": 71.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Flip Burger"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 66.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-bar-burger-3",
+      "type": "text",
+      "name": "Tagline",
+      "x": 48.16,
+      "y": 381.83,
+      "w": 954.68,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Smash burgers"
+       }
+      ],
+      "font": "work-sans",
+      "size": 32.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     }
+    ],
+    "name": "Front"
+   },
+   {
+    "id": "lc5j-bar-burger-p2",
+    "name": "Back",
+    "bg": {
+     "t": "solid",
+     "c": "#fff1ec"
+    },
+    "objects": [
+     {
+      "id": "lc5j-bar-burger-4",
+      "type": "text",
+      "name": "Reward line",
+      "x": 42.14,
+      "y": 36.12,
+      "w": 966.72,
+      "h": 39.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stamp every visit, unlock rewards"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 37.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-bar-burger-5",
+      "type": "shape",
+      "name": "Progress bar",
+      "shape": "rect",
+      "x": 42.14,
+      "y": 159.57,
+      "w": 966.72,
+      "h": 145.01,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffe2d6"
+      },
+      "radius": 72.504
+     },
+     {
+      "id": "lc5j-bar-burger-6",
+      "type": "shape",
+      "name": "Stamp 1",
+      "shape": "ellipse",
+      "x": 70.5,
+      "y": 179.87,
+      "w": 104.41,
+      "h": 104.41,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "stroke": {
+       "c": "#896866",
+       "w": 2,
+       "dash": [
+        4.816,
+        3.01
+       ]
+      }
+     },
+     {
+      "id": "lc5j-bar-burger-7",
+      "type": "text",
+      "name": "Stamp 1 number",
+      "x": 70.5,
+      "y": 214.68,
+      "w": 104.41,
+      "h": 34.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 32.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f3f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-bar-burger-8",
+      "type": "shape",
+      "name": "Stamp 2",
+      "shape": "ellipse",
+      "x": 231.62,
+      "y": 179.87,
+      "w": 104.41,
+      "h": 104.41,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "stroke": {
+       "c": "#896866",
+       "w": 2,
+       "dash": [
+        4.816,
+        3.01
+       ]
+      }
+     },
+     {
+      "id": "lc5j-bar-burger-9",
+      "type": "text",
+      "name": "Stamp 2 number",
+      "x": 231.62,
+      "y": 214.68,
+      "w": 104.41,
+      "h": 34.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 32.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f3f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-bar-burger-a",
+      "type": "shape",
+      "name": "Milestone 1",
+      "shape": "ellipse",
+      "x": 388.56,
+      "y": 175.69,
+      "w": 112.76,
+      "h": 112.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "lc5j-bar-burger-b",
+      "type": "icon",
+      "name": "Milestone 1 star",
+      "icon": "lucide:star",
+      "x": 416.23,
+      "y": 203.36,
+      "w": 57.42,
+      "h": 57.42,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "lc5j-bar-burger-c",
+      "type": "text",
+      "name": "Milestone 1 reward",
+      "x": 251.6,
+      "y": 102.24,
+      "w": 386.69,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free fries"
+       }
+      ],
+      "font": "work-sans",
+      "size": 32.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-bar-burger-d",
+      "type": "shape",
+      "name": "Stamp 4",
+      "shape": "ellipse",
+      "x": 553.86,
+      "y": 179.87,
+      "w": 104.41,
+      "h": 104.41,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "stroke": {
+       "c": "#896866",
+       "w": 2,
+       "dash": [
+        4.816,
+        3.01
+       ]
+      }
+     },
+     {
+      "id": "lc5j-bar-burger-e",
+      "type": "text",
+      "name": "Stamp 4 number",
+      "x": 553.86,
+      "y": 214.68,
+      "w": 104.41,
+      "h": 34.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 32.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f3f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-bar-burger-f",
+      "type": "shape",
+      "name": "Stamp 5",
+      "shape": "ellipse",
+      "x": 714.98,
+      "y": 179.87,
+      "w": 104.41,
+      "h": 104.41,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "stroke": {
+       "c": "#896866",
+       "w": 2,
+       "dash": [
+        4.816,
+        3.01
+       ]
+      }
+     },
+     {
+      "id": "lc5j-bar-burger-g",
+      "type": "text",
+      "name": "Stamp 5 number",
+      "x": 714.98,
+      "y": 214.68,
+      "w": 104.41,
+      "h": 34.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 32.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f3f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-bar-burger-h",
+      "type": "shape",
+      "name": "Milestone 2",
+      "shape": "ellipse",
+      "x": 871.92,
+      "y": 175.69,
+      "w": 112.76,
+      "h": 112.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "lc5j-bar-burger-i",
+      "type": "icon",
+      "name": "Milestone 2 star",
+      "icon": "lucide:star",
+      "x": 899.59,
+      "y": 203.36,
+      "w": 57.42,
+      "h": 57.42,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "lc5j-bar-burger-j",
+      "type": "text",
+      "name": "Milestone 2 reward",
+      "x": 646.25,
+      "y": 102.24,
+      "w": 386.69,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free burger"
+       }
+      ],
+      "font": "work-sans",
+      "size": 32.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-bar-burger-k",
+      "type": "text",
+      "name": "Terms",
+      "x": 42.14,
+      "y": 535.78,
+      "w": 966.72,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "One stamp per meal over $8."
+       }
+      ],
+      "font": "work-sans",
+      "size": 32.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "lc5j-bar-burger",
+   "locale": "en",
+   "tags": [
+    "loyalty card",
+    "punch card",
+    "stamp card",
+    "reward card",
+    "membership card",
+    "customer loyalty",
+    "small business",
+    "topic:food",
+    "burger",
+    "rewards",
+    "milestones",
+    "coral",
+    "business card size",
+    "wallet card",
+    "two sided",
+    "template",
+    "editable",
+    "peach",
+    "friendly",
+    "slab serif",
+    "english"
+   ]
+  }
+ }
+}

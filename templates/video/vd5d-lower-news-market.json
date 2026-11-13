@@ -1,0 +1,504 @@
+{
+ "id": "vd5d-lower-news-market",
+ "title": {
+  "en": "Business Update Lower Third"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "video",
+  "youtube video",
+  "video template",
+  "landscape video",
+  "hd video",
+  "1080p",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "topic:news",
+  "topic:business",
+  "lower third",
+  "name title",
+  "caption bar",
+  "name tag",
+  "broadcast graphics",
+  "business news",
+  "update bar",
+  "headline",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "navy",
+  "dark blue",
+  "techy",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-mono",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vd5d-lower-news-market",
+  "name": "Business Update Lower Third",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vd5d-lower-news-market-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1e293b"
+    },
+    "objects": [
+     {
+      "id": "vd5d-lower-news-market-0",
+      "type": "image",
+      "name": "Photo: city",
+      "asset": "city-04",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 350,
+       "w": 1600,
+       "h": 900
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-market-1",
+      "type": "shape",
+      "name": "Scanlines",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#00000026"
+      },
+      "d": "M0 0L1920 0L1920 1L0 1ZM0 8.6L1920 8.6L1920 9.6L0 9.6ZM0 17.3L1920 17.3L1920 18.3L0 18.3ZM0 25.9L1920 25.9L1920 26.9L0 26.9ZM0 34.6L1920 34.6L1920 35.6L0 35.6ZM0 43.2L1920 43.2L1920 44.2L0 44.2ZM0 51.8L1920 51.8L1920 52.8L0 52.8ZM0 60.5L1920 60.5L1920 61.5L0 61.5ZM0 69.1L1920 69.1L1920 70.1L0 70.1ZM0 77.8L1920 77.8L1920 78.8L0 78.8ZM0 86.4L1920 86.4L1920 87.4L0 87.4ZM0 95L1920 95L1920 96L0 96ZM0 103.7L1920 103.7L1920 104.7L0 104.7ZM0 112.3L1920 112.3L1920 113.3L0 113.3ZM0 121L1920 121L1920 122L0 122Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-market-2",
+      "type": "shape",
+      "name": "Channel label",
+      "shape": "rect",
+      "x": 0,
+      "y": 859.68,
+      "w": 237.6,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-market-3",
+      "type": "text",
+      "name": "Label text",
+      "x": 16.2,
+      "y": 918.65,
+      "w": 205.2,
+      "h": 44.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "BUSINESS"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-market-4",
+      "type": "shape",
+      "name": "Headline box",
+      "shape": "rect",
+      "x": 237.6,
+      "y": 859.68,
+      "w": 1682.4,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 700,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-market-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 270,
+      "y": 894.79,
+      "w": 1358.4,
+      "h": 32.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Business"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 25.9,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-market-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 270,
+      "y": 931.49,
+      "w": 1358.4,
+      "h": 55.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Local makers fair draws record crowds"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 54,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1000
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-market-7",
+      "type": "shape",
+      "name": "Ticker strip",
+      "shape": "rect",
+      "x": 0,
+      "y": 1021.68,
+      "w": 1920,
+      "h": 58.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 500,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-market-8",
+      "type": "text",
+      "name": "Ticker text",
+      "x": 32.4,
+      "y": 1029.76,
+      "w": 1596,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Main Street shops open late     •     New co-working space opens     •     Small business grants open"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 900,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-market-9",
+      "type": "shape",
+      "name": "Clock box",
+      "shape": "rect",
+      "x": 1660.8,
+      "y": 881.28,
+      "w": 226.8,
+      "h": 118.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "radius": 6.48,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-market-a",
+      "type": "text",
+      "name": "Clock",
+      "x": 1660.8,
+      "y": 916.46,
+      "w": 226.8,
+      "h": 48.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12:45"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-market-c",
+      "type": "shape",
+      "name": "Channel bug shape",
+      "shape": "rect",
+      "x": 1591.94,
+      "y": 32.4,
+      "w": 295.66,
+      "h": 58.3,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafccc"
+      },
+      "radius": 29.150000000000002,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vd5d-lower-news-market-b",
+      "type": "text",
+      "name": "Channel bug",
+      "x": 1615.272,
+      "y": 45.36000000000001,
+      "w": 249,
+      "h": 32.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverton Today"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 25.9,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {
+   "city-04": {
+    "id": "city-04",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1600,
+    "url": "/templates/assets/city-04.webp",
+    "name": "city-04"
+   }
+  },
+  "meta": {
+   "templateId": "vd5d-lower-news-market",
+   "locale": "en",
+   "tags": [
+    "video",
+    "youtube video",
+    "video template",
+    "landscape video",
+    "hd video",
+    "1080p",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "topic:news",
+    "topic:business",
+    "lower third",
+    "name title",
+    "caption bar",
+    "name tag",
+    "broadcast graphics",
+    "business news",
+    "update bar",
+    "headline",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "navy",
+    "dark blue",
+    "techy",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

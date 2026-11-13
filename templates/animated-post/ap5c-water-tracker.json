@@ -1,0 +1,706 @@
+{
+ "id": "ap5c-water-tracker",
+ "title": {
+  "en": "Water Tracker Challenge Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "portrait 4:5",
+  "instagram portrait",
+  "topic:health",
+  "topic:fitness",
+  "health",
+  "wellness",
+  "wellbeing",
+  "healthy habits",
+  "water challenge",
+  "tracker",
+  "hydration",
+  "habit",
+  "mint green",
+  "green",
+  "fresh",
+  "rounded playful",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "nunito",
+  "fredoka"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-water-tracker",
+  "name": "Water Tracker Challenge Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "ap5c-water-tracker-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ecfdf5"
+      },
+      {
+       "o": 1,
+       "c": "#b8ead4"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ap5c-water-tracker-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 928.8,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "30 day challenge"
+       }
+      ],
+      "font": "nunito",
+      "size": 27,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-water-tracker-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 129.6,
+      "w": 928.8,
+      "h": 179.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fill your glasses, fill your energy"
+       }
+      ],
+      "font": "fredoka",
+      "size": 86.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.04,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "ap5c-water-tracker-2",
+      "type": "shape",
+      "name": "Glass 1",
+      "shape": "path",
+      "x": 237.6,
+      "y": 406.51,
+      "w": 118.8,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff8c"
+      },
+      "d": "M0 0L118.8 0L102.2 162L16.6 162Z",
+      "stroke": {
+       "c": "#578b7c",
+       "w": 4.32,
+       "join": "round"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "ap5c-water-tracker-3",
+      "type": "shape",
+      "name": "Water 1",
+      "shape": "path",
+      "x": 237.6,
+      "y": 406.51,
+      "w": 118.8,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#4fa189"
+        },
+        {
+         "o": 1,
+         "c": "#047857"
+        }
+       ]
+      },
+      "d": "M5.9 48.6L112.9 48.6L101 152.3L17.8 152.3Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 500,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "ap5c-water-tracker-4",
+      "type": "shape",
+      "name": "Glass 2",
+      "shape": "path",
+      "x": 399.6,
+      "y": 406.51,
+      "w": 118.8,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff8c"
+      },
+      "d": "M0 0L118.8 0L102.2 162L16.6 162Z",
+      "stroke": {
+       "c": "#578b7c",
+       "w": 4.32,
+       "join": "round"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 560
+       }
+      }
+     },
+     {
+      "id": "ap5c-water-tracker-5",
+      "type": "shape",
+      "name": "Water 2",
+      "shape": "path",
+      "x": 399.6,
+      "y": 406.51,
+      "w": 118.8,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#4fa189"
+        },
+        {
+         "o": 1,
+         "c": "#047857"
+        }
+       ]
+      },
+      "d": "M5.9 48.6L112.9 48.6L101 152.3L17.8 152.3Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 500,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "ap5c-water-tracker-6",
+      "type": "shape",
+      "name": "Glass 3",
+      "shape": "path",
+      "x": 561.6,
+      "y": 406.51,
+      "w": 118.8,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff8c"
+      },
+      "d": "M0 0L118.8 0L102.2 162L16.6 162Z",
+      "stroke": {
+       "c": "#578b7c",
+       "w": 4.32,
+       "join": "round"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 620
+       }
+      }
+     },
+     {
+      "id": "ap5c-water-tracker-7",
+      "type": "shape",
+      "name": "Water 3",
+      "shape": "path",
+      "x": 561.6,
+      "y": 406.51,
+      "w": 118.8,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#4fa189"
+        },
+        {
+         "o": 1,
+         "c": "#047857"
+        }
+       ]
+      },
+      "d": "M5.9 48.6L112.9 48.6L101 152.3L17.8 152.3Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 500,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "ap5c-water-tracker-8",
+      "type": "shape",
+      "name": "Glass 4",
+      "shape": "path",
+      "x": 723.6,
+      "y": 406.51,
+      "w": 118.8,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff8c"
+      },
+      "d": "M0 0L118.8 0L102.2 162L16.6 162Z",
+      "stroke": {
+       "c": "#578b7c",
+       "w": 4.32,
+       "join": "round"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 680
+       }
+      }
+     },
+     {
+      "id": "ap5c-water-tracker-9",
+      "type": "shape",
+      "name": "Water 4",
+      "shape": "path",
+      "x": 723.6,
+      "y": 406.51,
+      "w": 118.8,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#4fa189"
+        },
+        {
+         "o": 1,
+         "c": "#047857"
+        }
+       ]
+      },
+      "d": "M5.9 48.6L112.9 48.6L101 152.3L17.8 152.3Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 500,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ap5c-water-tracker-a",
+      "type": "shape",
+      "name": "Glass 5",
+      "shape": "path",
+      "x": 237.6,
+      "y": 611.71,
+      "w": 118.8,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff8c"
+      },
+      "d": "M0 0L118.8 0L102.2 162L16.6 162Z",
+      "stroke": {
+       "c": "#578b7c",
+       "w": 4.32,
+       "join": "round"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 740
+       }
+      }
+     },
+     {
+      "id": "ap5c-water-tracker-b",
+      "type": "shape",
+      "name": "Water 5",
+      "shape": "path",
+      "x": 237.6,
+      "y": 611.71,
+      "w": 118.8,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#4fa189"
+        },
+        {
+         "o": 1,
+         "c": "#047857"
+        }
+       ]
+      },
+      "d": "M5.9 48.6L112.9 48.6L101 152.3L17.8 152.3Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 500,
+        "delayMs": 1700
+       }
+      }
+     },
+     {
+      "id": "ap5c-water-tracker-c",
+      "type": "shape",
+      "name": "Glass 6",
+      "shape": "path",
+      "x": 399.6,
+      "y": 611.71,
+      "w": 118.8,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff8c"
+      },
+      "d": "M0 0L118.8 0L102.2 162L16.6 162Z",
+      "stroke": {
+       "c": "#578b7c",
+       "w": 4.32,
+       "join": "round"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "ap5c-water-tracker-d",
+      "type": "shape",
+      "name": "Glass 7",
+      "shape": "path",
+      "x": 561.6,
+      "y": 611.71,
+      "w": 118.8,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff8c"
+      },
+      "d": "M0 0L118.8 0L102.2 162L16.6 162Z",
+      "stroke": {
+       "c": "#578b7c",
+       "w": 4.32,
+       "join": "round"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 860
+       }
+      }
+     },
+     {
+      "id": "ap5c-water-tracker-e",
+      "type": "shape",
+      "name": "Glass 8",
+      "shape": "path",
+      "x": 723.6,
+      "y": 611.71,
+      "w": 118.8,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff8c"
+      },
+      "d": "M0 0L118.8 0L102.2 162L16.6 162Z",
+      "stroke": {
+       "c": "#578b7c",
+       "w": 4.32,
+       "join": "round"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 920
+       }
+      }
+     },
+     {
+      "id": "ap5c-water-tracker-f",
+      "type": "text",
+      "name": "Count",
+      "x": 75.6,
+      "y": 838.51,
+      "w": 928.8,
+      "h": 78.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5 of 8"
+       }
+      ],
+      "font": "fredoka",
+      "size": 75.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.04,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 2600
+       }
+      }
+     },
+     {
+      "id": "ap5c-water-tracker-g",
+      "type": "text",
+      "name": "Count label",
+      "x": 75.6,
+      "y": 922.53,
+      "w": 928.8,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Halfway there. Keep sipping!"
+       }
+      ],
+      "font": "nunito",
+      "size": 34.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2900
+       }
+      }
+     },
+     {
+      "id": "ap5c-water-tracker-h",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 1242,
+      "w": 928.8,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@hydrohabit"
+       }
+      ],
+      "font": "nunito",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 3100
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5c-water-tracker",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "portrait 4:5",
+    "instagram portrait",
+    "topic:health",
+    "topic:fitness",
+    "health",
+    "wellness",
+    "wellbeing",
+    "healthy habits",
+    "water challenge",
+    "tracker",
+    "hydration",
+    "habit",
+    "mint green",
+    "green",
+    "fresh",
+    "rounded playful",
+    "english"
+   ]
+  }
+ }
+}

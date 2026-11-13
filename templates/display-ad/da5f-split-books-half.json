@@ -1,0 +1,472 @@
+{
+ "id": "da5f-split-books-half",
+ "title": {
+  "en": "Bookshop Half Page Banner"
+ },
+ "category": "display-ad",
+ "size": {
+  "w": 300,
+  "h": 600,
+  "presetId": "ad-halfpage"
+ },
+ "tags": [
+  "display ad",
+  "banner ad",
+  "web banner",
+  "online ad",
+  "advertising",
+  "ad banner",
+  "google display ad",
+  "programmatic ad",
+  "topic:education",
+  "topic:lifestyle",
+  "animated",
+  "animation",
+  "motion",
+  "animated banner",
+  "html5 banner",
+  "animated ad",
+  "gif",
+  "gif banner",
+  "video",
+  "mp4",
+  "retail ad",
+  "shopping ad",
+  "ecommerce banner",
+  "product ad",
+  "bookstore ad",
+  "reading",
+  "300x600",
+  "half page ad",
+  "large skyscraper",
+  "half page banner",
+  "ivory",
+  "navy",
+  "gold",
+  "elegant",
+  "classic",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "outfit",
+  "cinzel",
+  "eb-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "da5f-split-books-half",
+  "name": "Bookshop Half Page Banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 300,
+   "h": 600,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ad-halfpage"
+  },
+  "pages": [
+   {
+    "id": "da5f-split-books-half-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "da5f-split-books-half-0",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "books-02",
+      "x": 0,
+      "y": 300,
+      "w": 300,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 21,
+       "w": 1280,
+       "h": 922
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 900,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 6000,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-split-books-half-1",
+      "type": "shape",
+      "name": "Accent rule",
+      "shape": "rect",
+      "x": 0,
+      "y": 298,
+      "w": 300,
+      "h": 4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 600,
+        "delayMs": 200
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-split-books-half-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 48.3,
+      "y": 26.3,
+      "w": 96,
+      "h": 15.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Inkwell Books"
+       }
+      ],
+      "font": "outfit",
+      "size": 14,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-split-books-half-3",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "path",
+      "x": 20,
+      "y": 23,
+      "w": 22,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "d": "M22 11L21.9 12.1L21.8 13.1L21.5 14.2L21.2 15.2L20.7 16.2L20.1 17.1L19.5 18L18.8 18.8L18 19.5L17.1 20.1L16.2 20.7L15.2 21.2L14.2 21.5L13.1 21.8L12.1 21.9L11 22L9.9 21.9L8.9 21.8L7.8 21.5L6.8 21.2L5.8 20.7L4.9 20.1L4 19.5L3.2 18.8L2.5 18L1.9 17.1L1.3 16.2L0.8 15.2L0.5 14.2L0.2 13.1L0.1 12.1L0 11L0.1 9.9L0.2 8.9L0.5 7.8L0.8 6.8L1.3 5.8L1.9 4.9L2.5 4L3.2 3.2L4 2.5L4.9 1.9L5.8 1.3L6.8 0.8L7.8 0.5L8.9 0.2L9.9 0.1L11 0L12.1 0.1L13.1 0.2L14.2 0.5L15.2 0.8L16.2 1.3L17.1 1.9L18 2.5L18.8 3.2L19.5 4L20.1 4.9L20.7 5.8L21.2 6.8L21.5 7.8L21.8 8.9L21.9 9.9ZM18.4 10.3L18.3 9.5L18.2 8.8L17.9 8.1L17.6 7.5L17.2 6.8L16.8 6.3L16.3 5.7L15.7 5.2L15.2 4.8L14.5 4.4L13.9 4.1L13.2 3.8L12.5 3.7L11.7 3.6L11 3.5L10.3 3.6L9.5 3.7L8.8 3.8L8.1 4.1L7.5 4.4L6.8 4.8L6.3 5.2L5.7 5.7L5.2 6.3L4.8 6.8L4.4 7.5L4.1 8.1L3.8 8.8L3.7 9.5L3.6 10.3L3.5 11L3.6 11.7L3.7 12.5L3.8 13.2L4.1 13.9L4.4 14.5L4.8 15.2L5.2 15.7L5.7 16.3L6.3 16.8L6.8 17.2L7.5 17.6L8.1 17.9L8.8 18.2L9.5 18.3L10.3 18.4L11 18.5L11.7 18.4L12.5 18.3L13.2 18.2L13.9 17.9L14.5 17.6L15.2 17.2L15.7 16.8L16.3 16.3L16.8 15.7L17.2 15.2L17.6 14.5L17.9 13.9L18.2 13.2L18.3 12.5L18.4 11.7L18.5 11Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-split-books-half-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 20,
+      "y": 117.6,
+      "w": 260,
+      "h": 18.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Staff picks"
+       }
+      ],
+      "font": "cinzel",
+      "size": 15,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 300
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-split-books-half-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 20,
+      "y": 138.75,
+      "w": 260,
+      "h": 65.56,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stories worth staying up for"
+       }
+      ],
+      "font": "cinzel",
+      "size": 29.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 650,
+        "delayMs": 450
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-split-books-half-6",
+      "type": "text",
+      "name": "Subheading",
+      "x": 20,
+      "y": 207.31,
+      "w": 260,
+      "h": 25.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hand-picked novels, new every Friday."
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 17.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 550,
+        "delayMs": 800
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-split-books-half-8",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 20,
+      "y": 536,
+      "w": 203.6,
+      "h": 38.25,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "radius": 19.125,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-split-books-half-7",
+      "type": "text",
+      "name": "Call to action",
+      "x": 35.3,
+      "y": 544.5,
+      "w": 173,
+      "h": 21.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Browse books"
+       }
+      ],
+      "font": "cinzel",
+      "size": 17,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     }
+    ],
+    "durationMs": 7500
+   }
+  ],
+  "assets": {
+   "books-02": {
+    "id": "books-02",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 964,
+    "url": "/templates/assets/books-02.webp",
+    "name": "books-02"
+   }
+  },
+  "meta": {
+   "templateId": "da5f-split-books-half",
+   "locale": "en",
+   "tags": [
+    "display ad",
+    "banner ad",
+    "web banner",
+    "online ad",
+    "advertising",
+    "ad banner",
+    "google display ad",
+    "programmatic ad",
+    "topic:education",
+    "topic:lifestyle",
+    "animated",
+    "animation",
+    "motion",
+    "animated banner",
+    "html5 banner",
+    "animated ad",
+    "gif",
+    "gif banner",
+    "video",
+    "mp4",
+    "retail ad",
+    "shopping ad",
+    "ecommerce banner",
+    "product ad",
+    "bookstore ad",
+    "reading",
+    "300x600",
+    "half page ad",
+    "large skyscraper",
+    "half page banner",
+    "ivory",
+    "navy",
+    "gold",
+    "elegant",
+    "classic",
+    "english"
+   ]
+  }
+ }
+}

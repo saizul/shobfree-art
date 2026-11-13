@@ -1,0 +1,608 @@
+{
+ "id": "ap5c-flask-sound",
+ "title": {
+  "en": "Sound in Water Fact Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "square 1:1",
+  "topic:science",
+  "science",
+  "stem",
+  "education",
+  "facts",
+  "did you know",
+  "physics",
+  "sound waves",
+  "fun fact",
+  "blue",
+  "light blue",
+  "trustworthy",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "caveat",
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-flask-sound",
+  "name": "Sound in Water Fact Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "ap5c-flask-sound-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#eff6ff"
+    },
+    "objects": [
+     {
+      "id": "ap5c-flask-sound-0",
+      "type": "shape",
+      "name": "Side panel",
+      "shape": "rect",
+      "x": 626.4,
+      "y": 0,
+      "w": 453.6,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#dbeafe"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-flask-sound-4",
+      "type": "group",
+      "name": "Flask",
+      "x": 691.2,
+      "y": 356.4,
+      "w": 324,
+      "h": 442.8,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-flask-sound-1",
+        "type": "shape",
+        "name": "Flask glass",
+        "shape": "path",
+        "x": 691.2,
+        "y": 367.2,
+        "w": 324,
+        "h": 432,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#ffffff99"
+        },
+        "d": "M116.6 0L207.4 0L207.4 25.9L194.4 25.9L194.4 155.5L324 397.4L304.6 432L19.4 432L0 397.4L129.6 155.5L129.6 25.9L116.6 25.9Z",
+        "stroke": {
+         "c": "#0b2545",
+         "w": 5.4,
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-flask-sound-2",
+        "type": "shape",
+        "name": "Liquid",
+        "shape": "path",
+        "x": 691.2,
+        "y": 367.2,
+        "w": 324,
+        "h": 432,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "linear",
+         "angle": 180,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#4a71e0"
+          },
+          {
+           "o": 1,
+           "c": "#1d4ed8"
+          }
+         ]
+        },
+        "d": "M83.8 259.2L240.2 259.2L307.8 397.4L298.1 419L25.9 419L16.2 397.4Z"
+       },
+       {
+        "id": "ap5c-flask-sound-3",
+        "type": "shape",
+        "name": "Flask lip",
+        "shape": "rect",
+        "x": 798.12,
+        "y": 356.4,
+        "w": 110.16,
+        "h": 21.6,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#0b2545"
+        },
+        "radius": 10.8
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "ap5c-flask-sound-5",
+      "type": "shape",
+      "name": "Bubble 1",
+      "shape": "ellipse",
+      "x": 866.32,
+      "y": 653.76,
+      "w": 29.42,
+      "h": 29.42,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffcc"
+      },
+      "stroke": {
+       "c": "#173ead",
+       "w": 2.7
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 600,
+        "delayMs": 1000
+       },
+       "emphasis": {
+        "type": "hop",
+        "ms": 1200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-flask-sound-6",
+      "type": "shape",
+      "name": "Bubble 2",
+      "shape": "ellipse",
+      "x": 815.29,
+      "y": 717.73,
+      "w": 34.9,
+      "h": 34.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffcc"
+      },
+      "stroke": {
+       "c": "#173ead",
+       "w": 2.7
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 600,
+        "delayMs": 1180
+       },
+       "emphasis": {
+        "type": "hop",
+        "ms": 1370,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-flask-sound-7",
+      "type": "shape",
+      "name": "Bubble 3",
+      "shape": "ellipse",
+      "x": 888.13,
+      "y": 686.46,
+      "w": 27.52,
+      "h": 27.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffcc"
+      },
+      "stroke": {
+       "c": "#173ead",
+       "w": 2.7
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 600,
+        "delayMs": 1360
+       },
+       "emphasis": {
+        "type": "hop",
+        "ms": 1540,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-flask-sound-8",
+      "type": "shape",
+      "name": "Bubble 4",
+      "shape": "ellipse",
+      "x": 874.97,
+      "y": 661.92,
+      "w": 37.29,
+      "h": 37.29,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffcc"
+      },
+      "stroke": {
+       "c": "#173ead",
+       "w": 2.7
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 600,
+        "delayMs": 1540
+       },
+       "emphasis": {
+        "type": "hop",
+        "ms": 1710,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-flask-sound-9",
+      "type": "shape",
+      "name": "Bubble 5",
+      "shape": "ellipse",
+      "x": 867.74,
+      "y": 676.28,
+      "w": 24.27,
+      "h": 24.27,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffcc"
+      },
+      "stroke": {
+       "c": "#173ead",
+       "w": 2.7
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 600,
+        "delayMs": 1720
+       },
+       "emphasis": {
+        "type": "hop",
+        "ms": 1880,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-flask-sound-a",
+      "type": "shape",
+      "name": "Vapour 1",
+      "shape": "ellipse",
+      "x": 814.32,
+      "y": 302.4,
+      "w": 21.6,
+      "h": 21.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed88c"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1500
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-flask-sound-b",
+      "type": "shape",
+      "name": "Vapour 2",
+      "shape": "ellipse",
+      "x": 846.72,
+      "y": 248.4,
+      "w": 32.4,
+      "h": 32.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed88c"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1700
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2300,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-flask-sound-c",
+      "type": "shape",
+      "name": "Vapour 3",
+      "shape": "ellipse",
+      "x": 879.12,
+      "y": 194.4,
+      "w": 43.2,
+      "h": 43.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed88c"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1900
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-flask-sound-d",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 97.2,
+      "w": 507.6,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Did you know?"
+       }
+      ],
+      "font": "caveat",
+      "size": 81,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "ap5c-flask-sound-e",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 210.6,
+      "w": 507.6,
+      "h": 268.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sound travels about four times faster in water than in air."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 65.7,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "ap5c-flask-sound-f",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 504.58,
+      "w": 507.6,
+      "h": 106.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Whales use this to call each other across huge distances."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 35.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1350
+       }
+      }
+     },
+     {
+      "id": "ap5c-flask-sound-g",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 972,
+      "w": 507.6,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@wavelab.notes"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2500
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5c-flask-sound",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "square 1:1",
+    "topic:science",
+    "science",
+    "stem",
+    "education",
+    "facts",
+    "did you know",
+    "physics",
+    "sound waves",
+    "fun fact",
+    "blue",
+    "light blue",
+    "trustworthy",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

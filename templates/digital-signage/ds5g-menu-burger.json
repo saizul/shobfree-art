@@ -1,0 +1,1830 @@
+{
+ "id": "ds5g-menu-burger",
+ "title": {
+  "en": "Animated Burger Menu Board Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:food",
+  "menu board",
+  "digital menu",
+  "restaurant screen",
+  "cafe screen",
+  "price list",
+  "burger",
+  "fast food",
+  "diner",
+  "red",
+  "maroon",
+  "bold",
+  "bold condensed",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton",
+  "roboto"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-menu-burger",
+  "name": "Animated Burger Menu Board Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-menu-burger-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#7f1d1d"
+      },
+      {
+       "o": 1,
+       "c": "#991b1b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ds5g-menu-burger-0",
+      "type": "shape",
+      "name": "Header band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-1",
+      "type": "text",
+      "name": "Brand",
+      "x": 54,
+      "y": 32.4,
+      "w": 960,
+      "h": 70,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stack & Smash"
+       }
+      ],
+      "font": "anton",
+      "size": 70,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-2",
+      "type": "text",
+      "name": "Menu title",
+      "x": 864,
+      "y": 54,
+      "w": 1002,
+      "h": 53.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Burgers · Sides · Shakes"
+       }
+      ],
+      "font": "roboto",
+      "size": 36.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 241
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-3",
+      "type": "text",
+      "name": "Section Burgers",
+      "x": 54,
+      "y": 216,
+      "w": 388.8,
+      "h": 50.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Burgers"
+       }
+      ],
+      "font": "roboto",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 332
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-4",
+      "type": "shape",
+      "name": "Section rule",
+      "shape": "rect",
+      "x": 54,
+      "y": 276.97,
+      "w": 388.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed4d"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 423
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-5",
+      "type": "text",
+      "name": "Price",
+      "x": 353.8,
+      "y": 298.57,
+      "w": 89,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9.50"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 787
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-6",
+      "type": "text",
+      "name": "Item",
+      "x": 54,
+      "y": 298.57,
+      "w": 254,
+      "h": 42.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Classic smash"
+       }
+      ],
+      "font": "anton",
+      "size": 42.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 605
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-7",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed73"
+      },
+      "d": "M321 329.1A2.4 2.4 0 1 1 325.7 329.1A2.4 2.4 0 1 1 321 329.1ZM333.9 329.1A2.4 2.4 0 1 1 338.7 329.1A2.4 2.4 0 1 1 333.9 329.1Z"
+     },
+     {
+      "id": "ds5g-menu-burger-8",
+      "type": "text",
+      "name": "Price",
+      "x": 344.8,
+      "y": 428.94,
+      "w": 98,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11.90"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1515
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-9",
+      "type": "text",
+      "name": "Item",
+      "x": 54,
+      "y": 428.94,
+      "w": 247,
+      "h": 40.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Double cheese"
+       }
+      ],
+      "font": "anton",
+      "size": 40.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1333
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-a",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed73"
+      },
+      "d": "M314 458.2A2.4 2.4 0 1 1 318.7 458.2A2.4 2.4 0 1 1 314 458.2ZM326.9 458.2A2.4 2.4 0 1 1 331.7 458.2A2.4 2.4 0 1 1 326.9 458.2Z"
+     },
+     {
+      "id": "ds5g-menu-burger-b",
+      "type": "text",
+      "name": "Price",
+      "x": 344.8,
+      "y": 559.3,
+      "w": 98,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11.50"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2062
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-c",
+      "type": "text",
+      "name": "Item",
+      "x": 54,
+      "y": 559.3,
+      "w": 223,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Smoky BBQ"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1879
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-d",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed73"
+      },
+      "d": "M290 595.2A2.4 2.4 0 1 1 294.7 595.2A2.4 2.4 0 1 1 290 595.2ZM302.9 595.2A2.4 2.4 0 1 1 307.7 595.2A2.4 2.4 0 1 1 302.9 595.2ZM315.9 595.2A2.4 2.4 0 1 1 320.6 595.2A2.4 2.4 0 1 1 315.9 595.2Z"
+     },
+     {
+      "id": "ds5g-menu-burger-e",
+      "type": "text",
+      "name": "Price",
+      "x": 336.8,
+      "y": 689.67,
+      "w": 106,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10.50"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2608
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-f",
+      "type": "text",
+      "name": "Item",
+      "x": 54,
+      "y": 689.67,
+      "w": 239,
+      "h": 39.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Crispy chicken"
+       }
+      ],
+      "font": "anton",
+      "size": 39.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2426
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-g",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed73"
+      },
+      "d": "M306 717.8A2.4 2.4 0 1 1 310.7 717.8A2.4 2.4 0 1 1 306 717.8ZM318.9 717.8A2.4 2.4 0 1 1 323.7 717.8A2.4 2.4 0 1 1 318.9 717.8Z"
+     },
+     {
+      "id": "ds5g-menu-burger-h",
+      "type": "text",
+      "name": "Price",
+      "x": 353.8,
+      "y": 820.03,
+      "w": 89,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "9.90"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3154
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-i",
+      "type": "text",
+      "name": "Item",
+      "x": 54,
+      "y": 820.03,
+      "w": 250,
+      "h": 42.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Garden veggie"
+       }
+      ],
+      "font": "anton",
+      "size": 42.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2972
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-j",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed73"
+      },
+      "d": "M317 850.6A2.4 2.4 0 1 1 321.7 850.6A2.4 2.4 0 1 1 317 850.6ZM329.9 850.6A2.4 2.4 0 1 1 334.7 850.6A2.4 2.4 0 1 1 329.9 850.6Z"
+     },
+     {
+      "id": "ds5g-menu-burger-k",
+      "type": "text",
+      "name": "Section Sides",
+      "x": 496.8,
+      "y": 216,
+      "w": 388.8,
+      "h": 50.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sides"
+       }
+      ],
+      "font": "roboto",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 514
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-l",
+      "type": "shape",
+      "name": "Section rule",
+      "shape": "rect",
+      "x": 496.8,
+      "y": 276.97,
+      "w": 388.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed4d"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 696
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-m",
+      "type": "text",
+      "name": "Price",
+      "x": 796.6,
+      "y": 298.57,
+      "w": 89,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3.50"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1151
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-n",
+      "type": "text",
+      "name": "Item",
+      "x": 496.8,
+      "y": 298.57,
+      "w": 101,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fries"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 969
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-o",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed73"
+      },
+      "d": "M610.8 334.5A2.4 2.4 0 1 1 615.5 334.5A2.4 2.4 0 1 1 610.8 334.5ZM623.7 334.5A2.4 2.4 0 1 1 628.5 334.5A2.4 2.4 0 1 1 623.7 334.5ZM636.7 334.5A2.4 2.4 0 1 1 641.4 334.5A2.4 2.4 0 1 1 636.7 334.5ZM649.6 334.5A2.4 2.4 0 1 1 654.4 334.5A2.4 2.4 0 1 1 649.6 334.5ZM662.6 334.5A2.4 2.4 0 1 1 667.4 334.5A2.4 2.4 0 1 1 662.6 334.5ZM675.6 334.5A2.4 2.4 0 1 1 680.3 334.5A2.4 2.4 0 1 1 675.6 334.5ZM688.5 334.5A2.4 2.4 0 1 1 693.3 334.5A2.4 2.4 0 1 1 688.5 334.5ZM701.5 334.5A2.4 2.4 0 1 1 706.2 334.5A2.4 2.4 0 1 1 701.5 334.5ZM714.4 334.5A2.4 2.4 0 1 1 719.2 334.5A2.4 2.4 0 1 1 714.4 334.5ZM727.4 334.5A2.4 2.4 0 1 1 732.2 334.5A2.4 2.4 0 1 1 727.4 334.5ZM740.4 334.5A2.4 2.4 0 1 1 745.1 334.5A2.4 2.4 0 1 1 740.4 334.5ZM753.3 334.5A2.4 2.4 0 1 1 758.1 334.5A2.4 2.4 0 1 1 753.3 334.5ZM766.3 334.5A2.4 2.4 0 1 1 771 334.5A2.4 2.4 0 1 1 766.3 334.5Z"
+     },
+     {
+      "id": "ds5g-menu-burger-p",
+      "type": "text",
+      "name": "Price",
+      "x": 796.6,
+      "y": 428.94,
+      "w": 89,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4.20"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1788
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-q",
+      "type": "text",
+      "name": "Item",
+      "x": 496.8,
+      "y": 428.94,
+      "w": 251,
+      "h": 33.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sweet potato fries"
+       }
+      ],
+      "font": "anton",
+      "size": 33.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1697
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-r",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed73"
+      },
+      "d": "M760.8 452.8A2.4 2.4 0 1 1 765.5 452.8A2.4 2.4 0 1 1 760.8 452.8ZM773.7 452.8A2.4 2.4 0 1 1 778.5 452.8A2.4 2.4 0 1 1 773.7 452.8Z"
+     },
+     {
+      "id": "ds5g-menu-burger-s",
+      "type": "text",
+      "name": "Price",
+      "x": 796.6,
+      "y": 559.3,
+      "w": 89,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4.00"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2335
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-t",
+      "type": "text",
+      "name": "Item",
+      "x": 496.8,
+      "y": 559.3,
+      "w": 233,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Onion rings"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2244
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-u",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed73"
+      },
+      "d": "M742.8 595.2A2.4 2.4 0 1 1 747.5 595.2A2.4 2.4 0 1 1 742.8 595.2ZM755.7 595.2A2.4 2.4 0 1 1 760.5 595.2A2.4 2.4 0 1 1 755.7 595.2ZM768.7 595.2A2.4 2.4 0 1 1 773.4 595.2A2.4 2.4 0 1 1 768.7 595.2Z"
+     },
+     {
+      "id": "ds5g-menu-burger-v",
+      "type": "text",
+      "name": "Price",
+      "x": 796.6,
+      "y": 689.67,
+      "w": 89,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2.80"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2881
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-w",
+      "type": "text",
+      "name": "Item",
+      "x": 496.8,
+      "y": 689.67,
+      "w": 98,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Slaw"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2790
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-x",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed73"
+      },
+      "d": "M607.8 725.6A2.4 2.4 0 1 1 612.5 725.6A2.4 2.4 0 1 1 607.8 725.6ZM620.7 725.6A2.4 2.4 0 1 1 625.5 725.6A2.4 2.4 0 1 1 620.7 725.6ZM633.7 725.6A2.4 2.4 0 1 1 638.4 725.6A2.4 2.4 0 1 1 633.7 725.6ZM646.6 725.6A2.4 2.4 0 1 1 651.4 725.6A2.4 2.4 0 1 1 646.6 725.6ZM659.6 725.6A2.4 2.4 0 1 1 664.4 725.6A2.4 2.4 0 1 1 659.6 725.6ZM672.6 725.6A2.4 2.4 0 1 1 677.3 725.6A2.4 2.4 0 1 1 672.6 725.6ZM685.5 725.6A2.4 2.4 0 1 1 690.3 725.6A2.4 2.4 0 1 1 685.5 725.6ZM698.5 725.6A2.4 2.4 0 1 1 703.2 725.6A2.4 2.4 0 1 1 698.5 725.6ZM711.4 725.6A2.4 2.4 0 1 1 716.2 725.6A2.4 2.4 0 1 1 711.4 725.6ZM724.4 725.6A2.4 2.4 0 1 1 729.2 725.6A2.4 2.4 0 1 1 724.4 725.6ZM737.4 725.6A2.4 2.4 0 1 1 742.1 725.6A2.4 2.4 0 1 1 737.4 725.6ZM750.3 725.6A2.4 2.4 0 1 1 755.1 725.6A2.4 2.4 0 1 1 750.3 725.6ZM763.3 725.6A2.4 2.4 0 1 1 768 725.6A2.4 2.4 0 1 1 763.3 725.6ZM776.2 725.6A2.4 2.4 0 1 1 781 725.6A2.4 2.4 0 1 1 776.2 725.6Z"
+     },
+     {
+      "id": "ds5g-menu-burger-y",
+      "type": "text",
+      "name": "Price",
+      "x": 796.6,
+      "y": 820.03,
+      "w": 89,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4.50"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3427
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-z",
+      "type": "text",
+      "name": "Item",
+      "x": 496.8,
+      "y": 820.03,
+      "w": 204,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mac bites"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3336
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-10",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed73"
+      },
+      "d": "M713.8 856A2.4 2.4 0 1 1 718.5 856A2.4 2.4 0 1 1 713.8 856ZM726.7 856A2.4 2.4 0 1 1 731.5 856A2.4 2.4 0 1 1 726.7 856ZM739.7 856A2.4 2.4 0 1 1 744.4 856A2.4 2.4 0 1 1 739.7 856ZM752.6 856A2.4 2.4 0 1 1 757.4 856A2.4 2.4 0 1 1 752.6 856ZM765.6 856A2.4 2.4 0 1 1 770.4 856A2.4 2.4 0 1 1 765.6 856ZM778.6 856A2.4 2.4 0 1 1 783.3 856A2.4 2.4 0 1 1 778.6 856Z"
+     },
+     {
+      "id": "ds5g-menu-burger-11",
+      "type": "text",
+      "name": "Section Shakes",
+      "x": 939.6,
+      "y": 216,
+      "w": 388.8,
+      "h": 50.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shakes"
+       }
+      ],
+      "font": "roboto",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 878
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-12",
+      "type": "shape",
+      "name": "Section rule",
+      "shape": "rect",
+      "x": 939.6,
+      "y": 276.97,
+      "w": 388.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed4d"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1060
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-13",
+      "type": "text",
+      "name": "Price",
+      "x": 1239.4,
+      "y": 298.57,
+      "w": 89,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5.20"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1606
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-14",
+      "type": "text",
+      "name": "Item",
+      "x": 939.6,
+      "y": 298.57,
+      "w": 138,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Vanilla"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1424
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-15",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed73"
+      },
+      "d": "M1090.6 334.5A2.4 2.4 0 1 1 1095.3 334.5A2.4 2.4 0 1 1 1090.6 334.5ZM1103.5 334.5A2.4 2.4 0 1 1 1108.3 334.5A2.4 2.4 0 1 1 1103.5 334.5ZM1116.5 334.5A2.4 2.4 0 1 1 1121.2 334.5A2.4 2.4 0 1 1 1116.5 334.5ZM1129.4 334.5A2.4 2.4 0 1 1 1134.2 334.5A2.4 2.4 0 1 1 1129.4 334.5ZM1142.4 334.5A2.4 2.4 0 1 1 1147.2 334.5A2.4 2.4 0 1 1 1142.4 334.5ZM1155.4 334.5A2.4 2.4 0 1 1 1160.1 334.5A2.4 2.4 0 1 1 1155.4 334.5ZM1168.3 334.5A2.4 2.4 0 1 1 1173.1 334.5A2.4 2.4 0 1 1 1168.3 334.5ZM1181.3 334.5A2.4 2.4 0 1 1 1186 334.5A2.4 2.4 0 1 1 1181.3 334.5ZM1194.2 334.5A2.4 2.4 0 1 1 1199 334.5A2.4 2.4 0 1 1 1194.2 334.5ZM1207.2 334.5A2.4 2.4 0 1 1 1212 334.5A2.4 2.4 0 1 1 1207.2 334.5ZM1220.2 334.5A2.4 2.4 0 1 1 1224.9 334.5A2.4 2.4 0 1 1 1220.2 334.5Z"
+     },
+     {
+      "id": "ds5g-menu-burger-16",
+      "type": "text",
+      "name": "Price",
+      "x": 1239.4,
+      "y": 428.94,
+      "w": 89,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5.20"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2153
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-17",
+      "type": "text",
+      "name": "Item",
+      "x": 939.6,
+      "y": 428.94,
+      "w": 205,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Chocolate"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1971
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-18",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed73"
+      },
+      "d": "M1157.6 464.9A2.4 2.4 0 1 1 1162.3 464.9A2.4 2.4 0 1 1 1157.6 464.9ZM1170.5 464.9A2.4 2.4 0 1 1 1175.3 464.9A2.4 2.4 0 1 1 1170.5 464.9ZM1183.5 464.9A2.4 2.4 0 1 1 1188.2 464.9A2.4 2.4 0 1 1 1183.5 464.9ZM1196.4 464.9A2.4 2.4 0 1 1 1201.2 464.9A2.4 2.4 0 1 1 1196.4 464.9ZM1209.4 464.9A2.4 2.4 0 1 1 1214.2 464.9A2.4 2.4 0 1 1 1209.4 464.9Z"
+     },
+     {
+      "id": "ds5g-menu-burger-19",
+      "type": "text",
+      "name": "Price",
+      "x": 1239.4,
+      "y": 559.3,
+      "w": 89,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5.20"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2699
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-1a",
+      "type": "text",
+      "name": "Item",
+      "x": 939.6,
+      "y": 559.3,
+      "w": 228,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Strawberry"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2517
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-1b",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed73"
+      },
+      "d": "M1180.6 595.2A2.4 2.4 0 1 1 1185.3 595.2A2.4 2.4 0 1 1 1180.6 595.2ZM1193.5 595.2A2.4 2.4 0 1 1 1198.3 595.2A2.4 2.4 0 1 1 1193.5 595.2ZM1206.5 595.2A2.4 2.4 0 1 1 1211.2 595.2A2.4 2.4 0 1 1 1206.5 595.2ZM1219.4 595.2A2.4 2.4 0 1 1 1224.2 595.2A2.4 2.4 0 1 1 1219.4 595.2Z"
+     },
+     {
+      "id": "ds5g-menu-burger-1c",
+      "type": "text",
+      "name": "Price",
+      "x": 1239.4,
+      "y": 689.67,
+      "w": 89,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5.60"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3245
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-1d",
+      "type": "text",
+      "name": "Item",
+      "x": 939.6,
+      "y": 689.67,
+      "w": 252,
+      "h": 40.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Salted caramel"
+       }
+      ],
+      "font": "anton",
+      "size": 40.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3063
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-1e",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed73"
+      },
+      "d": "M1204.6 719A2.4 2.4 0 1 1 1209.3 719A2.4 2.4 0 1 1 1204.6 719ZM1217.5 719A2.4 2.4 0 1 1 1222.3 719A2.4 2.4 0 1 1 1217.5 719Z"
+     },
+     {
+      "id": "ds5g-menu-burger-1f",
+      "type": "text",
+      "name": "Price",
+      "x": 1239.4,
+      "y": 820.03,
+      "w": 89,
+      "h": 49.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5.80"
+       }
+      ],
+      "font": "anton",
+      "size": 49.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3609
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-1g",
+      "type": "text",
+      "name": "Item",
+      "x": 939.6,
+      "y": 820.03,
+      "w": 252,
+      "h": 39.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cookie crumble"
+       }
+      ],
+      "font": "anton",
+      "size": 39.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3518
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-1h",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed73"
+      },
+      "d": "M1204.6 848.2A2.4 2.4 0 1 1 1209.3 848.2A2.4 2.4 0 1 1 1204.6 848.2ZM1217.5 848.2A2.4 2.4 0 1 1 1222.3 848.2A2.4 2.4 0 1 1 1217.5 848.2Z"
+     },
+     {
+      "id": "ds5g-menu-burger-1i",
+      "type": "image",
+      "name": "Menu photo",
+      "asset": "food-11",
+      "x": 1409.4,
+      "y": 216,
+      "w": 456.6,
+      "h": 734.4,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 342,
+       "y": 0,
+       "w": 597,
+       "h": 960
+      },
+      "radius": 22,
+      "app": {
+       "kind": "frame",
+       "frame": "rounded"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1242
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-1j",
+      "type": "shape",
+      "name": "Footer band",
+      "shape": "rect",
+      "x": 0,
+      "y": 993.6,
+      "w": 1920,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed0f"
+      }
+     },
+     {
+      "id": "ds5g-menu-burger-1k",
+      "type": "text",
+      "name": "Footer note",
+      "x": 54,
+      "y": 1015.2,
+      "w": 1812,
+      "h": 40.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ask our team about allergens · Gluten-free buns available"
+       }
+      ],
+      "font": "roboto",
+      "size": 28.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3700
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {
+   "food-11": {
+    "id": "food-11",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/food-11.webp",
+    "name": "food-11"
+   }
+  },
+  "meta": {
+   "templateId": "ds5g-menu-burger",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:food",
+    "menu board",
+    "digital menu",
+    "restaurant screen",
+    "cafe screen",
+    "price list",
+    "burger",
+    "fast food",
+    "diner",
+    "red",
+    "maroon",
+    "bold",
+    "bold condensed",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,429 @@
+{
+ "id": "np5t-extra-snow",
+ "title": {
+  "en": "Snow Day Extra Edition Newspaper"
+ },
+ "category": "newspaper",
+ "size": {
+  "w": 3300,
+  "h": 5100,
+  "presetId": "newspaper"
+ },
+ "tags": [
+  "newspaper",
+  "front page",
+  "news",
+  "newsletter",
+  "headline",
+  "topic:news",
+  "snow day",
+  "extra edition",
+  "weather news",
+  "breaking",
+  "winter",
+  "tabloid",
+  "11 x 17",
+  "print",
+  "template",
+  "editable",
+  "blue",
+  "light blue",
+  "trustworthy",
+  "bold condensed",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "bebas-neue",
+  "anton",
+  "roboto"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "np5t-extra-snow",
+  "name": "Snow Day Extra Edition Newspaper",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3300,
+   "h": 5100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "newspaper"
+  },
+  "pages": [
+   {
+    "id": "np5t-extra-snow-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#eff6ff"
+    },
+    "objects": [
+     {
+      "id": "np5t-extra-snow-0",
+      "type": "text",
+      "name": "Masthead",
+      "x": 132,
+      "y": 132,
+      "w": 2310,
+      "h": 231,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pine Ridge Post"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 231,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-extra-snow-1",
+      "type": "shape",
+      "name": "Extra badge",
+      "shape": "path",
+      "x": 2574,
+      "y": 102.3,
+      "w": 594,
+      "h": 594,
+      "rot": -10,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "d": "M594 297L547.5 346.8L571.4 410.7L509.4 438.9L507 507L438.9 509.4L410.7 571.4L346.8 547.5L297 594L247.2 547.5L183.3 571.4L155.1 509.4L87 507L84.6 438.9L22.6 410.7L46.5 346.8L0 297L46.5 247.2L22.6 183.3L84.6 155.1L87 87L155.1 84.6L183.3 22.6L247.2 46.5L297 0L346.8 46.5L410.7 22.6L438.9 84.6L507 87L509.4 155.1L571.4 183.3L547.5 247.2Z"
+     },
+     {
+      "id": "np5t-extra-snow-2",
+      "type": "text",
+      "name": "Badge text",
+      "x": 2648.25,
+      "y": 344.85,
+      "w": 445.5,
+      "h": 108.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Snow day"
+       }
+      ],
+      "font": "anton",
+      "size": 108.9,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-extra-snow-3",
+      "type": "shape",
+      "name": "Edition bar",
+      "shape": "rect",
+      "x": 132,
+      "y": 610.5,
+      "w": 3036,
+      "h": 85.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      }
+     },
+     {
+      "id": "np5t-extra-snow-4",
+      "type": "text",
+      "name": "Edition",
+      "x": 165,
+      "y": 625.92,
+      "w": 2970,
+      "h": 54.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Special edition   ·   Friday, 14 January 2027"
+       }
+      ],
+      "font": "roboto",
+      "size": 37.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-extra-snow-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 132,
+      "y": 762.3,
+      "w": 3036,
+      "h": 1463.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Snowed in! Town wakes to 60 cm of snow"
+       }
+      ],
+      "font": "anton",
+      "size": 487.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-extra-snow-6",
+      "type": "text",
+      "name": "Standfirst",
+      "x": 132,
+      "y": 2278.8,
+      "w": 3036,
+      "h": 114.84,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Schools closed, sledges out: here is everything you need to know."
+       }
+      ],
+      "font": "roboto",
+      "size": 79.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-extra-snow-7",
+      "type": "image",
+      "name": "Lead photo",
+      "asset": "mountain-01",
+      "x": 132,
+      "y": 2472.84,
+      "w": 3036,
+      "h": 1297.48,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 190,
+       "w": 1600,
+       "h": 684
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "np5t-extra-snow-8",
+      "type": "shape",
+      "name": "Quote bar",
+      "shape": "rect",
+      "x": 132,
+      "y": 3856.12,
+      "w": 16.5,
+      "h": 778.31,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "np5t-extra-snow-9",
+      "type": "text",
+      "name": "Pull quote",
+      "x": 198,
+      "y": 3856.12,
+      "w": 891,
+      "h": 435.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "“Check on your neighbours, take it slow, and enjoy the view.”"
+       }
+      ],
+      "font": "anton",
+      "size": 108.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-extra-snow-a",
+      "type": "text",
+      "name": "Quote source",
+      "x": 198,
+      "y": 4324.72,
+      "w": 891,
+      "h": 52.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Town emergency team"
+       }
+      ],
+      "font": "roboto",
+      "size": 36.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-extra-snow-k",
+      "type": "text",
+      "name": "Column text 1",
+      "x": 1122,
+      "y": 3856.12,
+      "w": 646.8,
+      "h": 1106.93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pine Ridge woke on Friday to the deepest snowfall since records began at the weather station on Summit Road. All schools are closed and buses are not running on the hill roads, although main routes have been gritted. Neighbours have been clearing paths for older residents, and the sports centre has opened as a warm space. Local residents said the change had been a long time coming. \"We have waited years for this,\" said one shop owner on the high street, who asked for her stall to be named instead of herself. Council officers will publish a full timetable next week, and a public meeting is planned at the community hall for anyone who wants to ask questions. Volunteers are already signing up to help on the opening weekend, when the first guided walks, a family picnic and a small concert by the town band will take place. Organisers say"
+       }
+      ],
+      "font": "roboto",
+      "size": 34.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-extra-snow-l",
+      "type": "text",
+      "name": "Column text 2",
+      "x": 1821.6,
+      "y": 3856.12,
+      "w": 646.8,
+      "h": 503.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "they expect several thousand visitors over the two days, with extra buses running from the station every fifteen minutes. Parking will be limited, so people are encouraged to walk, cycle or use public transport where they can. More details, including maps and accessibility information, will be printed in next week's edition and posted on the town noticeboards."
+       }
+      ],
+      "font": "roboto",
+      "size": 34.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "mountain-01": {
+    "id": "mountain-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1063,
+    "url": "/templates/assets/mountain-01.webp",
+    "name": "mountain-01"
+   }
+  },
+  "meta": {
+   "templateId": "np5t-extra-snow",
+   "locale": "en",
+   "tags": [
+    "newspaper",
+    "front page",
+    "news",
+    "newsletter",
+    "headline",
+    "topic:news",
+    "snow day",
+    "extra edition",
+    "weather news",
+    "breaking",
+    "winter",
+    "tabloid",
+    "11 x 17",
+    "print",
+    "template",
+    "editable",
+    "blue",
+    "light blue",
+    "trustworthy",
+    "bold condensed",
+    "english"
+   ]
+  }
+ }
+}

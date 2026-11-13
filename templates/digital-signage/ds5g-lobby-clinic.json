@@ -1,0 +1,642 @@
+{
+ "id": "ds5g-lobby-clinic",
+ "title": {
+  "en": "Clinic Waiting Room Welcome Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "static",
+  "topic:health",
+  "lobby screen",
+  "clinic screen",
+  "waiting room",
+  "healthcare",
+  "patient information",
+  "mint green",
+  "green",
+  "fresh",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-lobby-clinic",
+  "name": "Clinic Waiting Room Welcome Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-lobby-clinic-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ecfdf5"
+      },
+      {
+       "o": 1,
+       "c": "#d1fae5"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ds5g-lobby-clinic-0",
+      "type": "shape",
+      "name": "Info panel",
+      "shape": "rect",
+      "x": 1267.2,
+      "y": 0,
+      "w": 652.8,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      }
+     },
+     {
+      "id": "ds5g-lobby-clinic-1",
+      "type": "shape",
+      "name": "Soft shape",
+      "shape": "path",
+      "x": -192,
+      "y": 486,
+      "w": 1056,
+      "h": 1056,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0478571f"
+      },
+      "d": "M1015.3 528C1015.8 653.9 988.4 824 907.2 907.2C826 990.5 657.7 1024.2 528 1027.5C398.3 1030.7 221.1 1010 129.3 926.7C37.5 843.5 -23.7 660.2 -23 528C-22.4 395.8 41.4 216 133.2 133.2C225.1 50.5 399.6 28.4 528 31.5C656.4 34.7 822.7 69.3 903.9 152.1C985.1 234.8 1014.7 402.1 1015.3 528Z"
+     },
+     {
+      "id": "ds5g-lobby-clinic-2",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "path",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "d": "M16.2 0H48.6Q64.8 0 64.8 16.2V48.6Q64.8 64.8 48.6 64.8H16.2Q0 64.8 0 48.6V16.2Q0 0 16.2 0Z"
+     },
+     {
+      "id": "ds5g-lobby-clinic-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 162,
+      "y": 88.56,
+      "w": 1029.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brightwell Clinic"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-clinic-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 381.99,
+      "w": 1116,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Welcome"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-clinic-5",
+      "type": "text",
+      "name": "Welcome message",
+      "x": 75.6,
+      "y": 458.64,
+      "w": 1116,
+      "h": 256.61,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Please check in and take a seat"
+       }
+      ],
+      "font": "poppins",
+      "size": 118.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-clinic-6",
+      "type": "text",
+      "name": "Subtitle",
+      "x": 75.6,
+      "y": 747.65,
+      "w": 1116,
+      "h": 58.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "We will call your name when your clinician is ready."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 38.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#065f46"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-clinic-7",
+      "type": "shape",
+      "name": "Clock face",
+      "shape": "ellipse",
+      "x": 1496.4,
+      "y": 97.2,
+      "w": 194.4,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff14"
+      }
+     },
+     {
+      "id": "ds5g-lobby-clinic-8",
+      "type": "shape",
+      "name": "Clock ticks",
+      "shape": "path",
+      "x": 1496.4,
+      "y": 97.2,
+      "w": 194.4,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M95 19.4L95 1.9L99.4 1.9L99.4 19.4ZM138.1 22L143 13.6L146.7 15.8L141.8 24.2ZM170.2 52.6L178.6 47.7L180.8 51.4L172.4 56.3ZM175 95L192.5 95L192.5 99.4L175 99.4ZM172.4 138.1L180.8 143L178.6 146.7L170.2 141.8ZM141.8 170.2L146.7 178.6L143 180.8L138.1 172.4ZM99.4 175L99.4 192.5L95 192.5L95 175ZM56.3 172.4L51.4 180.8L47.7 178.6L52.6 170.2ZM24.2 141.8L15.8 146.7L13.6 143L22 138.1ZM19.4 99.4L1.9 99.4L1.9 95L19.4 95ZM22 56.3L13.6 51.4L15.8 47.7L24.2 52.6ZM52.6 24.2L47.7 15.8L51.4 13.6L56.3 22Z"
+     },
+     {
+      "id": "ds5g-lobby-clinic-9",
+      "type": "shape",
+      "name": "Clock hands",
+      "shape": "path",
+      "x": 1496.4,
+      "y": 97.2,
+      "w": 194.4,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      },
+      "d": "M95.6 100L48.4 72.8L51.7 67.2L98.8 94.4ZM90.7 97.2A6.5 6.5 0 1 1 103.7 97.2A6.5 6.5 0 1 1 90.7 97.2ZM96.1 95.3L160.1 58.4L162.3 62.1L98.3 99.1ZM92.9 97.2A4.3 4.3 0 1 1 101.5 97.2A4.3 4.3 0 1 1 92.9 97.2Z"
+     },
+     {
+      "id": "ds5g-lobby-clinic-a",
+      "type": "text",
+      "name": "Date",
+      "x": 1310.4,
+      "y": 324,
+      "w": 566.4,
+      "h": 39.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Monday, 3 November"
+       }
+      ],
+      "font": "poppins",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-clinic-b",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 1310.4,
+      "y": 388.8,
+      "w": 566.4,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff4d"
+      }
+     },
+     {
+      "id": "ds5g-lobby-clinic-c",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 410.4,
+      "w": 108,
+      "h": 39.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3"
+       }
+      ],
+      "font": "poppins",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-clinic-d",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 413.64,
+      "w": 447.6,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Physiotherapy"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-clinic-e",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 471.64,
+      "w": 108,
+      "h": 39.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "poppins",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-clinic-f",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 474.88,
+      "w": 447.6,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dental"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-clinic-g",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 532.88,
+      "w": 108,
+      "h": 39.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "poppins",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-clinic-h",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 536.12,
+      "w": 447.6,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "General practice"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-clinic-i",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 594.12,
+      "w": 108,
+      "h": 39.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "G"
+       }
+      ],
+      "font": "poppins",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-clinic-j",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 597.36,
+      "w": 447.6,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pharmacy"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-clinic-k",
+      "type": "shape",
+      "name": "Wifi card",
+      "shape": "rect",
+      "x": 1310.4,
+      "y": 918,
+      "w": 566.4,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff14"
+      },
+      "radius": 16.200000000000003
+     },
+     {
+      "id": "ds5g-lobby-clinic-l",
+      "type": "icon",
+      "name": "Wifi icon",
+      "icon": "lucide:wifi",
+      "x": 1337.4,
+      "y": 941.76,
+      "w": 60.48,
+      "h": 60.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      }
+     },
+     {
+      "id": "ds5g-lobby-clinic-m",
+      "type": "text",
+      "name": "Wifi details",
+      "x": 1418.4,
+      "y": 948.24,
+      "w": 436.8,
+      "h": 84.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wifi: Brightwell-Patients · care2026"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffcc"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-lobby-clinic",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "static",
+    "topic:health",
+    "lobby screen",
+    "clinic screen",
+    "waiting room",
+    "healthcare",
+    "patient information",
+    "mint green",
+    "green",
+    "fresh",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

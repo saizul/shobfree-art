@@ -1,0 +1,870 @@
+{
+ "id": "ds5g-notice-gym",
+ "title": {
+  "en": "Gym Rules Notice Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "static",
+  "topic:fitness",
+  "notice screen",
+  "gym rules",
+  "house rules",
+  "etiquette",
+  "black",
+  "lime green",
+  "energetic",
+  "condensed sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "source-sans-3",
+  "oswald"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-notice-gym",
+  "name": "Gym Rules Notice Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-notice-gym-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#27272a"
+    },
+    "objects": [
+     {
+      "id": "ds5g-notice-gym-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 67.04,
+      "w": 1790.4,
+      "h": 45.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ironleaf Gym"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 30.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-notice-gym-4",
+      "type": "text",
+      "name": "Title",
+      "x": 64.8,
+      "y": 130.07,
+      "w": 1790.4,
+      "h": 87.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gym etiquette"
+       }
+      ],
+      "font": "oswald",
+      "size": 87.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-notice-gym-5",
+      "type": "text",
+      "name": "Subtitle",
+      "x": 64.8,
+      "y": 235.05,
+      "w": 1790.4,
+      "h": 45.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Help us keep the floor safe and friendly."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 30.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-notice-gym-6",
+      "type": "shape",
+      "name": "Card 1",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 324,
+      "w": 553.6,
+      "h": 291.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 21.6,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 8.64,
+       "blur": 37.800000000000004
+      }
+     },
+     {
+      "id": "ds5g-notice-gym-7",
+      "type": "shape",
+      "name": "Rule 1 icon tile",
+      "shape": "rect",
+      "x": 97.2,
+      "y": 356.4,
+      "w": 87.48,
+      "h": 87.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 24.494400000000002
+     },
+     {
+      "id": "ds5g-notice-gym-8",
+      "type": "icon",
+      "name": "Rule 1 icon",
+      "icon": "lucide:spray-can",
+      "x": 116.45,
+      "y": 375.65,
+      "w": 48.99,
+      "h": 48.99,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "ds5g-notice-gym-b",
+      "type": "text",
+      "name": "Rule 1 title",
+      "x": 97.2,
+      "y": 465.48,
+      "w": 488.8,
+      "h": 54.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wipe it down"
+       }
+      ],
+      "font": "oswald",
+      "size": 53.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-notice-gym-c",
+      "type": "text",
+      "name": "Rule 1 text",
+      "x": 97.2,
+      "y": 533.11,
+      "w": 488.8,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Clean equipment after every use."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 33.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-notice-gym-d",
+      "type": "shape",
+      "name": "Card 2",
+      "shape": "rect",
+      "x": 683.2,
+      "y": 324,
+      "w": 553.6,
+      "h": 291.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 21.6,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 8.64,
+       "blur": 37.800000000000004
+      }
+     },
+     {
+      "id": "ds5g-notice-gym-e",
+      "type": "shape",
+      "name": "Rule 2 icon tile",
+      "shape": "rect",
+      "x": 715.6,
+      "y": 356.4,
+      "w": 87.48,
+      "h": 87.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 24.494400000000002
+     },
+     {
+      "id": "ds5g-notice-gym-f",
+      "type": "icon",
+      "name": "Rule 2 icon",
+      "icon": "lucide:dumbbell",
+      "x": 734.85,
+      "y": 375.65,
+      "w": 48.99,
+      "h": 48.99,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "ds5g-notice-gym-i",
+      "type": "text",
+      "name": "Rule 2 title",
+      "x": 715.6,
+      "y": 465.48,
+      "w": 488.8,
+      "h": 54.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rack your weights"
+       }
+      ],
+      "font": "oswald",
+      "size": 53.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-notice-gym-j",
+      "type": "text",
+      "name": "Rule 2 text",
+      "x": 715.6,
+      "y": 533.11,
+      "w": 488.8,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Put plates and dumbbells back."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 33.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-notice-gym-k",
+      "type": "shape",
+      "name": "Card 3",
+      "shape": "rect",
+      "x": 1301.6,
+      "y": 324,
+      "w": 553.6,
+      "h": 291.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 21.6,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 8.64,
+       "blur": 37.800000000000004
+      }
+     },
+     {
+      "id": "ds5g-notice-gym-l",
+      "type": "shape",
+      "name": "Rule 3 icon tile",
+      "shape": "rect",
+      "x": 1334,
+      "y": 356.4,
+      "w": 87.48,
+      "h": 87.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 24.494400000000002
+     },
+     {
+      "id": "ds5g-notice-gym-m",
+      "type": "icon",
+      "name": "Rule 3 icon",
+      "icon": "lucide:users",
+      "x": 1353.25,
+      "y": 375.65,
+      "w": 48.99,
+      "h": 48.99,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "ds5g-notice-gym-p",
+      "type": "text",
+      "name": "Rule 3 title",
+      "x": 1334,
+      "y": 465.48,
+      "w": 488.8,
+      "h": 54.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Share the kit"
+       }
+      ],
+      "font": "oswald",
+      "size": 53.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-notice-gym-q",
+      "type": "text",
+      "name": "Rule 3 text",
+      "x": 1334,
+      "y": 533.11,
+      "w": 488.8,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Let others work in between sets."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 33.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-notice-gym-r",
+      "type": "shape",
+      "name": "Card 4",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 680.4,
+      "w": 553.6,
+      "h": 291.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 21.6,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 8.64,
+       "blur": 37.800000000000004
+      }
+     },
+     {
+      "id": "ds5g-notice-gym-s",
+      "type": "shape",
+      "name": "Rule 4 icon tile",
+      "shape": "rect",
+      "x": 97.2,
+      "y": 712.8,
+      "w": 87.48,
+      "h": 87.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 24.494400000000002
+     },
+     {
+      "id": "ds5g-notice-gym-t",
+      "type": "icon",
+      "name": "Rule 4 icon",
+      "icon": "lucide:shirt",
+      "x": 116.45,
+      "y": 732.05,
+      "w": 48.99,
+      "h": 48.99,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "ds5g-notice-gym-w",
+      "type": "text",
+      "name": "Rule 4 title",
+      "x": 97.2,
+      "y": 821.88,
+      "w": 488.8,
+      "h": 54.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Use a towel"
+       }
+      ],
+      "font": "oswald",
+      "size": 53.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-notice-gym-x",
+      "type": "text",
+      "name": "Rule 4 text",
+      "x": 97.2,
+      "y": 889.51,
+      "w": 488.8,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bring one for benches and mats."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 33.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-notice-gym-y",
+      "type": "shape",
+      "name": "Card 5",
+      "shape": "rect",
+      "x": 683.2,
+      "y": 680.4,
+      "w": 553.6,
+      "h": 291.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 21.6,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 8.64,
+       "blur": 37.800000000000004
+      }
+     },
+     {
+      "id": "ds5g-notice-gym-z",
+      "type": "shape",
+      "name": "Rule 5 icon tile",
+      "shape": "rect",
+      "x": 715.6,
+      "y": 712.8,
+      "w": 87.48,
+      "h": 87.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 24.494400000000002
+     },
+     {
+      "id": "ds5g-notice-gym-10",
+      "type": "icon",
+      "name": "Rule 5 icon",
+      "icon": "lucide:headphones",
+      "x": 734.85,
+      "y": 732.05,
+      "w": 48.99,
+      "h": 48.99,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "ds5g-notice-gym-13",
+      "type": "text",
+      "name": "Rule 5 title",
+      "x": 715.6,
+      "y": 821.88,
+      "w": 488.8,
+      "h": 54.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Headphones on"
+       }
+      ],
+      "font": "oswald",
+      "size": 53.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-notice-gym-14",
+      "type": "text",
+      "name": "Rule 5 text",
+      "x": 715.6,
+      "y": 889.51,
+      "w": 488.8,
+      "h": 50.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Keep music to yourself."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 33.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-notice-gym-15",
+      "type": "shape",
+      "name": "Card 6",
+      "shape": "rect",
+      "x": 1301.6,
+      "y": 680.4,
+      "w": 553.6,
+      "h": 291.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#27272a"
+      },
+      "radius": 21.6,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 8.64,
+       "blur": 37.800000000000004
+      }
+     },
+     {
+      "id": "ds5g-notice-gym-16",
+      "type": "shape",
+      "name": "Rule 6 icon tile",
+      "shape": "rect",
+      "x": 1334,
+      "y": 712.8,
+      "w": 87.48,
+      "h": 87.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 24.494400000000002
+     },
+     {
+      "id": "ds5g-notice-gym-17",
+      "type": "icon",
+      "name": "Rule 6 icon",
+      "icon": "lucide:hand-helping",
+      "x": 1353.25,
+      "y": 732.05,
+      "w": 48.99,
+      "h": 48.99,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      }
+     },
+     {
+      "id": "ds5g-notice-gym-1c",
+      "type": "text",
+      "name": "Rule 6 title",
+      "x": 1334,
+      "y": 821.88,
+      "w": 488.8,
+      "h": 51.41,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ask for help"
+       }
+      ],
+      "font": "oswald",
+      "size": 50.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-notice-gym-1d",
+      "type": "text",
+      "name": "Rule 6 text",
+      "x": 1334,
+      "y": 886.25,
+      "w": 488.8,
+      "h": 47.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Our trainers are happy to show you."
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 31.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-notice-gym-1e",
+      "type": "text",
+      "name": "Footer note",
+      "x": 64.8,
+      "y": 1004.4,
+      "w": 1790.4,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thank you for training with us"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 28.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-notice-gym",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "static",
+    "topic:fitness",
+    "notice screen",
+    "gym rules",
+    "house rules",
+    "etiquette",
+    "black",
+    "lime green",
+    "energetic",
+    "condensed sans",
+    "english"
+   ]
+  }
+ }
+}

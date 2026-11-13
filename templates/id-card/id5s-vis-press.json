@@ -1,0 +1,416 @@
+{
+ "id": "id5s-vis-press",
+ "title": {
+  "en": "Red Media Pass Badge"
+ },
+ "category": "id-card",
+ "size": {
+  "w": 638,
+  "h": 1016,
+  "presetId": "id-card"
+ },
+ "tags": [
+  "id card",
+  "identity card",
+  "badge",
+  "lanyard badge",
+  "photo id",
+  "id badge",
+  "name badge",
+  "topic:news",
+  "topic:music",
+  "media pass",
+  "press badge",
+  "red",
+  "photographer",
+  "event media",
+  "54 x 86 mm",
+  "cr80",
+  "portrait badge",
+  "printable",
+  "template",
+  "editable",
+  "print",
+  "maroon",
+  "bold",
+  "condensed type",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton",
+  "bebas-neue",
+  "inter",
+  "ibm-plex-mono"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "id5s-vis-press",
+  "name": "Red Media Pass Badge",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 638,
+   "h": 1016,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "id-card"
+  },
+  "pages": [
+   {
+    "id": "id5s-vis-press-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#7f1d1d"
+    },
+    "objects": [
+     {
+      "id": "id5s-vis-press-0",
+      "type": "shape",
+      "name": "Word band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 229.68,
+      "h": 1016,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "id5s-vis-press-1",
+      "type": "text",
+      "name": "Access word",
+      "x": -361.26,
+      "y": 416.15,
+      "w": 952.2,
+      "h": 183.7,
+      "rot": -90,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Media"
+       }
+      ],
+      "font": "anton",
+      "size": 183.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#8f2222"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-vis-press-2",
+      "type": "shape",
+      "name": "Lanyard slot",
+      "shape": "rect",
+      "x": 267.96,
+      "y": 25.52,
+      "w": 102.08,
+      "h": 19.14,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#923f3f"
+      },
+      "radius": 9.57,
+      "stroke": {
+       "c": "#0000002e",
+       "w": 2
+      }
+     },
+     {
+      "id": "id5s-vis-press-3",
+      "type": "text",
+      "name": "Organisation",
+      "x": 261.58,
+      "y": 76.56,
+      "w": 344.52,
+      "h": 39.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverton Marathon"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 43.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-vis-press-4",
+      "type": "text",
+      "name": "Pass note",
+      "x": 261.58,
+      "y": 122.59,
+      "w": 344.52,
+      "h": 93.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Media zone and finish line access"
+       }
+      ],
+      "font": "inter",
+      "size": 32.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-vis-press-5",
+      "type": "text",
+      "name": "Name label",
+      "x": 261.58,
+      "y": 331.76,
+      "w": 344.52,
+      "h": 46.69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Name"
+       }
+      ],
+      "font": "inter",
+      "size": 32.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-vis-press-6",
+      "type": "shape",
+      "name": "Name line",
+      "shape": "rect",
+      "x": 261.58,
+      "y": 455.17,
+      "w": 344.52,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cca09a"
+      }
+     },
+     {
+      "id": "id5s-vis-press-7",
+      "type": "text",
+      "name": "Outlet label",
+      "x": 261.58,
+      "y": 504.55,
+      "w": 344.52,
+      "h": 46.69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Outlet"
+       }
+      ],
+      "font": "inter",
+      "size": 32.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-vis-press-8",
+      "type": "shape",
+      "name": "Outlet line",
+      "shape": "rect",
+      "x": 261.58,
+      "y": 627.95,
+      "w": 344.52,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cca09a"
+      }
+     },
+     {
+      "id": "id5s-vis-press-9",
+      "type": "text",
+      "name": "Bib label",
+      "x": 261.58,
+      "y": 677.33,
+      "w": 344.52,
+      "h": 46.69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bib"
+       }
+      ],
+      "font": "inter",
+      "size": 32.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-vis-press-a",
+      "type": "shape",
+      "name": "Bib line",
+      "shape": "rect",
+      "x": 261.58,
+      "y": 800.74,
+      "w": 344.52,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cca09a"
+      }
+     },
+     {
+      "id": "id5s-vis-press-b",
+      "type": "text",
+      "name": "Pass number",
+      "x": 261.58,
+      "y": 898.28,
+      "w": 344.52,
+      "h": 34.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "MED 041"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 32.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "id5s-vis-press-c",
+      "type": "text",
+      "name": "Return note",
+      "x": 261.58,
+      "y": 937.41,
+      "w": 344.52,
+      "h": 46.69,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Please return on exit"
+       }
+      ],
+      "font": "inter",
+      "size": 32.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "id5s-vis-press",
+   "locale": "en",
+   "tags": [
+    "id card",
+    "identity card",
+    "badge",
+    "lanyard badge",
+    "photo id",
+    "id badge",
+    "name badge",
+    "topic:news",
+    "topic:music",
+    "media pass",
+    "press badge",
+    "red",
+    "photographer",
+    "event media",
+    "54 x 86 mm",
+    "cr80",
+    "portrait badge",
+    "printable",
+    "template",
+    "editable",
+    "print",
+    "maroon",
+    "bold",
+    "condensed type",
+    "english"
+   ]
+  }
+ }
+}

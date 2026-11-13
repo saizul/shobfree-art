@@ -95,9 +95,29 @@ import * as w4lprint from './w4l-print.ts'; // W4-L (w4l-help is a helper, not s
 import * as w4mcollage from './w4m-collage.ts'; // W4-M (w4m-kit is a helper, not spread)
 import * as w4mgreet from './w4m-greet.ts'; // W4-M
 import * as w4mdocs from './w4m-docs.ts'; // W4-M
+import * as w5a from './w5a.ts'; // W5-A (all w5a-* reel layouts; w5a-kit is a helper)
+import * as w5h from './w5h.ts'; // W5-H (w5h-kit / w5h-dkit / w5h-dockit are helpers, not spread)
+import * as w5c from './w5c.ts'; // W5-C (all w5c-* layouts; w5c-kit is a helper)
+import * as w5j from './w5j.ts'; // W5-J (all w5j-* layouts; w5j-kit is a helper)
+import * as w5i from './w5i.ts'; // W5-I (all w5i-* layouts; w5i-kit is a helper)
 // helper modules (social2kit, print2-kit, print2-art, social3kit, print3-kit) are NOT layouts and must not be spread here
 
 /** A layout draws one design (one or more pages) into the context from the copy. */
 export type Layout = (c: Ctx, k: Copy) => void;
 
-export const LAYOUTS: Record<string, Layout> = { ...social, ...occasion, ...story, ...wide, ...print, ...docs, ...social2, ...social2wide, ...print2, ...print2cards, ...print2docs, ...occasions2, ...social3, ...social3tall, ...social3wide, ...occasions3, ...marketing3menu, ...marketing3docs, ...marketing3wide, ...marketing3promo, ...marketing3print, ...marketing3brand, ...print3cards, ...print3small, ...docs3, ...docs3edu, ...w4anews, ...w4atech, ...w4abiz, ...w4ameme, ...w4bsocial, ...w4btall, ...w4bpromo, ...w4bprint, ...w4bcards, ...video, ...w4elogo, ...w4ewide, ...w4ecover, ...w4etee, ...w4ebrand, ...w4dinv, ...w4dseason, ...w4dcards, ...w4dprint, ...w4ccard, ...w4cdeck, ...w4ccv, ...w4coffice, ...w4creport, ...w4cnews, ...w4cinfo, ...w4fsocial, ...w4fsocial2, ...w4fprint, ...w4fcards, ...w4fwide, ...w4isale, ...w4isale2, ...w4iyt, ...w4ireel, ...w4icarousel, ...w4ilive, ...w4iwide, ...w4gminimal, ...w4gbold, ...w4gelegant, ...w4gretro, ...w4hdeck, ...w4hkids, ...w4hplan, ...w4hshop, ...w4hoffice, ...w4hsmall, ...w4kmenu, ...w4kprice, ...w4kprint, ...w4kcards, ...w4ksigns, ...w4ksocial, ...w4jhire, ...w4jhr, ...w4jevent, ...w4jtech, ...w4jcase, ...w4jestate, ...w4jdeck, ...w4jwide, ...w4lmail, ...w4lwide, ...w4locc, ...w4lprint, ...w4mcollage, ...w4mgreet, ...w4mdocs };
+import * as w5b from './w5b.ts'; // W5-B
+import * as w5g from './w5g.ts'; // W5-G (w5g-kit is a helper, not spread)
+import * as w5f from './w5f.ts'; // W5-F (w5f-kit is a helper, not spread)
+import * as w5d from './w5d.ts'; // W5-D
+import * as w5e from './w5e.ts'; // W5-E
+import * as w5m from './w5m.ts'; // W5-M (w5m-kit / w5m-deckkit / w5m-theme are helpers, not spread)
+import * as w5l from './w5l.ts'; // W5-L (w5l-kit / w5l-fonts are helpers, not spread)
+import * as w5p from './w5p.ts'; // W5-P (w5p-kit / w5p-fonts are helpers, not spread) // W5-K (w5k-kit / w5k-fonts are helpers, not spread)
+import * as w5k from './w5k.ts'; // W5-K (w5k-kit / w5k-fonts are helpers, not spread)
+import * as w5o from './w5o.ts'; // W5-O (w5o-kit is a helper, not spread)
+import * as w5t from './w5t.ts'; // W5-T (w5t-kit is a helper, not spread)
+import * as w5n from './w5n.ts'; // W5-N (w5n-kit is a helper, not spread)
+import * as w5s from './w5s.ts'; // W5-S (w5s-kit is a helper, not spread)
+import * as w5q from './w5q.ts'; // W5-Q (w5q-kit is a helper, not spread)
+import * as w5r from './w5r.ts'; // W5-R (w5r-kit / w5r-fonts are helpers, not spread)
+export const LAYOUTS: Record<string, Layout> = { ...social, ...occasion, ...story, ...wide, ...print, ...docs, ...social2, ...social2wide, ...print2, ...print2cards, ...print2docs, ...occasions2, ...social3, ...social3tall, ...social3wide, ...occasions3, ...marketing3menu, ...marketing3docs, ...marketing3wide, ...marketing3promo, ...marketing3print, ...marketing3brand, ...print3cards, ...print3small, ...docs3, ...docs3edu, ...w4anews, ...w4atech, ...w4abiz, ...w4ameme, ...w4bsocial, ...w4btall, ...w4bpromo, ...w4bprint, ...w4bcards, ...video, ...w4elogo, ...w4ewide, ...w4ecover, ...w4etee, ...w4ebrand, ...w4dinv, ...w4dseason, ...w4dcards, ...w4dprint, ...w4ccard, ...w4cdeck, ...w4ccv, ...w4coffice, ...w4creport, ...w4cnews, ...w4cinfo, ...w4fsocial, ...w4fsocial2, ...w4fprint, ...w4fcards, ...w4fwide, ...w4isale, ...w4isale2, ...w4iyt, ...w4ireel, ...w4icarousel, ...w4ilive, ...w4iwide, ...w4gminimal, ...w4gbold, ...w4gelegant, ...w4gretro, ...w4hdeck, ...w4hkids, ...w4hplan, ...w4hshop, ...w4hoffice, ...w4hsmall, ...w4kmenu, ...w4kprice, ...w4kprint, ...w4kcards, ...w4ksigns, ...w4ksocial, ...w4jhire, ...w4jhr, ...w4jevent, ...w4jtech, ...w4jcase, ...w4jestate, ...w4jdeck, ...w4jwide, ...w4lmail, ...w4lwide, ...w4locc, ...w4lprint, ...w4mcollage, ...w4mgreet, ...w4mdocs, ...w5a, ...w5b, ...w5h, ...w5c, ...w5d, ...w5e, ...w5f, ...w5j, ...w5g, ...w5k, ...w5i, ...w5l, ...w5n, ...w5m, ...w5o, ...w5p, ...w5r, ...w5q, ...w5s, ...w5t };

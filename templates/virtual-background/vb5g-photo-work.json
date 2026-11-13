@@ -1,0 +1,348 @@
+{
+ "id": "vb5g-photo-work",
+ "title": {
+  "en": "Modern Workspace Photo Video Call Background"
+ },
+ "category": "virtual-background",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "virtual-bg"
+ },
+ "tags": [
+  "virtual background",
+  "video call background",
+  "zoom background",
+  "teams background",
+  "meeting background",
+  "webcam background",
+  "online meeting",
+  "remote work",
+  "work from home",
+  "landscape 16:9",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:business",
+  "photo background",
+  "workspace",
+  "office",
+  "desk",
+  "blurred",
+  "teal",
+  "grey",
+  "professional",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vb5g-photo-work",
+  "name": "Modern Workspace Photo Video Call Background",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "virtual-bg"
+  },
+  "pages": [
+   {
+    "id": "vb5g-photo-work-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#2a2a2a"
+    },
+    "objects": [
+     {
+      "id": "vb5g-photo-work-0",
+      "type": "image",
+      "name": "Photo: workspace",
+      "asset": "workspace-01",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 84,
+       "w": 1600,
+       "h": 900
+      },
+      "filters": {
+       "blur": 0.15,
+       "brightness": -0.04
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vb5g-photo-work-1",
+      "type": "shape",
+      "name": "Vignette",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.75,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 1,
+         "c": "#00000073"
+        }
+       ]
+      }
+     },
+     {
+      "id": "vb5g-photo-work-2",
+      "type": "shape",
+      "name": "Light glow",
+      "shape": "ellipse",
+      "x": 1382.4,
+      "y": -237.6,
+      "w": 691.2,
+      "h": 691.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.5,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#fff2cc59"
+        },
+        {
+         "o": 1,
+         "c": "#fff2cc00"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 150
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 4200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vb5g-photo-work-3",
+      "type": "shape",
+      "name": "Name chip",
+      "shape": "rect",
+      "x": 1416,
+      "y": 43.2,
+      "w": 460.8,
+      "h": 171,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11111199"
+      },
+      "radius": 17.28,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 370
+       }
+      }
+     },
+     {
+      "id": "vb5g-photo-work-4",
+      "type": "text",
+      "name": "Brand",
+      "x": 1437.6,
+      "y": 66.96,
+      "w": 417.6,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Draftly"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 590
+       }
+      }
+     },
+     {
+      "id": "vb5g-photo-work-5",
+      "type": "text",
+      "name": "Name",
+      "x": 1437.6,
+      "y": 112.8,
+      "w": 417.6,
+      "h": 36.33,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Theo Lambert"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 34.6,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 810
+       }
+      }
+     },
+     {
+      "id": "vb5g-photo-work-6",
+      "type": "text",
+      "name": "Role",
+      "x": 1437.6,
+      "y": 153.45,
+      "w": 417.6,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Product manager"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1030
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {
+   "workspace-01": {
+    "id": "workspace-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/workspace-01.webp",
+    "name": "workspace-01"
+   }
+  },
+  "meta": {
+   "templateId": "vb5g-photo-work",
+   "locale": "en",
+   "tags": [
+    "virtual background",
+    "video call background",
+    "zoom background",
+    "teams background",
+    "meeting background",
+    "webcam background",
+    "online meeting",
+    "remote work",
+    "work from home",
+    "landscape 16:9",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:business",
+    "photo background",
+    "workspace",
+    "office",
+    "desk",
+    "blurred",
+    "teal",
+    "grey",
+    "professional",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

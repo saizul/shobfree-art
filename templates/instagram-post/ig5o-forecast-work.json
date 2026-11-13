@@ -1,0 +1,810 @@
+{
+ "id": "ig5o-forecast-work",
+ "title": {
+  "en": "Work Week Mood Forecast Post"
+ },
+ "category": "instagram-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "instagram post",
+  "instagram",
+  "ig post",
+  "social media post",
+  "social post",
+  "portrait",
+  "portrait 4:5",
+  "humor",
+  "funny",
+  "meme",
+  "joke",
+  "relatable",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated post",
+  "topic:humor",
+  "topic:business",
+  "funny post",
+  "lol",
+  "shareable",
+  "work week",
+  "mood forecast",
+  "office humor",
+  "monday",
+  "navy",
+  "dark blue",
+  "techy",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "sora",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ig5o-forecast-work",
+  "name": "Work Week Mood Forecast Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "ig5o-forecast-work-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 170,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#19415e"
+      },
+      {
+       "o": 1,
+       "c": "#0f172a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ig5o-forecast-work-0",
+      "type": "shape",
+      "name": "Sun glow",
+      "shape": "ellipse",
+      "x": 669.6,
+      "y": -129.6,
+      "w": 648,
+      "h": 648,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff29"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 800,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 4000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ig5o-forecast-work-1",
+      "type": "text",
+      "name": "Location",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 928.8,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Office, this week"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "ig5o-forecast-work-2",
+      "type": "text",
+      "name": "Big number",
+      "x": 75.6,
+      "y": 129.6,
+      "w": 575.86,
+      "h": 242.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12%"
+       }
+      ],
+      "font": "sora",
+      "size": 237.6,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "ig5o-forecast-work-3",
+      "type": "icon",
+      "name": "Weather icon",
+      "icon": "lucide:cloud-drizzle",
+      "x": 745.2,
+      "y": 129.6,
+      "w": 259.2,
+      "h": 259.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 600,
+        "delayMs": 600
+       },
+       "emphasis": {
+        "type": "hop",
+        "ms": 2400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ig5o-forecast-work-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 382.75,
+      "w": 928.8,
+      "h": 66.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Chance of motivation"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "ig5o-forecast-work-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 474.77,
+      "w": 928.8,
+      "h": 53.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Improving slowly toward Friday."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 35.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1350
+       }
+      }
+     },
+     {
+      "id": "ig5o-forecast-work-6",
+      "type": "shape",
+      "name": "Forecast card",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 846.61,
+      "w": 928.8,
+      "h": 362.99,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2c3647eb"
+      },
+      "radius": 32.400000000000006,
+      "shadow": {
+       "c": "#00000026",
+       "x": 0,
+       "y": 10.8,
+       "blur": 43.2
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 600,
+        "delayMs": 1200
+       }
+      }
+     },
+     {
+      "id": "ig5o-forecast-work-b",
+      "type": "group",
+      "name": "Day tile 1",
+      "x": 97.2,
+      "y": 879.01,
+      "w": 222.48,
+      "h": 298.19,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ig5o-forecast-work-7",
+        "type": "text",
+        "name": "Day 1",
+        "x": 97.2,
+        "y": 879.01,
+        "w": 221.4,
+        "h": 35.13,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Mon"
+         }
+        ],
+        "font": "ibm-plex-mono",
+        "size": 28.1,
+        "weight": 500,
+        "align": "center",
+        "lineH": 1.25,
+        "letterSp": 0.08,
+        "transform": "upper",
+        "fill": {
+         "t": "solid",
+         "c": "#f8fafc"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ig5o-forecast-work-8",
+        "type": "icon",
+        "name": "Day icon 1",
+        "icon": "lucide:cloud-rain",
+        "x": 161.41,
+        "y": 933.01,
+        "w": 92.99,
+        "h": 92.99,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#38bdf8"
+        }
+       },
+       {
+        "id": "ig5o-forecast-work-9",
+        "type": "text",
+        "name": "Condition 1",
+        "x": 108,
+        "y": 1047.6,
+        "w": 199.8,
+        "h": 38.85,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Heavy emails"
+         }
+        ],
+        "font": "ibm-plex-sans",
+        "size": 25.9,
+        "weight": 400,
+        "align": "center",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#f8fafc"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ig5o-forecast-work-a",
+        "type": "shape",
+        "name": "Divider 1",
+        "shape": "rect",
+        "x": 317.52,
+        "y": 879.01,
+        "w": 2.16,
+        "h": 298.19,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#f8fafc1f"
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 500,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ig5o-forecast-work-g",
+      "type": "group",
+      "name": "Day tile 2",
+      "x": 318.6,
+      "y": 879.01,
+      "w": 222.48,
+      "h": 298.19,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ig5o-forecast-work-c",
+        "type": "text",
+        "name": "Day 2",
+        "x": 318.6,
+        "y": 879.01,
+        "w": 221.4,
+        "h": 35.13,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Tue"
+         }
+        ],
+        "font": "ibm-plex-mono",
+        "size": 28.1,
+        "weight": 500,
+        "align": "center",
+        "lineH": 1.25,
+        "letterSp": 0.08,
+        "transform": "upper",
+        "fill": {
+         "t": "solid",
+         "c": "#f8fafc"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ig5o-forecast-work-d",
+        "type": "icon",
+        "name": "Day icon 2",
+        "icon": "lucide:cloud",
+        "x": 382.81,
+        "y": 933.01,
+        "w": 92.99,
+        "h": 92.99,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#38bdf8"
+        }
+       },
+       {
+        "id": "ig5o-forecast-work-e",
+        "type": "text",
+        "name": "Condition 2",
+        "x": 329.4,
+        "y": 1047.6,
+        "w": 199.8,
+        "h": 38.85,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Foggy"
+         }
+        ],
+        "font": "ibm-plex-sans",
+        "size": 25.9,
+        "weight": 400,
+        "align": "center",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#f8fafc"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ig5o-forecast-work-f",
+        "type": "shape",
+        "name": "Divider 2",
+        "shape": "rect",
+        "x": 538.92,
+        "y": 879.01,
+        "w": 2.16,
+        "h": 298.19,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#f8fafc1f"
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 500,
+        "delayMs": 1680
+       }
+      }
+     },
+     {
+      "id": "ig5o-forecast-work-l",
+      "type": "group",
+      "name": "Day tile 3",
+      "x": 540,
+      "y": 879.01,
+      "w": 222.48,
+      "h": 298.19,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ig5o-forecast-work-h",
+        "type": "text",
+        "name": "Day 3",
+        "x": 540,
+        "y": 879.01,
+        "w": 221.4,
+        "h": 35.13,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Wed"
+         }
+        ],
+        "font": "ibm-plex-mono",
+        "size": 28.1,
+        "weight": 500,
+        "align": "center",
+        "lineH": 1.25,
+        "letterSp": 0.08,
+        "transform": "upper",
+        "fill": {
+         "t": "solid",
+         "c": "#f8fafc"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ig5o-forecast-work-i",
+        "type": "icon",
+        "name": "Day icon 3",
+        "icon": "lucide:cloud-sun",
+        "x": 604.21,
+        "y": 933.01,
+        "w": 92.99,
+        "h": 92.99,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#38bdf8"
+        }
+       },
+       {
+        "id": "ig5o-forecast-work-j",
+        "type": "text",
+        "name": "Condition 3",
+        "x": 550.8,
+        "y": 1047.6,
+        "w": 199.8,
+        "h": 38.85,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Hump day"
+         }
+        ],
+        "font": "ibm-plex-sans",
+        "size": 25.9,
+        "weight": 400,
+        "align": "center",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#f8fafc"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ig5o-forecast-work-k",
+        "type": "shape",
+        "name": "Divider 3",
+        "shape": "rect",
+        "x": 760.32,
+        "y": 879.01,
+        "w": 2.16,
+        "h": 298.19,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#f8fafc1f"
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 500,
+        "delayMs": 1860
+       }
+      }
+     },
+     {
+      "id": "ig5o-forecast-work-p",
+      "type": "group",
+      "name": "Day tile 4",
+      "x": 761.4,
+      "y": 879.01,
+      "w": 221.4,
+      "h": 207.44,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ig5o-forecast-work-m",
+        "type": "text",
+        "name": "Day 4",
+        "x": 761.4,
+        "y": 879.01,
+        "w": 221.4,
+        "h": 35.13,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Fri"
+         }
+        ],
+        "font": "ibm-plex-mono",
+        "size": 28.1,
+        "weight": 500,
+        "align": "center",
+        "lineH": 1.25,
+        "letterSp": 0.08,
+        "transform": "upper",
+        "fill": {
+         "t": "solid",
+         "c": "#f8fafc"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ig5o-forecast-work-n",
+        "type": "icon",
+        "name": "Day icon 4",
+        "icon": "lucide:sun",
+        "x": 825.61,
+        "y": 933.01,
+        "w": 92.99,
+        "h": 92.99,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#38bdf8"
+        }
+       },
+       {
+        "id": "ig5o-forecast-work-o",
+        "type": "text",
+        "name": "Condition 4",
+        "x": 772.2,
+        "y": 1047.6,
+        "w": 199.8,
+        "h": 38.85,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Clear skies"
+         }
+        ],
+        "font": "ibm-plex-sans",
+        "size": 25.9,
+        "weight": 400,
+        "align": "center",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#f8fafc"
+        },
+        "autoH": true
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 500,
+        "delayMs": 2040
+       }
+      }
+     },
+     {
+      "id": "ig5o-forecast-work-q",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 1231.2,
+      "w": 928.8,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@deskjokes"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2600
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ig5o-forecast-work",
+   "locale": "en",
+   "tags": [
+    "instagram post",
+    "instagram",
+    "ig post",
+    "social media post",
+    "social post",
+    "portrait",
+    "portrait 4:5",
+    "humor",
+    "funny",
+    "meme",
+    "joke",
+    "relatable",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated post",
+    "topic:humor",
+    "topic:business",
+    "funny post",
+    "lol",
+    "shareable",
+    "work week",
+    "mood forecast",
+    "office humor",
+    "monday",
+    "navy",
+    "dark blue",
+    "techy",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

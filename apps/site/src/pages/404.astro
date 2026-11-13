@@ -2,7 +2,7 @@
 // One 404 (nginx serves /404.html for every missing path).
 import SiteLayout from '../layouts/SiteLayout.astro';
 import MakerCards from '../components/MakerCards.astro';
-import { MAKERS } from '../data/makers';
+import { liveMakers } from '../lib/makers';
 ---
 <SiteLayout lang="en" title="Page not found | ShobFree Art" description="This page does not exist. Open the free design editor or pick what you want to make." noindex alternates={false} ogImage={false}>
   <section class="hero">
@@ -15,5 +15,5 @@ import { MAKERS } from '../data/makers';
       </div>
     </div>
   </section>
-  <section class="section"><div class="wrap"><MakerCards lang="en" makers={MAKERS.slice(0, 6)} /></div></section>
+  <section class="section"><div class="wrap"><MakerCards lang="en" makers={liveMakers().slice(0, 6)} /></div></section>
 </SiteLayout>

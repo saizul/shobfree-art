@@ -1,0 +1,483 @@
+{
+ "id": "ap5b-sale-split-fashion",
+ "title": {
+  "en": "Spring Fashion Sale Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "animated post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated social post",
+  "social media post",
+  "topic:fashion",
+  "topic:beauty",
+  "sale",
+  "sale post",
+  "discount",
+  "offer",
+  "promotion",
+  "deal",
+  "fashion sale",
+  "spring sale",
+  "clothing",
+  "portrait 4:5",
+  "instagram portrait",
+  "instagram post",
+  "instagram video",
+  "pink",
+  "rose",
+  "soft",
+  "elegant serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "archivo-black",
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5b-sale-split-fashion",
+  "name": "Spring Fashion Sale Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "ap5b-sale-split-fashion-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#9e4f5c"
+    },
+    "objects": [
+     {
+      "id": "ap5b-sale-split-fashion-0",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "fashion-03",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 675,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 34,
+       "w": 1600,
+       "h": 1000
+      },
+      "mask": {
+       "d": "M0 0H1V0.86L0 1Z"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "M0 0H1V0.86L0 1Z"
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-fashion-1",
+      "type": "shape",
+      "name": "Discount chip",
+      "shape": "path",
+      "x": 766.8,
+      "y": 508.68,
+      "w": 237.6,
+      "h": 237.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "d": "M118.8 0L136.5 18.2L159.4 7.2L169.9 30.3L195.2 27.8L197.1 53.1L221.7 59.4L214.8 83.9L235.8 98.2L221 118.8L235.8 139.4L214.8 153.7L221.7 178.2L197.1 184.5L195.2 209.8L169.9 207.3L159.4 230.4L136.5 219.4L118.8 237.6L101.1 219.4L78.2 230.4L67.7 207.3L42.4 209.8L40.5 184.5L15.9 178.2L22.8 153.7L1.8 139.4L16.6 118.8L1.8 98.2L22.8 83.9L15.9 59.4L40.5 53.1L42.4 27.8L67.7 30.3L78.2 7.2L101.1 18.2Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 2600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-fashion-2",
+      "type": "text",
+      "name": "Discount",
+      "x": 790.56,
+      "y": 605.04,
+      "w": 190.08,
+      "h": 44.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "25% off"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 45.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf5f3"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 2600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-fashion-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 718.2,
+      "w": 724.46,
+      "h": 53.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Spring edit"
+       }
+      ],
+      "font": "lato",
+      "size": 35.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-fashion-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 784.56,
+      "w": 724.46,
+      "h": 209.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Soft layers, softer prices"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 97.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 550
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-fashion-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 1011.79,
+      "w": 724.46,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Knits, trench coats and silk scarves."
+       }
+      ],
+      "font": "lato",
+      "size": 36.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-fashion-6",
+      "type": "text",
+      "name": "Price",
+      "x": 75.6,
+      "y": 1188,
+      "w": 152,
+      "h": 74.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$48"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 75.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1200
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-fashion-7",
+      "type": "text",
+      "name": "Old price",
+      "x": 260,
+      "y": 1191.95,
+      "w": 74,
+      "h": 61.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$64"
+       }
+      ],
+      "font": "lato",
+      "size": 41,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1350
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-fashion-8",
+      "type": "shape",
+      "name": "Strike line",
+      "shape": "rect",
+      "x": 256.76,
+      "y": 1223.93,
+      "w": 80.48,
+      "h": 3.78,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1350
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-fashion-a",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 649.08,
+      "y": 1194.48,
+      "w": 355.32,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 40.5,
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 800,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-fashion-9",
+      "type": "text",
+      "name": "Call to action",
+      "x": 678.2399999999999,
+      "y": 1210.68,
+      "w": 297,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop the edit"
+       }
+      ],
+      "font": "lato",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 800,
+        "delayMs": 1500
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {
+   "fashion-03": {
+    "id": "fashion-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/fashion-03.webp",
+    "name": "fashion-03"
+   }
+  },
+  "meta": {
+   "templateId": "ap5b-sale-split-fashion",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated social post",
+    "social media post",
+    "topic:fashion",
+    "topic:beauty",
+    "sale",
+    "sale post",
+    "discount",
+    "offer",
+    "promotion",
+    "deal",
+    "fashion sale",
+    "spring sale",
+    "clothing",
+    "portrait 4:5",
+    "instagram portrait",
+    "instagram post",
+    "instagram video",
+    "pink",
+    "rose",
+    "soft",
+    "elegant serif",
+    "english"
+   ]
+  }
+ }
+}

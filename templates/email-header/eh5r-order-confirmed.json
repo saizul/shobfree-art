@@ -1,0 +1,417 @@
+{
+ "id": "eh5r-order-confirmed",
+ "title": {
+  "en": "Order Confirmed Email Banner"
+ },
+ "category": "email-header",
+ "size": {
+  "w": 1200,
+  "h": 400,
+  "presetId": "email-header"
+ },
+ "tags": [
+  "email header",
+  "email banner",
+  "newsletter header",
+  "email marketing",
+  "mailchimp header",
+  "email design",
+  "shop email",
+  "topic:ecommerce",
+  "topic:technology",
+  "order confirmation",
+  "receipt email",
+  "thank you for your order",
+  "1200x400",
+  "newsletter",
+  "teal",
+  "grey",
+  "professional",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "eh5r-order-confirmed",
+  "name": "Order Confirmed Email Banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 400,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "email-header"
+  },
+  "pages": [
+   {
+    "id": "eh5r-order-confirmed-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f1f5f9"
+    },
+    "objects": [
+     {
+      "id": "eh5r-order-confirmed-0",
+      "type": "text",
+      "name": "Order line",
+      "x": 32,
+      "y": 32,
+      "w": 1136,
+      "h": 18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Voltbay   ·   Order #VB-55102"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 14.4,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "eh5r-order-confirmed-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 32,
+      "y": 54,
+      "w": 1136,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thanks, your order is confirmed"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 40,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "eh5r-order-confirmed-2",
+      "type": "shape",
+      "name": "Track",
+      "shape": "rect",
+      "x": 168,
+      "y": 201,
+      "w": 864,
+      "h": 4.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f29371f"
+      }
+     },
+     {
+      "id": "eh5r-order-confirmed-3",
+      "type": "shape",
+      "name": "Track done",
+      "shape": "rect",
+      "x": 168,
+      "y": 201,
+      "w": 0,
+      "h": 4.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      }
+     },
+     {
+      "id": "eh5r-order-confirmed-4",
+      "type": "shape",
+      "name": "Step dot 1",
+      "shape": "ellipse",
+      "x": 140,
+      "y": 175.4,
+      "w": 56,
+      "h": 56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f766e"
+      },
+      "stroke": {
+       "c": "#0f766e",
+       "w": 2.4
+      }
+     },
+     {
+      "id": "eh5r-order-confirmed-5",
+      "type": "icon",
+      "name": "Current step icon",
+      "icon": "lucide:shopping-bag",
+      "x": 151.2,
+      "y": 186.6,
+      "w": 33.6,
+      "h": 33.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "eh5r-order-confirmed-6",
+      "type": "text",
+      "name": "Step 1",
+      "x": 24,
+      "y": 239.4,
+      "w": 288,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ordered"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 17.6,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1f2937"
+      },
+      "autoH": true
+     },
+     {
+      "id": "eh5r-order-confirmed-7",
+      "type": "shape",
+      "name": "Step dot 2",
+      "shape": "ellipse",
+      "x": 442.4,
+      "y": 189.8,
+      "w": 27.2,
+      "h": 27.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f5f9"
+      },
+      "stroke": {
+       "c": "#1f29374d",
+       "w": 2.4
+      }
+     },
+     {
+      "id": "eh5r-order-confirmed-8",
+      "type": "text",
+      "name": "Step 2",
+      "x": 312,
+      "y": 239.4,
+      "w": 288,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Packed"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 17.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "eh5r-order-confirmed-9",
+      "type": "shape",
+      "name": "Step dot 3",
+      "shape": "ellipse",
+      "x": 730.4,
+      "y": 189.8,
+      "w": 27.2,
+      "h": 27.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f5f9"
+      },
+      "stroke": {
+       "c": "#1f29374d",
+       "w": 2.4
+      }
+     },
+     {
+      "id": "eh5r-order-confirmed-a",
+      "type": "text",
+      "name": "Step 3",
+      "x": 600,
+      "y": 239.4,
+      "w": 288,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shipped"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 17.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "eh5r-order-confirmed-b",
+      "type": "shape",
+      "name": "Step dot 4",
+      "shape": "ellipse",
+      "x": 1018.4,
+      "y": 189.8,
+      "w": 27.2,
+      "h": 27.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f1f5f9"
+      },
+      "stroke": {
+       "c": "#1f29374d",
+       "w": 2.4
+      }
+     },
+     {
+      "id": "eh5r-order-confirmed-c",
+      "type": "text",
+      "name": "Step 4",
+      "x": 888,
+      "y": 239.4,
+      "w": 288,
+      "h": 26.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Delivered"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 17.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "eh5r-order-confirmed-d",
+      "type": "text",
+      "name": "Details",
+      "x": 32,
+      "y": 353.6,
+      "w": 1136,
+      "h": 21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "We will email you again when it ships"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 14,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "eh5r-order-confirmed",
+   "locale": "en",
+   "tags": [
+    "email header",
+    "email banner",
+    "newsletter header",
+    "email marketing",
+    "mailchimp header",
+    "email design",
+    "shop email",
+    "topic:ecommerce",
+    "topic:technology",
+    "order confirmation",
+    "receipt email",
+    "thank you for your order",
+    "1200x400",
+    "newsletter",
+    "teal",
+    "grey",
+    "professional",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "id": "la5d-split-pets",
+ "title": {
+  "en": "Pet Shop Split Logo Animation"
+ },
+ "category": "logo-animation",
+ "size": {
+  "w": 500,
+  "h": 500,
+  "presetId": "logo"
+ },
+ "tags": [
+  "logo animation",
+  "animated logo",
+  "logo reveal",
+  "logo intro",
+  "logo sting",
+  "brand animation",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:lifestyle",
+  "logo motion",
+  "brand intro",
+  "logo animation template",
+  "animated brand mark",
+  "pet shop",
+  "pet brand",
+  "square",
+  "1:1",
+  "logo size",
+  "coral",
+  "peach",
+  "friendly",
+  "rounded playful",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "fredoka",
+  "nunito"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "la5d-split-pets",
+  "name": "Pet Shop Split Logo Animation",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 500,
+   "h": 500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "logo"
+  },
+  "pages": [
+   {
+    "id": "la5d-split-pets-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fff1ec"
+      },
+      {
+       "o": 1,
+       "c": "#ffe2d6"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "la5d-split-pets-0",
+      "type": "shape",
+      "name": "Left half",
+      "shape": "path",
+      "x": 155,
+      "y": 85,
+      "w": 95,
+      "h": 190,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "d": "M45.6 0L95 0L95 190L45.6 190L0 144.4L0 45.6Z",
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "la5d-split-pets-1",
+      "type": "shape",
+      "name": "Right half",
+      "shape": "path",
+      "x": 250,
+      "y": 85,
+      "w": 95,
+      "h": 190,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a2"
+      },
+      "d": "M0 0L49.4 0L95 45.6L95 144.4L49.4 190L0 190Z",
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "la5d-split-pets-2",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:paw-print",
+      "x": 196.8,
+      "y": 126.8,
+      "w": 106.4,
+      "h": 106.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1f1f1f"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 600,
+        "delayMs": 750
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "la5d-split-pets-3",
+      "type": "text",
+      "name": "Wordmark",
+      "x": 30,
+      "y": 305,
+      "w": 440,
+      "h": 52.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Paws & Tails"
+       }
+      ],
+      "font": "fredoka",
+      "size": 50,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "la5d-split-pets-4",
+      "type": "text",
+      "name": "Tagline",
+      "x": 30,
+      "y": 365.5,
+      "w": 440,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pet care and supplies"
+       }
+      ],
+      "font": "nunito",
+      "size": 18,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1500
+       }
+      }
+     }
+    ],
+    "durationMs": 5000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "la5d-split-pets",
+   "locale": "en",
+   "tags": [
+    "logo animation",
+    "animated logo",
+    "logo reveal",
+    "logo intro",
+    "logo sting",
+    "brand animation",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:lifestyle",
+    "logo motion",
+    "brand intro",
+    "logo animation template",
+    "animated brand mark",
+    "pet shop",
+    "pet brand",
+    "square",
+    "1:1",
+    "logo size",
+    "coral",
+    "peach",
+    "friendly",
+    "rounded playful",
+    "english"
+   ]
+  }
+ }
+}

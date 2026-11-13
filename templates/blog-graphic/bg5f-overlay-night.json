@@ -1,0 +1,314 @@
+{
+ "id": "bg5f-overlay-night",
+ "title": {
+  "en": "Night Photography Blog Feature Image"
+ },
+ "category": "blog-graphic",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "blog graphic",
+  "blog banner",
+  "blog header",
+  "featured image",
+  "blog post image",
+  "article header",
+  "web banner",
+  "1200x628",
+  "social share image",
+  "open graph image",
+  "topic:lifestyle",
+  "topic:technology",
+  "photography blog",
+  "night photos",
+  "purple",
+  "gold",
+  "premium",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bg5f-overlay-night",
+  "name": "Night Photography Blog Feature Image",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bg5f-overlay-night-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1e1b4b"
+    },
+    "objects": [
+     {
+      "id": "bg5f-overlay-night-0",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "night-01",
+      "x": 0,
+      "y": 0,
+      "w": 1200,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 114,
+       "w": 1600,
+       "h": 837
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "bg5f-overlay-night-1",
+      "type": "shape",
+      "name": "Scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 125.6,
+      "w": 1200,
+      "h": 502.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 0,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#1e1b4bf5"
+        },
+        {
+         "o": 0.55,
+         "c": "#1e1b4bd0"
+        },
+        {
+         "o": 1,
+         "c": "#1e1b4b00"
+        }
+       ]
+      }
+     },
+     {
+      "id": "bg5f-overlay-night-3",
+      "type": "shape",
+      "name": "Category shape",
+      "shape": "rect",
+      "x": 37.68,
+      "y": 37.68,
+      "w": 154.1,
+      "h": 32.05,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "radius": 5.024000000000001
+     },
+     {
+      "id": "bg5f-overlay-night-2",
+      "type": "text",
+      "name": "Category",
+      "x": 47.728,
+      "y": 42.704,
+      "w": 134,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Photography"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 17.6,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bg5f-overlay-night-4",
+      "type": "text",
+      "name": "Title",
+      "x": 37.68,
+      "y": 345.38,
+      "w": 936,
+      "h": 140.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shooting city lights without a tripod"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 69.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bg5f-overlay-night-5",
+      "type": "text",
+      "name": "Dek",
+      "x": 37.68,
+      "y": 497.65,
+      "w": 936,
+      "h": 32.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Settings, steady hands and patience."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 21.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#d2d1db"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bg5f-overlay-night-6",
+      "type": "text",
+      "name": "Byline",
+      "x": 37.68,
+      "y": 544.82,
+      "w": 936,
+      "h": 20.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "By Rui Tanaka  ·  6 min read"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 16.3,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#d2d1db"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bg5f-overlay-night-7",
+      "type": "text",
+      "name": "Site",
+      "x": 720,
+      "y": 590.32,
+      "w": 442.32,
+      "h": 19.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "aperture.example"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 15.7,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#d2d1db"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "night-01": {
+    "id": "night-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1065,
+    "url": "/templates/assets/night-01.webp",
+    "name": "night-01"
+   }
+  },
+  "meta": {
+   "templateId": "bg5f-overlay-night",
+   "locale": "en",
+   "tags": [
+    "blog graphic",
+    "blog banner",
+    "blog header",
+    "featured image",
+    "blog post image",
+    "article header",
+    "web banner",
+    "1200x628",
+    "social share image",
+    "open graph image",
+    "topic:lifestyle",
+    "topic:technology",
+    "photography blog",
+    "night photos",
+    "purple",
+    "gold",
+    "premium",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

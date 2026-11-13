@@ -1,0 +1,654 @@
+{
+ "id": "lc5j-cups-bakery",
+ "title": {
+  "en": "Cupcake Loyalty Card"
+ },
+ "category": "loyalty-card",
+ "size": {
+  "w": 1051,
+  "h": 602,
+  "presetId": "business-card"
+ },
+ "tags": [
+  "loyalty card",
+  "punch card",
+  "stamp card",
+  "reward card",
+  "membership card",
+  "customer loyalty",
+  "small business",
+  "topic:food",
+  "topic:kids",
+  "bakery",
+  "cupcakes",
+  "pink",
+  "sweet treats",
+  "business card size",
+  "wallet card",
+  "two sided",
+  "rounded",
+  "template",
+  "editable",
+  "magenta",
+  "playful",
+  "rounded playful",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "fredoka",
+  "nunito"
+ ],
+ "pages": 2,
+ "palette": [
+  "#fff0f6",
+  "#3f0d2e",
+  "#be185d",
+  "#60a5fa",
+  "#831843"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "lc5j-cups-bakery",
+  "name": "Cupcake Loyalty Card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1051,
+   "h": 602,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "business-card"
+  },
+  "pages": [
+   {
+    "id": "lc5j-cups-bakery-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffe0ee"
+    },
+    "objects": [
+     {
+      "id": "lc5j-cups-bakery-0",
+      "type": "shape",
+      "name": "Pattern",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1051,
+      "h": 602,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "c2": "#00000000",
+       "id": "dots",
+       "c1": "#3f0d2e14",
+       "scale": 2
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-1",
+      "type": "shape",
+      "name": "Brand mark",
+      "shape": "path",
+      "x": 489.38,
+      "y": 84.28,
+      "w": 72.24,
+      "h": 72.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      },
+      "d": "M0 72.2L36.1 0L72.2 72.2ZM21.7 59.2L50.6 59.2L36.1 31.8Z"
+     },
+     {
+      "id": "lc5j-cups-bakery-2",
+      "type": "text",
+      "name": "Brand",
+      "x": 48.16,
+      "y": 304.31,
+      "w": 954.68,
+      "h": 71.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Crumb & Co."
+       }
+      ],
+      "font": "fredoka",
+      "size": 66.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-cups-bakery-3",
+      "type": "text",
+      "name": "Tagline",
+      "x": 48.16,
+      "y": 381.83,
+      "w": 954.68,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bakery and cakes"
+       }
+      ],
+      "font": "nunito",
+      "size": 32.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#831843"
+      },
+      "autoH": true
+     }
+    ],
+    "name": "Front"
+   },
+   {
+    "id": "lc5j-cups-bakery-p2",
+    "name": "Back",
+    "bg": {
+     "t": "solid",
+     "c": "#fff0f6"
+    },
+    "objects": [
+     {
+      "id": "lc5j-cups-bakery-4",
+      "type": "text",
+      "name": "Reward line",
+      "x": 42.14,
+      "y": 36.12,
+      "w": 966.72,
+      "h": 40.43,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Your 10th treat is free"
+       }
+      ],
+      "font": "fredoka",
+      "size": 38.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-cups-bakery-5",
+      "type": "shape",
+      "name": "Stamp 1",
+      "shape": "ellipse",
+      "x": 42.14,
+      "y": 100.63,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#957388",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-6",
+      "type": "icon",
+      "name": "Stamp 1 icon",
+      "icon": "lucide:cake-slice",
+      "x": 86.86,
+      "y": 145.35,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9b0be"
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-7",
+      "type": "shape",
+      "name": "Stamp 2",
+      "shape": "ellipse",
+      "x": 239.1,
+      "y": 100.63,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#957388",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-8",
+      "type": "icon",
+      "name": "Stamp 2 icon",
+      "icon": "lucide:cake-slice",
+      "x": 283.82,
+      "y": 145.35,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9b0be"
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-9",
+      "type": "shape",
+      "name": "Stamp 3",
+      "shape": "ellipse",
+      "x": 436.05,
+      "y": 100.63,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#957388",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-a",
+      "type": "icon",
+      "name": "Stamp 3 icon",
+      "icon": "lucide:cake-slice",
+      "x": 480.78,
+      "y": 145.35,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9b0be"
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-b",
+      "type": "shape",
+      "name": "Stamp 4",
+      "shape": "ellipse",
+      "x": 633.01,
+      "y": 100.63,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#957388",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-c",
+      "type": "icon",
+      "name": "Stamp 4 icon",
+      "icon": "lucide:cake-slice",
+      "x": 677.73,
+      "y": 145.35,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9b0be"
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-d",
+      "type": "shape",
+      "name": "Stamp 5",
+      "shape": "ellipse",
+      "x": 829.96,
+      "y": 100.63,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#957388",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-e",
+      "type": "icon",
+      "name": "Stamp 5 icon",
+      "icon": "lucide:cake-slice",
+      "x": 874.69,
+      "y": 145.35,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9b0be"
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-f",
+      "type": "shape",
+      "name": "Stamp 6",
+      "shape": "ellipse",
+      "x": 42.14,
+      "y": 293.97,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#957388",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-g",
+      "type": "icon",
+      "name": "Stamp 6 icon",
+      "icon": "lucide:cake-slice",
+      "x": 86.86,
+      "y": 338.7,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9b0be"
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-h",
+      "type": "shape",
+      "name": "Stamp 7",
+      "shape": "ellipse",
+      "x": 239.1,
+      "y": 293.97,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#957388",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-i",
+      "type": "icon",
+      "name": "Stamp 7 icon",
+      "icon": "lucide:cake-slice",
+      "x": 283.82,
+      "y": 338.7,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9b0be"
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-j",
+      "type": "shape",
+      "name": "Stamp 8",
+      "shape": "ellipse",
+      "x": 436.05,
+      "y": 293.97,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#957388",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-k",
+      "type": "icon",
+      "name": "Stamp 8 icon",
+      "icon": "lucide:cake-slice",
+      "x": 480.78,
+      "y": 338.7,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9b0be"
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-l",
+      "type": "shape",
+      "name": "Stamp 9",
+      "shape": "ellipse",
+      "x": 633.01,
+      "y": 293.97,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#957388",
+       "w": 2.1069999999999998,
+       "dash": [
+        5.418,
+        3.6119999999999997
+       ]
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-m",
+      "type": "icon",
+      "name": "Stamp 9 icon",
+      "icon": "lucide:cake-slice",
+      "x": 677.73,
+      "y": 338.7,
+      "w": 89.45,
+      "h": 89.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9b0be"
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-n",
+      "type": "shape",
+      "name": "Stamp 10 reward",
+      "shape": "ellipse",
+      "x": 829.96,
+      "y": 293.97,
+      "w": 178.9,
+      "h": 178.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      }
+     },
+     {
+      "id": "lc5j-cups-bakery-o",
+      "type": "text",
+      "name": "Reward word",
+      "x": 842.49,
+      "y": 356.37,
+      "w": 153.85,
+      "h": 54.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "FREE"
+       }
+      ],
+      "font": "fredoka",
+      "size": 54.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-cups-bakery-p",
+      "type": "text",
+      "name": "Terms",
+      "x": 42.14,
+      "y": 535.78,
+      "w": 966.72,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stamps valid 12 months."
+       }
+      ],
+      "font": "nunito",
+      "size": 32.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#831843"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "lc5j-cups-bakery",
+   "locale": "en",
+   "tags": [
+    "loyalty card",
+    "punch card",
+    "stamp card",
+    "reward card",
+    "membership card",
+    "customer loyalty",
+    "small business",
+    "topic:food",
+    "topic:kids",
+    "bakery",
+    "cupcakes",
+    "pink",
+    "sweet treats",
+    "business card size",
+    "wallet card",
+    "two sided",
+    "rounded",
+    "template",
+    "editable",
+    "magenta",
+    "playful",
+    "rounded playful",
+    "english"
+   ]
+  }
+ }
+}

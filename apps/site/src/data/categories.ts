@@ -3,7 +3,7 @@
  * `id` = TemplateCategory.id from `/templates/index.json` (WP5). Categories that exist in the index but
  * not here still get a page with a generic intro (see `categoryCopy`).
  */
-import { MAKERS } from './makers';
+import { liveMakers } from '../lib/makers';
 
 export interface CategoryCopy {
   /** plural label used in titles and headings, e.g. "Facebook post templates" */
@@ -11,7 +11,7 @@ export interface CategoryCopy {
   /** one or two sentences, unique per category */
   intro: string;
 }
-export interface CategoryEntry { id: string; en: CategoryCopy; bn: CategoryCopy }
+export interface CategoryEntry { id: string; en: CategoryCopy; bn?: CategoryCopy }
 
 export const CATEGORY_COPY: CategoryEntry[] = [
   {
@@ -156,15 +156,115 @@ export const CATEGORY_COPY: CategoryEntry[] = [
   },
 ];
 
-const byId = new Map(CATEGORY_COPY.map((c) => [c.id, c]));
+/** English-only copy (taxonomy v1.2–v1.5 categories; the site is English since WP15). Unique per category, no counts. */
+const en = (id: string, h: string, intro: string): CategoryEntry => ({ id, en: { h, intro } });
+CATEGORY_COPY.push(
+  // Social media
+  en('youtube-banner', 'YouTube channel art templates', 'Channel banners that keep your name and schedule inside the safe area, so they read on TV, desktop and phone alike.'),
+  en('facebook-cover', 'Facebook cover templates', 'Wide covers for pages, groups and events. Key text sits in the centre, where phones and desktops both show it.'),
+  en('linkedin-post', 'LinkedIn post templates', 'Professional square posts for milestones, tips, case studies and company news that look at home in a business feed.'),
+  en('x-post', 'X post templates', 'Images for posts on X: quick announcements, stats, quotes and threads, sized so nothing important is cropped in the timeline.'),
+  en('pinterest-pin', 'Pinterest pin templates', 'Tall 2:3 pins for recipes, tutorials, lists and shop products, with big titles that stay readable in a busy grid.'),
+  en('podcast-cover', 'Podcast cover templates', 'Square cover art for shows and episodes. Bold titles that still read as a tiny icon in a podcast app.'),
+  en('meme', 'Meme templates', 'Our own original meme layouts with top-and-bottom captions, reaction panels and comparison grids. Drop in your picture and joke.'),
+  en('carousel', 'Carousel post templates', 'Multi-slide posts for Instagram and LinkedIn: tips, step-by-step guides and stories that people swipe through to the end.'),
+  en('album-cover', 'Album cover templates', 'Square artwork for singles, albums, mixtapes and playlists — moody photos, bold type and abstract art in every genre.'),
+  en('hiring', "We're hiring templates", 'Job posts that list the role, the perks and how to apply in one glance, for LinkedIn, Facebook and stories.'),
+  // Business & marketing
+  en('rollup-banner', 'Roll-up banner templates', 'Tall pull-up banners for fairs, lobbies and events, with the logo high up and the message at eye level.'),
+  en('brochure', 'Brochure templates', 'Tri-fold and bi-fold brochures for services, schools, clinics and tours, laid out panel by panel with room for photos.'),
+  en('menu', 'Menu templates', 'Restaurant, café and takeaway menus with clear sections and prices. Change a dish or a price in seconds and print again.'),
+  en('price-list', 'Price list templates', 'Service and product price lists for salons, studios, tailors and shops — tidy columns that customers understand at once.'),
+  en('coupon', 'Coupon & gift voucher templates', 'Discount coupons and gift vouchers with space for a code, an expiry date and the fine print.'),
+  en('letterhead', 'Letterhead templates', 'Company letterheads with a clean header and footer for your logo, address and contacts. Print on A4 or export a PDF.'),
+  en('invoice', 'Invoice templates', 'Invoices and bills with item tables, totals and payment details, ready to fill in and save as a PDF.'),
+  en('email-header', 'Email header templates', 'Wide banners for newsletters and announcements that load fast and look sharp at the top of an email.'),
+  en('infographic', 'Infographic templates', 'Timelines, comparisons, steps and statistics turned into tall visuals that explain an idea at a glance.'),
+  en('display-ad', 'Display ad templates', 'Web banner ads in the common sizes — rectangles, leaderboards, skyscrapers and mobile banners — with a clear offer and button.'),
+  en('blog-graphic', 'Blog banner templates', 'Featured images and header graphics for blog posts and articles, with the title large enough to read in a link preview.'),
+  en('product-photo', 'Product image templates', 'Clean product shots for online shops and marketplaces: soft backdrops, badges, prices and feature call-outs.'),
+  en('digital-signage', 'Digital signage & menu board templates', 'Landscape and portrait screens for menu boards, lobbies, waiting rooms and shop windows, readable from across the room.'),
+  en('proposal', 'Proposal & one-pager templates', 'Business proposals and one-page summaries that present the problem, the plan, the price and the next step clearly.'),
+  en('media-kit', 'Media kit & rate card templates', 'Creator and brand media kits with audience facts, past work and rates, for sponsors and partners.'),
+  // Print & cards
+  en('greeting-card', 'Greeting card templates', 'Cards for thanks, congratulations, get well and every occasion in between. Write your own message inside.'),
+  en('postcard', 'Postcard templates', 'Postcards for travel memories, shop promotions and invitations, with a front design and room to write.'),
+  en('id-card', 'ID card templates', 'Staff, student and event ID cards with a photo frame, name, role and number fields, at card size for printing.'),
+  en('label', 'Label & sticker templates', 'Product labels, jar stickers, price tags and round seals for handmade goods, food and packaging.'),
+  en('bookmark', 'Bookmark templates', 'Long, narrow bookmarks for libraries, book fairs, schools and gifts, with quotes, patterns and reading logs.'),
+  en('envelope', 'Envelope templates', 'Business and invitation envelopes with your logo and return address, matched to your letterhead or card.'),
+  en('tshirt', 'T-shirt design templates', 'Print-ready T-shirt graphics for teams, events, brands and causes: slogans, badges and illustrated designs.'),
+  en('gift-card', 'Gift card & tag templates', 'Gift cards for shops and services plus little gift tags for presents, with space for an amount and a note.'),
+  en('thank-you-card', 'Thank-you card templates', 'Thank-you cards for customers, guests, teachers and friends — warm designs with a short, sincere message.'),
+  en('save-the-date', 'Save the date templates', 'Save-the-date cards for weddings, parties and events: the names, the date and the city, beautifully set.'),
+  en('door-hanger', 'Door hanger templates', 'Door hangers for hotels, rentals and local services, with a die-cut hole at the top and a clear message below.'),
+  en('table-card', 'Table & place card templates', 'Table numbers, place cards and reserved signs for weddings, dinners and conferences.'),
+  en('name-tag', 'Name tag & badge templates', 'Name tags and event badges with large first names, roles and lanyard-friendly layouts.'),
+  en('loyalty-card', 'Loyalty & membership card templates', 'Stamp cards and membership cards for cafés, salons and shops that bring customers back.'),
+  en('recipe-card', 'Recipe card templates', 'Recipe cards with ingredients, steps, times and servings — for your kitchen, a cookbook or a food blog.'),
+  // Documents & education
+  en('report-cover', 'Report cover templates', 'Covers for annual reports, project reports, theses and assignments, with title, author and date blocks.'),
+  en('newsletter', 'Newsletter templates', 'Newsletters for schools, offices, clubs and communities, with headline stories, columns and event lists.'),
+  en('worksheet', 'Worksheet templates', 'Printable worksheets for tracing, maths, reading and colouring, for teachers and parents of young learners.'),
+  en('notice', 'Notice templates', 'Official notices for schools, offices and housing societies — clear headings, dates and signature lines.'),
+  en('calendar', 'Calendar templates', 'Wall, desk and monthly calendars, dated and undated, for homes, offices and branded giveaways.'),
+  en('planner', 'Planner templates', 'Daily, weekly and monthly planners, habit trackers and to-do lists that you can print or fill in on screen.'),
+  en('book-cover', 'Book cover templates', 'Front covers for novels, poetry, textbooks and e-books, with strong titles that work as a small thumbnail.'),
+  en('newspaper', 'Newspaper & magazine templates', 'Front pages, magazine covers and news layouts with mastheads, columns and pull quotes — every masthead is fictional.'),
+  en('cover-letter', 'Cover letter templates', 'Cover letters that match our resume styles: a confident opening, two short paragraphs and your contact details.'),
+  en('diagram', 'Mind map & diagram templates', 'Mind maps, flowcharts, org charts, timelines, SWOT grids and journey maps to plan and explain ideas visually.'),
+  en('mood-board', 'Mood board templates', 'Collage layouts for colour, style and photo inspiration — for brands, interiors, weddings and fashion projects.'),
+  en('storyboard', 'Storyboard templates', 'Frame-by-frame storyboards for videos, ads and animations, with space for shots, notes and timing.'),
+  en('flashcard', 'Flashcard templates', 'Study flashcards for words, facts, formulas and languages: a question on the front, the answer on the back.'),
+  en('lesson-plan', 'Lesson plan & class schedule templates', 'Lesson plans, class timetables and weekly schedules for teachers, coaching centres and homeschoolers.'),
+  en('report-card', 'Report card templates', 'Student report cards and progress reports with subject tables, grades, attendance and teacher remarks.'),
+  en('comic', 'Comic strip templates', 'Comic panels and strip layouts with speech bubbles and captions, ready for your own story and drawings.'),
+  en('wallpaper', 'Wallpaper templates', 'Phone and desktop wallpapers — calm gradients, patterns, quotes and calendars sized for your screen.'),
+  // Occasions & festivals
+  en('ramadan', 'Ramadan & iftar templates', 'Ramadan greetings, iftar invitations and sehri timetables with crescent, lantern and geometric art.'),
+  en('new-year', 'New Year templates', 'New Year greetings, countdown posts and party invitations with fireworks, glitter and fresh-start messages.'),
+  en('christmas', 'Christmas templates', 'Christmas cards, party invites and holiday sale posts with trees, snow, ornaments and warm winter colours.'),
+  en('valentine', "Valentine's Day templates", "Valentine's cards, love notes and February offers with hearts, roses and soft romantic palettes."),
+  en('halloween', 'Halloween templates', 'Halloween party invitations, costume contests and spooky sale posts with pumpkins, bats and moonlit night skies.'),
+  en('thanksgiving', 'Thanksgiving templates', 'Thanksgiving dinner invitations, gratitude cards and seasonal offers in harvest oranges and golds.'),
+  en('anniversary', 'Anniversary templates', 'Wedding and work anniversary wishes, celebration invites and milestone posts with elegant details.'),
+  en('mothers-day', "Mother's & Father's Day templates", 'Cards and posts to thank mums and dads, with space for a photo and a few heartfelt words.'),
+  en('graduation', 'Graduation templates', 'Graduation announcements, party invitations and congratulation posts with caps, diplomas and school colours.'),
+  en('baby-shower', 'Baby shower templates', 'Baby shower invitations, gender reveal posts and welcome-baby cards in soft pastels.'),
+  en('black-friday', 'Black Friday & Cyber Monday templates', 'High-contrast sale posts, banners and stories for the biggest shopping weekend, with countdowns and bold discounts.'),
+  en('back-to-school', 'Back to school templates', 'Back-to-school sales, welcome notices, supply lists and class schedules in bright, cheerful colours.'),
+  en('easter', 'Easter templates', 'Easter greetings, egg-hunt invitations and spring offers with pastel eggs, flowers and bunnies.'),
+  en('womens-day', "Women's Day templates", "International Women's Day posts celebrating the women who inspire us, with bold type and purple accents."),
+  en('lunar-new-year', 'Lunar New Year templates', 'Lunar New Year greetings and offers with lanterns, blossoms and red-and-gold patterns.'),
+  en('diwali', 'Diwali templates', 'Diwali greetings and festive offers with glowing diyas, rangoli patterns and warm gold light.'),
+  en('holi', 'Holi templates', 'Holi greetings and party posts bursting with colour powder, splashes and playful type.'),
+  // Video & animation
+  en('video', 'Video templates', 'Animated 16:9 and 9:16 videos — intros, promos, slideshows and countdowns. Edit the text, then download an MP4, WebM or GIF.'),
+  en('reel', 'Reel & TikTok video templates', 'Vertical 9:16 videos for Reels, TikTok and Shorts: product drops, tips, recipes and event teasers that move.'),
+  en('animated-post', 'Animated post templates', 'Social posts with text and shapes that slide, pop and fade in — export as MP4 or GIF and post them like a video.'),
+  en('animated-invitation', 'Video invitation templates', 'Moving invitations for weddings, birthdays and parties that you can send as a short video or GIF in any chat app.'),
+  en('logo-animation', 'Animated logo templates', 'Short logo reveals and intros for videos, reels and presentations. Put your own name and colours in the motion.'),
+  en('gif-sticker', 'GIF & sticker templates', 'Looping stickers, badges, arrows and reaction faces of our own, to download as GIFs for chats, stories and sites.'),
+  en('stream', 'Twitch & streaming templates', 'Stream banners, panels and overlays, plus starting-soon and be-right-back screens for live streamers.'),
+  en('virtual-background', 'Video call background templates', 'Backgrounds for Zoom, Meet and Teams calls — tidy offices, calm colours and branded walls that keep the focus on you.'),
+);
+
+const byId =new Map(CATEGORY_COPY.map((c) => [c.id, c]));
 
 export function categoryCopy(id: string, lang: 'en' | 'bn', name: { en: string; bn: string }): CategoryCopy {
   const c = byId.get(id);
-  if (c) return c[lang];
+  if (c) return c[lang] ?? c.en;
   return lang === 'bn'
     ? { h: `${name.bn} টেমপ্লেট`, intro: `${name.bn}-এর জন্য মৌলিক, এডিটযোগ্য টেমপ্লেট। যেকোনোটায় ক্লিক করলে এডিটরে খুলবে।` }
     : { h: `${name.en} templates`, intro: `Original, editable ${name.en.toLowerCase()} templates. Click any design to open it in the editor.` };
 }
 
+/** Words that keep their capital letter inside a sentence ("Free Facebook post templates", not "free facebook …"). */
+const PROPER = new Set(['Facebook', 'Instagram', 'Pinterest', 'Twitch', 'Zoom', 'Eid', 'Ramadan', 'Christmas', 'Halloween', 'Thanksgiving', 'Easter', 'Diwali', 'Holi', 'Lunar', 'New', 'Year', 'Valentine’s', "Valentine's", 'Day', 'Black', 'Friday', 'Cyber', 'Monday', "Women's", "Mother's", "Father's", 'Pohela', 'Boishakh', 'Victory', 'Ekushey', 'February', 'Durga', 'Puja', 'Independence', 'Bangla', 'English', 'X']);
+/** Mid-sentence form of a label: lower-cases plain capitalised words, keeps brands, festivals and words like "YouTube"/"ID". */
+export function midSentence(s: string): string {
+  return s.replace(/[A-Za-z’'][A-Za-z’'-]*/g, (w) => (PROPER.has(w) || !/^[A-Z][a-z’'-]*$/.test(w) ? w : w.toLowerCase()));
+}
+
 /** Maker page for a category, if one exists (links "size guide & tips"). */
-export const makerForCategory = (id: string) => MAKERS.find((m) => m.cat === id);
+export const makerForCategory = (id: string) => liveMakers().find((m) => m.cat === id);

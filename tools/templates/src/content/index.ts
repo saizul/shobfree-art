@@ -27,6 +27,17 @@ import { W4K_PACKS } from './w4k.ts'; // W4-K
 import { W4J_PACKS } from './w4j.ts'; // W4-J
 import { W4L_PACKS } from './w4l.ts'; // W4-L
 import { W4M_PACKS } from './w4m.ts'; // W4-M
+import { W5A_PACKS } from './w5a.ts'; // W5-A
+import { W5H_PACKS } from './w5h.ts'; // W5-H
+import { W5C_PACKS } from './w5c.ts'; // W5-C
+import { W5F_PACKS } from './w5f.ts'; // W5-F
+import { W5J_PACKS } from './w5j.ts'; // W5-J
+import { W5G_PACKS } from './w5g.ts'; // W5-G
+import { W5I_PACKS } from './w5i.ts'; // W5-I
+import { W5L_PACKS } from './w5l.ts'; // W5-L
+import { W5M_PACKS } from './w5m.ts'; // W5-M
+import { W5R_PACKS } from './w5r.ts'; // W5-R
+import { W5S_PACKS } from './w5s.ts'; // W5-S
 
 export const PACKS: Entry[][] = [
   FACEBOOK, INSTAGRAM, ANNOUNCEMENT, SALE,
@@ -56,4 +67,24 @@ export const PACKS: Entry[][] = [
   ...W4J_PACKS, // W4-J
   ...W4L_PACKS, // W4-L
   ...W4M_PACKS, // W4-M
+  ...W5A_PACKS, // W5-A
+  ...W5H_PACKS, // W5-H
+  ...W5C_PACKS, // W5-C
+  ...W5F_PACKS, // W5-F
+  ...W5J_PACKS, // W5-J
+  ...W5G_PACKS, // W5-G
+  ...W5I_PACKS, // W5-I
+  ...W5L_PACKS, // W5-L
+  ...W5M_PACKS, // W5-M
+  ...W5R_PACKS, // W5-R
+  ...W5S_PACKS, // W5-S
 ];
+import { W5B_PACKS } from './w5b.ts'; PACKS.push(...W5B_PACKS); // W5-B
+import { W5D_PACKS } from './w5d.ts'; PACKS.push(...W5D_PACKS); // W5-D
+import { W5E_PACKS } from './w5e.ts'; PACKS.push(...W5E_PACKS); // W5-E
+import { W5K_PACKS } from './w5k.ts'; PACKS.push(...W5K_PACKS); // W5-K
+import { W5N_PACKS } from './w5n.ts'; PACKS.push(...W5N_PACKS); // W5-N
+import { W5O_PACKS } from './w5o.ts'; PACKS.push(...W5O_PACKS); // W5-O
+import { W5P_PACKS } from './w5p.ts'; PACKS.push(...W5P_PACKS); // W5-P
+import { W5Q_PACKS } from './w5q.ts'; PACKS.push(...W5Q_PACKS); // W5-Q
+import { W5T_PACKS } from './w5t.ts'; PACKS.push(...W5T_PACKS); // W5-T

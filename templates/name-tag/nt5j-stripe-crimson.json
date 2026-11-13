@@ -1,0 +1,283 @@
+{
+ "id": "nt5j-stripe-crimson",
+ "title": {
+  "en": "Team Member Name Badge"
+ },
+ "category": "name-tag",
+ "size": {
+  "w": 1200,
+  "h": 900,
+  "presetId": "name-tag"
+ },
+ "tags": [
+  "name tag",
+  "name badge",
+  "badge",
+  "hello my name is",
+  "name sticker",
+  "id badge",
+  "topic:fitness",
+  "topic:business",
+  "team badge",
+  "coach",
+  "red",
+  "sports event",
+  "4x3 badge",
+  "badge insert",
+  "printable",
+  "condensed",
+  "template",
+  "editable",
+  "maroon",
+  "bold",
+  "condensed type",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "bebas-neue"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "nt5j-stripe-crimson",
+  "name": "Team Member Name Badge",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 900,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "name-tag"
+  },
+  "pages": [
+   {
+    "id": "nt5j-stripe-crimson-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#7f1d1d"
+    },
+    "objects": [
+     {
+      "id": "nt5j-stripe-crimson-0",
+      "type": "shape",
+      "name": "Corner",
+      "shape": "path",
+      "x": 750,
+      "y": 0,
+      "w": 450,
+      "h": 450,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M0 0L450 0L450 450Z"
+     },
+     {
+      "id": "nt5j-stripe-crimson-1",
+      "type": "shape",
+      "name": "Corner stripes",
+      "shape": "path",
+      "x": 750,
+      "y": 0,
+      "w": 450,
+      "h": 450,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "c2": "#00000000",
+       "id": "diagonal",
+       "c1": "#3b0a0a40",
+       "scale": 3
+      },
+      "d": "M0 0L450 0L450 450Z"
+     },
+     {
+      "id": "nt5j-stripe-crimson-2",
+      "type": "shape",
+      "name": "Bottom stripe",
+      "shape": "rect",
+      "x": 0,
+      "y": 873,
+      "w": 1200,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "nt5j-stripe-crimson-4",
+      "type": "shape",
+      "name": "Role label pill",
+      "shape": "rect",
+      "x": 54,
+      "y": 54,
+      "w": 176.72,
+      "h": 80.37,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "radius": 40.185
+     },
+     {
+      "id": "nt5j-stripe-crimson-3",
+      "type": "text",
+      "name": "Role label",
+      "x": 81.36,
+      "y": 69.39,
+      "w": 122,
+      "h": 49.59,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Team"
+       }
+      ],
+      "font": "inter",
+      "size": 34.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5j-stripe-crimson-5",
+      "type": "text",
+      "name": "Name",
+      "x": 54,
+      "y": 343.33,
+      "w": 979.5,
+      "h": 182.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Jade Wells"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 168.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5j-stripe-crimson-6",
+      "type": "text",
+      "name": "Pronouns and role",
+      "x": 54,
+      "y": 534.63,
+      "w": 979.5,
+      "h": 57.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "she/her  ·  Head coach"
+       }
+      ],
+      "font": "inter",
+      "size": 39.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5j-stripe-crimson-7",
+      "type": "text",
+      "name": "Event",
+      "x": 54,
+      "y": 783,
+      "w": 1092,
+      "h": 46.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverton Otters Swim Club"
+       }
+      ],
+      "font": "inter",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "nt5j-stripe-crimson",
+   "locale": "en",
+   "tags": [
+    "name tag",
+    "name badge",
+    "badge",
+    "hello my name is",
+    "name sticker",
+    "id badge",
+    "topic:fitness",
+    "topic:business",
+    "team badge",
+    "coach",
+    "red",
+    "sports event",
+    "4x3 badge",
+    "badge insert",
+    "printable",
+    "condensed",
+    "template",
+    "editable",
+    "maroon",
+    "bold",
+    "condensed type",
+    "english"
+   ]
+  }
+ }
+}

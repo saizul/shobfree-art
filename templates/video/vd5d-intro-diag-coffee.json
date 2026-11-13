@@ -1,0 +1,400 @@
+{
+ "id": "vd5d-intro-diag-coffee",
+ "title": {
+  "en": "Coffee Channel Diagonal Intro"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "video",
+  "youtube video",
+  "video template",
+  "landscape video",
+  "hd video",
+  "1080p",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "topic:food",
+  "youtube intro",
+  "channel intro",
+  "video intro",
+  "opener",
+  "intro animation",
+  "coffee channel",
+  "barista",
+  "brewing",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "cream",
+  "orange",
+  "warm",
+  "elegant serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vd5d-intro-diag-coffee",
+  "name": "Coffee Channel Diagonal Intro",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vd5d-intro-diag-coffee-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f7f3ec"
+    },
+    "objects": [
+     {
+      "id": "vd5d-intro-diag-coffee-0",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "coffee-07",
+      "x": 806.4,
+      "y": 0,
+      "w": 1113.6,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 336,
+       "y": 0,
+       "w": 928,
+       "h": 900
+      },
+      "mask": {
+       "d": "M0.18 0L1 0L1 1L0 1Z"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "M0.18 0L1 0L1 1L0 1Z"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 900,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-coffee-1",
+      "type": "shape",
+      "name": "Colour panel",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1190.4,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "d": "M0 0L1190.4 0L960 1080L0 1080Z",
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-coffee-2",
+      "type": "shape",
+      "name": "Edge stripe",
+      "shape": "path",
+      "x": 960,
+      "y": 0,
+      "w": 268.8,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f2c14e"
+      },
+      "d": "M230.4 0L268.8 0L38.4 1080L0 1080Z",
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 800,
+        "delayMs": 250
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-coffee-3",
+      "type": "shape",
+      "name": "Triangles",
+      "shape": "path",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 172.8,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff59"
+      },
+      "d": "M138.9 108.9L130.2 135.5L111.5 114.6ZM142.8 73.9L144.3 101.9L119.2 89.2ZM128.6 73L128 45L152.6 58.5ZM45 158.8L17 158.8L31 134.5ZM112.6 138.1L84.5 139.6L97.3 114.6ZM37 102.2L63.8 110.5L43.3 129.5Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-coffee-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 295.22,
+      "w": 768,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brew better"
+       }
+      ],
+      "font": "lato",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-coffee-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 360.09,
+      "w": 768,
+      "h": 279.94,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Daily Grind"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 129.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 950
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-coffee-6",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 661.63,
+      "w": 768,
+      "h": 58.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Home brewing guides from a former barista"
+       }
+      ],
+      "font": "lato",
+      "size": 38.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-coffee-8",
+      "type": "shape",
+      "name": "Schedule bar",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 942.3,
+      "w": 486.2,
+      "h": 62.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "radius": 31.05,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1600
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-coffee-7",
+      "type": "text",
+      "name": "Schedule note",
+      "x": 97.20000000000002,
+      "y": 953.0999999999999,
+      "w": 443,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tuesdays and Saturdays"
+       }
+      ],
+      "font": "lato",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f7f3ec"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1600
+       }
+      }
+     }
+    ],
+    "durationMs": 6000
+   }
+  ],
+  "assets": {
+   "coffee-07": {
+    "id": "coffee-07",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 900,
+    "url": "/templates/assets/coffee-07.webp",
+    "name": "coffee-07"
+   }
+  },
+  "meta": {
+   "templateId": "vd5d-intro-diag-coffee",
+   "locale": "en",
+   "tags": [
+    "video",
+    "youtube video",
+    "video template",
+    "landscape video",
+    "hd video",
+    "1080p",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "topic:food",
+    "youtube intro",
+    "channel intro",
+    "video intro",
+    "opener",
+    "intro animation",
+    "coffee channel",
+    "barista",
+    "brewing",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "cream",
+    "orange",
+    "warm",
+    "elegant serif",
+    "english"
+   ]
+  }
+ }
+}

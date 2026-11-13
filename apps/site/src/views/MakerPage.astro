@@ -4,22 +4,26 @@ import Faq from '../components/Faq.astro';
 import TemplateStrip from '../components/TemplateStrip.astro';
 import MakerCards from '../components/MakerCards.astro';
 import HeroArt from '../components/HeroArt.astro';
-import { MAKERS, type Maker } from '../data/makers';
+import type { Maker } from '../data/makers';
+import { liveMakers, makerListing } from '../lib/makers';
+import { midSentence } from '../data/categories';
 import { editorHref, localePath, type Lang } from '../lib/i18n';
 import { sizeInfo } from '../lib/sizes';
 import { faqPage, webApplication } from '../lib/seo';
 
 interface Props { lang: Lang; maker: Maker }
 const { lang, maker } = Astro.props;
-const c = maker[lang];
+const c = maker[lang] ?? maker.en;
 const sizes = maker.presets.map((id) => sizeInfo(id, lang));
 const primary = editorHref(lang, { size: maker.presets[0]!, cat: maker.cat });
-const idx = MAKERS.indexOf(maker);
-const related = [1, 2, 3].map((k) => MAKERS[(idx + k) % MAKERS.length]!);
+const makers = liveMakers();
+const idx = makers.indexOf(maker);
+const related = [1, 2, 3].map((k) => makers[(idx + k) % makers.length]!);
+const stripKey = makerListing(maker)?.cat ?? maker.cat;
 const t = {
   en: {
     badges: ['Free', 'No sign-up', 'No watermark', 'Bangla ready'],
-    cta: `Make your ${c.label} now`, sizesH: 'Sizes you can start with', size: 'Size', pixels: 'Pixels', print: 'Print size',
+    cta: `Make your ${midSentence(c.label)} now`, sizesH: 'Sizes you can start with', size: 'Size', pixels: 'Pixels', print: 'Print size',
     ratio: 'Ratio', start: 'Start', templatesH: 'Templates', stepsH: 'How to make it', tipsH: 'Tips that make a difference',
     band: 'Ready? The editor opens at the right size.', relatedH: 'Other things you can make', screen: 'Screen',
   },
@@ -84,7 +88,7 @@ const path = localePath(lang, `/${maker.slug}/`);
   <section class="section" aria-labelledby="tpl-h">
     <div class="wrap">
       <h2 id="tpl-h">{t.templatesH}</h2>
-      <TemplateStrip lang={lang} cat={maker.cat} presetId={maker.presets[0]!} />
+      <TemplateStrip lang={lang} cat={stripKey} presetId={maker.presets[0]!} />
     </div>
   </section>
 

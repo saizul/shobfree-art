@@ -1,0 +1,764 @@
+{
+ "id": "ap5c-notif-app",
+ "title": {
+  "en": "App Update Notifications Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "square 1:1",
+  "topic:technology",
+  "technology",
+  "tech",
+  "software",
+  "digital",
+  "app update",
+  "mobile app",
+  "notification",
+  "new features",
+  "lavender",
+  "purple",
+  "gentle",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f3f0ff",
+  "#2e1065",
+  "#6d28d9",
+  "#f0abfc",
+  "#5b21b6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-notif-app",
+  "name": "App Update Notifications Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ap5c-notif-app-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 200,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f3f0ff"
+      },
+      {
+       "o": 1,
+       "c": "#d3c1f8"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ap5c-notif-app-0",
+      "type": "shape",
+      "name": "Glow",
+      "shape": "ellipse",
+      "x": 594,
+      "y": -162,
+      "w": 756,
+      "h": 756,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0abfc40"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 0
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 4000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-app-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 928.8,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Planwise 3.0"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-app-a",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 129.6,
+      "w": 928.8,
+      "h": 146.27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Your week, sorted before Monday"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 71.7,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-app-b",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 301.79,
+      "w": 928.8,
+      "h": 45.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The new update plans around you."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 30.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 750
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-app-i",
+      "type": "group",
+      "name": "Notification 1",
+      "x": 75.6,
+      "y": 408.24,
+      "w": 928.8,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-notif-app-c",
+        "type": "shape",
+        "name": "Card 1",
+        "shape": "rect",
+        "x": 75.6,
+        "y": 408.24,
+        "w": 928.8,
+        "h": 140.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#ffffff"
+        },
+        "radius": 32.400000000000006,
+        "shadow": {
+         "c": "#00000029",
+         "x": 0,
+         "y": 10.8,
+         "blur": 43.2
+        }
+       },
+       {
+        "id": "ap5c-notif-app-d",
+        "type": "shape",
+        "name": "Card icon 1 disc",
+        "shape": "ellipse",
+        "x": 102.6,
+        "y": 435.24,
+        "w": 86.4,
+        "h": 86.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#6d28d9"
+        }
+       },
+       {
+        "id": "ap5c-notif-app-e",
+        "type": "icon",
+        "name": "Card icon 1",
+        "icon": "lucide:calendar-check",
+        "x": 121.61,
+        "y": 454.25,
+        "w": 48.38,
+        "h": 48.38,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#ffffff"
+        }
+       },
+       {
+        "id": "ap5c-notif-app-f",
+        "type": "text",
+        "name": "Card title 1",
+        "x": 226.8,
+        "y": 434.16,
+        "w": 658.8,
+        "h": 46.95,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Smart schedule ready"
+         }
+        ],
+        "font": "plus-jakarta-sans",
+        "size": 31.3,
+        "weight": 700,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#2e1065"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-app-g",
+        "type": "text",
+        "name": "Card text 1",
+        "x": 226.8,
+        "y": 481.68,
+        "w": 745.2,
+        "h": 38.85,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Your week is planned"
+         }
+        ],
+        "font": "plus-jakarta-sans",
+        "size": 25.9,
+        "weight": 400,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#5b21b6"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-app-h",
+        "type": "text",
+        "name": "Card time 1",
+        "x": 896.4,
+        "y": 436.32,
+        "w": 86.4,
+        "h": 37.2,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "now"
+         }
+        ],
+        "font": "plus-jakarta-sans",
+        "size": 24.8,
+        "weight": 400,
+        "align": "right",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#5b21b6"
+        },
+        "autoH": true
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 650,
+        "delayMs": 1000,
+        "easing": "back-out"
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-app-p",
+      "type": "group",
+      "name": "Notification 2",
+      "x": 91.8,
+      "y": 576.72,
+      "w": 896.4,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-notif-app-j",
+        "type": "shape",
+        "name": "Card 2",
+        "shape": "rect",
+        "x": 91.8,
+        "y": 576.72,
+        "w": 896.4,
+        "h": 140.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#ffffff"
+        },
+        "radius": 32.400000000000006,
+        "shadow": {
+         "c": "#00000029",
+         "x": 0,
+         "y": 10.8,
+         "blur": 43.2
+        }
+       },
+       {
+        "id": "ap5c-notif-app-k",
+        "type": "shape",
+        "name": "Card icon 2 disc",
+        "shape": "ellipse",
+        "x": 118.8,
+        "y": 603.72,
+        "w": 86.4,
+        "h": 86.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#f0abfc"
+        }
+       },
+       {
+        "id": "ap5c-notif-app-l",
+        "type": "icon",
+        "name": "Card icon 2",
+        "icon": "lucide:shield-check",
+        "x": 137.81,
+        "y": 622.73,
+        "w": 48.38,
+        "h": 48.38,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#2e1065"
+        }
+       },
+       {
+        "id": "ap5c-notif-app-m",
+        "type": "text",
+        "name": "Card title 2",
+        "x": 243,
+        "y": 602.64,
+        "w": 626.4,
+        "h": 46.95,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Focus time protected"
+         }
+        ],
+        "font": "plus-jakarta-sans",
+        "size": 31.3,
+        "weight": 700,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#2e1065"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-app-n",
+        "type": "text",
+        "name": "Card text 2",
+        "x": 243,
+        "y": 650.16,
+        "w": 712.8,
+        "h": 38.85,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "No meetings 9 to 11"
+         }
+        ],
+        "font": "plus-jakarta-sans",
+        "size": 25.9,
+        "weight": 400,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#5b21b6"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-app-o",
+        "type": "text",
+        "name": "Card time 2",
+        "x": 880.2,
+        "y": 604.8,
+        "w": 86.4,
+        "h": 37.2,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "2m"
+         }
+        ],
+        "font": "plus-jakarta-sans",
+        "size": 24.8,
+        "weight": 400,
+        "align": "right",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#5b21b6"
+        },
+        "autoH": true
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 650,
+        "delayMs": 1380,
+        "easing": "back-out"
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-app-w",
+      "type": "group",
+      "name": "Notification 3",
+      "x": 108,
+      "y": 745.2,
+      "w": 864,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-notif-app-q",
+        "type": "shape",
+        "name": "Card 3",
+        "shape": "rect",
+        "x": 108,
+        "y": 745.2,
+        "w": 864,
+        "h": 140.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#ffffff"
+        },
+        "radius": 32.400000000000006,
+        "shadow": {
+         "c": "#00000029",
+         "x": 0,
+         "y": 10.8,
+         "blur": 43.2
+        }
+       },
+       {
+        "id": "ap5c-notif-app-r",
+        "type": "shape",
+        "name": "Card icon 3 disc",
+        "shape": "ellipse",
+        "x": 135,
+        "y": 772.2,
+        "w": 86.4,
+        "h": 86.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#6d28d9"
+        }
+       },
+       {
+        "id": "ap5c-notif-app-s",
+        "type": "icon",
+        "name": "Card icon 3",
+        "icon": "lucide:flame",
+        "x": 154.01,
+        "y": 791.21,
+        "w": 48.38,
+        "h": 48.38,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#ffffff"
+        }
+       },
+       {
+        "id": "ap5c-notif-app-t",
+        "type": "text",
+        "name": "Card title 3",
+        "x": 259.2,
+        "y": 771.12,
+        "w": 594,
+        "h": 46.95,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Habit streak: 12 days"
+         }
+        ],
+        "font": "plus-jakarta-sans",
+        "size": 31.3,
+        "weight": 700,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#2e1065"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-app-u",
+        "type": "text",
+        "name": "Card text 3",
+        "x": 259.2,
+        "y": 818.64,
+        "w": 680.4,
+        "h": 38.85,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Keep it going"
+         }
+        ],
+        "font": "plus-jakarta-sans",
+        "size": 25.9,
+        "weight": 400,
+        "align": "left",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#5b21b6"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-notif-app-v",
+        "type": "text",
+        "name": "Card time 3",
+        "x": 864,
+        "y": 773.28,
+        "w": 86.4,
+        "h": 37.2,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "9m"
+         }
+        ],
+        "font": "plus-jakarta-sans",
+        "size": 24.8,
+        "weight": 400,
+        "align": "right",
+        "lineH": 1.5,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#5b21b6"
+        },
+        "autoH": true
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 650,
+        "delayMs": 1760,
+        "easing": "back-out"
+       }
+      }
+     },
+     {
+      "id": "ap5c-notif-app-x",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 972,
+      "w": 928.8,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "planwise.example"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2600
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5c-notif-app",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "square 1:1",
+    "topic:technology",
+    "technology",
+    "tech",
+    "software",
+    "digital",
+    "app update",
+    "mobile app",
+    "notification",
+    "new features",
+    "lavender",
+    "purple",
+    "gentle",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

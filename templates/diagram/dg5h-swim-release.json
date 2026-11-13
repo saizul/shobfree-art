@@ -1,0 +1,795 @@
+{
+ "id": "dg5h-swim-release",
+ "title": {
+  "en": "Software Release Swimlane"
+ },
+ "category": "diagram",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "presentation"
+ },
+ "tags": [
+  "swimlane",
+  "swimlane diagram",
+  "cross-functional flowchart",
+  "flowchart",
+  "flow chart",
+  "process map",
+  "workflow",
+  "process diagram",
+  "topic:technology",
+  "release process",
+  "devops",
+  "software team",
+  "deployment",
+  "16:9",
+  "widescreen",
+  "slide",
+  "template",
+  "editable",
+  "navy",
+  "dark blue",
+  "techy",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "dg5h-swim-release",
+  "name": "Software Release Swimlane",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "presentation"
+  },
+  "pages": [
+   {
+    "id": "dg5h-swim-release-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "dg5h-swim-release-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 1344,
+      "h": 32.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Release flow"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 25.9,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "dg5h-swim-release-1",
+      "type": "text",
+      "name": "Title",
+      "x": 64.8,
+      "y": 105.82,
+      "w": 1344,
+      "h": 48.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shipping a new version"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 47.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "dg5h-swim-release-2",
+      "type": "shape",
+      "name": "Lane 1",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 181.27,
+      "w": 1790.4,
+      "h": 254.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#262e3f"
+      },
+      "radius": 10.8,
+      "stroke": {
+       "c": "#424958",
+       "w": 2
+      }
+     },
+     {
+      "id": "dg5h-swim-release-3",
+      "type": "shape",
+      "name": "Lane 1 header",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 181.27,
+      "w": 203.04,
+      "h": 254.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 10.8
+     },
+     {
+      "id": "dg5h-swim-release-4",
+      "type": "text",
+      "name": "Lane 1 name",
+      "x": 77.76,
+      "y": 293.85,
+      "w": 177.12,
+      "h": 29.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Developer"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 29.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "dg5h-swim-release-5",
+      "type": "shape",
+      "name": "Lane 2",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 442.69,
+      "w": 1790.4,
+      "h": 254.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "radius": 10.8,
+      "stroke": {
+       "c": "#424958",
+       "w": 2
+      }
+     },
+     {
+      "id": "dg5h-swim-release-6",
+      "type": "shape",
+      "name": "Lane 2 header",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 442.69,
+      "w": 203.04,
+      "h": 254.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      },
+      "radius": 10.8
+     },
+     {
+      "id": "dg5h-swim-release-7",
+      "type": "text",
+      "name": "Lane 2 name",
+      "x": 77.76,
+      "y": 555.27,
+      "w": 177.12,
+      "h": 29.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "QA"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 29.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "dg5h-swim-release-8",
+      "type": "shape",
+      "name": "Lane 3",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 704.1,
+      "w": 1790.4,
+      "h": 254.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#262e3f"
+      },
+      "radius": 10.8,
+      "stroke": {
+       "c": "#424958",
+       "w": 2
+      }
+     },
+     {
+      "id": "dg5h-swim-release-9",
+      "type": "shape",
+      "name": "Lane 3 header",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 704.1,
+      "w": 203.04,
+      "h": 254.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9698d7"
+      },
+      "radius": 10.8
+     },
+     {
+      "id": "dg5h-swim-release-a",
+      "type": "text",
+      "name": "Lane 3 name",
+      "x": 77.76,
+      "y": 816.68,
+      "w": 177.12,
+      "h": 29.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ops"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 29.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "dg5h-swim-release-b",
+      "type": "shape",
+      "name": "Flow connector",
+      "shape": "path",
+      "x": 522.21,
+      "y": 308.74,
+      "w": 37.66,
+      "h": 261.42,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M0 261.42L18.83 261.42L18.83 0L37.66 0M23.84 -8.29L37.66 0L23.84 8.29",
+      "stroke": {
+       "c": "#b2b6bd",
+       "w": 4.32,
+       "cap": "round",
+       "join": "round"
+      },
+      "flipY": true,
+      "app": {
+       "kind": "connector",
+       "style": "elbow",
+       "start": "none",
+       "end": "arrow"
+      }
+     },
+     {
+      "id": "dg5h-swim-release-c",
+      "type": "shape",
+      "name": "Flow connector",
+      "shape": "path",
+      "x": 784.61,
+      "y": 308.74,
+      "w": 37.66,
+      "h": 261.42,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M0 261.42L18.83 261.42L18.83 0L37.66 0M23.84 -8.29L37.66 0L23.84 8.29",
+      "stroke": {
+       "c": "#b2b6bd",
+       "w": 4.32,
+       "cap": "round",
+       "join": "round"
+      },
+      "app": {
+       "kind": "connector",
+       "style": "elbow",
+       "start": "none",
+       "end": "arrow"
+      }
+     },
+     {
+      "id": "dg5h-swim-release-d",
+      "type": "shape",
+      "name": "Flow connector",
+      "shape": "path",
+      "x": 1047.01,
+      "y": 308.74,
+      "w": 37.66,
+      "h": 261.42,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M0 261.42L18.83 261.42L18.83 0L37.66 0M23.84 -8.29L37.66 0L23.84 8.29",
+      "stroke": {
+       "c": "#b2b6bd",
+       "w": 4.32,
+       "cap": "round",
+       "join": "round"
+      },
+      "flipY": true,
+      "app": {
+       "kind": "connector",
+       "style": "elbow",
+       "start": "none",
+       "end": "arrow"
+      }
+     },
+     {
+      "id": "dg5h-swim-release-e",
+      "type": "shape",
+      "name": "Flow connector",
+      "shape": "path",
+      "x": 1309.41,
+      "y": 570.16,
+      "w": 37.66,
+      "h": 261.42,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M0 261.42L18.83 261.42L18.83 0L37.66 0M23.84 -8.29L37.66 0L23.84 8.29",
+      "stroke": {
+       "c": "#b2b6bd",
+       "w": 4.32,
+       "cap": "round",
+       "join": "round"
+      },
+      "flipY": true,
+      "app": {
+       "kind": "connector",
+       "style": "elbow",
+       "start": "none",
+       "end": "arrow"
+      }
+     },
+     {
+      "id": "dg5h-swim-release-f",
+      "type": "shape",
+      "name": "Flow arrow",
+      "shape": "line",
+      "x": 1576.13,
+      "y": 820.2,
+      "w": 31.18,
+      "h": 22.74,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b2b6bd"
+      },
+      "stroke": {
+       "c": "#b2b6bd",
+       "w": 4.32,
+       "cap": "round"
+      },
+      "heads": {
+       "start": "none",
+       "end": "arrow"
+      }
+     },
+     {
+      "id": "dg5h-swim-release-g",
+      "type": "shape",
+      "name": "Step 1",
+      "shape": "rect",
+      "x": 301.79,
+      "y": 238.54,
+      "w": 220.42,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 12.96,
+      "shadow": {
+       "c": "#0f172a24",
+       "x": 0,
+       "y": 5.4,
+       "blur": 17.28
+      }
+     },
+     {
+      "id": "dg5h-swim-release-h",
+      "type": "text",
+      "name": "Step 1 label",
+      "x": 315.83,
+      "y": 277.93,
+      "w": 192.34,
+      "h": 61.61,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Opens pull request"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "dg5h-swim-release-i",
+      "type": "shape",
+      "name": "Step 2",
+      "shape": "rect",
+      "x": 564.19,
+      "y": 499.96,
+      "w": 220.42,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      },
+      "radius": 12.96,
+      "shadow": {
+       "c": "#0f172a24",
+       "x": 0,
+       "y": 5.4,
+       "blur": 17.28
+      }
+     },
+     {
+      "id": "dg5h-swim-release-j",
+      "type": "text",
+      "name": "Step 2 label",
+      "x": 578.23,
+      "y": 539.35,
+      "w": 192.34,
+      "h": 61.61,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Runs test plan"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "dg5h-swim-release-k",
+      "type": "shape",
+      "name": "Step 3",
+      "shape": "rect",
+      "x": 826.59,
+      "y": 238.54,
+      "w": 220.42,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 12.96,
+      "shadow": {
+       "c": "#0f172a24",
+       "x": 0,
+       "y": 5.4,
+       "blur": 17.28
+      }
+     },
+     {
+      "id": "dg5h-swim-release-l",
+      "type": "text",
+      "name": "Step 3 label",
+      "x": 840.63,
+      "y": 293.34,
+      "w": 192.34,
+      "h": 30.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fixes bugs"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "dg5h-swim-release-m",
+      "type": "shape",
+      "name": "Step 4",
+      "shape": "rect",
+      "x": 1088.99,
+      "y": 499.96,
+      "w": 220.42,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b6"
+      },
+      "radius": 12.96,
+      "shadow": {
+       "c": "#0f172a24",
+       "x": 0,
+       "y": 5.4,
+       "blur": 17.28
+      }
+     },
+     {
+      "id": "dg5h-swim-release-n",
+      "type": "text",
+      "name": "Step 4 label",
+      "x": 1103.03,
+      "y": 554.76,
+      "w": 192.34,
+      "h": 30.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Signs off"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "dg5h-swim-release-o",
+      "type": "shape",
+      "name": "Step 5",
+      "shape": "rect",
+      "x": 1351.39,
+      "y": 761.37,
+      "w": 220.42,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9698d7"
+      },
+      "radius": 12.96,
+      "shadow": {
+       "c": "#0f172a24",
+       "x": 0,
+       "y": 5.4,
+       "blur": 17.28
+      }
+     },
+     {
+      "id": "dg5h-swim-release-p",
+      "type": "text",
+      "name": "Step 5 label",
+      "x": 1365.43,
+      "y": 816.17,
+      "w": 192.34,
+      "h": 30.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Deploys"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "dg5h-swim-release-q",
+      "type": "shape",
+      "name": "Step 6",
+      "shape": "rect",
+      "x": 1613.79,
+      "y": 761.37,
+      "w": 220.42,
+      "h": 140.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 12.96,
+      "shadow": {
+       "c": "#0f172a24",
+       "x": 0,
+       "y": 5.4,
+       "blur": 17.28
+      }
+     },
+     {
+      "id": "dg5h-swim-release-r",
+      "type": "text",
+      "name": "Step 6 label",
+      "x": 1627.83,
+      "y": 816.17,
+      "w": 192.34,
+      "h": 30.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Monitors"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "dg5h-swim-release",
+   "locale": "en",
+   "tags": [
+    "swimlane",
+    "swimlane diagram",
+    "cross-functional flowchart",
+    "flowchart",
+    "flow chart",
+    "process map",
+    "workflow",
+    "process diagram",
+    "topic:technology",
+    "release process",
+    "devops",
+    "software team",
+    "deployment",
+    "16:9",
+    "widescreen",
+    "slide",
+    "template",
+    "editable",
+    "navy",
+    "dark blue",
+    "techy",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

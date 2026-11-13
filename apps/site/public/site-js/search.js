@@ -17,12 +17,12 @@
   let last = '';
 
   function card(t) {
-    const [id, title, cat, w, h, pages] = t;
+    const [id, title, cat, w, h, pages, , , anim] = t;
     const ar = w / h;
     const iw = ar >= 1 ? 400 : Math.round(400 * ar);
     const ih = ar >= 1 ? Math.round(400 / ar) : 400;
     const shape = ar >= 1.7 ? 'wide' : ar <= 0.62 ? 'tall' : 'std';
-    return `<a class="tcard tcard--${shape}" href="/templates/t/${esc(id)}/" data-tpl="${esc(id)}" data-result="${esc(id)}"><span class="tcard__mat"><img src="/templates/thumbs/${esc(id)}.webp" alt="" width="${iw}" height="${ih}" loading="lazy" decoding="async">${pages > 1 ? `<span class="tcard__pg" aria-hidden="true">${pages}</span>` : ''}<span class="tcard__go" aria-hidden="true">Preview</span></span><span class="tcard__t">${esc(title)}</span><span class="tcard__s">${esc(data.c[cat] || cat)}${pages > 1 ? ` · ${pages} pages` : ''}</span></a>`;
+    return `<a class="tcard tcard--${shape}" href="/templates/t/${esc(id)}/" data-tpl="${esc(id)}" data-result="${esc(id)}"${anim ? ` data-clip="/templates/clips/${esc(id)}.webp"` : ''}><span class="tcard__mat"><img src="/templates/thumbs/${esc(id)}.webp" alt="" width="${iw}" height="${ih}" loading="lazy" decoding="async">${pages > 1 ? `<span class="tcard__pg" aria-hidden="true">${pages}</span>` : ''}<span class="tcard__go" aria-hidden="true">Preview</span>${anim ? '<span class="tcard__anim"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Animated</span>' : ''}</span><span class="tcard__t">${esc(title)}</span><span class="tcard__s">${esc(data.c[cat] || cat)}${pages > 1 ? ` · ${pages} pages` : ''}</span></a>`;
   }
   const url = (q, p) => `/templates/search/?q=${encodeURIComponent(q)}${p > 1 ? `&p=${p}` : ''}`;
   function pager(q, p, pages) {
@@ -41,9 +41,9 @@
     const p = Math.min(pages, Math.max(1, Number(u.searchParams.get('p')) || 1));
     const n = r.items.length;
     let line;
-    if (!q) line = `Popular templates — type a word above to search all ${data.t.length.toLocaleString('en-US')}.`;
-    else if (r.kind === 'match') line = `${n.toLocaleString('en-US')} template${n === 1 ? '' : 's'} for “${esc(q)}”`;
-    else if (r.kind === 'partial') line = `No design matches every word of “${esc(q)}” — here are the closest ${n.toLocaleString('en-US')}.`;
+    if (!q) line = "Popular templates — type a word above to search them all.";
+    else if (r.kind === "match") line = `Templates for “${esc(q)}”`;
+    else if (r.kind === "partial") line = `No design matches every word of “${esc(q)}” — here are the closest ones.`;
     else if (r.kind === 'near') line = `No exact match for “${esc(q)}” — showing ${esc(r.note)} templates instead.`;
     else line = `No exact match for “${esc(q)}” — here are designs you might like.`;
     head.innerHTML = q ? `Results for “${esc(q)}”` : 'Search templates';
@@ -53,7 +53,19 @@
   }
 
   input.value = new URL(location.href).searchParams.get('q') || '';
-  fetch('/site-data/templates.json').then((r) => r.json()).then((d) => { data = globalThis.SFSearch.unpack(d); render(false); });
+  // Two shards (WP20): the first rows with titles/formats/themes (results at once), then the rest + tag words (results refine).
+  const tagsP = fetch('/site-data/templates-more.json').then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  fetch('/site-data/templates.json').then((r) => r.json()).then((d) => {
+    data = globalThis.SFSearch.unpack(d);
+    render(false);
+    tagsP.then((tags) => {
+      const merged = globalThis.SFSearch.withTags(data, tags);
+      if (merged === data) return;
+      data = merged;
+      root.dataset.tags = '1';
+      render(false);
+    });
+  });
   let timer = 0;
   input.addEventListener('input', () => {
     clearTimeout(timer);

@@ -1,0 +1,281 @@
+{
+ "id": "nt5j-stripe-forest",
+ "title": {
+  "en": "Trail Guide Name Badge"
+ },
+ "category": "name-tag",
+ "size": {
+  "w": 1200,
+  "h": 900,
+  "presetId": "name-tag"
+ },
+ "tags": [
+  "name tag",
+  "name badge",
+  "badge",
+  "hello my name is",
+  "name sticker",
+  "id badge",
+  "topic:nature",
+  "topic:travel",
+  "guide",
+  "outdoor event",
+  "green",
+  "park ranger",
+  "4x3 badge",
+  "badge insert",
+  "printable",
+  "template",
+  "editable",
+  "gold",
+  "natural",
+  "condensed sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "source-sans-3",
+  "oswald"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "nt5j-stripe-forest",
+  "name": "Trail Guide Name Badge",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 900,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "name-tag"
+  },
+  "pages": [
+   {
+    "id": "nt5j-stripe-forest-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b3b2e"
+    },
+    "objects": [
+     {
+      "id": "nt5j-stripe-forest-0",
+      "type": "shape",
+      "name": "Corner",
+      "shape": "path",
+      "x": 750,
+      "y": 0,
+      "w": 450,
+      "h": 450,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "d": "M0 0L450 0L450 450Z"
+     },
+     {
+      "id": "nt5j-stripe-forest-1",
+      "type": "shape",
+      "name": "Corner stripes",
+      "shape": "path",
+      "x": 750,
+      "y": 0,
+      "w": 450,
+      "h": 450,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "c2": "#00000000",
+       "id": "diagonal",
+       "c1": "#0b3b2e40",
+       "scale": 3
+      },
+      "d": "M0 0L450 0L450 450Z"
+     },
+     {
+      "id": "nt5j-stripe-forest-2",
+      "type": "shape",
+      "name": "Bottom stripe",
+      "shape": "rect",
+      "x": 0,
+      "y": 873,
+      "w": 1200,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      }
+     },
+     {
+      "id": "nt5j-stripe-forest-4",
+      "type": "shape",
+      "name": "Role label pill",
+      "shape": "rect",
+      "x": 54,
+      "y": 54,
+      "w": 175.72,
+      "h": 82.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "radius": 41.04
+     },
+     {
+      "id": "nt5j-stripe-forest-3",
+      "type": "text",
+      "name": "Role label",
+      "x": 81.36,
+      "y": 69.39,
+      "w": 121,
+      "h": 51.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Guide"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 34.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5j-stripe-forest-5",
+      "type": "text",
+      "name": "Name",
+      "x": 54,
+      "y": 361.44,
+      "w": 979.5,
+      "h": 145.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ian Moss"
+       }
+      ],
+      "font": "oswald",
+      "size": 135,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5j-stripe-forest-6",
+      "type": "text",
+      "name": "Pronouns and role",
+      "x": 54,
+      "y": 516.24,
+      "w": 979.5,
+      "h": 59.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "he/him  ·  Trail guide"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 39.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5j-stripe-forest-7",
+      "type": "text",
+      "name": "Event",
+      "x": 54,
+      "y": 783,
+      "w": 1092,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pine Valley Nature Days"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "nt5j-stripe-forest",
+   "locale": "en",
+   "tags": [
+    "name tag",
+    "name badge",
+    "badge",
+    "hello my name is",
+    "name sticker",
+    "id badge",
+    "topic:nature",
+    "topic:travel",
+    "guide",
+    "outdoor event",
+    "green",
+    "park ranger",
+    "4x3 badge",
+    "badge insert",
+    "printable",
+    "template",
+    "editable",
+    "gold",
+    "natural",
+    "condensed sans",
+    "english"
+   ]
+  }
+ }
+}

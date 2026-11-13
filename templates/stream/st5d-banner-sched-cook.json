@@ -1,0 +1,468 @@
+{
+ "id": "st5d-banner-sched-cook",
+ "title": {
+  "en": "Cooking Stream Schedule Banner"
+ },
+ "category": "stream",
+ "size": {
+  "w": 1200,
+  "h": 480,
+  "presetId": "twitch-banner"
+ },
+ "tags": [
+  "stream",
+  "streaming",
+  "live stream",
+  "twitch",
+  "streamer",
+  "stream graphics",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:food",
+  "twitch banner",
+  "stream banner",
+  "channel header",
+  "streamer banner",
+  "cooking stream",
+  "cook along",
+  "profile banner",
+  "channel banner",
+  "header",
+  "coral",
+  "peach",
+  "friendly",
+  "slab serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "work-sans",
+  "alfa-slab-one"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st5d-banner-sched-cook",
+  "name": "Cooking Stream Schedule Banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 480,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "twitch-banner"
+  },
+  "pages": [
+   {
+    "id": "st5d-banner-sched-cook-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 120,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fff1ec"
+      },
+      {
+       "o": 1,
+       "c": "#ffe2d6"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "st5d-banner-sched-cook-0",
+      "type": "shape",
+      "name": "Diagonal panel",
+      "shape": "path",
+      "x": 624,
+      "y": 0,
+      "w": 576,
+      "h": 480,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "d": "M96 0L576 0L576 480L0 480Z",
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cook-1",
+      "type": "shape",
+      "name": "Triangles",
+      "shape": "path",
+      "x": 19.2,
+      "y": 19.2,
+      "w": 144,
+      "h": 96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a299"
+      },
+      "d": "M49.4 90.6L46.2 74.2L61.9 79.6ZM134.1 72.6L121.8 61.4L137.7 56.3ZM20.4 19.4L33.1 8.7L36 25ZM95.7 78.2L79.2 76L89.4 62.9ZM118.2 78.2L102 74.6L113.2 62.4ZM118.6 74.2L105.1 83.9L103.5 67.4Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 300
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cook-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 38.4,
+      "y": 162.78,
+      "w": 552,
+      "h": 31.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cook along"
+       }
+      ],
+      "font": "work-sans",
+      "size": 21.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#b43b19"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cook-3",
+      "type": "text",
+      "name": "Handle",
+      "x": 38.4,
+      "y": 199.23,
+      "w": 552,
+      "h": 75.81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "pan_and_chat"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 72.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 350
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cook-4",
+      "type": "text",
+      "name": "Tagline",
+      "x": 38.4,
+      "y": 282.72,
+      "w": 552,
+      "h": 34.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dinner live, recipes in the chat"
+       }
+      ],
+      "font": "work-sans",
+      "size": 23,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cook-5",
+      "type": "shape",
+      "name": "Day 1 tile",
+      "shape": "rect",
+      "x": 897.6,
+      "y": 168,
+      "w": 124.8,
+      "h": 144,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 9.6,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cook-6",
+      "type": "text",
+      "name": "Day 1",
+      "x": 897.6,
+      "y": 187.2,
+      "w": 124.8,
+      "h": 40.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "TUE"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 38.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cook-7",
+      "type": "text",
+      "name": "Day 1 time",
+      "x": 902.4,
+      "y": 266.85,
+      "w": 115.2,
+      "h": 25.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6 PM"
+       }
+      ],
+      "font": "work-sans",
+      "size": 17.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cook-8",
+      "type": "shape",
+      "name": "Day 2 tile",
+      "shape": "rect",
+      "x": 1036.8,
+      "y": 168,
+      "w": 124.8,
+      "h": 144,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 9.6,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cook-9",
+      "type": "text",
+      "name": "Day 2",
+      "x": 1036.8,
+      "y": 187.2,
+      "w": 124.8,
+      "h": 40.32,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "SUN"
+       }
+      ],
+      "font": "alfa-slab-one",
+      "size": 38.4,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-cook-a",
+      "type": "text",
+      "name": "Day 2 time",
+      "x": 1041.6,
+      "y": 266.85,
+      "w": 115.2,
+      "h": 25.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5 PM"
+       }
+      ],
+      "font": "work-sans",
+      "size": 17.3,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 960
+       }
+      }
+     }
+    ],
+    "durationMs": 6000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "st5d-banner-sched-cook",
+   "locale": "en",
+   "tags": [
+    "stream",
+    "streaming",
+    "live stream",
+    "twitch",
+    "streamer",
+    "stream graphics",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:food",
+    "twitch banner",
+    "stream banner",
+    "channel header",
+    "streamer banner",
+    "cooking stream",
+    "cook along",
+    "profile banner",
+    "channel banner",
+    "header",
+    "coral",
+    "peach",
+    "friendly",
+    "slab serif",
+    "english"
+   ]
+  }
+ }
+}

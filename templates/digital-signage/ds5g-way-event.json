@@ -1,0 +1,1006 @@
+{
+ "id": "ds5g-way-event",
+ "title": {
+  "en": "Animated Event Venue Directions Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "tv-portrait"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "portrait 9:16",
+  "vertical screen",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:business",
+  "topic:music",
+  "wayfinding",
+  "directions",
+  "event venue",
+  "festival",
+  "portrait screen",
+  "purple",
+  "gold",
+  "premium",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-way-event",
+  "name": "Animated Event Venue Directions Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-portrait"
+  },
+  "pages": [
+   {
+    "id": "ds5g-way-event-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1e1b4b"
+    },
+    "objects": [
+     {
+      "id": "ds5g-way-event-0",
+      "type": "shape",
+      "name": "Header",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 307.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      }
+     },
+     {
+      "id": "ds5g-way-event-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 127.38,
+      "w": 950.4,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Build Summit 2027"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 32.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-2",
+      "type": "text",
+      "name": "Title",
+      "x": 64.8,
+      "y": 183,
+      "w": 950.4,
+      "h": 81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "This way to…"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 81,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 261
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-3",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 586.8,
+      "w": 950.4,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff2e"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 816
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-4",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 403.8,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 25.920000000000005,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 372
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-5",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 429.72,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 270,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 483
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-6",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:mic",
+      "x": 911.52,
+      "y": 416.76,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 705
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-7",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 432.96,
+      "w": 626.4,
+      "h": 55.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Main stage"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 54,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 594
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-8",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 834,
+      "w": 950.4,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff2e"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1370
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-9",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 651,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 25.920000000000005,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 927
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-a",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 676.92,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1038
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-b",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:hammer",
+      "x": 911.52,
+      "y": 663.96,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1259
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-c",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 680.16,
+      "w": 626.4,
+      "h": 55.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Workshops"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 54,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1148
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-d",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1081.2,
+      "w": 950.4,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff2e"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1925
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-e",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 898.2,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 25.920000000000005,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1481
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-f",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 924.12,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 180,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1592
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-g",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:store",
+      "x": 911.52,
+      "y": 911.16,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1814
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-h",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 927.36,
+      "w": 626.4,
+      "h": 55.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Expo hall"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 54,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1703
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-i",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1328.4,
+      "w": 950.4,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff2e"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2480
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-j",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1145.4,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 25.920000000000005,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2036
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-k",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 1171.32,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2147
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-l",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:truck",
+      "x": 911.52,
+      "y": 1158.36,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2369
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-m",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 1174.56,
+      "w": 626.4,
+      "h": 55.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Food trucks"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 54,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2258
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-n",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1575.6,
+      "w": 950.4,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff2e"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3034
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-o",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1392.6,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 25.920000000000005,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2591
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-p",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 1418.52,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 90,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2702
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-q",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:shirt",
+      "x": 911.52,
+      "y": 1405.56,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2923
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-r",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 1421.76,
+      "w": 626.4,
+      "h": 55.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cloakroom"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 54,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2813
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-s",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1822.8,
+      "w": 950.4,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff2e"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3589
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-t",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1639.8,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 25.920000000000005,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3145
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-u",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 1665.72,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 180,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3256
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-v",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:moon",
+      "x": 911.52,
+      "y": 1652.76,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 3478
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-w",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 1668.96,
+      "w": 626.4,
+      "h": 55.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Quiet room"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 54,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3367
+       }
+      }
+     },
+     {
+      "id": "ds5g-way-event-x",
+      "type": "text",
+      "name": "Footer note",
+      "x": 64.8,
+      "y": 1849.8,
+      "w": 950.4,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wristbands needed for all halls"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3700
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-way-event",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "portrait 9:16",
+    "vertical screen",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:business",
+    "topic:music",
+    "wayfinding",
+    "directions",
+    "event venue",
+    "festival",
+    "portrait screen",
+    "purple",
+    "gold",
+    "premium",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,553 @@
+{
+ "id": "ap5c-tag-handmade",
+ "title": {
+  "en": "Handmade Knitwear Tag Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "square 1:1",
+  "topic:fashion",
+  "topic:business",
+  "fashion",
+  "clothing",
+  "style",
+  "outfit",
+  "apparel",
+  "handmade",
+  "knitwear",
+  "small business",
+  "hang tag",
+  "green",
+  "gold",
+  "natural",
+  "script",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond",
+  "great-vibes"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-tag-handmade",
+  "name": "Handmade Knitwear Tag Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "ap5c-tag-handmade-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0b3b2e"
+      },
+      {
+       "o": 1,
+       "c": "#0f4d3c"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ap5c-tag-handmade-0",
+      "type": "shape",
+      "name": "String curve",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M0 216Q540 54 1080 270",
+      "stroke": {
+       "c": "#f6f3e740",
+       "w": 3.24,
+       "dash": [
+        12.96,
+        9.72
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-tag-handmade-7",
+      "type": "group",
+      "name": "Tag",
+      "x": 261.36,
+      "y": 32.4,
+      "w": 557.28,
+      "h": 745.2,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-tag-handmade-1",
+        "type": "shape",
+        "name": "Tag string",
+        "shape": "path",
+        "x": 537.84,
+        "y": 32.4,
+        "w": 4.32,
+        "h": 183.02,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M2.16 0V183.02112",
+        "stroke": {
+         "c": "#a4b3a6",
+         "w": 4.32,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-tag-handmade-2",
+        "type": "shape",
+        "name": "Hang tag",
+        "shape": "path",
+        "x": 261.36,
+        "y": 129.6,
+        "w": 557.28,
+        "h": 648,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#f6efe2"
+        },
+        "d": "M0 122.6L110.3 0L446.9 0L557.3 122.6L557.3 648L0 648ZM261.4 88.3A17.3 17.3 0 1 0 295.9 88.3A17.3 17.3 0 1 0 261.4 88.3Z",
+        "shadow": {
+         "c": "#0000002e",
+         "x": 10.8,
+         "y": 10.8,
+         "blur": 43.2
+        }
+       },
+       {
+        "id": "ap5c-tag-handmade-3",
+        "type": "shape",
+        "name": "Eyelet",
+        "shape": "ellipse",
+        "x": 511.92,
+        "y": 189.79,
+        "w": 56.16,
+        "h": 56.16,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "stroke": {
+         "c": "#b9b3aa",
+         "w": 5.4
+        }
+       },
+       {
+        "id": "ap5c-tag-handmade-4",
+        "type": "text",
+        "name": "Tag kicker",
+        "x": 315.36,
+        "y": 295.4,
+        "w": 449.28,
+        "h": 35.13,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Made by hand"
+         }
+        ],
+        "font": "cormorant-garamond",
+        "size": 28.1,
+        "weight": 700,
+        "align": "center",
+        "lineH": 1.25,
+        "letterSp": 0.22,
+        "transform": "upper",
+        "fill": {
+         "t": "solid",
+         "c": "#16130f"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-tag-handmade-5",
+        "type": "text",
+        "name": "Headline",
+        "x": 315.36,
+        "y": 352.13,
+        "w": 449.28,
+        "h": 278.21,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Wool & Wren"
+         }
+        ],
+        "font": "great-vibes",
+        "size": 124.2,
+        "weight": 400,
+        "align": "center",
+        "lineH": 1.12,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#16130f"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-tag-handmade-6",
+        "type": "text",
+        "name": "Offer",
+        "x": 315.36,
+        "y": 651.94,
+        "w": 449.28,
+        "h": 67.76,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "Small batch knitwear"
+         }
+        ],
+        "font": "cormorant-garamond",
+        "size": 48.4,
+        "weight": 700,
+        "align": "center",
+        "lineH": 1.4,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#16130f"
+        },
+        "autoH": true
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 900,
+        "delayMs": 200,
+        "easing": "back-out"
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 3200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-tag-handmade-8",
+      "type": "shape",
+      "name": "Size disc 1",
+      "shape": "ellipse",
+      "x": 388.8,
+      "y": 831.6,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "stroke": {
+       "c": "#f6f3e733",
+       "w": 2.7
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ap5c-tag-handmade-9",
+      "type": "text",
+      "name": "Size 1",
+      "x": 388.8,
+      "y": 854.93,
+      "w": 86.4,
+      "h": 47.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "S"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 33.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ap5c-tag-handmade-a",
+      "type": "shape",
+      "name": "Size disc 2",
+      "shape": "ellipse",
+      "x": 496.8,
+      "y": 831.6,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11503f"
+      },
+      "stroke": {
+       "c": "#f6f3e733",
+       "w": 2.7
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 1650
+       }
+      }
+     },
+     {
+      "id": "ap5c-tag-handmade-b",
+      "type": "text",
+      "name": "Size 2",
+      "x": 496.8,
+      "y": 854.93,
+      "w": 86.4,
+      "h": 47.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "M"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 33.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 1650
+       }
+      }
+     },
+     {
+      "id": "ap5c-tag-handmade-c",
+      "type": "shape",
+      "name": "Size disc 3",
+      "shape": "ellipse",
+      "x": 604.8,
+      "y": 831.6,
+      "w": 86.4,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "stroke": {
+       "c": "#f6f3e733",
+       "w": 2.7
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 1800
+       }
+      }
+     },
+     {
+      "id": "ap5c-tag-handmade-d",
+      "type": "text",
+      "name": "Size 3",
+      "x": 604.8,
+      "y": 854.93,
+      "w": 86.4,
+      "h": 47.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "L"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 33.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 1800
+       }
+      }
+     },
+     {
+      "id": "ap5c-tag-handmade-e",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 972,
+      "w": 928.8,
+      "h": 32.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@woolandwren"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c6dccd"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2600
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5c-tag-handmade",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "square 1:1",
+    "topic:fashion",
+    "topic:business",
+    "fashion",
+    "clothing",
+    "style",
+    "outfit",
+    "apparel",
+    "handmade",
+    "knitwear",
+    "small business",
+    "hang tag",
+    "green",
+    "gold",
+    "natural",
+    "script",
+    "english"
+   ]
+  }
+ }
+}

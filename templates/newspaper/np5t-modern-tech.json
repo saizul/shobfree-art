@@ -1,0 +1,1241 @@
+{
+ "id": "np5t-modern-tech",
+ "title": {
+  "en": "Technology News Front Page"
+ },
+ "category": "newspaper",
+ "size": {
+  "w": 3300,
+  "h": 5100,
+  "presetId": "newspaper"
+ },
+ "tags": [
+  "newspaper",
+  "front page",
+  "news",
+  "newsletter",
+  "headline",
+  "topic:news",
+  "topic:technology",
+  "tech news",
+  "technology newspaper",
+  "innovation",
+  "science",
+  "tabloid",
+  "11 x 17",
+  "print",
+  "template",
+  "editable",
+  "black and white",
+  "monochrome",
+  "minimal",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-grotesk",
+  "ibm-plex-mono",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "np5t-modern-tech",
+  "name": "Technology News Front Page",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3300,
+   "h": 5100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "newspaper"
+  },
+  "pages": [
+   {
+    "id": "np5t-modern-tech-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "np5t-modern-tech-0",
+      "type": "text",
+      "name": "Masthead",
+      "x": 132,
+      "y": 132,
+      "w": 2310,
+      "h": 285.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Circuit Daily"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 285.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-1",
+      "type": "text",
+      "name": "Date",
+      "x": 2310,
+      "y": 238.9,
+      "w": 858,
+      "h": 49.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Monday, 4 October 2027"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 39.6,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-2",
+      "type": "text",
+      "name": "Edition",
+      "x": 2310,
+      "y": 298.3,
+      "w": 858,
+      "h": 54.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weekend edition"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-3",
+      "type": "text",
+      "name": "Price",
+      "x": 2310,
+      "y": 362.65,
+      "w": 858,
+      "h": 54.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$3.00"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 36.3,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-4",
+      "type": "shape",
+      "name": "Masthead rule",
+      "shape": "rect",
+      "x": 132,
+      "y": 450.1,
+      "w": 3036,
+      "h": 16.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "np5t-modern-tech-5",
+      "type": "text",
+      "name": "Section",
+      "x": 132,
+      "y": 502.9,
+      "w": 433.71,
+      "h": 45.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tech"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.3,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-6",
+      "type": "text",
+      "name": "Section",
+      "x": 565.71,
+      "y": 502.9,
+      "w": 433.71,
+      "h": 45.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Science"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.3,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-7",
+      "type": "text",
+      "name": "Section",
+      "x": 999.43,
+      "y": 502.9,
+      "w": 433.71,
+      "h": 45.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gadgets"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.3,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-8",
+      "type": "text",
+      "name": "Section",
+      "x": 1433.14,
+      "y": 502.9,
+      "w": 433.71,
+      "h": 45.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Energy"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.3,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-9",
+      "type": "text",
+      "name": "Section",
+      "x": 1866.86,
+      "y": 502.9,
+      "w": 433.71,
+      "h": 45.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Space"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.3,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-a",
+      "type": "text",
+      "name": "Section",
+      "x": 2300.57,
+      "y": 502.9,
+      "w": 433.71,
+      "h": 45.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Apps"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.3,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-b",
+      "type": "text",
+      "name": "Section",
+      "x": 2734.29,
+      "y": 502.9,
+      "w": 433.71,
+      "h": 45.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Opinion"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.3,
+      "weight": 500,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-c",
+      "type": "image",
+      "name": "Lead photo",
+      "asset": "tech-01",
+      "x": 132,
+      "y": 615.1,
+      "w": 3036,
+      "h": 1683,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 91,
+       "w": 1600,
+       "h": 887
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "np5t-modern-tech-d",
+      "type": "text",
+      "name": "Photo caption",
+      "x": 132,
+      "y": 2314.6,
+      "w": 3036,
+      "h": 47.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Panels on twelve homes feed a shared battery at the end of Linden Row."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 31.4,
+      "weight": 400,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-n",
+      "type": "text",
+      "name": "Kicker",
+      "x": 132,
+      "y": 2383.9,
+      "w": 2065.8,
+      "h": 44.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Technology"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 35.6,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-o",
+      "type": "text",
+      "name": "Headline",
+      "x": 132,
+      "y": 2444.85,
+      "w": 2065.8,
+      "h": 536.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Solar roof tiles power a whole street for the first time"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 175.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-p",
+      "type": "text",
+      "name": "Standfirst",
+      "x": 132,
+      "y": 3003.49,
+      "w": 2065.8,
+      "h": 73.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A pilot in Northgate shows what neighbourhood energy could look like."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 49.3,
+      "weight": 400,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-q",
+      "type": "text",
+      "name": "Byline",
+      "x": 132,
+      "y": 3110.44,
+      "w": 2065.8,
+      "h": 45.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "By the science desk"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.3,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-10",
+      "type": "text",
+      "name": "Column text 1",
+      "x": 132,
+      "y": 3202.02,
+      "w": 653.4,
+      "h": 988.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "For one week in September, every home on Linden Row in Northgate ran entirely on power from its own rooftops. Twelve households joined the pilot, which links solar roof tiles to a shared battery the size of a garden shed. Engineers from the local energy co-op said the street produced more power than it used on six of the seven days. Local residents said the change had been a long time coming. \"We have waited years for this,\" said one shop owner on the high street, who asked for her stall to be named instead of herself. Council officers will publish a full timetable next week, and a public meeting is planned at the community hall for anyone who wants to ask questions. Volunteers are already signing up to help on the opening weekend, when the first"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-11",
+      "type": "text",
+      "name": "Column text 2",
+      "x": 838.2,
+      "y": 3202.02,
+      "w": 653.4,
+      "h": 624.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "guided walks, a family picnic and a small concert by the town band will take place. Organisers say they expect several thousand visitors over the two days, with extra buses running from the station every fifteen minutes. Parking will be limited, so people are encouraged to walk, cycle or use public transport where they can. More details, including maps and accessibility information, will be printed in next week's edition and posted on the town noticeboards."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 34.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-12",
+      "type": "shape",
+      "name": "Column rule",
+      "shape": "rect",
+      "x": 2236.4,
+      "y": 2383.9,
+      "w": 2,
+      "h": 1822.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "np5t-modern-tech-13",
+      "type": "shape",
+      "name": "Sidebar header",
+      "shape": "rect",
+      "x": 2277,
+      "y": 2383.9,
+      "w": 891,
+      "h": 112.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "np5t-modern-tech-14",
+      "type": "text",
+      "name": "Sidebar title",
+      "x": 2310,
+      "y": 2413.19,
+      "w": 825,
+      "h": 53.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "In brief"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 42.9,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-15",
+      "type": "text",
+      "name": "Story headline",
+      "x": 2277,
+      "y": 2535.7,
+      "w": 891,
+      "h": 134.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Robot lawn mowers banned at night"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 66,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-16",
+      "type": "text",
+      "name": "Story text 1",
+      "x": 2277,
+      "y": 2696.74,
+      "w": 891,
+      "h": 49.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Neighbours complained about the hum after 10 pm."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 33,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-17",
+      "type": "shape",
+      "name": "Brief rule",
+      "shape": "rect",
+      "x": 2277,
+      "y": 2929.18,
+      "w": 891,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "np5t-modern-tech-18",
+      "type": "text",
+      "name": "Story headline",
+      "x": 2277,
+      "y": 2953.28,
+      "w": 891,
+      "h": 134.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "City app adds bike parking map"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 66,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-19",
+      "type": "text",
+      "name": "Story text 1",
+      "x": 2277,
+      "y": 3114.32,
+      "w": 891,
+      "h": 49.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riders can now find a free rack in seconds."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 33,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-1a",
+      "type": "shape",
+      "name": "Brief rule",
+      "shape": "rect",
+      "x": 2277,
+      "y": 3346.75,
+      "w": 891,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "np5t-modern-tech-1b",
+      "type": "text",
+      "name": "Story headline",
+      "x": 2277,
+      "y": 3370.85,
+      "w": 891,
+      "h": 134.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "School coding club wins award"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 66,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-1c",
+      "type": "text",
+      "name": "Story text 1",
+      "x": 2277,
+      "y": 3531.89,
+      "w": 891,
+      "h": 49.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Students built a weather station from spare parts."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 33,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-1d",
+      "type": "shape",
+      "name": "Brief rule",
+      "shape": "rect",
+      "x": 2277,
+      "y": 3764.33,
+      "w": 891,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfcfcf"
+      }
+     },
+     {
+      "id": "np5t-modern-tech-1e",
+      "type": "text",
+      "name": "Story headline",
+      "x": 2277,
+      "y": 3788.43,
+      "w": 891,
+      "h": 134.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fibre broadband reaches the hills"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 66,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-1f",
+      "type": "text",
+      "name": "Story text 1",
+      "x": 2277,
+      "y": 3949.47,
+      "w": 891,
+      "h": 49.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pine Ridge homes finally get fast internet."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 33,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4b5563"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-1g",
+      "type": "shape",
+      "name": "Teaser rule",
+      "shape": "rect",
+      "x": 132,
+      "y": 4255.5,
+      "w": 3036,
+      "h": 6.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "np5t-modern-tech-1h",
+      "type": "image",
+      "name": "Teaser photo",
+      "asset": "city-09",
+      "x": 132,
+      "y": 4305,
+      "w": 387.2,
+      "h": 663,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 489,
+       "y": 0,
+       "w": 622,
+       "h": 1065
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "np5t-modern-tech-1i",
+      "type": "text",
+      "name": "Teaser label",
+      "x": 558.8,
+      "y": 4533.16,
+      "w": 541.2,
+      "h": 45.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gadgets"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.3,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-1j",
+      "type": "text",
+      "name": "Teaser headline",
+      "x": 558.8,
+      "y": 4591.74,
+      "w": 541.2,
+      "h": 148.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The quiet keyboard test"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 72.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-1k",
+      "type": "image",
+      "name": "Teaser photo",
+      "asset": "workspace-02",
+      "x": 1166,
+      "y": 4305,
+      "w": 387.2,
+      "h": 663,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 488,
+       "y": 0,
+       "w": 623,
+       "h": 1067
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "np5t-modern-tech-1l",
+      "type": "text",
+      "name": "Teaser label",
+      "x": 1592.8,
+      "y": 4533.16,
+      "w": 541.2,
+      "h": 45.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Energy"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.3,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-1m",
+      "type": "text",
+      "name": "Teaser headline",
+      "x": 1592.8,
+      "y": 4591.74,
+      "w": 541.2,
+      "h": 148.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "How shared batteries work"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 72.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-1n",
+      "type": "image",
+      "name": "Teaser photo",
+      "asset": "tech-06",
+      "x": 2200,
+      "y": 4305,
+      "w": 387.2,
+      "h": 663,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 488,
+       "y": 0,
+       "w": 624,
+       "h": 1068
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "np5t-modern-tech-1o",
+      "type": "text",
+      "name": "Teaser label",
+      "x": 2626.8,
+      "y": 4496.13,
+      "w": 541.2,
+      "h": 45.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Space"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.3,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-modern-tech-1p",
+      "type": "text",
+      "name": "Teaser headline",
+      "x": 2626.8,
+      "y": 4554.71,
+      "w": 541.2,
+      "h": 222.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A meteor shower to watch"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 72.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "tech-01": {
+    "id": "tech-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1068,
+    "url": "/templates/assets/tech-01.webp",
+    "name": "tech-01"
+   },
+   "city-09": {
+    "id": "city-09",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1065,
+    "url": "/templates/assets/city-09.webp",
+    "name": "city-09"
+   },
+   "workspace-02": {
+    "id": "workspace-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/workspace-02.webp",
+    "name": "workspace-02"
+   },
+   "tech-06": {
+    "id": "tech-06",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1068,
+    "url": "/templates/assets/tech-06.webp",
+    "name": "tech-06"
+   }
+  },
+  "meta": {
+   "templateId": "np5t-modern-tech",
+   "locale": "en",
+   "tags": [
+    "newspaper",
+    "front page",
+    "news",
+    "newsletter",
+    "headline",
+    "topic:news",
+    "topic:technology",
+    "tech news",
+    "technology newspaper",
+    "innovation",
+    "science",
+    "tabloid",
+    "11 x 17",
+    "print",
+    "template",
+    "editable",
+    "black and white",
+    "monochrome",
+    "minimal",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

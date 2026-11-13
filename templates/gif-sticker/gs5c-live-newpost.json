@@ -1,0 +1,286 @@
+{
+ "id": "gs5c-live-newpost",
+ "title": {
+  "en": "New Post Alert Sticker"
+ },
+ "category": "gif-sticker",
+ "size": {
+  "w": 500,
+  "h": 500,
+  "presetId": "sticker"
+ },
+ "tags": [
+  "gif sticker",
+  "sticker",
+  "animated sticker",
+  "gif",
+  "transparent",
+  "transparent background",
+  "png sticker",
+  "reaction",
+  "loop",
+  "looping",
+  "animated",
+  "animation",
+  "motion",
+  "whatsapp sticker",
+  "story sticker",
+  "emoji",
+  "square sticker 500",
+  "topic:social",
+  "topic:marketing",
+  "new post",
+  "alert",
+  "notification",
+  "blinking dot",
+  "purple",
+  "gold",
+  "premium",
+  "rounded playful",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton",
+  "fredoka"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "gs5c-live-newpost",
+  "name": "New Post Alert Sticker",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 500,
+   "h": 500,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "sticker"
+  },
+  "pages": [
+   {
+    "id": "gs5c-live-newpost-p1",
+    "bg": {
+     "t": "none"
+    },
+    "objects": [
+     {
+      "id": "gs5c-live-newpost-1",
+      "type": "shape",
+      "name": "Pill",
+      "shape": "rect",
+      "x": 9.5,
+      "y": 159.2,
+      "w": 481,
+      "h": 121.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#7c3aed"
+      },
+      "radius": 60.8,
+      "stroke": {
+       "c": "#ffffff",
+       "w": 9,
+       "join": "round"
+      },
+      "shadow": {
+       "c": "#00000038",
+       "x": 0,
+       "y": 4,
+       "blur": 11
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "gs5c-live-newpost-0",
+      "type": "text",
+      "name": "Label",
+      "x": 115,
+      "y": 179,
+      "w": 341,
+      "h": 81.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "NEW POST"
+       }
+      ],
+      "font": "anton",
+      "size": 81.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "gs5c-live-newpost-2",
+      "type": "shape",
+      "name": "Blinking dot",
+      "shape": "ellipse",
+      "x": 44.5,
+      "y": 195,
+      "w": 50,
+      "h": 50,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde047"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 400
+       },
+       "emphasis": {
+        "type": "neon",
+        "ms": 1200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "gs5c-live-newpost-3",
+      "type": "shape",
+      "name": "Dot ring",
+      "shape": "path",
+      "x": 29.5,
+      "y": 180,
+      "w": 80,
+      "h": 80,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff99"
+      },
+      "d": "M0 40A40 40 0 1 1 80 40A40 40 0 1 1 0 40ZM6 40A34 34 0 1 0 74 40A34 34 0 1 0 6 40Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 500
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "gs5c-live-newpost-4",
+      "type": "text",
+      "name": "Caption",
+      "x": 40,
+      "y": 300.8,
+      "w": 420,
+      "h": 40,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "go check it out"
+       }
+      ],
+      "font": "fredoka",
+      "size": 40,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "stroke": {
+       "c": "#ffffff",
+       "w": 6,
+       "join": "round"
+      },
+      "shadow": {
+       "c": "#00000033",
+       "x": 0,
+       "y": 3,
+       "blur": 8
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     }
+    ],
+    "durationMs": 3000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "gs5c-live-newpost",
+   "locale": "en",
+   "tags": [
+    "gif sticker",
+    "sticker",
+    "animated sticker",
+    "gif",
+    "transparent",
+    "transparent background",
+    "png sticker",
+    "reaction",
+    "loop",
+    "looping",
+    "animated",
+    "animation",
+    "motion",
+    "whatsapp sticker",
+    "story sticker",
+    "emoji",
+    "square sticker 500",
+    "topic:social",
+    "topic:marketing",
+    "new post",
+    "alert",
+    "notification",
+    "blinking dot",
+    "purple",
+    "gold",
+    "premium",
+    "rounded playful",
+    "english"
+   ]
+  }
+ }
+}

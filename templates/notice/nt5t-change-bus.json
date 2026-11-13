@@ -1,0 +1,844 @@
+{
+ "id": "nt5t-change-bus",
+ "title": {
+  "en": "Bus Timetable Change Notice"
+ },
+ "category": "notice",
+ "size": {
+  "w": 2480,
+  "h": 3508,
+  "presetId": "a4"
+ },
+ "tags": [
+  "notice",
+  "announcement",
+  "sign",
+  "bulletin",
+  "public notice",
+  "topic:news",
+  "timetable change",
+  "bus schedule",
+  "transport notice",
+  "service update",
+  "route change",
+  "commuters",
+  "a4",
+  "printable",
+  "pdf",
+  "print",
+  "template",
+  "editable",
+  "coral",
+  "peach",
+  "friendly",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "nt5t-change-bus",
+  "name": "Bus Timetable Change Notice",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2480,
+   "h": 3508,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "a4"
+  },
+  "pages": [
+   {
+    "id": "nt5t-change-bus-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fff1ec"
+    },
+    "objects": [
+     {
+      "id": "nt5t-change-bus-0",
+      "type": "shape",
+      "name": "Header panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 2480,
+      "h": 1192.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "nt5t-change-bus-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 198.4,
+      "y": 241.96,
+      "w": 2083.2,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Service update"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 54.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 198.4,
+      "y": 348.66,
+      "w": 2083.2,
+      "h": 428.54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Route 12 times are changing"
+       }
+      ],
+      "font": "poppins",
+      "size": 198.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-3",
+      "type": "text",
+      "name": "Subheading",
+      "x": 198.4,
+      "y": 811.92,
+      "w": 2083.2,
+      "h": 89.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New weekday times to match the school day."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 59.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-4",
+      "type": "shape",
+      "name": "Old card",
+      "shape": "rect",
+      "x": 198.4,
+      "y": 1043.92,
+      "w": 917.6,
+      "h": 1413.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff1ec"
+      },
+      "radius": 49.6,
+      "shadow": {
+       "c": "#0f172a24",
+       "x": 0,
+       "y": 14.879999999999999,
+       "blur": 49.6
+      },
+      "stroke": {
+       "c": "#d8c3bf",
+       "w": 2.976
+      }
+     },
+     {
+      "id": "nt5t-change-bus-5",
+      "type": "text",
+      "name": "Card label",
+      "x": 272.8,
+      "y": 1108.4,
+      "w": 768.8,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Before"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 44.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-6",
+      "type": "text",
+      "name": "Row label",
+      "x": 272.8,
+      "y": 1217.52,
+      "w": 768.8,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "First bus"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-7",
+      "type": "text",
+      "name": "Old value",
+      "x": 272.8,
+      "y": 1277.04,
+      "w": 768.8,
+      "h": 104.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6:45 am"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 69.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-8",
+      "type": "shape",
+      "name": "Strike line",
+      "shape": "rect",
+      "x": 272.8,
+      "y": 1332.81,
+      "w": 242.9,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9d7f7c"
+      }
+     },
+     {
+      "id": "nt5t-change-bus-9",
+      "type": "text",
+      "name": "Row label",
+      "x": 272.8,
+      "y": 1614.32,
+      "w": 768.8,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Every"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-a",
+      "type": "text",
+      "name": "Old value",
+      "x": 272.8,
+      "y": 1673.84,
+      "w": 768.8,
+      "h": 104.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "20 minutes"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 69.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-b",
+      "type": "shape",
+      "name": "Strike line",
+      "shape": "rect",
+      "x": 272.8,
+      "y": 1729.61,
+      "w": 347,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9d7f7c"
+      }
+     },
+     {
+      "id": "nt5t-change-bus-c",
+      "type": "text",
+      "name": "Row label",
+      "x": 272.8,
+      "y": 2011.12,
+      "w": 768.8,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Last bus"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-d",
+      "type": "text",
+      "name": "Old value",
+      "x": 272.8,
+      "y": 2070.64,
+      "w": 768.8,
+      "h": 104.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10:30 pm"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 69.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-e",
+      "type": "shape",
+      "name": "Strike line",
+      "shape": "rect",
+      "x": 272.8,
+      "y": 2126.41,
+      "w": 277.6,
+      "h": 2.98,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9d7f7c"
+      }
+     },
+     {
+      "id": "nt5t-change-bus-f",
+      "type": "shape",
+      "name": "New card",
+      "shape": "rect",
+      "x": 1364,
+      "y": 1043.92,
+      "w": 917.6,
+      "h": 1413.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 49.6,
+      "shadow": {
+       "c": "#0f172a24",
+       "x": 0,
+       "y": 14.879999999999999,
+       "blur": 49.6
+      },
+      "stroke": {
+       "c": "#c4401b",
+       "w": 8.68
+      }
+     },
+     {
+      "id": "nt5t-change-bus-g",
+      "type": "text",
+      "name": "Card label",
+      "x": 1438.4,
+      "y": 1108.4,
+      "w": 768.8,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "From now on"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 44.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-h",
+      "type": "text",
+      "name": "Row label",
+      "x": 1438.4,
+      "y": 1217.52,
+      "w": 768.8,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "First bus"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-i",
+      "type": "text",
+      "name": "New value",
+      "x": 1438.4,
+      "y": 1277.04,
+      "w": 768.8,
+      "h": 85.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6:20 am"
+       }
+      ],
+      "font": "poppins",
+      "size": 79.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-j",
+      "type": "text",
+      "name": "Row label",
+      "x": 1438.4,
+      "y": 1614.32,
+      "w": 768.8,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Every"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-k",
+      "type": "text",
+      "name": "New value",
+      "x": 1438.4,
+      "y": 1673.84,
+      "w": 768.8,
+      "h": 85.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "15 minutes"
+       }
+      ],
+      "font": "poppins",
+      "size": 79.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-l",
+      "type": "text",
+      "name": "Row label",
+      "x": 1438.4,
+      "y": 2011.12,
+      "w": 768.8,
+      "h": 55.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Last bus"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 37.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-m",
+      "type": "text",
+      "name": "New value",
+      "x": 1438.4,
+      "y": 2070.64,
+      "w": 768.8,
+      "h": 85.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11:15 pm"
+       }
+      ],
+      "font": "poppins",
+      "size": 79.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-n",
+      "type": "shape",
+      "name": "Arrow disc",
+      "shape": "ellipse",
+      "x": 1150.72,
+      "y": 1661.44,
+      "w": 178.56,
+      "h": 178.56,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a2"
+      }
+     },
+     {
+      "id": "nt5t-change-bus-o",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:arrow-right",
+      "x": 1190.4,
+      "y": 1701.12,
+      "w": 99.2,
+      "h": 99.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      }
+     },
+     {
+      "id": "nt5t-change-bus-q",
+      "type": "shape",
+      "name": "Date chip",
+      "shape": "rect",
+      "x": 591.7,
+      "y": 2576.56,
+      "w": 1296.6,
+      "h": 133.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "radius": 66.96000000000001
+     },
+     {
+      "id": "nt5t-change-bus-p",
+      "type": "text",
+      "name": "Effective date",
+      "x": 616.5,
+      "y": 2606.32,
+      "w": 1247,
+      "h": 74.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Effective Monday 6 September 2027"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 49.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-r",
+      "type": "text",
+      "name": "Paragraph 1",
+      "x": 347.2,
+      "y": 2804.72,
+      "w": 1785.6,
+      "h": 193.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "We listened to passenger feedback and added more morning services. Weekend times stay the same."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 64.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-s",
+      "type": "text",
+      "name": "Brand",
+      "x": 198.4,
+      "y": 3388.96,
+      "w": 1217.68,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Northgate Transit"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5t-change-bus-t",
+      "type": "text",
+      "name": "Website",
+      "x": 1480.56,
+      "y": 3388.96,
+      "w": 801.04,
+      "h": 48.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "northgatetransit.example"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.2,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "nt5t-change-bus",
+   "locale": "en",
+   "tags": [
+    "notice",
+    "announcement",
+    "sign",
+    "bulletin",
+    "public notice",
+    "topic:news",
+    "timetable change",
+    "bus schedule",
+    "transport notice",
+    "service update",
+    "route change",
+    "commuters",
+    "a4",
+    "printable",
+    "pdf",
+    "print",
+    "template",
+    "editable",
+    "coral",
+    "peach",
+    "friendly",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

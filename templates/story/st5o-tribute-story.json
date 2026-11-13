@@ -1,0 +1,294 @@
+{
+ "id": "st5o-tribute-story",
+ "title": {
+  "en": "In Memory Tribute Story"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "story",
+  "instagram story",
+  "facebook story",
+  "vertical",
+  "social media story",
+  "vertical 9:16",
+  "1080x1920",
+  "memorial",
+  "tribute",
+  "remembrance",
+  "in loving memory",
+  "condolence",
+  "topic:memorial",
+  "rest in peace",
+  "rip",
+  "funeral",
+  "memorial story",
+  "grey",
+  "neutral",
+  "understated",
+  "script",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "allura",
+  "eb-garamond",
+  "cormorant-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f5f5f4",
+  "#1c1917",
+  "#292524",
+  "#a8a29e",
+  "#44403c"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st5o-tribute-story",
+  "name": "In Memory Tribute Story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st5o-tribute-story-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f5f5f4"
+      },
+      {
+       "o": 1,
+       "c": "#e7e5e4"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "st5o-tribute-story-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 163.2,
+      "w": 907.2,
+      "h": 86.46,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Forever loved"
+       }
+      ],
+      "font": "allura",
+      "size": 78.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st5o-tribute-story-1",
+      "type": "shape",
+      "name": "Arch border",
+      "shape": "path",
+      "x": 190.08,
+      "y": 256.08,
+      "w": 699.84,
+      "h": 867.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#29252459"
+      },
+      "d": "M0 867.24V349.92A349.92 349.92 0 0 1 699.84 349.92V867.24Z"
+     },
+     {
+      "id": "st5o-tribute-story-2",
+      "type": "shape",
+      "name": "Portrait frame",
+      "shape": "rect",
+      "x": 205.2,
+      "y": 271.2,
+      "w": 669.6,
+      "h": 837,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "id": "diagonal",
+       "c1": "#afacab",
+       "c2": "#e4e2e1",
+       "scale": 4.78
+      },
+      "mask": {
+       "frame": "arch"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "arch"
+      }
+     },
+     {
+      "id": "st5o-tribute-story-4",
+      "type": "text",
+      "name": "Name",
+      "x": 86.4,
+      "y": 1151.4,
+      "w": 907.2,
+      "h": 91.89,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Eleanor Grace Bennett"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 79.9,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.15,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st5o-tribute-story-5",
+      "type": "text",
+      "name": "Years",
+      "x": 86.4,
+      "y": 1254.09,
+      "w": 907.2,
+      "h": 37.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1946 – 2026"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st5o-tribute-story-6",
+      "type": "text",
+      "name": "Tribute line",
+      "x": 129.6,
+      "y": 1324.24,
+      "w": 820.8,
+      "h": 99.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thank you for every kind word and every warm meal you shared with us."
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 46,
+      "weight": 500,
+      "italic": true,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st5o-tribute-story-7",
+      "type": "text",
+      "name": "Service details",
+      "x": 86.4,
+      "y": 1627.2,
+      "w": 907.2,
+      "h": 42.28,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Service Thursday, 1 PM  ·  Riverside Chapel"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 30.2,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "st5o-tribute-story",
+   "locale": "en",
+   "tags": [
+    "story",
+    "instagram story",
+    "facebook story",
+    "vertical",
+    "social media story",
+    "vertical 9:16",
+    "1080x1920",
+    "memorial",
+    "tribute",
+    "remembrance",
+    "in loving memory",
+    "condolence",
+    "topic:memorial",
+    "rest in peace",
+    "rip",
+    "funeral",
+    "memorial story",
+    "grey",
+    "neutral",
+    "understated",
+    "script",
+    "english"
+   ]
+  }
+ }
+}

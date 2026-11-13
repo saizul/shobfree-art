@@ -1,0 +1,574 @@
+{
+ "id": "ap5c-cover-autumn",
+ "title": {
+  "en": "Fashion Magazine Cover Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "square 1:1",
+  "topic:fashion",
+  "fashion",
+  "clothing",
+  "style",
+  "outfit",
+  "apparel",
+  "magazine cover",
+  "editorial",
+  "lookbook",
+  "autumn",
+  "black and white",
+  "monochrome",
+  "minimal",
+  "elegant serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "bodoni-moda",
+  "lato"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-cover-autumn",
+  "name": "Fashion Magazine Cover Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ap5c-cover-autumn-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f4f4f5"
+    },
+    "objects": [
+     {
+      "id": "ap5c-cover-autumn-0",
+      "type": "image",
+      "name": "Cover photo",
+      "asset": "fashion-03",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 267,
+       "y": 0,
+       "w": 1067,
+       "h": 1067
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-autumn-1",
+      "type": "shape",
+      "name": "Scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 367.2,
+      "w": 1080,
+      "h": 712.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.45,
+         "c": "#000000a8"
+        },
+        {
+         "o": 1,
+         "c": "#000000e0"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-autumn-2",
+      "type": "shape",
+      "name": "Top scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 367.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#000000b8"
+        },
+        {
+         "o": 0.6,
+         "c": "#00000080"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-autumn-3",
+      "type": "text",
+      "name": "Masthead",
+      "x": 64.8,
+      "y": 43.2,
+      "w": 950.4,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "MODE"
+       }
+      ],
+      "font": "bodoni-moda",
+      "size": 216,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 900,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-autumn-4",
+      "type": "text",
+      "name": "Issue line",
+      "x": 64.8,
+      "y": 275.4,
+      "w": 950.4,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Issue 07  |  Autumn 2026"
+       }
+      ],
+      "font": "lato",
+      "size": 24.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "bgBox": {
+       "c": "#141414",
+       "pad": 8.64,
+       "radius": 4.32
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-autumn-8",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 606.52,
+      "w": 760.32,
+      "h": 171.08,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The quiet luxury issue"
+       }
+      ],
+      "font": "bodoni-moda",
+      "size": 80.7,
+      "weight": 400,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.06,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-autumn-9",
+      "type": "shape",
+      "name": "Line mark 1",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 817.56,
+      "w": 32.4,
+      "h": 4.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e4e4e7"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 400,
+        "delayMs": 1900
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-autumn-a",
+      "type": "text",
+      "name": "Cover line 1",
+      "x": 113.4,
+      "y": 804.6,
+      "w": 760.32,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "30 looks for cooler days"
+       }
+      ],
+      "font": "lato",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1900
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-autumn-b",
+      "type": "shape",
+      "name": "Line mark 2",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 884.46,
+      "w": 32.4,
+      "h": 4.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e4e4e7"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 400,
+        "delayMs": 2150
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-autumn-c",
+      "type": "text",
+      "name": "Cover line 2",
+      "x": 113.4,
+      "y": 871.5,
+      "w": 760.32,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Inside a slow fashion studio"
+       }
+      ],
+      "font": "lato",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 2150
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-autumn-d",
+      "type": "shape",
+      "name": "Line mark 3",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 951.36,
+      "w": 32.4,
+      "h": 4.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e4e4e7"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 400,
+        "delayMs": 2400
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-autumn-e",
+      "type": "text",
+      "name": "Cover line 3",
+      "x": 113.4,
+      "y": 938.4,
+      "w": 760.32,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Knitwear, reconsidered"
+       }
+      ],
+      "font": "lato",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 2400
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-autumn-f",
+      "type": "shape",
+      "name": "Price disc",
+      "shape": "path",
+      "x": 842.4,
+      "y": 432,
+      "w": 172.8,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#111111"
+      },
+      "d": "M0 86.4A86.4 86.4 0 1 1 172.8 86.4A86.4 86.4 0 1 1 0 86.4Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2400
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 2000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-autumn-g",
+      "type": "text",
+      "name": "Price",
+      "x": 853.2,
+      "y": 491,
+      "w": 151.2,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Issue 07"
+       }
+      ],
+      "font": "lato",
+      "size": 36.7,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2500
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {
+   "fashion-03": {
+    "id": "fashion-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/fashion-03.webp",
+    "name": "fashion-03"
+   }
+  },
+  "meta": {
+   "templateId": "ap5c-cover-autumn",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "square 1:1",
+    "topic:fashion",
+    "fashion",
+    "clothing",
+    "style",
+    "outfit",
+    "apparel",
+    "magazine cover",
+    "editorial",
+    "lookbook",
+    "autumn",
+    "black and white",
+    "monochrome",
+    "minimal",
+    "elegant serif",
+    "english"
+   ]
+  }
+ }
+}

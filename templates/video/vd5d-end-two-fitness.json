@@ -1,0 +1,672 @@
+{
+ "id": "vd5d-end-two-fitness",
+ "title": {
+  "en": "Workout Channel End Screen"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "video",
+  "youtube video",
+  "video template",
+  "landscape video",
+  "hd video",
+  "1080p",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "topic:fitness",
+  "youtube outro",
+  "end screen",
+  "end card",
+  "outro",
+  "video ending",
+  "subscribe",
+  "watch next",
+  "workout channel",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "black",
+  "lime green",
+  "energetic",
+  "bold condensed",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "roboto",
+  "anton"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vd5d-end-two-fitness",
+  "name": "Workout Channel End Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vd5d-end-two-fitness-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#18181b"
+      },
+      {
+       "o": 1,
+       "c": "#27272a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vd5d-end-two-fitness-0",
+      "type": "shape",
+      "name": "Wave",
+      "shape": "path",
+      "x": 0,
+      "y": 777.6,
+      "w": 1920,
+      "h": 302.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3f3f46b3"
+      },
+      "d": "M0 40.6L40 45.6L80 49.3L120 51.4L160 51.8L200 50.4L240 47.3L280 42.8L320 37.1L360 30.7L400 23.9L440 17.3L480 11.3L520 6.2L560 2.5L600 0.4L640 0.1L680 1.5L720 4.5L760 9L800 14.7L840 21.1L880 27.9L920 34.5L960 40.6L1000 45.6L1040 49.3L1080 51.4L1120 51.8L1160 50.4L1200 47.3L1240 42.8L1280 37.1L1320 30.7L1360 23.9L1400 17.3L1440 11.3L1480 6.2L1520 2.5L1560 0.4L1600 0.1L1640 1.5L1680 4.5L1720 9L1760 14.7L1800 21.1L1840 27.9L1880 34.5L1920 40.6L1920 302.4L0 302.4Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-fitness-1",
+      "type": "shape",
+      "name": "Sparkles",
+      "shape": "path",
+      "x": 1725.6,
+      "y": 38.88,
+      "w": 151.2,
+      "h": 151.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#22d3ee"
+      },
+      "d": "M78.5 97.7Q84.3 110 96.5 115.8Q84.3 121.6 78.5 133.8Q72.7 121.6 60.4 115.8Q72.7 110 78.5 97.7ZM124.4 87Q129.6 97.9 140.5 103.1Q129.6 108.3 124.4 119.2Q119.2 108.3 108.3 103.1Q119.2 97.9 124.4 87ZM75.8 19Q82 32.1 95 38.2Q82 44.4 75.8 57.4Q69.7 44.4 56.6 38.2Q69.7 32.1 75.8 19ZM132.8 40.3Q136.3 47.8 143.8 51.4Q136.3 54.9 132.8 62.4Q129.2 54.9 121.7 51.4Q129.2 47.8 132.8 40.3Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 300
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-fitness-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 1344,
+      "h": 50.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Not done yet?"
+       }
+      ],
+      "font": "roboto",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-fitness-3",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 125.77,
+      "w": 1344,
+      "h": 83.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Try the next workout"
+       }
+      ],
+      "font": "anton",
+      "size": 83.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 250
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-fitness-4",
+      "type": "shape",
+      "name": "Avatar ring",
+      "shape": "path",
+      "x": 91.92,
+      "y": 269.45,
+      "w": 368.16,
+      "h": 368.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "d": "M368.2 184.1L367.3 202.1L364.6 220L360.2 237.5L354.1 254.5L346.4 270.9L337.1 286.3L326.4 300.9L314.2 314.2L300.9 326.4L286.3 337.1L270.9 346.4L254.5 354.1L237.5 360.2L220 364.6L202.1 367.3L184.1 368.2L166 367.3L148.2 364.6L130.6 360.2L113.6 354.1L97.3 346.4L81.8 337.1L67.3 326.4L53.9 314.2L41.8 300.9L31 286.3L21.7 270.9L14 254.5L7.9 237.5L3.5 220L0.9 202.1L0 184.1L0.9 166L3.5 148.2L7.9 130.6L14 113.6L21.7 97.3L31 81.8L41.8 67.3L53.9 53.9L67.3 41.8L81.8 31L97.3 21.7L113.6 14L130.6 7.9L148.2 3.5L166 0.9L184.1 0L202.1 0.9L220 3.5L237.5 7.9L254.5 14L270.9 21.7L286.3 31L300.9 41.8L314.2 53.9L326.4 67.3L337.1 81.8L346.4 97.3L354.1 113.6L360.2 130.6L364.6 148.2L367.3 166ZM360.8 166.7L358.3 149.4L354 132.5L348.2 116.1L340.7 100.4L331.7 85.4L321.4 71.4L309.7 58.5L296.7 46.8L282.7 36.4L267.8 27.5L252 20L235.6 14.1L218.7 9.9L201.5 7.3L184.1 6.5L166.7 7.3L149.4 9.9L132.5 14.1L116.1 20L100.4 27.5L85.4 36.4L71.4 46.8L58.5 58.5L46.8 71.4L36.4 85.4L27.5 100.4L20 116.1L14.1 132.5L9.9 149.4L7.3 166.7L6.5 184.1L7.3 201.5L9.9 218.7L14.1 235.6L20 252L27.5 267.8L36.4 282.7L46.8 296.7L58.5 309.7L71.4 321.4L85.4 331.7L100.4 340.7L116.1 348.2L132.5 354L149.4 358.3L166.7 360.8L184.1 361.7L201.5 360.8L218.7 358.3L235.6 354L252 348.2L267.8 340.7L282.7 331.7L296.7 321.4L309.7 309.7L321.4 296.7L331.7 282.7L340.7 267.8L348.2 252L354 235.6L358.3 218.7L360.8 201.5L361.7 184.1Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 500
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 2600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-fitness-5",
+      "type": "shape",
+      "name": "Avatar frame",
+      "shape": "rect",
+      "x": 107.04,
+      "y": 284.57,
+      "w": 337.92,
+      "h": 337.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "id": "diagonal",
+       "c1": "#808082",
+       "c2": "#4a4a4c",
+       "scale": 2.41
+      },
+      "mask": {
+       "frame": "circle"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "circle"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 550
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-fitness-8",
+      "type": "shape",
+      "name": "Follow button",
+      "shape": "rect",
+      "x": 126.34,
+      "y": 665.69,
+      "w": 299.32,
+      "h": 71.63,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "radius": 35.81400000000001,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 900
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-fitness-7",
+      "type": "text",
+      "name": "Follow text",
+      "x": 207.772,
+      "y": 681.134,
+      "w": 187,
+      "h": 40.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Subscribe"
+       }
+      ],
+      "font": "roboto",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 900
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-fitness-9",
+      "type": "icon",
+      "name": "Follow icon",
+      "icon": "lucide:bell",
+      "x": 157.23,
+      "y": 683.95,
+      "w": 35.1,
+      "h": 35.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 900
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-fitness-a",
+      "type": "shape",
+      "name": "Video 1 frame",
+      "shape": "rect",
+      "x": 530.4,
+      "y": 284.57,
+      "w": 640.8,
+      "h": 360.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "id": "diagonal",
+       "c1": "#808082",
+       "c2": "#4a4a4c",
+       "scale": 2.57
+      },
+      "radius": 15.12,
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 650
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-fitness-c",
+      "type": "shape",
+      "name": "Video 1 play button",
+      "shape": "ellipse",
+      "x": 803.94,
+      "y": 417.94,
+      "w": 93.72,
+      "h": 93.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 650
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-fitness-d",
+      "type": "shape",
+      "name": "Video 1 play icon",
+      "shape": "path",
+      "x": 830.18,
+      "y": 439.49,
+      "w": 50.61,
+      "h": 50.61,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "d": "M11.1 6.1L45.5 25.3L11.1 44.5Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 650
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-fitness-e",
+      "type": "text",
+      "name": "Video 1 title",
+      "x": 530.4,
+      "y": 660.14,
+      "w": 640.8,
+      "h": 43.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Core in 15 minutes"
+       }
+      ],
+      "font": "roboto",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 650
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-fitness-f",
+      "type": "shape",
+      "name": "Video 2 frame",
+      "shape": "rect",
+      "x": 1214.4,
+      "y": 284.57,
+      "w": 640.8,
+      "h": 360.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "id": "diagonal",
+       "c1": "#808082",
+       "c2": "#4a4a4c",
+       "scale": 2.57
+      },
+      "radius": 15.12,
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 850
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-fitness-h",
+      "type": "shape",
+      "name": "Video 2 play button",
+      "shape": "ellipse",
+      "x": 1487.94,
+      "y": 417.94,
+      "w": 93.72,
+      "h": 93.72,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 850
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-fitness-i",
+      "type": "shape",
+      "name": "Video 2 play icon",
+      "shape": "path",
+      "x": 1514.18,
+      "y": 439.49,
+      "w": 50.61,
+      "h": 50.61,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "d": "M11.1 6.1L45.5 25.3L11.1 44.5Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 850
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-fitness-j",
+      "type": "text",
+      "name": "Video 2 title",
+      "x": 1214.4,
+      "y": 660.14,
+      "w": 640.8,
+      "h": 43.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mobility flow"
+       }
+      ],
+      "font": "roboto",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 850
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-two-fitness-k",
+      "type": "text",
+      "name": "Brand",
+      "x": 64.8,
+      "y": 982.8,
+      "w": 1790.4,
+      "h": 37.56,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Move Daily"
+       }
+      ],
+      "font": "roboto",
+      "size": 25.9,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1300
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vd5d-end-two-fitness",
+   "locale": "en",
+   "tags": [
+    "video",
+    "youtube video",
+    "video template",
+    "landscape video",
+    "hd video",
+    "1080p",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "topic:fitness",
+    "youtube outro",
+    "end screen",
+    "end card",
+    "outro",
+    "video ending",
+    "subscribe",
+    "watch next",
+    "workout channel",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "black",
+    "lime green",
+    "energetic",
+    "bold condensed",
+    "english"
+   ]
+  }
+ }
+}

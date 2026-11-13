@@ -1,0 +1,590 @@
+{
+ "id": "ap5c-glow-salon",
+ "title": {
+  "en": "Salon Opening Offer Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "square 1:1",
+  "topic:beauty",
+  "topic:business",
+  "beauty",
+  "cosmetics",
+  "skincare",
+  "makeup",
+  "self care",
+  "salon",
+  "grand opening",
+  "hair salon",
+  "offer",
+  "lavender",
+  "purple",
+  "gentle",
+  "editorial serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f3f0ff",
+  "#2e1065",
+  "#6d28d9",
+  "#f0abfc",
+  "#5b21b6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-glow-salon",
+  "name": "Salon Opening Offer Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ap5c-glow-salon-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.25,
+     "cy": 0.4,
+     "r": 0.9,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f9f8ff"
+      },
+      {
+       "o": 1,
+       "c": "#e9e3ff"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ap5c-glow-salon-0",
+      "type": "shape",
+      "name": "Arch outline",
+      "shape": "path",
+      "x": 54,
+      "y": 75.6,
+      "w": 518.4,
+      "h": 928.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M0 928.8V259.2A259.2 259.2 0 0 1 518.4 259.2V928.8Z",
+      "stroke": {
+       "c": "#6d28d9",
+       "w": 3.78
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-salon-1",
+      "type": "image",
+      "name": "Arch photo",
+      "asset": "beauty-01",
+      "x": 75.6,
+      "y": 97.2,
+      "w": 475.2,
+      "h": 885.6,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 514,
+       "y": 0,
+       "w": 573,
+       "h": 1067
+      },
+      "mask": {
+       "frame": "arch"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "arch"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 900,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-salon-2",
+      "type": "shape",
+      "name": "Sparkle 1",
+      "shape": "path",
+      "x": 171.29,
+      "y": 395.02,
+      "w": 32.23,
+      "h": 32.23,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M16.1 0Q21.3 11 32.2 16.1Q21.3 21.3 16.1 32.2Q11 21.3 0 16.1Q11 11 16.1 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1100
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-salon-3",
+      "type": "shape",
+      "name": "Sparkle 2",
+      "shape": "path",
+      "x": 386.95,
+      "y": 379.36,
+      "w": 34.88,
+      "h": 34.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0abfc"
+      },
+      "d": "M17.4 0Q23 11.9 34.9 17.4Q23 23 17.4 34.9Q11.9 23 0 17.4Q11.9 11.9 17.4 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1260
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2060,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-salon-4",
+      "type": "shape",
+      "name": "Sparkle 3",
+      "shape": "path",
+      "x": 281.97,
+      "y": 490.22,
+      "w": 34.77,
+      "h": 34.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M17.4 0Q22.9 11.8 34.8 17.4Q22.9 22.9 17.4 34.8Q11.8 22.9 0 17.4Q11.8 11.8 17.4 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1420
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2320,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-salon-5",
+      "type": "shape",
+      "name": "Sparkle 4",
+      "shape": "path",
+      "x": 416.67,
+      "y": 548.56,
+      "w": 32.75,
+      "h": 32.75,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0abfc"
+      },
+      "d": "M16.4 0Q21.6 11.1 32.7 16.4Q21.6 21.6 16.4 32.7Q11.1 21.6 0 16.4Q11.1 11.1 16.4 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1580
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2580,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-salon-6",
+      "type": "shape",
+      "name": "Sparkle 5",
+      "shape": "path",
+      "x": 285.11,
+      "y": 643.79,
+      "w": 58.81,
+      "h": 58.81,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M29.4 0Q38.8 20 58.8 29.4Q38.8 38.8 29.4 58.8Q20 38.8 0 29.4Q20 20 29.4 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1740
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2840,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-salon-7",
+      "type": "text",
+      "name": "Kicker",
+      "x": 615.6,
+      "y": 118.8,
+      "w": 388.8,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Now open"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-salon-8",
+      "type": "text",
+      "name": "Headline",
+      "x": 615.6,
+      "y": 257.21,
+      "w": 388.8,
+      "h": 303.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hello, new salon!"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 97.2,
+      "weight": 400,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.04,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-salon-9",
+      "type": "text",
+      "name": "Subheading",
+      "x": 615.6,
+      "y": 586.39,
+      "w": 388.8,
+      "h": 106.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cuts, colour and brows on Maple Street."
+       }
+      ],
+      "font": "dm-sans",
+      "size": 35.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1250
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-salon-a",
+      "type": "text",
+      "name": "Price",
+      "x": 615.6,
+      "y": 736.39,
+      "w": 388.8,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "20% off"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 54,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2000
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-salon-c",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 615.6,
+      "y": 817.39,
+      "w": 314.4,
+      "h": 75.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "radius": 37.938,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2500
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-salon-b",
+      "type": "text",
+      "name": "Button text",
+      "x": 643.3,
+      "y": 833.43,
+      "w": 259,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book a chair"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 29.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2500
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-glow-salon-d",
+      "type": "text",
+      "name": "Handle",
+      "x": 615.6,
+      "y": 972,
+      "w": 388.8,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Studio Mae"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2800
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {
+   "beauty-01": {
+    "id": "beauty-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/beauty-01.webp",
+    "name": "beauty-01"
+   }
+  },
+  "meta": {
+   "templateId": "ap5c-glow-salon",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "square 1:1",
+    "topic:beauty",
+    "topic:business",
+    "beauty",
+    "cosmetics",
+    "skincare",
+    "makeup",
+    "self care",
+    "salon",
+    "grand opening",
+    "hair salon",
+    "offer",
+    "lavender",
+    "purple",
+    "gentle",
+    "editorial serif",
+    "english"
+   ]
+  }
+ }
+}

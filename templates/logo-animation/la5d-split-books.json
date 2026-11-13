@@ -1,0 +1,273 @@
+{
+ "id": "la5d-split-books",
+ "title": {
+  "en": "Bookshop Split Logo Animation"
+ },
+ "category": "logo-animation",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "logo animation",
+  "animated logo",
+  "logo reveal",
+  "logo intro",
+  "logo sting",
+  "brand animation",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:education",
+  "logo motion",
+  "brand intro",
+  "logo animation template",
+  "animated brand mark",
+  "bookshop",
+  "publisher",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "cream",
+  "orange",
+  "warm",
+  "editorial serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-serif-display",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "la5d-split-books",
+  "name": "Bookshop Split Logo Animation",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "la5d-split-books-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f7f3ec"
+      },
+      {
+       "o": 1,
+       "c": "#efe7da"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "la5d-split-books-0",
+      "type": "shape",
+      "name": "Left half",
+      "shape": "path",
+      "x": 306,
+      "y": 270,
+      "w": 270,
+      "h": 540,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "d": "M129.6 0L270 0L270 540L129.6 540L0 410.4L0 129.6Z",
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "la5d-split-books-1",
+      "type": "shape",
+      "name": "Right half",
+      "shape": "path",
+      "x": 576,
+      "y": 270,
+      "w": 270,
+      "h": 540,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f2c14e"
+      },
+      "d": "M0 0L140.4 0L270 129.6L270 410.4L140.4 540L0 540Z",
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "la5d-split-books-2",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:book-open",
+      "x": 424.8,
+      "y": 388.8,
+      "w": 302.4,
+      "h": 302.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0a0a0a"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 600,
+        "delayMs": 750
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "la5d-split-books-3",
+      "type": "text",
+      "name": "Wordmark",
+      "x": 902.4,
+      "y": 327.21,
+      "w": 902.4,
+      "h": 340.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Margins Books"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 162,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 700,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "la5d-split-books-4",
+      "type": "text",
+      "name": "Tagline",
+      "x": 902.4,
+      "y": 684.69,
+      "w": 902.4,
+      "h": 68.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Independent since 2012"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 45.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1500
+       }
+      }
+     }
+    ],
+    "durationMs": 5000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "la5d-split-books",
+   "locale": "en",
+   "tags": [
+    "logo animation",
+    "animated logo",
+    "logo reveal",
+    "logo intro",
+    "logo sting",
+    "brand animation",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:education",
+    "logo motion",
+    "brand intro",
+    "logo animation template",
+    "animated brand mark",
+    "bookshop",
+    "publisher",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "cream",
+    "orange",
+    "warm",
+    "editorial serif",
+    "english"
+   ]
+  }
+ }
+}

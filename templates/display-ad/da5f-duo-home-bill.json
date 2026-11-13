@@ -1,0 +1,921 @@
+{
+ "id": "da5f-duo-home-bill",
+ "title": {
+  "en": "Home Goods Two Product Billboard"
+ },
+ "category": "display-ad",
+ "size": {
+  "w": 970,
+  "h": 250,
+  "presetId": "ad-billboard"
+ },
+ "tags": [
+  "display ad",
+  "banner ad",
+  "web banner",
+  "online ad",
+  "advertising",
+  "ad banner",
+  "google display ad",
+  "programmatic ad",
+  "topic:lifestyle",
+  "topic:ecommerce",
+  "animated",
+  "animation",
+  "motion",
+  "animated banner",
+  "html5 banner",
+  "animated ad",
+  "gif",
+  "gif banner",
+  "video",
+  "mp4",
+  "product carousel ad",
+  "two product banner",
+  "catalog ad",
+  "home goods",
+  "decor",
+  "970x250",
+  "billboard",
+  "billboard ad",
+  "wide banner",
+  "masthead banner",
+  "grey",
+  "neutral",
+  "understated",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans",
+  "outfit"
+ ],
+ "pages": 2,
+ "palette": [
+  "#f5f5f4",
+  "#1c1917",
+  "#292524",
+  "#a8a29e",
+  "#44403c"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "da5f-duo-home-bill",
+  "name": "Home Goods Two Product Billboard",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 970,
+   "h": 250,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ad-billboard"
+  },
+  "pages": [
+   {
+    "id": "da5f-duo-home-bill-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f5f5f4"
+    },
+    "objects": [
+     {
+      "id": "da5f-duo-home-bill-0",
+      "type": "shape",
+      "name": "Art panel",
+      "shape": "rect",
+      "x": 582,
+      "y": 0,
+      "w": 388,
+      "h": 250,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d6d3d1"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-1",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "interior-09",
+      "x": 673.5,
+      "y": 22.5,
+      "w": 205,
+      "h": 205,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 160,
+       "w": 1280,
+       "h": 1280
+      },
+      "radius": 16.4,
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 600,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-2",
+      "type": "text",
+      "name": "Counter",
+      "x": 925,
+      "y": 8,
+      "w": 37,
+      "h": 21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 / 2"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 54.3,
+      "y": 27.3,
+      "w": 98,
+      "h": 15.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hearth Studio"
+       }
+      ],
+      "font": "outfit",
+      "size": 14,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-4",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "rect",
+      "x": 26,
+      "y": 24,
+      "w": 22,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "radius": 4.84,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-q",
+      "type": "text",
+      "name": "Kicker",
+      "x": 26,
+      "y": 60.18,
+      "w": 524,
+      "h": 21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Home edit"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-r",
+      "type": "text",
+      "name": "Headline",
+      "x": 26,
+      "y": 82.64,
+      "w": 524,
+      "h": 35.49,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Stoneware vase"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 33.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 650,
+        "delayMs": 350
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-s",
+      "type": "text",
+      "name": "Subheading",
+      "x": 26,
+      "y": 119.97,
+      "w": 524,
+      "h": 21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free delivery on orders over $75."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 550,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-t",
+      "type": "text",
+      "name": "Price",
+      "x": 26,
+      "y": 143.9,
+      "w": 63,
+      "h": 33.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$34"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.3,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 1000
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-v",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 26,
+      "y": 184,
+      "w": 198.4,
+      "h": 45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "radius": 22.5,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-u",
+      "type": "text",
+      "name": "Call to action",
+      "x": 42.2,
+      "y": 193,
+      "w": 166,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop the edit"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 18,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 4200
+   },
+   {
+    "id": "da5f-duo-home-bill-p2",
+    "name": "Product 2",
+    "bg": {
+     "t": "solid",
+     "c": "#e7e5e4"
+    },
+    "objects": [
+     {
+      "id": "da5f-duo-home-bill-w",
+      "type": "shape",
+      "name": "Art panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 388,
+      "h": 250,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d6d3d1"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 0
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-x",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "plants-10",
+      "x": 91.5,
+      "y": 22.5,
+      "w": 205,
+      "h": 205,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 81,
+       "w": 1118,
+       "h": 1118
+      },
+      "radius": 16.4,
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 600,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-y",
+      "type": "text",
+      "name": "Counter",
+      "x": 340,
+      "y": 8,
+      "w": 40,
+      "h": 21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2 / 2"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 200
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-z",
+      "type": "text",
+      "name": "Brand",
+      "x": 448.3,
+      "y": 27.3,
+      "w": 98,
+      "h": 15.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hearth Studio"
+       }
+      ],
+      "font": "outfit",
+      "size": 14,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-10",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "rect",
+      "x": 420,
+      "y": 24,
+      "w": 22,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "radius": 4.84,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-1m",
+      "type": "text",
+      "name": "Kicker",
+      "x": 420,
+      "y": 60.18,
+      "w": 524,
+      "h": 21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Home edit"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 200
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-1n",
+      "type": "text",
+      "name": "Headline",
+      "x": 420,
+      "y": 82.64,
+      "w": 524,
+      "h": 35.49,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Potted olive tree"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 33.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 650,
+        "delayMs": 350
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-1o",
+      "type": "text",
+      "name": "Subheading",
+      "x": 420,
+      "y": 119.97,
+      "w": 524,
+      "h": 21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free delivery on orders over $75."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 14,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#44403c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 550,
+        "delayMs": 700
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-1p",
+      "type": "text",
+      "name": "Price",
+      "x": 420,
+      "y": 143.9,
+      "w": 61,
+      "h": 33.92,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$52"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.3,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 1000
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-1r",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 420,
+      "y": 184,
+      "w": 198.4,
+      "h": 45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "radius": 22.5,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-home-bill-1q",
+      "type": "text",
+      "name": "Call to action",
+      "x": 436.2,
+      "y": 193,
+      "w": 166,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop the edit"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 18,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     }
+    ],
+    "durationMs": 4200,
+    "transition": {
+     "type": "slide",
+     "ms": 500
+    }
+   }
+  ],
+  "assets": {
+   "interior-09": {
+    "id": "interior-09",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 1600,
+    "url": "/templates/assets/interior-09.webp",
+    "name": "interior-09"
+   },
+   "plants-10": {
+    "id": "plants-10",
+    "mime": "image/webp",
+    "w": 1118,
+    "h": 1280,
+    "url": "/templates/assets/plants-10.webp",
+    "name": "plants-10"
+   }
+  },
+  "meta": {
+   "templateId": "da5f-duo-home-bill",
+   "locale": "en",
+   "tags": [
+    "display ad",
+    "banner ad",
+    "web banner",
+    "online ad",
+    "advertising",
+    "ad banner",
+    "google display ad",
+    "programmatic ad",
+    "topic:lifestyle",
+    "topic:ecommerce",
+    "animated",
+    "animation",
+    "motion",
+    "animated banner",
+    "html5 banner",
+    "animated ad",
+    "gif",
+    "gif banner",
+    "video",
+    "mp4",
+    "product carousel ad",
+    "two product banner",
+    "catalog ad",
+    "home goods",
+    "decor",
+    "970x250",
+    "billboard",
+    "billboard ad",
+    "wide banner",
+    "masthead banner",
+    "grey",
+    "neutral",
+    "understated",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

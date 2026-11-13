@@ -1,0 +1,269 @@
+{
+ "id": "gc5r-tag-window-bake",
+ "title": {
+  "en": "Photo Window Bakery Gift Tag"
+ },
+ "category": "gift-card",
+ "size": {
+  "w": 600,
+  "h": 1050,
+  "presetId": "gift-tag"
+ },
+ "tags": [
+  "gift tag",
+  "present tag",
+  "hang tag",
+  "printable gift tag",
+  "gift label",
+  "wrapping",
+  "topic:food",
+  "topic:celebration",
+  "photo tag",
+  "baked gift",
+  "homemade",
+  "2x3.5",
+  "print",
+  "coral",
+  "peach",
+  "friendly",
+  "slab serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-serif-display",
+  "work-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "gc5r-tag-window-bake",
+  "name": "Photo Window Bakery Gift Tag",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 600,
+   "h": 1050,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "gift-tag"
+  },
+  "pages": [
+   {
+    "id": "gc5r-tag-window-bake-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fff1ec"
+    },
+    "objects": [
+     {
+      "id": "gc5r-tag-window-bake-0",
+      "type": "shape",
+      "name": "Lower band",
+      "shape": "rect",
+      "x": 0,
+      "y": 609,
+      "w": 600,
+      "h": 441,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffe2d6"
+      }
+     },
+     {
+      "id": "gc5r-tag-window-bake-1",
+      "type": "shape",
+      "name": "Twine",
+      "shape": "path",
+      "x": 297,
+      "y": 0,
+      "w": 6,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a47e52"
+      },
+      "d": "M0 0L6 0L6 54L0 54Z"
+     },
+     {
+      "id": "gc5r-tag-window-bake-2",
+      "type": "shape",
+      "name": "Eyelet ring",
+      "shape": "ellipse",
+      "x": 266.4,
+      "y": 20.4,
+      "w": 67.2,
+      "h": 67.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fff8f6"
+      },
+      "stroke": {
+       "c": "#3b0d0c4d",
+       "w": 3.5999999999999996
+      }
+     },
+     {
+      "id": "gc5r-tag-window-bake-3",
+      "type": "shape",
+      "name": "Eyelet hole",
+      "shape": "ellipse",
+      "x": 278.4,
+      "y": 32.4,
+      "w": 43.2,
+      "h": 43.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#bfb5b1"
+      }
+     },
+     {
+      "id": "gc5r-tag-window-bake-4",
+      "type": "shape",
+      "name": "Window ring",
+      "shape": "ellipse",
+      "x": 90,
+      "y": 168,
+      "w": 420,
+      "h": 420,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      }
+     },
+     {
+      "id": "gc5r-tag-window-bake-5",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "bakery-05",
+      "x": 102,
+      "y": 180,
+      "w": 396,
+      "h": 396,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 200,
+       "y": 0,
+       "w": 1200,
+       "h": 1200
+      },
+      "mask": {
+       "frame": "circle"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "circle"
+      }
+     },
+     {
+      "id": "gc5r-tag-window-bake-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 48,
+      "y": 732.75,
+      "w": 504,
+      "h": 81.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fresh"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 78,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "gc5r-tag-window-bake-7",
+      "type": "text",
+      "name": "Brand",
+      "x": 48,
+      "y": 826.65,
+      "w": 504,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Crumb Club"
+       }
+      ],
+      "font": "work-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "bakery-05": {
+    "id": "bakery-05",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/bakery-05.webp",
+    "name": "bakery-05"
+   }
+  },
+  "meta": {
+   "templateId": "gc5r-tag-window-bake",
+   "locale": "en",
+   "tags": [
+    "gift tag",
+    "present tag",
+    "hang tag",
+    "printable gift tag",
+    "gift label",
+    "wrapping",
+    "topic:food",
+    "topic:celebration",
+    "photo tag",
+    "baked gift",
+    "homemade",
+    "2x3.5",
+    "print",
+    "coral",
+    "peach",
+    "friendly",
+    "slab serif",
+    "english"
+   ]
+  }
+ }
+}

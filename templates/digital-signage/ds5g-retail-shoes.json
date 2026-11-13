@@ -1,0 +1,307 @@
+{
+ "id": "ds5g-retail-shoes",
+ "title": {
+  "en": "Shoe Store Promo Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "static",
+  "topic:ecommerce",
+  "topic:fashion",
+  "retail promo",
+  "shoe sale",
+  "in-store promo",
+  "discount",
+  "footwear",
+  "navy",
+  "dark blue",
+  "techy",
+  "condensed type",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "bebas-neue",
+  "inter"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-retail-shoes",
+  "name": "Shoe Store Promo Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-retail-shoes-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#38bdf8"
+    },
+    "objects": [
+     {
+      "id": "ds5g-retail-shoes-0",
+      "type": "image",
+      "name": "Promo photo",
+      "asset": "shoes-01",
+      "x": 960,
+      "y": 0,
+      "w": 960,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 125,
+       "w": 1200,
+       "h": 1350
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "ds5g-retail-shoes-1",
+      "type": "shape",
+      "name": "Edge",
+      "shape": "path",
+      "x": 921.6,
+      "y": 0,
+      "w": 108,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "d": "M0 0H43.2Q129.60000000000002 540 43.2 1080H0Z"
+     },
+     {
+      "id": "ds5g-retail-shoes-2",
+      "type": "text",
+      "name": "Big discount",
+      "x": 64.8,
+      "y": 129.6,
+      "w": 806.4,
+      "h": 310.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2 for 1"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 337,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-retail-shoes-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 450.44,
+      "w": 806.4,
+      "h": 62.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "On all trainers"
+       }
+      ],
+      "font": "inter",
+      "size": 43.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-retail-shoes-4",
+      "type": "text",
+      "name": "Offer",
+      "x": 64.8,
+      "y": 534.68,
+      "w": 806.4,
+      "h": 80.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Step into spring"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 87.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-retail-shoes-5",
+      "type": "text",
+      "name": "Offer details",
+      "x": 64.8,
+      "y": 637.06,
+      "w": 806.4,
+      "h": 50.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mix and match any two pairs."
+       }
+      ],
+      "font": "inter",
+      "size": 34.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-retail-shoes-7",
+      "type": "shape",
+      "name": "Dates pill",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 922.32,
+      "w": 488.8,
+      "h": 81.54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "radius": 40.769999999999996
+     },
+     {
+      "id": "ds5g-retail-shoes-6",
+      "type": "text",
+      "name": "Dates",
+      "x": 97.2,
+      "y": 939.6,
+      "w": 424,
+      "h": 46.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "This weekend only"
+       }
+      ],
+      "font": "inter",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "shoes-01": {
+    "id": "shoes-01",
+    "mime": "image/webp",
+    "w": 1200,
+    "h": 1600,
+    "url": "/templates/assets/shoes-01.webp",
+    "name": "shoes-01"
+   }
+  },
+  "meta": {
+   "templateId": "ds5g-retail-shoes",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "static",
+    "topic:ecommerce",
+    "topic:fashion",
+    "retail promo",
+    "shoe sale",
+    "in-store promo",
+    "discount",
+    "footwear",
+    "navy",
+    "dark blue",
+    "techy",
+    "condensed type",
+    "english"
+   ]
+  }
+ }
+}

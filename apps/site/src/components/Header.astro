@@ -6,20 +6,22 @@
 import { UI, editorHref, localePath, num, type Lang } from '../lib/i18n';
 import { createColumns, helpLinks, templateColumns, templateTotal } from '../lib/nav';
 import { liveTopics } from '../lib/gallery';
-interface Props { lang: Lang }
-const { lang } = Astro.props;
+/** `slim`: plain links instead of the mega menu (template preview pages /templates/t/: 10,000+ noindex pages that the
+ * modal fetches — the full menu was ~70 % of each page, WP20). */
+interface Props { lang: Lang; slim?: boolean }
+const { lang, slim = false } = Astro.props;
 const t = UI[lang];
 const bn = lang === 'bn';
 const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
-const tplCols = templateColumns(lang);
+const tplCols = slim ? [] : templateColumns(lang);
 const total = templateTotal();
 const createCols = createColumns(lang);
 const help = helpLinks(lang);
 const topics = liveTopics();
 const TONES = ['#0a57d6', '#08a89a', '#6ed157', '#ff7a45', '#e64b8c', '#8b5cf6', '#f5b30b', '#0ea5e9'];
 const L = bn
-  ? { templates: 'টেমপ্লেট', create: 'তৈরি করুন', help: 'সাহায্য', all: `সব টেমপ্লেট দেখুন (${num('bn', total)})`, custom: 'নিজের মাপে খালি পেজ', open: 'প্রজেক্ট ফাইল খুলুন', yours: 'আপনার ডিজাইন', start: 'ডিজাইন শুরু করুন', blankH: 'খালি পেজ, সঠিক মাপে', tplH: 'ধরন অনুযায়ী টেমপ্লেট' }
-  : { templates: 'Templates', create: 'Create', help: 'Help', all: `See all templates (${total})`, custom: 'Custom size', open: 'Open a project file', yours: 'Your designs', start: 'Start designing', blankH: 'Blank designs at the right size', tplH: 'Templates by type' };
+  ? { templates: 'টেমপ্লেট', create: 'তৈরি করুন', help: 'সাহায্য', all: 'সব টেমপ্লেট দেখুন', custom: 'নিজের মাপে খালি পেজ', open: 'প্রজেক্ট ফাইল খুলুন', yours: 'আপনার ডিজাইন', start: 'ডিজাইন শুরু করুন', blankH: 'খালি পেজ, সঠিক মাপে', tplH: 'ধরন অনুযায়ী টেমপ্লেট' }
+  : { templates: 'Templates', create: 'Create', help: 'Help', all: 'See all templates', custom: 'Custom size', open: 'Open a project file', yours: 'Your designs', start: 'Start designing', blankH: 'Blank designs at the right size', tplH: 'Templates by type' };
 const inTemplates = path.startsWith(localePath(lang, '/templates/'));
 const box = (ar = 1) => {
   const w = ar >= 1 ? 16 : Math.max(7, Math.round(16 * ar));
@@ -33,6 +35,14 @@ const box = (ar = 1) => {
     <a class="brand" href={localePath(lang, '/')} aria-label={`${t.site} — ${t.home}`}>
       <img src="/brand/shobfree-art-logo.svg" alt="ShobFree Art" width="184" height="42" />
     </a>
+    {slim ? (
+      <nav class="mnav mnav--slim" aria-label={t.menu}>
+        <a class:list={['mm__t', { 'is-cur': inTemplates }]} href="/templates/">{L.templates}</a>
+        <a class="mm__t" href="/templates/animated/">Animated</a>
+        <a class="mm__t" href={editorHref(lang)}>{L.create}</a>
+        <a class="mm__t mm__ext" href="https://shobfree.com/tools" title="ShobFree: free PDF, image and everyday online tools">Free tools<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8M18 14v5H5V6h5" /></svg></a>
+      </nav>
+    ) : (
     <nav class="mnav" aria-label={t.menu}>
       <details class="mm mm--wide" data-mm>
         <summary class:list={['mm__t', { 'is-cur': inTemplates }]}>{L.templates}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg></summary>
@@ -42,7 +52,13 @@ const box = (ar = 1) => {
             {tplCols.map((col) => (
               <div class="mm__col">
                 <p class="mm__ct">{col.title}</p>
-                <ul>{col.links.map((l) => <li><a href={l.href}><span class="mm__ic" aria-hidden="true"><span style={box(l.ar)}></span></span><span class="mm__l">{l.label}</span><span class="mm__m">{l.meta}</span></a></li>)}</ul>
+                <ul>{col.links.map((l) => <li><a href={l.href} class:list={[{ 'mm__hl': l.hl }]}><span class="mm__ic" aria-hidden="true">{l.hl ? <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg> : <span style={box(l.ar)}></span>}</span><span class="mm__l">{l.label}</span></a></li>)}</ul>
+                {col.more && col.more.length > 0 && (
+                  <details class="mm__more">
+                    <summary>More {col.title.toLowerCase().replace(/ &.*$/, '')}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg></summary>
+                    <ul>{col.more.map((l) => <li><a href={l.href}><span class="mm__ic" aria-hidden="true"><span style={box(l.ar)}></span></span><span class="mm__l">{l.label}</span></a></li>)}</ul>
+                  </details>
+                )}
               </div>
             ))}
           </div>
@@ -54,7 +70,7 @@ const box = (ar = 1) => {
         <div class="mm__panel">
           <p class="mm__h">Templates by theme — every format, one mood</p>
           <ul class="mm__topics">
-            {topics.map((x, i) => <li><a href={`/templates/topic/${x.id}/`}><span class="mm__dot" style={`--c:${TONES[i % TONES.length]}`} aria-hidden="true"></span><span class="mm__l">{x.name}</span><span class="mm__m">{x.count}</span></a></li>)}
+            {topics.map((x, i) => <li><a href={`/templates/topic/${x.id}/`}><span class="mm__dot" style={`--c:${TONES[i % TONES.length]}`} aria-hidden="true"></span><span class="mm__l">{x.name}</span></a></li>)}
           </ul>
         </div>
       </details>
@@ -83,15 +99,32 @@ const box = (ar = 1) => {
           <ul>{help.map((l) => <li><a class="mm__row" href={l.href}><span class="mm__l">{l.label}</span><span class="mm__m">{l.meta}</span></a></li>)}</ul>
         </div>
       </details>
+      <a class="mm__t mm__ext" href="https://shobfree.com/tools" title="ShobFree: free PDF, image and everyday online tools">Free tools<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-8 8M18 14v5H5V6h5" /></svg></a>
     </nav>
+    )}
     <form class="hsearch" action="/templates/search/" method="get" role="search">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="M20 20l-4.2-4.2" /></svg>
       <label class="sr" for="hdr-q">Search templates</label>
-      <input id="hdr-q" name="q" type="search" placeholder="Search templates" autocomplete="off" enterkeyhint="search" />
+      <input id="hdr-q" name="q" type="search" placeholder="Search thousands of templates" autocomplete="off" enterkeyhint="search" />
     </form>
     <div class="hdr__end">
       <a class="btn btn-primary hdr__cta" href={editorHref(lang, { size: 'fb-post' })}>{L.start}</a>
     </div>
+    {slim ? (
+      <details class="menu" data-mm>
+        <summary aria-label={t.menu}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg></summary>
+        <div class="menu-panel">
+          <a class="btn btn-primary" href={editorHref(lang, { size: 'fb-post' })}>{L.start}</a>
+          <ul class="menu-slim">
+            <li><a href="/templates/">All templates</a></li>
+            <li><a href="/templates/animated/">Animated templates</a></li>
+            <li><a href={editorHref(lang)}>Blank design</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="https://shobfree.com/tools">ShobFree free tools ↗</a></li>
+          </ul>
+        </div>
+      </details>
+    ) : (
     <details class="menu" data-mm>
       <summary aria-label={t.menu}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg></summary>
       <div class="menu-panel">
@@ -101,14 +134,14 @@ const box = (ar = 1) => {
           {tplCols.map((col) => (
             <details class="acc acc--sub">
               <summary>{col.title}</summary>
-              <ul>{col.links.map((l) => <li><a href={l.href}>{l.label} <span>{l.meta}</span></a></li>)}</ul>
+              <ul>{[...col.links, ...(col.more ?? [])].map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
             </details>
           ))}
           <a class="acc__all" href={localePath(lang, '/templates/')}>{L.all} →</a>
         </details>
         <details class="acc">
           <summary>Themes</summary>
-          <ul>{topics.map((x) => <li><a href={`/templates/topic/${x.id}/`}>{x.name} <span>{x.count}</span></a></li>)}</ul>
+          <ul>{topics.map((x) => <li><a href={`/templates/topic/${x.id}/`}>{x.name}</a></li>)}</ul>
         </details>
         <details class="acc">
           <summary>{L.create}</summary>
@@ -124,8 +157,10 @@ const box = (ar = 1) => {
           <summary>{L.help}</summary>
           <ul>{help.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
         </details>
+        <a class="acc__all" href="https://shobfree.com/tools">ShobFree free tools ↗</a>
       </div>
     </details>
+    )}
   </div>
 </header>
 <script is:inline src="/site-js/menu.js" defer></script>

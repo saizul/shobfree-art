@@ -1,0 +1,998 @@
+{
+ "id": "ds5g-sched-wedding",
+ "title": {
+  "en": "Animated Wedding Day Schedule Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:love",
+  "topic:celebration",
+  "event schedule",
+  "wedding timeline",
+  "order of the day",
+  "wedding screen",
+  "pink",
+  "rose",
+  "soft",
+  "script",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond",
+  "space-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-sched-wedding",
+  "name": "Animated Wedding Day Schedule Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-sched-wedding-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 150,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#4a2c2a"
+      },
+      {
+       "o": 1,
+       "c": "#5b3334"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ds5g-sched-wedding-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 112.48,
+      "w": 1056,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sam & Priya"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#e8c4b8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-1",
+      "type": "text",
+      "name": "Event title",
+      "x": 64.8,
+      "y": 170.26,
+      "w": 1056,
+      "h": 88.94,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Order of the day"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 84.7,
+      "weight": 500,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 287
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-2",
+      "type": "text",
+      "name": "Date and venue",
+      "x": 1152,
+      "y": 222.48,
+      "w": 703.2,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "June 12, 2027  ·  Willow House"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 32.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 833
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-3",
+      "type": "shape",
+      "name": "Now row",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 313.2,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "radius": 15.12,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 423
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-4",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 337.67,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 560
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-5",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 337.67,
+      "w": 1218,
+      "h": 35.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ceremony"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 34,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 696
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-6",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 341.88,
+      "w": 291.6,
+      "h": 34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Now · Garden"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 27.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1652
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-7",
+      "type": "shape",
+      "name": "Row 2",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 419.4,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 969
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-8",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 443.87,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "15:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1106
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-9",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 443.87,
+      "w": 1218,
+      "h": 35.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Drinks and photos"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 34,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1242
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-a",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 448.08,
+      "w": 291.6,
+      "h": 34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lawn"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 27.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2198
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-b",
+      "type": "shape",
+      "name": "Row 3",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 525.6,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1379
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-c",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 550.07,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "17:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1515
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-d",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 550.07,
+      "w": 1218,
+      "h": 35.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dinner"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 34,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1788
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-e",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 554.28,
+      "w": 291.6,
+      "h": 34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Barn"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 27.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2744
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-f",
+      "type": "shape",
+      "name": "Row 4",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 631.8,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1925
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-g",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 656.27,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "19:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2062
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-h",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 656.27,
+      "w": 1218,
+      "h": 35.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Speeches"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 34,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2335
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-i",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 660.48,
+      "w": 291.6,
+      "h": 34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Barn"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 27.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3290
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-j",
+      "type": "shape",
+      "name": "Row 5",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 738,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2471
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-k",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 762.47,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "20:00"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2608
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-l",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 762.47,
+      "w": 1218,
+      "h": 35.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "First dance"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 34,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2881
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-m",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 766.68,
+      "w": 291.6,
+      "h": 34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Barn"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 27.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3563
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-n",
+      "type": "shape",
+      "name": "Row 6",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 844.2,
+      "w": 1790.4,
+      "h": 91.08,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff12"
+      },
+      "radius": 15.12,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3017
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-o",
+      "type": "text",
+      "name": "Time",
+      "x": 97.2,
+      "y": 868.67,
+      "w": 172.8,
+      "h": 40.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "23:30"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 34,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3154
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-p",
+      "type": "text",
+      "name": "Session",
+      "x": 291.6,
+      "y": 868.67,
+      "w": 1218,
+      "h": 35.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Carriages"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 34,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3427
+       }
+      }
+     },
+     {
+      "id": "ds5g-sched-wedding-q",
+      "type": "text",
+      "name": "Room",
+      "x": 1531.2,
+      "y": 872.88,
+      "w": 291.6,
+      "h": 34,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Front gate"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 27.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3700
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-sched-wedding",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:love",
+    "topic:celebration",
+    "event schedule",
+    "wedding timeline",
+    "order of the day",
+    "wedding screen",
+    "pink",
+    "rose",
+    "soft",
+    "script",
+    "english"
+   ]
+  }
+ }
+}

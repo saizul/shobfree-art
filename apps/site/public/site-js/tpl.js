@@ -96,6 +96,7 @@
   function show(tpv, i) {
     const imgs = [...tpv.querySelectorAll('.tpv__img')];
     if (imgs.length < 2) return;
+    globalThis.SFPlay?.stop(tpv);
     const n = (i + imgs.length) % imgs.length;
     imgs.forEach((im, k) => { im.hidden = k !== n; });
     tpv.querySelectorAll('.tpv__thumb').forEach((b, k) => {
@@ -118,6 +119,15 @@
     if (!tpv || tpv.querySelectorAll('.tpv__img').length < 2) return;
     e.preventDefault();
     show(tpv, Number(tpv.dataset.page || 0) + (e.key === 'ArrowRight' ? 1 : -1));
+  });
+
+  // ---- Play preview (WP20): /site-js/play.js is fetched on the first Play click only (see that file) ----
+  let playJs = null;
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest && e.target.closest('[data-tpv] [data-play], [data-tpv] [data-stop]');
+    if (!b) return;
+    playJs ??= new Promise((ok, bad) => { const s = document.createElement('script'); s.src = '/site-js/play.js'; s.onload = ok; s.onerror = bad; document.head.append(s); });
+    playJs.then(() => globalThis.SFPlay.click(b), () => { playJs = null; });
   });
 
   // ---- deep link: ?t=<id> opens the modal on load (closing it stays on this page) ----

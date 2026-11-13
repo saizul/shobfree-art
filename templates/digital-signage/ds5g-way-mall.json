@@ -1,0 +1,760 @@
+{
+ "id": "ds5g-way-mall",
+ "title": {
+  "en": "Shopping Centre Directions Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "tv-portrait"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "portrait 9:16",
+  "vertical screen",
+  "static",
+  "topic:business",
+  "topic:ecommerce",
+  "wayfinding",
+  "directions",
+  "directory",
+  "shopping centre",
+  "portrait screen",
+  "navy",
+  "dark blue",
+  "techy",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-way-mall",
+  "name": "Shopping Centre Directions Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-portrait"
+  },
+  "pages": [
+   {
+    "id": "ds5g-way-mall-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "ds5g-way-mall-0",
+      "type": "shape",
+      "name": "Header",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 307.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "ds5g-way-mall-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 115.23,
+      "w": 950.4,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "You are here · Level 1"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-mall-2",
+      "type": "text",
+      "name": "Title",
+      "x": 64.8,
+      "y": 178.95,
+      "w": 950.4,
+      "h": 85.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Find your way"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 81,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-mall-3",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 586.8,
+      "w": 950.4,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc2e"
+      }
+     },
+     {
+      "id": "ds5g-way-mall-4",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 403.8,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-mall-5",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 429.72,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 270,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-mall-6",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:utensils",
+      "x": 911.52,
+      "y": 416.76,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "ds5g-way-mall-7",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 432.96,
+      "w": 626.4,
+      "h": 56.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Food court"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-mall-8",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 834,
+      "w": 950.4,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc2e"
+      }
+     },
+     {
+      "id": "ds5g-way-mall-9",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 651,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-mall-a",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 676.92,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 270,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-mall-b",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:clapperboard",
+      "x": 911.52,
+      "y": 663.96,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "ds5g-way-mall-c",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 680.16,
+      "w": 626.4,
+      "h": 56.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cinema"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-mall-d",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1081.2,
+      "w": 950.4,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc2e"
+      }
+     },
+     {
+      "id": "ds5g-way-mall-e",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 898.2,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-mall-f",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 924.12,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-mall-g",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:baby",
+      "x": 911.52,
+      "y": 911.16,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "ds5g-way-mall-h",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 927.36,
+      "w": 626.4,
+      "h": 56.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Toilets"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-mall-i",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1328.4,
+      "w": 950.4,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc2e"
+      }
+     },
+     {
+      "id": "ds5g-way-mall-j",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1145.4,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-mall-k",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 1171.32,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 90,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-mall-l",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:car",
+      "x": 911.52,
+      "y": 1158.36,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "ds5g-way-mall-m",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 1174.56,
+      "w": 626.4,
+      "h": 56.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Car park"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-mall-n",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1575.6,
+      "w": 950.4,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc2e"
+      }
+     },
+     {
+      "id": "ds5g-way-mall-o",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1392.6,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-mall-p",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 1418.52,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 180,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-mall-q",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:shopping-cart",
+      "x": 911.52,
+      "y": 1405.56,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "ds5g-way-mall-r",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 1421.76,
+      "w": 626.4,
+      "h": 56.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Supermarket"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-mall-s",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1822.8,
+      "w": 950.4,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc2e"
+      }
+     },
+     {
+      "id": "ds5g-way-mall-t",
+      "type": "shape",
+      "name": "Arrow tile",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1639.8,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "radius": 25.920000000000005
+     },
+     {
+      "id": "ds5g-way-mall-u",
+      "type": "shape",
+      "name": "Arrow",
+      "shape": "path",
+      "x": 90.72,
+      "y": 1665.72,
+      "w": 77.76,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "d": "M0 28L46.7 28L46.7 6.2L77.8 38.9L46.7 71.5L46.7 49.8L0 49.8Z"
+     },
+     {
+      "id": "ds5g-way-mall-v",
+      "type": "icon",
+      "name": "Place icon",
+      "icon": "lucide:door-open",
+      "x": 911.52,
+      "y": 1652.76,
+      "w": 103.68,
+      "h": 103.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "ds5g-way-mall-w",
+      "type": "text",
+      "name": "Destination",
+      "x": 226.8,
+      "y": 1668.96,
+      "w": 626.4,
+      "h": 56.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Exit to Main Street"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 54,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-way-mall-x",
+      "type": "text",
+      "name": "Footer note",
+      "x": 64.8,
+      "y": 1849.8,
+      "w": 950.4,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lifts and accessible toilets on every level"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-way-mall",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "portrait 9:16",
+    "vertical screen",
+    "static",
+    "topic:business",
+    "topic:ecommerce",
+    "wayfinding",
+    "directions",
+    "directory",
+    "shopping centre",
+    "portrait screen",
+    "navy",
+    "dark blue",
+    "techy",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

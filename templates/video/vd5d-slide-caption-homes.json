@@ -1,0 +1,955 @@
+{
+ "id": "vd5d-slide-caption-homes",
+ "title": {
+  "en": "Real Estate Listing Photo Slideshow"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "video",
+  "youtube video",
+  "video template",
+  "landscape video",
+  "hd video",
+  "1080p",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "topic:real-estate",
+  "slideshow",
+  "photo slideshow",
+  "photo video",
+  "video montage",
+  "multi-page",
+  "property video",
+  "house tour",
+  "listing slideshow",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "grey",
+  "neutral",
+  "understated",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans"
+ ],
+ "pages": 4,
+ "palette": [
+  "#f5f5f4",
+  "#1c1917",
+  "#292524",
+  "#a8a29e",
+  "#44403c"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vd5d-slide-caption-homes",
+  "name": "Real Estate Listing Photo Slideshow",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vd5d-slide-caption-homes-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#e7e5e4"
+    },
+    "objects": [
+     {
+      "id": "vd5d-slide-caption-homes-0",
+      "type": "image",
+      "name": "Photo: homes",
+      "asset": "realestate-01",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 120,
+       "w": 1280,
+       "h": 720
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-3",
+      "type": "shape",
+      "name": "Caption card",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 676.08,
+      "w": 998.4,
+      "h": 339.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.12,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-4",
+      "type": "shape",
+      "name": "Caption bar",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 676.08,
+      "w": 12.96,
+      "h": 339.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "radius": 6.48,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 108,
+      "y": 713.88,
+      "w": 912,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Just listed"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 108,
+      "y": 773.28,
+      "w": 912,
+      "h": 204.12,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "14 Elm Street, Brookfield"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 97.2,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 850
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-6",
+      "type": "shape",
+      "name": "Counter shape",
+      "shape": "rect",
+      "x": 1694.54,
+      "y": 64.8,
+      "w": 160.66,
+      "h": 64.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917d9"
+      },
+      "radius": 32.385000000000005,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-5",
+      "type": "text",
+      "name": "Counter",
+      "x": 1717.872,
+      "y": 77.76000000000002,
+      "w": 114,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "01 / 04"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f5f5f4"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-8",
+      "type": "shape",
+      "name": "Brand chip shape",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 64.8,
+      "w": 338.66,
+      "h": 64.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "radius": 32.385000000000005,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-7",
+      "type": "text",
+      "name": "Brand chip",
+      "x": 88.12800000000001,
+      "y": 77.76000000000002,
+      "w": 292,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Keystone Homes"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 900
+       }
+      }
+     }
+    ],
+    "durationMs": 4500
+   },
+   {
+    "id": "vd5d-slide-caption-homes-p2",
+    "name": "Slide 2",
+    "bg": {
+     "t": "solid",
+     "c": "#e7e5e4"
+    },
+    "objects": [
+     {
+      "id": "vd5d-slide-caption-homes-9",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-02",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 150,
+       "w": 1600,
+       "h": 900
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-b",
+      "type": "shape",
+      "name": "Caption card",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 865.89,
+      "w": 998.4,
+      "h": 149.31,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.12,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-c",
+      "type": "shape",
+      "name": "Caption bar",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 865.89,
+      "w": 12.96,
+      "h": 149.31,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "radius": 6.48,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-a",
+      "type": "text",
+      "name": "Caption",
+      "x": 108,
+      "y": 903.69,
+      "w": 912,
+      "h": 73.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bright open kitchen"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 70.2,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-e",
+      "type": "shape",
+      "name": "Counter shape",
+      "shape": "rect",
+      "x": 1689.54,
+      "y": 64.8,
+      "w": 165.66,
+      "h": 64.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917d9"
+      },
+      "radius": 32.385000000000005,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-d",
+      "type": "text",
+      "name": "Counter",
+      "x": 1712.872,
+      "y": 77.76000000000002,
+      "w": 119,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "02 / 04"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f5f5f4"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 500
+       }
+      }
+     }
+    ],
+    "durationMs": 4000,
+    "transition": {
+     "type": "dissolve",
+     "ms": 700
+    }
+   },
+   {
+    "id": "vd5d-slide-caption-homes-p3",
+    "name": "Slide 3",
+    "bg": {
+     "t": "solid",
+     "c": "#e7e5e4"
+    },
+    "objects": [
+     {
+      "id": "vd5d-slide-caption-homes-f",
+      "type": "image",
+      "name": "Photo: interior",
+      "asset": "interior-04",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 84,
+       "w": 1600,
+       "h": 900
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-h",
+      "type": "shape",
+      "name": "Caption card",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 865.89,
+      "w": 998.4,
+      "h": 149.31,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.12,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-i",
+      "type": "shape",
+      "name": "Caption bar",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 865.89,
+      "w": 12.96,
+      "h": 149.31,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "radius": 6.48,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-g",
+      "type": "text",
+      "name": "Caption",
+      "x": 108,
+      "y": 903.69,
+      "w": 912,
+      "h": 73.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Three calm bedrooms"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 70.2,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-k",
+      "type": "shape",
+      "name": "Counter shape",
+      "shape": "rect",
+      "x": 1688.54,
+      "y": 64.8,
+      "w": 166.66,
+      "h": 64.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917d9"
+      },
+      "radius": 32.385000000000005,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-j",
+      "type": "text",
+      "name": "Counter",
+      "x": 1711.872,
+      "y": 77.76000000000002,
+      "w": 120,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "03 / 04"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f5f5f4"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 500
+       }
+      }
+     }
+    ],
+    "durationMs": 4000,
+    "transition": {
+     "type": "dissolve",
+     "ms": 700
+    }
+   },
+   {
+    "id": "vd5d-slide-caption-homes-p4",
+    "name": "Slide 4",
+    "bg": {
+     "t": "solid",
+     "c": "#e7e5e4"
+    },
+    "objects": [
+     {
+      "id": "vd5d-slide-caption-homes-l",
+      "type": "image",
+      "name": "Photo: homes",
+      "asset": "realestate-05",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 370,
+       "w": 960,
+       "h": 540
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-n",
+      "type": "shape",
+      "name": "Caption card",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 865.89,
+      "w": 998.4,
+      "h": 149.31,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 15.12,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-o",
+      "type": "shape",
+      "name": "Caption bar",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 865.89,
+      "w": 12.96,
+      "h": 149.31,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "radius": 6.48,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-m",
+      "type": "text",
+      "name": "Caption",
+      "x": 108,
+      "y": 903.69,
+      "w": 912,
+      "h": 73.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Garden with a deck"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 70.2,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-q",
+      "type": "shape",
+      "name": "Counter shape",
+      "shape": "rect",
+      "x": 1687.54,
+      "y": 64.8,
+      "w": 167.66,
+      "h": 64.77,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917d9"
+      },
+      "radius": 32.385000000000005,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "vd5d-slide-caption-homes-p",
+      "type": "text",
+      "name": "Counter",
+      "x": 1710.872,
+      "y": 77.76000000000002,
+      "w": 121,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "04 / 04"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f5f5f4"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 500
+       }
+      }
+     }
+    ],
+    "durationMs": 4000,
+    "transition": {
+     "type": "dissolve",
+     "ms": 700
+    }
+   }
+  ],
+  "assets": {
+   "realestate-01": {
+    "id": "realestate-01",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 960,
+    "url": "/templates/assets/realestate-01.webp",
+    "name": "realestate-01"
+   },
+   "interior-02": {
+    "id": "interior-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/interior-02.webp",
+    "name": "interior-02"
+   },
+   "interior-04": {
+    "id": "interior-04",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/interior-04.webp",
+    "name": "interior-04"
+   },
+   "realestate-05": {
+    "id": "realestate-05",
+    "mime": "image/webp",
+    "w": 960,
+    "h": 1280,
+    "url": "/templates/assets/realestate-05.webp",
+    "name": "realestate-05"
+   }
+  },
+  "meta": {
+   "templateId": "vd5d-slide-caption-homes",
+   "locale": "en",
+   "tags": [
+    "video",
+    "youtube video",
+    "video template",
+    "landscape video",
+    "hd video",
+    "1080p",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "topic:real-estate",
+    "slideshow",
+    "photo slideshow",
+    "photo video",
+    "video montage",
+    "multi-page",
+    "property video",
+    "house tour",
+    "listing slideshow",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "grey",
+    "neutral",
+    "understated",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

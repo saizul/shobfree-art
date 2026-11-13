@@ -1,0 +1,659 @@
+{
+ "id": "vd5d-promo-event-wedding",
+ "title": {
+  "en": "Wedding Fair Event Promo"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "video",
+  "youtube video",
+  "video template",
+  "landscape video",
+  "hd video",
+  "1080p",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "topic:celebration",
+  "topic:love",
+  "promo video",
+  "promotional video",
+  "video ad",
+  "advert",
+  "commercial",
+  "wedding fair",
+  "bridal show",
+  "event",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "ivory",
+  "navy",
+  "gold",
+  "elegant",
+  "script",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vd5d-promo-event-wedding",
+  "name": "Wedding Fair Event Promo",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vd5d-promo-event-wedding-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 140,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fffdf7"
+      },
+      {
+       "o": 1,
+       "c": "#f8f1e2"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "vd5d-promo-event-wedding-0",
+      "type": "shape",
+      "name": "Arch shadow",
+      "shape": "path",
+      "x": 1186.8,
+      "y": 118.8,
+      "w": 614.4,
+      "h": 928.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      },
+      "d": "M0 307.2L0 307.2L2.6 267.1L10.5 227.7L23.4 189.6L41.2 153.6L63.5 120.2L90 90L120.2 63.5L153.6 41.2L189.6 23.4L227.7 10.5L267.1 2.6L307.2 0L347.3 2.6L386.7 10.5L424.8 23.4L460.8 41.2L494.2 63.5L524.4 90L550.9 120.2L573.2 153.6L591 189.6L603.9 227.7L611.8 267.1L614.4 307.2L614.4 928.8L0 928.8Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-wedding-1",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "wedding-05",
+      "x": 1230,
+      "y": 75.6,
+      "w": 614.4,
+      "h": 928.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 447,
+       "y": 0,
+       "w": 706,
+       "h": 1068
+      },
+      "mask": {
+       "frame": "arch"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "arch"
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-wedding-2",
+      "type": "shape",
+      "name": "Calendar",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 216,
+      "h": 237.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 17.28,
+      "shadow": {
+       "c": "#0000002e",
+       "x": 0,
+       "y": 6.48,
+       "blur": 21.6
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-wedding-3",
+      "type": "shape",
+      "name": "Calendar strip",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 216,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "radius": 17.28,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-wedding-4",
+      "type": "text",
+      "name": "Month",
+      "x": 75.6,
+      "y": 84.24,
+      "w": 216,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "MAY"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-wedding-5",
+      "type": "text",
+      "name": "Day",
+      "x": 75.6,
+      "y": 164.43,
+      "w": 216,
+      "h": 124.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "24"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 118.8,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-wedding-6",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 356.4,
+      "w": 1046.4,
+      "h": 43.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wedding fair"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#7f622e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-wedding-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 410.45,
+      "w": 1046.4,
+      "h": 102.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Plan your perfect day"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 97.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 850
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-wedding-8",
+      "type": "icon",
+      "name": "Detail 1 icon",
+      "icon": "lucide:clock",
+      "x": 75.6,
+      "y": 542.19,
+      "w": 38.02,
+      "h": 38.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1150
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-wedding-9",
+      "type": "text",
+      "name": "Detail 1",
+      "x": 134.35,
+      "y": 534.11,
+      "w": 987.65,
+      "h": 54.18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "10 am to 5 pm"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 38.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1150
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-wedding-a",
+      "type": "icon",
+      "name": "Detail 2 icon",
+      "icon": "lucide:map-pin",
+      "x": 75.6,
+      "y": 617.97,
+      "w": 38.02,
+      "h": 38.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-wedding-b",
+      "type": "text",
+      "name": "Detail 2",
+      "x": 134.35,
+      "y": 609.89,
+      "w": 987.65,
+      "h": 54.18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Willow House Gardens"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 38.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-wedding-c",
+      "type": "icon",
+      "name": "Detail 3 icon",
+      "icon": "lucide:globe",
+      "x": 75.6,
+      "y": 693.75,
+      "w": 38.02,
+      "h": 38.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1450
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-wedding-d",
+      "type": "text",
+      "name": "Detail 3",
+      "x": 134.35,
+      "y": 685.67,
+      "w": 987.65,
+      "h": 54.18,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "willowhouse.example"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 38.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1450
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-wedding-f",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 928.8,
+      "w": 451.32,
+      "h": 72.9,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "radius": 36.45,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1700
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-wedding-e",
+      "type": "text",
+      "name": "Call to action",
+      "x": 104.76000000000002,
+      "y": 945,
+      "w": 393,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book free entry"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fffdf7"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1700
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-promo-event-wedding-g",
+      "type": "shape",
+      "name": "Plus marks",
+      "shape": "path",
+      "x": 1078.8,
+      "y": 874.8,
+      "w": 108,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "d": "M12.3 70.9L18.9 70.9L18.9 79.5L27.5 79.5L27.5 86.1L18.9 86.1L18.9 94.7L12.3 94.7L12.3 86.1L3.7 86.1L3.7 79.5L12.3 79.5ZM63 1.7L69.6 1.7L69.6 10.2L78.2 10.2L78.2 16.9L69.6 16.9L69.6 25.4L63 25.4L63 16.9L54.4 16.9L54.4 10.2L63 10.2ZM66.7 24.1L73.4 24.1L73.4 32.6L81.9 32.6L81.9 39.3L73.4 39.3L73.4 47.8L66.7 47.8L66.7 39.3L58.2 39.3L58.2 32.6L66.7 32.6ZM28.5 0.6L35.2 0.6L35.2 9.1L43.8 9.1L43.8 15.8L35.2 15.8L35.2 24.3L28.5 24.3L28.5 15.8L20 15.8L20 9.1L28.5 9.1Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1500
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3000,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {
+   "wedding-05": {
+    "id": "wedding-05",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1068,
+    "url": "/templates/assets/wedding-05.webp",
+    "name": "wedding-05"
+   }
+  },
+  "meta": {
+   "templateId": "vd5d-promo-event-wedding",
+   "locale": "en",
+   "tags": [
+    "video",
+    "youtube video",
+    "video template",
+    "landscape video",
+    "hd video",
+    "1080p",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "topic:celebration",
+    "topic:love",
+    "promo video",
+    "promotional video",
+    "video ad",
+    "advert",
+    "commercial",
+    "wedding fair",
+    "bridal show",
+    "event",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "ivory",
+    "navy",
+    "gold",
+    "elegant",
+    "script",
+    "english"
+   ]
+  }
+ }
+}

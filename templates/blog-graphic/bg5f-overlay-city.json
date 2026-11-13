@@ -1,0 +1,284 @@
+{
+ "id": "bg5f-overlay-city",
+ "title": {
+  "en": "City Guide Photo Overlay Blog Banner"
+ },
+ "category": "blog-graphic",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "blog graphic",
+  "blog banner",
+  "blog header",
+  "featured image",
+  "blog post image",
+  "article header",
+  "web banner",
+  "1200x628",
+  "social share image",
+  "open graph image",
+  "topic:travel",
+  "city guide",
+  "travel blog",
+  "purple",
+  "orange",
+  "moody",
+  "condensed type",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "inter",
+  "bebas-neue"
+ ],
+ "pages": 1,
+ "palette": [
+  "#2b1055",
+  "#ffffff",
+  "#ff8a65",
+  "#feb47b",
+  "#e9d5ff"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bg5f-overlay-city",
+  "name": "City Guide Photo Overlay Blog Banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bg5f-overlay-city-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#2b1055"
+    },
+    "objects": [
+     {
+      "id": "bg5f-overlay-city-0",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "city-01",
+      "x": 0,
+      "y": 0,
+      "w": 1200,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 91,
+       "w": 1280,
+       "h": 670
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "bg5f-overlay-city-1",
+      "type": "shape",
+      "name": "Scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 125.6,
+      "w": 1200,
+      "h": 502.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 0,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#2b1055f5"
+        },
+        {
+         "o": 0.55,
+         "c": "#2b1055d0"
+        },
+        {
+         "o": 1,
+         "c": "#2b105500"
+        }
+       ]
+      }
+     },
+     {
+      "id": "bg5f-overlay-city-3",
+      "type": "shape",
+      "name": "Category shape",
+      "shape": "rect",
+      "x": 37.68,
+      "y": 37.68,
+      "w": 148.1,
+      "h": 35.57,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ff8a65"
+      },
+      "radius": 5.024000000000001
+     },
+     {
+      "id": "bg5f-overlay-city-2",
+      "type": "text",
+      "name": "Category",
+      "x": 47.728,
+      "y": 42.704,
+      "w": 128,
+      "h": 25.52,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "City guide"
+       }
+      ],
+      "font": "inter",
+      "size": 17.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2b1055"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bg5f-overlay-city-4",
+      "type": "text",
+      "name": "Title",
+      "x": 37.68,
+      "y": 447,
+      "w": 936,
+      "h": 79.49,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "48 hours in a riverside city"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 86.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bg5f-overlay-city-5",
+      "type": "text",
+      "name": "Byline",
+      "x": 37.68,
+      "y": 541.56,
+      "w": 936,
+      "h": 23.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "By Lena Brooks  ·  Apr 12  ·  8 min"
+       }
+      ],
+      "font": "inter",
+      "size": 16.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#d5cfdd"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bg5f-overlay-city-6",
+      "type": "text",
+      "name": "Site",
+      "x": 720,
+      "y": 590.32,
+      "w": 442.32,
+      "h": 22.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "roamly.example"
+       }
+      ],
+      "font": "inter",
+      "size": 15.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#d5cfdd"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "city-01": {
+    "id": "city-01",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 851,
+    "url": "/templates/assets/city-01.webp",
+    "name": "city-01"
+   }
+  },
+  "meta": {
+   "templateId": "bg5f-overlay-city",
+   "locale": "en",
+   "tags": [
+    "blog graphic",
+    "blog banner",
+    "blog header",
+    "featured image",
+    "blog post image",
+    "article header",
+    "web banner",
+    "1200x628",
+    "social share image",
+    "open graph image",
+    "topic:travel",
+    "city guide",
+    "travel blog",
+    "purple",
+    "orange",
+    "moody",
+    "condensed type",
+    "english"
+   ]
+  }
+ }
+}

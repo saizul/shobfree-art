@@ -1,0 +1,6 @@
+---
+import View from '../../../../views/GalleryPage.astro';
+import { ANIMATED, pagedParams } from '../../../../lib/gallery';
+export function getStaticPaths() { return pagedParams(ANIMATED); }
+---
+<View lang="en" cat={ANIMATED} page={Number(Astro.params.n)} />

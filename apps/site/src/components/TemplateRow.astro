@@ -2,6 +2,7 @@
 /** Horizontally scrolling row of real template thumbnails (CSS scroll-snap; arrow buttons are a tiny progressive enhancement). */
 import type { TemplateMeta } from '@art/schema';
 import { num, type Lang } from '../lib/i18n';
+import { clipUrl, isAnimated } from '../lib/gallery';
 interface Props { lang: Lang; id: string; title: string; href: string; items: TemplateMeta[]; total: number }
 const { lang, id, title, href, items, total } = Astro.props;
 const H = 220; // display height of a card in px (CSS scales it down on phones)
@@ -11,8 +12,8 @@ const card = (t: TemplateMeta) => {
   return { w: Math.round(H * ar), iw: real >= 1 ? 400 : Math.round(400 * real), ih: real >= 1 ? Math.round(400 / real) : 400 };
 };
 const t = lang === 'bn'
-  ? { all: `সব দেখুন (${num('bn', total)})`, prev: 'আগেরগুলো', next: 'পরেরগুলো', open: 'এডিট করুন' }
-  : { all: `See all (${total})`, prev: 'Scroll back', next: 'Scroll forward', open: 'Preview' };
+  ? { all: 'সব দেখুন', prev: 'আগেরগুলো', next: 'পরেরগুলো', open: 'এডিট করুন' }
+  : { all: 'See all', prev: 'Scroll back', next: 'Scroll forward', open: 'Preview' };
 ---
 <section class="trow" aria-labelledby={`row-${id}`}>
   <div class="trow__head">
@@ -29,8 +30,8 @@ const t = lang === 'bn'
       const name = (lang === 'bn' && m.title.bn) || m.title.en;
       return (
         <li style={`--w:${c.w}px`}>
-          <a class="rcard" href={`/templates/t/${m.id}/`} data-tpl={m.id}>
-            <span class="rcard__mat"><img src={m.thumb} alt="" width={c.iw} height={c.ih} loading="lazy" decoding="async" /><span class="rcard__go" aria-hidden="true">{t.open}</span></span>
+          <a class="rcard" href={`/templates/t/${m.id}/`} data-tpl={m.id} data-clip={clipUrl(m)}>
+            <span class="rcard__mat"><img src={m.thumb} alt="" width={c.iw} height={c.ih} loading="lazy" decoding="async" /><span class="rcard__go" aria-hidden="true">{t.open}</span>{isAnimated(m) && <span class="tcard__anim"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>Animated</span>}</span>
             <span class="rcard__t">{name}</span>
           </a>
         </li>

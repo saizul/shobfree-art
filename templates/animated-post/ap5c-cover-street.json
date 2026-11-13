@@ -1,0 +1,514 @@
+{
+ "id": "ap5c-cover-street",
+ "title": {
+  "en": "Streetwear Zine Cover Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "portrait 4:5",
+  "instagram portrait",
+  "topic:fashion",
+  "fashion",
+  "clothing",
+  "style",
+  "outfit",
+  "apparel",
+  "streetwear",
+  "zine",
+  "magazine cover",
+  "urban",
+  "red",
+  "maroon",
+  "bold",
+  "condensed type",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton",
+  "inter",
+  "bebas-neue"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-cover-street",
+  "name": "Streetwear Zine Cover Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "ap5c-cover-street-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#991b1b"
+    },
+    "objects": [
+     {
+      "id": "ap5c-cover-street-0",
+      "type": "image",
+      "name": "Cover photo",
+      "asset": "shoes-01",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1350,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 50,
+       "w": 1200,
+       "h": 1500
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-street-1",
+      "type": "shape",
+      "name": "Scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 459,
+      "w": 1080,
+      "h": 891,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 0.45,
+         "c": "#000000a8"
+        },
+        {
+         "o": 1,
+         "c": "#000000e0"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-street-2",
+      "type": "shape",
+      "name": "Top scrim",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 459,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#000000b8"
+        },
+        {
+         "o": 0.6,
+         "c": "#00000080"
+        },
+        {
+         "o": 1,
+         "c": "#00000000"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-street-3",
+      "type": "text",
+      "name": "Masthead",
+      "x": 64.8,
+      "y": 43.2,
+      "w": 950.4,
+      "h": 233.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "KERB"
+       }
+      ],
+      "font": "anton",
+      "size": 233.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 900,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-street-4",
+      "type": "text",
+      "name": "Issue line",
+      "x": 64.8,
+      "y": 292.7,
+      "w": 950.4,
+      "h": 35.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Vol. 3  |  Free zine"
+       }
+      ],
+      "font": "inter",
+      "size": 24.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "bgBox": {
+       "c": "#141414",
+       "pad": 8.64,
+       "radius": 4.32
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-street-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 64.8,
+      "y": 824.04,
+      "w": 760.32,
+      "h": 223.56,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Street style, city by city"
+       }
+      ],
+      "font": "bebas-neue",
+      "size": 121.5,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.92,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-street-6",
+      "type": "shape",
+      "name": "Line mark 1",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1087.56,
+      "w": 32.4,
+      "h": 4.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 400,
+        "delayMs": 1900
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-street-7",
+      "type": "text",
+      "name": "Cover line 1",
+      "x": 113.4,
+      "y": 1074.6,
+      "w": 760.32,
+      "h": 43.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sneaker drops of the month"
+       }
+      ],
+      "font": "inter",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 1900
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-street-8",
+      "type": "shape",
+      "name": "Line mark 2",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1152.95,
+      "w": 32.4,
+      "h": 4.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 400,
+        "delayMs": 2150
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-street-9",
+      "type": "text",
+      "name": "Cover line 2",
+      "x": 113.4,
+      "y": 1139.99,
+      "w": 760.32,
+      "h": 43.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thrift hunting in Riverton"
+       }
+      ],
+      "font": "inter",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 2150
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-street-a",
+      "type": "shape",
+      "name": "Line mark 3",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1218.34,
+      "w": 32.4,
+      "h": 4.32,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 400,
+        "delayMs": 2400
+       }
+      }
+     },
+     {
+      "id": "ap5c-cover-street-b",
+      "type": "text",
+      "name": "Cover line 3",
+      "x": 113.4,
+      "y": 1205.38,
+      "w": 760.32,
+      "h": 43.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The cap is back"
+       }
+      ],
+      "font": "inter",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 600,
+        "delayMs": 2400
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {
+   "shoes-01": {
+    "id": "shoes-01",
+    "mime": "image/webp",
+    "w": 1200,
+    "h": 1600,
+    "url": "/templates/assets/shoes-01.webp",
+    "name": "shoes-01"
+   }
+  },
+  "meta": {
+   "templateId": "ap5c-cover-street",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "portrait 4:5",
+    "instagram portrait",
+    "topic:fashion",
+    "fashion",
+    "clothing",
+    "style",
+    "outfit",
+    "apparel",
+    "streetwear",
+    "zine",
+    "magazine cover",
+    "urban",
+    "red",
+    "maroon",
+    "bold",
+    "condensed type",
+    "english"
+   ]
+  }
+ }
+}

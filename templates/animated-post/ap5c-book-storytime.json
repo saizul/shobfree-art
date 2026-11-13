@@ -1,0 +1,740 @@
+{
+ "id": "ap5c-book-storytime",
+ "title": {
+  "en": "Story Time Saturday Book Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "square 1:1",
+  "topic:kids",
+  "topic:education",
+  "kids",
+  "children",
+  "family",
+  "parents",
+  "story time",
+  "library",
+  "reading",
+  "storybook",
+  "lavender",
+  "purple",
+  "gentle",
+  "modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "nunito",
+  "shrikhand"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f3f0ff",
+  "#2e1065",
+  "#6d28d9",
+  "#f0abfc",
+  "#5b21b6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-book-storytime",
+  "name": "Story Time Saturday Book Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ap5c-book-storytime-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.5,
+     "cy": 0.75,
+     "r": 0.9,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ead8fe"
+      },
+      {
+       "o": 1,
+       "c": "#f3f0ff"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ap5c-book-storytime-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 928.8,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Riverton Library"
+       }
+      ],
+      "font": "nunito",
+      "size": 27,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-storytime-l",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 129.6,
+      "w": 928.8,
+      "h": 50.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Story Time Saturday"
+       }
+      ],
+      "font": "shrikhand",
+      "size": 46.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-storytime-m",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 205.74,
+      "w": 928.8,
+      "h": 45.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Songs, puppets and picture books."
+       }
+      ],
+      "font": "nunito",
+      "size": 30.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 750
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-storytime-r",
+      "type": "group",
+      "name": "Open book",
+      "x": 152.28,
+      "y": 607.31,
+      "w": 775.44,
+      "h": 289.09,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-book-storytime-n",
+        "type": "shape",
+        "name": "Book cover",
+        "shape": "rect",
+        "x": 152.28,
+        "y": 628.91,
+        "w": 775.44,
+        "h": 267.49,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#6d28d9"
+        },
+        "radius": 16.200000000000003
+       },
+       {
+        "id": "ap5c-book-storytime-o",
+        "type": "shape",
+        "name": "Left page",
+        "shape": "path",
+        "x": 168.48,
+        "y": 607.31,
+        "w": 743.04,
+        "h": 267.49,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#fffdf6"
+        },
+        "d": "M371.52 32.099328C267.4944 0 104.02560000000001 0 0 21.399552V267.4944C104.02560000000001 246.09484799999998 267.4944 246.09484799999998 371.52 267.4944Z",
+        "stroke": {
+         "c": "#b694ec",
+         "w": 2.16
+        }
+       },
+       {
+        "id": "ap5c-book-storytime-p",
+        "type": "shape",
+        "name": "Right page",
+        "shape": "path",
+        "x": 168.48,
+        "y": 607.31,
+        "w": 743.04,
+        "h": 267.49,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#fffaf0"
+        },
+        "d": "M371.52 32.099328C475.5456 0 639.0143999999999 0 743.04 21.399552V267.4944C639.0143999999999 246.09484799999998 475.5456 246.09484799999998 371.52 267.4944Z",
+        "stroke": {
+         "c": "#b694ec",
+         "w": 2.16
+        }
+       },
+       {
+        "id": "ap5c-book-storytime-q",
+        "type": "shape",
+        "name": "Text lines",
+        "shape": "path",
+        "x": 168.48,
+        "y": 607.31,
+        "w": 743.04,
+        "h": 267.49,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#57534e40"
+        },
+        "d": "M62.1 85.6H309.4Q312.1 85.6 312.1 88.3V88.3Q312.1 91 309.4 91H62.1Q59.4 91 59.4 88.3V88.3Q59.4 85.6 62.1 85.6ZM433.7 85.6H680.9Q683.6 85.6 683.6 88.3V88.3Q683.6 91 680.9 91H433.7Q431 91 431 88.3V88.3Q431 85.6 433.7 85.6ZM62.1 125.7H309.4Q312.1 125.7 312.1 128.4V128.4Q312.1 131.1 309.4 131.1H62.1Q59.4 131.1 59.4 128.4V128.4Q59.4 125.7 62.1 125.7ZM433.7 125.7H680.9Q683.6 125.7 683.6 128.4V128.4Q683.6 131.1 680.9 131.1H433.7Q431 131.1 431 128.4V128.4Q431 125.7 433.7 125.7ZM62.1 165.8H309.4Q312.1 165.8 312.1 168.5V168.5Q312.1 171.2 309.4 171.2H62.1Q59.4 171.2 59.4 168.5V168.5Q59.4 165.8 62.1 165.8ZM433.7 165.8H680.9Q683.6 165.8 683.6 168.5V168.5Q683.6 171.2 680.9 171.2H433.7Q431 171.2 431 168.5V168.5Q431 165.8 433.7 165.8ZM62.1 206H309.4Q312.1 206 312.1 208.7V208.7Q312.1 211.4 309.4 211.4H62.1Q59.4 211.4 59.4 208.7V208.7Q59.4 206 62.1 206ZM433.7 206H680.9Q683.6 206 683.6 208.7V208.7Q683.6 211.4 680.9 211.4H433.7Q431 211.4 431 208.7V208.7Q431 206 433.7 206Z"
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-storytime-s",
+      "type": "shape",
+      "name": "Moon",
+      "shape": "path",
+      "x": 464.4,
+      "y": 283.31,
+      "w": 151.2,
+      "h": 151.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd86b"
+      },
+      "d": "M93.74400000000001 0A75.60000000000001 75.60000000000001 0 1 0 151.20000000000002 93.74400000000001A60.48000000000001 60.48000000000001 0 1 1 93.74400000000001 0Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1100
+       },
+       "emphasis": {
+        "type": "hop",
+        "ms": 2600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-storytime-t",
+      "type": "shape",
+      "name": "Star 1",
+      "shape": "path",
+      "x": 253.62,
+      "y": 528,
+      "w": 35.68,
+      "h": 35.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd86b"
+      },
+      "d": "M17.8 0Q23.5 12.1 35.7 17.8Q23.5 23.5 17.8 35.7Q12.1 23.5 0 17.8Q12.1 12.1 17.8 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-storytime-u",
+      "type": "shape",
+      "name": "Star 2",
+      "shape": "path",
+      "x": 302.16,
+      "y": 456.81,
+      "w": 56.02,
+      "h": 56.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0abfc"
+      },
+      "d": "M28 0Q37 19 56 28Q37 37 28 56Q19 37 0 28Q19 19 28 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1420
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-storytime-v",
+      "type": "shape",
+      "name": "Star 3",
+      "shape": "path",
+      "x": 404.72,
+      "y": 437.46,
+      "w": 40.87,
+      "h": 40.87,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd86b"
+      },
+      "d": "M20.4 0Q27 13.9 40.9 20.4Q27 27 20.4 40.9Q13.9 27 0 20.4Q13.9 13.9 20.4 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1540
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-storytime-w",
+      "type": "shape",
+      "name": "Star 4",
+      "shape": "path",
+      "x": 518.85,
+      "y": 423.83,
+      "w": 42.3,
+      "h": 42.3,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0abfc"
+      },
+      "d": "M21.1 0Q27.9 14.4 42.3 21.1Q27.9 27.9 21.1 42.3Q14.4 27.9 0 21.1Q14.4 14.4 21.1 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1660
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-storytime-x",
+      "type": "shape",
+      "name": "Star 5",
+      "shape": "path",
+      "x": 635.16,
+      "y": 438.96,
+      "w": 39.37,
+      "h": 39.37,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd86b"
+      },
+      "d": "M19.7 0Q26 13.4 39.4 19.7Q26 26 19.7 39.4Q13.4 26 0 19.7Q13.4 13.4 19.7 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1780
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-storytime-y",
+      "type": "shape",
+      "name": "Star 6",
+      "shape": "path",
+      "x": 734.35,
+      "y": 481.87,
+      "w": 30.96,
+      "h": 30.96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f0abfc"
+      },
+      "d": "M15.5 0Q20.4 10.5 31 15.5Q20.4 20.4 15.5 31Q10.5 20.4 0 15.5Q10.5 10.5 15.5 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1900
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-storytime-z",
+      "type": "shape",
+      "name": "Star 7",
+      "shape": "path",
+      "x": 792.77,
+      "y": 532.14,
+      "w": 31.54,
+      "h": 31.54,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd86b"
+      },
+      "d": "M15.8 0Q20.8 10.7 31.5 15.8Q20.8 20.8 15.8 31.5Q10.7 20.8 0 15.8Q10.7 10.7 15.8 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2020
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-storytime-11",
+      "type": "shape",
+      "name": "Info chip 1",
+      "shape": "rect",
+      "x": 203.88,
+      "y": 928.8,
+      "w": 223.56,
+      "h": 61.59,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 30.795,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 2300
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-storytime-10",
+      "type": "text",
+      "name": "Info 1",
+      "x": 221.28,
+      "y": 939,
+      "w": 189,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Every Sat"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 2300
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-storytime-13",
+      "type": "shape",
+      "name": "Info chip 2",
+      "shape": "rect",
+      "x": 444.72,
+      "y": 928.8,
+      "w": 143.56,
+      "h": 61.59,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 30.795,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 2480
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-storytime-12",
+      "type": "text",
+      "name": "Info 2",
+      "x": 462.28,
+      "y": 939,
+      "w": 109,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "11 AM"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 2480
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-storytime-15",
+      "type": "shape",
+      "name": "Info chip 3",
+      "shape": "rect",
+      "x": 605.56,
+      "y": 928.8,
+      "w": 270.56,
+      "h": 61.59,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 30.795,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 2660
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-storytime-14",
+      "type": "text",
+      "name": "Info 3",
+      "x": 623.28,
+      "y": 939,
+      "w": 236,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kids corner"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 2660
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5c-book-storytime",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "square 1:1",
+    "topic:kids",
+    "topic:education",
+    "kids",
+    "children",
+    "family",
+    "parents",
+    "story time",
+    "library",
+    "reading",
+    "storybook",
+    "lavender",
+    "purple",
+    "gentle",
+    "modern",
+    "english"
+   ]
+  }
+ }
+}

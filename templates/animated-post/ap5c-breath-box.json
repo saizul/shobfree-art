@@ -1,0 +1,551 @@
+{
+ "id": "ap5c-breath-box",
+ "title": {
+  "en": "Box Breathing Calm Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "square 1:1",
+  "topic:health",
+  "health",
+  "wellness",
+  "wellbeing",
+  "healthy habits",
+  "breathing exercise",
+  "mindfulness",
+  "anxiety relief",
+  "calm",
+  "mental health",
+  "lavender",
+  "purple",
+  "gentle",
+  "script",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f3f0ff",
+  "#2e1065",
+  "#6d28d9",
+  "#f0abfc",
+  "#5b21b6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-breath-box",
+  "name": "Box Breathing Calm Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ap5c-breath-box-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.5,
+     "cy": 0.5,
+     "r": 0.8,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f8f6ff"
+      },
+      {
+       "o": 1,
+       "c": "#e9e3ff"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ap5c-breath-box-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 928.8,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "One minute reset"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 27,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d9"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-breath-box-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 129.6,
+      "w": 928.8,
+      "h": 107.94,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Breathe with the circle"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 102.8,
+      "weight": 500,
+      "italic": true,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "ap5c-breath-box-2",
+      "type": "shape",
+      "name": "Rings",
+      "shape": "path",
+      "x": 302.4,
+      "y": 280.74,
+      "w": 475.2,
+      "h": 475.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#6d28d959"
+      },
+      "d": "M0 237.6A237.6 237.6 0 1 1 475.2 237.6A237.6 237.6 0 1 1 0 237.6ZM2.7 237.6A234.9 234.9 0 1 0 472.5 237.6A234.9 234.9 0 1 0 2.7 237.6ZM79.2 237.6A158.4 158.4 0 1 1 396 237.6A158.4 158.4 0 1 1 79.2 237.6ZM81.9 237.6A155.7 155.7 0 1 0 393.3 237.6A155.7 155.7 0 1 0 81.9 237.6ZM158.4 237.6A79.2 79.2 0 1 1 316.8 237.6A79.2 79.2 0 1 1 158.4 237.6ZM161.1 237.6A76.5 76.5 0 1 0 314.1 237.6A76.5 76.5 0 1 0 161.1 237.6Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 500
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 8000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-breath-box-3",
+      "type": "shape",
+      "name": "Breathing orb",
+      "shape": "ellipse",
+      "x": 368.93,
+      "y": 347.27,
+      "w": 342.14,
+      "h": 342.14,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.45,
+       "cy": 0.4,
+       "r": 0.7,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#f7d1fd"
+        },
+        {
+         "o": 1,
+         "c": "#6d28d9d9"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 800,
+        "delayMs": 700
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 8000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-breath-box-4",
+      "type": "text",
+      "name": "Orb word",
+      "x": 397.44,
+      "y": 487,
+      "w": 285.12,
+      "h": 63.53,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "breathe"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 60.5,
+      "weight": 500,
+      "italic": true,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#16130f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1200
+       }
+      }
+     },
+     {
+      "id": "ap5c-breath-box-6",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 181.8,
+      "y": 799.14,
+      "w": 236.4,
+      "h": 68.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 34.288000000000004,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 600,
+        "delayMs": 1700
+       }
+      }
+     },
+     {
+      "id": "ap5c-breath-box-5",
+      "type": "text",
+      "name": "Button text",
+      "x": 209.5,
+      "y": 815.18,
+      "w": 181,
+      "h": 36.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Inhale 4"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 29.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 600,
+        "delayMs": 1700
+       }
+      }
+     },
+     {
+      "id": "ap5c-breath-box-8",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 439.8,
+      "y": 799.14,
+      "w": 197.4,
+      "h": 68.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 34.288000000000004,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 600,
+        "delayMs": 2200
+       }
+      }
+     },
+     {
+      "id": "ap5c-breath-box-7",
+      "type": "text",
+      "name": "Button text",
+      "x": 467.5,
+      "y": 815.18,
+      "w": 142,
+      "h": 36.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Hold 4"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 29.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 600,
+        "delayMs": 2200
+       }
+      }
+     },
+     {
+      "id": "ap5c-breath-box-a",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 658.8,
+      "y": 799.14,
+      "w": 239.4,
+      "h": 68.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 34.288000000000004,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 600,
+        "delayMs": 2700
+       }
+      }
+     },
+     {
+      "id": "ap5c-breath-box-9",
+      "type": "text",
+      "name": "Button text",
+      "x": 686.5,
+      "y": 815.18,
+      "w": 184,
+      "h": 36.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Exhale 4"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 29.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#2e1065"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 600,
+        "delayMs": 2700
+       }
+      }
+     },
+     {
+      "id": "ap5c-breath-box-b",
+      "type": "text",
+      "name": "Subheading",
+      "x": 140.4,
+      "y": 896.34,
+      "w": 799.2,
+      "h": 49.14,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Repeat four times whenever your day feels loud."
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 35.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 3300
+       }
+      }
+     },
+     {
+      "id": "ap5c-breath-box-c",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 972,
+      "w": 928.8,
+      "h": 32.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@quietminute"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 25.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#5b21b6"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 3400
+       }
+      }
+     }
+    ],
+    "durationMs": 9000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5c-breath-box",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "square 1:1",
+    "topic:health",
+    "health",
+    "wellness",
+    "wellbeing",
+    "healthy habits",
+    "breathing exercise",
+    "mindfulness",
+    "anxiety relief",
+    "calm",
+    "mental health",
+    "lavender",
+    "purple",
+    "gentle",
+    "script",
+    "english"
+   ]
+  }
+ }
+}

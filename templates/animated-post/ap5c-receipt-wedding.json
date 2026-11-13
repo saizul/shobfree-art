@@ -1,0 +1,828 @@
+{
+ "id": "ap5c-receipt-wedding",
+ "title": {
+  "en": "Wedding Budget Receipt Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "square 1:1",
+  "topic:finance",
+  "topic:love",
+  "finance",
+  "money",
+  "personal finance",
+  "money tips",
+  "wedding budget",
+  "planning",
+  "event budget",
+  "receipt",
+  "pink",
+  "rose",
+  "soft",
+  "script",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "space-mono",
+  "cormorant-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-receipt-wedding",
+  "name": "Wedding Budget Receipt Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "ap5c-receipt-wedding-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fbf5f3"
+      },
+      {
+       "o": 1,
+       "c": "#f6e7e2"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ap5c-receipt-wedding-3",
+      "type": "group",
+      "name": "Receipt paper",
+      "x": 464.4,
+      "y": 64.8,
+      "w": 540,
+      "h": 600.48,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-receipt-wedding-0",
+        "type": "shape",
+        "name": "Receipt",
+        "shape": "path",
+        "x": 464.4,
+        "y": 64.8,
+        "w": 540,
+        "h": 600.48,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#fffdf8"
+        },
+        "d": "M0 0L540 0L540 600.5L540 600.5L501.4 583.2L462.9 600.5L424.3 583.2L385.7 600.5L347.1 583.2L308.6 600.5L270 583.2L231.4 600.5L192.9 583.2L154.3 600.5L115.7 583.2L77.1 600.5L38.6 583.2L0 600.5Z",
+        "shadow": {
+         "c": "#0000002e",
+         "x": 0,
+         "y": 10.8,
+         "blur": 43.2
+        }
+       },
+       {
+        "id": "ap5c-receipt-wedding-1",
+        "type": "text",
+        "name": "Receipt title",
+        "x": 496.8,
+        "y": 97.2,
+        "w": 475.2,
+        "h": 36.24,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "WEDDING BUDGET"
+         }
+        ],
+        "font": "space-mono",
+        "size": 30.2,
+        "weight": 700,
+        "align": "center",
+        "lineH": 1.2,
+        "letterSp": 0,
+        "fill": {
+         "t": "solid",
+         "c": "#1c1917"
+        },
+        "autoH": true
+       },
+       {
+        "id": "ap5c-receipt-wedding-2",
+        "type": "shape",
+        "name": "Rule",
+        "shape": "path",
+        "x": 496.8,
+        "y": 151.2,
+        "w": 475.2,
+        "h": 2.16,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 0H475.2",
+        "stroke": {
+         "c": "#78716c",
+         "w": 2.16,
+         "dash": [
+          8.64,
+          6.48
+         ]
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-4",
+      "type": "text",
+      "name": "Row 1",
+      "x": 496.8,
+      "y": 172.8,
+      "w": 324,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Venue"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-5",
+      "type": "text",
+      "name": "Amount 1",
+      "x": 761.4,
+      "y": 172.8,
+      "w": 210.6,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$2,800"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-6",
+      "type": "text",
+      "name": "Row 2",
+      "x": 496.8,
+      "y": 233.28,
+      "w": 324,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Food"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1120
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-7",
+      "type": "text",
+      "name": "Amount 2",
+      "x": 761.4,
+      "y": 233.28,
+      "w": 210.6,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$3,100"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1120
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-8",
+      "type": "text",
+      "name": "Row 3",
+      "x": 496.8,
+      "y": 293.76,
+      "w": 324,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dress & suit"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1340
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-9",
+      "type": "text",
+      "name": "Amount 3",
+      "x": 761.4,
+      "y": 293.76,
+      "w": 210.6,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$900"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1340
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-a",
+      "type": "text",
+      "name": "Row 4",
+      "x": 496.8,
+      "y": 354.24,
+      "w": 324,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Flowers"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1560
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-b",
+      "type": "text",
+      "name": "Amount 4",
+      "x": 761.4,
+      "y": 354.24,
+      "w": 210.6,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$450"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1560
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-c",
+      "type": "text",
+      "name": "Row 5",
+      "x": 496.8,
+      "y": 414.72,
+      "w": 324,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Photos"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1780
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-d",
+      "type": "text",
+      "name": "Amount 5",
+      "x": 761.4,
+      "y": 414.72,
+      "w": 210.6,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1,200"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1780
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-e",
+      "type": "text",
+      "name": "Row 6",
+      "x": 496.8,
+      "y": 475.2,
+      "w": 324,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Music"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 2000
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-f",
+      "type": "text",
+      "name": "Amount 6",
+      "x": 761.4,
+      "y": 475.2,
+      "w": 210.6,
+      "h": 33.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$550"
+       }
+      ],
+      "font": "space-mono",
+      "size": 28.1,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 2000
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-g",
+      "type": "shape",
+      "name": "Total rule",
+      "shape": "rect",
+      "x": 496.8,
+      "y": 541.08,
+      "w": 475.2,
+      "h": 3.24,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#292524"
+      },
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 800,
+        "delayMs": 2220
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-h",
+      "type": "text",
+      "name": "Total label",
+      "x": 496.8,
+      "y": 557.28,
+      "w": 216,
+      "h": 38.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "TOTAL"
+       }
+      ],
+      "font": "space-mono",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2420
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-i",
+      "type": "text",
+      "name": "Total",
+      "x": 680.4,
+      "y": 557.28,
+      "w": 291.6,
+      "h": 38.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$9,000"
+       }
+      ],
+      "font": "space-mono",
+      "size": 32.4,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#b91c1c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2520
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-j",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 345.6,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "On a budget"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-k",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 129.6,
+      "w": 345.6,
+      "h": 266.81,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Our $9k wedding, line by line"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 84.7,
+      "weight": 500,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "ap5c-receipt-wedding-l",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 972,
+      "w": 345.6,
+      "h": 32.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@littlewedding"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 25.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2900
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5c-receipt-wedding",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "square 1:1",
+    "topic:finance",
+    "topic:love",
+    "finance",
+    "money",
+    "personal finance",
+    "money tips",
+    "wedding budget",
+    "planning",
+    "event budget",
+    "receipt",
+    "pink",
+    "rose",
+    "soft",
+    "script",
+    "english"
+   ]
+  }
+ }
+}

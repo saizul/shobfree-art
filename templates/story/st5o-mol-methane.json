@@ -1,0 +1,654 @@
+{
+ "id": "st5o-mol-methane",
+ "title": {
+  "en": "Methane Molecule Story"
+ },
+ "category": "story",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "story"
+ },
+ "tags": [
+  "story",
+  "instagram story",
+  "facebook story",
+  "vertical",
+  "social media story",
+  "vertical 9:16",
+  "1080x1920",
+  "science",
+  "stem",
+  "facts",
+  "research",
+  "education",
+  "topic:science",
+  "topic:nature",
+  "science post",
+  "science facts",
+  "learning",
+  "curious",
+  "methane",
+  "molecule",
+  "chemistry story",
+  "black",
+  "lime green",
+  "energetic",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "sora",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st5o-mol-methane",
+  "name": "Methane Molecule Story",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "story"
+  },
+  "pages": [
+   {
+    "id": "st5o-mol-methane-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#18181b"
+      },
+      {
+       "o": 1,
+       "c": "#27272a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "st5o-mol-methane-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 163.2,
+      "w": 928.8,
+      "h": 35.13,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Molecule of the week"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 28.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st5o-mol-methane-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 217.2,
+      "w": 928.8,
+      "h": 94.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Methane"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 92.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st5o-mol-methane-2",
+      "type": "shape",
+      "name": "Bonds",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1920,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ababac"
+      },
+      "d": "M544.9 791.4L544.9 505.3L535.1 505.3L535.1 791.4ZM537.9 795.8L806.2 920.9L810.3 912.1L542.1 787ZM537.9 787L269.7 912.1L273.8 920.9L542.1 795.8ZM535.1 791.4L535.1 1059.6L544.9 1059.6L544.9 791.4Z"
+     },
+     {
+      "id": "st5o-mol-methane-5",
+      "type": "group",
+      "name": "Atom 1 group",
+      "x": 423.77,
+      "y": 675.15,
+      "w": 232.45,
+      "h": 232.45,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "st5o-mol-methane-3",
+        "type": "shape",
+        "name": "Atom 1",
+        "shape": "ellipse",
+        "x": 423.77,
+        "y": 675.15,
+        "w": 232.45,
+        "h": 232.45,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "radial",
+         "cx": 0.35,
+         "cy": 0.3,
+         "r": 0.8,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#79797e"
+          },
+          {
+           "o": 1,
+           "c": "#3f3f46"
+          }
+         ]
+        },
+        "stroke": {
+         "c": "#00000026",
+         "w": 2.16
+        }
+       },
+       {
+        "id": "st5o-mol-methane-4",
+        "type": "text",
+        "name": "Atom label 1",
+        "x": 423.77,
+        "y": 744,
+        "w": 232.45,
+        "h": 94.86,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "C"
+         }
+        ],
+        "font": "sora",
+        "size": 93,
+        "weight": 800,
+        "align": "center",
+        "lineH": 1.02,
+        "letterSp": -0.02,
+        "fill": {
+         "t": "solid",
+         "c": "#ffffff"
+        },
+        "autoH": true
+       }
+      ]
+     },
+     {
+      "id": "st5o-mol-methane-8",
+      "type": "group",
+      "name": "Atom 2 group",
+      "x": 470.26,
+      "y": 435.55,
+      "w": 139.47,
+      "h": 139.47,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "st5o-mol-methane-6",
+        "type": "shape",
+        "name": "Atom 2",
+        "shape": "ellipse",
+        "x": 470.26,
+        "y": 435.55,
+        "w": 139.47,
+        "h": 139.47,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "radial",
+         "cx": 0.35,
+         "cy": 0.3,
+         "r": 0.8,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#f5f8fb"
+          },
+          {
+           "o": 1,
+           "c": "#f1f5f9"
+          }
+         ]
+        },
+        "stroke": {
+         "c": "#00000026",
+         "w": 2.16
+        }
+       },
+       {
+        "id": "st5o-mol-methane-7",
+        "type": "text",
+        "name": "Atom label 2",
+        "x": 470.26,
+        "y": 477,
+        "w": 139.47,
+        "h": 56.92,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "H"
+         }
+        ],
+        "font": "sora",
+        "size": 55.8,
+        "weight": 800,
+        "align": "center",
+        "lineH": 1.02,
+        "letterSp": -0.02,
+        "fill": {
+         "t": "solid",
+         "c": "#16130f"
+        },
+        "autoH": true
+       }
+      ]
+     },
+     {
+      "id": "st5o-mol-methane-b",
+      "type": "group",
+      "name": "Atom 3 group",
+      "x": 738.48,
+      "y": 846.81,
+      "w": 139.47,
+      "h": 139.47,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "st5o-mol-methane-9",
+        "type": "shape",
+        "name": "Atom 3",
+        "shape": "ellipse",
+        "x": 738.48,
+        "y": 846.81,
+        "w": 139.47,
+        "h": 139.47,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "radial",
+         "cx": 0.35,
+         "cy": 0.3,
+         "r": 0.8,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#f5f8fb"
+          },
+          {
+           "o": 1,
+           "c": "#f1f5f9"
+          }
+         ]
+        },
+        "stroke": {
+         "c": "#00000026",
+         "w": 2.16
+        }
+       },
+       {
+        "id": "st5o-mol-methane-a",
+        "type": "text",
+        "name": "Atom label 3",
+        "x": 738.48,
+        "y": 888,
+        "w": 139.47,
+        "h": 56.92,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "H"
+         }
+        ],
+        "font": "sora",
+        "size": 55.8,
+        "weight": 800,
+        "align": "center",
+        "lineH": 1.02,
+        "letterSp": -0.02,
+        "fill": {
+         "t": "solid",
+         "c": "#16130f"
+        },
+        "autoH": true
+       }
+      ]
+     },
+     {
+      "id": "st5o-mol-methane-e",
+      "type": "group",
+      "name": "Atom 4 group",
+      "x": 202.05,
+      "y": 846.81,
+      "w": 139.47,
+      "h": 139.47,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "st5o-mol-methane-c",
+        "type": "shape",
+        "name": "Atom 4",
+        "shape": "ellipse",
+        "x": 202.05,
+        "y": 846.81,
+        "w": 139.47,
+        "h": 139.47,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "radial",
+         "cx": 0.35,
+         "cy": 0.3,
+         "r": 0.8,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#f5f8fb"
+          },
+          {
+           "o": 1,
+           "c": "#f1f5f9"
+          }
+         ]
+        },
+        "stroke": {
+         "c": "#00000026",
+         "w": 2.16
+        }
+       },
+       {
+        "id": "st5o-mol-methane-d",
+        "type": "text",
+        "name": "Atom label 4",
+        "x": 202.05,
+        "y": 888,
+        "w": 139.47,
+        "h": 56.92,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "H"
+         }
+        ],
+        "font": "sora",
+        "size": 55.8,
+        "weight": 800,
+        "align": "center",
+        "lineH": 1.02,
+        "letterSp": -0.02,
+        "fill": {
+         "t": "solid",
+         "c": "#16130f"
+        },
+        "autoH": true
+       }
+      ]
+     },
+     {
+      "id": "st5o-mol-methane-h",
+      "type": "group",
+      "name": "Atom 5 group",
+      "x": 470.26,
+      "y": 989.86,
+      "w": 139.47,
+      "h": 139.47,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "st5o-mol-methane-f",
+        "type": "shape",
+        "name": "Atom 5",
+        "shape": "ellipse",
+        "x": 470.26,
+        "y": 989.86,
+        "w": 139.47,
+        "h": 139.47,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "radial",
+         "cx": 0.35,
+         "cy": 0.3,
+         "r": 0.8,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#f5f8fb"
+          },
+          {
+           "o": 1,
+           "c": "#f1f5f9"
+          }
+         ]
+        },
+        "stroke": {
+         "c": "#00000026",
+         "w": 2.16
+        }
+       },
+       {
+        "id": "st5o-mol-methane-g",
+        "type": "text",
+        "name": "Atom label 5",
+        "x": 470.26,
+        "y": 1031,
+        "w": 139.47,
+        "h": 56.92,
+        "rot": 0,
+        "opacity": 1,
+        "runs": [
+         {
+          "text": "H"
+         }
+        ],
+        "font": "sora",
+        "size": 55.8,
+        "weight": 800,
+        "align": "center",
+        "lineH": 1.02,
+        "letterSp": -0.02,
+        "fill": {
+         "t": "solid",
+         "c": "#16130f"
+        },
+        "autoH": true
+       }
+      ]
+     },
+     {
+      "id": "st5o-mol-methane-i",
+      "type": "shape",
+      "name": "Orbit ring",
+      "shape": "path",
+      "x": 92.98,
+      "y": 344.36,
+      "w": 894.04,
+      "h": 894.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e63533"
+      },
+      "d": "M447 0A447 447 0 1 1 446.2 0L446.2 3.2A443.8 443.8 0 1 0 447 3.2Z"
+     },
+     {
+      "id": "st5o-mol-methane-j",
+      "type": "text",
+      "name": "Formula",
+      "x": 75.6,
+      "y": 1270.8,
+      "w": 928.8,
+      "h": 61.71,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "CH4"
+       }
+      ],
+      "font": "sora",
+      "size": 60.5,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st5o-mol-methane-k",
+      "type": "text",
+      "name": "Fact",
+      "x": 75.6,
+      "y": 1349.79,
+      "w": 928.8,
+      "h": 113.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "One carbon with four hydrogens in a tetrahedron. The main part of natural gas."
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 37.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "autoH": true
+     },
+     {
+      "id": "st5o-mol-methane-l",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 1635.84,
+      "w": 928.8,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "@labnotes.daily"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4c4cc"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "st5o-mol-methane",
+   "locale": "en",
+   "tags": [
+    "story",
+    "instagram story",
+    "facebook story",
+    "vertical",
+    "social media story",
+    "vertical 9:16",
+    "1080x1920",
+    "science",
+    "stem",
+    "facts",
+    "research",
+    "education",
+    "topic:science",
+    "topic:nature",
+    "science post",
+    "science facts",
+    "learning",
+    "curious",
+    "methane",
+    "molecule",
+    "chemistry story",
+    "black",
+    "lime green",
+    "energetic",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

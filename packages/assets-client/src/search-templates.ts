@@ -68,8 +68,15 @@ export const SYNONYMS: Record<string, string[]> = {
   logo: ['logo'], brand: ['logo', 'business-card'], ticket: ['event-ticket'], event: ['event-ticket', 'invitation', 'poster'],
   quote: ['quote'], quotes: ['quote'], motivation: ['quote', 'motivation'], meme: ['meme', 'humor'], funny: ['meme', 'humor'],
   schedule: ['calendar', 'planner'], todo: ['planner'], notice: ['notice', 'announcement'], news: ['newsletter', 'news'],
-  shirt: ['tshirt'], 't-shirt': ['tshirt'], tee: ['tshirt'], label: ['label'], sticker: ['label'],
+  shirt: ['tshirt'], 't-shirt': ['tshirt'], tee: ['tshirt'], label: ['label'], sticker: ['label', 'gif-sticker'],
+  // animated templates (WP20): wave-5 templates are tagged "animated"; the categories cover older ones
+  animated: ['animated', 'video', 'reel', 'animated-post'], animation: ['animated', 'video', 'reel', 'animated-post'],
+  motion: ['animated', 'video'], moving: ['animated', 'video'], gif: ['gif-sticker', 'animated'], video: ['video', 'reel', 'animated'],
+  reel: ['reel', 'animated'], reels: ['reel', 'animated'], tiktok: ['reel', 'animated'], shorts: ['reel', 'animated'],
 };
+
+/** Query words that ask for moving templates (WP20). */
+export const MOTION_INTENT = new Set(['animated', 'animation', 'motion', 'moving', 'gif', 'video', 'reel', 'reels', 'tiktok', 'shorts']);
 
 const STOP = new Set(['the', 'and', 'for', 'of', 'a', 'an', 'to', 'in', 'with', 'my', 'your', 'template', 'templates', 'design', 'designs']);
 
@@ -164,7 +171,8 @@ export function buildTemplateIndex<T extends SearchableTemplate>(docs: T[]): Tem
   else {
     // one per category, round-robin, so "popular" shows variety
     const byCat = new Map<string, number[]>();
-    order.forEach((i) => { const c = docs[i]!.category; byCat.set(c, [...(byCat.get(c) ?? []), i]); });
+    // push (not spread-copy): the copy was quadratic per category at 10,000 templates
+    order.forEach((i) => { const c = docs[i]!.category; let l = byCat.get(c); if (!l) byCat.set(c, (l = [])); l.push(i); });
     popular = [];
     const lists = [...byCat.values()];
     for (let k = 0; popular.length < docs.length; k++) for (const l of lists) if (l[k] !== undefined) popular.push(l[k]!);
@@ -215,6 +223,13 @@ export function searchTemplateIndex<T extends SearchableTemplate>(ix: TemplateSe
   let words = tokenize(q);
   if (words.length > 1) { const f = words.filter((w) => !STOP.has(w)); if (f.length) words = f; }
   if (!words.length) return finish(ix.popular, 'popular', [], '');
+
+  // 0. animation intent ("gif", "animation", "reel" …): animated templates first, before look-alikes such as "gift"
+  if (words.length === 1 && MOTION_INTENT.has(words[0]!)) {
+    const syn = SYNONYMS[words[0]!]!;
+    const s = combine(syn.map((x) => scoreTokens(ix, tokenize(x).concat(x).map((t): [string, number] => [t, 1]))), true);
+    if (nonEmpty(s)) return finish(s, 'synonym', syn, '');
+  }
 
   // 1. exact / prefix
   const exact = combine(words.map((w) => scoreTokens(ix, [[w, 2], ...prefixTokens(ix.vocab, w).filter((t) => t !== w).map((t): [string, number] => [t, w.length === 1 ? 0.6 : 1.2])])), false);

@@ -1,0 +1,698 @@
+{
+ "id": "ds5g-lobby-hotel",
+ "title": {
+  "en": "Hotel Lobby Welcome Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "static",
+  "topic:travel",
+  "topic:business",
+  "lobby screen",
+  "hotel screen",
+  "welcome screen",
+  "guest information",
+  "hospitality",
+  "ivory",
+  "navy",
+  "gold",
+  "elegant",
+  "classic",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cinzel",
+  "eb-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-lobby-hotel",
+  "name": "Hotel Lobby Welcome Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-lobby-hotel-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 160,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fffdf7"
+      },
+      {
+       "o": 1,
+       "c": "#f8f1e2"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ds5g-lobby-hotel-0",
+      "type": "shape",
+      "name": "Info panel",
+      "shape": "rect",
+      "x": 1267.2,
+      "y": 0,
+      "w": 652.8,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      }
+     },
+     {
+      "id": "ds5g-lobby-hotel-1",
+      "type": "shape",
+      "name": "Soft shape",
+      "shape": "path",
+      "x": -192,
+      "y": 486,
+      "w": 1056,
+      "h": 1056,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a321f"
+      },
+      "d": "M996.8 528C994.6 651.2 968.9 803.5 890.8 890.8C812.7 978.1 656.5 1044.3 528 1051.9C399.5 1059.5 210.5 1023.6 119.7 936.3C28.9 849 -28.5 652.2 -16.6 528C-4.7 403.8 100.2 289 190.9 190.9C281.7 92.8 409.1 -54 528 -60.5C646.9 -67.1 826.1 53.7 904.2 151.8C982.3 249.9 999.1 404.8 996.8 528Z"
+     },
+     {
+      "id": "ds5g-lobby-hotel-2",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "path",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 64.8,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "d": "M16.2 0H48.6Q64.8 0 64.8 16.2V48.6Q64.8 64.8 48.6 64.8H16.2Q0 64.8 0 48.6V16.2Q0 0 16.2 0Z"
+     },
+     {
+      "id": "ds5g-lobby-hotel-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 162,
+      "y": 88.56,
+      "w": 1029.6,
+      "h": 43.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Harbourview Hotel"
+       }
+      ],
+      "font": "cinzel",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-hotel-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 343.51,
+      "w": 1116,
+      "h": 45.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Welcome"
+       }
+      ],
+      "font": "cinzel",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-hotel-5",
+      "type": "text",
+      "name": "Welcome message",
+      "x": 75.6,
+      "y": 410.99,
+      "w": 1116,
+      "h": 340.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "We are delighted to have you with us"
+       }
+      ],
+      "font": "cinzel",
+      "size": 105,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0.08,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-hotel-6",
+      "type": "text",
+      "name": "Subtitle",
+      "x": 75.6,
+      "y": 783.59,
+      "w": 1116,
+      "h": 60.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Breakfast is served 7–10:30 AM in the Garden Room."
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 42,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-hotel-7",
+      "type": "shape",
+      "name": "Clock face",
+      "shape": "ellipse",
+      "x": 1496.4,
+      "y": 97.2,
+      "w": 194.4,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff14"
+      }
+     },
+     {
+      "id": "ds5g-lobby-hotel-8",
+      "type": "shape",
+      "name": "Clock ticks",
+      "shape": "path",
+      "x": 1496.4,
+      "y": 97.2,
+      "w": 194.4,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "d": "M95 19.4L95 1.9L99.4 1.9L99.4 19.4ZM138.1 22L143 13.6L146.7 15.8L141.8 24.2ZM170.2 52.6L178.6 47.7L180.8 51.4L172.4 56.3ZM175 95L192.5 95L192.5 99.4L175 99.4ZM172.4 138.1L180.8 143L178.6 146.7L170.2 141.8ZM141.8 170.2L146.7 178.6L143 180.8L138.1 172.4ZM99.4 175L99.4 192.5L95 192.5L95 175ZM56.3 172.4L51.4 180.8L47.7 178.6L52.6 170.2ZM24.2 141.8L15.8 146.7L13.6 143L22 138.1ZM19.4 99.4L1.9 99.4L1.9 95L19.4 95ZM22 56.3L13.6 51.4L15.8 47.7L24.2 52.6ZM52.6 24.2L47.7 15.8L51.4 13.6L56.3 22Z"
+     },
+     {
+      "id": "ds5g-lobby-hotel-9",
+      "type": "shape",
+      "name": "Clock hands",
+      "shape": "path",
+      "x": 1496.4,
+      "y": 97.2,
+      "w": 194.4,
+      "h": 194.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      },
+      "d": "M95.6 100L48.4 72.8L51.7 67.2L98.8 94.4ZM90.7 97.2A6.5 6.5 0 1 1 103.7 97.2A6.5 6.5 0 1 1 90.7 97.2ZM96.1 95.3L160.1 58.4L162.3 62.1L98.3 99.1ZM92.9 97.2A4.3 4.3 0 1 1 101.5 97.2A4.3 4.3 0 1 1 92.9 97.2Z"
+     },
+     {
+      "id": "ds5g-lobby-hotel-a",
+      "type": "text",
+      "name": "Date",
+      "x": 1310.4,
+      "y": 324,
+      "w": 566.4,
+      "h": 40.37,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturday, 9 August"
+       }
+      ],
+      "font": "cinzel",
+      "size": 36.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-hotel-b",
+      "type": "shape",
+      "name": "Rule",
+      "shape": "rect",
+      "x": 1310.4,
+      "y": 388.8,
+      "w": 566.4,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff4d"
+      }
+     },
+     {
+      "id": "ds5g-lobby-hotel-c",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 410.4,
+      "w": 108,
+      "h": 39.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "R"
+       }
+      ],
+      "font": "cinzel",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0.08,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-hotel-d",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 413.64,
+      "w": 447.6,
+      "h": 47.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rooftop bar"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 32.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-hotel-e",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 471.64,
+      "w": 108,
+      "h": 39.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2"
+       }
+      ],
+      "font": "cinzel",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0.08,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-hotel-f",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 474.88,
+      "w": 447.6,
+      "h": 47.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Garden Room"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 32.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-hotel-g",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 532.88,
+      "w": 108,
+      "h": 39.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1"
+       }
+      ],
+      "font": "cinzel",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0.08,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-hotel-h",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 536.12,
+      "w": 447.6,
+      "h": 47.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Spa & pool"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 32.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-hotel-i",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 594.12,
+      "w": 108,
+      "h": 39.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "G"
+       }
+      ],
+      "font": "cinzel",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0.08,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-hotel-j",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 597.36,
+      "w": 447.6,
+      "h": 47.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lobby & concierge"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 32.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-hotel-k",
+      "type": "text",
+      "name": "Floor",
+      "x": 1310.4,
+      "y": 655.36,
+      "w": 108,
+      "h": 39.64,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "cinzel",
+      "size": 36.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0.08,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-hotel-l",
+      "type": "text",
+      "name": "Floor name",
+      "x": 1429.2,
+      "y": 658.6,
+      "w": 447.6,
+      "h": 47.42,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Parking"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 32.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-lobby-hotel-m",
+      "type": "shape",
+      "name": "Wifi card",
+      "shape": "rect",
+      "x": 1310.4,
+      "y": 918,
+      "w": 566.4,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff14"
+      },
+      "radius": 16.200000000000003
+     },
+     {
+      "id": "ds5g-lobby-hotel-n",
+      "type": "icon",
+      "name": "Wifi icon",
+      "icon": "lucide:wifi",
+      "x": 1337.4,
+      "y": 941.76,
+      "w": 60.48,
+      "h": 60.48,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c9a86a"
+      }
+     },
+     {
+      "id": "ds5g-lobby-hotel-o",
+      "type": "text",
+      "name": "Wifi details",
+      "x": 1418.4,
+      "y": 948.24,
+      "w": 436.8,
+      "h": 87.87,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Wifi: Harbourview-Guests · Room number + last name"
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 30.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffcc"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-lobby-hotel",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "static",
+    "topic:travel",
+    "topic:business",
+    "lobby screen",
+    "hotel screen",
+    "welcome screen",
+    "guest information",
+    "hospitality",
+    "ivory",
+    "navy",
+    "gold",
+    "elegant",
+    "classic",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,1560 @@
+{
+ "id": "ds5g-menu-bakery",
+ "title": {
+  "en": "Animated Bakery Menu Board Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:food",
+  "menu board",
+  "digital menu",
+  "restaurant screen",
+  "cafe screen",
+  "price list",
+  "bakery",
+  "bread",
+  "pastries",
+  "terracotta",
+  "brown",
+  "earthy",
+  "editorial serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-serif-display",
+  "dm-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-menu-bakery",
+  "name": "Animated Bakery Menu Board Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-menu-bakery-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#f4e9dc"
+      },
+      {
+       "o": 1,
+       "c": "#ecdcc8"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ds5g-menu-bakery-0",
+      "type": "shape",
+      "name": "Header band",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 162,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-1",
+      "type": "text",
+      "name": "Brand",
+      "x": 54,
+      "y": 32.4,
+      "w": 960,
+      "h": 66.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Crumb & Co."
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 64.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-2",
+      "type": "text",
+      "name": "Menu title",
+      "x": 864,
+      "y": 54,
+      "w": 1002,
+      "h": 55.05,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fresh from the oven"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 36.7,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 258
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-3",
+      "type": "text",
+      "name": "Section Breads",
+      "x": 54,
+      "y": 216,
+      "w": 388.8,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Breads"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 365
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-4",
+      "type": "shape",
+      "name": "Section rule",
+      "shape": "rect",
+      "x": 54,
+      "y": 278.7,
+      "w": 388.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d23144d"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 473
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-5",
+      "type": "text",
+      "name": "Price",
+      "x": 356.8,
+      "y": 300.3,
+      "w": 86,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5.50"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 903
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-6",
+      "type": "text",
+      "name": "Item",
+      "x": 54,
+      "y": 300.3,
+      "w": 251,
+      "h": 30.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Country sourdough"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 29,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 688
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-7",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d231473"
+      },
+      "d": "M318 322.2A2.4 2.4 0 1 1 322.7 322.2A2.4 2.4 0 1 1 318 322.2ZM330.9 322.2A2.4 2.4 0 1 1 335.7 322.2A2.4 2.4 0 1 1 330.9 322.2Z"
+     },
+     {
+      "id": "ds5g-menu-bakery-8",
+      "type": "text",
+      "name": "Price",
+      "x": 357.8,
+      "y": 462.82,
+      "w": 85,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5.80"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1871
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-9",
+      "type": "text",
+      "name": "Item",
+      "x": 54,
+      "y": 462.82,
+      "w": 223,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Seeded rye"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1656
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-a",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d231473"
+      },
+      "d": "M290 497.1A2.4 2.4 0 1 1 294.7 497.1A2.4 2.4 0 1 1 290 497.1ZM302.9 497.1A2.4 2.4 0 1 1 307.7 497.1A2.4 2.4 0 1 1 302.9 497.1ZM315.9 497.1A2.4 2.4 0 1 1 320.6 497.1A2.4 2.4 0 1 1 315.9 497.1ZM328.8 497.1A2.4 2.4 0 1 1 333.6 497.1A2.4 2.4 0 1 1 328.8 497.1Z"
+     },
+     {
+      "id": "ds5g-menu-bakery-b",
+      "type": "text",
+      "name": "Price",
+      "x": 357.8,
+      "y": 625.35,
+      "w": 85,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2.80"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2517
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-c",
+      "type": "text",
+      "name": "Item",
+      "x": 54,
+      "y": 625.35,
+      "w": 180,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Baguette"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2302
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-d",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d231473"
+      },
+      "d": "M247 659.7A2.4 2.4 0 1 1 251.7 659.7A2.4 2.4 0 1 1 247 659.7ZM259.9 659.7A2.4 2.4 0 1 1 264.7 659.7A2.4 2.4 0 1 1 259.9 659.7ZM272.9 659.7A2.4 2.4 0 1 1 277.6 659.7A2.4 2.4 0 1 1 272.9 659.7ZM285.8 659.7A2.4 2.4 0 1 1 290.6 659.7A2.4 2.4 0 1 1 285.8 659.7ZM298.8 659.7A2.4 2.4 0 1 1 303.6 659.7A2.4 2.4 0 1 1 298.8 659.7ZM311.8 659.7A2.4 2.4 0 1 1 316.5 659.7A2.4 2.4 0 1 1 311.8 659.7ZM324.7 659.7A2.4 2.4 0 1 1 329.5 659.7A2.4 2.4 0 1 1 324.7 659.7ZM337.7 659.7A2.4 2.4 0 1 1 342.4 659.7A2.4 2.4 0 1 1 337.7 659.7Z"
+     },
+     {
+      "id": "ds5g-menu-bakery-e",
+      "type": "text",
+      "name": "Price",
+      "x": 356.8,
+      "y": 787.87,
+      "w": 86,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4.50"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3162
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-f",
+      "type": "text",
+      "name": "Item",
+      "x": 54,
+      "y": 787.87,
+      "w": 175,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Focaccia"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2947
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-g",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d231473"
+      },
+      "d": "M242 822.2A2.4 2.4 0 1 1 246.7 822.2A2.4 2.4 0 1 1 242 822.2ZM254.9 822.2A2.4 2.4 0 1 1 259.7 822.2A2.4 2.4 0 1 1 254.9 822.2ZM267.9 822.2A2.4 2.4 0 1 1 272.6 822.2A2.4 2.4 0 1 1 267.9 822.2ZM280.8 822.2A2.4 2.4 0 1 1 285.6 822.2A2.4 2.4 0 1 1 280.8 822.2ZM293.8 822.2A2.4 2.4 0 1 1 298.6 822.2A2.4 2.4 0 1 1 293.8 822.2ZM306.8 822.2A2.4 2.4 0 1 1 311.5 822.2A2.4 2.4 0 1 1 306.8 822.2ZM319.7 822.2A2.4 2.4 0 1 1 324.5 822.2A2.4 2.4 0 1 1 319.7 822.2ZM332.7 822.2A2.4 2.4 0 1 1 337.4 822.2A2.4 2.4 0 1 1 332.7 822.2Z"
+     },
+     {
+      "id": "ds5g-menu-bakery-h",
+      "type": "text",
+      "name": "Section Pastries",
+      "x": 496.8,
+      "y": 216,
+      "w": 388.8,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pastries"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 580
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-i",
+      "type": "shape",
+      "name": "Section rule",
+      "shape": "rect",
+      "x": 496.8,
+      "y": 278.7,
+      "w": 388.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d23144d"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 795
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-j",
+      "type": "text",
+      "name": "Price",
+      "x": 799.6,
+      "y": 300.3,
+      "w": 86,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2.90"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1333
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-k",
+      "type": "text",
+      "name": "Item",
+      "x": 496.8,
+      "y": 300.3,
+      "w": 254,
+      "h": 37.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Butter croissant"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 35.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1118
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-l",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d231473"
+      },
+      "d": "M763.8 327.2A2.4 2.4 0 1 1 768.5 327.2A2.4 2.4 0 1 1 763.8 327.2ZM776.7 327.2A2.4 2.4 0 1 1 781.5 327.2A2.4 2.4 0 1 1 776.7 327.2Z"
+     },
+     {
+      "id": "ds5g-menu-bakery-m",
+      "type": "text",
+      "name": "Price",
+      "x": 799.6,
+      "y": 462.82,
+      "w": 86,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3.20"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2086
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-n",
+      "type": "text",
+      "name": "Item",
+      "x": 496.8,
+      "y": 462.82,
+      "w": 259,
+      "h": 37.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pain au chocolat"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 35.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1979
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-o",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d231473"
+      },
+      "d": "M768.8 489.7A2.4 2.4 0 1 1 773.5 489.7A2.4 2.4 0 1 1 768.8 489.7ZM781.7 489.7A2.4 2.4 0 1 1 786.5 489.7A2.4 2.4 0 1 1 781.7 489.7Z"
+     },
+     {
+      "id": "ds5g-menu-bakery-p",
+      "type": "text",
+      "name": "Price",
+      "x": 799.6,
+      "y": 625.35,
+      "w": 86,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3.50"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2732
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-q",
+      "type": "text",
+      "name": "Item",
+      "x": 496.8,
+      "y": 625.35,
+      "w": 258,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Morning bun"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2624
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-r",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d231473"
+      },
+      "d": "M767.8 659.7A2.4 2.4 0 1 1 772.5 659.7A2.4 2.4 0 1 1 767.8 659.7ZM780.7 659.7A2.4 2.4 0 1 1 785.5 659.7A2.4 2.4 0 1 1 780.7 659.7Z"
+     },
+     {
+      "id": "ds5g-menu-bakery-s",
+      "type": "text",
+      "name": "Price",
+      "x": 799.6,
+      "y": 787.87,
+      "w": 86,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3.40"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3377
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-t",
+      "type": "text",
+      "name": "Item",
+      "x": 496.8,
+      "y": 787.87,
+      "w": 138,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Danish"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3270
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-u",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d231473"
+      },
+      "d": "M647.8 822.2A2.4 2.4 0 1 1 652.5 822.2A2.4 2.4 0 1 1 647.8 822.2ZM660.7 822.2A2.4 2.4 0 1 1 665.5 822.2A2.4 2.4 0 1 1 660.7 822.2ZM673.7 822.2A2.4 2.4 0 1 1 678.4 822.2A2.4 2.4 0 1 1 673.7 822.2ZM686.6 822.2A2.4 2.4 0 1 1 691.4 822.2A2.4 2.4 0 1 1 686.6 822.2ZM699.6 822.2A2.4 2.4 0 1 1 704.4 822.2A2.4 2.4 0 1 1 699.6 822.2ZM712.6 822.2A2.4 2.4 0 1 1 717.3 822.2A2.4 2.4 0 1 1 712.6 822.2ZM725.5 822.2A2.4 2.4 0 1 1 730.3 822.2A2.4 2.4 0 1 1 725.5 822.2ZM738.5 822.2A2.4 2.4 0 1 1 743.2 822.2A2.4 2.4 0 1 1 738.5 822.2ZM751.4 822.2A2.4 2.4 0 1 1 756.2 822.2A2.4 2.4 0 1 1 751.4 822.2ZM764.4 822.2A2.4 2.4 0 1 1 769.2 822.2A2.4 2.4 0 1 1 764.4 822.2ZM777.4 822.2A2.4 2.4 0 1 1 782.1 822.2A2.4 2.4 0 1 1 777.4 822.2Z"
+     },
+     {
+      "id": "ds5g-menu-bakery-v",
+      "type": "text",
+      "name": "Section Cakes",
+      "x": 939.6,
+      "y": 216,
+      "w": 388.8,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cakes"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1011
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-w",
+      "type": "shape",
+      "name": "Section rule",
+      "shape": "rect",
+      "x": 939.6,
+      "y": 278.7,
+      "w": 388.8,
+      "h": 2.7,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d23144d"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1226
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-x",
+      "type": "text",
+      "name": "Price",
+      "x": 1242.4,
+      "y": 300.3,
+      "w": 86,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4.20"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1764
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-y",
+      "type": "text",
+      "name": "Item",
+      "x": 939.6,
+      "y": 300.3,
+      "w": 254,
+      "h": 35.91,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Carrot cake slice"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 34.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1548
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-z",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d231473"
+      },
+      "d": "M1206.6 326.2A2.4 2.4 0 1 1 1211.3 326.2A2.4 2.4 0 1 1 1206.6 326.2ZM1219.5 326.2A2.4 2.4 0 1 1 1224.3 326.2A2.4 2.4 0 1 1 1219.5 326.2Z"
+     },
+     {
+      "id": "ds5g-menu-bakery-10",
+      "type": "text",
+      "name": "Price",
+      "x": 1242.4,
+      "y": 462.82,
+      "w": 86,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4.50"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2409
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-11",
+      "type": "text",
+      "name": "Item",
+      "x": 939.6,
+      "y": 462.82,
+      "w": 255,
+      "h": 37.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Chocolate fudge"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 35.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2194
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-12",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d231473"
+      },
+      "d": "M1207.6 489.7A2.4 2.4 0 1 1 1212.3 489.7A2.4 2.4 0 1 1 1207.6 489.7ZM1220.5 489.7A2.4 2.4 0 1 1 1225.3 489.7A2.4 2.4 0 1 1 1220.5 489.7Z"
+     },
+     {
+      "id": "ds5g-menu-bakery-13",
+      "type": "text",
+      "name": "Price",
+      "x": 1242.4,
+      "y": 625.35,
+      "w": 86,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "3.90"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3055
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-14",
+      "type": "text",
+      "name": "Item",
+      "x": 939.6,
+      "y": 625.35,
+      "w": 254,
+      "h": 42.21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lemon drizzle"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 40.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2839
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-15",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d231473"
+      },
+      "d": "M1206.6 655.7A2.4 2.4 0 1 1 1211.3 655.7A2.4 2.4 0 1 1 1206.6 655.7ZM1219.5 655.7A2.4 2.4 0 1 1 1224.3 655.7A2.4 2.4 0 1 1 1219.5 655.7Z"
+     },
+     {
+      "id": "ds5g-menu-bakery-16",
+      "type": "text",
+      "name": "Price",
+      "x": 1243.4,
+      "y": 787.87,
+      "w": 85,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4.80"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3592
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-17",
+      "type": "text",
+      "name": "Item",
+      "x": 939.6,
+      "y": 787.87,
+      "w": 238,
+      "h": 47.67,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Cheesecake"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 45.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3485
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-18",
+      "type": "shape",
+      "name": "Leader dots",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d231473"
+      },
+      "d": "M1190.6 822.2A2.4 2.4 0 1 1 1195.3 822.2A2.4 2.4 0 1 1 1190.6 822.2ZM1203.5 822.2A2.4 2.4 0 1 1 1208.3 822.2A2.4 2.4 0 1 1 1203.5 822.2ZM1216.5 822.2A2.4 2.4 0 1 1 1221.2 822.2A2.4 2.4 0 1 1 1216.5 822.2Z"
+     },
+     {
+      "id": "ds5g-menu-bakery-19",
+      "type": "image",
+      "name": "Menu photo",
+      "asset": "bakery-02",
+      "x": 1409.4,
+      "y": 216,
+      "w": 456.6,
+      "h": 734.4,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 427,
+       "y": 0,
+       "w": 746,
+       "h": 1200
+      },
+      "radius": 22,
+      "app": {
+       "kind": "frame",
+       "frame": "rounded"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1441
+       }
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-1a",
+      "type": "shape",
+      "name": "Footer band",
+      "shape": "rect",
+      "x": 0,
+      "y": 993.6,
+      "w": 1920,
+      "h": 86.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3d23140f"
+      }
+     },
+     {
+      "id": "ds5g-menu-bakery-1b",
+      "type": "text",
+      "name": "Footer note",
+      "x": 54,
+      "y": 1015.2,
+      "w": 1812,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Whole cakes to order · 48 hours notice"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 28.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3700
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {
+   "bakery-02": {
+    "id": "bakery-02",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/bakery-02.webp",
+    "name": "bakery-02"
+   }
+  },
+  "meta": {
+   "templateId": "ds5g-menu-bakery",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:food",
+    "menu board",
+    "digital menu",
+    "restaurant screen",
+    "cafe screen",
+    "price list",
+    "bakery",
+    "bread",
+    "pastries",
+    "terracotta",
+    "brown",
+    "earthy",
+    "editorial serif",
+    "english"
+   ]
+  }
+ }
+}

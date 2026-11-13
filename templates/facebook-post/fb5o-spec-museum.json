@@ -1,0 +1,576 @@
+{
+ "id": "fb5o-spec-museum",
+ "title": {
+  "en": "Light Exhibit Museum Facebook Post"
+ },
+ "category": "facebook-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "facebook post",
+  "facebook",
+  "fb post",
+  "social media post",
+  "social post",
+  "square",
+  "square 1:1",
+  "science",
+  "stem",
+  "facts",
+  "research",
+  "education",
+  "topic:science",
+  "topic:education",
+  "science post",
+  "science facts",
+  "learning",
+  "curious",
+  "museum",
+  "exhibit",
+  "light show",
+  "navy",
+  "dark blue",
+  "techy",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans",
+  "sora"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "fb5o-spec-museum",
+  "name": "Light Exhibit Museum Facebook Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "fb5o-spec-museum-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "fb5o-spec-museum-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 928.8,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New exhibit"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb5o-spec-museum-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 129.6,
+      "w": 928.8,
+      "h": 154.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "See the unseen: a light exhibit"
+       }
+      ],
+      "font": "sora",
+      "size": 75.6,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb5o-spec-museum-2",
+      "type": "shape",
+      "name": "Wave",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "d": "M75.6 348.6L79.2 350.7L82.7 352.9L86.3 355.1L89.9 357.3L93.5 359.5L97 361.8L100.6 364.1L104.2 366.4L107.8 368.8L111.3 371.1L114.9 373.3L118.5 375.6L122 377.8L125.6 379.9L129.2 381.9L132.8 383.8L136.3 385.5L139.9 387.1L143.5 388.5L147 389.7L150.6 390.6L154.2 391.3L157.8 391.7L161.3 391.8L164.9 391.6L168.5 390.9L172.1 390L175.6 388.6L179.2 386.8L182.8 384.6L186.3 382L189.9 379L193.5 375.6L197.1 371.9L200.6 367.8L204.2 363.3L207.8 358.6L211.3 353.7L214.9 348.6L218.5 343.4L222.1 338.2L225.6 333.1L229.2 328.1L232.8 323.4L236.4 319L239.9 315.1L243.5 311.7L247.1 308.9L250.6 306.9L254.2 305.7L257.8 305.4L261.4 306L264.9 307.6L268.5 310.1L272.1 313.6L275.6 318L279.2 323.2L282.8 329.1L286.4 335.6L289.9 342.6L293.5 349.9L297.1 357.2L300.7 364.4L304.2 371.2L307.8 377.3L311.4 382.7L314.9 386.9L318.5 390L322.1 391.6L325.7 391.7L329.2 390.2L332.8 387.1L336.4 382.5L340 376.5L343.5 369.3L347.1 361.2L350.7 352.4L354.2 343.3L357.8 334.4L361.4 326L365 318.6L368.5 312.5L372.1 308.2L375.7 305.8L379.2 305.6L382.8 307.7L386.4 311.9L390 318.3L393.5 326.4L397.1 335.8L400.7 346.2L404.3 356.7L407.8 366.9L411.4 376L415 383.5L418.5 388.8L422.1 391.5L425.7 391.4L429.3 388.2L432.8 382.3L436.4 373.9L440 363.5L443.5 352L447.1 340.1L450.7 328.7L454.3 318.8L457.8 311.2L461.4 306.6L465 305.5L468.6 308L472.1 314.1L475.7 323.2L479.3 334.7L482.8 347.6L486.4 360.7L490 372.7L493.6 382.6L497.1 389.2L500.7 391.8L504.3 390.1L507.8 384L511.4 374.3L515 361.7L518.6 347.6L522.1 333.5L525.7 321L529.3 311.5L532.9 306.2L536.4 305.9L540 310.7L543.6 320.1L547.1 333.1L550.7 348.1L554.3 363.3L557.9 376.7L561.4 386.6L565 391.5L568.6 390.6L572.2 384L575.7 372.4L579.3 357.4L582.9 341L586.4 325.6L590 313.5L593.6 306.6L597.2 306L600.7 311.9L604.3 323.6L607.9 339.4L611.4 356.7L615 372.9L618.6 385.1L622.2 391.3L625.7 390.3L629.3 382.2L632.9 368.1L636.5 350.5L640 332.5L643.6 317.2L647.2 307.7L650.7 305.7L654.3 311.8L657.9 325L661.5 342.8L665 361.9L668.6 378.5L672.2 389.1L675.7 391.6L679.3 385.2L682.9 371.2L686.5 352.3L690 332.4L693.6 316L697.2 306.7L700.8 306.6L704.3 316L707.9 332.8L711.5 353.4L715 373L718.6 386.9L722.2 391.8L725.8 386.3L729.3 371.5L732.9 351L736.5 329.8L740 313.2L743.6 305.6L747.2 309.1L750.8 323L754.3 343.7L757.9 365.8L761.5 383.4L765.1 391.6L768.6 387.9L772.2 373.2L775.8 351.5L779.3 328.8L782.9 311.8L786.5 305.4L790.1 311.8L793.6 329.2L797.2 352.5L800.8 374.8L804.4 389.1L807.9 390.9L811.5 379.3L815.1 358L818.6 333.5L822.2 313.8L825.8 305.5L829.4 311.4L832.9 329.8L836.5 354.6L840.1 377.5L843.6 390.6L847.2 389.1L850.8 373.3L854.4 348.7L857.9 324L861.5 308.1L865.1 306.9L868.7 321.2L872.2 345.8L875.8 371.5L879.4 388.7L882.9 390.5L886.5 376.1L890.1 350.9L893.7 324.7L897.2 307.9L900.8 307.4L904.4 323.7L907.9 350.3L911.5 376.2L915.1 390.8L918.7 387.6L922.2 367.9L925.8 339.7L929.4 315.4L933 305.4L936.5 314.5L940.1 338.8L943.7 367.6L947.2 387.9L950.8 390.4L954.4 373.6L958 345.2L961.5 318.2L965.1 305.6L968.7 313.4L972.2 338.2L975.8 368.2L979.4 388.6L983 389.4L986.5 369.9L990.1 339.7L993.7 313.8L997.3 305.6L1000.8 319.6L1004.4 348.6",
+      "stroke": {
+       "c": "#6acefa",
+       "w": 4.86,
+       "cap": "round",
+       "join": "round"
+      }
+     },
+     {
+      "id": "fb5o-spec-museum-3",
+      "type": "shape",
+      "name": "Spectrum band",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 456.62,
+      "w": 928.8,
+      "h": 75.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 90,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#7f1d1d"
+        },
+        {
+         "o": 0.1,
+         "c": "#b45309"
+        },
+        {
+         "o": 0.2,
+         "c": "#a16207"
+        },
+        {
+         "o": 0.3,
+         "c": "#ef4444"
+        },
+        {
+         "o": 0.4,
+         "c": "#f59e0b"
+        },
+        {
+         "o": 0.5,
+         "c": "#22c55e"
+        },
+        {
+         "o": 0.6,
+         "c": "#3b82f6"
+        },
+        {
+         "o": 0.7,
+         "c": "#8b5cf6"
+        },
+        {
+         "o": 0.8,
+         "c": "#6d28d9"
+        },
+        {
+         "o": 0.9,
+         "c": "#4c1d95"
+        },
+        {
+         "o": 1,
+         "c": "#1e1b4b"
+        }
+       ]
+      },
+      "radius": 37.800000000000004
+     },
+     {
+      "id": "fb5o-spec-museum-4",
+      "type": "shape",
+      "name": "Visible bracket",
+      "shape": "rect",
+      "x": 354.24,
+      "y": 441.5,
+      "w": 297.22,
+      "h": 105.84,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 12.96,
+      "stroke": {
+       "c": "#ffffff",
+       "w": 4.32
+      }
+     },
+     {
+      "id": "fb5o-spec-museum-5",
+      "type": "text",
+      "name": "Band label 1",
+      "x": 75.60000000000001,
+      "y": 553.82,
+      "w": 151.2,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Radio"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb5o-spec-museum-6",
+      "type": "text",
+      "name": "Band label 2",
+      "x": 157.9,
+      "y": 601.34,
+      "w": 151.2,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Micro"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb5o-spec-museum-7",
+      "type": "text",
+      "name": "Band label 3",
+      "x": 241.49,
+      "y": 553.82,
+      "w": 151.2,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Infrared"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb5o-spec-museum-8",
+      "type": "text",
+      "name": "Band label 4",
+      "x": 427.25,
+      "y": 601.34,
+      "w": 151.2,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Visible"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb5o-spec-museum-9",
+      "type": "text",
+      "name": "Band label 5",
+      "x": 631.58,
+      "y": 553.82,
+      "w": 151.2,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "UV"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb5o-spec-museum-a",
+      "type": "text",
+      "name": "Band label 6",
+      "x": 761.62,
+      "y": 601.34,
+      "w": 151.2,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "X-ray"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb5o-spec-museum-b",
+      "type": "text",
+      "name": "Band label 7",
+      "x": 853.2,
+      "y": 553.82,
+      "w": 151.2,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Gamma"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 24.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb5o-spec-museum-c",
+      "type": "text",
+      "name": "Left note",
+      "x": 75.6,
+      "y": 672.62,
+      "w": 464.4,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Longer waves"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb5o-spec-museum-d",
+      "type": "text",
+      "name": "Right note",
+      "x": 540,
+      "y": 672.62,
+      "w": 464.4,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shorter waves"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb5o-spec-museum-e",
+      "type": "text",
+      "name": "Fact",
+      "x": 75.6,
+      "y": 737.42,
+      "w": 928.8,
+      "h": 93.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thermal cameras, UV paint and a radio you can hear. Opens Saturday at the Riverton Science Museum."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 31.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "fb5o-spec-museum-f",
+      "type": "text",
+      "name": "Handle",
+      "x": 75.6,
+      "y": 969.84,
+      "w": 928.8,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "scimuseum.example"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "fb5o-spec-museum",
+   "locale": "en",
+   "tags": [
+    "facebook post",
+    "facebook",
+    "fb post",
+    "social media post",
+    "social post",
+    "square",
+    "square 1:1",
+    "science",
+    "stem",
+    "facts",
+    "research",
+    "education",
+    "topic:science",
+    "topic:education",
+    "science post",
+    "science facts",
+    "learning",
+    "curious",
+    "museum",
+    "exhibit",
+    "light show",
+    "navy",
+    "dark blue",
+    "techy",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

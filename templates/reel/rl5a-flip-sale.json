@@ -1,0 +1,839 @@
+{
+ "id": "rl5a-flip-sale",
+ "title": {
+  "en": "Sale Ends Flip Clock Reel"
+ },
+ "category": "reel",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "video-vertical"
+ },
+ "tags": [
+  "reel",
+  "instagram reel",
+  "tiktok",
+  "tiktok video",
+  "youtube shorts",
+  "shorts",
+  "short video",
+  "vertical video",
+  "video",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "9:16",
+  "topic:ecommerce",
+  "countdown",
+  "sale ends",
+  "last chance",
+  "flip clock",
+  "urgency",
+  "red",
+  "maroon",
+  "bold",
+  "bold condensed",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "roboto",
+  "anton",
+  "oswald",
+  "montserrat"
+ ],
+ "pages": 1,
+ "palette": [
+  "#7f1d1d",
+  "#fff7ed",
+  "#fbbf24",
+  "#fde68a",
+  "#fecaca"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "rl5a-flip-sale",
+  "name": "Sale Ends Flip Clock Reel",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-vertical"
+  },
+  "pages": [
+   {
+    "id": "rl5a-flip-sale-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.5,
+     "cy": 0.3,
+     "r": 1,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#991b1b"
+      },
+      {
+       "o": 1,
+       "c": "#7f1d1d"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "rl5a-flip-sale-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 86.4,
+      "y": 279.39,
+      "w": 907.2,
+      "h": 51.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Last chance"
+       }
+      ],
+      "font": "roboto",
+      "size": 35.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 352.61,
+      "w": 907.2,
+      "h": 110.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Winter sale ends in"
+       }
+      ],
+      "font": "anton",
+      "size": 110.8,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-2",
+      "type": "shape",
+      "name": "Tile 1",
+      "shape": "rect",
+      "x": 102.6,
+      "y": 633.6,
+      "w": 410.4,
+      "h": 367.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#952d2c"
+      },
+      "radius": 27,
+      "shadow": {
+       "c": "#00000040",
+       "x": 0,
+       "y": 8.64,
+       "blur": 27
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 600,
+        "easing": "bounce-out"
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-3",
+      "type": "text",
+      "name": "Tile 1 value",
+      "x": 102.6,
+      "y": 687.6,
+      "w": 410.4,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "01"
+       }
+      ],
+      "font": "oswald",
+      "size": 216,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 600,
+        "easing": "bounce-out"
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-4",
+      "type": "shape",
+      "name": "Tile 1 hinge",
+      "shape": "rect",
+      "x": 102.6,
+      "y": 814.5,
+      "w": 410.4,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1dcc"
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 600,
+        "easing": "bounce-out"
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-5",
+      "type": "text",
+      "name": "Tile 1 unit",
+      "x": 102.6,
+      "y": 1018.08,
+      "w": 410.4,
+      "h": 43.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "day"
+       }
+      ],
+      "font": "roboto",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-6",
+      "type": "shape",
+      "name": "Tile 2",
+      "shape": "rect",
+      "x": 567,
+      "y": 633.6,
+      "w": 410.4,
+      "h": 367.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#952d2c"
+      },
+      "radius": 27,
+      "shadow": {
+       "c": "#00000040",
+       "x": 0,
+       "y": 8.64,
+       "blur": 27
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 850,
+        "easing": "bounce-out"
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-7",
+      "type": "text",
+      "name": "Tile 2 value",
+      "x": 567,
+      "y": 687.6,
+      "w": 410.4,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "06"
+       }
+      ],
+      "font": "oswald",
+      "size": 216,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 850,
+        "easing": "bounce-out"
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-8",
+      "type": "shape",
+      "name": "Tile 2 hinge",
+      "shape": "rect",
+      "x": 567,
+      "y": 814.5,
+      "w": 410.4,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1dcc"
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 850,
+        "easing": "bounce-out"
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-9",
+      "type": "text",
+      "name": "Tile 2 unit",
+      "x": 567,
+      "y": 1018.08,
+      "w": 410.4,
+      "h": 43.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "hours"
+       }
+      ],
+      "font": "roboto",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1150
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-a",
+      "type": "shape",
+      "name": "Tile 3",
+      "shape": "rect",
+      "x": 102.6,
+      "y": 1098,
+      "w": 410.4,
+      "h": 367.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#952d2c"
+      },
+      "radius": 27,
+      "shadow": {
+       "c": "#00000040",
+       "x": 0,
+       "y": 8.64,
+       "blur": 27
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 1100,
+        "easing": "bounce-out"
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-b",
+      "type": "text",
+      "name": "Tile 3 value",
+      "x": 102.6,
+      "y": 1152,
+      "w": 410.4,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "45"
+       }
+      ],
+      "font": "oswald",
+      "size": 216,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 1100,
+        "easing": "bounce-out"
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-c",
+      "type": "shape",
+      "name": "Tile 3 hinge",
+      "shape": "rect",
+      "x": 102.6,
+      "y": 1278.9,
+      "w": 410.4,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1dcc"
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 1100,
+        "easing": "bounce-out"
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-d",
+      "type": "text",
+      "name": "Tile 3 unit",
+      "x": 102.6,
+      "y": 1482.48,
+      "w": 410.4,
+      "h": 43.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "min"
+       }
+      ],
+      "font": "roboto",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1400
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-e",
+      "type": "shape",
+      "name": "Tile 4",
+      "shape": "rect",
+      "x": 567,
+      "y": 1098,
+      "w": 410.4,
+      "h": 367.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#952d2c"
+      },
+      "radius": 27,
+      "shadow": {
+       "c": "#00000040",
+       "x": 0,
+       "y": 8.64,
+       "blur": 27
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 1350,
+        "easing": "bounce-out"
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-f",
+      "type": "text",
+      "name": "Tile 4 value",
+      "x": 567,
+      "y": 1152,
+      "w": 410.4,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12"
+       }
+      ],
+      "font": "oswald",
+      "size": 216,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 1350,
+        "easing": "bounce-out"
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-g",
+      "type": "shape",
+      "name": "Tile 4 hinge",
+      "shape": "rect",
+      "x": 567,
+      "y": 1278.9,
+      "w": 410.4,
+      "h": 5.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#7f1d1dcc"
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 1350,
+        "easing": "bounce-out"
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-h",
+      "type": "text",
+      "name": "Tile 4 unit",
+      "x": 567,
+      "y": 1482.48,
+      "w": 410.4,
+      "h": 43.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "sec"
+       }
+      ],
+      "font": "roboto",
+      "size": 30.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1650
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-i",
+      "type": "text",
+      "name": "Date",
+      "x": 86.4,
+      "y": 1562.4,
+      "w": 907.2,
+      "h": 59.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ends Sunday at midnight"
+       }
+      ],
+      "font": "montserrat",
+      "size": 47.5,
+      "weight": 900,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fff7ed"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1800
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-j",
+      "type": "text",
+      "name": "Place",
+      "x": 86.4,
+      "y": 1638,
+      "w": 907.2,
+      "h": 50.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "In store and online"
+       }
+      ],
+      "font": "roboto",
+      "size": 34.6,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fecaca"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 2000
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-l",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 397.17,
+      "y": 1713.6,
+      "w": 285.66,
+      "h": 88.19,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "radius": 44.093,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "rl5a-flip-sale-k",
+      "type": "text",
+      "name": "Button text",
+      "x": 430,
+      "y": 1732.61,
+      "w": 220,
+      "h": 50.17,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop now"
+       }
+      ],
+      "font": "roboto",
+      "size": 34.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0a0a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 6000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "rl5a-flip-sale",
+   "locale": "en",
+   "tags": [
+    "reel",
+    "instagram reel",
+    "tiktok",
+    "tiktok video",
+    "youtube shorts",
+    "shorts",
+    "short video",
+    "vertical video",
+    "video",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "9:16",
+    "topic:ecommerce",
+    "countdown",
+    "sale ends",
+    "last chance",
+    "flip clock",
+    "urgency",
+    "red",
+    "maroon",
+    "bold",
+    "bold condensed",
+    "english"
+   ]
+  }
+ }
+}

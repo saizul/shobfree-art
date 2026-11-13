@@ -1,0 +1,719 @@
+{
+ "id": "ap5c-rail-swap",
+ "title": {
+  "en": "Clothing Swap Event Rail Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "square 1:1",
+  "topic:fashion",
+  "topic:nonprofit",
+  "fashion",
+  "clothing",
+  "style",
+  "outfit",
+  "apparel",
+  "clothing swap",
+  "community event",
+  "sustainable fashion",
+  "swap shop",
+  "mint green",
+  "green",
+  "fresh",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-rail-swap",
+  "name": "Clothing Swap Event Rail Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "ap5c-rail-swap-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ecfdf5"
+    },
+    "objects": [
+     {
+      "id": "ap5c-rail-swap-0",
+      "type": "shape",
+      "name": "Floor band",
+      "shape": "rect",
+      "x": 0,
+      "y": 648,
+      "w": 1080,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#d1fae5"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-swap-1",
+      "type": "shape",
+      "name": "Rail",
+      "shape": "rect",
+      "x": 54,
+      "y": 118.8,
+      "w": 972,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4b8373"
+      },
+      "radius": 5.4,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-swap-5",
+      "type": "group",
+      "name": "Hanging coat 1",
+      "x": 98.82,
+      "y": 113.4,
+      "w": 185.76,
+      "h": 491.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-rail-swap-2",
+        "type": "shape",
+        "name": "Hook 1",
+        "shape": "path",
+        "x": 174.42,
+        "y": 113.4,
+        "w": 34.56,
+        "h": 48.6,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M17.28 48.6V19.44Q17.28 0 34.56 6.48",
+        "stroke": {
+         "c": "#4b8373",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-swap-3",
+        "type": "shape",
+        "name": "Hanger 1",
+        "shape": "path",
+        "x": 113.68,
+        "y": 162,
+        "w": 156.04,
+        "h": 43.2,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 43.2L78.0192 0L156.0384 43.2Z",
+        "stroke": {
+         "c": "#4b8373",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-swap-4",
+        "type": "shape",
+        "name": "Garment 1",
+        "shape": "path",
+        "x": 98.82,
+        "y": 194.4,
+        "w": 185.76,
+        "h": 410.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "linear",
+         "angle": 180,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#22886b"
+          },
+          {
+           "o": 1,
+           "c": "#046a4d"
+          }
+         ]
+        },
+        "d": "M59.4 0L92.9 57.5L126.3 0L185.8 49.2L182 254.4L159.8 254.4L159.8 410.4L26 410.4L26 254.4L3.7 254.4L0 49.2Z",
+        "shadow": {
+         "c": "#0000001f",
+         "x": 0,
+         "y": 8.64,
+         "blur": 27
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 300,
+        "easing": "back-out"
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 2800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-swap-9",
+      "type": "group",
+      "name": "Hanging tee 2",
+      "x": 331.02,
+      "y": 113.4,
+      "w": 185.76,
+      "h": 491.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-rail-swap-6",
+        "type": "shape",
+        "name": "Hook 2",
+        "shape": "path",
+        "x": 406.62,
+        "y": 113.4,
+        "w": 34.56,
+        "h": 48.6,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M17.28 48.6V19.44Q17.28 0 34.56 6.48",
+        "stroke": {
+         "c": "#4b8373",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-swap-7",
+        "type": "shape",
+        "name": "Hanger 2",
+        "shape": "path",
+        "x": 345.88,
+        "y": 162,
+        "w": 156.04,
+        "h": 43.2,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 43.2L78.0192 0L156.0384 43.2Z",
+        "stroke": {
+         "c": "#4b8373",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-swap-8",
+        "type": "shape",
+        "name": "Garment 2",
+        "shape": "path",
+        "x": 331.02,
+        "y": 194.4,
+        "w": 185.76,
+        "h": 410.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "linear",
+         "angle": 180,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#fde998"
+          },
+          {
+           "o": 1,
+           "c": "#dfca79"
+          }
+         ]
+        },
+        "d": "M55.7 0L74.3 20.5L111.5 20.5L130 0L185.8 82.1L163.5 156L144.9 131.3L144.9 410.4L40.9 410.4L40.9 131.3L22.3 156L0 82.1Z",
+        "shadow": {
+         "c": "#0000001f",
+         "x": 0,
+         "y": 8.64,
+         "blur": 27
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 550,
+        "easing": "back-out"
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 3100,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-swap-d",
+      "type": "group",
+      "name": "Hanging skirt 3",
+      "x": 563.22,
+      "y": 113.4,
+      "w": 185.76,
+      "h": 491.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-rail-swap-a",
+        "type": "shape",
+        "name": "Hook 3",
+        "shape": "path",
+        "x": 638.82,
+        "y": 113.4,
+        "w": 34.56,
+        "h": 48.6,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M17.28 48.6V19.44Q17.28 0 34.56 6.48",
+        "stroke": {
+         "c": "#4b8373",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-swap-b",
+        "type": "shape",
+        "name": "Hanger 3",
+        "shape": "path",
+        "x": 578.08,
+        "y": 162,
+        "w": 156.04,
+        "h": 43.2,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 43.2L78.0192 0L156.0384 43.2Z",
+        "stroke": {
+         "c": "#4b8373",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-swap-c",
+        "type": "shape",
+        "name": "Garment 3",
+        "shape": "path",
+        "x": 563.22,
+        "y": 194.4,
+        "w": 185.76,
+        "h": 410.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "linear",
+         "angle": 180,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#237961"
+          },
+          {
+           "o": 1,
+           "c": "#045b43"
+          }
+         ]
+        },
+        "d": "M49.1 0H136.7Q144.9 0 144.9 8.2V32.8Q144.9 41 136.7 41H49.1Q40.9 41 40.9 32.8V8.2Q40.9 0 49.1 0ZM40.9 41L144.9 41L182 410.4L3.7 410.4Z",
+        "shadow": {
+         "c": "#0000001f",
+         "x": 0,
+         "y": 8.64,
+         "blur": 27
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 800,
+        "easing": "back-out"
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 3400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-swap-h",
+      "type": "group",
+      "name": "Hanging shirt 4",
+      "x": 795.42,
+      "y": 113.4,
+      "w": 185.76,
+      "h": 491.4,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-rail-swap-e",
+        "type": "shape",
+        "name": "Hook 4",
+        "shape": "path",
+        "x": 871.02,
+        "y": 113.4,
+        "w": 34.56,
+        "h": 48.6,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M17.28 48.6V19.44Q17.28 0 34.56 6.48",
+        "stroke": {
+         "c": "#4b8373",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-swap-f",
+        "type": "shape",
+        "name": "Hanger 4",
+        "shape": "path",
+        "x": 810.28,
+        "y": 162,
+        "w": 156.04,
+        "h": 43.2,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 43.2L78.0192 0L156.0384 43.2Z",
+        "stroke": {
+         "c": "#4b8373",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-swap-g",
+        "type": "shape",
+        "name": "Garment 4",
+        "shape": "path",
+        "x": 795.42,
+        "y": 194.4,
+        "w": 185.76,
+        "h": 410.4,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "linear",
+         "angle": 180,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#f9efb4"
+          },
+          {
+           "o": 1,
+           "c": "#dad196"
+          }
+         ]
+        },
+        "d": "M63.2 0L92.9 41L122.6 0L185.8 65.7L174.6 254.4L152.3 246.2L148.6 410.4L37.2 410.4L33.4 246.2L11.1 254.4L0 65.7Z",
+        "shadow": {
+         "c": "#0000001f",
+         "x": 0,
+         "y": 8.64,
+         "blur": 27
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 1050,
+        "easing": "back-out"
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 3700,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-swap-i",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 653.4,
+      "w": 928.8,
+      "h": 33.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Community swap"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 27,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-swap-j",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 702,
+      "w": 650.16,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bring 5 pieces, take 5 home"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 86.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 1700
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-swap-l",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 808,
+      "y": 810,
+      "w": 196.4,
+      "h": 68.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#047857"
+      },
+      "radius": 34.288000000000004,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2600
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-swap-k",
+      "type": "text",
+      "name": "Button text",
+      "x": 835.7,
+      "y": 826.04,
+      "w": 141,
+      "h": 36.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sign up"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 29.2,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2600
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5c-rail-swap",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "square 1:1",
+    "topic:fashion",
+    "topic:nonprofit",
+    "fashion",
+    "clothing",
+    "style",
+    "outfit",
+    "apparel",
+    "clothing swap",
+    "community event",
+    "sustainable fashion",
+    "swap shop",
+    "mint green",
+    "green",
+    "fresh",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

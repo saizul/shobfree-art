@@ -5,6 +5,8 @@ import Footer from '../components/Footer.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import '../styles/site.css';
 import '../styles/wp15.css';
+import '../styles/wp20.css';
+import '../styles/wp22.css';
 import type { Lang } from '../lib/i18n';
 import { breadcrumbList, type Crumb } from '../lib/seo';
 
@@ -18,8 +20,10 @@ interface Props {
   /** Breadcrumb trail after Home; omit on the home page */
   crumbs?: Crumb[];
   ogImage?: string | false;
+  /** Plain-link header instead of the mega menu (template preview pages, WP20) */
+  slimHeader?: boolean;
 }
-const { lang, crumbs, jsonld = [], ...rest } = Astro.props;
+const { lang, crumbs, jsonld = [], slimHeader = false, ...rest } = Astro.props;
 const ld = crumbs && crumbs.length ? [...jsonld, breadcrumbList(lang, crumbs)] : jsonld;
 ---
 <Base {...rest} lang={lang} jsonld={ld}>
@@ -28,7 +32,7 @@ const ld = crumbs && crumbs.length ? [...jsonld, breadcrumbList(lang, crumbs)] :
     {lang === 'bn' && <link rel="preload" href="/site-fonts/hind-siliguri-bengali-400-normal.woff2" as="font" type="font/woff2" crossorigin />}
     <slot name="head" />
   </Fragment>
-  <Header lang={lang} />
+  <Header lang={lang} slim={slimHeader} />
   {crumbs && crumbs.length > 0 && <Breadcrumbs lang={lang} crumbs={crumbs} />}
   <main id="main">
     <slot />

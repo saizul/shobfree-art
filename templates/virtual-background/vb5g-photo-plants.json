@@ -1,0 +1,221 @@
+{
+ "id": "vb5g-photo-plants",
+ "title": {
+  "en": "Green Plants Photo Video Call Background"
+ },
+ "category": "virtual-background",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "virtual-bg"
+ },
+ "tags": [
+  "virtual background",
+  "video call background",
+  "zoom background",
+  "teams background",
+  "meeting background",
+  "webcam background",
+  "online meeting",
+  "remote work",
+  "work from home",
+  "landscape 16:9",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:nature",
+  "topic:lifestyle",
+  "photo background",
+  "plants",
+  "greenery",
+  "calm",
+  "blurred",
+  "green",
+  "gold",
+  "natural",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vb5g-photo-plants",
+  "name": "Green Plants Photo Video Call Background",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "virtual-bg"
+  },
+  "pages": [
+   {
+    "id": "vb5g-photo-plants-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b3b2e"
+    },
+    "objects": [
+     {
+      "id": "vb5g-photo-plants-0",
+      "type": "image",
+      "name": "Photo: plants",
+      "asset": "plants-05",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 463,
+       "w": 1200,
+       "h": 675
+      },
+      "filters": {
+       "blur": 0.15,
+       "brightness": -0.04
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vb5g-photo-plants-1",
+      "type": "shape",
+      "name": "Vignette",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.75,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 1,
+         "c": "#00000073"
+        }
+       ]
+      }
+     },
+     {
+      "id": "vb5g-photo-plants-2",
+      "type": "shape",
+      "name": "Light glow",
+      "shape": "ellipse",
+      "x": 1382.4,
+      "y": -237.6,
+      "w": 691.2,
+      "h": 691.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.5,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#fff2cc59"
+        },
+        {
+         "o": 1,
+         "c": "#fff2cc00"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 150
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 4200,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {
+   "plants-05": {
+    "id": "plants-05",
+    "mime": "image/webp",
+    "w": 1200,
+    "h": 1600,
+    "url": "/templates/assets/plants-05.webp",
+    "name": "plants-05"
+   }
+  },
+  "meta": {
+   "templateId": "vb5g-photo-plants",
+   "locale": "en",
+   "tags": [
+    "virtual background",
+    "video call background",
+    "zoom background",
+    "teams background",
+    "meeting background",
+    "webcam background",
+    "online meeting",
+    "remote work",
+    "work from home",
+    "landscape 16:9",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:nature",
+    "topic:lifestyle",
+    "photo background",
+    "plants",
+    "greenery",
+    "calm",
+    "blurred",
+    "green",
+    "gold",
+    "natural",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

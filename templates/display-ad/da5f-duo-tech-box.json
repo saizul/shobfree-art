@@ -1,0 +1,847 @@
+{
+ "id": "da5f-duo-tech-box",
+ "title": {
+  "en": "Two Gadgets Product Banner"
+ },
+ "category": "display-ad",
+ "size": {
+  "w": 300,
+  "h": 250,
+  "presetId": "ad-mrec"
+ },
+ "tags": [
+  "display ad",
+  "banner ad",
+  "web banner",
+  "online ad",
+  "advertising",
+  "ad banner",
+  "google display ad",
+  "programmatic ad",
+  "topic:technology",
+  "animated",
+  "animation",
+  "motion",
+  "animated banner",
+  "html5 banner",
+  "animated ad",
+  "gif",
+  "gif banner",
+  "video",
+  "mp4",
+  "product carousel ad",
+  "two product banner",
+  "catalog ad",
+  "gadgets",
+  "tech deals",
+  "300x250",
+  "medium rectangle",
+  "mrec",
+  "inline rectangle",
+  "sidebar ad",
+  "navy",
+  "dark blue",
+  "techy",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "outfit",
+  "space-grotesk"
+ ],
+ "pages": 2,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "da5f-duo-tech-box",
+  "name": "Two Gadgets Product Banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 300,
+   "h": 250,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ad-mrec"
+  },
+  "pages": [
+   {
+    "id": "da5f-duo-tech-box-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "da5f-duo-tech-box-0",
+      "type": "shape",
+      "name": "Art panel",
+      "shape": "rect",
+      "x": 168,
+      "y": 0,
+      "w": 132,
+      "h": 250,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334155"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-1",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "tech-04",
+      "x": 179.88,
+      "y": 70.88,
+      "w": 108.24,
+      "h": 108.24,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 200,
+       "y": 0,
+       "w": 1200,
+       "h": 1200
+      },
+      "radius": 8.6592,
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 600,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-2",
+      "type": "text",
+      "name": "Counter",
+      "x": 243,
+      "y": 8,
+      "w": 49,
+      "h": 17.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1 / 2"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 14,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 42.3,
+      "y": 17.3,
+      "w": 55,
+      "h": 15.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Voltbay"
+       }
+      ],
+      "font": "outfit",
+      "size": 14,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-4",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "rect",
+      "x": 14,
+      "y": 14,
+      "w": 22,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 4.84,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-6",
+      "type": "text",
+      "name": "Kicker",
+      "x": 14,
+      "y": 68.22,
+      "w": 136,
+      "h": 17.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Desk upgrades"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 14,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 14,
+      "y": 87.72,
+      "w": 136,
+      "h": 48.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mech keyboard"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 650,
+        "delayMs": 350
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-8",
+      "type": "text",
+      "name": "Price",
+      "x": 14,
+      "y": 139.18,
+      "w": 55,
+      "h": 30.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$89"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 1000
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-a",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 14,
+      "y": 204,
+      "w": 66.2,
+      "h": 31.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 15.75,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-9",
+      "type": "text",
+      "name": "Call to action",
+      "x": 26.6,
+      "y": 211,
+      "w": 41,
+      "h": 17.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 14,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 4200
+   },
+   {
+    "id": "da5f-duo-tech-box-p2",
+    "name": "Product 2",
+    "bg": {
+     "t": "solid",
+     "c": "#1e293b"
+    },
+    "objects": [
+     {
+      "id": "da5f-duo-tech-box-b",
+      "type": "shape",
+      "name": "Art panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 132,
+      "h": 250,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#334155"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 0
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-c",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "workspace-03",
+      "x": 11.88,
+      "y": 70.88,
+      "w": 108.24,
+      "h": 108.24,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 267,
+       "y": 0,
+       "w": 1067,
+       "h": 1067
+      },
+      "radius": 8.6592,
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 600,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-d",
+      "type": "text",
+      "name": "Counter",
+      "x": 75,
+      "y": 8,
+      "w": 49,
+      "h": 17.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "2 / 2"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 14,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 200
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-e",
+      "type": "text",
+      "name": "Brand",
+      "x": 174.3,
+      "y": 17.3,
+      "w": 55,
+      "h": 15.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Voltbay"
+       }
+      ],
+      "font": "outfit",
+      "size": 14,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-f",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "rect",
+      "x": 146,
+      "y": 14,
+      "w": 22,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 4.84,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-h",
+      "type": "text",
+      "name": "Kicker",
+      "x": 146,
+      "y": 80.46,
+      "w": 136,
+      "h": 17.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Desk upgrades"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 14,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 200
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-i",
+      "type": "text",
+      "name": "Headline",
+      "x": 146,
+      "y": 99.96,
+      "w": 136,
+      "h": 24.48,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Desk lamp"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 650,
+        "delayMs": 350
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-j",
+      "type": "text",
+      "name": "Price",
+      "x": 146,
+      "y": 126.94,
+      "w": 56,
+      "h": 30.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$39"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 30,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 1000
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-l",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 146,
+      "y": 204,
+      "w": 66.2,
+      "h": 31.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 15.75,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-tech-box-k",
+      "type": "text",
+      "name": "Call to action",
+      "x": 158.6,
+      "y": 211,
+      "w": 41,
+      "h": 17.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 14,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     }
+    ],
+    "durationMs": 4200,
+    "transition": {
+     "type": "slide",
+     "ms": 500
+    }
+   }
+  ],
+  "assets": {
+   "tech-04": {
+    "id": "tech-04",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/tech-04.webp",
+    "name": "tech-04"
+   },
+   "workspace-03": {
+    "id": "workspace-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/workspace-03.webp",
+    "name": "workspace-03"
+   }
+  },
+  "meta": {
+   "templateId": "da5f-duo-tech-box",
+   "locale": "en",
+   "tags": [
+    "display ad",
+    "banner ad",
+    "web banner",
+    "online ad",
+    "advertising",
+    "ad banner",
+    "google display ad",
+    "programmatic ad",
+    "topic:technology",
+    "animated",
+    "animation",
+    "motion",
+    "animated banner",
+    "html5 banner",
+    "animated ad",
+    "gif",
+    "gif banner",
+    "video",
+    "mp4",
+    "product carousel ad",
+    "two product banner",
+    "catalog ad",
+    "gadgets",
+    "tech deals",
+    "300x250",
+    "medium rectangle",
+    "mrec",
+    "inline rectangle",
+    "sidebar ad",
+    "navy",
+    "dark blue",
+    "techy",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

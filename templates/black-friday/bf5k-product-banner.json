@@ -1,0 +1,338 @@
+{
+ "id": "bf5k-product-banner",
+ "title": {
+  "en": "Handbag Black Friday Product Banner"
+ },
+ "category": "black-friday",
+ "size": {
+  "w": 1200,
+  "h": 628,
+  "presetId": "web-banner"
+ },
+ "tags": [
+  "black friday",
+  "black friday sale",
+  "cyber monday",
+  "sale",
+  "discount",
+  "deals",
+  "holiday sale",
+  "promotion",
+  "topic:ecommerce",
+  "topic:fashion",
+  "product photo",
+  "handbag",
+  "website banner",
+  "web banner",
+  "banner",
+  "header",
+  "1200x628",
+  "landscape",
+  "cream",
+  "orange",
+  "warm",
+  "bold condensed",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "anton",
+  "roboto",
+  "lato",
+  "kanit"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "bf5k-product-banner",
+  "name": "Handbag Black Friday Product Banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 628,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "web-banner"
+  },
+  "pages": [
+   {
+    "id": "bf5k-product-banner-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f7f3ec"
+    },
+    "objects": [
+     {
+      "id": "bf5k-product-banner-0",
+      "type": "image",
+      "name": "Product photo",
+      "asset": "fashion-03",
+      "x": 624,
+      "y": 0,
+      "w": 576,
+      "h": 628,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 311,
+       "y": 0,
+       "w": 979,
+       "h": 1067
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "bf5k-product-banner-1",
+      "type": "shape",
+      "name": "Price badge",
+      "shape": "path",
+      "x": 527.92,
+      "y": 75.36,
+      "w": 213.52,
+      "h": 213.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "d": "M106.8 0L124.3 18.8L147.6 8.1L156.6 32.2L182.3 31.3L181.3 56.9L205.4 65.9L194.7 89.3L213.5 106.8L194.7 124.3L205.4 147.6L181.3 156.6L182.3 182.3L156.6 181.3L147.6 205.4L124.3 194.7L106.8 213.5L89.3 194.7L65.9 205.4L56.9 181.3L31.3 182.3L32.2 156.6L8.1 147.6L18.8 124.3L0 106.8L18.8 89.3L8.1 65.9L32.2 56.9L31.3 31.3L56.9 32.2L65.9 8.1L89.3 18.8Z"
+     },
+     {
+      "id": "bf5k-product-banner-2",
+      "type": "text",
+      "name": "Price",
+      "x": 553.54,
+      "y": 135.15,
+      "w": 162.28,
+      "h": 68.65,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$89"
+       }
+      ],
+      "font": "anton",
+      "size": 67.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bf5k-product-banner-3",
+      "type": "text",
+      "name": "Old price",
+      "x": 570.62,
+      "y": 203.8,
+      "w": 128.11,
+      "h": 40.31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$140"
+       }
+      ],
+      "font": "roboto",
+      "size": 27.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "strike": true
+     },
+     {
+      "id": "bf5k-product-banner-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 43.96,
+      "y": 133.84,
+      "w": 471.4,
+      "h": 25.73,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Black Friday"
+       }
+      ],
+      "font": "lato",
+      "size": 24.5,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bf5k-product-banner-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 43.96,
+      "y": 168.36,
+      "w": 471.4,
+      "h": 207.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The Weekender Bag"
+       }
+      ],
+      "font": "kanit",
+      "size": 69.1,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1c1917"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bf5k-product-banner-6",
+      "type": "text",
+      "name": "Body",
+      "x": 43.96,
+      "y": 390.73,
+      "w": 471.4,
+      "h": 37.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Vegan leather. Lifetime warranty."
+       }
+      ],
+      "font": "roboto",
+      "size": 26.1,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#57534e"
+      },
+      "autoH": true
+     },
+     {
+      "id": "bf5k-product-banner-8",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 43.96,
+      "y": 436.12,
+      "w": 194.62,
+      "h": 58.04,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#b8410c"
+      },
+      "radius": 29.0178
+     },
+     {
+      "id": "bf5k-product-banner-7",
+      "type": "text",
+      "name": "Call to action",
+      "x": 65.26804,
+      "y": 447.96,
+      "w": 152,
+      "h": 34.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop now"
+       }
+      ],
+      "font": "roboto",
+      "size": 23.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "fashion-03": {
+    "id": "fashion-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/fashion-03.webp",
+    "name": "fashion-03"
+   }
+  },
+  "meta": {
+   "templateId": "bf5k-product-banner",
+   "locale": "en",
+   "tags": [
+    "black friday",
+    "black friday sale",
+    "cyber monday",
+    "sale",
+    "discount",
+    "deals",
+    "holiday sale",
+    "promotion",
+    "topic:ecommerce",
+    "topic:fashion",
+    "product photo",
+    "handbag",
+    "website banner",
+    "web banner",
+    "banner",
+    "header",
+    "1200x628",
+    "landscape",
+    "cream",
+    "orange",
+    "warm",
+    "bold condensed",
+    "english"
+   ]
+  }
+ }
+}

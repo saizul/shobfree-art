@@ -1,0 +1,620 @@
+{
+ "id": "pp5f-spec-bike",
+ "title": {
+  "en": "E-Bike Spec Sheet Product Image"
+ },
+ "category": "product-photo",
+ "size": {
+  "w": 2000,
+  "h": 2000,
+  "presetId": "product-photo"
+ },
+ "tags": [
+  "product image",
+  "product photo",
+  "ecommerce image",
+  "listing image",
+  "marketplace listing",
+  "online store",
+  "product listing",
+  "square 1:1",
+  "shop image",
+  "drop-in frame",
+  "topic:fitness",
+  "topic:technology",
+  "spec sheet",
+  "e-bike",
+  "blue",
+  "light blue",
+  "trustworthy",
+  "modern sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "open-sans",
+  "montserrat",
+  "archivo-black"
+ ],
+ "pages": 1,
+ "palette": [
+  "#eff6ff",
+  "#0b2545",
+  "#1d4ed8",
+  "#93c5fd",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "pp5f-spec-bike",
+  "name": "E-Bike Spec Sheet Product Image",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 2000,
+   "h": 2000,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "product-photo"
+  },
+  "pages": [
+   {
+    "id": "pp5f-spec-bike-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ffffff"
+    },
+    "objects": [
+     {
+      "id": "pp5f-spec-bike-0",
+      "type": "shape",
+      "name": "Product panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 2000,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cfe1fb"
+      }
+     },
+     {
+      "id": "pp5f-spec-bike-1",
+      "type": "shape",
+      "name": "Floor shadow",
+      "shape": "ellipse",
+      "x": 192,
+      "y": 1278.08,
+      "w": 576,
+      "h": 69.12,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#00000024"
+      }
+     },
+     {
+      "id": "pp5f-spec-bike-2",
+      "type": "image",
+      "name": "Product frame",
+      "asset": "sports-05",
+      "x": 120,
+      "y": 440,
+      "w": 720,
+      "h": 864,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 240,
+       "y": 0,
+       "w": 799,
+       "h": 959
+      },
+      "radius": 60,
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      }
+     },
+     {
+      "id": "pp5f-spec-bike-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 1080,
+      "y": 160,
+      "w": 800,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Specs"
+       }
+      ],
+      "font": "open-sans",
+      "size": 60,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-bike-4",
+      "type": "text",
+      "name": "Title",
+      "x": 1080,
+      "y": 260,
+      "w": 800,
+      "h": 128,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "City E-Bike"
+       }
+      ],
+      "font": "montserrat",
+      "size": 128,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-bike-5",
+      "type": "shape",
+      "name": "Spec rule 1",
+      "shape": "rect",
+      "x": 1080,
+      "y": 488,
+      "w": 800,
+      "h": 5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b25451f"
+      }
+     },
+     {
+      "id": "pp5f-spec-bike-6",
+      "type": "icon",
+      "name": "Spec icon 1",
+      "icon": "lucide:battery-full",
+      "x": 1080,
+      "y": 568,
+      "w": 100,
+      "h": 100,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "pp5f-spec-bike-7",
+      "type": "text",
+      "name": "Spec label 1",
+      "x": 1228,
+      "y": 539.8,
+      "w": 400,
+      "h": 78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Range"
+       }
+      ],
+      "font": "open-sans",
+      "size": 52,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-bike-8",
+      "type": "text",
+      "name": "Spec value 1",
+      "x": 1228,
+      "y": 617.8,
+      "w": 652,
+      "h": 78.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "80 km"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 80,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-bike-9",
+      "type": "shape",
+      "name": "Spec rule 2",
+      "shape": "rect",
+      "x": 1080,
+      "y": 748,
+      "w": 800,
+      "h": 5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b25451f"
+      }
+     },
+     {
+      "id": "pp5f-spec-bike-a",
+      "type": "icon",
+      "name": "Spec icon 2",
+      "icon": "lucide:gauge",
+      "x": 1080,
+      "y": 828,
+      "w": 100,
+      "h": 100,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "pp5f-spec-bike-b",
+      "type": "text",
+      "name": "Spec label 2",
+      "x": 1228,
+      "y": 799.8,
+      "w": 400,
+      "h": 78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Top speed"
+       }
+      ],
+      "font": "open-sans",
+      "size": 52,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-bike-c",
+      "type": "text",
+      "name": "Spec value 2",
+      "x": 1228,
+      "y": 877.8,
+      "w": 652,
+      "h": 78.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "25 km/h"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 80,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-bike-d",
+      "type": "shape",
+      "name": "Spec rule 3",
+      "shape": "rect",
+      "x": 1080,
+      "y": 1008,
+      "w": 800,
+      "h": 5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b25451f"
+      }
+     },
+     {
+      "id": "pp5f-spec-bike-e",
+      "type": "icon",
+      "name": "Spec icon 3",
+      "icon": "lucide:weight",
+      "x": 1080,
+      "y": 1088,
+      "w": 100,
+      "h": 100,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "pp5f-spec-bike-f",
+      "type": "text",
+      "name": "Spec label 3",
+      "x": 1228,
+      "y": 1059.8,
+      "w": 400,
+      "h": 78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Weight"
+       }
+      ],
+      "font": "open-sans",
+      "size": 52,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-bike-g",
+      "type": "text",
+      "name": "Spec value 3",
+      "x": 1228,
+      "y": 1137.8,
+      "w": 652,
+      "h": 78.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "19 kg"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 80,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-bike-h",
+      "type": "shape",
+      "name": "Spec rule 4",
+      "shape": "rect",
+      "x": 1080,
+      "y": 1268,
+      "w": 800,
+      "h": 5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b25451f"
+      }
+     },
+     {
+      "id": "pp5f-spec-bike-i",
+      "type": "icon",
+      "name": "Spec icon 4",
+      "icon": "lucide:timer",
+      "x": 1080,
+      "y": 1348,
+      "w": 100,
+      "h": 100,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1d4ed8"
+      }
+     },
+     {
+      "id": "pp5f-spec-bike-j",
+      "type": "text",
+      "name": "Spec label 4",
+      "x": 1228,
+      "y": 1319.8,
+      "w": 400,
+      "h": 78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Charge"
+       }
+      ],
+      "font": "open-sans",
+      "size": 52,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-bike-k",
+      "type": "text",
+      "name": "Spec value 4",
+      "x": 1228,
+      "y": 1397.8,
+      "w": 652,
+      "h": 78.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4 hours"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 80,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-bike-l",
+      "type": "text",
+      "name": "Price",
+      "x": 1080,
+      "y": 1740,
+      "w": 435,
+      "h": 117.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$1,299"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 120,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     },
+     {
+      "id": "pp5f-spec-bike-m",
+      "type": "text",
+      "name": "Brand",
+      "x": 120,
+      "y": 120,
+      "w": 800,
+      "h": 78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Spoke & Co"
+       }
+      ],
+      "font": "open-sans",
+      "size": 52,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b2545"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "sports-05": {
+    "id": "sports-05",
+    "mime": "image/webp",
+    "w": 1280,
+    "h": 959,
+    "url": "/templates/assets/sports-05.webp",
+    "name": "sports-05"
+   }
+  },
+  "meta": {
+   "templateId": "pp5f-spec-bike",
+   "locale": "en",
+   "tags": [
+    "product image",
+    "product photo",
+    "ecommerce image",
+    "listing image",
+    "marketplace listing",
+    "online store",
+    "product listing",
+    "square 1:1",
+    "shop image",
+    "drop-in frame",
+    "topic:fitness",
+    "topic:technology",
+    "spec sheet",
+    "e-bike",
+    "blue",
+    "light blue",
+    "trustworthy",
+    "modern sans",
+    "english"
+   ]
+  }
+ }
+}

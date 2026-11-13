@@ -1,0 +1,771 @@
+{
+ "id": "ds5g-kpi-school",
+ "title": {
+  "en": "School Reading Challenge Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "static",
+  "topic:education",
+  "topic:kids",
+  "kpi dashboard",
+  "school screen",
+  "reading challenge",
+  "students",
+  "progress",
+  "mint green",
+  "green",
+  "fresh",
+  "rounded playful",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "nunito",
+  "fredoka"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ecfdf5",
+  "#064e3b",
+  "#047857",
+  "#fde68a",
+  "#065f46"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-kpi-school",
+  "name": "School Reading Challenge Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-kpi-school-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f1722"
+    },
+    "objects": [
+     {
+      "id": "ds5g-kpi-school-0",
+      "type": "text",
+      "name": "Brand",
+      "x": 43.2,
+      "y": 43.2,
+      "w": 768,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Maple Street Primary"
+       }
+      ],
+      "font": "nunito",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffbf"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-kpi-school-1",
+      "type": "text",
+      "name": "Dashboard title",
+      "x": 43.2,
+      "y": 86.4,
+      "w": 1152,
+      "h": 61.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Reading challenge"
+       }
+      ],
+      "font": "fredoka",
+      "size": 58.3,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-kpi-school-2",
+      "type": "text",
+      "name": "Date",
+      "x": 1152,
+      "y": 108,
+      "w": 724.8,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Week 4"
+       }
+      ],
+      "font": "nunito",
+      "size": 30.2,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffbf"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-kpi-school-3",
+      "type": "shape",
+      "name": "Metric 1 card",
+      "shape": "rect",
+      "x": 43.2,
+      "y": 205.2,
+      "w": 426,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff0f"
+      },
+      "radius": 17.28,
+      "stroke": {
+       "c": "#ffffff1f",
+       "w": 2.16
+      }
+     },
+     {
+      "id": "ds5g-kpi-school-4",
+      "type": "text",
+      "name": "Metric 1 label",
+      "x": 75.6,
+      "y": 237.6,
+      "w": 361.2,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Books read"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffbf"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-kpi-school-5",
+      "type": "text",
+      "name": "Metric 1 value",
+      "x": 75.6,
+      "y": 291.6,
+      "w": 361.2,
+      "h": 90.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "1,284"
+       }
+      ],
+      "font": "fredoka",
+      "size": 86.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-kpi-school-6",
+      "type": "shape",
+      "name": "Metric 2 card",
+      "shape": "rect",
+      "x": 512.4,
+      "y": 205.2,
+      "w": 426,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff0f"
+      },
+      "radius": 17.28,
+      "stroke": {
+       "c": "#ffffff1f",
+       "w": 2.16
+      }
+     },
+     {
+      "id": "ds5g-kpi-school-7",
+      "type": "text",
+      "name": "Metric 2 label",
+      "x": 544.8,
+      "y": 237.6,
+      "w": 361.2,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Top class"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffbf"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-kpi-school-8",
+      "type": "text",
+      "name": "Metric 2 value",
+      "x": 544.8,
+      "y": 291.6,
+      "w": 361.2,
+      "h": 90.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "6B"
+       }
+      ],
+      "font": "fredoka",
+      "size": 86.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-kpi-school-9",
+      "type": "shape",
+      "name": "Metric 3 card",
+      "shape": "rect",
+      "x": 981.6,
+      "y": 205.2,
+      "w": 426,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff0f"
+      },
+      "radius": 17.28,
+      "stroke": {
+       "c": "#ffffff1f",
+       "w": 2.16
+      }
+     },
+     {
+      "id": "ds5g-kpi-school-a",
+      "type": "text",
+      "name": "Metric 3 label",
+      "x": 1014,
+      "y": 237.6,
+      "w": 361.2,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Pupils taking part"
+       }
+      ],
+      "font": "nunito",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffbf"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-kpi-school-b",
+      "type": "text",
+      "name": "Metric 3 value",
+      "x": 1014,
+      "y": 291.6,
+      "w": 361.2,
+      "h": 90.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "92%"
+       }
+      ],
+      "font": "fredoka",
+      "size": 86.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-kpi-school-c",
+      "type": "shape",
+      "name": "Metric 4 card",
+      "shape": "rect",
+      "x": 1450.8,
+      "y": 205.2,
+      "w": 426,
+      "h": 216,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff0f"
+      },
+      "radius": 17.28,
+      "stroke": {
+       "c": "#ffffff1f",
+       "w": 2.16
+      }
+     },
+     {
+      "id": "ds5g-kpi-school-d",
+      "type": "text",
+      "name": "Metric 4 label",
+      "x": 1483.2,
+      "y": 237.6,
+      "w": 361.2,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Days to go"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffbf"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-kpi-school-e",
+      "type": "text",
+      "name": "Metric 4 value",
+      "x": 1483.2,
+      "y": 291.6,
+      "w": 361.2,
+      "h": 90.72,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12"
+       }
+      ],
+      "font": "fredoka",
+      "size": 86.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-kpi-school-f",
+      "type": "shape",
+      "name": "Chart card",
+      "shape": "rect",
+      "x": 43.2,
+      "y": 464.4,
+      "w": 1190.4,
+      "h": 464.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff0f"
+      },
+      "radius": 17.28
+     },
+     {
+      "id": "ds5g-kpi-school-g",
+      "type": "text",
+      "name": "Chart title",
+      "x": 75.6,
+      "y": 491.4,
+      "w": 1125.6,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Books read per week"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffbf"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-kpi-school-h",
+      "type": "shape",
+      "name": "Bars",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      },
+      "d": "M154.5 773.7H310.5Q319.1 773.7 319.1 782.4V877Q319.1 885.6 310.5 885.6H154.5Q145.9 885.6 145.9 877V782.4Q145.9 773.7 154.5 773.7ZM425.1 724H581.1Q589.7 724 589.7 732.7V877Q589.7 885.6 581.1 885.6H425.1Q416.5 885.6 416.5 877V732.7Q416.5 724 425.1 724ZM695.7 674.3H851.7Q860.3 674.3 860.3 683V877Q860.3 885.6 851.7 885.6H695.7Q687.1 885.6 687.1 877V683Q687.1 674.3 695.7 674.3ZM966.3 572.4H1122.3Q1130.9 572.4 1130.9 581V877Q1130.9 885.6 1122.3 885.6H966.3Q957.7 885.6 957.7 877V581Q957.7 572.4 966.3 572.4Z"
+     },
+     {
+      "id": "ds5g-kpi-school-i",
+      "type": "shape",
+      "name": "News card",
+      "shape": "rect",
+      "x": 1276.8,
+      "y": 464.4,
+      "w": 600,
+      "h": 464.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff0f"
+      },
+      "radius": 17.28
+     },
+     {
+      "id": "ds5g-kpi-school-j",
+      "type": "text",
+      "name": "News title",
+      "x": 1309.2,
+      "y": 491.4,
+      "w": 535.2,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Team news"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffbf"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-kpi-school-k",
+      "type": "shape",
+      "name": "News dot",
+      "shape": "ellipse",
+      "x": 1311.36,
+      "y": 559.44,
+      "w": 17.28,
+      "h": 17.28,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      }
+     },
+     {
+      "id": "ds5g-kpi-school-l",
+      "type": "text",
+      "name": "News item",
+      "x": 1347,
+      "y": 550.8,
+      "w": 497.4,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book swap on Friday in the hall"
+       }
+      ],
+      "font": "nunito",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-kpi-school-m",
+      "type": "shape",
+      "name": "News dot",
+      "shape": "ellipse",
+      "x": 1311.36,
+      "y": 631.8,
+      "w": 17.28,
+      "h": 17.28,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      }
+     },
+     {
+      "id": "ds5g-kpi-school-n",
+      "type": "text",
+      "name": "News item",
+      "x": 1347,
+      "y": 623.16,
+      "w": 497.4,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Author visit next Tuesday"
+       }
+      ],
+      "font": "nunito",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-kpi-school-o",
+      "type": "shape",
+      "name": "News dot",
+      "shape": "ellipse",
+      "x": 1311.36,
+      "y": 704.16,
+      "w": 17.28,
+      "h": 17.28,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      }
+     },
+     {
+      "id": "ds5g-kpi-school-p",
+      "type": "text",
+      "name": "News item",
+      "x": 1347,
+      "y": 695.52,
+      "w": 497.4,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Bring your reading log on Monday"
+       }
+      ],
+      "font": "nunito",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-kpi-school-q",
+      "type": "shape",
+      "name": "Ticker band",
+      "shape": "rect",
+      "x": 0,
+      "y": 982.8,
+      "w": 1920,
+      "h": 97.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fde68a"
+      }
+     },
+     {
+      "id": "ds5g-kpi-school-r",
+      "type": "text",
+      "name": "Ticker",
+      "x": 43.2,
+      "y": 1008.72,
+      "w": 1833.6,
+      "h": 34.02,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Keep reading, everyone!"
+       }
+      ],
+      "font": "fredoka",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0f1722"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-kpi-school",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "static",
+    "topic:education",
+    "topic:kids",
+    "kpi dashboard",
+    "school screen",
+    "reading challenge",
+    "students",
+    "progress",
+    "mint green",
+    "green",
+    "fresh",
+    "rounded playful",
+    "english"
+   ]
+  }
+ }
+}

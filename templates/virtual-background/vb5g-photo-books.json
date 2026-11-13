@@ -1,0 +1,316 @@
+{
+ "id": "vb5g-photo-books",
+ "title": {
+  "en": "Library Books Photo Video Call Background"
+ },
+ "category": "virtual-background",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "virtual-bg"
+ },
+ "tags": [
+  "virtual background",
+  "video call background",
+  "zoom background",
+  "teams background",
+  "meeting background",
+  "webcam background",
+  "online meeting",
+  "remote work",
+  "work from home",
+  "landscape 16:9",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:education",
+  "topic:lifestyle",
+  "photo background",
+  "library",
+  "books",
+  "study",
+  "blurred",
+  "cream",
+  "orange",
+  "warm",
+  "elegant serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "playfair-display",
+  "lato"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f7f3ec",
+  "#1c1917",
+  "#b8410c",
+  "#f2c14e",
+  "#57534e"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vb5g-photo-books",
+  "name": "Library Books Photo Video Call Background",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "virtual-bg"
+  },
+  "pages": [
+   {
+    "id": "vb5g-photo-books-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#2a2a2a"
+    },
+    "objects": [
+     {
+      "id": "vb5g-photo-books-0",
+      "type": "image",
+      "name": "Photo: books",
+      "asset": "books-06",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 84,
+       "w": 1600,
+       "h": 900
+      },
+      "filters": {
+       "blur": 0.15,
+       "brightness": -0.04
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vb5g-photo-books-1",
+      "type": "shape",
+      "name": "Vignette",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.75,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#00000000"
+        },
+        {
+         "o": 1,
+         "c": "#00000073"
+        }
+       ]
+      }
+     },
+     {
+      "id": "vb5g-photo-books-2",
+      "type": "shape",
+      "name": "Light glow",
+      "shape": "ellipse",
+      "x": 1382.4,
+      "y": -237.6,
+      "w": 691.2,
+      "h": 691.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "radial",
+       "cx": 0.5,
+       "cy": 0.5,
+       "r": 0.5,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#fff2cc59"
+        },
+        {
+         "o": 1,
+         "c": "#fff2cc00"
+        }
+       ]
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 150
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 4200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vb5g-photo-books-3",
+      "type": "shape",
+      "name": "Name chip",
+      "shape": "rect",
+      "x": 1416,
+      "y": 43.2,
+      "w": 460.8,
+      "h": 124,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#11111199"
+      },
+      "radius": 17.28,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 370
+       }
+      }
+     },
+     {
+      "id": "vb5g-photo-books-4",
+      "type": "text",
+      "name": "Name",
+      "x": 1437.6,
+      "y": 66.96,
+      "w": 417.6,
+      "h": 34.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Prof. Alan Reid"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 34.6,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 590
+       }
+      }
+     },
+     {
+      "id": "vb5g-photo-books-5",
+      "type": "text",
+      "name": "Role",
+      "x": 1437.6,
+      "y": 105.88,
+      "w": 417.6,
+      "h": 37.2,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "History department"
+       }
+      ],
+      "font": "lato",
+      "size": 24.8,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 810
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {
+   "books-06": {
+    "id": "books-06",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/books-06.webp",
+    "name": "books-06"
+   }
+  },
+  "meta": {
+   "templateId": "vb5g-photo-books",
+   "locale": "en",
+   "tags": [
+    "virtual background",
+    "video call background",
+    "zoom background",
+    "teams background",
+    "meeting background",
+    "webcam background",
+    "online meeting",
+    "remote work",
+    "work from home",
+    "landscape 16:9",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:education",
+    "topic:lifestyle",
+    "photo background",
+    "library",
+    "books",
+    "study",
+    "blurred",
+    "cream",
+    "orange",
+    "warm",
+    "elegant serif",
+    "english"
+   ]
+  }
+ }
+}

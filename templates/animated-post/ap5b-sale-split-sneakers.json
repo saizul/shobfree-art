@@ -1,0 +1,483 @@
+{
+ "id": "ap5b-sale-split-sneakers",
+ "title": {
+  "en": "Sneaker Drop Discount Animation"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "animated post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated social post",
+  "social media post",
+  "topic:fashion",
+  "topic:ecommerce",
+  "sale",
+  "sale post",
+  "discount",
+  "offer",
+  "promotion",
+  "deal",
+  "sneaker sale",
+  "shoes",
+  "footwear",
+  "square",
+  "instagram post",
+  "instagram video",
+  "instagram",
+  "black",
+  "lime green",
+  "energetic",
+  "bold condensed",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "archivo-black",
+  "roboto",
+  "anton"
+ ],
+ "pages": 1,
+ "palette": [
+  "#18181b",
+  "#fafafa",
+  "#a3e635",
+  "#22d3ee",
+  "#c4c4cc"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5b-sale-split-sneakers",
+  "name": "Sneaker Drop Discount Animation",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ap5b-sale-split-sneakers-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#a3e635"
+    },
+    "objects": [
+     {
+      "id": "ap5b-sale-split-sneakers-0",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "sports-04",
+      "x": 0,
+      "y": 0,
+      "w": 1080,
+      "h": 518.4,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 150,
+       "w": 1600,
+       "h": 768
+      },
+      "mask": {
+       "d": "M0 0H1V0.86L0 1Z"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "M0 0H1V0.86L0 1Z"
+      },
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 900,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-sneakers-1",
+      "type": "shape",
+      "name": "Discount chip",
+      "shape": "path",
+      "x": 766.8,
+      "y": 352.08,
+      "w": 237.6,
+      "h": 237.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fafafa"
+      },
+      "d": "M118.8 0L136.5 18.2L159.4 7.2L169.9 30.3L195.2 27.8L197.1 53.1L221.7 59.4L214.8 83.9L235.8 98.2L221 118.8L235.8 139.4L214.8 153.7L221.7 178.2L197.1 184.5L195.2 209.8L169.9 207.3L159.4 230.4L136.5 219.4L118.8 237.6L101.1 219.4L78.2 230.4L67.7 207.3L42.4 209.8L40.5 184.5L15.9 178.2L22.8 153.7L1.8 139.4L16.6 118.8L1.8 98.2L22.8 83.9L15.9 59.4L40.5 53.1L42.4 27.8L67.7 30.3L78.2 7.2L101.1 18.2Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 2600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-sneakers-2",
+      "type": "text",
+      "name": "Discount",
+      "x": 790.56,
+      "y": 435.745,
+      "w": 190.08,
+      "h": 70.27,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "-30%"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 71.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 2600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-sneakers-3",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 561.6,
+      "w": 724.46,
+      "h": 51.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sneaker sale"
+       }
+      ],
+      "font": "roboto",
+      "size": 35.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-sneakers-4",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 626.18,
+      "w": 724.46,
+      "h": 190,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Run lighter for less"
+       }
+      ],
+      "font": "anton",
+      "size": 95,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 550
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-sneakers-5",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 833.46,
+      "w": 724.46,
+      "h": 53.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Every runner, trainer and court shoe."
+       }
+      ],
+      "font": "roboto",
+      "size": 36.7,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-sneakers-6",
+      "type": "text",
+      "name": "Price",
+      "x": 75.6,
+      "y": 918,
+      "w": 152,
+      "h": 74.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$69"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 75.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1200
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-sneakers-7",
+      "type": "text",
+      "name": "Old price",
+      "x": 260,
+      "y": 924,
+      "w": 72,
+      "h": 59.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$99"
+       }
+      ],
+      "font": "roboto",
+      "size": 41,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1350
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-sneakers-8",
+      "type": "shape",
+      "name": "Strike line",
+      "shape": "rect",
+      "x": 256.76,
+      "y": 954.91,
+      "w": 78.48,
+      "h": 3.78,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1350
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-sneakers-a",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 701.08,
+      "y": 924.48,
+      "w": 303.32,
+      "h": 79.38,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#18181b"
+      },
+      "radius": 39.69,
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 800,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ap5b-sale-split-sneakers-9",
+      "type": "text",
+      "name": "Call to action",
+      "x": 730.2399999999999,
+      "y": 940.6800000000001,
+      "w": 245,
+      "h": 46.98,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop shoes"
+       }
+      ],
+      "font": "roboto",
+      "size": 32.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.45,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a3e635"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 800,
+        "delayMs": 1500
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {
+   "sports-04": {
+    "id": "sports-04",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1068,
+    "url": "/templates/assets/sports-04.webp",
+    "name": "sports-04"
+   }
+  },
+  "meta": {
+   "templateId": "ap5b-sale-split-sneakers",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated social post",
+    "social media post",
+    "topic:fashion",
+    "topic:ecommerce",
+    "sale",
+    "sale post",
+    "discount",
+    "offer",
+    "promotion",
+    "deal",
+    "sneaker sale",
+    "shoes",
+    "footwear",
+    "square",
+    "instagram post",
+    "instagram video",
+    "instagram",
+    "black",
+    "lime green",
+    "energetic",
+    "bold condensed",
+    "english"
+   ]
+  }
+ }
+}

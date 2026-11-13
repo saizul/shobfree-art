@@ -7,11 +7,12 @@
 import SiteLayout from '../layouts/SiteLayout.astro';
 import TemplateCard from '../components/TemplateCard.astro';
 import Pagination from '../components/Pagination.astro';
-import { categoryCopy, makerForCategory } from '../data/categories';
+import { categoryCopy, makerForCategory, midSentence } from '../data/categories';
 import { topicCopy } from '../data/topics';
-import { galleryCategories, listingFor, liveTopics } from '../lib/gallery';
+import { ANIMATED, ANIMATED_BASE, galleryCategories, listingFor, liveTopics } from '../lib/gallery';
 import { pageHref, pageSlice, PER_PAGE } from '../lib/paging';
 import { abs, itemList, ogSlug } from '../lib/seo';
+import { groupOfCategory } from '@art/schema';
 import { editorHref, type Lang } from '../lib/i18n';
 
 interface Props { lang: Lang; cat?: string; page?: number }
@@ -23,10 +24,18 @@ const total = L.items.length;
 const items = pageSlice(L.items, page);
 const from = (page - 1) * PER_PAGE + 1;
 const to = from + items.length - 1;
-const cats = galleryCategories();
+// Format chips: on a category page its own group (e.g. Video & animation) comes first, then the other groups.
+const curGroup = L.category ? groupOfCategory(L.category.id)?.id : undefined;
+const cats = curGroup
+  ? [...galleryCategories().filter((c) => groupOfCategory(c.id)?.id === curGroup), ...galleryCategories().filter((c) => groupOfCategory(c.id)?.id !== curGroup)]
+  : galleryCategories();
 const topics = liveTopics();
 const allTotal = listingFor('')!.items.length;
-const copy = L.category ? categoryCopy(L.category.id, 'en', L.category.name) : L.topic ? topicCopy(L.topic.id, L.topic.name) : null;
+const isAnim = L.cat === ANIMATED;
+const copy = L.category ? categoryCopy(L.category.id, 'en', L.category.name) : L.topic ? topicCopy(L.topic.id, L.topic.name)
+  : isAnim ? { h: 'Animated templates', intro: 'Templates that move — videos and animated designs for social media, events and brands. Press Play to preview one, edit it, then download an MP4, WebM or GIF.' }
+  : null;
+const hasAnimated = !!listingFor(ANIMATED);
 const maker = L.category ? makerForCategory(L.category.id) : undefined;
 const sample = items.slice(0, 2).map((m) => m.title.en).join(', ');
 
@@ -45,20 +54,20 @@ if (!copy) {
     title = 'Free Design Templates — Posts, Posters, Cards | ShobFree Art';
     description = 'Original, editable templates for social posts, posters, invitations, CVs, certificates and festivals. Free to use, no sign-up, no watermark.';
     h1 = 'Free templates for absolutely anything';
-    lead = `${total.toLocaleString('en-US')} original designs in English and Bangla. Click any template to preview it, then edit every word, colour and photo.`;
+    lead = `Thousands of original designs in English and Bangla. Click any template to preview it, then edit every word, colour and photo.`;
   } else {
     title = `Free templates — page ${page} | ShobFree Art`;
-    description = fit(`Page ${page} of ${L.pages}: free editable templates ${from}–${to} of ${total}, including ${sample}. No sign-up, no watermark.`);
+    description = fit(`Page ${page} of ${L.pages}: free editable templates, including ${sample}. No sign-up, no watermark.`);
     h1 = `Free design templates — page ${page}`;
-    lead = `Templates ${from}–${to} of ${total}. Click any design to preview it.`;
+    lead = `Page ${page}. Click any design to preview it.`;
   }
 } else {
-  const label = copy.h.charAt(0).toLowerCase() + copy.h.slice(1);
+  const label = midSentence(copy.h);
   title = page === 1 ? `Free ${label} | ShobFree Art` : `Free ${label} — page ${page} | ShobFree Art`;
   if (title.length > 60) title = page === 1 ? `Free ${label}` : `Free ${label} — page ${page}`;
   description = page === 1
     ? fit(`${copy.intro} Free, no sign-up.`)
-    : fit(`Page ${page} of ${L.pages} of our free ${label}: ${from}–${to} of ${total}, including ${sample}.`);
+    : fit(`Page ${page} of ${L.pages} of our free ${label}, including ${sample}.`);
   h1 = page === 1 ? `Free ${label}` : `Free ${label} — page ${page}`;
   lead = copy.intro;
 }
@@ -66,6 +75,7 @@ if (!copy) {
 const crumbs = [{ name: 'Templates', path: '/templates/' }];
 if (L.category) crumbs.push({ name: L.category.name.en, path: L.base });
 if (L.topic) crumbs.push({ name: L.topic.name, path: L.base });
+if (isAnim) crumbs.push({ name: 'Animated', path: L.base });
 const selfPath = pageHref(L.base, page);
 const prev = page > 1 ? abs(pageHref(L.base, page - 1)) : null;
 const next = page < L.pages ? abs(pageHref(L.base, page + 1)) : null;
@@ -88,18 +98,19 @@ const curTopic = L.topic?.id;
     {prev && <link rel="prev" href={prev} />}
     {next && <link rel="next" href={next} />}
     <script is:inline src="/site-js/tpl.js" defer></script>
+    <script is:inline src="/site-js/hover.js" defer></script>
     <script is:inline src="/site-js/search.js" defer></script>
   </Fragment>
   <section class="ghero">
     <div class="ghero__bg" aria-hidden="true"></div>
     <div class="wrap">
-      <p class="eyebrow">{L.topic ? 'Theme' : 'Templates'} · {(L.category || L.topic ? total : allTotal).toLocaleString('en-US')}</p>
+      <p class="eyebrow">{L.topic ? 'Theme' : isAnim ? 'Animated · MP4 · GIF' : 'Templates'}</p>
       <h1>{h1}</h1>
       <p class="lead">{lead}</p>
       <form class="gsearch" action="/templates/search/" method="get" role="search">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="M20 20l-4.2-4.2" /></svg>
         <label class="sr" for="gsearch-q">Search all templates</label>
-        <input id="gsearch-q" name="q" type="search" placeholder={`Search ${allTotal.toLocaleString("en-US")} templates`} autocomplete="off" enterkeyhint="search" />
+        <input id="gsearch-q" name="q" type="search" placeholder="Search thousands of templates" autocomplete="off" enterkeyhint="search" />
         <button type="submit">Search</button>
       </form>
       {L.category && (
@@ -115,9 +126,10 @@ const curTopic = L.topic?.id;
     <nav class="chips" aria-label="Template formats">
       <span class="chips__h">Format</span>
       <ul>
-        <li><a href="/templates/" aria-current={!L.category && !L.topic ? 'page' : undefined}>All <span>{allTotal}</span></a></li>
+        <li><a href="/templates/" aria-current={!L.category && !L.topic && !isAnim ? 'page' : undefined}>All</a></li>
+        {hasAnimated && <li><a class="chip--anim" href={ANIMATED_BASE} aria-current={isAnim ? 'page' : undefined}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>Animated</a></li>}
         {cats.map((c) => (
-          <li><a href={`/templates/${c.id}/`} aria-current={c.id === cat ? 'page' : undefined}>{c.name.en} <span>{c.count}</span></a></li>
+          <li><a href={`/templates/${c.id}/`} aria-current={c.id === cat ? 'page' : undefined}>{c.name.en}</a></li>
         ))}
       </ul>
     </nav>
@@ -125,14 +137,14 @@ const curTopic = L.topic?.id;
       <span class="chips__h">Theme</span>
       <ul>
         {topics.map((x) => (
-          <li><a href={`/templates/topic/${x.id}/`} aria-current={x.id === curTopic ? 'page' : undefined}>{x.name} <span>{x.count}</span></a></li>
+          <li><a href={`/templates/topic/${x.id}/`} aria-current={x.id === curTopic ? 'page' : undefined}>{x.name}</a></li>
         ))}
       </ul>
     </nav>
   </div>
 
-  <section class="gallery wrap" aria-label={`Showing ${from}–${to} of ${total}`} data-gallery>
-    <p class="gallery__count">Showing {from}–{to} of {total}</p>
+  <section class="gallery wrap" aria-label={`Templates, page ${page}`} data-gallery>
+    <p class="gallery__count">Page {page} of {L.pages}</p>
     <div class="tgrid">
       {items.map((m, i) => <TemplateCard lang={lang} t={m} eager={i < 6} />)}
     </div>

@@ -1,0 +1,552 @@
+{
+ "id": "da5f-rate-cd-sky",
+ "title": {
+  "en": "Certificate Deposit Rate Skyscraper"
+ },
+ "category": "display-ad",
+ "size": {
+  "w": 160,
+  "h": 600,
+  "presetId": "ad-skyscraper"
+ },
+ "tags": [
+  "display ad",
+  "banner ad",
+  "web banner",
+  "online ad",
+  "advertising",
+  "ad banner",
+  "google display ad",
+  "programmatic ad",
+  "topic:finance",
+  "animated",
+  "animation",
+  "motion",
+  "animated banner",
+  "html5 banner",
+  "animated ad",
+  "gif",
+  "gif banner",
+  "video",
+  "mp4",
+  "finance ad",
+  "bank banner",
+  "rate ad",
+  "cd rate",
+  "deposit",
+  "160x600",
+  "wide skyscraper",
+  "skyscraper ad",
+  "vertical banner",
+  "sidebar banner",
+  "ivory",
+  "navy",
+  "gold",
+  "elegant",
+  "classic",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "archivo-black",
+  "cinzel",
+  "outfit",
+  "eb-garamond"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fffdf7",
+  "#102a43",
+  "#8a6a32",
+  "#c9a86a",
+  "#334e68"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "da5f-rate-cd-sky",
+  "name": "Certificate Deposit Rate Skyscraper",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 160,
+   "h": 600,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ad-skyscraper"
+  },
+  "pages": [
+   {
+    "id": "da5f-rate-cd-sky-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#fffdf7"
+      },
+      {
+       "o": 1,
+       "c": "#f8f1e2"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "da5f-rate-cd-sky-0",
+      "type": "shape",
+      "name": "Chart area",
+      "shape": "path",
+      "x": 0,
+      "y": 390,
+      "w": 160,
+      "h": 110,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a3238"
+      },
+      "d": "M0 110L0 93.5L22.9 85.8L45.7 88L68.6 72.6L91.4 68.2L114.3 55L137.1 46.2L160 30.8L160 110Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 100
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-cd-sky-1",
+      "type": "shape",
+      "name": "Chart line",
+      "shape": "path",
+      "x": 0,
+      "y": 390,
+      "w": 160,
+      "h": 110,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "d": "M0 88.3L22.9 80.9L45.7 83L68.6 68.1L91.4 63.8L114.3 51.1L137.1 42.6L160 27.7L160 31.3L137.1 46.2L114.3 54.7L91.4 67.4L68.6 71.7L45.7 86.6L22.9 84.5L0 91.9Z",
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 900,
+        "delayMs": 300
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-cd-sky-2",
+      "type": "text",
+      "name": "Rate",
+      "x": 8,
+      "y": 317.71000000000004,
+      "w": 144,
+      "h": 47.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "5.1%"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 48,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 600
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3000,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-cd-sky-3",
+      "type": "text",
+      "name": "Rate label",
+      "x": 8,
+      "y": 364.75000000000006,
+      "w": 144,
+      "h": 19.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "APY"
+       }
+      ],
+      "font": "cinzel",
+      "size": 15.4,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 600
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3000,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-cd-sky-4",
+      "type": "text",
+      "name": "Brand",
+      "x": 40.3,
+      "y": 20.3,
+      "w": 66,
+      "h": 15.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Oakmont"
+       }
+      ],
+      "font": "outfit",
+      "size": 14,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-cd-sky-5",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "rect",
+      "x": 12,
+      "y": 17,
+      "w": 22,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "radius": 4.84,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-cd-sky-7",
+      "type": "text",
+      "name": "Kicker",
+      "x": 12,
+      "y": 93.37,
+      "w": 136,
+      "h": 17.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "12-month CD"
+       }
+      ],
+      "font": "cinzel",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 300
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-cd-sky-8",
+      "type": "text",
+      "name": "Headline",
+      "x": 12,
+      "y": 112.15,
+      "w": 136,
+      "h": 89.1,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lock in a great rate"
+       }
+      ],
+      "font": "cinzel",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.06,
+      "fill": {
+       "t": "solid",
+       "c": "#102a43"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 650,
+        "delayMs": 450
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-cd-sky-9",
+      "type": "text",
+      "name": "Terms",
+      "x": 12,
+      "y": 202.85,
+      "w": 136,
+      "h": 43.79,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rate for illustration. Terms apply."
+       }
+      ],
+      "font": "eb-garamond",
+      "size": 15.1,
+      "weight": 400,
+      "italic": true,
+      "align": "left",
+      "lineH": 1.45,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#334e68"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 1200
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-cd-sky-b",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 14.9,
+      "y": 550,
+      "w": 130.2,
+      "h": 31.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#8a6a32"
+      },
+      "radius": 15.75,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-cd-sky-a",
+      "type": "text",
+      "name": "Call to action",
+      "x": 27.500000000000007,
+      "y": 557,
+      "w": 105,
+      "h": 17.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lock it in"
+       }
+      ],
+      "font": "cinzel",
+      "size": 14,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.2,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "da5f-rate-cd-sky",
+   "locale": "en",
+   "tags": [
+    "display ad",
+    "banner ad",
+    "web banner",
+    "online ad",
+    "advertising",
+    "ad banner",
+    "google display ad",
+    "programmatic ad",
+    "topic:finance",
+    "animated",
+    "animation",
+    "motion",
+    "animated banner",
+    "html5 banner",
+    "animated ad",
+    "gif",
+    "gif banner",
+    "video",
+    "mp4",
+    "finance ad",
+    "bank banner",
+    "rate ad",
+    "cd rate",
+    "deposit",
+    "160x600",
+    "wide skyscraper",
+    "skyscraper ad",
+    "vertical banner",
+    "sidebar banner",
+    "ivory",
+    "navy",
+    "gold",
+    "elegant",
+    "classic",
+    "english"
+   ]
+  }
+ }
+}

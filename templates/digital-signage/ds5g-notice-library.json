@@ -1,0 +1,843 @@
+{
+ "id": "ds5g-notice-library",
+ "title": {
+  "en": "Animated Library Quiet Zone Portrait Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "tv-portrait"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "portrait 9:16",
+  "vertical screen",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:education",
+  "notice screen",
+  "library rules",
+  "quiet zone",
+  "study space",
+  "portrait screen",
+  "terracotta",
+  "brown",
+  "earthy",
+  "serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lora",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-notice-library",
+  "name": "Animated Library Quiet Zone Portrait Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-portrait"
+  },
+  "pages": [
+   {
+    "id": "ds5g-notice-library-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#ecdcc8"
+    },
+    "objects": [
+     {
+      "id": "ds5g-notice-library-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 64.8,
+      "y": 197.33,
+      "w": 950.4,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Maple Library"
+       }
+      ],
+      "font": "lora",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-1",
+      "type": "text",
+      "name": "Title",
+      "x": 64.8,
+      "y": 263.21,
+      "w": 950.4,
+      "h": 93.31,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Quiet study zone"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 86.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 304
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-2",
+      "type": "text",
+      "name": "Subtitle",
+      "x": 64.8,
+      "y": 373.8,
+      "w": 950.4,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Everyone deserves a calm place to think."
+       }
+      ],
+      "font": "lora",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 459
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-3",
+      "type": "shape",
+      "name": "Card 1",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 465.6,
+      "w": 442.8,
+      "h": 640.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 21.6,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 8.64,
+       "blur": 37.800000000000004
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 613
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-4",
+      "type": "shape",
+      "name": "Rule 1 icon tile",
+      "shape": "rect",
+      "x": 97.2,
+      "y": 498,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 36.28800000000001,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 767
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-5",
+      "type": "icon",
+      "name": "Rule 1 icon",
+      "icon": "lucide:volume-1",
+      "x": 125.71,
+      "y": 526.51,
+      "w": 72.58,
+      "h": 72.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 922
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-6",
+      "type": "text",
+      "name": "Rule 1 title",
+      "x": 97.2,
+      "y": 649.2,
+      "w": 378,
+      "h": 55.94,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Whisper only"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 51.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1539
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-7",
+      "type": "text",
+      "name": "Rule 1 text",
+      "x": 97.2,
+      "y": 718.1,
+      "w": 378,
+      "h": 106.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Save conversations for outside."
+       }
+      ],
+      "font": "lora",
+      "size": 35.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1693
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-8",
+      "type": "shape",
+      "name": "Card 2",
+      "shape": "rect",
+      "x": 572.4,
+      "y": 465.6,
+      "w": 442.8,
+      "h": 640.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 21.6,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 8.64,
+       "blur": 37.800000000000004
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 1076
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-9",
+      "type": "shape",
+      "name": "Rule 2 icon tile",
+      "shape": "rect",
+      "x": 604.8,
+      "y": 498,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 36.28800000000001,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1230
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-a",
+      "type": "icon",
+      "name": "Rule 2 icon",
+      "icon": "lucide:smartphone",
+      "x": 633.31,
+      "y": 526.51,
+      "w": 72.58,
+      "h": 72.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1385
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-b",
+      "type": "text",
+      "name": "Rule 2 title",
+      "x": 604.8,
+      "y": 649.2,
+      "w": 378,
+      "h": 111.89,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Phones on silent"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 51.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1848
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-c",
+      "type": "text",
+      "name": "Rule 2 text",
+      "x": 604.8,
+      "y": 774.05,
+      "w": 378,
+      "h": 53.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Take calls in the lobby."
+       }
+      ],
+      "font": "lora",
+      "size": 35.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2002
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-d",
+      "type": "shape",
+      "name": "Card 3",
+      "shape": "rect",
+      "x": 64.8,
+      "y": 1171.2,
+      "w": 442.8,
+      "h": 640.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 21.6,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 8.64,
+       "blur": 37.800000000000004
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2157
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-e",
+      "type": "shape",
+      "name": "Rule 3 icon tile",
+      "shape": "rect",
+      "x": 97.2,
+      "y": 1203.6,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 36.28800000000001,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2311
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-f",
+      "type": "icon",
+      "name": "Rule 3 icon",
+      "icon": "lucide:cup-soda",
+      "x": 125.71,
+      "y": 1232.11,
+      "w": 72.58,
+      "h": 72.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2465
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-g",
+      "type": "text",
+      "name": "Rule 3 title",
+      "x": 97.2,
+      "y": 1354.8,
+      "w": 378,
+      "h": 55.94,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Covered drinks"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 51.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3083
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-h",
+      "type": "text",
+      "name": "Rule 3 text",
+      "x": 97.2,
+      "y": 1423.7,
+      "w": 378,
+      "h": 53.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "No hot food, please."
+       }
+      ],
+      "font": "lora",
+      "size": 35.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3237
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-i",
+      "type": "shape",
+      "name": "Card 4",
+      "shape": "rect",
+      "x": 572.4,
+      "y": 1171.2,
+      "w": 442.8,
+      "h": 640.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbf6ef"
+      },
+      "radius": 21.6,
+      "shadow": {
+       "c": "#00000014",
+       "x": 0,
+       "y": 8.64,
+       "blur": 37.800000000000004
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 2620
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-j",
+      "type": "shape",
+      "name": "Rule 4 icon tile",
+      "shape": "rect",
+      "x": 604.8,
+      "y": 1203.6,
+      "w": 129.6,
+      "h": 129.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 36.28800000000001,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2774
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-k",
+      "type": "icon",
+      "name": "Rule 4 icon",
+      "icon": "lucide:armchair",
+      "x": 633.31,
+      "y": 1232.11,
+      "w": 72.58,
+      "h": 72.58,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2928
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-l",
+      "type": "text",
+      "name": "Rule 4 title",
+      "x": 604.8,
+      "y": 1354.8,
+      "w": 378,
+      "h": 55.94,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "One seat each"
+       }
+      ],
+      "font": "playfair-display",
+      "size": 51.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3391
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-m",
+      "type": "text",
+      "name": "Rule 4 text",
+      "x": 604.8,
+      "y": 1423.7,
+      "w": 378,
+      "h": 53.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Do not save tables."
+       }
+      ],
+      "font": "lora",
+      "size": 35.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3546
+       }
+      }
+     },
+     {
+      "id": "ds5g-notice-library-n",
+      "type": "text",
+      "name": "Footer note",
+      "x": 64.8,
+      "y": 1844.4,
+      "w": 950.4,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Group rooms are on the ground floor"
+       }
+      ],
+      "font": "lora",
+      "size": 28.1,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#5f3b28"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 650,
+        "delayMs": 3700
+       }
+      }
+     }
+    ],
+    "durationMs": 10000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-notice-library",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "portrait 9:16",
+    "vertical screen",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:education",
+    "notice screen",
+    "library rules",
+    "quiet zone",
+    "study space",
+    "portrait screen",
+    "terracotta",
+    "brown",
+    "earthy",
+    "serif",
+    "english"
+   ]
+  }
+ }
+}

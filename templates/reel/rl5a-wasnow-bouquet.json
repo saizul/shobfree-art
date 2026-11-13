@@ -1,0 +1,613 @@
+{
+ "id": "rl5a-wasnow-bouquet",
+ "title": {
+  "en": "Flower Bouquet Price Drop Reel"
+ },
+ "category": "reel",
+ "size": {
+  "w": 1080,
+  "h": 1920,
+  "presetId": "video-vertical"
+ },
+ "tags": [
+  "reel",
+  "instagram reel",
+  "tiktok",
+  "tiktok video",
+  "youtube shorts",
+  "shorts",
+  "short video",
+  "vertical video",
+  "video",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "9:16",
+  "topic:lifestyle",
+  "topic:ecommerce",
+  "florist",
+  "bouquet deal",
+  "flowers",
+  "was now",
+  "gift",
+  "pink",
+  "rose",
+  "soft",
+  "script",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond"
+ ],
+ "pages": 2,
+ "palette": [
+  "#fbf5f3",
+  "#4a2c2a",
+  "#9e4f5c",
+  "#e8c4b8",
+  "#6e4b43"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "rl5a-wasnow-bouquet",
+  "name": "Flower Bouquet Price Drop Reel",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1920,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-vertical"
+  },
+  "pages": [
+   {
+    "id": "rl5a-wasnow-bouquet-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fbf5f3"
+    },
+    "objects": [
+     {
+      "id": "rl5a-wasnow-bouquet-0",
+      "type": "shape",
+      "name": "Photo mat",
+      "shape": "rect",
+      "x": 156.6,
+      "y": 203.4,
+      "w": 766.8,
+      "h": 766.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 43.2,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "rl5a-wasnow-bouquet-1",
+      "type": "image",
+      "name": "Product photo",
+      "asset": "flowers-12",
+      "x": 183.6,
+      "y": 230.4,
+      "w": 712.8,
+      "h": 712.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 0,
+       "w": 1600,
+       "h": 1600
+      },
+      "radius": 32,
+      "app": {
+       "kind": "frame",
+       "frame": "rounded"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "rl5a-wasnow-bouquet-2",
+      "type": "text",
+      "name": "Label",
+      "x": 86.4,
+      "y": 1018.8,
+      "w": 907.2,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Was"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "rl5a-wasnow-bouquet-3",
+      "type": "text",
+      "name": "Price",
+      "x": 86.4,
+      "y": 1083.6,
+      "w": 907.2,
+      "h": 330.23,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$65"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 314.5,
+      "weight": 500,
+      "italic": true,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#6e4b43"
+      },
+      "autoH": true,
+      "strike": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "rl5a-wasnow-bouquet-4",
+      "type": "shape",
+      "name": "Cross",
+      "shape": "path",
+      "x": 896.4,
+      "y": 1166.16,
+      "w": 108,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#9e4f5c"
+      },
+      "d": "M21.6 6.5L54 38.9L86.4 6.5L101.5 21.6L69.1 54L101.5 86.4L86.4 101.5L54 69.1L21.6 101.5L6.5 86.4L38.9 54L6.5 21.6Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1000
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "rl5a-wasnow-bouquet-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 86.4,
+      "y": 1478.63,
+      "w": 907.2,
+      "h": 84.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Seasonal bouquet"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 60.5,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1300
+       }
+      }
+     }
+    ],
+    "name": "Was",
+    "durationMs": 4000
+   },
+   {
+    "id": "rl5a-wasnow-bouquet-p2",
+    "name": "Now",
+    "bg": {
+     "t": "solid",
+     "c": "#9e4f5c"
+    },
+    "objects": [
+     {
+      "id": "rl5a-wasnow-bouquet-6",
+      "type": "shape",
+      "name": "Photo mat",
+      "shape": "rect",
+      "x": 156.6,
+      "y": 203.4,
+      "w": 766.8,
+      "h": 766.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 43.2,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 400,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "rl5a-wasnow-bouquet-7",
+      "type": "image",
+      "name": "Product photo",
+      "asset": "flowers-12",
+      "x": 183.6,
+      "y": 230.4,
+      "w": 712.8,
+      "h": 712.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 0,
+       "w": 1600,
+       "h": 1600
+      },
+      "radius": 32,
+      "app": {
+       "kind": "frame",
+       "frame": "rounded"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "rl5a-wasnow-bouquet-8",
+      "type": "text",
+      "name": "Label",
+      "x": 86.4,
+      "y": 1018.8,
+      "w": 907.2,
+      "h": 54,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Now"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 43.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 300
+       }
+      }
+     },
+     {
+      "id": "rl5a-wasnow-bouquet-9",
+      "type": "text",
+      "name": "Price",
+      "x": 86.4,
+      "y": 1083.6,
+      "w": 907.2,
+      "h": 330.23,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$45"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 314.5,
+      "weight": 500,
+      "italic": true,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 600
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "rl5a-wasnow-bouquet-b",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 220.56,
+      "y": 1457.03,
+      "w": 638.87,
+      "h": 91.4,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#4a2c2a"
+      },
+      "radius": 45.699000000000005,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "rl5a-wasnow-bouquet-a",
+      "type": "text",
+      "name": "Button text",
+      "x": 257.5,
+      "y": 1478.41,
+      "w": 565,
+      "h": 48.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Friday flower deal"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 38.9,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbf5f3"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "rl5a-wasnow-bouquet-d",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 316.17,
+      "y": 1580.83,
+      "w": 447.66,
+      "h": 81.27,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 40.633,
+      "stroke": {
+       "c": "#ffffff",
+       "w": 3.1104000000000003
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1600
+       }
+      }
+     },
+     {
+      "id": "rl5a-wasnow-bouquet-c",
+      "type": "text",
+      "name": "Button text",
+      "x": 349,
+      "y": 1599.84,
+      "w": 382,
+      "h": 43.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Order flowers"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 34.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1600
+       }
+      }
+     },
+     {
+      "id": "rl5a-wasnow-bouquet-e",
+      "type": "text",
+      "name": "Brand",
+      "x": 86.4,
+      "y": 1705.3,
+      "w": 907.2,
+      "h": 36.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Petal Post"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 29.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1900
+       }
+      }
+     }
+    ],
+    "durationMs": 5000,
+    "transition": {
+     "type": "push",
+     "ms": 500
+    }
+   }
+  ],
+  "assets": {
+   "flowers-12": {
+    "id": "flowers-12",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1600,
+    "url": "/templates/assets/flowers-12.webp",
+    "name": "flowers-12"
+   }
+  },
+  "meta": {
+   "templateId": "rl5a-wasnow-bouquet",
+   "locale": "en",
+   "tags": [
+    "reel",
+    "instagram reel",
+    "tiktok",
+    "tiktok video",
+    "youtube shorts",
+    "shorts",
+    "short video",
+    "vertical video",
+    "video",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "9:16",
+    "topic:lifestyle",
+    "topic:ecommerce",
+    "florist",
+    "bouquet deal",
+    "flowers",
+    "was now",
+    "gift",
+    "pink",
+    "rose",
+    "soft",
+    "script",
+    "english"
+   ]
+  }
+ }
+}

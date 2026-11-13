@@ -1,0 +1,681 @@
+{
+ "id": "ap5c-book-fair",
+ "title": {
+  "en": "School Book Fair Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "ig-post"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "square 1:1",
+  "topic:kids",
+  "topic:education",
+  "kids",
+  "children",
+  "family",
+  "parents",
+  "book fair",
+  "school event",
+  "books",
+  "storybook",
+  "coral",
+  "peach",
+  "friendly",
+  "rounded playful",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "nunito",
+  "fredoka"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-book-fair",
+  "name": "School Book Fair Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-post"
+  },
+  "pages": [
+   {
+    "id": "ap5c-book-fair-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.5,
+     "cy": 0.75,
+     "r": 0.9,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#ffd9cc"
+      },
+      {
+       "o": 1,
+       "c": "#fff1ec"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "ap5c-book-fair-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 928.8,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book fair"
+       }
+      ],
+      "font": "nunito",
+      "size": 27,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-fair-l",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 129.6,
+      "w": 928.8,
+      "h": 48.36,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Find your next adventure"
+       }
+      ],
+      "font": "fredoka",
+      "size": 46.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.04,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-fair-m",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 203.88,
+      "w": 928.8,
+      "h": 45.45,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "New books from $3. Every sale buys books for our library."
+       }
+      ],
+      "font": "nunito",
+      "size": 30.3,
+      "weight": 400,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#7a2e24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 750
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-fair-r",
+      "type": "group",
+      "name": "Open book",
+      "x": 152.28,
+      "y": 607.31,
+      "w": 775.44,
+      "h": 289.09,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-book-fair-n",
+        "type": "shape",
+        "name": "Book cover",
+        "shape": "rect",
+        "x": 152.28,
+        "y": 628.91,
+        "w": 775.44,
+        "h": 267.49,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#c4401b"
+        },
+        "radius": 16.200000000000003
+       },
+       {
+        "id": "ap5c-book-fair-o",
+        "type": "shape",
+        "name": "Left page",
+        "shape": "path",
+        "x": 168.48,
+        "y": 607.31,
+        "w": 743.04,
+        "h": 267.49,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#fffdf6"
+        },
+        "d": "M371.52 32.099328C267.4944 0 104.02560000000001 0 0 21.399552V267.4944C104.02560000000001 246.09484799999998 267.4944 246.09484799999998 371.52 267.4944Z",
+        "stroke": {
+         "c": "#e2a08d",
+         "w": 2.16
+        }
+       },
+       {
+        "id": "ap5c-book-fair-p",
+        "type": "shape",
+        "name": "Right page",
+        "shape": "path",
+        "x": 168.48,
+        "y": 607.31,
+        "w": 743.04,
+        "h": 267.49,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#fffaf0"
+        },
+        "d": "M371.52 32.099328C475.5456 0 639.0143999999999 0 743.04 21.399552V267.4944C639.0143999999999 246.09484799999998 475.5456 246.09484799999998 371.52 267.4944Z",
+        "stroke": {
+         "c": "#e2a08d",
+         "w": 2.16
+        }
+       },
+       {
+        "id": "ap5c-book-fair-q",
+        "type": "shape",
+        "name": "Text lines",
+        "shape": "path",
+        "x": 168.48,
+        "y": 607.31,
+        "w": 743.04,
+        "h": 267.49,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "solid",
+         "c": "#57534e40"
+        },
+        "d": "M62.1 85.6H309.4Q312.1 85.6 312.1 88.3V88.3Q312.1 91 309.4 91H62.1Q59.4 91 59.4 88.3V88.3Q59.4 85.6 62.1 85.6ZM433.7 85.6H680.9Q683.6 85.6 683.6 88.3V88.3Q683.6 91 680.9 91H433.7Q431 91 431 88.3V88.3Q431 85.6 433.7 85.6ZM62.1 125.7H309.4Q312.1 125.7 312.1 128.4V128.4Q312.1 131.1 309.4 131.1H62.1Q59.4 131.1 59.4 128.4V128.4Q59.4 125.7 62.1 125.7ZM433.7 125.7H680.9Q683.6 125.7 683.6 128.4V128.4Q683.6 131.1 680.9 131.1H433.7Q431 131.1 431 128.4V128.4Q431 125.7 433.7 125.7ZM62.1 165.8H309.4Q312.1 165.8 312.1 168.5V168.5Q312.1 171.2 309.4 171.2H62.1Q59.4 171.2 59.4 168.5V168.5Q59.4 165.8 62.1 165.8ZM433.7 165.8H680.9Q683.6 165.8 683.6 168.5V168.5Q683.6 171.2 680.9 171.2H433.7Q431 171.2 431 168.5V168.5Q431 165.8 433.7 165.8ZM62.1 206H309.4Q312.1 206 312.1 208.7V208.7Q312.1 211.4 309.4 211.4H62.1Q59.4 211.4 59.4 208.7V208.7Q59.4 206 62.1 206ZM433.7 206H680.9Q683.6 206 683.6 208.7V208.7Q683.6 211.4 680.9 211.4H433.7Q431 211.4 431 208.7V208.7Q431 206 433.7 206Z"
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 500
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-fair-s",
+      "type": "shape",
+      "name": "Moon",
+      "shape": "path",
+      "x": 464.4,
+      "y": 283.31,
+      "w": 151.2,
+      "h": 151.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd86b"
+      },
+      "d": "M93.74400000000001 0A75.60000000000001 75.60000000000001 0 1 0 151.20000000000002 93.74400000000001A60.48000000000001 60.48000000000001 0 1 1 93.74400000000001 0Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1100
+       },
+       "emphasis": {
+        "type": "hop",
+        "ms": 2600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-fair-t",
+      "type": "shape",
+      "name": "Star 1",
+      "shape": "path",
+      "x": 255.45,
+      "y": 531.66,
+      "w": 32.02,
+      "h": 32.02,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd86b"
+      },
+      "d": "M16 0Q21.1 10.9 32 16Q21.1 21.1 16 32Q10.9 21.1 0 16Q10.9 10.9 16 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 1600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-fair-u",
+      "type": "shape",
+      "name": "Star 2",
+      "shape": "path",
+      "x": 314.48,
+      "y": 481.46,
+      "w": 31.38,
+      "h": 31.38,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a2"
+      },
+      "d": "M15.7 0Q20.7 10.7 31.4 15.7Q20.7 20.7 15.7 31.4Q10.7 20.7 0 15.7Q10.7 10.7 15.7 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1420
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-fair-v",
+      "type": "shape",
+      "name": "Star 3",
+      "shape": "path",
+      "x": 409.95,
+      "y": 447.92,
+      "w": 30.42,
+      "h": 30.42,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd86b"
+      },
+      "d": "M15.2 0Q20.1 10.3 30.4 15.2Q20.1 20.1 15.2 30.4Q10.3 20.1 0 15.2Q10.3 10.3 15.2 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1540
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2000,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-fair-w",
+      "type": "shape",
+      "name": "Star 4",
+      "shape": "path",
+      "x": 515.77,
+      "y": 417.68,
+      "w": 48.45,
+      "h": 48.45,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a2"
+      },
+      "d": "M24.2 0Q32 16.5 48.5 24.2Q32 32 24.2 48.5Q16.5 32 0 24.2Q16.5 16.5 24.2 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1660
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-fair-x",
+      "type": "shape",
+      "name": "Star 5",
+      "shape": "path",
+      "x": 629.79,
+      "y": 428.22,
+      "w": 50.11,
+      "h": 50.11,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd86b"
+      },
+      "d": "M25.1 0Q33.1 17 50.1 25.1Q33.1 33.1 25.1 50.1Q17 33.1 0 25.1Q17 17 25.1 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1780
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-fair-y",
+      "type": "shape",
+      "name": "Star 6",
+      "shape": "path",
+      "x": 728.3,
+      "y": 469.79,
+      "w": 43.05,
+      "h": 43.05,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a2"
+      },
+      "d": "M21.5 0Q28.4 14.6 43.1 21.5Q28.4 28.4 21.5 43.1Q14.6 28.4 0 21.5Q14.6 14.6 21.5 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1900
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2600,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-fair-z",
+      "type": "shape",
+      "name": "Star 7",
+      "shape": "path",
+      "x": 783.56,
+      "y": 513.73,
+      "w": 49.95,
+      "h": 49.95,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd86b"
+      },
+      "d": "M25 0Q33 17 49.9 25Q33 33 25 49.9Q17 33 0 25Q17 17 25 0Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2020
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 2800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-fair-11",
+      "type": "shape",
+      "name": "Info chip 1",
+      "shape": "rect",
+      "x": 289.3,
+      "y": 928.8,
+      "w": 203.56,
+      "h": 61.59,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 30.795,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 2300
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-fair-10",
+      "type": "text",
+      "name": "Info 1",
+      "x": 306.7,
+      "y": 939,
+      "w": 169,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mar 9-13"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 2300
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-fair-13",
+      "type": "shape",
+      "name": "Info chip 2",
+      "shape": "rect",
+      "x": 510.14,
+      "y": 928.8,
+      "w": 280.56,
+      "h": 61.59,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 30.795,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 2480
+       }
+      }
+     },
+     {
+      "id": "ap5c-book-fair-12",
+      "type": "text",
+      "name": "Info 2",
+      "x": 527.7,
+      "y": 939,
+      "w": 246,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "School hall"
+       }
+      ],
+      "font": "nunito",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 450,
+        "delayMs": 2480
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5c-book-fair",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "square 1:1",
+    "topic:kids",
+    "topic:education",
+    "kids",
+    "children",
+    "family",
+    "parents",
+    "book fair",
+    "school event",
+    "books",
+    "storybook",
+    "coral",
+    "peach",
+    "friendly",
+    "rounded playful",
+    "english"
+   ]
+  }
+ }
+}

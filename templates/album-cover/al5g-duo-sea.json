@@ -1,0 +1,304 @@
+{
+ "id": "al5g-duo-sea",
+ "title": {
+  "en": "Duotone Ocean Indie Album Cover"
+ },
+ "category": "album-cover",
+ "size": {
+  "w": 3000,
+  "h": 3000,
+  "presetId": "album-cover"
+ },
+ "tags": [
+  "album cover",
+  "album art",
+  "cover art",
+  "music cover",
+  "single cover",
+  "ep cover",
+  "mixtape cover",
+  "playlist cover",
+  "streaming cover",
+  "square 3000",
+  "music",
+  "topic:music",
+  "topic:nature",
+  "topic:minimal",
+  "indie",
+  "dream pop",
+  "ocean",
+  "duotone",
+  "photo cover",
+  "teal",
+  "aqua",
+  "calm",
+  "elegant serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "bodoni-moda",
+  "lato"
+ ],
+ "pages": 1,
+ "palette": [
+  "#e6f4f1",
+  "#06373a",
+  "#0b6e6d",
+  "#f4a259",
+  "#2f5d62"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "al5g-duo-sea",
+  "name": "Duotone Ocean Indie Album Cover",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3000,
+   "h": 3000,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "album-cover"
+  },
+  "pages": [
+   {
+    "id": "al5g-duo-sea-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#042729"
+    },
+    "objects": [
+     {
+      "id": "al5g-duo-sea-0",
+      "type": "image",
+      "name": "Photo: beach",
+      "asset": "beach-13",
+      "x": 0,
+      "y": 0,
+      "w": 3000,
+      "h": 3000,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 267,
+       "y": 0,
+       "w": 1067,
+       "h": 1067
+      },
+      "filters": {
+       "grayscale": true,
+       "contrast": 0.25
+      }
+     },
+     {
+      "id": "al5g-duo-sea-1",
+      "type": "shape",
+      "name": "Colour tint",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 3000,
+      "h": 3000,
+      "rot": 0,
+      "opacity": 0.55,
+      "fill": {
+       "t": "solid",
+       "c": "#1aa39a"
+      },
+      "blend": "multiply"
+     },
+     {
+      "id": "al5g-duo-sea-2",
+      "type": "shape",
+      "name": "Shade",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 3000,
+      "h": 3000,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 180,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#04272900"
+        },
+        {
+         "o": 1,
+         "c": "#04272999"
+        }
+       ]
+      }
+     },
+     {
+      "id": "al5g-duo-sea-3",
+      "type": "shape",
+      "name": "Inset frame",
+      "shape": "rect",
+      "x": 150,
+      "y": 150,
+      "w": 2700,
+      "h": 2700,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "stroke": {
+       "c": "#ffffffd9",
+       "w": 10.5
+      }
+     },
+     {
+      "id": "al5g-duo-sea-6",
+      "type": "shape",
+      "name": "Title plate",
+      "shape": "rect",
+      "x": 1260,
+      "y": 1944,
+      "w": 1500,
+      "h": 816,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0000008c"
+      }
+     },
+     {
+      "id": "al5g-duo-sea-4",
+      "type": "text",
+      "name": "Album title",
+      "x": 1350,
+      "y": 2049,
+      "w": 1320,
+      "h": 420,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Low Tide Letters"
+       }
+      ],
+      "font": "bodoni-moda",
+      "size": 210,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "al5g-duo-sea-5",
+      "type": "text",
+      "name": "Artist",
+      "x": 1350,
+      "y": 2529,
+      "w": 1320,
+      "h": 126,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Tidewell"
+       }
+      ],
+      "font": "lato",
+      "size": 84,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "al5g-duo-sea-7",
+      "type": "text",
+      "name": "Release line",
+      "x": 240,
+      "y": 240,
+      "w": 649,
+      "h": 108,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Album  /  2026"
+       }
+      ],
+      "font": "lato",
+      "size": 72,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "bgBox": {
+       "c": "#00000080",
+       "pad": 24,
+       "radius": 12
+      }
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "beach-13": {
+    "id": "beach-13",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/beach-13.webp",
+    "name": "beach-13"
+   }
+  },
+  "meta": {
+   "templateId": "al5g-duo-sea",
+   "locale": "en",
+   "tags": [
+    "album cover",
+    "album art",
+    "cover art",
+    "music cover",
+    "single cover",
+    "ep cover",
+    "mixtape cover",
+    "playlist cover",
+    "streaming cover",
+    "square 3000",
+    "music",
+    "topic:music",
+    "topic:nature",
+    "topic:minimal",
+    "indie",
+    "dream pop",
+    "ocean",
+    "duotone",
+    "photo cover",
+    "teal",
+    "aqua",
+    "calm",
+    "elegant serif",
+    "english"
+   ]
+  }
+ }
+}

@@ -1,0 +1,772 @@
+{
+ "id": "da5f-duo-coffee-lb",
+ "title": {
+  "en": "Coffee and Tea Product Leaderboard"
+ },
+ "category": "display-ad",
+ "size": {
+  "w": 728,
+  "h": 90,
+  "presetId": "ad-leaderboard"
+ },
+ "tags": [
+  "display ad",
+  "banner ad",
+  "web banner",
+  "online ad",
+  "advertising",
+  "ad banner",
+  "google display ad",
+  "programmatic ad",
+  "topic:food",
+  "animated",
+  "animation",
+  "motion",
+  "animated banner",
+  "html5 banner",
+  "animated ad",
+  "gif",
+  "gif banner",
+  "video",
+  "mp4",
+  "product carousel ad",
+  "two product banner",
+  "catalog ad",
+  "coffee",
+  "tea",
+  "728x90",
+  "leaderboard",
+  "leaderboard ad",
+  "header banner",
+  "top banner",
+  "terracotta",
+  "brown",
+  "earthy",
+  "editorial serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "outfit",
+  "dm-serif-display",
+  "dm-sans"
+ ],
+ "pages": 2,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "da5f-duo-coffee-lb",
+  "name": "Coffee and Tea Product Leaderboard",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 728,
+   "h": 90,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ad-leaderboard"
+  },
+  "pages": [
+   {
+    "id": "da5f-duo-coffee-lb-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f4e9dc"
+    },
+    "objects": [
+     {
+      "id": "da5f-duo-coffee-lb-0",
+      "type": "shape",
+      "name": "Art panel",
+      "shape": "rect",
+      "x": 134,
+      "y": 0,
+      "w": 168,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6d2bb"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-coffee-lb-1",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "coffee-05",
+      "x": 144,
+      "y": 8,
+      "w": 148,
+      "h": 74,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 134,
+       "w": 1600,
+       "h": 800
+      },
+      "radius": 5.92,
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 600,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-coffee-lb-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 38.3,
+      "y": 37.3,
+      "w": 79,
+      "h": 15.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kettle & Co"
+       }
+      ],
+      "font": "outfit",
+      "size": 14,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-coffee-lb-4",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "rect",
+      "x": 10,
+      "y": 34,
+      "w": 22,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 4.84,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-coffee-lb-6",
+      "type": "text",
+      "name": "Price",
+      "x": 522,
+      "y": 30.3,
+      "w": 42,
+      "h": 29.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$14"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 28,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 1000
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-coffee-lb-7",
+      "type": "text",
+      "name": "Kicker",
+      "x": 318,
+      "y": 8.16,
+      "w": 190,
+      "h": 21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fresh this week"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-coffee-lb-8",
+      "type": "text",
+      "name": "Headline",
+      "x": 318,
+      "y": 29.34,
+      "w": 190,
+      "h": 52.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "House espresso beans"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 25,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 650,
+        "delayMs": 350
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-coffee-lb-a",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 586,
+      "y": 26.25,
+      "w": 128,
+      "h": 37.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 18.75,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-coffee-lb-9",
+      "type": "text",
+      "name": "Call to action",
+      "x": 599.5,
+      "y": 33.75,
+      "w": 101,
+      "h": 22.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop now"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 15,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 4200
+   },
+   {
+    "id": "da5f-duo-coffee-lb-p2",
+    "name": "Product 2",
+    "bg": {
+     "t": "solid",
+     "c": "#ecdcc8"
+    },
+    "objects": [
+     {
+      "id": "da5f-duo-coffee-lb-b",
+      "type": "shape",
+      "name": "Art panel",
+      "shape": "rect",
+      "x": 392,
+      "y": 0,
+      "w": 168,
+      "h": 90,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e6d2bb"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 300,
+        "delayMs": 0
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-coffee-lb-c",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "tea-04",
+      "x": 402,
+      "y": 8,
+      "w": 148,
+      "h": 74,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 499,
+       "w": 1205,
+       "h": 603
+      },
+      "radius": 5.92,
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 600,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-coffee-lb-e",
+      "type": "text",
+      "name": "Brand",
+      "x": 38.3,
+      "y": 37.3,
+      "w": 79,
+      "h": 15.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Kettle & Co"
+       }
+      ],
+      "font": "outfit",
+      "size": 14,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-coffee-lb-f",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "rect",
+      "x": 10,
+      "y": 34,
+      "w": 22,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 4.84,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-coffee-lb-h",
+      "type": "text",
+      "name": "Price",
+      "x": 336,
+      "y": 30.3,
+      "w": 42,
+      "h": 29.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "$12"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 28,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 1000
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-coffee-lb-i",
+      "type": "text",
+      "name": "Kicker",
+      "x": 140,
+      "y": 8.16,
+      "w": 182,
+      "h": 21,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Fresh this week"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 14,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#96441f"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 200
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-coffee-lb-j",
+      "type": "text",
+      "name": "Headline",
+      "x": 140,
+      "y": 29.34,
+      "w": 182,
+      "h": 52.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Jasmine green tea"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 25,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 650,
+        "delayMs": 350
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-coffee-lb-l",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 586,
+      "y": 26.25,
+      "w": 128,
+      "h": 37.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 18.75,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-duo-coffee-lb-k",
+      "type": "text",
+      "name": "Call to action",
+      "x": 599.5,
+      "y": 33.75,
+      "w": 101,
+      "h": 22.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop now"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 15,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 800
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     }
+    ],
+    "durationMs": 4200,
+    "transition": {
+     "type": "slide",
+     "ms": 500
+    }
+   }
+  ],
+  "assets": {
+   "coffee-05": {
+    "id": "coffee-05",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/coffee-05.webp",
+    "name": "coffee-05"
+   },
+   "tea-04": {
+    "id": "tea-04",
+    "mime": "image/webp",
+    "w": 1205,
+    "h": 1600,
+    "url": "/templates/assets/tea-04.webp",
+    "name": "tea-04"
+   }
+  },
+  "meta": {
+   "templateId": "da5f-duo-coffee-lb",
+   "locale": "en",
+   "tags": [
+    "display ad",
+    "banner ad",
+    "web banner",
+    "online ad",
+    "advertising",
+    "ad banner",
+    "google display ad",
+    "programmatic ad",
+    "topic:food",
+    "animated",
+    "animation",
+    "motion",
+    "animated banner",
+    "html5 banner",
+    "animated ad",
+    "gif",
+    "gif banner",
+    "video",
+    "mp4",
+    "product carousel ad",
+    "two product banner",
+    "catalog ad",
+    "coffee",
+    "tea",
+    "728x90",
+    "leaderboard",
+    "leaderboard ad",
+    "header banner",
+    "top banner",
+    "terracotta",
+    "brown",
+    "earthy",
+    "editorial serif",
+    "english"
+   ]
+  }
+ }
+}

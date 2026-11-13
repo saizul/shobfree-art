@@ -1,6 +1,6 @@
 // Template search engine (WP15), plain script: defines globalThis.SFSearch. Pure functions, no DOM (unit-tested in
-// tools/seo/search.test.ts). Index format (/site-data/templates.json, built at build time):
-//   { c: {catId: name}, o: {topicId: name}, t: [[id, title, catId, w, h, pages, "topic ids", "tags + bn title"], ...] }
+// tools/seo/search.test.ts). Unpacked index (built at build time; v3 shards: apps/site/src/lib/search-index.ts):
+//   { c: {catId: name}, o: {topicId: name}, t: [[id, title, catId, w, h, pages, "topic ids", "tags", animated 0|1], ...] }
 // Order of matching: exact/prefix words (title > category > topic > tags), substring, synonyms, typo-tolerant fuzzy
 // words; then nearest categories/topics; then popular templates. Never returns an empty list for a non-empty index.
 (() => {
@@ -19,6 +19,10 @@
     school: ['education'], class: ['education', 'school'], study: ['education'], quote: ['quote', 'motivation'], quotes: ['quote'],
     love: ['valentine', 'love'], valentines: ['valentine'], mom: ['mother'], mum: ['mother'], dad: ['father'],
     ramzan: ['ramadan'], ramadhan: ['ramadan'], iftaar: ['iftar'], eid: ['eid'], puja: ['durga'], boishakh: ['boishakh', 'pohela'],
+    // animated templates (WP20): rows with motion carry the word "animated" (from the index flag)
+    animated: ['animated'], animation: ['animated'], animations: ['animated'], animate: ['animated'], motion: ['animated'],
+    moving: ['animated'], gif: ['animated', 'gif'], gifs: ['animated', 'gif'], video: ['video', 'animated'], videos: ['video', 'animated'],
+    reel: ['reel', 'animated'], reels: ['reel', 'animated'], tiktok: ['reel', 'animated'], shorts: ['reel', 'animated'],
     certificate: ['certificate', 'award'], award: ['certificate'], poster: ['poster', 'flyer'], flyer: ['flyer', 'poster'],
     'ঈদ': ['eid'], 'বিয়ে': ['wedding'], 'বিয়ের': ['wedding'], 'জন্মদিন': ['birthday'], 'সিভি': ['resume'], 'পোস্টার': ['poster'],
     'বৈশাখ': ['boishakh'], 'নববর্ষ': ['boishakh', 'new year'], 'রমজান': ['ramadan'], 'ইফতার': ['iftar'], 'শোক': ['condolence'],
@@ -106,7 +110,8 @@
     const q = words(query);
     const rows = prep(data);
     if (!q.length) return { kind: 'popular', items: data.t.slice(), note: '' };
-    const terms = q.map((w) => [[w, 1], ...(SYN[w] || []).flatMap((s) => words(s)).filter((s) => s !== w).map((s) => [s, 0.9])]);
+    // "animated" as a synonym is an intent (gif, video, reel …): it outranks look-alike words such as "gift"
+    const terms = q.map((w) => [[w, 1], ...(SYN[w] || []).flatMap((s) => words(s)).filter((s) => s !== w).map((s) => [s, s === 'animated' ? 3 : 0.9])]);
     const full = [], partial = [];
     rows.forEach((r, i) => {
       let sum = 0, hit = 0;
@@ -137,13 +142,34 @@
     return { kind: 'popular', items: data.t.slice(), note: '' };
   }
 
-  /** Expand the compact v2 index (category/topic indexes) into the shape search() uses. */
+  /** v3 row -> unpacked row, using the first shard's category/topic/size tables (`tab`). */
+  const row3 = (tab, r) => {
+    const [w, h] = tab.s[r[3]] || [1, 1];
+    const anim = r[6] & 1 ? 1 : 0;
+    return [r[0], r[1], typeof r[2] === 'number' ? tab.c[r[2]][0] : r[2], w, h, r[4], String(r[5]).split(' ').filter(Boolean).map((i) => tab.o[Number(i)][0]).join(' '), anim ? 'animated' : '', anim];
+  };
+
+  /** Expand a compact index into the shape search() uses: v2 (one file) or v3 (first shard; the rest via withTags). */
   function unpack(raw) {
+    if (raw.v === 3) {
+      const tab = { c: raw.c, o: raw.o, s: raw.s };
+      return { c: Object.fromEntries(raw.c), o: Object.fromEntries(raw.o), t: raw.t.map((r) => row3(tab, r)), tab, n: raw.n };
+    }
     if (raw.v !== 2) return raw;
     const c = Object.fromEntries(raw.c), o = Object.fromEntries(raw.o);
-    const t = raw.t.map((r) => [r[0], r[1], typeof r[2] === 'number' ? raw.c[r[2]][0] : r[2], r[3], r[4], r[5], String(r[6]).split(' ').filter(Boolean).map((i) => raw.o[Number(i)][0]).join(' '), r[7]]);
+    const t = raw.t.map((r) => [r[0], r[1], typeof r[2] === 'number' ? raw.c[r[2]][0] : r[2], r[3], r[4], r[5], String(r[6]).split(' ').filter(Boolean).map((i) => raw.o[Number(i)][0]).join(' '), r[7], 0]);
     return { c, o, t };
   }
 
-  globalThis.SFSearch = { search, unpack, wordMatch, dist, words, SYN };
+  /**
+   * New index object with the second shard merged in: the remaining rows appended, tag words set on every row (same
+   * order as the build). A shard that does not belong to this first shard keeps `data` unchanged.
+   */
+  function withTags(data, more) {
+    if (!more || more.v !== 3 || !data.tab || more.n !== data.n || data.t.length + more.t.length !== more.n || more.g.length !== more.n) return data;
+    const t = [...data.t, ...more.t.map((r) => row3(data.tab, r))].map((r, i) => { const x = r.slice(); x[7] = `${r[8] ? 'animated ' : ''}${more.g[i] || ''}`.trim(); return x; });
+    return { c: data.c, o: data.o, t, n: data.n };
+  }
+
+  globalThis.SFSearch = { search, unpack, withTags, wordMatch, dist, words, SYN };
 })();

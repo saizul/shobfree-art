@@ -1,0 +1,468 @@
+{
+ "id": "da5f-rate-savings-box",
+ "title": {
+  "en": "High Yield Savings Rate Banner"
+ },
+ "category": "display-ad",
+ "size": {
+  "w": 300,
+  "h": 250,
+  "presetId": "ad-mrec"
+ },
+ "tags": [
+  "display ad",
+  "banner ad",
+  "web banner",
+  "online ad",
+  "advertising",
+  "ad banner",
+  "google display ad",
+  "programmatic ad",
+  "topic:finance",
+  "animated",
+  "animation",
+  "motion",
+  "animated banner",
+  "html5 banner",
+  "animated ad",
+  "gif",
+  "gif banner",
+  "video",
+  "mp4",
+  "finance ad",
+  "bank banner",
+  "rate ad",
+  "savings rate",
+  "apy",
+  "300x250",
+  "medium rectangle",
+  "mrec",
+  "inline rectangle",
+  "sidebar ad",
+  "emerald green",
+  "gold",
+  "rich",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "archivo-black",
+  "outfit",
+  "ibm-plex-mono",
+  "space-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#064e3b",
+  "#fffbeb",
+  "#f5c451",
+  "#34d399",
+  "#bfe9d6"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "da5f-rate-savings-box",
+  "name": "High Yield Savings Rate Banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 300,
+   "h": 250,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ad-mrec"
+  },
+  "pages": [
+   {
+    "id": "da5f-rate-savings-box-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 180,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#064e3b"
+      },
+      {
+       "o": 1,
+       "c": "#065f46"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "da5f-rate-savings-box-0",
+      "type": "shape",
+      "name": "Chart area",
+      "shape": "path",
+      "x": 168,
+      "y": 112.5,
+      "w": 132,
+      "h": 137.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f5c45138"
+      },
+      "d": "M0 137.5L0 116.9L18.9 107.3L37.7 110L56.6 90.8L75.4 85.3L94.3 68.8L113.1 57.8L132 38.5L132 137.5Z",
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 100
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-savings-box-1",
+      "type": "shape",
+      "name": "Chart line",
+      "shape": "path",
+      "x": 168,
+      "y": 112.5,
+      "w": 132,
+      "h": 137.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      },
+      "d": "M0 110.4L18.9 101.1L37.7 103.7L56.6 85.1L75.4 79.8L94.3 63.8L113.1 53.2L132 34.6L132 39.1L113.1 57.7L94.3 68.3L75.4 84.3L56.6 89.6L37.7 108.2L18.9 105.6L0 114.9Z",
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 900,
+        "delayMs": 300
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-savings-box-2",
+      "type": "text",
+      "name": "Rate",
+      "x": 176,
+      "y": 73.93,
+      "w": 116,
+      "h": 31.07,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "4.6%"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 31.7,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 600
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3000,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-savings-box-3",
+      "type": "text",
+      "name": "Brand",
+      "x": 42.3,
+      "y": 17.3,
+      "w": 90,
+      "h": 15.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Harbor Bank"
+       }
+      ],
+      "font": "outfit",
+      "size": 14,
+      "weight": 900,
+      "align": "left",
+      "lineH": 1.1,
+      "letterSp": 0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-savings-box-4",
+      "type": "shape",
+      "name": "Logo mark",
+      "shape": "rect",
+      "x": 14,
+      "y": 14,
+      "w": 22,
+      "h": 22,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      },
+      "radius": 4.84,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-savings-box-6",
+      "type": "text",
+      "name": "Kicker",
+      "x": 14,
+      "y": 76.02,
+      "w": 136,
+      "h": 35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "High-yield savings"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 14,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 500,
+        "delayMs": 300
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-savings-box-7",
+      "type": "text",
+      "name": "Headline",
+      "x": 14,
+      "y": 113.02,
+      "w": 136,
+      "h": 48.96,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Grow it faster"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 24,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#fffbeb"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 650,
+        "delayMs": 450
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-savings-box-9",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 14,
+      "y": 204,
+      "w": 142.2,
+      "h": 31.5,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f5c451"
+      },
+      "radius": 15.75,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "da5f-rate-savings-box-8",
+      "type": "text",
+      "name": "Call to action",
+      "x": 26.6,
+      "y": 211,
+      "w": 117,
+      "h": 17.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Open account"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 14,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#064e3b"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 500,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "da5f-rate-savings-box",
+   "locale": "en",
+   "tags": [
+    "display ad",
+    "banner ad",
+    "web banner",
+    "online ad",
+    "advertising",
+    "ad banner",
+    "google display ad",
+    "programmatic ad",
+    "topic:finance",
+    "animated",
+    "animation",
+    "motion",
+    "animated banner",
+    "html5 banner",
+    "animated ad",
+    "gif",
+    "gif banner",
+    "video",
+    "mp4",
+    "finance ad",
+    "bank banner",
+    "rate ad",
+    "savings rate",
+    "apy",
+    "300x250",
+    "medium rectangle",
+    "mrec",
+    "inline rectangle",
+    "sidebar ad",
+    "emerald green",
+    "gold",
+    "rich",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

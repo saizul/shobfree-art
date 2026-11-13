@@ -1,0 +1,617 @@
+{
+ "id": "sa5r-gauge-tech",
+ "title": {
+  "en": "Tech Sale Discount Gauge Post"
+ },
+ "category": "sale",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "sale",
+  "sale post",
+  "discount",
+  "promotion",
+  "offer",
+  "shop sale",
+  "deal",
+  "social media post",
+  "topic:technology",
+  "topic:bold",
+  "electronics",
+  "mega sale",
+  "dial",
+  "speedometer",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "reel",
+  "animated post",
+  "navy",
+  "dark blue",
+  "techy",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "archivo-black",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "sa5r-gauge-tech",
+  "name": "Tech Sale Discount Gauge Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "sa5r-gauge-tech-p1",
+    "bg": {
+     "t": "radial",
+     "cx": 0.5,
+     "cy": 0.56,
+     "r": 0.8,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#222a3b"
+      },
+      {
+       "o": 1,
+       "c": "#0f172a"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "sa5r-gauge-tech-0",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 928.8,
+      "h": 45.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mega tech week"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 36.7,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 0
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "sa5r-gauge-tech-1",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 134.44,
+      "w": 928.8,
+      "h": 83.74,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Savings at full speed"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 82.1,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.02,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 150
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "sa5r-gauge-tech-2",
+      "type": "shape",
+      "name": "Gauge track",
+      "shape": "path",
+      "x": 242.48,
+      "y": 272.18,
+      "w": 595.04,
+      "h": 298.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc24"
+      },
+      "d": "M0 297.5L0.6 278L2.5 258.7L5.7 239.5L10.1 220.5L15.8 201.9L22.6 183.6L30.7 165.9L39.8 148.7L50.1 132.2L61.5 116.4L73.8 101.3L87.1 87.1L101.3 73.8L116.4 61.5L132.2 50.1L148.7 39.8L165.9 30.7L183.6 22.6L201.9 15.8L220.5 10.1L239.5 5.7L258.7 2.5L278 0.6L297.5 0L317 0.6L336.3 2.5L355.5 5.7L374.5 10.1L393.1 15.8L411.4 22.6L429.1 30.7L446.3 39.8L462.8 50.1L478.6 61.5L493.7 73.8L507.9 87.1L521.2 101.3L533.5 116.4L544.9 132.2L555.2 148.7L564.3 165.9L572.4 183.6L579.2 201.9L584.9 220.5L589.3 239.5L592.5 258.7L594.4 278L595 297.5L547.4 297.5L546.9 281.2L545.3 264.9L542.6 248.7L538.9 232.8L534.2 217.2L528.4 201.9L521.6 187L513.9 172.5L505.3 158.7L495.8 145.4L485.4 132.7L474.2 120.8L462.3 109.6L449.6 99.2L436.3 89.7L422.5 81.1L408 73.4L393.1 66.6L377.8 60.8L362.2 56.1L346.3 52.4L330.1 49.7L313.8 48.1L297.5 47.6L281.2 48.1L264.9 49.7L248.7 52.4L232.8 56.1L217.2 60.8L201.9 66.6L187 73.4L172.5 81.1L158.7 89.7L145.4 99.2L132.7 109.6L120.8 120.8L109.6 132.7L99.2 145.4L89.7 158.7L81.1 172.5L73.4 187L66.6 201.9L60.8 217.2L56.1 232.8L52.4 248.7L49.7 264.9L48.1 281.2L47.6 297.5Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 400
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "sa5r-gauge-tech-3",
+      "type": "shape",
+      "name": "Gauge fill",
+      "shape": "path",
+      "x": 242.48,
+      "y": 272.18,
+      "w": 595.04,
+      "h": 298.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "linear",
+       "angle": 0,
+       "stops": [
+        {
+         "o": 0,
+         "c": "#f472b6"
+        },
+        {
+         "o": 1,
+         "c": "#38bdf8"
+        }
+       ]
+      },
+      "d": "M0 297.5L0.3 283.9L1.2 270.3L2.8 256.7L5 243.3L7.8 229.9L11.2 216.7L15.1 203.7L19.7 190.9L24.9 178.3L30.7 165.9L37 153.8L43.8 142L51.2 130.6L59.1 119.5L67.5 108.8L76.4 98.4L85.7 88.5L95.5 79L105.8 70L116.4 61.5L127.4 53.4L138.7 45.9L150.4 38.9L162.4 32.4L174.7 26.5L187.3 21.2L200 16.4L213 12.2L226.2 8.7L239.5 5.7L252.9 3.3L266.4 1.6L280 0.5L293.6 0L307.2 0.1L320.8 0.9L334.4 2.3L347.9 4.3L361.3 6.9L374.5 10.1L387.6 13.9L400.5 18.4L413.2 23.4L425.6 29L437.7 35.1L449.6 41.8L461.2 49L472.4 56.8L444.4 95.3L435 88.8L425.3 82.7L415.3 77.1L405.1 71.9L394.6 67.2L384 63L373.2 59.3L362.2 56.1L351.1 53.4L339.8 51.2L328.5 49.5L317.1 48.4L305.7 47.7L294.2 47.6L282.8 48L271.4 49L260 50.4L248.7 52.4L237.6 54.9L226.5 57.9L215.6 61.4L204.9 65.4L194.4 69.9L184 74.8L174 80.3L164.1 86.1L154.6 92.5L145.4 99.2L136.4 106.4L127.9 114L119.6 121.9L111.8 130.3L104.3 139L97.3 148L90.6 157.3L84.4 166.9L78.7 176.8L73.4 187L68.5 197.3L64.2 207.9L60.3 218.7L57 229.7L54.1 240.7L51.8 252L49.9 263.3L48.6 274.6L47.8 286.1L47.6 297.5Z",
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 900,
+        "delayMs": 600
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "sa5r-gauge-tech-4",
+      "type": "shape",
+      "name": "Gauge ticks",
+      "shape": "path",
+      "x": 242.48,
+      "y": 272.18,
+      "w": 595.04,
+      "h": 298.52,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc80"
+      },
+      "d": "M62.7 295.6L90.4 295.6L90.4 299.4L62.7 299.4ZM65.9 258.9L83 261.6L82.4 265.3L65.3 262.6ZM74.8 223.1L91.2 228.5L90 232.1L73.6 226.7ZM89.2 189.2L104.5 197.1L102.8 200.4L87.4 192.6ZM108.7 158L122.6 168.1L120.4 171.2L106.4 161ZM132.8 130.1L152.4 149.7L149.7 152.4L130.1 132.8ZM161 106.4L171.2 120.4L168.1 122.6L158 108.7ZM192.6 87.4L200.4 102.8L197.1 104.5L189.2 89.2ZM226.7 73.6L232.1 90L228.5 91.2L223.1 74.8ZM262.6 65.3L265.3 82.4L261.6 83L258.9 65.9ZM299.4 62.7L299.4 90.4L295.6 90.4L295.6 62.7ZM336.1 65.9L333.4 83L329.7 82.4L332.4 65.3ZM371.9 74.8L366.5 91.2L362.9 90L368.3 73.6ZM405.8 89.2L397.9 104.5L394.6 102.8L402.4 87.4ZM437 108.7L426.9 122.6L423.8 120.4L434 106.4ZM464.9 132.8L445.3 152.4L442.6 149.7L462.2 130.1ZM488.6 161L474.6 171.2L472.4 168.1L486.3 158ZM507.6 192.6L492.2 200.4L490.5 197.1L505.8 189.2ZM521.4 226.7L505 232.1L503.8 228.5L520.2 223.1ZM529.7 262.6L512.6 265.3L512 261.6L529.1 258.9ZM532.3 299.4L504.6 299.4L504.6 295.6L532.3 295.6Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "sa5r-gauge-tech-5",
+      "type": "shape",
+      "name": "Needle",
+      "shape": "path",
+      "x": 242.48,
+      "y": 272.18,
+      "w": 595.04,
+      "h": 329.92,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "d": "M283.3 317.1L285.3 288.6L440.9 100.1L309.7 306.4ZM321.7 297.5L320.9 303.8L318.5 309.6L314.6 314.6L309.6 318.5L303.8 320.9L297.5 321.7L291.2 320.9L285.4 318.5L280.4 314.6L276.5 309.6L274.1 303.8L273.3 297.5L274.1 291.2L276.5 285.4L280.4 280.4L285.4 276.5L291.2 274.1L297.5 273.3L303.8 274.1L309.6 276.5L314.6 280.4L318.5 285.4L320.9 291.2Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1300
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 3000,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "sa5r-gauge-tech-6",
+      "type": "text",
+      "name": "Up to",
+      "x": 242.48,
+      "y": 607.5,
+      "w": 595.04,
+      "h": 43.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "up to"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 34.6,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafcff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1500
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "sa5r-gauge-tech-7",
+      "type": "text",
+      "name": "Discount",
+      "x": 75.6,
+      "y": 656.15,
+      "w": 928.8,
+      "h": 158.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "70%"
+       }
+      ],
+      "font": "archivo-black",
+      "size": 162,
+      "weight": 400,
+      "align": "center",
+      "lineH": 0.98,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "stomp",
+        "ms": 500,
+        "delayMs": 1650
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "sa5r-gauge-tech-8",
+      "type": "text",
+      "name": "Date",
+      "x": 75.6,
+      "y": 841.91,
+      "w": 928.8,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Mon 3 – Sun 9 March"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 32.4,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 2000
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "sa5r-gauge-tech-a",
+      "type": "shape",
+      "name": "Call to action shape",
+      "shape": "rect",
+      "x": 409.92,
+      "y": 885.6,
+      "w": 260.15,
+      "h": 80.14,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 40.07,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2200
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "sa5r-gauge-tech-9",
+      "type": "text",
+      "name": "Call to action",
+      "x": 442,
+      "y": 903.42,
+      "w": 196,
+      "h": 44.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Shop now"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 35.6,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2200
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "sa5r-gauge-tech-b",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 976.32,
+      "w": 453.6,
+      "h": 32.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Voltbay"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 25.9,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafcd9"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 2300
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "sa5r-gauge-tech-c",
+      "type": "text",
+      "name": "Website",
+      "x": 550.8,
+      "y": 976.32,
+      "w": 453.6,
+      "h": 38.85,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "voltbay.example"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 25.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafcd9"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 2300
+       },
+       "exit": {
+        "type": "fade",
+        "ms": 450,
+        "delayMs": 0
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "sa5r-gauge-tech",
+   "locale": "en",
+   "tags": [
+    "sale",
+    "sale post",
+    "discount",
+    "promotion",
+    "offer",
+    "shop sale",
+    "deal",
+    "social media post",
+    "topic:technology",
+    "topic:bold",
+    "electronics",
+    "mega sale",
+    "dial",
+    "speedometer",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "reel",
+    "animated post",
+    "navy",
+    "dark blue",
+    "techy",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

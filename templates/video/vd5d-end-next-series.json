@@ -1,0 +1,462 @@
+{
+ "id": "vd5d-end-next-series",
+ "title": {
+  "en": "Up Next Series End Screen"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "video",
+  "youtube video",
+  "video template",
+  "landscape video",
+  "hd video",
+  "1080p",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "topic:education",
+  "youtube outro",
+  "end screen",
+  "end card",
+  "outro",
+  "video ending",
+  "subscribe",
+  "up next",
+  "series",
+  "playlist",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "purple",
+  "gold",
+  "premium",
+  "clean modern",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "poppins"
+ ],
+ "pages": 1,
+ "palette": [
+  "#1e1b4b",
+  "#ffffff",
+  "#fbbf24",
+  "#818cf8",
+  "#c7d2fe"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vd5d-end-next-series",
+  "name": "Up Next Series End Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vd5d-end-next-series-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#1e1b4b"
+    },
+    "objects": [
+     {
+      "id": "vd5d-end-next-series-0",
+      "type": "shape",
+      "name": "Right panel",
+      "shape": "rect",
+      "x": 960,
+      "y": 0,
+      "w": 960,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#312e81"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-series-1",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 303.56,
+      "w": 729.6,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Up next"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "typewriter",
+        "ms": 700,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-series-2",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 368.42,
+      "w": 729.6,
+      "h": 186.62,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Part 2: Building the budget"
+       }
+      ],
+      "font": "poppins",
+      "size": 86.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": -0.01,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 450
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-series-3",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 576.64,
+      "w": 729.6,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "The series continues in a few seconds"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 32.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#c7d2fe"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-series-4",
+      "type": "shape",
+      "name": "Chevrons",
+      "shape": "path",
+      "x": 75.6,
+      "y": 874.8,
+      "w": 194.4,
+      "h": 64.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "d": "M0 0L19.4 0L55.1 32.4L19.4 64.8L0 64.8L35.6 32.4ZM64.8 0L84.2 0L119.9 32.4L84.2 64.8L64.8 64.8L100.4 32.4ZM129.6 0L149 0L184.7 32.4L149 64.8L129.6 64.8L165.2 32.4Z",
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 800,
+        "delayMs": 1000
+       },
+       "emphasis": {
+        "type": "hop",
+        "ms": 1400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-series-5",
+      "type": "shape",
+      "name": "Timer track",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 982.8,
+      "w": 729.6,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3730a3"
+      },
+      "radius": 5.4,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1000
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-series-6",
+      "type": "shape",
+      "name": "Timer bar",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 982.8,
+      "w": 452.35,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "radius": 5.4,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 1400,
+        "delayMs": 1100
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-series-7",
+      "type": "shape",
+      "name": "Card shadow",
+      "shape": "rect",
+      "x": 1059.6,
+      "y": 313.2,
+      "w": 806.4,
+      "h": 453.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf2480"
+      },
+      "radius": 17.28,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-series-8",
+      "type": "shape",
+      "name": "Next video frame",
+      "shape": "rect",
+      "x": 1038,
+      "y": 291.6,
+      "w": 806.4,
+      "h": 453.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "id": "diagonal",
+       "c1": "#8482a8",
+       "c2": "#4f4c83",
+       "scale": 3.24
+      },
+      "radius": 17.28,
+      "app": {
+       "kind": "frame",
+       "frame": "rect"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-series-a",
+      "type": "shape",
+      "name": "Next video play button",
+      "shape": "ellipse",
+      "x": 1382.23,
+      "y": 459.43,
+      "w": 117.94,
+      "h": 117.94,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#fbbf24"
+      },
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-series-b",
+      "type": "shape",
+      "name": "Next video play icon",
+      "shape": "path",
+      "x": 1415.25,
+      "y": 486.56,
+      "w": 63.69,
+      "h": 63.69,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e1b4b"
+      },
+      "d": "M14 7.6L57.3 31.8L14 56Z",
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "vd5d-end-next-series-c",
+      "type": "text",
+      "name": "Next video title",
+      "x": 1038,
+      "y": 760.32,
+      "w": 806.4,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Part 2 of 5"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "vd5d-end-next-series",
+   "locale": "en",
+   "tags": [
+    "video",
+    "youtube video",
+    "video template",
+    "landscape video",
+    "hd video",
+    "1080p",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "topic:education",
+    "youtube outro",
+    "end screen",
+    "end card",
+    "outro",
+    "video ending",
+    "subscribe",
+    "up next",
+    "series",
+    "playlist",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "purple",
+    "gold",
+    "premium",
+    "clean modern",
+    "english"
+   ]
+  }
+ }
+}

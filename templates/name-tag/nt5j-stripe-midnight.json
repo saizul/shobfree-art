@@ -1,0 +1,284 @@
+{
+ "id": "nt5j-stripe-midnight",
+ "title": {
+  "en": "Workshop Facilitator Badge"
+ },
+ "category": "name-tag",
+ "size": {
+  "w": 1200,
+  "h": 900,
+  "presetId": "name-tag"
+ },
+ "tags": [
+  "name tag",
+  "name badge",
+  "badge",
+  "hello my name is",
+  "name sticker",
+  "id badge",
+  "topic:education",
+  "topic:technology",
+  "workshop",
+  "facilitator",
+  "dark",
+  "pronouns",
+  "4x3 badge",
+  "badge insert",
+  "printable",
+  "template",
+  "editable",
+  "navy",
+  "dark blue",
+  "techy",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "space-grotesk",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "nt5j-stripe-midnight",
+  "name": "Workshop Facilitator Badge",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 900,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "name-tag"
+  },
+  "pages": [
+   {
+    "id": "nt5j-stripe-midnight-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0f172a"
+    },
+    "objects": [
+     {
+      "id": "nt5j-stripe-midnight-0",
+      "type": "shape",
+      "name": "Corner",
+      "shape": "path",
+      "x": 750,
+      "y": 0,
+      "w": 450,
+      "h": 450,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "d": "M0 0L450 0L450 450Z"
+     },
+     {
+      "id": "nt5j-stripe-midnight-1",
+      "type": "shape",
+      "name": "Corner stripes",
+      "shape": "path",
+      "x": 750,
+      "y": 0,
+      "w": 450,
+      "h": 450,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "c2": "#00000000",
+       "id": "diagonal",
+       "c1": "#0f172a40",
+       "scale": 3
+      },
+      "d": "M0 0L450 0L450 450Z"
+     },
+     {
+      "id": "nt5j-stripe-midnight-2",
+      "type": "shape",
+      "name": "Bottom stripe",
+      "shape": "rect",
+      "x": 0,
+      "y": 873,
+      "w": 1200,
+      "h": 27,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      }
+     },
+     {
+      "id": "nt5j-stripe-midnight-4",
+      "type": "shape",
+      "name": "Role label pill",
+      "shape": "rect",
+      "x": 54,
+      "y": 54,
+      "w": 311.72,
+      "h": 73.53,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "radius": 36.765
+     },
+     {
+      "id": "nt5j-stripe-midnight-3",
+      "type": "text",
+      "name": "Role label",
+      "x": 81.36,
+      "y": 69.39,
+      "w": 257,
+      "h": 42.75,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Facilitator"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 34.2,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0f172a"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5j-stripe-midnight-5",
+      "type": "text",
+      "name": "Name",
+      "x": 54,
+      "y": 357.17,
+      "w": 979.5,
+      "h": 145.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sam Okoro"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 135,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5j-stripe-midnight-6",
+      "type": "text",
+      "name": "Pronouns and role",
+      "x": 54,
+      "y": 511.97,
+      "w": 979.5,
+      "h": 59.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "they/them  ·  Design sprint lead"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 39.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "nt5j-stripe-midnight-7",
+      "type": "text",
+      "name": "Event",
+      "x": 54,
+      "y": 783,
+      "w": 1092,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Brightline Labs"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 32.4,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "nt5j-stripe-midnight",
+   "locale": "en",
+   "tags": [
+    "name tag",
+    "name badge",
+    "badge",
+    "hello my name is",
+    "name sticker",
+    "id badge",
+    "topic:education",
+    "topic:technology",
+    "workshop",
+    "facilitator",
+    "dark",
+    "pronouns",
+    "4x3 badge",
+    "badge insert",
+    "printable",
+    "template",
+    "editable",
+    "navy",
+    "dark blue",
+    "techy",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}

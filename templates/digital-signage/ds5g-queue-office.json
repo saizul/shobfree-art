@@ -1,0 +1,624 @@
+{
+ "id": "ds5g-queue-office",
+ "title": {
+  "en": "Service Desk Queue Screen"
+ },
+ "category": "digital-signage",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "tv-landscape"
+ },
+ "tags": [
+  "digital signage",
+  "signage",
+  "tv screen",
+  "display screen",
+  "screen display",
+  "monitor display",
+  "in-store screen",
+  "digital display",
+  "landscape 16:9",
+  "tv",
+  "static",
+  "topic:business",
+  "queue display",
+  "service desk",
+  "help desk",
+  "office",
+  "now serving",
+  "teal",
+  "grey",
+  "professional",
+  "geometric sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "plus-jakarta-sans",
+  "space-grotesk"
+ ],
+ "pages": 1,
+ "palette": [
+  "#ffffff",
+  "#1f2937",
+  "#0f766e",
+  "#cbd5e1",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ds5g-queue-office",
+  "name": "Service Desk Queue Screen",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "tv-landscape"
+  },
+  "pages": [
+   {
+    "id": "ds5g-queue-office-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#111827"
+    },
+    "objects": [
+     {
+      "id": "ds5g-queue-office-0",
+      "type": "shape",
+      "name": "Now panel",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#272f3d"
+      }
+     },
+     {
+      "id": "ds5g-queue-office-1",
+      "type": "text",
+      "name": "Brand",
+      "x": 54,
+      "y": 54,
+      "w": 852,
+      "h": 45.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "City Services Centre"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 30.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-queue-office-2",
+      "type": "text",
+      "name": "Now label",
+      "x": 54,
+      "y": 216,
+      "w": 852,
+      "h": 71.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Now serving"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 47.5,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-queue-office-3",
+      "type": "text",
+      "name": "Ticket number",
+      "x": 54,
+      "y": 378,
+      "w": 852,
+      "h": 324,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "D 105"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 324,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-queue-office-4",
+      "type": "text",
+      "name": "Counter call",
+      "x": 54,
+      "y": 734.4,
+      "w": 852,
+      "h": 49.88,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Desk 2 · Permits"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 47.5,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-queue-office-5",
+      "type": "text",
+      "name": "List head 1",
+      "x": 1014,
+      "y": 54,
+      "w": 426,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Counter"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-queue-office-6",
+      "type": "text",
+      "name": "List head 2",
+      "x": 1440,
+      "y": 54,
+      "w": 426,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Ticket"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 28.1,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-queue-office-7",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 1014,
+      "y": 295.92,
+      "w": 852,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff26"
+      }
+     },
+     {
+      "id": "ds5g-queue-office-8",
+      "type": "text",
+      "name": "Counter",
+      "x": 1014,
+      "y": 170.42,
+      "w": 468.6,
+      "h": 68.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Desk 1"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 64.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-queue-office-9",
+      "type": "text",
+      "name": "Ticket",
+      "x": 1440,
+      "y": 170.42,
+      "w": 426,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "D 104"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-queue-office-a",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 1014,
+      "y": 479.52,
+      "w": 852,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff26"
+      }
+     },
+     {
+      "id": "ds5g-queue-office-b",
+      "type": "text",
+      "name": "Counter",
+      "x": 1014,
+      "y": 354.02,
+      "w": 468.6,
+      "h": 68.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Desk 2"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 64.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-queue-office-c",
+      "type": "text",
+      "name": "Ticket",
+      "x": 1440,
+      "y": 354.02,
+      "w": 426,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "D 105"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-queue-office-d",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 1014,
+      "y": 663.12,
+      "w": 852,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff26"
+      }
+     },
+     {
+      "id": "ds5g-queue-office-e",
+      "type": "text",
+      "name": "Counter",
+      "x": 1014,
+      "y": 537.62,
+      "w": 468.6,
+      "h": 68.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Desk 3"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 64.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-queue-office-f",
+      "type": "text",
+      "name": "Ticket",
+      "x": 1440,
+      "y": 537.62,
+      "w": 426,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "E 033"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-queue-office-g",
+      "type": "shape",
+      "name": "Divider",
+      "shape": "rect",
+      "x": 1014,
+      "y": 846.72,
+      "w": 852,
+      "h": 2.16,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff26"
+      }
+     },
+     {
+      "id": "ds5g-queue-office-h",
+      "type": "text",
+      "name": "Counter",
+      "x": 1014,
+      "y": 721.22,
+      "w": 468.6,
+      "h": 68.04,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Desk 4"
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 64.8,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": -0.02,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-queue-office-i",
+      "type": "text",
+      "name": "Ticket",
+      "x": 1440,
+      "y": 721.22,
+      "w": 426,
+      "h": 77.76,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Closed"
+       }
+      ],
+      "font": "space-grotesk",
+      "size": 64.8,
+      "weight": 700,
+      "align": "right",
+      "lineH": 1.2,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "ds5g-queue-office-j",
+      "type": "shape",
+      "name": "Message strip",
+      "shape": "rect",
+      "x": 960,
+      "y": 928.8,
+      "w": 960,
+      "h": 151.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff0f"
+      }
+     },
+     {
+      "id": "ds5g-queue-office-k",
+      "type": "icon",
+      "name": "Info icon",
+      "icon": "lucide:info",
+      "x": 1014,
+      "y": 966.6,
+      "w": 75.6,
+      "h": 75.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      }
+     },
+     {
+      "id": "ds5g-queue-office-l",
+      "type": "text",
+      "name": "Message",
+      "x": 1122,
+      "y": 972,
+      "w": 744,
+      "h": 90.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Most services are also available online at services.example."
+       }
+      ],
+      "font": "plus-jakarta-sans",
+      "size": 30.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffffc7"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ds5g-queue-office",
+   "locale": "en",
+   "tags": [
+    "digital signage",
+    "signage",
+    "tv screen",
+    "display screen",
+    "screen display",
+    "monitor display",
+    "in-store screen",
+    "digital display",
+    "landscape 16:9",
+    "tv",
+    "static",
+    "topic:business",
+    "queue display",
+    "service desk",
+    "help desk",
+    "office",
+    "now serving",
+    "teal",
+    "grey",
+    "professional",
+    "geometric sans",
+    "english"
+   ]
+  }
+ }
+}

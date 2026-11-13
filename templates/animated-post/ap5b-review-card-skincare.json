@@ -1,0 +1,412 @@
+{
+ "id": "ap5b-review-card-skincare",
+ "title": {
+  "en": "Skincare Review Card Animation"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1080,
+  "presetId": "fb-post"
+ },
+ "tags": [
+  "animated post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "animated social post",
+  "social media post",
+  "topic:beauty",
+  "topic:ecommerce",
+  "testimonial",
+  "customer review",
+  "review",
+  "feedback",
+  "social proof",
+  "rating",
+  "skincare review",
+  "beauty product",
+  "glow",
+  "square",
+  "facebook post",
+  "facebook video",
+  "facebook",
+  "pink",
+  "magenta",
+  "playful",
+  "elegant serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "lato",
+  "playfair-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff0f6",
+  "#3f0d2e",
+  "#be185d",
+  "#60a5fa",
+  "#831843"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5b-review-card-skincare",
+  "name": "Skincare Review Card Animation",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "fb-post"
+  },
+  "pages": [
+   {
+    "id": "ap5b-review-card-skincare-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fff0f6"
+    },
+    "objects": [
+     {
+      "id": "ap5b-review-card-skincare-0",
+      "type": "shape",
+      "name": "Offset block",
+      "shape": "rect",
+      "x": 108,
+      "y": 108,
+      "w": 482.98,
+      "h": 604.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#60a5fa"
+      },
+      "radius": 21.6,
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5b-review-card-skincare-1",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "beauty-01",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 482.98,
+      "h": 604.8,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 374,
+       "y": 0,
+       "w": 852,
+       "h": 1067
+      },
+      "mask": {
+       "frame": "rounded"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rounded"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 800,
+        "delayMs": 150
+       }
+      }
+     },
+     {
+      "id": "ap5b-review-card-skincare-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 623.38,
+      "y": 97.2,
+      "w": 381.02,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Glow report"
+       }
+      ],
+      "font": "lato",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 400
+       }
+      }
+     },
+     {
+      "id": "ap5b-review-card-skincare-3",
+      "type": "shape",
+      "name": "Review card",
+      "shape": "rect",
+      "x": 388.8,
+      "y": 453.6,
+      "w": 615.6,
+      "h": 550.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 25.92,
+      "shadow": {
+       "c": "#00000029",
+       "x": 0,
+       "y": 12.96,
+       "blur": 43.2
+      },
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 600
+       }
+      }
+     },
+     {
+      "id": "ap5b-review-card-skincare-4",
+      "type": "shape",
+      "name": "Stars",
+      "shape": "path",
+      "x": 442.8,
+      "y": 507.6,
+      "w": 291.6,
+      "h": 49.68,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#be185d"
+      },
+      "d": "M24.8 0L31.4 15.8L48.5 17.2L35.5 28.3L39.4 44.9L24.8 36L10.2 44.9L14.2 28.3L1.2 17.2L18.3 15.8ZM85.3 0L91.9 15.8L108.9 17.2L96 28.3L99.9 44.9L85.3 36L70.7 44.9L74.7 28.3L61.7 17.2L78.7 15.8ZM145.8 0L152.4 15.8L169.4 17.2L156.4 28.3L160.4 44.9L145.8 36L131.2 44.9L135.2 28.3L122.2 17.2L139.2 15.8ZM206.3 0L212.9 15.8L229.9 17.2L216.9 28.3L220.9 44.9L206.3 36L191.7 44.9L195.6 28.3L182.7 17.2L199.7 15.8ZM266.8 0L273.3 15.8L290.4 17.2L277.4 28.3L281.4 44.9L266.8 36L252.2 44.9L256.1 28.3L243.1 17.2L260.2 15.8Z",
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 700,
+        "delayMs": 1000
+       }
+      }
+     },
+     {
+      "id": "ap5b-review-card-skincare-5",
+      "type": "text",
+      "name": "Quote",
+      "x": 442.8,
+      "y": 589.68,
+      "w": 507.6,
+      "h": 214.7,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Two weeks in and my skin feels soft and calm. No more tight mornings."
+       }
+      ],
+      "font": "playfair-display",
+      "size": 49.7,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 1200
+       }
+      }
+     },
+     {
+      "id": "ap5b-review-card-skincare-6",
+      "type": "text",
+      "name": "Author",
+      "x": 442.8,
+      "y": 830.3,
+      "w": 507.6,
+      "h": 48.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Yara K."
+       }
+      ],
+      "font": "lato",
+      "size": 32.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3f0d2e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1700
+       }
+      }
+     },
+     {
+      "id": "ap5b-review-card-skincare-7",
+      "type": "text",
+      "name": "Role",
+      "x": 442.8,
+      "y": 884.3,
+      "w": 507.6,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Dew Drop serum"
+       }
+      ],
+      "font": "lato",
+      "size": 29.2,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#831843"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1850
+       }
+      }
+     },
+     {
+      "id": "ap5b-review-card-skincare-8",
+      "type": "text",
+      "name": "Brand",
+      "x": 75.6,
+      "y": 972,
+      "w": 270,
+      "h": 42.15,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Luma Beauty"
+       }
+      ],
+      "font": "lato",
+      "size": 28.1,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#831843"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 2000
+       }
+      }
+     }
+    ],
+    "durationMs": 8000
+   }
+  ],
+  "assets": {
+   "beauty-01": {
+    "id": "beauty-01",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1067,
+    "url": "/templates/assets/beauty-01.webp",
+    "name": "beauty-01"
+   }
+  },
+  "meta": {
+   "templateId": "ap5b-review-card-skincare",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "animated social post",
+    "social media post",
+    "topic:beauty",
+    "topic:ecommerce",
+    "testimonial",
+    "customer review",
+    "review",
+    "feedback",
+    "social proof",
+    "rating",
+    "skincare review",
+    "beauty product",
+    "glow",
+    "square",
+    "facebook post",
+    "facebook video",
+    "facebook",
+    "pink",
+    "magenta",
+    "playful",
+    "elegant serif",
+    "english"
+   ]
+  }
+ }
+}

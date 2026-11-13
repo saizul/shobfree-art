@@ -1,0 +1,399 @@
+{
+ "id": "lc5j-vip-salon",
+ "title": {
+  "en": "Salon VIP Card"
+ },
+ "category": "loyalty-card",
+ "size": {
+  "w": 1004,
+  "h": 650,
+  "presetId": "business-card-eu"
+ },
+ "tags": [
+  "loyalty card",
+  "punch card",
+  "stamp card",
+  "reward card",
+  "membership card",
+  "customer loyalty",
+  "small business",
+  "topic:beauty",
+  "topic:elegant",
+  "salon vip",
+  "beauty club",
+  "rose gold",
+  "black",
+  "85 x 55 mm",
+  "wallet card",
+  "two sided",
+  "template",
+  "editable",
+  "black and white",
+  "monochrome",
+  "minimal",
+  "script",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "cormorant-garamond"
+ ],
+ "pages": 2,
+ "palette": [
+  "#ffffff",
+  "#111111",
+  "#e4e4e7",
+  "#4b5563"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "lc5j-vip-salon",
+  "name": "Salon VIP Card",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1004,
+   "h": 650,
+   "unit": "mm",
+   "dpi": 300,
+   "presetId": "business-card-eu"
+  },
+  "pages": [
+   {
+    "id": "lc5j-vip-salon-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#121212"
+    },
+    "objects": [
+     {
+      "id": "lc5j-vip-salon-0",
+      "type": "shape",
+      "name": "Texture",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 1004,
+      "h": 650,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "pattern",
+       "c2": "#00000000",
+       "id": "diagonal",
+       "c1": "#e0b4a014",
+       "scale": 2
+      }
+     },
+     {
+      "id": "lc5j-vip-salon-1",
+      "type": "shape",
+      "name": "Gold border",
+      "shape": "rect",
+      "x": 26,
+      "y": 26,
+      "w": 952,
+      "h": 598,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 6.5,
+      "stroke": {
+       "c": "#e0b4a0",
+       "w": 2
+      }
+     },
+     {
+      "id": "lc5j-vip-salon-2",
+      "type": "shape",
+      "name": "Monogram ring",
+      "shape": "rect",
+      "x": 45.96,
+      "y": 130,
+      "w": 390,
+      "h": 390,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 195,
+      "stroke": {
+       "c": "#e0b4a0",
+       "w": 3.25
+      }
+     },
+     {
+      "id": "lc5j-vip-salon-3",
+      "type": "text",
+      "name": "Monogram",
+      "x": 84.96,
+      "y": 229.6,
+      "w": 312,
+      "h": 190.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 190.8,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e0b4a0"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-vip-salon-4",
+      "type": "text",
+      "name": "VIP",
+      "x": 461.84,
+      "y": 221.78,
+      "w": 481.92,
+      "h": 154.44,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "VIP"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 143,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e0b4a0"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-vip-salon-5",
+      "type": "text",
+      "name": "Brand",
+      "x": 461.84,
+      "y": 382.72,
+      "w": 481.92,
+      "h": 45.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Atelier Rose"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 36.4,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.22,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     }
+    ],
+    "name": "Front"
+   },
+   {
+    "id": "lc5j-vip-salon-p2",
+    "name": "Back",
+    "bg": {
+     "t": "solid",
+     "c": "#121212"
+    },
+    "objects": [
+     {
+      "id": "lc5j-vip-salon-6",
+      "type": "shape",
+      "name": "Gold border",
+      "shape": "rect",
+      "x": 26,
+      "y": 26,
+      "w": 952,
+      "h": 598,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "none"
+      },
+      "radius": 6.5,
+      "stroke": {
+       "c": "#e0b4a0",
+       "w": 2
+      }
+     },
+     {
+      "id": "lc5j-vip-salon-7",
+      "type": "text",
+      "name": "Benefit",
+      "x": 58.5,
+      "y": 52,
+      "w": 887,
+      "h": 44.93,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Free treatment upgrade every visit"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 41.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e0b4a0"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-vip-salon-8",
+      "type": "text",
+      "name": "Terms",
+      "x": 58.5,
+      "y": 104.73,
+      "w": 887,
+      "h": 53.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Book online with your member code."
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 37.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e5e5e5"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-vip-salon-9",
+      "type": "shape",
+      "name": "Signature line",
+      "shape": "rect",
+      "x": 58.5,
+      "y": 551.5,
+      "w": 451.8,
+      "h": 2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e0b4a0"
+      }
+     },
+     {
+      "id": "lc5j-vip-salon-a",
+      "type": "text",
+      "name": "Member",
+      "x": 58.5,
+      "y": 559,
+      "w": 451.8,
+      "h": 53.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Member"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 37.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#d4d4d4"
+      },
+      "autoH": true
+     },
+     {
+      "id": "lc5j-vip-salon-b",
+      "type": "text",
+      "name": "Valid thru",
+      "x": 552.2,
+      "y": 559,
+      "w": 393.3,
+      "h": 53.06,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Valid thru 09/2028"
+       }
+      ],
+      "font": "cormorant-garamond",
+      "size": 37.9,
+      "weight": 400,
+      "align": "right",
+      "lineH": 1.4,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#e0b4a0"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "lc5j-vip-salon",
+   "locale": "en",
+   "tags": [
+    "loyalty card",
+    "punch card",
+    "stamp card",
+    "reward card",
+    "membership card",
+    "customer loyalty",
+    "small business",
+    "topic:beauty",
+    "topic:elegant",
+    "salon vip",
+    "beauty club",
+    "rose gold",
+    "black",
+    "85 x 55 mm",
+    "wallet card",
+    "two sided",
+    "template",
+    "editable",
+    "black and white",
+    "monochrome",
+    "minimal",
+    "script",
+    "english"
+   ]
+  }
+ }
+}

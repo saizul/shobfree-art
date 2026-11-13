@@ -1,0 +1,3087 @@
+{
+ "id": "np5t-kids-sports",
+ "title": {
+  "en": "Kids Sports Day Newspaper"
+ },
+ "category": "newspaper",
+ "size": {
+  "w": 3300,
+  "h": 5100,
+  "presetId": "newspaper"
+ },
+ "tags": [
+  "newspaper",
+  "front page",
+  "news",
+  "newsletter",
+  "headline",
+  "topic:news",
+  "topic:kids",
+  "topic:fitness",
+  "sports day",
+  "kids newspaper",
+  "school sports",
+  "classroom",
+  "student news",
+  "fun",
+  "tabloid",
+  "11 x 17",
+  "print",
+  "template",
+  "editable",
+  "coral",
+  "peach",
+  "friendly",
+  "rounded playful",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "luckiest-guy",
+  "nunito",
+  "fredoka"
+ ],
+ "pages": 1,
+ "palette": [
+  "#fff1ec",
+  "#3b0d0c",
+  "#c4401b",
+  "#ffb4a2",
+  "#7a2e24"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "np5t-kids-sports",
+  "name": "Kids Sports Day Newspaper",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 3300,
+   "h": 5100,
+   "unit": "in",
+   "dpi": 300,
+   "presetId": "newspaper"
+  },
+  "pages": [
+   {
+    "id": "np5t-kids-sports-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#fff1ec"
+    },
+    "objects": [
+     {
+      "id": "np5t-kids-sports-0",
+      "type": "shape",
+      "name": "Torn masthead",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 3300,
+      "h": 567.6,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "d": "M0 0H3300V528L3300 528L3217.5 567.6L3135 528L3052.5 567.6L2970 528L2887.5 567.6L2805 528L2722.5 567.6L2640 528L2557.5 567.6L2475 528L2392.5 567.6L2310 528L2227.5 567.6L2145 528L2062.5 567.6L1980 528L1897.5 567.6L1815 528L1732.5 567.6L1650 528L1567.5 567.6L1485 528L1402.5 567.6L1320 528L1237.5 567.6L1155 528L1072.5 567.6L990 528L907.5 567.6L825 528L742.5 567.6L660 528L577.5 567.6L495 528L412.5 567.6L330 528L247.5 567.6L165 528L82.5 567.6L0 528Z"
+     },
+     {
+      "id": "np5t-kids-sports-1",
+      "type": "text",
+      "name": "Masthead",
+      "x": 132,
+      "y": 66,
+      "w": 2310,
+      "h": 264,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Sports Day Daily"
+       }
+      ],
+      "font": "luckiest-guy",
+      "size": 264,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2",
+      "type": "text",
+      "name": "Edition",
+      "x": 132,
+      "y": 343.2,
+      "w": 2310,
+      "h": 64.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Issue 1  ·  June 2027"
+       }
+      ],
+      "font": "nunito",
+      "size": 42.9,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-3",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:trophy",
+      "x": 2838,
+      "y": 99,
+      "w": 330,
+      "h": 330,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      }
+     },
+     {
+      "id": "np5t-kids-sports-4",
+      "type": "image",
+      "name": "Top story photo",
+      "asset": "sports-03",
+      "x": 132,
+      "y": 660,
+      "w": 1980,
+      "h": 858,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 253,
+       "w": 1600,
+       "h": 693
+      },
+      "mask": {
+       "frame": "rounded"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "rounded"
+      }
+     },
+     {
+      "id": "np5t-kids-sports-5",
+      "type": "text",
+      "name": "Kicker",
+      "x": 132,
+      "y": 1570.8,
+      "w": 1980,
+      "h": 69.3,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Match report"
+       }
+      ],
+      "font": "nunito",
+      "size": 46.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-6",
+      "type": "text",
+      "name": "Headline",
+      "x": 132,
+      "y": 1653.3,
+      "w": 1980,
+      "h": 318.78,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Blue team wins a muddy sports day"
+       }
+      ],
+      "font": "fredoka",
+      "size": 151.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-7",
+      "type": "text",
+      "name": "Column text 1",
+      "x": 132,
+      "y": 2011.68,
+      "w": 963.6,
+      "h": 495.6,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Rain did not stop the fun at our sports day! The field was very muddy, but everyone ran, jumped and laughed. The egg and spoon race was the funniest, because three eggs rolled into a puddle. Blue team won with 86 points, just ahead of Green with 81. The teachers' race was won by Mrs. Kowalski, who said she had been training all year. Well done everybody!"
+       }
+      ],
+      "font": "nunito",
+      "size": 41.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-8",
+      "type": "shape",
+      "name": "Feature box",
+      "shape": "rect",
+      "x": 2191.2,
+      "y": 660,
+      "w": 976.8,
+      "h": 768,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffd6cb"
+      },
+      "radius": 66
+     },
+     {
+      "id": "np5t-kids-sports-9",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:trophy",
+      "x": 2257.2,
+      "y": 726,
+      "w": 132,
+      "h": 132,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      }
+     },
+     {
+      "id": "np5t-kids-sports-a",
+      "type": "text",
+      "name": "Feature title",
+      "x": 2257.2,
+      "y": 891,
+      "w": 844.8,
+      "h": 90.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Star of the day"
+       }
+      ],
+      "font": "fredoka",
+      "size": 85.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-b",
+      "type": "text",
+      "name": "Feature text",
+      "x": 2257.2,
+      "y": 1000.89,
+      "w": 844.8,
+      "h": 61.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Theo ran the 60 metres in record time."
+       }
+      ],
+      "font": "nunito",
+      "size": 41.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-c",
+      "type": "shape",
+      "name": "Feature box",
+      "shape": "rect",
+      "x": 2191.2,
+      "y": 1494,
+      "w": 976.8,
+      "h": 768,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f3cec2"
+      },
+      "radius": 66
+     },
+     {
+      "id": "np5t-kids-sports-d",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:megaphone",
+      "x": 2257.2,
+      "y": 1560,
+      "w": 132,
+      "h": 132,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      }
+     },
+     {
+      "id": "np5t-kids-sports-e",
+      "type": "text",
+      "name": "Feature title",
+      "x": 2257.2,
+      "y": 1725,
+      "w": 844.8,
+      "h": 90.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Best cheer"
+       }
+      ],
+      "font": "fredoka",
+      "size": 85.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-f",
+      "type": "text",
+      "name": "Feature text",
+      "x": 2257.2,
+      "y": 1834.89,
+      "w": 844.8,
+      "h": 61.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Green team sang loudest all afternoon!"
+       }
+      ],
+      "font": "nunito",
+      "size": 41.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-g",
+      "type": "shape",
+      "name": "Feature box",
+      "shape": "rect",
+      "x": 2191.2,
+      "y": 2328,
+      "w": 976.8,
+      "h": 768,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 66
+     },
+     {
+      "id": "np5t-kids-sports-h",
+      "type": "icon",
+      "name": "Icon",
+      "icon": "lucide:footprints",
+      "x": 2257.2,
+      "y": 2394,
+      "w": 132,
+      "h": 132,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      }
+     },
+     {
+      "id": "np5t-kids-sports-i",
+      "type": "text",
+      "name": "Feature title",
+      "x": 2257.2,
+      "y": 2559,
+      "w": 844.8,
+      "h": 90.09,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Top tip"
+       }
+      ],
+      "font": "fredoka",
+      "size": 85.8,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-j",
+      "type": "text",
+      "name": "Feature text",
+      "x": 2257.2,
+      "y": 2668.89,
+      "w": 844.8,
+      "h": 61.95,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Always warm up before you run."
+       }
+      ],
+      "font": "nunito",
+      "size": 41.3,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-k",
+      "type": "shape",
+      "name": "Puzzle box",
+      "shape": "rect",
+      "x": 132,
+      "y": 3228,
+      "w": 1386,
+      "h": 1740,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "radius": 66
+     },
+     {
+      "id": "np5t-kids-sports-l",
+      "type": "text",
+      "name": "Puzzle title",
+      "x": 198,
+      "y": 3280.8,
+      "w": 1254,
+      "h": 83.16,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Word search"
+       }
+      ],
+      "font": "fredoka",
+      "size": 79.2,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.05,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-m",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "R"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-n",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "U"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-o",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "N"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-p",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "V"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-q",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "V"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-r",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "K"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-s",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "K"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-t",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "S"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-u",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 3443.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "M"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-v",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "O"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-w",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-x",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "V"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-y",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "D"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-z",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "I"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-10",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "O"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-11",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-12",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "C"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-13",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 3582.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "C"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-14",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "S"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-15",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "G"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-16",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "D"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-17",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "J"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-18",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "U"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-19",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "M"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1a",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "P"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1b",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "U"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1c",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 3722.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "F"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1d",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "S"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1e",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "C"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1f",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "G"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1g",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "U"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1h",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "T"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1i",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "L"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1j",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "G"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1k",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1l",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 3861.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "P"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1m",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "R"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1n",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1o",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "C"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1p",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "E"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1q",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "G"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1r",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "H"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1s",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "L"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1t",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "V"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1u",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 4000.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "M"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1v",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "N"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1w",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "H"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1x",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "H"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1y",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Y"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-1z",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "R"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-20",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "S"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-21",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-22",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "J"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-23",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 4140.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "K"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-24",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Y"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-25",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "O"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-26",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "T"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-27",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "T"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-28",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "E"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-29",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2a",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "M"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2b",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2c",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 4279.39,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "N"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2d",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "C"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2e",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "C"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2f",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "V"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2g",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "V"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2h",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "B"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2i",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "W"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2j",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "A"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2k",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "C"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2l",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 4418.73,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Y"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2m",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 198,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "E"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2n",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 337.33,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "K"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2o",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 476.67,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "F"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2p",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 616,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "N"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2q",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 755.33,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "D"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2r",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 894.67,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "W"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2s",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1034,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "I"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2t",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1173.33,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "N"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2u",
+      "type": "text",
+      "name": "Puzzle letter",
+      "x": 1312.67,
+      "y": 4558.06,
+      "w": 139.33,
+      "h": 104.55,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "W"
+       }
+      ],
+      "font": "nunito",
+      "size": 69.7,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2v",
+      "type": "text",
+      "name": "Word list",
+      "x": 198,
+      "y": 4713,
+      "w": 1254,
+      "h": 59.4,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "RUN  ·  JUMP  ·  RACE  ·  TEAM  ·  WIN"
+       }
+      ],
+      "font": "nunito",
+      "size": 39.6,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2w",
+      "type": "shape",
+      "name": "Class news header",
+      "shape": "rect",
+      "x": 1597.2,
+      "y": 3228,
+      "w": 1570.8,
+      "h": 132,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#c4401b"
+      },
+      "radius": 46.199999999999996
+     },
+     {
+      "id": "np5t-kids-sports-2x",
+      "type": "text",
+      "name": "Class news title",
+      "x": 1650,
+      "y": 3256.88,
+      "w": 1465.2,
+      "h": 74.25,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Class news"
+       }
+      ],
+      "font": "nunito",
+      "size": 49.5,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.12,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-2y",
+      "type": "shape",
+      "name": "Bullet",
+      "shape": "ellipse",
+      "x": 1613.7,
+      "y": 3422.7,
+      "w": 46.2,
+      "h": 46.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a2"
+      }
+     },
+     {
+      "id": "np5t-kids-sports-2z",
+      "type": "text",
+      "name": "Class news item",
+      "x": 1696.2,
+      "y": 3412.8,
+      "w": 1471.8,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Medals will be given out in Friday assembly."
+       }
+      ],
+      "font": "nunito",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-30",
+      "type": "shape",
+      "name": "Bullet",
+      "shape": "ellipse",
+      "x": 1613.7,
+      "y": 3941.1,
+      "w": 46.2,
+      "h": 46.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a2"
+      }
+     },
+     {
+      "id": "np5t-kids-sports-31",
+      "type": "text",
+      "name": "Class news item",
+      "x": 1696.2,
+      "y": 3931.2,
+      "w": 1471.8,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Lost property: one blue sock, very muddy."
+       }
+      ],
+      "font": "nunito",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     },
+     {
+      "id": "np5t-kids-sports-32",
+      "type": "shape",
+      "name": "Bullet",
+      "shape": "ellipse",
+      "x": 1613.7,
+      "y": 4459.5,
+      "w": 46.2,
+      "h": 46.2,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ffb4a2"
+      }
+     },
+     {
+      "id": "np5t-kids-sports-33",
+      "type": "text",
+      "name": "Class news item",
+      "x": 1696.2,
+      "y": 4449.6,
+      "w": 1471.8,
+      "h": 66.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Football club restarts in September."
+       }
+      ],
+      "font": "nunito",
+      "size": 44.6,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3b0d0c"
+      },
+      "autoH": true
+     }
+    ]
+   }
+  ],
+  "assets": {
+   "sports-03": {
+    "id": "sports-03",
+    "mime": "image/webp",
+    "w": 1600,
+    "h": 1200,
+    "url": "/templates/assets/sports-03.webp",
+    "name": "sports-03"
+   }
+  },
+  "meta": {
+   "templateId": "np5t-kids-sports",
+   "locale": "en",
+   "tags": [
+    "newspaper",
+    "front page",
+    "news",
+    "newsletter",
+    "headline",
+    "topic:news",
+    "topic:kids",
+    "topic:fitness",
+    "sports day",
+    "kids newspaper",
+    "school sports",
+    "classroom",
+    "student news",
+    "fun",
+    "tabloid",
+    "11 x 17",
+    "print",
+    "template",
+    "editable",
+    "coral",
+    "peach",
+    "friendly",
+    "rounded playful",
+    "english"
+   ]
+  }
+ }
+}

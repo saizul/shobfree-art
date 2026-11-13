@@ -11,7 +11,13 @@ import { TEMPLATES, openHarness } from './harness.ts';
 const only = process.argv.slice(2);
 const { page, close } = await openHarness();
 try {
-  const built: Built[] = await page.evaluate((ids) => window.__gen(ids.length ? ids : undefined), only);
+  // Chunked: one evaluate returning every doc (~6,000+) overflowed the page/CDP transfer (wave 5).
+  const all: string[] = only.length ? only : await page.evaluate(() => window.__catalogIds());
+  const built: Built[] = [];
+  for (let i = 0; i < all.length; i += 400) {
+    const part = all.slice(i, i + 400);
+    built.push(...(await page.evaluate((ids) => window.__gen(ids), part)));
+  }
   const keep = new Set<string>();
   const allow: Record<string, string[]> = {};
   let problems = 0;

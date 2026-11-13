@@ -6,6 +6,7 @@
 import type { TemplateMeta } from '@art/schema';
 import { presetById } from '@art/schema';
 import { num, type Lang } from '../lib/i18n';
+import { clipUrl, isAnimated } from '../lib/gallery';
 interface Props { lang: Lang; t: TemplateMeta; eager?: boolean; plain?: boolean }
 const { lang, t, eager = false, plain = false } = Astro.props;
 const title = t.title.en;
@@ -17,11 +18,14 @@ const ar = t.size.w / t.size.h;
 const iw = ar >= 1 ? 400 : Math.round(400 * ar);
 const ih = ar >= 1 ? Math.round(400 / ar) : 400;
 const shape = ar >= 1.7 ? 'wide' : ar <= 0.62 ? 'tall' : 'std';
+const anim = isAnimated(t);
+const clip = clipUrl(t); // hover preview (WP22, /site-js/hover.js)
 ---
-<a class={`tcard tcard--${shape}`} href={`/templates/t/${t.id}/`} data-tpl={t.id} {...(plain ? {} : { 'data-tpl-card': t.id })}>
+<a class={`tcard tcard--${shape}`} href={`/templates/t/${t.id}/`} data-tpl={t.id} {...(plain ? {} : { 'data-tpl-card': t.id })} data-clip={clip}>
   <span class="tcard__mat" style={`--ar:${t.size.w}/${t.size.h}`}>
     <img src={t.thumb} alt="" width={iw} height={ih} loading={eager ? 'eager' : 'lazy'} decoding="async" />
     {t.pages > 1 && <span class="tcard__pg" aria-hidden="true">{t.pages}</span>}
+    {anim && <span class="tcard__anim"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>Animated</span>}
     <span class="tcard__go" aria-hidden="true">Preview</span>
   </span>
   <span class="tcard__t">{title}</span>

@@ -1,0 +1,402 @@
+{
+ "id": "vd5d-intro-diag-hike",
+ "title": {
+  "en": "Hiking Channel Diagonal Intro"
+ },
+ "category": "video",
+ "size": {
+  "w": 1920,
+  "h": 1080,
+  "presetId": "video-landscape"
+ },
+ "tags": [
+  "video",
+  "youtube video",
+  "video template",
+  "landscape video",
+  "hd video",
+  "1080p",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "mp4",
+  "topic:travel",
+  "topic:nature",
+  "youtube intro",
+  "channel intro",
+  "video intro",
+  "opener",
+  "intro animation",
+  "hiking channel",
+  "outdoor",
+  "trail guide",
+  "16:9",
+  "landscape",
+  "widescreen",
+  "1920x1080",
+  "green",
+  "gold",
+  "natural",
+  "condensed sans",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "source-sans-3",
+  "oswald"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0b3b2e",
+  "#f6f3e7",
+  "#e9c46a",
+  "#2a9d8f",
+  "#c6dccd"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "vd5d-intro-diag-hike",
+  "name": "Hiking Channel Diagonal Intro",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1920,
+   "h": 1080,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "video-landscape"
+  },
+  "pages": [
+   {
+    "id": "vd5d-intro-diag-hike-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#0b3b2e"
+    },
+    "objects": [
+     {
+      "id": "vd5d-intro-diag-hike-0",
+      "type": "image",
+      "name": "Photo frame",
+      "asset": "mountain-05",
+      "x": 806.4,
+      "y": 0,
+      "w": 1113.6,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "crop": {
+       "x": 0,
+       "y": 200,
+       "w": 1237,
+       "h": 1200
+      },
+      "mask": {
+       "d": "M0.18 0L1 0L1 1L0 1Z"
+      },
+      "app": {
+       "kind": "frame",
+       "frame": "M0.18 0L1 0L1 1L0 1Z"
+      },
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 900,
+        "delayMs": 100
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-hike-1",
+      "type": "shape",
+      "name": "Colour panel",
+      "shape": "path",
+      "x": 0,
+      "y": 0,
+      "w": 1190.4,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#e9c46a"
+      },
+      "d": "M0 0L1190.4 0L960 1080L0 1080Z",
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 800,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-hike-2",
+      "type": "shape",
+      "name": "Edge stripe",
+      "shape": "path",
+      "x": 960,
+      "y": 0,
+      "w": 268.8,
+      "h": 1080,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#2a9d8f"
+      },
+      "d": "M230.4 0L268.8 0L38.4 1080L0 1080Z",
+      "anim": {
+       "enter": {
+        "type": "pan",
+        "ms": 800,
+        "delayMs": 250
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-hike-3",
+      "type": "shape",
+      "name": "Triangles",
+      "shape": "path",
+      "x": 75.6,
+      "y": 75.6,
+      "w": 172.8,
+      "h": 172.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e59"
+      },
+      "d": "M127.6 37L112.7 60.8L99.5 36ZM45 52.6L57.5 77.8L29.5 75.9ZM49.6 78.4L34.1 55L62.1 53.3ZM38 26.3L34.7 54.2L12.2 37.4ZM73.7 21L47.8 31.8L51.4 3.9ZM50.4 9.8L70.9 28.9L44 37.1Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 900
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-hike-4",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 289.75,
+      "w": 768,
+      "h": 51.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Trail guides"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 34.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-hike-5",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 354.61,
+      "w": 768,
+      "h": 290.9,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Summit Stories"
+       }
+      ],
+      "font": "oswald",
+      "size": 142.6,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 950
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-hike-6",
+      "type": "text",
+      "name": "Subheading",
+      "x": 75.6,
+      "y": 667.11,
+      "w": 768,
+      "h": 58.35,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Day hikes rated by difficulty and views"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 38.9,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 1300
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-hike-8",
+      "type": "shape",
+      "name": "Schedule bar",
+      "shape": "rect",
+      "x": 75.6,
+      "y": 942.3,
+      "w": 417.2,
+      "h": 62.1,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f6f3e7"
+      },
+      "radius": 31.05,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1600
+       }
+      }
+     },
+     {
+      "id": "vd5d-intro-diag-hike-7",
+      "type": "text",
+      "name": "Schedule note",
+      "x": 97.20000000000002,
+      "y": 953.0999999999999,
+      "w": 374,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Every other Thursday"
+       }
+      ],
+      "font": "source-sans-3",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#0b3b2e"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 1600
+       }
+      }
+     }
+    ],
+    "durationMs": 6000
+   }
+  ],
+  "assets": {
+   "mountain-05": {
+    "id": "mountain-05",
+    "mime": "image/webp",
+    "w": 1237,
+    "h": 1600,
+    "url": "/templates/assets/mountain-05.webp",
+    "name": "mountain-05"
+   }
+  },
+  "meta": {
+   "templateId": "vd5d-intro-diag-hike",
+   "locale": "en",
+   "tags": [
+    "video",
+    "youtube video",
+    "video template",
+    "landscape video",
+    "hd video",
+    "1080p",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "mp4",
+    "topic:travel",
+    "topic:nature",
+    "youtube intro",
+    "channel intro",
+    "video intro",
+    "opener",
+    "intro animation",
+    "hiking channel",
+    "outdoor",
+    "trail guide",
+    "16:9",
+    "landscape",
+    "widescreen",
+    "1920x1080",
+    "green",
+    "gold",
+    "natural",
+    "condensed sans",
+    "english"
+   ]
+  }
+ }
+}

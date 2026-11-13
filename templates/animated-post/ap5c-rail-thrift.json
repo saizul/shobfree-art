@@ -1,0 +1,721 @@
+{
+ "id": "ap5c-rail-thrift",
+ "title": {
+  "en": "Thrift Store Sale Rail Animated Post"
+ },
+ "category": "animated-post",
+ "size": {
+  "w": 1080,
+  "h": 1350,
+  "presetId": "ig-portrait"
+ },
+ "tags": [
+  "animated post",
+  "animated social post",
+  "moving post",
+  "video post",
+  "instagram post",
+  "facebook post",
+  "social media post",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "portrait 4:5",
+  "instagram portrait",
+  "topic:fashion",
+  "topic:ecommerce",
+  "fashion",
+  "clothing",
+  "style",
+  "outfit",
+  "apparel",
+  "thrift",
+  "second hand",
+  "vintage clothes",
+  "sustainable fashion",
+  "terracotta",
+  "brown",
+  "earthy",
+  "editorial serif",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "dm-sans",
+  "dm-serif-display"
+ ],
+ "pages": 1,
+ "palette": [
+  "#f4e9dc",
+  "#3d2314",
+  "#a34a22",
+  "#5e6e42",
+  "#5f3b28"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "ap5c-rail-thrift",
+  "name": "Thrift Store Sale Rail Animated Post",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1080,
+   "h": 1350,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "ig-portrait"
+  },
+  "pages": [
+   {
+    "id": "ap5c-rail-thrift-p1",
+    "bg": {
+     "t": "solid",
+     "c": "#f4e9dc"
+    },
+    "objects": [
+     {
+      "id": "ap5c-rail-thrift-0",
+      "type": "shape",
+      "name": "Floor band",
+      "shape": "rect",
+      "x": 0,
+      "y": 783,
+      "w": 1080,
+      "h": 1350,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#ecdcc8"
+      },
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-thrift-1",
+      "type": "shape",
+      "name": "Rail",
+      "shape": "rect",
+      "x": 54,
+      "y": 118.8,
+      "w": 972,
+      "h": 10.8,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#745e50"
+      },
+      "radius": 5.4,
+      "anim": {
+       "enter": {
+        "type": "wipe",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-thrift-5",
+      "type": "group",
+      "name": "Hanging shirt 1",
+      "x": 98.82,
+      "y": 113.4,
+      "w": 185.76,
+      "h": 648,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-rail-thrift-2",
+        "type": "shape",
+        "name": "Hook 1",
+        "shape": "path",
+        "x": 174.42,
+        "y": 113.4,
+        "w": 34.56,
+        "h": 48.6,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M17.28 48.6V19.44Q17.28 0 34.56 6.48",
+        "stroke": {
+         "c": "#745e50",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-thrift-3",
+        "type": "shape",
+        "name": "Hanger 1",
+        "shape": "path",
+        "x": 113.68,
+        "y": 162,
+        "w": 156.04,
+        "h": 43.2,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 43.2L78.0192 0L156.0384 43.2Z",
+        "stroke": {
+         "c": "#745e50",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-thrift-4",
+        "type": "shape",
+        "name": "Garment 1",
+        "shape": "path",
+        "x": 98.82,
+        "y": 194.4,
+        "w": 185.76,
+        "h": 567,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "linear",
+         "angle": 180,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#cf7d53"
+          },
+          {
+           "o": 1,
+           "c": "#b05e35"
+          }
+         ]
+        },
+        "d": "M63.2 0L92.9 56.7L122.6 0L185.8 90.7L174.6 351.5L152.3 340.2L148.6 567L37.2 567L33.4 340.2L11.1 351.5L0 90.7Z",
+        "shadow": {
+         "c": "#0000001f",
+         "x": 0,
+         "y": 8.64,
+         "blur": 27
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 300,
+        "easing": "back-out"
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 2800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-thrift-9",
+      "type": "group",
+      "name": "Hanging dress 2",
+      "x": 331.02,
+      "y": 113.4,
+      "w": 185.76,
+      "h": 648,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-rail-thrift-6",
+        "type": "shape",
+        "name": "Hook 2",
+        "shape": "path",
+        "x": 406.62,
+        "y": 113.4,
+        "w": 34.56,
+        "h": 48.6,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M17.28 48.6V19.44Q17.28 0 34.56 6.48",
+        "stroke": {
+         "c": "#745e50",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-thrift-7",
+        "type": "shape",
+        "name": "Hanger 2",
+        "shape": "path",
+        "x": 345.88,
+        "y": 162,
+        "w": 156.04,
+        "h": 43.2,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 43.2L78.0192 0L156.0384 43.2Z",
+        "stroke": {
+         "c": "#745e50",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-thrift-8",
+        "type": "shape",
+        "name": "Garment 2",
+        "shape": "path",
+        "x": 331.02,
+        "y": 194.4,
+        "w": 185.76,
+        "h": 567,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "linear",
+         "angle": 180,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#8a9c6e"
+          },
+          {
+           "o": 1,
+           "c": "#6b7e4f"
+          }
+         ]
+        },
+        "d": "M66.9 0L81.7 28.4L104 28.4L118.9 0L126.3 170.1L111.5 238.1L178.3 567L7.4 567L74.3 238.1L59.4 170.1Z",
+        "shadow": {
+         "c": "#0000001f",
+         "x": 0,
+         "y": 8.64,
+         "blur": 27
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 550,
+        "easing": "back-out"
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 3100,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-thrift-d",
+      "type": "group",
+      "name": "Hanging coat 3",
+      "x": 563.22,
+      "y": 113.4,
+      "w": 185.76,
+      "h": 648,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-rail-thrift-a",
+        "type": "shape",
+        "name": "Hook 3",
+        "shape": "path",
+        "x": 638.82,
+        "y": 113.4,
+        "w": 34.56,
+        "h": 48.6,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M17.28 48.6V19.44Q17.28 0 34.56 6.48",
+        "stroke": {
+         "c": "#745e50",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-thrift-b",
+        "type": "shape",
+        "name": "Hanger 3",
+        "shape": "path",
+        "x": 578.08,
+        "y": 162,
+        "w": 156.04,
+        "h": 43.2,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 43.2L78.0192 0L156.0384 43.2Z",
+        "stroke": {
+         "c": "#745e50",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-thrift-c",
+        "type": "shape",
+        "name": "Garment 3",
+        "shape": "path",
+        "x": 563.22,
+        "y": 194.4,
+        "w": 185.76,
+        "h": 567,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "linear",
+         "angle": 180,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#deaf58"
+          },
+          {
+           "o": 1,
+           "c": "#bf9039"
+          }
+         ]
+        },
+        "d": "M59.4 0L92.9 79.4L126.3 0L185.8 68L182 351.5L159.8 351.5L159.8 567L26 567L26 351.5L3.7 351.5L0 68Z",
+        "shadow": {
+         "c": "#0000001f",
+         "x": 0,
+         "y": 8.64,
+         "blur": 27
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 800,
+        "easing": "back-out"
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 3400,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-thrift-h",
+      "type": "group",
+      "name": "Hanging tee 4",
+      "x": 795.42,
+      "y": 113.4,
+      "w": 185.76,
+      "h": 648,
+      "rot": 0,
+      "opacity": 1,
+      "children": [
+       {
+        "id": "ap5c-rail-thrift-e",
+        "type": "shape",
+        "name": "Hook 4",
+        "shape": "path",
+        "x": 871.02,
+        "y": 113.4,
+        "w": 34.56,
+        "h": 48.6,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M17.28 48.6V19.44Q17.28 0 34.56 6.48",
+        "stroke": {
+         "c": "#745e50",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-thrift-f",
+        "type": "shape",
+        "name": "Hanger 4",
+        "shape": "path",
+        "x": 810.28,
+        "y": 162,
+        "w": 156.04,
+        "h": 43.2,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "none"
+        },
+        "d": "M0 43.2L78.0192 0L156.0384 43.2Z",
+        "stroke": {
+         "c": "#745e50",
+         "w": 4.86,
+         "cap": "round",
+         "join": "round"
+        }
+       },
+       {
+        "id": "ap5c-rail-thrift-g",
+        "type": "shape",
+        "name": "Garment 4",
+        "shape": "path",
+        "x": 795.42,
+        "y": 194.4,
+        "w": 185.76,
+        "h": 567,
+        "rot": 0,
+        "opacity": 1,
+        "fill": {
+         "t": "linear",
+         "angle": 180,
+         "stops": [
+          {
+           "o": 0,
+           "c": "#70809c"
+          },
+          {
+           "o": 1,
+           "c": "#51627e"
+          }
+         ]
+        },
+        "d": "M55.7 0L74.3 28.4L111.5 28.4L130 0L185.8 113.4L163.5 215.5L144.9 181.4L144.9 567L40.9 567L40.9 181.4L22.3 215.5L0 113.4Z",
+        "shadow": {
+         "c": "#0000001f",
+         "x": 0,
+         "y": 8.64,
+         "blur": 27
+        }
+       }
+      ],
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 700,
+        "delayMs": 1050,
+        "easing": "back-out"
+       },
+       "emphasis": {
+        "type": "wobble",
+        "ms": 3700,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-thrift-i",
+      "type": "text",
+      "name": "Kicker",
+      "x": 75.6,
+      "y": 810,
+      "w": 928.8,
+      "h": 40.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Saturday 10-4"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 27,
+      "weight": 700,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 600,
+        "delayMs": 1500
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-thrift-j",
+      "type": "text",
+      "name": "Headline",
+      "x": 75.6,
+      "y": 858.6,
+      "w": 650.16,
+      "h": 176.26,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Thrift rail: everything $5"
+       }
+      ],
+      "font": "dm-serif-display",
+      "size": 86.4,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.02,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#3d2314"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 800,
+        "delayMs": 1700
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-thrift-l",
+      "type": "shape",
+      "name": "Button shape",
+      "shape": "rect",
+      "x": 807,
+      "y": 970.06,
+      "w": 197.4,
+      "h": 75.88,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#a34a22"
+      },
+      "radius": 37.938,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2600
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "ap5c-rail-thrift-k",
+      "type": "text",
+      "name": "Button text",
+      "x": 834.7,
+      "y": 986.1,
+      "w": 142,
+      "h": 43.8,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Find us"
+       }
+      ],
+      "font": "dm-sans",
+      "size": 29.2,
+      "weight": 700,
+      "align": "center",
+      "lineH": 1.5,
+      "letterSp": 0.14,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#ffffff"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "pop",
+        "ms": 550,
+        "delayMs": 2600
+       },
+       "emphasis": {
+        "type": "pulse",
+        "ms": 1800,
+        "loop": true
+       }
+      }
+     }
+    ],
+    "durationMs": 7000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "ap5c-rail-thrift",
+   "locale": "en",
+   "tags": [
+    "animated post",
+    "animated social post",
+    "moving post",
+    "video post",
+    "instagram post",
+    "facebook post",
+    "social media post",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "portrait 4:5",
+    "instagram portrait",
+    "topic:fashion",
+    "topic:ecommerce",
+    "fashion",
+    "clothing",
+    "style",
+    "outfit",
+    "apparel",
+    "thrift",
+    "second hand",
+    "vintage clothes",
+    "sustainable fashion",
+    "terracotta",
+    "brown",
+    "earthy",
+    "editorial serif",
+    "english"
+   ]
+  }
+ }
+}

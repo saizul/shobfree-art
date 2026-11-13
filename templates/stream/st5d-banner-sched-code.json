@@ -1,0 +1,564 @@
+{
+ "id": "st5d-banner-sched-code",
+ "title": {
+  "en": "Coding Stream Schedule Banner"
+ },
+ "category": "stream",
+ "size": {
+  "w": 1200,
+  "h": 480,
+  "presetId": "twitch-banner"
+ },
+ "tags": [
+  "stream",
+  "streaming",
+  "live stream",
+  "twitch",
+  "streamer",
+  "stream graphics",
+  "animated",
+  "animation",
+  "motion",
+  "motion graphics",
+  "gif",
+  "video",
+  "mp4",
+  "topic:technology",
+  "twitch banner",
+  "stream banner",
+  "channel header",
+  "streamer banner",
+  "coding stream",
+  "dev stream",
+  "programming",
+  "profile banner",
+  "channel banner",
+  "header",
+  "navy",
+  "dark blue",
+  "techy",
+  "tech grotesk",
+  "english"
+ ],
+ "locale": "en",
+ "fonts": [
+  "ibm-plex-mono",
+  "jetbrains-mono",
+  "ibm-plex-sans"
+ ],
+ "pages": 1,
+ "palette": [
+  "#0f172a",
+  "#f8fafc",
+  "#38bdf8",
+  "#f472b6",
+  "#cbd5e1"
+ ],
+ "doc": {
+  "v": 1,
+  "id": "st5d-banner-sched-code",
+  "name": "Coding Stream Schedule Banner",
+  "createdAt": 1794441600000,
+  "updatedAt": 1794441600000,
+  "size": {
+   "w": 1200,
+   "h": 480,
+   "unit": "px",
+   "dpi": 96,
+   "presetId": "twitch-banner"
+  },
+  "pages": [
+   {
+    "id": "st5d-banner-sched-code-p1",
+    "bg": {
+     "t": "linear",
+     "angle": 120,
+     "stops": [
+      {
+       "o": 0,
+       "c": "#0f172a"
+      },
+      {
+       "o": 1,
+       "c": "#1e293b"
+      }
+     ]
+    },
+    "objects": [
+     {
+      "id": "st5d-banner-sched-code-0",
+      "type": "shape",
+      "name": "Diagonal panel",
+      "shape": "path",
+      "x": 624,
+      "y": 0,
+      "w": 576,
+      "h": 480,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "d": "M96 0L576 0L576 480L0 480Z",
+      "anim": {
+       "enter": {
+        "type": "pan-right",
+        "ms": 700,
+        "delayMs": 0
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-code-1",
+      "type": "shape",
+      "name": "Triangles",
+      "shape": "path",
+      "x": 19.2,
+      "y": 19.2,
+      "w": 144,
+      "h": 96,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#f472b699"
+      },
+      "d": "M100.2 79.7L115.8 74L113 90.4ZM66.7 54.6L82.6 59.4L70.5 70.8ZM108.9 19.2L93.2 13.6L105.8 2.8ZM56.4 4.7L62.5 20.1L46 17.7ZM75.1 21.1L90.3 14.4L88.5 30.9ZM23.3 16.2L39.8 15.1L32.5 30Z",
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 300
+       },
+       "emphasis": {
+        "type": "breathe",
+        "ms": 3200,
+        "loop": true
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-code-2",
+      "type": "text",
+      "name": "Kicker",
+      "x": 38.4,
+      "y": 162.71,
+      "w": 552,
+      "h": 26.38,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Building in public"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 21.1,
+      "weight": 500,
+      "align": "left",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#38bdf8"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 200
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-code-3",
+      "type": "text",
+      "name": "Handle",
+      "x": 38.4,
+      "y": 193.89,
+      "w": 552,
+      "h": 81.22,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "commit_daily"
+       }
+      ],
+      "font": "jetbrains-mono",
+      "size": 75.2,
+      "weight": 800,
+      "align": "left",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "rise",
+        "ms": 700,
+        "delayMs": 350
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-code-4",
+      "type": "text",
+      "name": "Tagline",
+      "x": 38.4,
+      "y": 282.79,
+      "w": 552,
+      "h": 34.5,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "Web apps from scratch, questions welcome"
+       }
+      ],
+      "font": "ibm-plex-sans",
+      "size": 23,
+      "weight": 400,
+      "align": "left",
+      "lineH": 1.5,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "fade",
+        "ms": 700,
+        "delayMs": 700
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-code-5",
+      "type": "shape",
+      "name": "Day 1 tile",
+      "shape": "rect",
+      "x": 758.4,
+      "y": 168,
+      "w": 124.8,
+      "h": 144,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 9.6,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-code-6",
+      "type": "text",
+      "name": "Day 1",
+      "x": 758.4,
+      "y": 187.2,
+      "w": 124.8,
+      "h": 41.47,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "MON"
+       }
+      ],
+      "font": "jetbrains-mono",
+      "size": 38.4,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-code-7",
+      "type": "text",
+      "name": "Day 1 time",
+      "x": 763.2,
+      "y": 271.17,
+      "w": 115.2,
+      "h": 21.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8 PM"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 17.3,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 800
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-code-8",
+      "type": "shape",
+      "name": "Day 2 tile",
+      "shape": "rect",
+      "x": 897.6,
+      "y": 168,
+      "w": 124.8,
+      "h": 144,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 9.6,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-code-9",
+      "type": "text",
+      "name": "Day 2",
+      "x": 897.6,
+      "y": 187.2,
+      "w": 124.8,
+      "h": 41.47,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "WED"
+       }
+      ],
+      "font": "jetbrains-mono",
+      "size": 38.4,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-code-a",
+      "type": "text",
+      "name": "Day 2 time",
+      "x": 902.4,
+      "y": 271.17,
+      "w": 115.2,
+      "h": 21.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8 PM"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 17.3,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 960
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-code-b",
+      "type": "shape",
+      "name": "Day 3 tile",
+      "shape": "rect",
+      "x": 1036.8,
+      "y": 168,
+      "w": 124.8,
+      "h": 144,
+      "rot": 0,
+      "opacity": 1,
+      "fill": {
+       "t": "solid",
+       "c": "#1e293b"
+      },
+      "radius": 9.6,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 1120
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-code-c",
+      "type": "text",
+      "name": "Day 3",
+      "x": 1036.8,
+      "y": 187.2,
+      "w": 124.8,
+      "h": 41.47,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "FRI"
+       }
+      ],
+      "font": "jetbrains-mono",
+      "size": 38.4,
+      "weight": 800,
+      "align": "center",
+      "lineH": 1.08,
+      "letterSp": 0,
+      "fill": {
+       "t": "solid",
+       "c": "#f8fafc"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 1120
+       }
+      }
+     },
+     {
+      "id": "st5d-banner-sched-code-d",
+      "type": "text",
+      "name": "Day 3 time",
+      "x": 1041.6,
+      "y": 271.17,
+      "w": 115.2,
+      "h": 21.63,
+      "rot": 0,
+      "opacity": 1,
+      "runs": [
+       {
+        "text": "8 PM"
+       }
+      ],
+      "font": "ibm-plex-mono",
+      "size": 17.3,
+      "weight": 500,
+      "align": "center",
+      "lineH": 1.25,
+      "letterSp": 0.08,
+      "transform": "upper",
+      "fill": {
+       "t": "solid",
+       "c": "#cbd5e1"
+      },
+      "autoH": true,
+      "anim": {
+       "enter": {
+        "type": "drop",
+        "ms": 600,
+        "delayMs": 1120
+       }
+      }
+     }
+    ],
+    "durationMs": 6000
+   }
+  ],
+  "assets": {},
+  "meta": {
+   "templateId": "st5d-banner-sched-code",
+   "locale": "en",
+   "tags": [
+    "stream",
+    "streaming",
+    "live stream",
+    "twitch",
+    "streamer",
+    "stream graphics",
+    "animated",
+    "animation",
+    "motion",
+    "motion graphics",
+    "gif",
+    "video",
+    "mp4",
+    "topic:technology",
+    "twitch banner",
+    "stream banner",
+    "channel header",
+    "streamer banner",
+    "coding stream",
+    "dev stream",
+    "programming",
+    "profile banner",
+    "channel banner",
+    "header",
+    "navy",
+    "dark blue",
+    "techy",
+    "tech grotesk",
+    "english"
+   ]
+  }
+ }
+}
